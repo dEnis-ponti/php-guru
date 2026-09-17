@@ -1,8 +1,8 @@
 {
   "number": 445,
-  "title": "Счетчик через функцию setInterval в JavaScript",
-  "topic": "Таймеры",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/timers/counter/",
-  "contentHTML": "\n<p>\n\tКонечно же, не очень интересно то, что наш\n\tтаймер каждый раз выводит одно и тоже. Давайте\n\tусложним нашу задачу и сделаем так, чтобы\n\tкаждую секунду в консоль выводились числа\n\tпо возрастанию: сначала <code>1</code>, потом <code>2</code>,\n\tпотом <code>3</code> и так далее.\n</p>\n<p>\n\tДля этого нам понадобится переменная-счетчик,\n\tкоторая будет хранить свои значения между\n\tзапусками функции. Несложно понять, что можно\n\tпросто сделать глобальную переменную:\n</p>\n<div>\n\t<code>let i = 0; // глобальная переменная\n\nsetInterval(function() {\n\ti++;\n\tconsole.log(i);\n}, 1000);</code>\n</div>\n<p>\n\tПерепишем более компактно:\n</p>\n<div>\n\t<code>let i = 0;\nsetInterval(function() {\n\tconsole.log(++i);\n}, 1000);</code>\n</div>\n<p>\n\tИли еще более компактно через стрелочную функцию:\n</p>\n<div>\n\t<code>let i = 0;\nsetInterval(() =&gt; console.log(++i), 1000);</code>\n</div>\n<div>\n\t<p>\n\t\tПусть дана переменная, в которой изначально\n\t\tхранится число <code>100</code>. Запустите таймер,\n\t\tкоторый каждую секунду будет уменьшать значение\n\t\tэтой переменной на <code>1</code> и выводить это\n\t\tзначение в консоль.\n\t</p>\n</div>\n"
+  "title": "Роутинг с именованными параметрами на PHP",
+  "topic": "Движок сайта",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/php/book/prime/driver/routing-named-parameters/",
+  "contentHTML": "\n<p>\n\tРассмотрим одно из регулярных выражений,\n\tобрабатывающих URL:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (preg_match('#^/page/([a-z0-9_-]+)$#', $url, $params)) {\n\t\t$page = include 'view/page/show.php';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tВ данном случае получается, что наш параметр\n\tпопадает в карман. Затем мы вытаскиваем значение\n\tпараметра из кармана по его номеру:\n</p>\n<div>\n\t<code>&lt;?php\n\t$slug = $params[1];\n?&gt;</code>\n</div>\n<p>\n\tЭто на самом деле не очень красиво, особенно\n\tесли параметров будет несколько. Более удачной\n\tидеей будет сделать параметры с именами вместо\n\tномеров. Для этого используем именованные\n\tкарманы в нашей регулярке:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (preg_match('#^/page/(?&lt;slug&gt;[a-z0-9_-]+)$#', $url, $params)) {\n\t\t$page = include 'view/page/show.php';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tВ таком случае мы сможем получить значение\n\tпараметра по его имени:\n</p>\n<div>\n\t<code>&lt;?php\n\t$slug = $params['slug'];\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПеределайте параметры в роутах вашего движка\n\t\tна именованные.\n\t</p>\n</div>\n"
 }

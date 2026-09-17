@@ -1,8 +1,8 @@
 {
   "number": 302,
-  "title": "Остаток массива при деструктуризации в JavaScript",
-  "topic": "Деструктуризация",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/rest/",
-  "contentHTML": "\n<p>\n\tЕсли в массиве больше элементов, чем переменных,\n\tпри необходимости лишние элементы можно записать\n\tв массив с помощью оператора <code>rest</code>:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31, 23, 59, 59];\nlet [year, month, day, ...time] = arr;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 31\n\nconsole.log(time);  // выведет [23, 59, 59]</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде части массива записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['John', 'Smit', 'development', 'programmer', 2000];\n\nlet name    = arr[0];\nlet surname = arr[1];\n\nlet info = arr.slice(2); // все элементы со второго до конца массива</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+  "title": "Сохранение значения по умолчанию формы в PHP",
+  "topic": "Формы",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/php/book/prime/forms/values-remaining-default-value/",
+  "contentHTML": "\n<p>\n\tПусть мы хотим сделать так, чтобы по при\n\tзаходе на страницу в инпуте уже был какой-то\n\tтекст. Пользователь может поредактировать\n\tэтот текст, а может оставить его без изменения.\n\tА после отправки формы в инпуте должен остаться\n\tтот текст, который был на момент отправки.\n</p>\n<p>\n\tДля решения этой задачи нам необходимо добавить\n\tблок <code>else</code> в наше условие и в этом\n\tблоке вывести значение по умолчанию:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;input\n\t\tname=\"test\"\n\t\tvalue=\"&lt;?php\n\t\t\tif (isset($_GET['test']))\n\t\t\t\techo $_GET['test'];\n\t\t\telse echo 'default' \n\t\t?&gt;\"\n\t&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью формы спросите у пользователя год.\n\t\tПосле отправки определите, этот год високосный\n\t\tили нет. Сделайте так, чтобы при первом заходе\n\t\tна страницу в инпуте уже стоял текущий год.\n\t</p>\n</div>\n"
 }

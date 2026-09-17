@@ -1,8 +1,0 @@
-{
-  "number": 484,
-  "title": "Активация элементов на JavaScript",
-  "topic": "Практика",
-  "inTopicNumber": 19,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-activations/",
-  "contentHTML": "\n<p>\n\tПусть у нас есть некоторая HTML таблица <code>#table</code>\n\tс пустыми ячейками.\n</p>\n<p>\n\tДавайте сделаем так, чтобы по нажатию на\n\tлюбую ячейку она каким-то образом <i>активировалась</i>,\n\tнапример, становилась красного фона. Для\n\tэтого активированным ячейкам будем давать\n\tкакой-нибудь CSS класс:\n</p>\n<div>\n\t<code>.active {\n\tbackground: red;\n}</code>\n</div>\n<p>\n\tРеализуем активацию:\n</p>\n<div>\n\t<code>let tds = document.querySelectorAll('#table td');\n\nfor (let td of tds) {\n\ttd.addEventListener('click', function() {\n\t\tthis.classList.add('active');\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДана HTML список <code>ul</code>. Сделайте так,\n\t\tчтобы по нажатию на любой пункт списка он\n\t\tактивировался красным фоном.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tпо нажатию на активированный пункт списка\n\t\tактивация с него снималась.\n\t</p>\n</div>\n"
-}

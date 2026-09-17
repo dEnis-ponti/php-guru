@@ -1,8 +1,8 @@
 {
   "number": 195,
-  "title": "Разбиение строк в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/splitting/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/split/\"><code>split</code></a>\n\t<a href=\"/ru/javascript/manual/array/join/\"><code>join</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'1-2-3-4-5'</code>. С помощью\n\t\tметода <code>split</code> запишите каждое число\n\t\tэтой строки в отдельный элемент массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'12345'</code>. С помощью метода\n\t\t<code>split</code> запишите каждый символ этой\n\t\tстроки в отдельный элемент массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];</code>\n\t</div>\n\t<p>\n\t\tС помощью метода <code>join</code> слейте его в\n\t\tстроку <code>'1-2-3-4-5'</code>.\n\t</p>\n</div>\n"
+  "title": "Параметры-переменные функций в PHP",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/functions/parameters-variables/",
+  "contentHTML": "\n<p>\n\tДавайте рассмотрим следующий код:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func($num) {\n\t\techo $num * $num;\n\t}\n\t\n\tfunc(2);\n?&gt;</code>\n</div>\n<p>\n\tКак вы видите, в при вызове функции в нее\n\tпередается число <code>2</code>.\n</p>\n<p>\n\tНе обязательно параметром функции передавать\n\tименно число - можно передать и переменную,\n\tсодержащую нужное нам число:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func($num) {\n\t\techo $num * $num;\n\t}\n\t\n\t$param = 2;\n\tfunc($param);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>func</code>, которая параметром\n\t\tбудет принимать <code>3</code> числа и выводить\n\t\tна экран их сумму. С помощью этой функции\n\t\tвыведите на экран сумму значений следующих\n\t\tпеременных:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$param1 = 1;\n\t$param2 = 2;\n\t$param3 = 3;\n?&gt;</code>\n\t</div>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 264,
-  "title": "Локальная переменная счетчика в JavaScript",
-  "topic": "Замыкания",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/closures/counter-nuance-local/",
-  "contentHTML": "\n<p>\n\tРассмотрим следующий код:\n</p>\n<div>\n\t<code>function test() {\n\tlet num = 1;\n\t\n\treturn function() {\n\t\tconsole.log(num);\n\t\tnum++;\n\t};\n}\n\ntest()(); // выведет 1\ntest()(); // выведет 1</code>\n</div>\n<p>\n\tПочему всегда будет выводится число <code>1</code>? Для\n\tтого, чтобы понять это, перепишем наш код\n\tпо другому:\n</p>\n<div>\n\t<code>function test() {\n\tlet num = 1;\n\t\n\treturn function() {\n\t\tconsole.log(num);\n\t\tnum++;\n\t};\n};\n\nlet func1 = test(); //!! первая функция\nfunc1();  //выведет 1\n\nlet func2 = test(); //!! вторая функция\nfunc2();  //выведет 1</code>\n</div>\n<p>\n\tTo есть каждый вызов функции <code>test</code>\n\tтаким образом: <code>test()()</code>, создает свою\n\tфункцию со своим замыканием и сразу же вызывает\n\tэту функцию.\n</p>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 0;\n\t\n\treturn function() {\n\t\tconsole.log(num);\n\t\tnum++;\n\t};\n}\n\nfunc()();\nfunc()();\nfunc()();</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 0;\n\t\n\treturn function() {\n\t\tconsole.log(num);\n\t\tnum++;\n\t};\n}\n\nlet test = func;\n\ntest()();\ntest()();\ntest()();</code>\n\t</div>\n</div>\n"
+  "title": "Работа с юникодом в регулярках в PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 42,
+  "url": "https://code.mu/ru/php/book/prime/regular/modifiers/unicode/",
+  "contentHTML": "\n<p>\n\tМодификатор <code>u</code>, с которым вы уже сталкивались\n\tранее, заставляет регулярку корректно работать\n\tс юникодом. В частности, корректно обрабатывать\n\tкириллические строки:\n</p>\n<div>\n\t<code>&lt;?php\n\tpreg_replace('#[а-яё]#u', '!', 'яяя ййй ёёё');\n?&gt;</code>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 403,
-  "title": "Событие change в JavaScript",
-  "topic": "Формы",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/form/onchange/",
-  "contentHTML": "\n<p>\n\tВ данном уроке вы с вами разберем событие\n\t<code>change</code>, возникающее в полях ввода\n\tпри их изменениях. Что это значит? Пусть,\n\tк примеру, у вас есть инпут и в нем есть\n\tкакой-то текст. Если вы измените этот текст,\n\tто в этом случае и возникнет это событие.\n</p>\n<p>\n\tДавайте посмотрим на примере. Пусть у нас\n\tесть инпут:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\" value=\"text\"&gt;</code>\n</div>\n<p>\n\tДавайте по его изменению выведем в консоль\n\tего новое значение:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\n\nelem.addEventListener('change', function() {\n\tconsole.log(this.value);\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДан инпут и абзац. По изменению инпута выведите\n\t\tего текст в абзац.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан чекбокс. По изменению чебокса выведите\n\t\tна экран его новое состояние.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tРасскажите, в чем разница между событиями\n\t\tblur и change.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан инпут. По его изменению проверьте, количество\n\t\tсимволов в нем меньше <code>5</code>-ти или нет.\n\t\tЕсли меньше - покрасьте границу инпута в\n\t\tзеленый цвет, а если больше - в красный.\n\t</p>\n</div>\n"
+  "title": "Отдача статуса HTTP ответа в PHP",
+  "topic": "Работа с HTTP",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/php/book/prime/http/status-code/",
+  "contentHTML": "\n<p>\n\tМожно отдельно задать статус HTTP ответа,\n\tне указывая стартовую строку.\n\tЭто делается с помощью функции\n\t<code>http_response_code</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\thttp_response_code(404);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДопишите код так, чтобы отдавались\n\t\tсоответствующие HTTP статусы:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['a', 'b', 'c'];\n\t\n\tif (isset($_GET['key'])) {\n\t\t$key = $_GET['key'];\n\t\t\n\t\tif (isset($arr[$key])) {\n\t\t\techo $arr[$key];\n\t\t} else {\n\t\t\t// отдать 404\n\t\t\techo 'Not Found';\n\t\t}\n\t} else {\n\t\t// отдать 403\n\t\techo 'Forbidden';\n\t}\n?&gt;</code>\n\t</div>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 95,
-  "title": "Оператор delete в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 16,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/operator-delete/",
-  "contentHTML": "\n<p>\n\tМожно удалять элементы объектов\n\tс помощью оператора <code>delete</code>.\n\tДавайте посмотрим на примерах.\n\tПусть у нас дан вот такой объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте удалим один из элементов\n\tнашего объекта:\n</p>\n<div>\n\t<code>delete obj.b;</code>\n</div>\n<p>\n\tПосмотрим, что у нас получилось:\n</p>\n<div>\n\t<code>console.log(obj); // выведет {a: 1, c: 3}</code>\n</div>\n<div>\n\t<p>\n\t\tСкажите, что выведется в консоль в результате\n\t\tвыполнения следующего кода:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\ndelete obj.x;\n\nconsole.log('x' in obj);</code>\n\t</div>\n</div>\n"
+  "title": "Конструкция elseif в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 29,
+  "url": "https://code.mu/ru/php/book/prime/conditions/elseif/",
+  "contentHTML": "\n<p>\n\tКонструкция <code>elseif</code> позволяет\n\tзадавать условия в блоке <code>else</code>.\n\tДавайте посмотрим на примере:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 1;\n\t\n\tif ($num === 1) {\n\t\techo 'variant 1';\n\t} elseif ($num === 2) {\n\t\techo 'variant 2';\n\t} elseif ($num === 3) {\n\t\techo 'variant 3';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tПреимуществом использования <code>elseif</code>\n\tвместо нескольких <code>if</code> является возможность\n\tотловить ситуацию, когда значение переменной\n\t<code>$num</code> не подходит ни под одно из условий:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 1;\n\t\n\tif ($num === 1) {\n\t\techo 'variant 1';\n\t} elseif ($num === 2) {\n\t\techo 'variant 2';\n\t} elseif ($num === 3) {\n\t\techo 'variant 3';\n\t} else {\n\t\techo 'variant not supported';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tВ переменной <code>$day</code> лежит какое-то число\n\t\tиз интервала от <code>1</code> до <code>31</code>. Определите\n\t\tв какую декаду месяца попадает это число\n\t\t(в первую, вторую или третью).\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы,\n\t\tесли в переменной <code>$day</code> будет не число\n\t\tот <code>1</code> до <code>31</code>, выдавалось сообщение\n\t\tоб ошибке.\n\t</p>\n</div>\n"
 }

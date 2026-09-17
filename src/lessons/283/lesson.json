@@ -1,8 +1,8 @@
 {
   "number": 283,
-  "title": "Метод filter для фильтрации массива в JavaScript",
-  "topic": "Перебирающие методы",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/enumeration/filter/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/filter/\"><code>filter</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Оставьте в нем только\n\t\tположительные числа.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Оставьте в нем только\n\t\tотрицательные числа.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Оставьте в нем только\n\t\tчисла, которые больше нуля, но меньше <code>10</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив со строками. Оставьте в нем только\n\t\tте строки, длина которых больше <code>5</code>-ти\n\t\tсимволов.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Оставьте в нем только\n\t\tте числа, произведение которых на их порядковый\n\t\tномер меньше <code>30</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив, в нем могут быть обычные элементы\n\t\tи подмассивы, например [1, <code>2</code>, [3,\n\t\t4], <code>5</code>, [6, 7]]. Оставьте в нем только\n\t\tобычные элементы.\n\t</p>\n</div>\n"
+  "title": "Генерация HTML таблицы с помощью одного цикла в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/php/book/prime/forming/single-loop-table/",
+  "contentHTML": "\n<p>\n\tСформируем таблицу с помощью одного цикла,\n\tвручную записав в теги <code>td</code> элементы\n\tподмассива:\n</p>\n<div>\n\t<code>&lt;?php\n\techo '&lt;table&gt;';\n\tforeach ($arr as $user) {\n\t\techo '&lt;tr&gt;';\n\t\t\n\t\techo \"&lt;td&gt;{$user['name']}&lt;/td&gt;\";\n\t\techo \"&lt;td&gt;{$user['age']}&lt;/td&gt;\";\n\t\techo \"&lt;td&gt;{$user['salary']}&lt;/td&gt;\";\n\t\t\n\t\techo '&lt;/tr&gt;';\n\t}\n\techo '&lt;/table&gt;';\n?&gt;</code>\n</div>\n<p>\n\tТакой способ даст нам более полный контроль,\n\tкак над порядком ячеек, так и над возможностью\n\tв каждую ячейку добавить какие-то дополнительные\n\tданные, например, вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\techo '&lt;table&gt;';\n\tforeach ($arr as $user) {\n\t\techo '&lt;tr&gt;';\n\t\t\n\t\techo \"&lt;td&gt;{$user['name']}&lt;/td&gt;\";\n\t\techo \"&lt;td&gt;{$user['age']} years&lt;/td&gt;\";\n\t\techo \"&lt;td&gt;{$user['salary']} dollars&lt;/td&gt;\";\n\t\t\n\t\techo '&lt;/tr&gt;';\n\t}\n\techo '&lt;/table&gt;';\n?&gt;</code>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 46,
-  "title": "Преобразование некорректных чисел в JavaScript",
+  "title": "Нюансы работы с операцией присваивания в PHP",
   "topic": "Основы",
   "inTopicNumber": 46,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/incorrect-numbers-conversion/",
-  "contentHTML": "\n<p>\n\tПри попытке преобразовать строку, содержащую\n\tне только цифры, но и другие символы, функция\n\t<code>Number</code> вернет своим результатом значение\n\t<code>NaN</code>:\n</p>\n<div>\n\t<code>alert(Number('2s')); // выведет NaN</code>\n</div>\n<p>\n\tToт же эффект даст использование плюса:\n</p>\n<div>\n\t<code>alert(+'2s'); // выведет NaN</code>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/assignment-operations-nuances/",
+  "contentHTML": "\n<p>\n\tСейчас мы разберем некоторые нюансы\n\tработы с операцией присваивания.\n</p>\n<p>\n\tПосмотрите следующий пример:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 1; // объявляем переменную $num и записываем в нее значение 1\n\t$num = $num + 2; // записываем в $num ее саму плюс 2\n\techo $num; // выведет 3\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$num = 1;\n\t$num = $num + 1;\n\t$num = $num + 1;\n\t\n\techo $num;\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$num = 1;\n\t$num = $num + 2;\n\t$num = $num + 3;\n\t\n\techo $num;\n?&gt;</code>\n\t</div>\n</div>\n"
 }

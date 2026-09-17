@@ -1,8 +1,8 @@
 {
   "number": 16,
-  "title": "Несколько let для одной переменной",
+  "title": "Математические операции с числами в PHP",
   "topic": "Основы",
   "inTopicNumber": 16,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/variables-multiple-let/",
-  "contentHTML": "\n<p>\n\tОдну и ту же переменную нельзя объявить несколько\n\tраз через <code>let</code>. К примеру, следующий\n\tкод приведет к ошибке:\n</p>\n<div>\n\t<code>let a = 1;\nalert(a);\n\nlet a = 2;\nalert(a);</code>\n</div>\n<p>\n\tЗдесь есть два варианта решения проблемы.\n\tМожно просто ввести две разных переменных:\n</p>\n<div>\n\t<code>let a = 1;\nalert(a);\n\nlet b = 2;\nalert(b);</code>\n</div>\n<p>\n\tА можно вначале объявить переменную <code>a</code>,\n\tа затем делать операции с нею:\n</p>\n<div>\n\t<code>let a;\n\na = 1;\nalert(a);\n\na = 2;\nalert(a);</code>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/math-operations-numbers/",
+  "contentHTML": "\n<p>\n\tСложение:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 1 + 2;\n\techo $a; // выведет 3\n?&gt;</code>\n</div>\n<p>\n\tВычитание:\n</p>\n<div>\n\t<code>&lt;?php\n\t$b = 3 - 2;\n\techo $b; // выведет 1\n?&gt;</code>\n</div>\n<p>\n\tУмножение:\n</p>\n<div>\n\t<code>&lt;?php\n\t$c = 3 * 2;\n\techo $c; // выведет 6\n?&gt;</code>\n</div>\n<p>\n\tДеление:\n</p>\n<div>\n\t<code>&lt;?php\n\t$d = 4 / 2;\n\techo $d; // выведет 2\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте переменную <code>$a</code>. Запишите в\n\t\tнее сумму чисел <code>1</code>, <code>2</code> и <code>3</code>.\n\t\tС помощью команды <code>echo</code> выведите на\n\t\tэкран содержимое переменной <code>$a</code>.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 158,
-  "title": "Вложенные циклы в JavaScript",
-  "topic": "Циклы",
-  "inTopicNumber": 16,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/nested/",
-  "contentHTML": "\n<p>\n\tЦиклы, работу с которыми вы уже знаете, можно\n\tвкладывать друг в друга. К примеру, давайте\n\tрешим следующую задачу: выведем на экран строку:\n</p>\n<div>\n\t111222333444555666777888999\n</div>\n<p>\n\tТут одним циклом не обойтись - нужно запустить\n\tдва вложенных друг в друга цикла: первый\n\tцикл будет перебирать числа, а второй цикл будет\n\tповторять эти числа три раза.\n\tДавайте реализуем:\n</p>\n<div>\n\t<code>for (let i = 1; i &lt;= 9; i++) {\n\tfor (let j = 1; j &lt;= 3; j++) {\n\t\tdocument.write(i);\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tОбратите внимание: первый цикл имеет счетчик\n\t\t<code>i</code>, второй <code>j</code>, а если будет еще\n\t\tи третий цикл - то у него счетчиком будет\n\t\tпеременная <code>k</code>. Это стандартные общепринятые\n\t\tназвания, следует пользоваться именно ими.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью двух вложенных циклов выведите\n\t\tна экран следующую строку:\n\t</p>\n\t<div>\n\t\t111222333444555666777888999\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tС помощью двух вложенных циклов выведите\n\t\tна экран следующую строку:\n\t</p>\n\t<div>\n\t\t11 12 13 21 22 23 31 32 33\n\t</div>\n</div>\n"
+  "title": "Заполнение строки в PHP",
+  "topic": "Строковые функции",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/string/filling/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/string/str_repeat/\"><code>str_repeat</code></a>\n</div>\n<div>\n\t<p>\n\t\tС помощью одного цикла и функции <code>str_repeat</code>\n\t\tвыведите на экран следующую пирамидку:\n\t</p>\n\t<div>\n\t\tx<br>\n\t\txx<br>\n\t\txxx<br>\n\t\txxxx<br>\n\t\txxxxx<br>\n\t\txxxxxx<br>\n\t\txxxxxxx<br>\n\t\txxxxxxxx<br>\n\t\txxxxxxxxx\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tС помощью одного цикла и функции <code>str_repeat</code>\n\t\tвыведите на экран следующую пирамидку:\n\t</p>\n\t<div>\n\t\t1<br>\n\t\t22<br>\n\t\t333<br>\n\t\t4444<br>\n\t\t55555<br>\n\t\t666666<br>\n\t\t7777777<br>\n\t\t88888888<br>\n\t\t<code>999999999</code>\n\t</div>\n</div>\n"
 }

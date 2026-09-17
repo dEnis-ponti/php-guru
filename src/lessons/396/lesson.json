@@ -1,8 +1,8 @@
 {
   "number": 396,
-  "title": "Тип узлов в JavaScript",
-  "topic": "Узлы",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/type/",
-  "contentHTML": "\n<p>\n\tВсе узлы имеют свойство <code>nodeType</code>.\n\tЕго значение числовое: <code>1</code> для элементов,\n\t<code>3</code> для текстовых узлов, <code>8</code> для\n\tкомментариев. Остальные значения в настоящее\n\tвремя или малоиспользуемы, или устарели.\n</p>\n<div>\n\t<p>\n\t\tДан див:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\"&gt;txt&lt;b&gt;tag&lt;/b&gt;&lt;!--com--&gt;txt&lt;b&gt;tag&lt;/b&gt;&lt;!--com--&gt;&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tПереберите циклом все узлы этого дива и выведите\n\t\tв консоль только узлы-элементы и текстовые узлы.\n\t</p>\n</div>\n"
+  "title": "Метод HTTP запроса в PHP",
+  "topic": "Работа с HTTP",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/php/book/prime/http/request-method/",
+  "contentHTML": "\n<p>\n\tВ PHP можно определить HTTP метод,\n\tкоторым был осуществлен запрос.\n\tДля этого нужно прочитать\n\tследующее значение:\n</p>\n<div>\n\t<code>&lt;?php\n\t$method = $_SERVER['REQUEST_METHOD'];\n\tvar_dump($method); // 'GET' или 'POST'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте страницу, на которую вы\n\t\tбудете отправлять запрос либо\n\t\tметодом GET, либо методом POST.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте так, чтобы ваша страница\n\t\tопределяла, каким методом отправлен\n\t\tзапрос и выводила информацию об этом.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 285,
-  "title": "Метод some для проверки массива в JavaScript",
-  "topic": "Перебирающие методы",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/enumeration/some/",
-  "contentHTML": "\n<p>\n\tСледующий метод <code>some</code> проверяет элементы\n\tмассива и возвращает <code>true</code>, если хотя\n\tбы для одного элемента коллбэк вернул <code>true</code>,\n\tв противном случае метод возвращает <code>false</code>.\n</p>\n<p>\n\tПроверим, к примеру, что в массиве есть хотя\n\tбы одно четное число:\n</p>\n<div>\n\t<code>let arr = [2, 4, 6, 8];\n\nlet result = arr.some(function(elem) {\n\treturn elem % 2 == 0;\n});\n\nconsole.log(result);</code>\n</div>\n<p>\n\tУпростим:\n</p>\n<div>\n\t<code>let arr = [2, 4, 6, 8];\n\nlet result = arr.some(elem =&gt; elem % 2 == 0);\nconsole.log(result);</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Проверьте то, что в\n\t\tмассиве есть хотя бы одно число больше нуля.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Проверьте то, что хотя\n\t\tбы для одного элемента произведение его значения\n\t\tна порядковый номер больше <code>30</code>.\n\t</p>\n</div>\n"
+  "title": "Вставка PHP кода в HTML",
+  "topic": "Формирование строк",
+  "inTopicNumber": 15,
+  "url": "https://code.mu/ru/php/book/prime/forming/php-output/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть некоторый HTML код:\n</p>\n<div>\n\t<code>&lt;p&gt;text&lt;/p&gt;</code>\n</div>\n<p>\n\tМы можем внутри этого кода делать вставки\n\tPHP кода:\n</p>\n<div>\n\t<code>&lt;p&gt;&lt;?php 'любой код' ?&gt;&lt;/p&gt;</code>\n</div>\n<p>\n\tДавайте, например, выведем какой-нибудь\n\tтекст:\n</p>\n<div>\n\t<code>&lt;p&gt;&lt;?php echo 'text'; ?&gt;&lt;/p&gt;</code>\n</div>\n<p>\n\tА теперь результат работы функции:\n</p>\n<div>\n\t<code>&lt;p&gt;&lt;?php echo sqrt(4); ?&gt;&lt;/p&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан абзац:\n\t</p>\n\t<div>\n\t\t<code>&lt;p&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tВыведите в него текущую дату в\n\t\tформате <span>год-месяц-день</span>.\n\t</p>\n</div>\n"
 }

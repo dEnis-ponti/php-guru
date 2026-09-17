@@ -1,8 +1,8 @@
 {
   "number": 35,
-  "title": "Значение null",
+  "title": "Значение null в PHP",
   "topic": "Основы",
   "inTopicNumber": 35,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/null/",
-  "contentHTML": "\n<p>\n\tЗначение <code>null</code> обозначает \"ничего\".\n\tК примеру, мы можем присвоить переменной\n\tтакое значение в знак того, что там\n\tничего не лежит:\n</p>\n<div>\n\t<code>let a = null;\nalert(a); // выведет null</code>\n</div>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>null</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/null/",
+  "contentHTML": "\n<p>\n\tВ PHP существует еще одно специальное значение\n\t<code>null</code>, которое обозначает \"ничего\".\n\tК примеру, мы можем присвоить переменной\n\tэто значение в знак того, что там ничего не лежит.\n</p>\n<p>\n\tДавайте посмотрим на примере:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = null;\n?&gt;</code>\n</div>\n<p>\n\tВыведем значение нашей переменной с помощью\n\t<code>var_dump</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = null;\n\tvar_dump($test); // выведет null\n?&gt;</code>\n</div>\n<p>\n\tА вот через <code>echo</code> мы ничего не увидим:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = null;\n\techo $test;      // выведет пустоту\n?&gt;</code>\n</div>\n<p>\n\tПо умолчанию переменные, которые не были\n\tобъявлены в коде, имеют значение <code>null</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($test); // выведет null\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>null</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран значение любой необъявленной\n\t\tпеременной.\n\t</p>\n</div>\n"
 }

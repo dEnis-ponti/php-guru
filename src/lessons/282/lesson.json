@@ -1,8 +1,8 @@
 {
   "number": 282,
-  "title": "Метод forEach для перебора массива в JavaScript",
-  "topic": "Перебирающие методы",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/enumeration/forEach/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/forEach/\"><code>forEach</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Используя метод <code>forEach</code>\n\t\tнайдите сумму квадратов элементов этого массива.\n\t</p>\n</div>\n"
+  "title": "Цикл и генерация HTML таблиц на PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/php/book/prime/forming/loop-table/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся формировать таблицы.\n\tПусть у нас дан следующий массив, содержащий\n\tтексты ячеек таблицы:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [\n\t\t['name' =&gt; 'user1', 'age' =&gt; 30, 'salary' =&gt; 500],\n\t\t['name' =&gt; 'user2', 'age' =&gt; 31, 'salary' =&gt; 600],\n\t\t['name' =&gt; 'user3', 'age' =&gt; 32, 'salary' =&gt; 700],\n\t];\n?&gt;</code>\n</div>\n<p>\n\tДавайте с помощью цикла сформируем из этого\n\tмассива следующий код:\n</p>\n<div>\n\t<code>&lt;table&gt;\n\t&lt;tr&gt;\n\t\t&lt;td&gt;user1&lt;/td&gt;\n\t\t&lt;td&gt;30&lt;/td&gt;\n\t\t&lt;td&gt;500&lt;/td&gt;\n\t&lt;/tr&gt;\n\t&lt;tr&gt;\n\t\t&lt;td&gt;user2&lt;/td&gt;\n\t\t&lt;td&gt;31&lt;/td&gt;\n\t\t&lt;td&gt;600&lt;/td&gt;\n\t&lt;/tr&gt;\n\t&lt;tr&gt;\n\t\t&lt;td&gt;user3&lt;/td&gt;\n\t\t&lt;td&gt;32&lt;/td&gt;\n\t\t&lt;td&gt;700&lt;/td&gt;\n\t&lt;/tr&gt;\n&lt;/table&gt;</code>\n</div>\n"
 }

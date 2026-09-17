@@ -1,8 +1,8 @@
 {
   "number": 301,
-  "title": "Лишние значения при деструктуризации массива в JavaScript",
-  "topic": "Деструктуризация",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/excess-values/",
-  "contentHTML": "\n<p>\n\tЕсли в массиве меньше элементов, чем переменных,\n\tто в \"лишние\" переменные запишется <code>undefined</code>:\n</p>\n<div>\n\t<code>let arr = [2025, 12];\nlet [year, month, day] = arr;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет undefined</code>\n</div>\n<p>\n\tЕсли в массиве больше элементов, чем переменных\n\t- лишние элементы никуда не запишутся и ничего\n\tстрашного не произойдет. Для примера добавим\n\tв наш массив еще часы, минуты и секунды -\n\tот этого ничего не поменяется:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31, 23, 59, 59];\nlet [year, month, day] = arr;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 31</code>\n</div>\n"
+  "title": "Сохранение значений формы после отправки в PHP",
+  "topic": "Формы",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/php/book/prime/forms/values-remaining/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть некоторая форма, отправляющаяся\n\tна текущую страницу:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;input name=\"test\"&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы после отправки\n\tвведенные данные не пропадали из нашего инпута:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;input name=\"test\" value=\"&lt;?php echo $_GET['test'] ?&gt;\"&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;</code>\n</div>\n<p>\n\tТакой подход, однако, не совершенен - при\n\tпервом заходе на страницу PHP выдаст ошибку\n\tиз-за того, что <code>$_GET['test']</code> не существует.\n</p>\n<p>\n\tДля решения проблемы добавим условие:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;input\n\t\tname=\"test\"\n\t\tvalue=\"&lt;?php if (isset($_GET['test'])) echo $_GET['test'] ?&gt;\"\n\t&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью формы спросите город и страну пользователя.\n\t\tПосле отправки формы выведите введенные данные\n\t\tна экран. Сделайте так, чтобы введенные данные\n\t\tне пропадали из инпутов после отправки формы.\n\t</p>\n</div>\n"
 }

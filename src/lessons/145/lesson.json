@@ -1,8 +1,8 @@
 {
   "number": 145,
-  "title": "Перебор объекта циклом for-in в JavaScript",
-  "topic": "Циклы",
+  "title": "Экстремальные числа в PHP",
+  "topic": "Математические функции",
   "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/for-in/",
-  "contentHTML": "\n<p>\n\tДля перебора объектов предназначен\n\tцикл <code>for-in</code>. Он имеет\n\tследующий синтаксис:\n</p>\n<div>\n\t<code>for (let varForKey in object) {\n\t\n}</code>\n</div>\n<p>\n\tВ <code>переменнуюДляКлюча</code> по очереди будут\n\tпопадать ключи перебираемого объекта.\n\tДавайте попробуем на каком-нибудь примере.\n\tПусть у нас есть вот такой объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте с помощью цикла <code>for-in</code> выведем\n\tключи этого объекта:\n</p>\n<div>\n\t<code>for (let key in obj) {\n\tconsole.log(key); // выведет 'a', 'b', 'c'\n}</code>\n</div>\n<p>\n\tА теперь выведем элементы:\n</p>\n<div>\n\t<code>for (let key in obj) {\n\tconsole.log(obj[key]); // выведет 1, 2, 3\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль все ключи\n\t\tследующего объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль все элементы\n\t\tследующего объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};</code>\n\t</div>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/math/extremum/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/math/min/\"><code>min</code></a>\n\t<a href=\"/ru/php/manual/math/max/\"><code>max</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = [4, -2, 5, 19, -130, 0, 10];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tНайдите минимальное и максимальное число.\n\t</p>\n</div>\n"
 }

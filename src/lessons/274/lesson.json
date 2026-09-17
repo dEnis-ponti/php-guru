@@ -1,8 +1,8 @@
 {
   "number": 274,
-  "title": "Замыкания и вызов функции на месте в JavaScript",
-  "topic": "IIFE",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/closures/",
-  "contentHTML": "\n<p>\n\tКак вы уже знаете, можно вызвать анонимную\n\tфункцию на месте и присвоить результат работы\n\tкакой-либо переменной:\n</p>\n<div>\n\t<code>let result = function() {\n\treturn '!';\n}();\n\nconsole.log(result); // выведет '!'</code>\n</div>\n<p>\n\tЧасто функцию, вызывающуюся на месте, в таком\n\tслучае берут в круглые скобки, хотя в этом\n\tи нет нужды. Это делается для того, чтобы\n\tсразу было видно, что функция вызывается на месте:\n</p>\n<div>\n\t<code>let result = (function() {\n\treturn '!';\n})();\n\nconsole.log(result); // выведет '!'</code>\n</div>\n<p>\n\tПусть теперь результатом вызванной на месте\n\tфункции будет анонимная функция:\n</p>\n<div>\n\t<code>let func = (function() {\n\treturn function() {\n\t\tconsole.log('!');\n\t}\n})();\n\nfunc(); // выведет '!'</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы возвращаемая функция\n\tхранила в замыкании переменную <code>num</code>:\n</p>\n<div>\n\t<code>let func = (function() {\n\tlet num = 1;\n\t\n\treturn function() {\n\t\tconsole.log(num);\n\t}\n})();</code>\n</div>\n<p>\n\tЕсли добавить еще <code>num++</code>, то функция\n\t<code>func</code> станет готовым счетчиком:\n</p>\n<div>\n\t<code>let func = (function() {\n\tlet num = 1;\n\t\n\treturn function() {\n\t\tconsole.log(num);\n\t\tnum++;\n\t}\n})();\n\nfunc(); //выведет 1\nfunc(); //выведет 2\nfunc(); //выведет 3\nfunc(); //выведет 4\nfunc(); //выведет 5</code>\n</div>\n<div>\n\t<p>\n\t\tНе подсматривая в мой код, самостоятельно\n\t\tреализуйте такой же счетчик.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте работу счетчика так, чтобы\n\t\tон считал до <code>5</code>, а потом отсчет начинался\n\t\tсначала.\n\t</p>\n</div>\n"
+  "title": "Цикл и вставка переменных в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/forming/loop-variables-insertion/",
+  "contentHTML": "\n<p>\n\tВставку переменных в строки также удобно\n\tпроделывать в циклах:\n</p>\n<div>\n\t<code>&lt;?php\n\tfor ($i = 1; $i &lt;= 5; $i++) {\n\t\techo \"xxx $i yyy\";\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУпростите следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tfor ($i = 1; $i &lt;= 10; $i++) {\n\t\tfor ($j = 1; $j &lt;= 10; $j++) {\n\t\t\techo 'nums: ' . $i . ' ' . $j . '&lt;br&gt;';\n\t\t}\n\t}\n?&gt;</code>\n\t</div>\n</div>\n"
 }

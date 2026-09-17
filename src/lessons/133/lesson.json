@@ -1,8 +1,8 @@
 {
   "number": 133,
-  "title": "Функция confirm в JavaScript",
-  "topic": "Условия",
-  "inTopicNumber": 30,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/confirm/",
-  "contentHTML": "\n<p>\n\tФункция <code>confirm</code> вызывает окошко\n\tс вопросом, на который нужно ответить\n\tпользователю, и двумя кнопками для ответа:\n\tс кнопкой <code>'ОК'</code> и с кнопкой <code>'Отмена'</code>.\n\tЕсли пользователь нажмет <code>'ОК'</code> - то\n\tфункция вернет <code>true</code>, а если <code>'Отмена'</code>\n\t- то вернет <code>false</code>.\n</p>\n<p>\n\tВ следующем примере функция <code>confirm</code>\n\tвыведет диалоговое окно с вопросом. Если\n\tвы нажмете <code>'Ок'</code>, то в переменную <code>ok</code>\n\tзапишется <code>true</code>, а если нажмете <code>'Отмена'</code>\n\t- то <code>false</code>:\n</p>\n<div>\n\t<code>let ok = confirm('Текст вопроса');\nconsole.log(ok);</code>\n</div>\n<p>\n\tИспользуем конструкцию <code>if</code> для обработки\n\tответа пользователя:\n</p>\n<div>\n\t<code>let ok = confirm('Текст вопроса');\n\nif (ok) {\n\tconsole.log('вы ответили да');\n} else {\n\tconsole.log('вы ответили нет');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tСпросите у пользователя, есть ли ему уже\n\t\t<code>18</code> лет. Если есть - выведите на экран\n\t\tсообщение с текстом для взрослых, а если нет,\n\t\tвыведите сообщение о том, что доступ\n\t\tпользователю запрещен.\n\t</p>\n</div>\n"
+  "title": "Трехмерный массив в PHP",
+  "topic": "Многомерность",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/php/book/prime/multi/three-dimensional/",
+  "contentHTML": "\n<p>\n\tВот пример трехмерного массива:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [\n\t\t[\n\t\t\t['a', 'b'],\n\t\t\t['c', 'd'],\n\t\t],\n\t\t[\n\t\t\t['e', 'f'],\n\t\t\t['g', 'h'],\n\t\t],\n\t\t[\n\t\t\t['i', 'j'],\n\t\t\t['k', 'l'],\n\t\t],\n\t];\n?&gt;</code>\n</div>\n<p>\n\tДля вывода элементов из такого массива уже\n\tнеобходимо написать три квадратные скобки:\n</p>\n<div>\n\t<code>&lt;?php\n\techo $arr[0][0][0]; // выведет 'a'\n\techo $arr[2][1][0]; // выведет 'k'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = [\n\t\t[\n\t\t\t[1, 2],\n\t\t\t[3, 4],\n\t\t],\n\t\t[\n\t\t\t[5, 6],\n\t\t\t[7, 8],\n\t\t],\n\t];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму всех элементов приведенного массива.\n\t</p>\n</div>\n"
 }

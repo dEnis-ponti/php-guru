@@ -1,8 +1,8 @@
 {
   "number": 375,
-  "title": "Добавление CSS классов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-adding/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/classList/add/\"><code>classList.add</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem\" class=\"www ggg zzz\"&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tДобавьте ему класс <code>xxx</code>.\n\t</p>\n</div>\n"
+  "title": "Удаление записей через SQL запрос в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 19,
+  "url": "https://code.mu/ru/php/book/prime/database/notes-deletion/",
+  "contentHTML": "\n<p>\n\tС помощью команды <code>DELETE</code> можно удалять\n\tзаписи из таблицы. Ее синтаксис похож на\n\tизученное вами ранее:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"DELETE FROM table WHERE condition\";\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУдалите юзера с <code>id</code>, равным <code>7</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tУдалите всех юзеров, у которых возраст <code>23</code>\n\t\tгода.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tУдалите всех юзеров.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 389,
-  "title": "Поиск элемента по id в JavaScript",
-  "topic": "Поиск",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/searching/by-id/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/getElementById/\"><code>getElementById</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент <code>#elem</code>:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\"&gt;&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите этот элемент с помощью метода <code>getElementById</code>\n\t\tи установите ему какой-нибудь текст.\n\t</p>\n</div>\n"
+  "title": "Тестовая таблица users для практических задач",
+  "topic": "Практика БД",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/php/book/prime/database/practice/test-table-users/",
+  "contentHTML": "\n<p>\n\tВ данном разделе мы займемся практическим\n\tприменением знаний о работе с базами данных.\n\tДля этого приведем нашу таблицу <code>users</code>\n\tв следующий вид:\n</p>\n<div>\n\t<table>\n\t\t<tbody><tr>\n\t\t\t<th>id</th>\n\t\t\t<th>name</th>\n\t\t\t<th>age</th>\n\t\t\t<th>salary</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>1</td>\n\t\t\t<td>user1</td>\n\t\t\t<td>23</td>\n\t\t\t<td>400</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2</td>\n\t\t\t<td>user2</td>\n\t\t\t<td>24</td>\n\t\t\t<td>500</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>3</td>\n\t\t\t<td>user3</td>\n\t\t\t<td>25</td>\n\t\t\t<td>600</td>\n\t\t</tr>\n\t</tbody></table>\n</div>\n<div>\n\t<p>\n\t\tСоздайте таблицу <code>test</code> с указанным\n\t\tвыше содержимым.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте дамп этой таблицы, чтобы в дальнейшем\n\t\tвы могли ее легко восстановить.\n\t</p>\n</div>\n"
 }

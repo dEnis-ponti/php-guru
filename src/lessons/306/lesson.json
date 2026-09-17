@@ -1,8 +1,8 @@
 {
   "number": 306,
-  "title": "Деструктуризация объектов в JavaScript",
-  "topic": "Деструктуризация",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/intro/",
-  "contentHTML": "\n<p>\n\tМожно также делать и деструктуризацию\n\tобъектов. Пусть, к примеру, у нас есть\n\tследующий объект:\n</p>\n<div>\n\t<code>let obj = {\n\tyear:  2025,\n\tmonth: 12,\n\tday:   31,\n};</code>\n</div>\n<p>\n\tДавайте выполним его деструктуризацию:\n</p>\n<div>\n\t<code>let obj = {\n\tyear:  2025,\n\tmonth: 12,\n\tday:   31,\n};\n\nlet {year, month, day} = obj;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 31</code>\n</div>\n<p>\n\tПри деструктуризации объектов имена переменных\n\tдолжны совпадать с ключами объекта, порядок\n\tпеременных и элементов в объекте не имеет значения\n</p>\n<div>\n\t<p>\n\t\tВ следующем коде части объекта записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let options = {\n\tcolor: 'red',\n\twidth:  400,\n\theight: 500,\n};\n\nlet color  = options.color;\nlet width  = options.width;\nlet height = options.height;</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+  "title": "Чекбокс в PHP",
+  "topic": "Формы",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/php/book/prime/forms/checkbox/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся работать с флажками\n\t<a href=\"/ru/markup/manual/html/tag/input/checkbox/\"><code>checkbox</code></a>\n\tв PHP. Сделаем такой флажок в нашей форме:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;input type=\"checkbox\" name=\"flag\"&gt;\n\t&lt;input name=\"text\"&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;</code>\n</div>\n<p>\n\tПосле отправки формы в <code>$_GET</code> флажка\n\tбудет содержаться строка <code>'on'</code>, если\n\tфлажок был отмечен и <code>null</code>, если нет:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($_GET['flag']); // 'on' или null\n?&gt;</code>\n</div>\n<p>\n\tДавайте выведем что-нибудь на экран в зависимости\n\tот того, был отмечен флажок или нет:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (!empty($_GET)) { // если форма была отправлена\n\t\tif (isset($_GET['flag'])) { // если флажок отмечен\n\t\t\techo 'отмечен';\n\t\t} else {\n\t\t\techo 'не отмечен';\n\t\t}\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте форму с инпутом и флажком. С помощью\n\t\tинпута спросите у пользователя имя. После\n\t\tотправки формы, если флажок был отмечен,\n\t\tпоприветствуйте пользователя, а если не был\n\t\tотмечен - попрощайтесь.\n\t</p>\n</div>\n"
 }

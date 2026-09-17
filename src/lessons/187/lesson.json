@@ -1,8 +1,8 @@
 {
   "number": 187,
-  "title": "Функции округления в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/rounding/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.round/\"><code>Math.round</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.ceil/\"><code>Math.ceil</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.floor/\"><code>Math.floor</code></a>\n\t<a href=\"/ru/javascript/manual/math/toFixed/\"><code>toFixed</code></a>\n\t<a href=\"/ru/javascript/manual/math/toPrecision/\"><code>toPrecision</code></a>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>379</code>.\n\t\tРезультат округлите до целых, до десятых,\n\t\tдо сотых.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>587</code>.\n\t\tОкруглите результат в большую и меньшую стороны,\n\t\tзапишите результаты округления в объект с\n\t\tключами <code>'floor'</code> и <code>'ceil'</code>.\n\t</p>\n</div>\n"
+  "title": "Изменение дат в PHP",
+  "topic": "Время",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/time/modifying/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/time/func/date_create/\"><code>date_create</code></a>\n\t<a href=\"/ru/php/manual/time/func/date_modify/\"><code>date_modify</code></a>\n\t<a href=\"/ru/php/manual/time/func/date_format/\"><code>date_format</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана дата:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$date = '2025-12-31';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПрибавьте к этой дате\n\t\t<code>2</code> дня.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана дата:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$date = '2025-12-31';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПрибавьте к этой дате\n\t\t<code>1</code> месяц и <code>3</code> дня.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана дата:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$date = '2025-12-31';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПрибавьте к этой дате <code>1</code> год.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана дата:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$date = '2025-12-31';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tОтнимите от этой даты <code>3</code> дня.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана дата:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$date = '2025-12-31';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tОтнимите от этой даты <code>1</code> месяц и <code>3</code> дня.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 200,
-  "title": "Массив ключей объекта в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 15,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/object/Object.keys/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/object/Object.keys/\"><code>Object.keys</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан объект:\n\t</p>\n\t<div>\n\t\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n\t</div>\n\t<p>\n\t\tПолучите массив его ключей.\n\t</p>\n</div>\n"
+  "title": "Цикл и return в PHP",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/php/book/prime/functions/return-loop/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть функция, возвращающая сумму\n\tчисел от <code>1</code> до <code>5</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func() {\n\t\t$sum = 0;\n\t\t\n\t\tfor ($i = 1; $i &lt;= 5; $i++) {\n\t\t\t$sum += $i;\n\t\t}\n\t\t\n\t\treturn $sum;\n\t}\n\t\n\t$res = func();\n\techo $res; // выведет 15\n?&gt;</code>\n</div>\n<p>\n\tПусть теперь мы расположим <code>return</code>\n\tвнутри цикла, вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func() {\n\t\t$sum = 0;\n\t\t\n\t\tfor ($i = 1; $i &lt;= 5; $i++) {\n\t\t\t$sum += $i;\n\t\t\treturn $sum;\n\t\t}\n\t}\n\t\n\t$res = func();\n\techo $res;\n?&gt;</code>\n</div>\n<p>\n\tВ этом случае цикл прокрутится лишь одну\n\tитерацию и произойдет автоматический выход\n\tиз функции (ну и заодно из цикла). А за одну\n\tитерацию цикла в переменной <code>$sum</code> окажется\n\tлишь число <code>1</code>, а не вся нужная сумма.\n</p>\n<div>\n\t<p>\n\t\tЧто выведется на экран в результате выполнения\n\t\tследующего кода:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tfunction func($num) {\n\t\t$sum = 0;\n\t\t\n\t\tfor ($i = 1; $i &lt;= $num; $i++) {\n\t\t\t$sum += $i;\n\t\t\treturn $sum;\n\t\t}\n\t}\n\t\n\techo func(5);\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tОбъясните почему.\n\t</p>\n\t<p>\n\t\tЧто хотел сделать автор данного кода? Исправьте\n\t\tошибку автора.\n\t</p>\n</div>\n"
 }

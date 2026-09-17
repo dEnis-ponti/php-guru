@@ -1,8 +1,8 @@
 {
   "number": 340,
-  "title": "DOM элементы в JavaScript",
-  "topic": "Введение в DOM",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/dom-elements/",
-  "contentHTML": "\n<p>\n\tКаждому тегу страницы в JavaScript соответствует\n\tнекоторый объект со своими свойствами. В\n\tэтом объекте хранится текст тега, значения\n\tего атрибутов, а также другие полезные вещи.\n\tВ JavaScript такие объекты называют <dfn>DOM\n\tэлементами</dfn>.\n</p>\n<p>\n\tПусть в нашем HTML коде есть следующий тег:\n</p>\n<div>\n\t<code>&lt;div id=\"elem\"&gt;text&lt;/div&gt;</code>\n</div>\n<p>\n\tПусть в переменной <code>elem</code> лежит ссылка\n\tна этот тег. В этом случае переменная <code>elem</code>\n\tбудет объектом со свойствами <code>id</code> и\n\t<code>textContent</code>. Свойство <code>id</code> будет\n\tсодержать значение атрибута <code>id</code> нашего\n\tтега, а свойство <code>textContent</code> - его текст.\n</p>\n<p>\n\tВ следующем уроке мы научимся получать\n\tв JavaScript ссылки на теги страницы.\n</p>\n"
+  "title": "Копирование файлов в PHP",
+  "topic": "Файловая система",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/php/book/prime/fs/file-copying/",
+  "contentHTML": "\n<p>\n\tФункция <code>copy</code> позволяет копировать\n\tфайл. Первым параметром она принимает путь\n\tк файлу, который хотим копировать, вторым\n\t- новый путь файла, куда хотим положить копию.\n\tМы можем сделать копию и положить ее рядом,\n\tили положить ее в другую папку. Сделаем просто\n\tкопию:\n</p>\n<p>\n\tДавайте для примера сделаем копию файла,\n\tразместив ее в папке с исходным файлом:\n</p>\n<div>\n\t<code>&lt;?php\n\tcopy('test.txt', 'copy.txt');\n?&gt;</code>\n</div>\n<p>\n\tА теперь давайте поместим нашу копию в папку\n\t<code>dir</code>:\n</p>\n<div>\n\t<code>copy('test.txt', 'dir/copy.txt');</code>\n</div>\n<div>\n\t<p>\n\t\tПусть в корне вашего сайта лежит файл. С\n\t\tпомощью цикла положите в папку <code>copy</code>\n\t\tпять копий этого файла. Именем файлов копий\n\t\tпусть будут их порядковые номера.\n\t</p>\n</div>\n"
 }

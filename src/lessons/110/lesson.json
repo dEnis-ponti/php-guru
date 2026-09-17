@@ -1,8 +1,8 @@
 {
   "number": 110,
-  "title": "Равенство строк и чисел в JavaScript",
+  "title": "Практика на условия if-else в PHP",
   "topic": "Условия",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/strings-numbers-equality/",
-  "contentHTML": "\n<p>\n\tКак вы знаете, число в кавычках представляет\n\tсобой строку. Например, <code>'3'</code> - это\n\tстрока. Однако, при сравнении таких строк\n\tс настоящими числами JavaScript считает,\n\tчто строка в кавычках равна такому же числу.\n</p>\n<p>\n\tДавайте для примера сравним строку <code>'3'</code>\n\tи число <code>3</code>:\n</p>\n<div>\n\t<code>if ('3' == 3) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные:\n\t</p>\n\t<div>\n\t\t<code>let test1 = '123';\nlet test2 = 123;</code>\n\t</div>\n\t<p>\n\t\tПроверьте, равны ли значения переменных\n\t\tи выведите соответствующее\n\t\tсообщение.\n\t</p>\n</div>\n"
+  "inTopicNumber": 44,
+  "url": "https://code.mu/ru/php/book/prime/conditions/practicum/",
+  "contentHTML": "\n<div>\n\t<p>\n\t\tВ переменной <code>$month</code> лежит какое-то\n\t\tчисло из интервала от <code>1</code> до <code>12</code>.\n\t\tОпределите в какую пору года попадает этот\n\t\tмесяц (зима, лето, весна, осень).\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка, состоящая из символов, например,\n\t\t<code>'abcde'</code>. Проверьте, что первым символом\n\t\tэтой строки является буква <code>'a'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДано число, например, <code>12345</code>. Проверьте,\n\t\tчто первым символом этого числа является\n\t\tцифра <code>1</code>, <code>2</code> или <code>3</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДано трехзначное число. Найдите сумму цифр\n\t\tэтого числа.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДано число из <code>6</code>-ти цифр. Проверьте,\n\t\tчто сумма первых трех цифр равняется сумме\n\t\tвторых трех цифр.\n\t</p>\n</div>\n"
 }

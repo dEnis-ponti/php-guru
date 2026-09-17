@@ -1,8 +1,8 @@
 {
   "number": 270,
-  "title": "Параметры функции при вызове на месте в JavaScript",
-  "topic": "IIFE",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/parameters/",
-  "contentHTML": "\n<p>\n\tПусть наша функция, которую мы собираемся\n\tвызывать на месте, параметром принимает строку\n\tдля вывода:\n</p>\n<div>\n\t<code>function(str) {\n\tconsole.log(str);\n}</code>\n</div>\n<p>\n\tДавайте вызовем нашу функцию на месте, передав\n\tей строку для вывода в консоль:\n</p>\n<div>\n\t<code>(function(str) {\n\tconsole.log(str); // выведет '!!!'\n})('!!!');</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>(function(num1, num2) {\n\tconsole.log(num1 + num2);\n})(1, 2);</code>\n\t</div>\n</div>\n"
+  "title": "Разбиение строки в массив через регулярки в PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 48,
+  "url": "https://code.mu/ru/php/book/prime/regular/string-splitting/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/regular/preg_split/\"><code>preg_split</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка с разными разделителями:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = \"apple,banana;cherry|date orange\";\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tРазделите строку на массив, используя в качестве разделителей: запятую, точку с запятой, вертикальную черту и пробел.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = '2025-12-31 12:30:45';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите массив всех частей даты.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'first.second.third.forth';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tРазделите строку на массив по точкам, но только первые три раза.\n\t</p>\n</div>\n"
 }

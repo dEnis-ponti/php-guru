@@ -1,8 +1,8 @@
 {
   "number": 266,
-  "title": "Вызов функции на месте в JavaScript",
-  "topic": "IIFE",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/intro/",
-  "contentHTML": "\n<p>\n\tСейчас мы разберем прием, который позволяет\n\tвызвать функцию прямо на месте ее объявления.\n\tТакая конструкция называется <dfn>Immediately\n\tInvoked Function Expression (IIFE)</dfn>.\n</p>\n<p>\n\tДавайте посмотрим на примере. Пусть у нас\n\tесть вот такое функциональное выражение:\n</p>\n<div>\n\t<code>let func = function() {\n\tconsole.log('!');\n};\n\nfunc(); // выведет '!'</code>\n</div>\n<p>\n\tДавайте теперь не будем присваивать нашу\n\tфункцию в переменную, а вызовем ее сразу\n\tже, \"на месте\". Для этого после функции поставим\n\tкруглые скобки:\n</p>\n<div>\n\t<code>+function() {\n\tconsole.log('!'); // выведет '!'\n}();</code>\n</div>\n<p>\n\tНаличие плюса в данном случае является обязательным\n\tусловием, так как без него функция станет\n\tFunction Declaration, а их на месте (да еще\n\tбез имени) вызывать нельзя. Конечно же, вместо\n\tплюса может быть все, что угодно, - главное,\n\tчтобы наша функция была функциональным выражением.\n</p>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>!function() {\n\tconsole.log('!');\n}();</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function() {\n\tconsole.log('!');\n}();</code>\n\t</div>\n</div>\n"
+  "title": "Экранировка обычных символов в регулярках в PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 44,
+  "url": "https://code.mu/ru/php/book/prime/regular/modifiers/escaping-regular-characters/",
+  "contentHTML": "\n<p>\n\tМодификатор <code>X</code> делает так, что экранировка\n\tобычного символа приведет к ошибке. Без этого\n\tоператора обычные символы можно экранировать,\n\tони все равно будут обозначать сами себя\n\t(исключение: цифры, они станут карманами).\n\tПосмотрим на примере:\n</p>\n<div>\n\t<code>&lt;?php\n\tpreg_replace('#x\\@x#X', '!', 'x@x'); // ошибка, @ не спецсимвол\n?&gt;</code>\n</div>\n"
 }

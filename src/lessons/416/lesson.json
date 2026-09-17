@@ -1,8 +1,8 @@
 {
   "number": 416,
-  "title": "Основы работы с объектом Event в JavaScript",
-  "topic": "Объект Event",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/intro/",
-  "contentHTML": "\n<p>\n\tВ данном уроке мы изучим основы работы\n\tс объектом <code>Event</code>. Данный объект содержит\n\tв себе информацию о произошедшем событии.\n\tК примеру, если по элементу был сделан клик,\n\tмы можем узнать координаты этого клика, была\n\tли нажата клавиша <code>Ctrl</code>, <code>Alt</code>\n\tили <code>Shift</code> в момент клика и так далее.\n</p>\n<p>\n\tДавайте посмотрим, как получить объект <code>Event</code>.\n\tПусть у нас есть кнопка:\n</p>\n<div>\n\t<code>&lt;button id=\"elem\"&gt;text&lt;/button&gt;</code>\n</div>\n<p>\n\tПусть по клику на эту кнопку выполняется\n\tнекоторая функция:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\n\nelem.addEventListener('click', function() {\n\n});</code>\n</div>\n<p>\n\tВнутри привязанной функции уже есть объект\n\t<code>Event</code> - мы просто пока еще не знаем,\n\tкак его получить. Получается он следующем\n\tобразом: нужно при объявлении нашей функции\n\tпередать в нее параметром любую переменную\n\t(как правило, <code>event</code> - но название\n\tможет быть любым) и в эту переменную <i>браузер\n\tавтоматически положит объект <code>Event</code></i>:\n</p>\n<div>\n\t<code>elem.addEventListener('click', function(event) {\n\tconsole.log(event); // увидим объект с событием\n});</code>\n</div>\n<div>\n\t<p>\n\t\tСамостоятельно проделайте описанные манипуляции\n\t\tи выведите объект с событием в консоль. Изучите\n\t\tструктуру этого объекта.\n\t</p>\n</div>\n"
+  "title": "Выход из сессии на PHP",
+  "topic": "Аутентификация",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/auth/session-logout/",
+  "contentHTML": "\n<p>\n\tАвторизованный пользователь должен возможность\n\tперестать быть авторизованным, то есть совершить\n\tвыход из своего аккаунта. Для этого нужно\n\tсделать отдельную страницу и удалять на ней\n\tпометку об авторизации, примерно вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\tsession_start();\n\t$_SESSION['auth'] = null;\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tРеализуйте страницу <code>logout.php</code>, зайдя\n\t\tна которую, пользователь перестанет быть\n\t\tавторизованным.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tстраница <code>logout.php</code> после выполнения\n\t\tсвоего кода выполняла редирект на <code>index.php</code>.\n\t\tПокажите на этой странице сообщение о том,\n\t\tчто пользователь перестал быть авторизованным.\n\t</p>\n</div>\n"
 }

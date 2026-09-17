@@ -1,8 +1,8 @@
 {
   "number": 362,
-  "title": "Отвязывание обработчиков событий в цикле в JavaScript",
-  "topic": "Введение в DOM",
-  "inTopicNumber": 24,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/loop-handlers-unbinding/",
-  "contentHTML": "\n<p>\n\tПусть теперь у нас есть не один элемент,\n\tа несколько. Например, несколько абзацев:\n</p>\n<div>\n\t<code>&lt;p&gt;text1&lt;/p&gt;\n&lt;p&gt;text2&lt;/p&gt;\n&lt;p&gt;text3&lt;/p&gt;</code>\n</div>\n<p>\n\tДавайте к каждому из этих абзацев обработчиком\n\tклика привяжем функцию <code>func</code>:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', func);\n}\n\nfunction func() {\n\tconsole.log(this.textContent);\n}</code>\n</div>\n<p>\n\tДавайте теперь переделаем код так, чтобы\n\tкаждый абзац реагировал только на первое\n\tнажатие на него. Для этого при клике на абзац\n\tбудем отвязывать от него привязанный обработчик.\n\tПри этом отвязывание будет конкретно от этого\n\tабзаца, никак не затрагивая остальных.\n</p>\n<p>\n\tКак вы уже знаете, элемент, в котором произошло\n\tсобытие, можно получить в функции-обработчике\n\tчерез <code>this</code>. Это значит, что нужно\n\tвыполнять отвязывание обработчика от <code>this</code>,\n\tвот так:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', func);\n}\n\nfunction func() {\n\tconsole.log(this.textContent);\n\tthis.removeEventListener('click', func); // отвязываем обработчик\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДаны абзацы. По нажатию на любой из абзацев\n\t\tдобавьте ему в конец восклицательный знак.\n\t\tСделайте так, чтобы это добавление происходило\n\t\tлишь по первому нажатию.\n\t</p>\n</div>\n"
+  "title": "Поиск ошибок в базе данных",
+  "topic": "Базы данных",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/database/catching-mistakes/",
+  "contentHTML": "\n<p>\n\tКак вы уже знаете, в PHP вывод ошибок на\n\tэкран включается с помощью функции <code>error_reporting</code>.\n\tЭта функция, однако, не включает вывод ошибок,\n\tдопущенных в тексте SQL запроса.\n</p>\n<p>\n\tЧтобы вывести ошибки SQL команд, следует\n\tпользоваться функцией <code>mysqli_error</code>,\n\tкоторую необходимо добавлять к каждому запросу\n\tк БД, вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = 'SELECT * FROM users';\n\t$res = mysqli_query($link, $query) or die(mysqli_error($link));\n?&gt;</code>\n</div>\n<p>\n\tПока не будем разбираться с тем, как работает\n\tэта конструкция. Просто добавляйте ее и,\n\tв случае ошибочного SQL запроса, вы увидите\n\tсообщение об этом в окне браузера.\n</p>\n"
 }

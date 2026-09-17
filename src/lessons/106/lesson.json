@@ -1,8 +1,8 @@
 {
   "number": 106,
-  "title": "Проверка на равенство в JavaScript",
+  "title": "Проверка длины строк и массивов в PHP",
   "topic": "Условия",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/equality-checking/",
-  "contentHTML": "\n<p>\n\tДля проверки двух значений на равенство\n\tиспользуется оператор <code>==</code>. Давайте для\n\tпримера проверим, что <code>test</code>\n\tпеременная равна <code>0</code>:\n</p>\n<div>\n\t<code>let test = 0;\n\nif (test == 0) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tПоменяем значение переменной так,\n\tчтобы условие не выполнялось:\n</p>\n<div>\n\t<code>let test = 1;\n\nif (test == 0) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---'); // сработает это\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> равна <code>10</code>.\n\t</p>\n</div>\n"
+  "inTopicNumber": 40,
+  "url": "https://code.mu/ru/php/book/prime/conditions/examples/string-arrays-length/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть переменная <code>$str</code>,\n\tв которой хранится некоторая произвольная строка:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = '12345';\n?&gt;</code>\n</div>\n<p>\n\tДавайте напишем условие, которое выведет\n\tсообщение на экран, если длина строки равна\n\tили больше трех символов:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = '12345';\n\t\n\tif (strlen($str) &gt;= 3) {\n\t\techo '!';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tВ переменной <code>$arr</code> содержится некоторый\n\t\tмассив с числами. Напишите условие, которое\n\t\tпроверит, что в массиве <code>3</code> элемента.\n\t\tЕсли это так, выведите на экран сумму элементов\n\t\tмассива.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,0 @@
-{
-  "number": 466,
-  "title": "Создание элементов из массива на JavaScript",
-  "topic": "Практика",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-creating-via-array/",
-  "contentHTML": "\n<p>\n\tПусть у нас есть некоторый массив:\n</p>\n<div>\n\t<code>let arr = [1, 2, 3, 4, 5];</code>\n</div>\n<p>\n\tПусть также у нас есть некоторый элемент-родитель:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;&lt;/div&gt;</code>\n</div>\n<p>\n\tДавайте добавим в наш родитель новые абзацы,\n\tтекстом которых будут элементы нашего массива.\n</p>\n<p>\n\tРеализуем описанное:\n</p>\n<div>\n\t<code>let parent = document.querySelector('#parent');\n\nlet arr = [1, 2, 3, 4, 5];\n\nfor (let elem of arr) {\n\tlet p = document.createElement('p');\n\tp.textContent = elem;\n\t\n\tparent.appendChild(p);\n}</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте мой код так, чтобы по клику\n\t\tна абзац к его содержимому прибавлялась единица.\n\t</p>\n</div>\n"
-}

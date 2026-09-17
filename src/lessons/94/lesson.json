@@ -1,8 +1,8 @@
 {
   "number": 94,
-  "title": "Оператор in в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 15,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/operator-in/",
-  "contentHTML": "\n<p>\n\tС помощью оператора <code>in</code> можно проверять\n\tналичие свойства в объекте. Давайте посмотрим\n\tна примере. Пусть у нас дан вот такой объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте проверим наличие в нашем объекте\n\tкакого-нибудь свойства:\n</p>\n<div>\n\t<code>console.log('b' in obj); // выведет true</code>\n</div>\n<p>\n\tА теперь выполним проверку для несуществующего\n\tсвойства:\n</p>\n<div>\n\t<code>console.log('x' in obj); // выведет false</code>\n</div>\n<div>\n\t<p>\n\t\tСкажите, что выведется в консоль в результате\n\t\tвыполнения следующего кода:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\n\nconsole.log('x' in obj);\nconsole.log('w' in obj);</code>\n\t</div>\n</div>\n"
+  "title": "Комбинации конструкций if-else в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 28,
+  "url": "https://code.mu/ru/php/book/prime/conditions/combinations/",
+  "contentHTML": "\n<p>\n\tПусть переменная <code>$num</code> может принимать\n\tзначения <code>1</code>, <code>2</code> или <code>3</code>.\n\tПусть также для каждого значения мы хотим\n\tвыводить на экран различные строки. Для решения\n\tзадачи можно просто написать три <code>if</code>\n\tбез конструкции <code>else</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 1; // может быть 1, 2 или 3\n\t\n\tif ($num === 1) {\n\t\techo 'variant 1'; // сработает, если $num равно 1\n\t}\n\t\n\tif ($num === 2) {\n\t\techo 'variant 2'; // сработает, если $num равно 2\n\t}\n\t\n\tif ($num === 3) {\n\t\techo 'variant 3'; // сработает, если $num равно 3\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tВ переменной <code>$day</code> лежит какое-то число\n\t\tиз интервала от <code>1</code> до <code>31</code>. Определите\n\t\tв какую декаду месяца попадает это число.\n\t</p>\n</div>\n"
 }

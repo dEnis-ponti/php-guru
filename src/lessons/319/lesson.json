@@ -1,8 +1,8 @@
 {
   "number": 319,
-  "title": "Получение времени в формате timestamp в JavaScript",
-  "topic": "Время",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/time/timestamp-format/",
-  "contentHTML": "\n<p>\n\tПри работе с датой существует специальный\n\tформат timestamp, который в JavaScript показывает\n\tколичество миллисекунд, прошедшее с <code>1</code>-го\n\tянваря <code>1970</code> года по текущий (или заданный)\n\tмомент времени.\n</p>\n<p>\n\tСуществует специальный метод <code>getTime</code>,\n\tс помощью которого можно получить время в\n\tформате timestamp. Давайте, например, получим\n\tтекущий момент времени в этом формате:\n</p>\n<div>\n\t<code>let date = new Date();\nconsole.log(date.getTime());</code>\n</div>\n<p>\n\tПолучим заданный момент времени в формате\n\ttimestamp:\n</p>\n<div>\n\t<code>let date = new Date(2015, 11, 4, 23, 59, 59);\nconsole.log(date.getTime());</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран timestamp, соответствующий\n\t\tдате <code>1</code> января <code>2025</code> года.\n\t</p>\n</div>\n"
+  "title": "Использование сессий на одной странице в PHP",
+  "topic": "Сессии",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/session/one-page/",
+  "contentHTML": "\n<p>\n\tВ первом примере на сессии мы что-то записывали в\n\tсессию в одном файле, а прочитывали в другом.\n\tНа самом деле это не обязательно - можно\n\tделать это и в одном файле.\n</p>\n<p>\n\tНапример, можно сделать счетчик обновления\n\tстраницы пользователем сайта. Для этого при\n\tпервом заходе пользователя запишем в переменную\n\tсессии единицу, а при всех последующих заходах\n\tбудем увеличивать эту переменную на один:\n</p>\n<div>\n\t<code>&lt;?php\n\tsession_start();\n\t\n\tif (!isset($_SESSION['counter'])) {\n\t\t$_SESSION['counter'] = 1; // первый заход на страницу\n\t} else {\n\t\t$_SESSION['counter']++;   // последующие заходы\n\t}\n\t\n\techo $_SESSION['counter'];\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в сессию время захода пользователя\n\t\tна сайт. При обновлении страницы выводите\n\t\tсколько секунд назад пользователь зашел на сайт.\n\t</p>\n</div>\n"
 }

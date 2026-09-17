@@ -1,8 +1,8 @@
 {
   "number": 40,
-  "title": "Тип данных в консоли JavaScript",
+  "title": "Принудительное преобразование в дробные числа в PHP",
   "topic": "Основы",
   "inTopicNumber": 40,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/console-data/",
-  "contentHTML": "\n<p>\n\tВ консоли разным цветом выводятся\n\tстроки и числа. Это часто помогает\n\tнайти ошибки в программах.\n</p>\n<p>\n\tДавайте выведем рядом число\n\tи строку, чтобы можно было\n\tувидеть разницу в цвете:\n</p>\n<div>\n\t<code>console.log(123);\nconsole.log('123');</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль все известные\n\t\tвам типы данных. Посмотрите, чем\n\t\tотличается их цвет.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/conversion-to-fraction/",
+  "contentHTML": "\n<p>\n\tПусть теперь у нас есть строка с дробным числом:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = '1.2';\n\tvar_dump($test);\n?&gt;</code>\n</div>\n<p>\n\tДля преобразования этой строки в число следует\n\tвоспользоваться командой <code>float</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = (float) '1.2';\n\tvar_dump($test); // выведет 1.2\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПреобразуйте следующую строку в число:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$test = '12.345';\n?&gt;</code>\n\t</div>\n</div>\n"
 }

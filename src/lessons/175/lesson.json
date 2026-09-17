@@ -1,8 +1,8 @@
 {
   "number": 175,
-  "title": "Заполнение многомерных массивов JavaScript",
-  "topic": "Многомерность",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-filling/",
-  "contentHTML": "\n<p>\n\tПусть теперь мы хотим в цикле создать какой-нибудь\n\tмногомерный массив с числами. Например, вот\n\tтакой двухмерный массив:\n</p>\n<div>\n\t<code>[[1, 2, 3], [1, 2, 3], [1, 2, 3]]</code>\n</div>\n<p>\n\tРешим поставленную задачу, применив два вложенных\n\tцикла. Внешний цикл будет создавать подмассивы,\n\tа внутренний - заполнять эти подмассивы числами:\n</p>\n<div>\n\t<code>let arr = [];\n\nfor (let i = 0; i &lt; 3; i++) {\n\tarr[i] = []; // создаем подмассив\n\t\n\tfor (let j = 0; j &lt; 3; j++) {\n\t\tarr[i].push(j + 1); // заполняем подмассив числами\n\t}\n}\n\nconsole.log(arr);</code>\n</div>\n<div>\n\t<p>\n\t\tСформируйте с помощью двух вложенных циклов\n\t\tследующий массив:\n\t</p>\n\t<div>\n\t\t<code>[[1, 2, 3, 4, 5], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5]]</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tСформируйте с помощью двух вложенных циклов\n\t\tследующий массив:\n\t</p>\n\t<div>\n\t\t<code>[\n\t['x', 'x', 'x', 'x'],\n\t['x', 'x', 'x', 'x'],\n\t['x', 'x', 'x', 'x']\n]</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tСформируйте с помощью трех вложенных циклов\n\t\tследующий массив:\n\t</p>\n\t<div>\n\t\t<code>[\n\t[\n\t\t[1, 2, 3, 4, 5],\n\t\t[1, 2, 3, 4, 5],\n\t],\n\t[\n\t\t[1, 2, 3, 4, 5],\n\t\t[1, 2, 3, 4, 5],\n\t],\n\t[\n\t\t[1, 2, 3, 4, 5],\n\t\t[1, 2, 3, 4, 5],\n\t],\n]</code>\n\t</div>\n</div>\n"
+  "title": "Разбиение на подмассивы в PHP",
+  "topic": "Функции массивов",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/array/chunking/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/array/array_chunk/\"><code>array_chunk</code></a>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив, заполненный целыми числами\n\t\tот <code>1</code> до <code>25</code>. С помощью функции\n\t\t<code>array_chunk</code> разбейте этот массив на\n\t\t<code>5</code> подмассивов по пять элементов в каждом.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 219,
-  "title": "Локальные переменные в функциях в JavaScript",
-  "topic": "Переменные функций",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/variables/local/",
-  "contentHTML": "\n<p>\n\tПеременные, определенные внутри функции,\n\tназываются <dfn>локальными</dfn>. В отличии от\n\tглобальных переменных, локальные переменные\n\tвидны только внутри функции, и не видны снаружи:\n</p>\n<div>\n\t<code>function func() {\n\tlet num = 5; // локальная переменная\n\tconsole.log(num);\n}\n\nconsole.log(num); // ничего не выведет, а выдаст ошибку в консоль</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 5;\n\treturn num;\n}\n\nconsole.log(num);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 5;\n\treturn num;\n}\n\nconsole.log(func());</code>\n\t</div>\n</div>\n"
+  "title": "Сумма элементов массива при рекурсии в PHP",
+  "topic": "Рекурсия",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/functions/recursion/array-sum/",
+  "contentHTML": "\n<p>\n\tДавайте теперь не будем выводить элементы\n\tмассива на экран, а найдем сумму элементов\n\tэтого массива:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction getSum($arr) {\n\t\t$sum = array_shift($arr);\n\t\t\n\t\tif (count($arr) !== 0) {\n\t\t\t$sum += getSum($arr);\n\t\t}\n\t\t\n\t\treturn $sum;\n\t}\n\t\n\tvar_dump(getSum([1, 2, 3]));\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['a' =&gt; 1, 'b' =&gt; 2, 'c' =&gt; 3, 'd' =&gt; 4, 'e' =&gt; 5];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tС помощью рекурсии найдите сумму элементов\n\t\tэтого массива.\n\t</p>\n</div>\n"
 }

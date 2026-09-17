@@ -1,8 +1,8 @@
 {
   "number": 34,
-  "title": "Значение undefined",
+  "title": "Логические значения в PHP",
   "topic": "Основы",
   "inTopicNumber": 34,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/undefined/",
-  "contentHTML": "\n<p>\n\tЗначение <code>undefined</code> обозначает неопределенность.\n\tТакое значение будет у переменной, если мы\n\tобъявили ее, но не записали в нее значение:\n</p>\n<div>\n\t<code>let a;\nalert(a); // выведет undefined</code>\n</div>\n<p>\n\tЭто значение можно присвоить переменной явно:\n</p>\n<div>\n\t<code>let a = undefined;\nalert(a); // выведет undefined</code>\n</div>\n<div>\n\t<p>\n\t\tОбъявите переменную, не задавая ей значения.\n\t\tВыведите значение созданной переменной на экран.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/boolean-values/",
+  "contentHTML": "\n<p>\n\tКроме чисел и строк существует еще один тип\n\tданных - <dfn>логический</dfn> (boolean). Он\n\tсостоит всего из двух возможных значений:\n\t<code>true</code> или <code>false</code>. Эти значения\n\tобозначают истину и ложь соответственно.\n</p>\n<p>\n\tЛогический тип данных используется для таких\n\tвещей, которые предполагают два варианта\n\tответа - да или нет. К примеру, на вопрос\n\t\"вам уже есть <code>18</code> лет?\" вы можете ответить\n\tда, то есть <code>true</code>, или нет, то есть\n\t<code>false</code>.\n</p>\n<p>\n\tДавайте посмотрим на примере:\n</p>\n<div>\n\t<code>&lt;?php\n\t$isAdult = true;  // уже взрослый\n?&gt;</code>\n</div>\n<p>\n\tПоменяем значение на другое:\n</p>\n<div>\n\t<code>&lt;?php\n\t$isAdult = false; // еще не взрослый\n?&gt;</code>\n</div>\n<p>\n\tВыведем значение нашей переменной на экран.\n\tИспользуем для этого специальную функцию\n\t<code>var_dump</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$isAdult = true;\n\tvar_dump($isAdult); // выведет true\n?&gt;</code>\n</div>\n<p>\n\tА вот через <code>echo</code> выводить логические\n\tзначения не удобно:\n</p>\n<div>\n\t<code>&lt;?php\n\techo true;  // выведет 1\n\techo false; // выведет пустоту\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>true</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>false</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n"
 }

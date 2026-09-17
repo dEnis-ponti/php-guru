@@ -1,8 +1,8 @@
 {
   "number": 31,
-  "title": "Шаблонные строки в JavaScript",
+  "title": "Проблема с кириллицей в PHP",
   "topic": "Основы",
   "inTopicNumber": 31,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/template-strings/",
-  "contentHTML": "\n<p>\n\tСуществует специальный\n\tтип кавычек - косые:\n</p>\n<div>\n\t<code>let str = `abc`;\nalert(str); // выведет 'abc'</code>\n</div>\n<p>\n\tВ косых кавычках можно выполнять\n\tвставку переменных. Для этого имя\n\tпеременной нужно написать в\n\tконструкции <code>${}</code>.\n</p>\n<p>\n\tДавайте посмотрим на примере.\n\tПусть мы хотим выполнить сложение\n\tстрок и переменной:\n</p>\n<div>\n\t<code>let str = 'xxx';\nlet txt = 'aaa ' + str + ' bbb';</code>\n</div>\n<p>\n\tЭтот код можно переписать следующим\n\tобразом:\n</p>\n<div>\n\t<code>let str = 'xxx';\nlet txt = `aaa ${str} bbb`;</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код через\n\t\tвставку переменных:\n\t</p>\n\t<div>\n\t\t<code>let str1 = 'xxx';\nlet str2 = 'yyy';\nlet txt  = 'aaa ' + str1 + ' bbb ' + str2 + ' ccc';</code>\n\t</div>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/cyrillic-problem/",
+  "contentHTML": "\n<p>\n\tФункция <code>strlen</code>, как и многие другие\n\tстроковые функции PHP, некорректно работает\n\tс кириллицей - она каждую кириллическую букву\n\tсчитает два раза:\n</p>\n<div>\n\t<code>&lt;?php\n\techo strlen('абвгд'); // выведет 10, а не 5\n?&gt;</code>\n</div>\n<p>\n\tПоэтому для строк, которые содержат или потенциально\n\tмогут содержать проблемные символы, используйте\n\tфункцию <code>mb_strlen</code> - она будет работать\n\tкорректно:\n</p>\n<div>\n\t<code>&lt;?php\n\techo mb_strlen('абвгд'); // выведет 5\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную какую-нибудь кириллическую\n\t\tстроку. Выведите на экран длину вашей строки.\n\t</p>\n</div>\n"
 }

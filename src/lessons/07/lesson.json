@@ -1,8 +1,8 @@
 {
   "number": 7,
-  "title": "Несколько файлов со скриптами JavaScript",
+  "title": "Улучшенный код для запуска",
   "topic": "Основы",
   "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/files-script-multiple/",
-  "contentHTML": "\n<p>\n\tМожно подключать не один,\n\tа несколько файлов с помощью\n\tнескольких тегов <code>script</code>:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;&lt;/title&gt;\n\t\t&lt;script src=\"script1.js\"&gt;&lt;/script&gt;\n\t\t&lt;script src=\"script2.js\"&gt;&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\t\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте три файла со скриптами.\n\t\tПодключите их к вашему HTML\n\t\tфайлу. Проверьте их работу.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/improved-launching-code/",
+  "contentHTML": "\n<p>\n\tПолученный нами код слишком уж большой. Кроме\n\tтого, если вы учитесь у меня на <a href=\"http://mentor.code.mu\">курсах\n\tPHP</a> и будете присылать решение каждой\n\tзадачи с этим лишнем кодом, мне будет не\n\tочень удобно его проверять.\n</p>\n<p>\n\tДавайте его доработаем. Для этого сделаем\n\tдва файла. Пусть первый файл будет <code>index.php</code>\n\tи именно его вы будете запускать в браузере:\n</p>\n<div>\n\t<code>&lt;meta charset=\"utf-8\"&gt;\n&lt;?php\n\terror_reporting(E_ALL);\n\tini_set('display_errors', 'on');\n\tmb_internal_encoding('UTF-8');\n\t\n\tinclude 'code.php';\n?&gt;</code>\n</div>\n<p>\n\tОбратите внимание на команду <code>include</code>,\n\tнаписанную в первом файле. Эта команда будет\n\tавтоматически подключать код второго файла\n\tк первому. И все команды первого файла автоматически\n\tприменятся к подключенному коду второго файла.\n</p>\n<p>\n\tА второй файл будет называться <code>code.php</code>.\n\tВ нем вы просто будете писать PHP код и именно\n\tэтот файл вы будете присылать на проверку:\n</p>\n<div>\n\t<code>&lt;?php\n\techo 'test';\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДалее в учебнике во всех примерах кода я\n\t\tбуду для простоты опускать лишние команды.\n\t</p>\n</div>\n"
 }

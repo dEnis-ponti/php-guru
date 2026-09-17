@@ -1,8 +1,8 @@
 {
   "number": 14,
-  "title": "Объявление нескольких переменных в JavaScript",
+  "title": "Использование переменных в PHP",
   "topic": "Основы",
   "inTopicNumber": 14,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/variables-multiple/",
-  "contentHTML": "\n<p>\n\tДавайте объявим несколько переменных:\n</p>\n<div>\n\t<code>let a = 1;\nlet b = 2;\nlet c = 3;</code>\n</div>\n<p>\n\tПриведенный выше код можно упростить, написав\n\t<code>let</code> один раз и после него перечислив\n\tнужные переменные с их значениями, вот так:\n</p>\n<div>\n\t<code>let a = 1, b = 2, c = 3;</code>\n</div>\n<p>\n\tМожно вначале объявить все переменные, а\n\tпотом присваивать им значения:\n</p>\n<div>\n\t<code>let a, b, c; // объявляем все 3 переменные\n\n// Присваиваем переменным значения:\na = 1;\nb = 2;\nc = 3;</code>\n</div>\n<div>\n\t<p>\n\t\tСамостоятельно опробуйте все описанные способы\n\t\tобъявления переменных.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/variables-usage/",
+  "contentHTML": "\n<p>\n\tДля того, чтобы записать что-либо в переменную\n\tиспользуется знак <code>=</code>, который называется\n\tзнаком присваивания. Давайте, например, запишем\n\tв переменную <code>$a</code> число <code>3</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 3;\n?&gt;</code>\n</div>\n<p>\n\tА теперь выведем содержимое переменной <code>$a</code>\n\tна экран с помощью команды <code>echo</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 3;\n\techo $a; // выведет на экран число 3\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте переменную <code>$num</code> и присвойте\n\t\tей значение <code>123</code>. Выведите значение\n\t\tэтой переменной на экран с помощью команды\n\t\t<code>echo</code>.\n\t</p>\n</div>\n"
 }

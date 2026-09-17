@@ -1,8 +1,8 @@
 {
   "number": 268,
-  "title": "Применение вызова функции на месте в JavaScript",
-  "topic": "IIFE",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/applying/",
-  "contentHTML": "\n<p>\n\tДавайте применим вызов функции на месте в\n\tкачестве одного из слагаемых:\n</p>\n<div>\n\t<code>let sum = 1 + function() {\n\treturn 2;\n}();\n\nconsole.log(sum); // выведет 3</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let result = function() {return 1;}() + function() {return 2;}();\nconsole.log(result);</code>\n\t</div>\n</div>\n"
+  "title": "Автоматическая экранировка спецсимволов регулярок в PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 46,
+  "url": "https://code.mu/ru/php/book/prime/regular/auto-special-escaping/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/regular/preg_quote/\"><code>preg_quote</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'file.*.txt';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tЭкранируйте специальные символы регулярных выражений в строке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'price+[10-20]';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tЭкранируйте специальные символы регулярных выражений в строке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'user\\name@domain.com';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tЭкранируйте специальные символы регулярных выражений в строке.\n\t</p>\n</div>\n"
 }

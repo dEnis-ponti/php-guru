@@ -1,8 +1,8 @@
 {
   "number": 27,
-  "title": "Приоритет возведения в степень",
+  "title": "Строки в PHP",
   "topic": "Основы",
   "inTopicNumber": 27,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-powering-precedence/",
-  "contentHTML": "\n<p>\n\tОперация возведения в степень имеет приоритет\n\tперед умножением и делением. В следующем\n\tпримере вначале выполнится возведение\n\tв степень, а затем умножение:\n</p>\n<div>\n\t<code>alert(2 * 2 ** 3);</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 3 * 2 ** 3;\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = (3 * 2) ** 3;\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 3 * 2 ** (3 + 1);\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 2 ** 3 * 3;\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 3 * 2 ** 3 * 3;\nalert(a);</code>\n\t</div>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/strings/",
+  "contentHTML": "\n<p>\n\tКак уже упоминалось ранее, данные могут иметь\n\tразличный тип. Один из типов - числа, мы\n\tс вами уже немного изучили. Давайте теперь\n\tперейдем к строкам.\n</p>\n<p>\n\tСтроки создаются с помощью кавычек:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'abc';\n\techo $str; // выведет 'abc'\n?&gt;</code>\n</div>\n<p>\n\tКавычки могут быть не только одинарными,\n\tно и двойными:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = \"abc\";\n\techo $str; // выведет 'abc'\n?&gt;</code>\n</div>\n"
 }

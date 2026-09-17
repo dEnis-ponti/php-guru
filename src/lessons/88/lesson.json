@@ -1,8 +1,8 @@
 {
   "number": 88,
-  "title": "Массив ключей объекта в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/keys-array/",
-  "contentHTML": "\n<p>\n\tМожно получить массив ключей\n\tобъекта. Давайте посмотрим,\n\tкак это делается. Пусть у нас\n\tесть следующий объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tПолучим массив его ключей:\n</p>\n<div>\n\t<code>let keys = Object.keys(obj);</code>\n</div>\n<p>\n\tВыведем этот массив в консоль:\n</p>\n<div>\n\t<code>console.log(keys);</code>\n</div>\n<div>\n\t<p>\n\t\tПолучите массив ключей следующего\n\t\tобъекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};</code>\n\t</div>\n</div>\n"
+  "title": "Подавление ворнинга в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/php/book/prime/conditions/warining-supression/",
+  "contentHTML": "\n<p>\n\tПусть переменная <code>$test</code> вообще не определена.\n\tКак вы уже знаете, значение такой переменной\n\tбудет равно <code>null</code>. При этом попытка\n\tобратиться к этой переменной приведет к появлению\n\tворнинга:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($test); // выведет null и ворнинг\n?&gt;</code>\n</div>\n<p>\n\tВорнинг также будет показан при попытке проверить\n\tпеременную на <code>null</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tif ($test !== null) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tА вот проверка через команду <code>isset</code>\n\tне приведет к появлению ворнинга - он будет\n\tавтоматически подавлен:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (isset($test)) {\n\t\techo $test;\n\t} else {\n\t\techo 'variable does not exist';\n\t}\n?&gt;</code>\n</div>\n"
 }

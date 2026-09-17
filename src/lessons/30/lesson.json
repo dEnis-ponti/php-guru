@@ -1,8 +1,8 @@
 {
   "number": 30,
-  "title": "Длина строки в JavaScript",
+  "title": "Длина строки в PHP",
   "topic": "Основы",
   "inTopicNumber": 30,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/strings-length/",
-  "contentHTML": "\n<p>\n\tКоличество символов в строке\n\tсодержится в свойстве <code>length</code>:\n</p>\n<div>\n\t<code>let str = 'abcde';\nalert(str.length); // выведет 5</code>\n</div>\n<p>\n\tСвойство <code>length</code> можно применять\n\tнепосредственно к строке:\n</p>\n<div>\n\t<code>alert('abcde'.length); // выведет 5</code>\n</div>\n<p>\n\tПробел также является символом:\n</p>\n<div>\n\t<code>alert('ab de'.length); // выведет 5</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную какую-нибудь строку.\n\t\tВыведите на экран длину вашей строки.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/strings-length/",
+  "contentHTML": "\n<p>\n\tКоличество символов строки можно найти с\n\tпомощью функции <code>strlen</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\techo strlen('abcde'); // выведет 5\n?&gt;</code>\n</div>\n<p>\n\tСтрока может хранится и в переменной:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'abcde';\n\techo strlen($str); // выведет 5\n?&gt;</code>\n</div>\n<p>\n\tПробел также является символом:\n</p>\n<div>\n\t<code>&lt;?php\n\techo strlen('ab de'); // выведет 5\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную какую-нибудь строку.\n\t\tВыведите на экран длину вашей строки.\n\t</p>\n</div>\n"
 }

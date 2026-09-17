@@ -1,8 +1,8 @@
 {
   "number": 321,
-  "title": "Разница между объектами с датой в JavaScript",
-  "topic": "Время",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/time/objects-difference/",
-  "contentHTML": "\n<p>\n\tВ предыдущих уроках для нахождения разницы\n\tмежду датами мы использовали формат timestamp.\n\tОднако, на самом деле, в JavaScript это не\n\tобязательно: даты, представленные в виде\n\tобъекта <code>Date</code>, можно вычитать друг\n\tиз друга, и результат их вычитания - разница\n\tв миллисекундах.\n</p>\n<p>\n\tДля примера давайте выведем количество миллисекунд,\n\tкоторые прошли с <code>25</code> мая <code>2015</code>,\n\t<code>12:59:59</code> по настоящий момент времени:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(2015, 4, 25, 12, 59, 59);\n\nlet diff = now - date; // вычитаем два объекта с датами друг от друга\nconsole.log(diff);     // увидим разницу в миллисекундах</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран количество миллисекунд,\n\t\tпрошедшее между <code>1</code> сентября <code>2000</code>\n\t\tгода и <code>15</code> февраля <code>2010</code> года.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tна экран выводилась разница в днях.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tна экран выводилась разница в месяцах.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tна экран выводилась разница в годах.\n\t</p>\n</div>\n"
+  "title": "Завершение всей сессии в PHP",
+  "topic": "Сессии",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/php/book/prime/session/destroying/",
+  "contentHTML": "\n<p>\n\tЕсли же вам нужно удалить все переменные\n\tсессии для данного пользователя, то следует\n\tвоспользоваться функцией <code>session_destroy</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tsession_destroy();\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУчтите, что эту функцию можно вызывать только\n\t\tтогда, когда сессия запущена через <code>session_start</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте страницу <code>logout.php</code>, при\n\t\tзаходе на которую будет завершаться сессия\n\t\tпользователя.\n\t</p>\n</div>\n"
 }

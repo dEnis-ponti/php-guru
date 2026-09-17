@@ -1,8 +1,8 @@
 {
   "number": 447,
-  "title": "Кнопка для запуска таймера на JavaScript",
-  "topic": "Таймеры",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/timers/launch-button/",
-  "contentHTML": "\n<p>\n\tВ предыдущих уроках наш таймер начинал свою\n\tработу сразу по загрузке страницы. Давайте\n\tтеперь сделаем кнопку, по нажатию на которую\n\tбудет запускаться наш таймер:\n</p>\n<div>\n\t<code>&lt;button id=\"start\"&gt;start&lt;/button&gt;</code>\n</div>\n<p>\n\tНапишем соответствующий JavaScript:\n</p>\n<div>\n\t<code>let start = document.querySelector('#start');\n\nstart.addEventListener('click', function() {\n\tlet i = 0;\n\t\n\tsetInterval(function() {\n\t\tconsole.log(++i);\n\t}, 1000);\n});</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте кнопку, по нажатию на которую в\n\t\tконсоль будет выводится обратный отсчет,\n\t\tначиная с <code>100</code>.\n\t</p>\n</div>\n"
+  "title": "Практика на движок в PHP",
+  "topic": "Движок сайта",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/php/book/prime/driver/practicum/",
+  "contentHTML": "\n<div>\n\t<p>\n\t\tРеализуйте доску объявлений. Пользователь\n\t\tзаходит на сайт, выбирает рубрику и размещает\n\t\tв ней свое объявление.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tРеализуйте форум с обязательной регистрацией.\n\t\tЗарегистрованный пользователь может создавать\n\t\tтемы, отвечать в них. Кроме обычных пользователей\n\t\tдолжны быть еще и модераторы, которые могут\n\t\tудалять любые темы и банить пользователей,\n\t\tа также администратор сайта, который имеет\n\t\tдоступ к админке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tРеализуйте социальную сеть. Как она будет\n\t\tработать: пользователь регистрируется, заполняет\n\t\tсвой профиль и затем может добавлять друзей,\n\t\tобщаться в личку, оставлять сообщения на\n\t\tсвоей и чужих стенах.\n\t</p>\n</div>\n"
 }

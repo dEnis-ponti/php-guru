@@ -1,8 +1,8 @@
 {
   "number": 96,
-  "title": "Типизация объектов в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 17,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/typing/",
-  "contentHTML": "\n<p>\n\tОбъекты имеют свой тип данных,\n\tкоторый называется <code>'object'</code>.\n\tПроверим с помощью оператора <code>typeof</code>:\n</p>\n<div>\n\t<code>console.log(typeof {}); // выведет 'object'</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( typeof {x: 1, y: 2, z: 3} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( typeof {} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log( typeof obj );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log( typeof obj['x'] );</code>\n\t</div>\n</div>\n"
+  "title": "Вложенные if в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 30,
+  "url": "https://code.mu/ru/php/book/prime/conditions/nested-if/",
+  "contentHTML": "\n<p>\n\tКонструкции <code>if else</code> можно вкладывать\n\tдруг в друга произвольным образом. Смотрите\n\tпример:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 3;\n\t\n\tif ($num &gt;= 0) {\n\t\tif ($num &lt;= 5) {\n\t\t\techo 'less than or equal to 5';\n\t\t} else {\n\t\t\techo 'more than 5';\n\t\t}\n\t} else {\n\t\techo 'less than zero';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПусть в переменной <code>$age</code> хранится число.\n\t\tЕсли это число меньше <code>10</code> или больше\n\t\t<code>99</code>, то выведите на экран сообщение\n\t\tоб этом. Если же число попадает в указанный\n\t\tдиапазон, то найдите сумму цифр этого числа.\n\t\tЕсли полученная сумма меньше или равна <code>9</code>,\n\t\tто выведите на экран сообщение о том, что\n\t\tсумма цифр однозначна, в противном случае\n\t\tвыведите сообщение о том, что сумма цифр\n\t\tдвузначна.\n\t</p>\n</div>\n"
 }

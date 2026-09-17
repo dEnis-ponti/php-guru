@@ -1,8 +1,8 @@
 {
   "number": 380,
-  "title": "Стилизация свойств с дефисом в JavaScript",
-  "topic": "Стилизация",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/hyphenated-properties/",
-  "contentHTML": "\n<p>\n\tСвойства, которые записываются через дефис,\n\tнапример <a href=\"/ru/markup/manual/css/property/font-size/\"><code>font-size</code></a>,\n\tпреобразуются в camelCase. To есть font-size\n\tстанет fontSize:\n</p>\n<div>\n\t<code>elem.style.fontSize = '20px';</code>\n</div>\n<div>\n\t<p>\n\t\tДан див с текстом и кнопка. По клику на кнопку\n\t\tустановите диву размер шрифта в <code>20px</code>,\n\t\tа также верхнюю границу и фон.\n\t</p>\n</div>\n"
+  "title": "Изучение продвинутых SQL запросов",
+  "topic": "Базы данных",
+  "inTopicNumber": 24,
+  "url": "https://code.mu/ru/php/book/prime/database/advanced-queries/",
+  "contentHTML": "\n<p>\n\tВ предыдущих уроках вы изучили наиболее используемые\n\tкоманды. Конечно же, их намного больше и\n\tнайти вы их можете в <a href=\"/ru/sql/manual/\">справочнике\n\tSQL</a>. При изучении справочника особое\n\tвнимание обратите на команды <code>IN</code>, <code>MIN</code>,\n\t<code>MAX</code>, <code>GROUP BY</code>, <code>CONCAT</code>,\n\tа также на функции для работы с датой.\n</p>\n<div>\n\t<p>\n\t\tИзучите справочник SQL. Отдельные команды\n\t\tпопробуйте в вашем коде. Параллельно двигайтесь\n\t\tдальше по учебнику PHP.\n\t</p>\n</div>\n"
 }

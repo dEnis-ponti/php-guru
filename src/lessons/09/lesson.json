@@ -1,8 +1,8 @@
 {
   "number": 9,
-  "title": "Кеширование JavaScript файлов браузером",
+  "title": "Комментарии в PHP",
   "topic": "Основы",
   "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/files-caching/",
-  "contentHTML": "\n<p>\n\tБраузер может кешировать подключенные\n\tJavaScript файлы. Это значит, что\n\tон сохраняет их у себя для повышения скорости\n\tзагрузки сайта.\n</p>\n<p>\n\tНа практике это ведет к тому, что\n\tв какой-то момент при редактировании\n\tкода браузер будет применять предыдущую\n\tверсию кода, а не вашу текущую.\n</p>\n<p>\n\tДля борьбы с таким поведением можно\n\tчистить кеш браузера, либо использовать\n\tхитрый прием. Его суть заключается в том,\n\tчто мы при подключении скрипта после имени\n\tфайла ставим вопрос, знак равно и номер\n\tверсии вашего скрипта. Когда браузер\n\tкеширует файл, вам просто нужно будет\n\tувеличить номер на единицу.\n</p>\n<p>\n\tСмотрите пример:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;&lt;/title&gt;\n\t\t&lt;script src=\"script.js?v=1\"&gt;&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\t\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tИсправьте подключение вашего\n\t\tфайла так, чтобы после имени файла\n\t\tследовал номер его версии.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/comments/",
+  "contentHTML": "\n<p>\n\tПодобно языкам HTML и CSS в языке PHP можно\n\tоставлять комментарии. Они бывают однострочными\n\tи многострочными.\n</p>\n<p>\n\tВот пример однострочного комментария:\n</p>\n<div>\n\t<code>&lt;?php\n\techo 'hello'; // комментарий\n?&gt;</code>\n</div>\n<p>\n\tВот пример многострочного комментария:\n</p>\n<div>\n\t<code>&lt;?php\n\t/*\n\t\tкомментарий\n\t\tкомментарий\n\t*/\n\techo 'hello';\n?&gt;</code>\n</div>\n"
 }

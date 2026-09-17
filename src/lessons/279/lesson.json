@@ -1,8 +1,8 @@
 {
   "number": 279,
-  "title": "Сумма элементов массива через рекурсию в JavaScript",
-  "topic": "Рекурсия",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/structures-sum/",
-  "contentHTML": "\n<p>\n\tДавайте найдем сумму примитивных элементов\n\tнашего массива:\n</p>\n<div>\n\t<code>function func(arr) {\n\tlet sum = 0;\n\t\n\tfor (let elem of arr) {\n\t\tif (typeof elem == 'object') {\n\t\t\tsum += func(elem);\n\t\t} else {\n\t\t\tsum += elem;\n\t\t}\n\t}\n\t\n\treturn sum;\n}\n\nconsole.log(func([1, [2, 7, 8], [3, 4, [5, [6, 7]]]]));</code>\n</div>\n<div>\n\t<p>\n\t\tДан многомерный объект произвольного уровня\n\t\tвложенности, например, такой:\n\t</p>\n\t<div>\n\t\t<code>{a: 1, b: {c: 2, d: 3, e: 4}, f: {g: 5, j: 6, k: {l: 7, m: {n: 8, o: 9}}}}</code>\n\t</div>\n\t<p>\n\t\tС помощью рекурсии найдите сумму элементов\n\t\tэтого объекта.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан многомерный массив произвольного уровня\n\t\tвложенности, содержащий внутри себя строки,\n\t\tнапример, такой:\n\t</p>\n\t<div>\n\t\t<code>['a', ['b', 'c', 'd'], ['e', 'f', ['g', ['j', 'k']]]]</code>\n\t</div>\n\t<p>\n\t\tС помощью рекурсии слейте элементы этого\n\t\tмассива в одну строку:\n\t</p>\n\t<div>\n\t\t<code>'abcdefgjk'</code>\n\t</div>\n</div>\n"
+  "title": "Цикл и генерация тегов в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/php/book/prime/forming/loop-tags/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся формировать теги\n\tв цикле. К примеру, давайте сделаем пять\n\tабзацев, заполнив их числами по возрастанию:\n</p>\n<div>\n\t<code>&lt;?php\n\tfor ($i = 1; $i &lt;= 5; $i++) {\n\t\techo '&lt;p&gt;' . $i . '&lt;/p&gt;';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tПерепишем наш код с использованием вставки\n\tпеременных:\n</p>\n<div>\n\t<code>&lt;?php\n\tfor ($i = 1; $i &lt;= 5; $i++) {\n\t\techo \"&lt;p&gt;$i&lt;/p&gt;\";\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла сформируйте следующий HTML код:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul&gt;\n\t&lt;li&gt;1&lt;/li&gt;\n\t&lt;li&gt;2&lt;/li&gt;\n\t&lt;li&gt;3&lt;/li&gt;\n\t&lt;li&gt;4&lt;/li&gt;\n\t&lt;li&gt;5&lt;/li&gt;\n&lt;/ul&gt;</code>\n\t</div>\n</div>\n"
 }

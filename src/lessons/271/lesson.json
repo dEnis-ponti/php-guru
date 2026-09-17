@@ -1,8 +1,8 @@
 {
   "number": 271,
-  "title": "Множественные вызовы IIFE в JavaScript",
-  "topic": "IIFE",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/multiple-calling/",
-  "contentHTML": "\n<p>\n\tПусть вам предложат хитрую задачу: сделать\n\tнесколько вызывающих скобок, вот так:\n</p>\n<div>\n\t<code>(function() {\n\t// какой-то код\n})()(); // несколько вызывающих скобок</code>\n</div>\n<p>\n\tЕсли поразмыслить, то становится очевидно,\n\tчто в данном случае вызов функции на месте\n\tдолжен возвращать анонимную функцию, вот так:\n</p>\n<div>\n\t<code>(function() {\n\treturn function() {\n\t\tconsole.log('!');\n\t};\n})()(); // выведет '!'</code>\n</div>\n<div>\n\t<p>\n\t\tДопишите следующий код так, чтобы его запуск\n\t\tвыводил <code>'!'</code>:\n\t</p>\n\t<div>\n\t\t<code>(function() {\n\t// какой-то код\n})()()();</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДопишите следующий код так, чтобы его запуск\n\t\tвыводил сумму переданных параметрами чисел:\n\t</p>\n\t<div>\n\t\t<code>(function() {\n\t// какой-то код\n})(1)(2);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДопишите следующий код так, чтобы его запуск\n\t\tвыводил сумму переданных параметрами чисел:\n\t</p>\n\t<div>\n\t\t<code>(function() {\n\t// какой-то код\n})(1)(2)(3);</code>\n\t</div>\n</div>\n"
+  "title": "Вставка переменных в строки в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/php/book/prime/forming/variables-string-insertion/",
+  "contentHTML": "\n<p>\n\tВ PHP одинарные и двойные кавычки для строк\n\tна самом деле не совсем эквиваленты. Дело\n\tв том, что в строки в двойных кавычках можно\n\tвставлять переменные - и вместо этих переменных\n\tподставится их значение.\n</p>\n<p>\n\tДавайте попробуем на практике. Пусть у нас\n\tесть некоторая переменная:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'aaa';\n?&gt;</code>\n</div>\n<p>\n\tДавайте для начала выполним вставку этой\n\tпеременной в какую-нибудь строку через операцию\n\tконкатенации:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'aaa';\n\techo 'xxx ' . $str . ' yyy';\n?&gt;</code>\n</div>\n<p>\n\tА теперь изменим кавычки нашей строки на\n\tдвойные и выполним в нее вставку переменной:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'aaa';\n\techo \"xxx $str yyy\";\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУпростите следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$name = 'user';\n\techo 'hello, ' . $name . '!';\n?&gt;</code>\n\t</div>\n</div>\n"
 }

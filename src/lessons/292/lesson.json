@@ -1,8 +1,8 @@
 {
   "number": 292,
-  "title": "Оператор spread для строк в JavaScript",
-  "topic": "Оператор spread",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/spread/strings-splitting/",
-  "contentHTML": "\n<p>\n\tОператор spread, примененный к строке, разбивает\n\tэту строку посимвольно:\n</p>\n<div>\n\t<code>...'abcde'; // разобьет строку в символы через запятую: 'a','b','c','d','e'</code>\n</div>\n<p>\n\tРезультат такого разбиения можно передать\n\tв параметры функции:\n</p>\n<div>\n\t<code>function func(s1, s2, s3, s4, s5) {\n\treturn s1 + '-' + s2 + '-' + s3 + '-' + s4 + '-' + s5;\n}\n\nconsole.log( func(...'abcde') ); // выведет 'a-b-c-d-e'</code>\n</div>\n<p>\n\tА можно преобразовать этот результат в массив:\n</p>\n<div>\n\t<code>let arr = [...'abcde']; // получим массив ['a', 'b', 'c', 'd', 'e']</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = [...'12345'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['a', ...'12345'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = [...'12345', ...'56789'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr1 = ['a', 'b', 'c'];\nlet arr2 = [...arr1, ...'12345'];\n\nconsole.log(arr2);</code>\n\t</div>\n</div>\n"
+  "title": "Циклы и разрыв PHP кода",
+  "topic": "Формирование строк",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/php/book/prime/forming/loops-breaking/",
+  "contentHTML": "\n<p>\n\tДавайте сформируем в цикле несколько абзацев:\n</p>\n<div>\n\t<code>&lt;?php\n\tfor ($i = 1; $i &lt;= 9; $i++) {\n\t\techo '&lt;p&gt;' . $i . '&lt;/p&gt;';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tМожно переписать код с разрывом PHP:\n</p>\n<div>\n\t<code>&lt;?php for ($i = 1; $i &lt;= 9; $i++) { ?&gt;\n\t&lt;p&gt;&lt;?= $i ?&gt;&lt;/p&gt;\n&lt;?php } ?&gt;</code>\n</div>\n<p>\n\tДля простоты можно воспользоваться альтернативным\n\tсинтаксисом:\n</p>\n<div>\n\t<code>&lt;?php for ($i = 1; $i &lt;= 9; $i++): ?&gt;\n\t&lt;p&gt;&lt;?= $i ?&gt;&lt;/p&gt;\n&lt;?php endfor; ?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСформируйте с помощью цикла следующий HTML код:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul&gt;\n\t&lt;li&gt;1&lt;/li&gt;\n\t&lt;li&gt;2&lt;/li&gt;\n\t&lt;li&gt;3&lt;/li&gt;\n\t&lt;li&gt;4&lt;/li&gt;\n\t&lt;li&gt;5&lt;/li&gt;\n&lt;/ul&gt;</code>\n\t</div>\n</div>\n"
 }

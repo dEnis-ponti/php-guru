@@ -1,8 +1,8 @@
 {
   "number": 284,
-  "title": "Метод every для проверки массива в JavaScript",
-  "topic": "Перебирающие методы",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/enumeration/every/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/every/\"><code>every</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Проверьте то, что все\n\t\tэлементы в массиве больше нуля.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Проверьте то, что для\n\t\tвсех элементов произведение их значений на\n\t\tих порядковый номер меньше <code>30</code>.\n\t</p>\n</div>\n"
+  "title": "Генерация HTML таблицы с помощью двух вложенных циклов в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 14,
+  "url": "https://code.mu/ru/php/book/prime/forming/nested-loops-table/",
+  "contentHTML": "\n<p>\n\tДавайте сформируем нашу таблицу с помощью\n\tдвух вложенных циклов:\n</p>\n<div>\n\t<code>&lt;?php\n\techo '&lt;table&gt;';\n\tforeach ($arr as $row) {\n\t\techo '&lt;tr&gt;';\n\t\tforeach ($row as $cell) {\n\t\t\techo \"&lt;td&gt;$cell&lt;/td&gt;\";\n\t\t}\n\t\techo '&lt;/tr&gt;';\n\t}\n\techo '&lt;/table&gt;';\n?&gt;</code>\n</div>\n<p>\n\tТакой способ удобен тем, что не нужно прописывать\n\tкаждую ячейку таблицы отдельно. Однако, недостатком\n\tтакого подхода становится потеря контроля.\n</p>\n<p>\n\tВпрочем, контроль можно вернуть с помощью\n\tусловий, вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\techo '&lt;table&gt;';\n\tforeach ($arr as $row) {\n\t\techo '&lt;tr&gt;';\n\t\tforeach ($row as $key =&gt; $cell) {\n\t\t\tif ($key === 'salary') {\n\t\t\t\techo \"&lt;td&gt;$cell dollars&lt;/td&gt;\";\n\t\t\t} else {\n\t\t\t\techo \"&lt;td&gt;$cell&lt;/td&gt;\";\n\t\t\t}\n\t\t}\n\t\techo '&lt;/tr&gt;';\n\t}\n\techo '&lt;/table&gt;';\n?&gt;</code>\n</div>\n<p>\n\tМожно упросить наш код следующим образом:\n</p>\n<div>\n\t<code>&lt;?php\n\techo '&lt;table&gt;';\n\tforeach ($arr as $row) {\n\t\techo '&lt;tr&gt;';\n\t\tforeach ($row as $key =&gt; $cell) {\n\t\t\tif ($key === 'salary') {\n\t\t\t\t$cell .= ' dollars';\n\t\t\t}\n\t\t\t\n\t\t\techo \"&lt;td&gt;$cell&lt;/td&gt;\";\n\t\t}\n\t\techo '&lt;/tr&gt;';\n\t}\n\techo '&lt;/table&gt;';\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$products = [\n\t\t[\n\t\t\t'name'   =&gt; 'product1',\n\t\t\t'price'  =&gt; 100,\n\t\t\t'amount' =&gt; 5,\n\t\t],\n\t\t[\n\t\t\t'name'   =&gt; 'product2',\n\t\t\t'price'  =&gt; 200,\n\t\t\t'amount' =&gt; 6,\n\t\t],\n\t\t[\n\t\t\t'name'   =&gt; 'product3',\n\t\t\t'price'  =&gt; 300,\n\t\t\t'amount' =&gt; 7,\n\t\t],\n\t];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tСформируйте с его помощью HTML таблицу.\n\t</p>\n</div>\n"
 }

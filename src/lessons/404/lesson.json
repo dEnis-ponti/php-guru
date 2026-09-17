@@ -1,8 +1,8 @@
 {
   "number": 404,
-  "title": "Событие input в JavaScript",
-  "topic": "Формы",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/form/oninput/",
-  "contentHTML": "\n<p>\n\tСледующее событие, которое мы изучим,\n\tназывается <code>input</code>. Оно возникает каждый\n\tраз при вводе нового символа в инпут или\n\t<code>textarea</code>. Посмотрим на примере. Пусть\n\tу нас есть инпут:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\"&gt;</code>\n</div>\n<p>\n\tДавайте при каждом нажатии кнопки на клавиатуре\n\tбудем выводить в консоль текущее содержимое\n\tинпута:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\n\nelem.addEventListener('input', function() {\n\tconsole.log(this.value);\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДан инпут. Пусть в него вводится текст. Как\n\t\tтолько длина текста достигнет <code>5</code>-ти,\n\t\tвыведите на экран сообщение об этом.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан инпут. Пусть в него разрешено ввести\n\t\t<code>5</code> символов. Дан также абзац. По мере\n\t\tввода символов в инпут пишите, сколько еще\n\t\tсимволов можно ввести. Когда количество символов\n\t\tпревысит <code>5</code>-ти, то в абзац выводите\n\t\tто, на сколько символов превышена длина текста.\n\t</p>\n</div>\n"
+  "title": "Введение в редиректы PHP",
+  "topic": "Редиректы",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/php/book/prime/http/redirect/intro/",
+  "contentHTML": "\n<p>\n\tС помощью функции <code>header</code> можно\n\tперенаправить браузер с одной страницы\n\tна другую. Для этого нужно передать\n\tв ней HTTP заголовок Location:\n</p>\n<div>\n\t<code>&lt;?php\n\theader('Location: test.php');\n?&gt;</code>\n</div>\n<p>\n\tАдрес целевой страницы может хранится и в\n\tпеременной:\n</p>\n<div>\n\t<code>&lt;?php\n\t$addr = 'test.php';\n\theader('Location: ' . $addr);\n?&gt;</code>\n</div>\n<p>\n\tВместо конкатенации можно использовать вставку\n\tпеременных:\n</p>\n<div>\n\t<code>&lt;?php\n\t$addr = 'test.php';\n\theader(\"Location: $addr\");\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПри заходе на страницу <code>index.php</code>\n\t\tвыполните редирект на страницу\n\t\t<code>page.php</code>.\n\t</p>\n</div>\n"
 }

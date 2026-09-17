@@ -1,8 +1,8 @@
 {
   "number": 11,
-  "title": "Комментарии в JavaScript",
+  "title": "Функция var_dump в PHP",
   "topic": "Основы",
   "inTopicNumber": 11,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/comments/",
-  "contentHTML": "\n<p>\n\tПодобно языкам HTML и CSS в языке JavaScript\n\tможно оставлять комментарии. Они бывают\n\tоднострочными и многострочными.\n</p>\n<p>\n\tВот пример однострочного комментария:\n</p>\n<div>\n\t<code>alert('text'); // комментарий</code>\n</div>\n<p>\n\tВот пример многострочного комментария:\n</p>\n<div>\n\t<code>/*\n\tкомментарий\n*/\nalert('text');</code>\n</div>\n<div>\n\t<p>\n\t\tПопробуйте оба типа комментариев.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/dumping/",
+  "contentHTML": "\n<p>\n\tКоманда <code>echo</code> не всегда дает представление\n\tо том, что мы выводим. Для отладки ваших\n\tпрограмм лучше использовать специальную функцию\n\t<code>var_dump</code>. Она помимо вывода строки\n\tили числа еще будет указывать тип выводимых\n\tданных, а также их размер:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump('12345'); // выведет '12345' и еще некоторую полезную инфу\n?&gt;</code>\n</div>\n"
 }

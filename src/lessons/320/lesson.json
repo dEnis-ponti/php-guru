@@ -1,8 +1,8 @@
 {
   "number": 320,
-  "title": "Разность между датами в формате timestamp в JavaScript",
-  "topic": "Время",
-  "inTopicNumber": 8,
-  "url": "https://code.mu/ru/javascript/book/prime/time/timestamp-difference/",
-  "contentHTML": "\n<p>\n\tФормат timestamp предназначен для нахождения\n\tразницы между датами. Давайте для примера\n\tполучим разницу в миллисекундах между текущим\n\tи заданным моментом времени:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(2015, 11, 4, 23, 59, 59);\n\nlet diff = now.getTime() - date.getTime();\nconsole.log(diff);</code>\n</div>\n<p>\n\tОчевидно, что чаще всего нам нужна разница\n\tне в миллисекундах, а в днях или в годах.\n\tДля этого просто нужно перевести милисекунды\n\tв нужное нам значение.\n</p>\n<p>\n\tНапример, чтобы перевести милисекунды в секунды,\n\tнужно милисекунды поделить на <code>1000</code>,\n\tчтобы секунды перевести в минуты, нужно секунды\n\tподелить на <code>60</code> и так далее.\n</p>\n<p>\n\tДавайте, например, переведем разницу между\n\tдатами в минуты:\n</p>\n<div>\n\t<code>console.log(diff / (1000 * 60));</code>\n</div>\n<p>\n\tА теперь - в часы:\n</p>\n<div>\n\t<code>console.log(diff / (1000 * 60 * 60));</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран количество дней, прошедшее\n\t\tмежду <code>1</code> марта <code>1988</code> года\n\t\tи <code>10</code> января <code>2000</code> года.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран количество месяцев, прошедшее\n\t\tмежду вашим рождением и текущим моментом времени.\n\t</p>\n</div>\n"
+  "title": "Удаление сессий в PHP",
+  "topic": "Сессии",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/session/removing/",
+  "contentHTML": "\n<p>\n\tИногда нам может понадобится удалить какую\n\tнибудь переменную сессии, не затрагивая остальных.\n\tЭто делается с помощью функции <code>unset</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tunset($_SESSION['var']);\n?&gt;</code>\n</div>\n<p>\n\tПосле выполнения такого кода наша переменная\n\tстанет <code>null</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($_SESSION['var'); // выведет null\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tВот код счетчика из предыдущего урока:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tsession_start();\n\t\n\tif (!isset($_SESSION['counter'])) {\n\t\t$_SESSION['counter'] = 1;\n\t} else {\n\t\t$_SESSION['counter']++;\n\t}\n\t\n\techo $_SESSION['counter'];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tМодифицируйте этот код так, чтобы при достижении\n\t\tсчетчиком значения <code>10</code>, отсчет начинался\n\t\tсначала.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 83,
-  "title": "Свойства объектов в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/properties/",
-  "contentHTML": "\n<p>\n\tСуществует альтернативный способ\n\tобращения к элементам объекта.\n\tВ этом способе мы после имени\n\tобъекта ставим точку и пишем\n\tимя ключа. В этом случае ключ\n\tназывается <dfn>свойством</dfn> объекта.\n\tДавайте посмотрим, как это делается.\n\tПусть у нас есть следующий объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tВыведем на экран значение\n\tего свойства:\n</p>\n<div>\n\t<code>console.log(obj.a); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте объект <code>date</code> с ключами\n\t\t<code>'year'</code>, <code>'month'</code> и <code>'day'</code>\n\t\tи значениями, соответствующими текущему дню.\n\t\tВыведите созданную дату на экран в\n\t\tформате <span>год-месяц-день</span>.\n\t</p>\n</div>\n"
+  "title": "Конструкция if-else и булевы значения",
+  "topic": "Условия",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/php/book/prime/conditions/boolean-types/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть какая-то булева переменная,\n\tкоторая может принимать значения <code>true</code>\n\tили <code>false</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = true;\n?&gt;</code>\n</div>\n<p>\n\tДавайте напишем <code>if</code>, проверяющий нашу\n\tпеременную на значение <code>true</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = true;\n\t\n\tif ($test === true) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте то, что переменная <code>$test</code>\n\t\tравна <code>true</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПроверьте то, что переменная <code>$test</code>\n\t\tравна <code>false</code>.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 395,
-  "title": "Название узлов в JavaScript",
-  "topic": "Узлы",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/name/",
-  "contentHTML": "\n<p>\n\tВсе узлы имеют свойство <code>nodeName</code>.\n\tДля комментария оно содержит значение <code>'comment'</code>,\n\tдля текстового узла - значение <code>'text'</code>,\n\tа для узла-элемента - имя тега в верхнем\n\tрегистре. Получается, что nodeName для элементов\n\tаналогичен свойству <a href=\"/ru/javascript/manual/dom/tagName/\"><code>tagName</code></a>,\n\tно работает также и для других типов узлов.\n</p>\n<div>\n\t<p>\n\t\tДан див:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\"&gt;txt&lt;b&gt;tag&lt;/b&gt;&lt;!--com--&gt;txt&lt;b&gt;tag&lt;/b&gt;&lt;!--com--&gt;&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tПереберите циклом все узлы этого дива и выведите\n\t\tв консоль их названия.\n\t</p>\n</div>\n"
+  "title": "Протокол HTTP в PHP",
+  "topic": "Работа с HTTP",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/php/book/prime/http/book/",
+  "contentHTML": "\n<p>\n\tДля дальнейшей работы вам\n\tпотребуется изучить\n\t<a href=\"/ru/internet/protocol/http/\">учебник по протоколу HTTP</a>.\n\tИзучите его, а затем переходите к изучению\n\tследующих уроков.\n</p>\n"
 }

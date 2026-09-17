@@ -1,8 +1,8 @@
 {
   "number": 368,
-  "title": "Установка атрибутов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/setting-method/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/setAttribute/\"><code>setAttribute</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\"&gt;</code>\n\t</div>\n\t<p>\n\t\tУстановите его атрибут <code>value</code> в значение\n\t\t<code>'text'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\"&gt;</code>\n\t</div>\n\t<p>\n\t\tУстановите ему атрибут <code>class</code> в значение\n\t\t<code>'valid'</code>.\n\t</p>\n</div>\n"
+  "title": "Формирование массива в цикле при SQL запросе в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/php/book/prime/database/loop-array-result/",
+  "contentHTML": "\n<p>\n\tКонечно же, в ручную перебирать всех работников\n\tне очень удобно. Пусть лучше за нас это сделает\n\tцикл:\n</p>\n<div>\n\t<code>&lt;?php\n\tfor ($data = []; $row = mysqli_fetch_assoc($res); $data[] = $row);\n\tvar_dump($data); // здесь будет массив с результатом\n?&gt;</code>\n</div>\n<p>\n\tДавайте разберемся, как работает этот цикл.\n</p>\n<p>\n\tВ каждой итерации цикла функция <code>mysqli_fetch_assoc</code>\n\tпоследовательно считывает каждую строку результата,\n\tзаписывая его в массив $data.\n</p>\n<p>\n\tКак только в <code>$res</code> закончатся строки,\n\tто <code>mysqli_fetch_assoc</code> вернет <code>NULL</code>\n\tи цикл закончит свою работу. А полученный\n\tрезультат будет лежать в двухмерном массиве\n\t<code>$data</code>.\n</p>\n<div>\n\t<p>\n\t\tС помощью описанного цикла получите и выведите\n\t\tчерез <code>var_dump</code> на экран массив всех\n\t\tработников.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tИз полученного результата получите первого\n\t\tработника. Через <code>echo</code> выведите на\n\t\tэкран его имя.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tИз полученного результата получите второго\n\t\tработника. Через <code>echo</code> выведите на\n\t\tэкран его имя и возраст.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tИз полученного результата получите третьего\n\t\tработника. Через <code>echo</code> выведите на\n\t\tэкран его имя, возраст и зарплату.\n\t</p>\n</div>\n"
 }

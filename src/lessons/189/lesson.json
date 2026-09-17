@@ -1,8 +1,8 @@
 {
   "number": 189,
-  "title": "Рандом в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/random/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.random/\"><code>Math.random</code></a>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран случайное целое число от\n\t\t<code>1</code> до <code>100</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла заполните массив <code>10</code>-ю\n\t\tслучайными целыми числами.\n\t</p>\n</div>\n"
+  "title": "Сравнение даты без года в PHP",
+  "topic": "Время",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/php/book/prime/time/comparison-without-year/",
+  "contentHTML": "\n<p>\n\tНеобязательно сравнивать года. Дата может\n\tсостоять просто из месяца и дня:\n</p>\n<div>\n\t<code>&lt;?php\n\t$date1 = '12-01';\n\t$date2 = '11-01';\n\t\n\tvar_dump($date1 &gt; $date2);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tНапишите код, который сравнит две приведенные\n\t\tниже даты и выведет сообщение о том, какая\n\t\tиз них больше:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$date1 = '09-21';\n\t$date2 = '09-23';\n?&gt;</code>\n\t</div>\n</div>\n"
 }

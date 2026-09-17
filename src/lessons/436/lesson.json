@@ -1,8 +1,8 @@
 {
   "number": 436,
-  "title": "Решение проблемы с контекстом в JavaScript",
-  "topic": "Контекст",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/context/solving-context-problem/",
-  "contentHTML": "\n<p>\n\tВ предыдущем уроке вы увидели, как теряется\n\tконтекст во внутренней функции. Давайте решим\n\tэту проблему. Существует несколько способов\n\tрешения. Давайте их разберем в следующих уроках.\n</p>\n"
+  "title": "Использование htaccess в движке PHP",
+  "topic": "Движок сайта",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/php/book/prime/driver/htaccess/",
+  "contentHTML": "\n<p>\n\tДля того, чтобы сделать движок сайта, для\n\tначала нужно сделать так, чтобы запрос любого\n\tURL сайта обрабатывался одним файлом PHP.\n</p>\n<p>\n\tЭто делается с помощью специального файла\n\t<code>.htaccess</code>. Давайте создадим этот файл\n\tи включим его, написав в начале его текста\n\tследующие строки:\n</p>\n<div>\n\t<code>RewriteEngine On\nRewriteBase /</code>\n</div>\n<p>\n\tПосле этого мы можем указывать, какой файл\n\tдолжен обрабатывать запрощенный URL. Это\n\tделается с помощью команды <code>RewriteRule</code>.\n</p>\n<p>\n\tПосмотрим на работу этой команды на практике.\n\tК примеру, сделаем так, чтобы адрес <code>/test</code>\n\tбыл обработан файлом <code>index.php</code>:\n</p>\n<div>\n\t<code>RewriteRule /test index.php</code>\n</div>\n<p>\n\tПервым параметром команда <code>RewriteRule</code>\n\tна самом деле принимает регулярное выражение.\n\tДавайте с его помощью сделаем так, чтобы\n\tвсе URL обрабатывались файлом <code>index.php</code>:\n</p>\n<div>\n\t<code>RewriteRule .+ index.php</code>\n</div>\n<p>\n\tОднако, часть адресов все-таки не должны\n\tперенаправляться. Это адреса, которые ведут\n\tк файлам ресурсов: к CSS, JavaScript, картинкам\n\tи так далее.\n</p>\n<p>\n\tОтменим их перенаправление с помощью команды\n\t<code>RewriteCond</code>:\n</p>\n<div>\n\t<code>RewriteCond %{REQUEST_URI} !\\.(js|css|ico|jpg|png)$\nRewriteRule .+ index.php</code>\n</div>\n<p>\n\tНа странице <code>index.php</code> мы можем получить\n\tзапрошенный URL с помощью суперглобального\n\tмассива <code>$_SERVER</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$url = $_SERVER['REQUEST_URI'];\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте файл <code>.htaccess</code>. С его помощью\n\t\tреализуйте перенаправление всех запросов\n\t\tна <code>index.php</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВыведите на <code>index.php</code> запрошенный URL.\n\t</p>\n</div>\n"
 }

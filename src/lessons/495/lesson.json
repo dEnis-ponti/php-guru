@@ -1,8 +1,0 @@
-{
-  "number": 495,
-  "title": "Функция для создания таблицы из массива",
-  "topic": "Функции и DOM",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/functions/tables-creating-function-array/",
-  "contentHTML": "\n<p>\n\tВ предыдущих уроках мы сделали функцию\n\tcreateTable, которая создает таблицу заданного\n\tразмера. Давайте теперь сделаем функцию <code>createTableByArr</code>,\n\tкоторая параметром будет принимать двухмерный\n\tмассив и строить на его основе таблицу.\n</p>\n<p>\n\tTo есть приведенный код предыдущего урока\n\tпреобразуется вот в такой:\n</p>\n<div>\n\t<code>let div = document.querySelector('#elem');\n\nlet arr = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];\nlet table = createTableByArr(arr);\n\ndiv.appendChild(table);</code>\n</div>\n<p>\n\tВ результате выполнения этого кода должна\n\tполучится следующая таблица:\n</p>\n<div>\n\t<code>&lt;div id=\"elem\"&gt;\n\t&lt;table&gt;\n\t\t&lt;tr&gt;\n\t\t\t&lt;td&gt;1&lt;/td&gt;\n\t\t\t&lt;td&gt;2&lt;/td&gt;\n\t\t\t&lt;td&gt;3&lt;/td&gt;\n\t\t&lt;/tr&gt;\n\t\t&lt;tr&gt;\n\t\t\t&lt;td&gt;4&lt;/td&gt;\n\t\t\t&lt;td&gt;5&lt;/td&gt;\n\t\t\t&lt;td&gt;6&lt;/td&gt;\n\t\t&lt;/tr&gt;\n\t\t&lt;tr&gt;\n\t\t\t&lt;td&gt;7&lt;/td&gt;\n\t\t\t&lt;td&gt;8&lt;/td&gt;\n\t\t\t&lt;td&gt;9&lt;/td&gt;\n\t\t&lt;/tr&gt;\n\t&lt;/table&gt;\n&lt;/div&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tРеализуйте описанную функцию. Проверьте ее работу.\n\t</p>\n</div>\n"
-}

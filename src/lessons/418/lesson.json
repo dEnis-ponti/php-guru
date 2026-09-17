@@ -1,8 +1,8 @@
 {
   "number": 418,
-  "title": "Тип события в объекте Event в JavaScript",
-  "topic": "Объект Event",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/event-type/",
-  "contentHTML": "\n<p>\n\tОбъект <code>Event</code> также содержит в себе\n\tтип произошедшего события. Под типом понимается\n\tназвание <code>click</code>, <code>mouseover</code> и\n\tтак далее. Тип события содержит свойство\n\t<code>type</code>:\n</p>\n<div>\n\t<code>elem.addEventListener('click', function(event) {\n\tconsole.log(event.type); // выведет 'click'\n});</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде к двум событиям привязан\n\t\tодин и тот же обработчик:\n\t</p>\n\t<div>\n\t\t<code>&lt;button id=\"elem\"&gt;text&lt;/button&gt;</code>\n\t\t<code>let elem = document.querySelector('#elem');\n\nelem.addEventListener('click', func);\nelem.addEventListener('dblclick', func);\n\nfunction func() {\n\t\n}</code>\n\t</div>\n\t<p>\n\t\tДопишите код функции <code>func</code> так, чтобы\n\t\tпри клике на элемент этот элемент красился\n\t\tв зеленый цвет, а при двойном клике - в красный.\n\t</p>\n</div>\n"
+  "title": "Авторизация сразу при регистрации в PHP",
+  "topic": "Аутентификация",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/auth/immediate-authorization/",
+  "contentHTML": "\n<p>\n\tСейчас наша регистрация сделана таким образом,\n\tчто пользователь первый раз вбивает логин-пароль\n\tрегистрируясь, а потом сразу же вбивает их\n\tвторой раз, желая зайти на сайт.\n</p>\n<p>\n\tЭто на самом деле не очень удобно и будет\n\tраздражать пользователей. Лучше сделать так,\n\tчтобы при успешной регистрации сразу же происходила\n\tавтоматическая авторизация. Для этого сразу\n\tпосле успешной регистрации запишем в сессию\n\tпометку об успешной авторизации:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (!empty($_POST['login']) and !empty($_POST['password'])) {\n\t\t$login = $_POST['login'];\n\t\t$password = $_POST['password'];\n\t\t\n\t\t$query = \"INSERT INTO users SET login='$login', password='$password'\";\n\t\tmysqli_query($link, $query);\n\t\t\n\t\t$_SESSION['auth'] = true; // пометка об авторизации\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте ваш код так, чтобы после регистрации\n\t\tпользователь автоматически становился авторизованным.\n\t</p>\n</div>\n"
 }

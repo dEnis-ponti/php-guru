@@ -1,8 +1,8 @@
 {
   "number": 333,
-  "title": "Циклическая проверка моментов времени в JavaScript",
-  "topic": "Время",
-  "inTopicNumber": 21,
-  "url": "https://code.mu/ru/javascript/book/prime/time/moments/loop-check/",
-  "contentHTML": "\n<p>\n\tДавайте найдем все первые числа месяцев текущего\n\tгода, которые являются воскресеньем:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet year = now.getFullYear();\n\nfor (let month = 0; month &lt;= 11; month++) {\n\tlet date = new Date(year, month, 1);\n\t\n\tif (date.getDay() == 0) {\n\t\tconsole.log(year + '-' + month + '-1');\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tРассмотрите промежуток от <code>2000</code> года\n\t\tдо текущего года. Определите, сколько раз\n\t\t<code>1</code> января в этом промежутке попадало\n\t\tна выходной день, то есть на субботу или\n\t\tна воскресенье.\n\t</p>\n</div>\n"
+  "title": "Комбинация операций чтения и записи файла в PHP",
+  "topic": "Файловая система",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/fs/operations-combination/",
+  "contentHTML": "\n<p>\n\tЧтение и запись файлов можно комбинировать.\n\tДавайте для примера прочитаем файл, добавим\n\tв конец его текста восклицательный знак и\n\tзапишем текст обратно в этот файл:\n</p>\n<div>\n\t<code>$text = file_get_contents('test.txt');\nfile_put_contents('test.txt', $text . '!');</code>\n</div>\n<div>\n\t<p>\n\t\tПусть у вас есть файл, в котором записано\n\t\tнекоторое число. Откройте этот файл, возведите\n\t\tчисло в квадрат и запишите обратно в файл.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть в корне вашего сайта лежит файл <code>count.txt</code>.\n\t\tИзначально в нем записано число <code>0</code>.\n\t\tСделайте так, чтобы при обновлении страницы\n\t\tнаш скрипт каждый раз увеличивал это число\n\t\tна <code>1</code>. To есть у нас получится счетчик\n\t\tобновления страницы в виде файла.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть в корне вашего сайта лежат файлы <code>1.txt</code>,\n\t\t<code>2.txt</code> и <code>3.txt</code>. Вручную сделайте\n\t\tмассив с именами этих файлов. Переберите\n\t\tего циклом, прочитайте содержимое каждого\n\t\tиз файлов, слейте его в одну строку и запишите\n\t\tв новый файл <code>new.txt</code>. Изначально этого\n\t\tфайла не должно быть.\n\t</p>\n</div>\n"
 }

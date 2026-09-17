@@ -1,8 +1,8 @@
 {
   "number": 127,
-  "title": "Конструкция else if в JavaScript",
-  "topic": "Условия",
-  "inTopicNumber": 24,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/else-if/",
-  "contentHTML": "\n<p>\n\tКонструкция <code>else if</code> позволяет\n\tзадавать условия в блоке <code>else</code>.\n\tДавайте посмотрим на примере:\n</p>\n<div>\n\t<code>let num = 1;\n\nif (num == 1) {\n\tconsole.log('value1');\n} else if (num == 2) {\n\tconsole.log('value2');\n} else if (num == 3) {\n\tconsole.log('value3');\n}</code>\n</div>\n<p>\n\tПреимуществом использования <code>else if</code>\n\tвместо нескольких ифов является возможность\n\tотловить ситуацию, когда значение переменной\n\t<code>num</code> не подходит ни под одно из условий:\n</p>\n<div>\n\t<code>let num = 1;\n\nif (num == 1) {\n\tconsole.log('value1');\n} else if (num == 2) {\n\tconsole.log('value2');\n} else if (num == 3) {\n\tconsole.log('value3');\n} else {\n\tconsole.log('неверное значение переменной num');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВ переменной <code>day</code> лежит какое-то число\n\t\tиз интервала от <code>1</code> до <code>31</code>. Определите\n\t\tв какую декаду месяца попадает это число\n\t\t(в первую, вторую или третью).\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы,\n\t\tесли в переменной <code>day</code> будет не число\n\t\tот <code>1</code> до <code>31</code>, выдавалось сообщение\n\t\tоб ошибке.\n\t</p>\n</div>\n"
+  "title": "Заполнение массивов в PHP",
+  "topic": "Циклы",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/php/book/prime/loops/array-loop-filling/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть какой-то массив:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [];\n?&gt;</code>\n</div>\n<p>\n\tДавайте заполним этот массив какими-нибудь\n\tэлементами. Можно сделать это вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [1, 2, 3, 4, 5];\n?&gt;</code>\n</div>\n<p>\n\tА можно изначально создать массив пустым,\n\tа затем добавить в него данные вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [];\n\t\n\t$arr[] = 1;\n\t$arr[] = 2;\n\t$arr[] = 3;\n\t$arr[] = 4;\n\t$arr[] = 5;\n?&gt;</code>\n</div>\n<p>\n\tОчевидно, что данный способ не очень удобен,\n\tособенно если элементов в массиве очень много.\n\tДавайте перепишем наш код так, чтобы заполнением\n\tмассива занимался цикл <code>for</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [];\n\t\n\tfor ($i = 1; $i &lt;= 5; $i++) {\n\t\t$arr[] = $i;\n\t}\n\t\n\tvar_dump($arr);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла заполните массив числами\n\t\tот <code>1</code> до <code>100</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла заполните массив нечетными\n\t\tчислами в промежутке от <code>1</code> до <code>99</code>.\n\t</p>\n</div>\n"
 }

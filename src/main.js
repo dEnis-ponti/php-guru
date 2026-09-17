@@ -5,6 +5,7 @@ import RoadmapModule from './roadmap/roadmap.js';
 
 const lessonListEl = document.getElementById('lesson-list');
 const lessonViewEl = document.getElementById('lesson-view');
+const wampVH = 'http://php-guru';
 
 let lessons = [];
 
@@ -212,7 +213,7 @@ async function loadExercises(id) {
 
   // --- Загрузка упражнений ---
   for (let i = 1; ; i++) {
-    const filePath = `${exercisesFolder}/${i}.js`;
+    const filePath = `${exercisesFolder}/${i}.php`;
     try {
       const response = await fetch(filePath);
       if (!response.ok) break;
@@ -222,6 +223,7 @@ async function loadExercises(id) {
       exerciseDiv.className = 'exercise';
       exerciseDiv.innerHTML = `
         <h3>Задача ${i}</h3>
+        <a href="${filePath.replace(/\./, wampVH).replace('/lessons/', '/src/lessons/').replace(/\.php$/, '')}" target="_blank" tabindex="1">Перейти к файлу решения &rarr;</a>\n
         <pre class="code-block"><code>${escapeHtml(code)}</code></pre>
       `;
       exercisesContainer.appendChild(exerciseDiv);

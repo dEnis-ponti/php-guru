@@ -1,8 +1,8 @@
 {
   "number": 107,
-  "title": "Проверка на неравенство в JavaScript",
+  "title": "Проверка символа строки в PHP",
   "topic": "Условия",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/inequality-checking/",
-  "contentHTML": "\n<p>\n\tОператор <code>!=</code> проверяет на неравенство.\n\tДавайте для примера проверим, что переменная\n\t<code>test</code> не равна <code>0</code>:\n</p>\n<div>\n\t<code>let test = 1;\n\nif (test != 0) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tПоменяем значение переменной:\n</p>\n<div>\n\t<code>let test = 0;\n\nif (test != 0) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---'); // сработает это\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> не равна <code>10</code>.\n\t</p>\n</div>\n"
+  "inTopicNumber": 41,
+  "url": "https://code.mu/ru/php/book/prime/conditions/examples/string-character-checking/",
+  "contentHTML": "\n<p>\n\tПусть дана некоторая строка, состоящая из цифр:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = '12345';\n?&gt;</code>\n</div>\n<p>\n\tДавайте проверим, равен ли первый символ\n\tэтой строки числу <code>1</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = '12345';\n\t\n\tif ($str[0] == 1) {\n\t\techo '!';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tПроверим теперь последний символ на равенство\n\tчислу <code>5</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = '12345';\n\t$last = $str[-1];\n\t\n\tif ($last == 5) {\n\t\techo '!';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДана некоторая строка. Проверьте,\n\t\tзаканчивается ли она на <code>'0'</code>.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,0 @@
-{
-  "number": 454,
-  "title": "Запуск таймера в JavaScript",
-  "topic": "Таймеры",
-  "inTopicNumber": 11,
-  "url": "https://code.mu/ru/javascript/book/prime/timers/delay-timer/",
-  "contentHTML": "\n<p>\n\tХотя функция <code>setTimeout</code> и не предназначена\n\tдля создания таймеров, однако их все равно\n\tможно делать с ее помощью, если воспользоваться\n\t<a href=\"/ru/javascript/book/prime/functions/recursion/intro/\">рекурсией</a>:\n</p>\n<div>\n\t<code>let i = 0;\n\nfunction timer() {\n\tsetTimeout(function() {\n\t\tconsole.log(++i);\n\t\t\n\t\ttimer(); // вызовем сами себя\n\t}, 1000);\n}\ntimer();</code>\n</div>\n<p>\n\tОстановить такой таймер можно просто не дав\n\tслучится рекурсии:\n</p>\n<div>\n\t<code>let i = 0;\n\nfunction timer() {\n\tsetTimeout(function() {\n\t\tconsole.log(++i);\n\t\t\n\t\tif (i &lt; 10) { // запускаем, только если счетчик меньше 10\n\t\t\ttimer();\n\t\t}\n\t}, 1000);\n}\ntimer();</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль число <code>0</code>. Через\n\t\tсекунду выведите число <code>1</code>, через две\n\t\tсекунды выведите число <code>2</code>, через <code>3</code>\n\t\tсекунды выведите число <code>3</code>. И так далее\n\t\tдо бесконечности.\n\t</p>\n</div>\n"
-}

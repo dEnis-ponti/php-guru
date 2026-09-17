@@ -1,8 +1,8 @@
 {
   "number": 33,
-  "title": "Специальные значения в JavaScript",
+  "title": "Атрибуты тегов в PHP",
   "topic": "Основы",
   "inTopicNumber": 33,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/special-values/",
-  "contentHTML": "\n<p>\n\tВ JavaScript, как и в других языках программирования,\n\tсуществуют ключевые слова для некоторых специальных\n\tзначений. Вот они: <code>undefined</code>, <code>null</code>,\n\t<code>true</code>, <code>false</code>, <code>NaN</code>, <code>Infinity</code>,\n\t<code>-Infinity</code>.\n</p>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/tags-attributes/",
+  "contentHTML": "\n<p>\n\tДавайте с помощью тега <a href=\"/ru/markup/manual/html/tag/a/\"><code>a</code></a>\n\tвыведем на экран ссылку:\n</p>\n<div>\n\t<code>&lt;?php\n\techo '&lt;a href=\"index.php\"&gt;ссылка&lt;/a&gt;';\n?&gt;</code>\n</div>\n<p>\n\tПусть теперь адрес и текст ссылки хранятся\n\tв отдельных переменных:\n</p>\n<div>\n\t<code>&lt;?php\n\t$href = 'index.php';\n\t$text = 'ссылка';\n\t\n\techo '&lt;a href=\"' . $href . '\"&gt;' . $text . '&lt;/a&gt;';\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью тега <a href=\"/ru/markup/manual/html/tag/img/\"><code>img</code></a>\n\t\tвыведите на экран какую-нибудь картинку.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью тега <a href=\"/ru/markup/manual/html/tag/input/\"><code>input</code></a>\n\t\tвыведите на экран инпут с каким-нибудь текстом.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью тега <a href=\"/ru/markup/manual/html/tag/textarea/\"><code>textarea</code></a>\n\t\tвыведите на экран многострочное поле ввода\n\t\tс каким-нибудь текстом.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 412,
-  "title": "Массив пунктов выпадающего списка на JavaScript",
-  "topic": "Выпадающие списки",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/items-as-array/",
-  "contentHTML": "\n<p>\n\tПри работе с селектами есть следующая особенность:\n\tпеременная, в которой хранится ссылка на\n\tселект является массивом, элементами которого\n\tявляются теги <code>option</code>. Это значит,\n\tчто эту переменную можно перебрать циклом:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');\n\nfor (let option of select) {\n\tconsole.log(option);\n}</code>\n</div>\n<p>\n\tНу или просто обратится к пункту с нужным номером:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');\nconsole.log(select[0]);</code>\n</div>\n<div>\n\t<p>\n\t\tПереберите все пункты списка циклом и в конец\n\t\tтекста каждого пункта добавьте значение его\n\t\tатрибута <code>value</code>.\n\t</p>\n</div>\n"
+  "title": "Редирект при валидации формы в PHP",
+  "topic": "Редиректы",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/php/book/prime/http/redirect/form-validation/",
+  "contentHTML": "\n<p>\n\tПредставим теперь, что вам необходимо выполнять\n\tвалидацию формы. Если валидация пройдена\n\tуспешно, то форму будем сохранять в бд и\n\tвыводить сообщение об успехе. В противном\n\tслучае нужно вывести сообщение о неудаче.\n\tРеализуем:\n</p>\n<div>\n\t<code>&lt;?php\n\tsession_start();\n\t\n\tif (!empty($_POST)) {\n\t\tif (валидация формы) {\n\t\t\t// сохраняем в базу\n\t\t\t\n\t\t\t$_SESSION['flash'] = 'форма успешно сохранена';\n\t\t\theader('Location: form.php');\n\t\t\tdie();\n\t\t} else {\n\t\t\t$_SESSION['flash'] = 'форма не прошла валидацию';\n\t\t}\n\t}\n\t\n\tif (isset($_SESSION['flash'])) {\n\t\techo $_SESSION['flash'];\n\t\tunset($_SESSION['flash']);\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tвыполнялась валидация формы. Сделайте так,\n\t\tчтобы данные формы не исчезали после отправки.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tданные формы не исчезали после отправки.\n\t</p>\n</div>\n"
 }

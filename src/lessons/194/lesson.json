@@ -1,8 +1,8 @@
 {
   "number": 194,
-  "title": "Замена частей строки в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/replacing/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/replace/\"><code>replace</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'1-2-3-4-5'</code>.\n\t\tПоменяйте все дефисы на точки.\n\t</p>\n</div>\n"
+  "title": "Несколько параметров функций в PHP",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/functions/several-parameters/",
+  "contentHTML": "\n<p>\n\tФункция может принимать не один параметр,\n\tа несколько. В этом случае их нужно перечислить\n\tчерез запятую. Давайте для примера сделаем\n\tфункцию, параметром принимающую два числа\n\tи выводящую на экран их сумму:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func($num1, $num2) {\n\t\techo $num1 + $num2;\n\t}\n\t\n\tfunc(1, 2); // выведет 3\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию, которая параметрами принимает\n\t\t<code>3</code> числа и выводит на экран сумму этих\n\t\tчисел.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 377,
-  "title": "Проверка CSS классов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 11,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-checking/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/classList/contains/\"><code>classList.contains</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem\" class=\"www ggg zzz\"&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте наличие у него класса <code>ggg</code>.\n\t</p>\n</div>\n"
+  "title": "Ограничение количества записей в SQL в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 21,
+  "url": "https://code.mu/ru/php/book/prime/database/quantity-limitation/",
+  "contentHTML": "\n<p>\n\tС помощью команды <code>LIMIT</code> мы можем ограничить\n\tколичество строк в результате.\n</p>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tВыберем первых двух юзеров:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users LIMIT 2\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tВыберем всех юзеров с зарплатой <code>500</code>,\n\tа затем с помощью <code>LIMIT</code> возьмем только\n\tпервых двух из выбранных:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users WHERE salary=500 LIMIT 2\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tС помощью <code>LIMIT</code> можно выбрать несколько\n\tстрок из середины результата. В примере ниже\n\tмы выберем со второй строки (нумерация строк\n\tс нуля), <code>5</code> штук:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users LIMIT 1,5\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tКоманду <code>LIMIT</code> можно комбинировать\n\tс <code>ORDER BY</code>. При этом сначала нужно\n\tписать команду сортировки, а потом - лимит.\n\tВ следующем примере мы сначала отсортируем\n\tзаписи по возрастанию возраста, а потом возьмем\n\tпервые <code>3</code> штуки:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users ORDER BY age LIMIT 3\";\n?&gt;</code>\n</div>\n\n<h2>Практические задачи</h2>\n<div>\n\t<p>\n\t\tПолучите первых <code>4</code> юзера.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПолучите юзеров со второго, <code>3</code> штуки.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОтсортируйте юзеров по возрастанию зарплаты\n\t\tи получите первых <code>3</code> работника из результата\n\t\tсортировки.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОтсортируйте юзеров по убыванию зарплаты\n\t\tи получите первых <code>3</code> юзера из результата\n\t\tсортировки.\n\t</p>\n</div>\n"
 }

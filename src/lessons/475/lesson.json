@@ -1,8 +1,0 @@
-{
-  "number": 475,
-  "title": "Ссылка на удаление элемента на JavaScript",
-  "topic": "Практика",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/removing-link/",
-  "contentHTML": "\n<p>\n\tПусть у нас абзац. Давайте рядом с ним сделаем\n\tссылку, с помощью которой этот абзац можно\n\tбудет удалить.\n</p>\n<p>\n\tРеализуем:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;\n\t&lt;p id=\"elem\"&gt;text&lt;/p&gt;\n\t&lt;a href=\"#\" id=\"remove\"&gt;remove&lt;/a&gt;\n&lt;/div&gt;</code>\n\t<code>let elem   = document.querySelector('#elem');\nlet remove = document.querySelector('#remove');\n\nremove.addEventListener('click', function() {\n\telem.remove();\n});</code>\n</div>\n<p>\n\tОбратите внимание на то, что в атрибуте href\n\tссылки стоит #. Если эту решетку убрать -\n\tмы получим переход по ссылке и, как следствие,\n\tобновление страницы.\n</p>\n<p>\n\tНа самом деле удаление абзаца тоже будет\n\tпроисходить, но мы это не заметим, так как\n\tстраница обновится и все вернется в изначальное\n\tположение.\n</p>\n<p>\n\tДля решения проблемы нужно предотвратить\n\tпереход по ссылке с помощью <code>preventDefault</code>:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;\n\t&lt;p id=\"elem\"&gt;text&lt;/p&gt;\n\t&lt;a href=\"\" id=\"remove\"&gt;remove&lt;/a&gt;\n&lt;/div&gt;</code>\n\t<code>let elem   = document.querySelector('#elem');\nlet remove = document.querySelector('#remove');\n\nremove.addEventListener('click', function(event) {\n\telem.remove();\n\tevent.preventDefault(); // отменяем переход по ссылке\n});</code>\n</div>\n<div>\n\t<p>\n\t\tСамостоятельно, не подсматривая в мой код,\n\t\tрешите описанную задачу.\n\t</p>\n</div>\n"
-}

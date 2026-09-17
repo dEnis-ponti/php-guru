@@ -1,8 +1,8 @@
 {
   "number": 374,
-  "title": "Манипулирование массивом CSS классов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 8,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-array/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/classList/\"><code>classList</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem\" class=\"www ggg zzz\"&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tУзнайте количество его классов.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem\" class=\"www ggg zzz\"&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tПереберите в цикле его классы.\n\t</p>\n</div>\n"
+  "title": "Обновление записей через SQL запрос в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 18,
+  "url": "https://code.mu/ru/php/book/prime/database/notes-updation/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся изменять записи.\n\tЭто делается с помощью команды <code>UPDATE</code>.\n\tОна имеет следующий синтаксис:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"UPDATE таблица SET полe = значениe WHERE условие\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tДавайте поменяем возраст и зарплату юзера:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"UPDATE users SET age=20, salary=800 WHERE id=1\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tУстановим зарплату <code>400</code> и возраст <code>24</code>\n\tвсем юзерам в возрасте <code>23</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"UPDATE users SET age=24, salary=300 WHERE age=23\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tБез команды <code>WHERE</code> обновления захватят\n\tвсю таблицу. Например, установим всем юзерам\n\tзарплату <code>400</code> и возраст <code>24</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"UPDATE users SET age=24, salary=300\";\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tИспользуя созданный ранее вами дамп таблицы\n\t\t<code>users</code> приведите ее в исходное состояние.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tЮзеру с <code>id</code> <code>4</code> поставьте возраст\n\t\t<code>35</code> лет.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВсем, у кого зарплата <code>500</code>, сделайте\n\t\tее <code>700</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tРаботникам с <code>id</code> больше <code>2</code> и\n\t\tменьше <code>5</code> включительно поставьте возраст\n\t\t<code>23</code>.\n\t</p>\n</div>\n"
 }

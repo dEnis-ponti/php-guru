@@ -1,8 +1,8 @@
 {
   "number": 192,
-  "title": "Вырезание строк в в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/cutting/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/substr/\"><code>substr</code></a>\n\t<a href=\"/ru/javascript/manual/string/substring/\"><code>substring</code></a>\n\t<a href=\"/ru/javascript/manual/string/slice/\"><code>slice</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'i study javascript'</code>. Вырежьте\n\t\tиз нее слово <code>'study'</code> и слово <code>'javascript'</code>\n\t\tтремя разными способами (через <code>substr</code>,\n\t\t<code>substring</code>, <code>slice</code>).\n\t</p>\n</div>\n"
+  "title": "Основы работы с пользовательскими функциями в PHP",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/php/book/prime/functions/intro/",
+  "contentHTML": "\n<p>\n\tСейчас мы научимся создавать свои\n\tфункции, которые затем можно будет использовать\n\tподобно стандартным функциям PHP.\n</p>\n<p>\n\tДавайте рассмотрим синтаксис для создания\n\tсвоей функции.\n</p>\n<p>\n\tФункция создается с помощью команды <code>function</code>.\n\tДалее через пробел следует <i>имя функции</i>\n\tи <i>круглые скобки</i>, в которых пишется\n\tкакой-то код:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func() {\n\t\t// какой-то код\n\t}\n?&gt;</code>\n</div>\n<p>\n\tДавайте посмотрим на каком-нибудь примере.\n</p>\n<p>\n\tСделаем функцию с именем <code>func</code>, которая\n\tпри своем вызове будет выводить на экран\n\tвосклицательный знак:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func() {\n\t\techo '!';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tДавайте теперь вызовем нашу функцию. Для\n\tэтого необходимо написать ее имя и круглые скобки:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func() {\n\t\techo '!';\n\t}\n\t\n\t// Вызываем нашу функцию:\n\tfunc(); // выведет '!'\n?&gt;</code>\n</div>\n<p>\n\tМожно вызвать нашу функцию несколько раз\n\t- в этом случае каждый вызов функции будет\n\tсовершать новый вывод на экран:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func() {\n\t\techo '!';\n\t}\n\t\n\tfunc(); // выведет '!'\n\tfunc(); // выведет '!'\n\tfunc(); // выведет '!'\n?&gt;</code>\n</div>\n<p>\n\tФункции могут быть вызваны до места своего\n\tопределения:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunc(); // выведет '!'\n\t\n\tfunction func() {\n\t\techo '!';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию, выводящую на экран ваше имя.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию, выводящую на экран сумму\n\t\tчисел от <code>1</code> до <code>100</code>.\n\t</p>\n</div>\n"
 }

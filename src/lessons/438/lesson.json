@@ -1,8 +1,8 @@
 {
   "number": 438,
-  "title": "Контекст через параметр в JavaScript",
-  "topic": "Контекст",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/context/passing-parameter-solution/",
-  "contentHTML": "\n<p>\n\tСуществует и другое решение проблемы. Сделаем\n\tтак, чтобы функция <code>child</code> принимала\n\tпараметр:\n</p>\n<div>\n\t<code>function child(param) {\n\t// тут будет код\n}</code>\n</div>\n<p>\n\tА при вызове этой функции будем передавать\n\tв нее <code>this</code>:\n</p>\n<div>\n\t<code>function parent() {\n\tchild(this); // передаем параметром this\n\t\n\tfunction child(param) {\n\t\t// в переменной param лежит переданное содержимое this\n\t}\n}</code>\n</div>\n<p>\n\tТак как вызов <code>child</code> осуществляется\n\tв родительской функции, то и передаваемый\n\t<code>this</code> указывает на то, что нужно. Затем\n\tэтот <code>this</code> попадает в параметр <code>param</code>\n\tи в таком виде и будет доступен внутри функции.\n</p>\n<p>\n\tВот окончательный код:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nelem.addEventListener('blur', parent);\n\nfunction parent() {\n\tchild(this); // передаем параметром this\n\t\n\tfunction child(param) {\n\t\tconsole.log(param.value); // выводим value инпута\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВозьмите код из предыдущей задачи и исправьте\n\t\tпроблему кода с помощью изученного второго\n\t\tспособа.\n\t</p>\n</div>\n"
+  "title": "Тайтл в движке на файлах в PHP",
+  "topic": "Движок сайта",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/driver/files-title/",
+  "contentHTML": "\n<p>\n\tВо всех движках, в которых контент подключается\n\tк шаблону сайта, появляется проблема тайтла.\n\tДело в том, что страницы сайта отличаются\n\tне только контентами, но и тайтлами. При\n\tэтом тайтл в коде находится совсем в другом месте.\n</p>\n<p>\n\tПоэтому помимо вставки контента, нашему движку\n\tнужно указать место для вставки тайтла. Придумаем\n\tсоответствующую команду для этого:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;title&gt;{{ title }}&lt;/title&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\t&lt;header&gt;\n\t\t\theader\n\t\t&lt;/header&gt;\n\t\t&lt;main&gt;\n\t\t\t{{ content }}\n\t\t&lt;/main&gt;\n\t\t&lt;header&gt;\n\t\t\tfooter\n\t\t&lt;/header&gt;\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<p>\n\tДавайте теперь рассмотрим варианты, как можно\n\tхранить и получать тайтлы страниц.\n</p>\n"
 }

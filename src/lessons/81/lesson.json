@@ -1,8 +1,8 @@
 {
   "number": 81,
-  "title": "Вывод всего объекта в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/entire-object-display/",
-  "contentHTML": "\n<p>\n\tСодержимое всего объекта нельзя нормально\n\tпосмотреть через функцию <code>alert</code>:\n</p>\n<div>\n\t<code>let obj = {1: 'a', 2: 'b', 3: 'c'};\nalert(obj); // выведет [Object object]</code>\n</div>\n<p>\n\tЧтобы посмотреть содержимое всего объекта,\n\tнужно вывести его в консоль:\n</p>\n<div>\n\t<code>let obj = {1: 'a', 2: 'b', 3: 'c'};\nconsole.log(obj); // выведет сам объект</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте объект с ключами от <code>1</code>\n\t\tдо <code>12</code>, в качестве значений содержащий\n\t\tназвания месяцев. Выведите этот объект\n\t\tв консоль.\n\t</p>\n</div>\n"
+  "title": "Группировка условий в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 15,
+  "url": "https://code.mu/ru/php/book/prime/conditions/conditions-grouping/",
+  "contentHTML": "\n<p>\n\tХотя операция <code>and</code> и имеет приоритет\n\tнад <code>or</code>, часто удобнее использовать\n\tгруппирующие круглые скобки, чтобы явно показать\n\tприоритет операций:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 3;\n\t\n\tif ( ($num &gt; 0 and $num &lt; 5) or ($num &gt; 10 and $num &lt; 20) ) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<p class=\"notice\">\n\tКонечно же, группировка может быть использована и в том\n\tслучае, когда вам нужен свой приоритет операций, а не тот,\n\tкоторый получается по умолчанию.\n</p>\n<div>\n\t<p>\n\t\tВ приведенном ниже коде укажите приоритет\n\t\tопераций в явном виде:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$num = 3;\n\t\t\n\tif ($num &gt; 5 and $num &lt; 10 or $num == 20) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tВ приведенном ниже коде укажите приоритет\n\t\tопераций в явном виде:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$num = 3;\n\t\t\n\tif ($num &gt; 5 or $num &gt; 0 and $num &lt; 3) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tВ приведенном ниже коде укажите приоритет\n\t\tопераций в явном виде:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$num = 3;\n\t\t\n\tif ($num == 9 or $num &gt; 10 and $num &lt; 20 or $num &gt; 20 and $num &lt; 30) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n\t</div>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 71,
-  "title": "Изменение элементов массива в JavaScript",
-  "topic": "Массивы",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-changing/",
-  "contentHTML": "\n<p>\n\tЭлементы массивов можно изменять:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\n\narr[0] = '!';\nconsole.log(arr); // выведет ['!', 'b', 'c']</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с элементами <code>'a'</code>,\n\t\t<code>'b'</code>, <code>'c'</code>. Запишите вместо первого\n\t\tэлемента число <code>1</code>, вместо второго -\n\t\t<code>2</code>, вместо третьего - <code>3</code>.\n\t</p>\n</div>\n"
+  "title": "Сравнение переменных в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/php/book/prime/conditions/variables-comparison/",
+  "contentHTML": "\n<p>\n\tВ примерах выше мы сравнивали переменную\n\tс каким-то числом. Но никто не запрещает\n\tнам сравнивать две переменные.\n</p>\n<p>\n\tСмотрите пример:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test1 = 1;\n\t$test2 = 2;\n\t\n\tif ($test2 &gt; $test1) {\n\t\techo '+++'; // сработает это, так как $test2 больше $test1\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные <code>$test1</code> и <code>$test2</code>.\n\t\tПроверьте, что значение какой из этих переменных\n\t\tбольше и выведите соответствующее сообщение\n\t\tна экран.\n\t</p>\n</div>\n"
 }

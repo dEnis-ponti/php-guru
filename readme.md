@@ -52,10 +52,14 @@ git remote -v
 
 # origin https://github.com/dEnis-ponti/code-guru.git (push)
 
-## Шаг 3. Получить файлы
+## Шаг 3. Получить файлы (или добавить их в удалённый репозиторий)
 
 git fetch origin
 git pull origin main # загрузить файлы
+
+# либо отправляем файлы с привязкой ветки
+
+git push --set-upstream origin main
 
 ## Шаг 4. Проверка
 

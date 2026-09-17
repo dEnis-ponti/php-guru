@@ -1,8 +1,8 @@
 {
   "number": 82,
-  "title": "Строковые ключи объектов в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/string-keys/",
-  "contentHTML": "\n<p>\n\tКлючами объектов могут быть строки:\n</p>\n<div>\n\t<code>let obj = {'a': 1, 'b': 2, 'c': 3};</code>\n</div>\n<p>\n\tПри этом ключи-строки принято\n\tв кавычки не брать:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте выведем элемент нашего\n\tобъекта по ключу:\n</p>\n<div>\n\t<code>console.log(obj['a']); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте объект <code>user</code> с ключами\n\t\t<code>'name'</code>, <code>'surname'</code>, <code>'patronymic'</code>\n\t\tи какими-то произвольными значениями.\n\t\tВыведите на экран фамилию, имя и отчество\n\t\tчерез пробел.\n\t</p>\n</div>\n"
+  "title": "Инвертирование высказываний в if-else",
+  "topic": "Условия",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/php/book/prime/conditions/statements-inverting/",
+  "contentHTML": "\n<p>\n\tРассмотрим следующий код:\n</p>\n<div>\n\t<code>&lt;?php\n\tif ($num &gt; 0 and $num &lt; 5) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tДавайте инвертируем условие из приведенного\n\tкода, то есть превратим его в его противоположность.\n\tПротивоположное условие получится таким:\n</p>\n<div>\n\t<code>&lt;?php\n\tif ($num &lt;= 0 or $num &gt;= 5) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tКак вы видите, чтобы инвертировать условие,\n\tприходится несколько задуматься. Гораздо\n\tпроще будет использовать оператор <code>!</code>,\n\tпредставляющий собой логическое <code>НЕ</code>.\n\tС помощью этого оператора нам достаточно\n\tпоставить восклицательный знак перед изначальным\n\tусловием - и оно инвертируется само:\n</p>\n<div>\n\t<code>&lt;?php\n\tif ( !($num &gt; 0 and $num &lt; 5) ) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tif ($num1 &gt;= 0 or $num2 &lt;= 10) {\n\t\techo '+++';\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tИспользуя оператор <code>!</code> инвертируйте\n\t\tприведенное условие.\n\t</p>\n</div>\n\n"
 }

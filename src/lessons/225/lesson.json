@@ -1,8 +1,8 @@
 {
   "number": 225,
-  "title": "Исходный код функции и ее результат в JavaScript",
-  "topic": "Типы функций",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-code-result/",
-  "contentHTML": "\n<p>\n\tВ JavaScript можно написать имя\n\tфункции без круглых скобок. В этом\n\tслучае мы увидим не результат работы\n\tфункции, а ее исходный код.\n</p>\n<p>\n\tДавайте попробуем. Пусть у нас есть\n\tкакая-то функция, например, такая:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}</code>\n</div>\n<p>\n\tДавайте вызовем эту функцию, написав ее имя\n\tи круглые скобки. В этом случае мы\n\tувидим результат работы функции:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}\n\nconsole.log(func()); // выведет '!'</code>\n</div>\n<p>\n\tА теперь давайте попробуем опустить после\n\tимени функции круглые скобки.\n\tВ этом случае мы увидим исходный\n\tкод нашей функции:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}\n\nconsole.log(func); // увидим код функции</code>\n</div>\n<div>\n\t<p>\n\t\tЗапустите приведенный выше код у себя и убедитесь\n\t\tв том, что в консоль выводится исходный код функции.\n\t</p>\n</div>\n"
+  "title": "Группирующие скобки в регулярках PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/regular/grouping-brackets/",
+  "contentHTML": "\n<p>\n\tВ предыдущих примерах операторы повторения\n\tдействовали только на один символ, который\n\tстоял перед ними. Что делать, если мы хотим\n\tподействовать им на несколько символов?\n</p>\n<p>\n\tДля этого существуют группирующие скобки\n\t<code>'('</code> и <code>')'</code>. Они работают так:\n\tесли что-то стоит в группирующих скобках\n\tи сразу после <code>')'</code> стоит оператор повторения\n\t- он подействует на все, что стоит внутри скобок.\n</p>\n<p>\n\tВ следующем примере шаблон поиска выглядит\n\tтак: <i>буква <code>'x'</code>, далее строка <code>'ab'</code>\n\tодин или более раз, потом буква <code>'x'</code></i>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'xabx xababx xaabbx';\n\t$res = preg_replace('#x(ab)+x#', '!', $str);\n?&gt;</code>\n</div>\n<p>\n\tВ результате в переменную запишется следующее:\n</p>\n<div>\n\t<code>'! ! xaabbx'</code>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'ab abab abab abababab abea';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tНапишите регулярку, которая найдет строки\n\t\tпо шаблону: <i>строка <code>'ab'</code> повторяется\n\t\t<code>1</code> или более раз</i>.\n\t</p>\n</div>\n"
 }

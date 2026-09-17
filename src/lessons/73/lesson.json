@@ -1,8 +1,8 @@
 {
   "number": 73,
-  "title": "Инкремент и декремент элементов массива в JavaScript",
-  "topic": "Массивы",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-incrementation/",
-  "contentHTML": "\n<p>\n\tМожно также применять операции инкремента\n\tи декремента:\n</p>\n<div>\n\t<code>let arr = [1, 2, 3, 4];\n\narr[0]++;\n++arr[1];\narr[2]--;\n--arr[3];\n\nconsole.log(arr); // выведет [2, 3, 2, 3]</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с элементами <code>1</code>, <code>2</code>\n\t\tи <code>3</code>. С помощью оператора <code>++</code>\n\t\tувеличьте каждый элемент массива на единицу.\n\t</p>\n</div>\n"
+  "title": "Числа в кавычках в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/php/book/prime/conditions/numbers-in-quotes/",
+  "contentHTML": "\n<p>\n\tКак вы знаете, число в кавычках представляет\n\tсобой строку. Например, <code>'3'</code> - это\n\tстрока. Однако, при сравнении таких строк\n\tс настоящими числами PHP считает, что строка\n\tв кавычках равна такому же числу.\n</p>\n<p>\n\tДавайте для примера сравним строку <code>'3'</code>\n\tи число <code>3</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tif ('3' == 3) {\n\t\techo '+++'; // сработает это - значения равны\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n"
 }

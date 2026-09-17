@@ -1,8 +1,8 @@
 {
   "number": 191,
-  "title": "Регистр символов в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/case/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/toUpperCase/\"><code>toUpperCase</code></a>\n\t<a href=\"/ru/javascript/manual/string/toLowerCase/\"><code>toLowerCase</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'js'</code>. Сделайте из нее\n\t\tстроку <code>'JS'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'JS'</code>. Сделайте из нее\n\t\tстроку <code>'js'</code>.\n\t</p>\n</div>\n"
+  "title": "Сравнение timestamp с моментами на PHP",
+  "topic": "Время",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/php/book/prime/time/timestamp-comparison/",
+  "contentHTML": "\n<p>\n\tМожно сравнивать даты, предварительно\n\tпреобразовав их в формат timestamp.\n\tДавайте посмотрим на примере.\n\tПусть у нас есть две даты в следующем\n\tформате:\n</p>\n<div>\n\t<code>&lt;?php\n\t$date1 = ['2020', '12', '01'];\n\t$date2 = ['2019', '12', '31'];\n?&gt;</code>\n</div>\n<p>\n\tПреобразуем даты в формат timestamp:\n</p>\n<div>\n\t<code>&lt;?php\n\t$time1 = mktime(0, 0, 0, $date1[1], $date1[0], $date1[2]);\n\t$time2 = mktime(0, 0, 0, $date2[1], $date2[0], $date2[2]);\n?&gt;</code>\n</div>\n<p>\n\tСравним эти даты:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($time1 &gt; $time2);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСравните две даты, предварительно\n\t\tпреобразовав их в timestamp:\n\t</p>\n\t<div>\n\t\t<code>$date1 = '2020-11-30';\n$date2 = '2020-12-01';</code>\n\t</div>\n</div>\n"
 }

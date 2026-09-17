@@ -1,8 +1,8 @@
 {
   "number": 69,
-  "title": "Получение элементов массивов в JavaScript",
-  "topic": "Массивы",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-getting/",
-  "contentHTML": "\n<p>\n\tОбращение к элементам массива осуществляется\n\tподобно обращениям к символам строки.\n\tКаждый элемент массива имеет свой номер:\n\tпервый элемент - номер <code>0</code>, второй - номер\n\t<code>1</code> и так далее. Эти номера называются\n\t<dfn>ключами</dfn> элементов массива. Давайте\n\tпосмотрим на примере. Пусть у нас дан\n\tследующий массив:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];</code>\n</div>\n<p>\n\tДавайте выведем его элементы:\n</p>\n<div>\n\t<code>console.log(arr[0]); // выведет 'a'\nconsole.log(arr[1]); // выведет 'b'\nconsole.log(arr[2]); // выведет 'c'</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с элементами <code>1</code>,\n\t\t<code>2</code>, <code>3</code>. Выведите на экран\n\t\tкаждый из этих элементов.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3];</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран каждый из его\n\t\tэлементов.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3];</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран сумму элементов\n\t\tэтого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['a', 'b', 'c', 'd'];</code>\n\t</div>\n\t<p>\n\t\tВыведите с помощью этого массива\n\t\tследующую строку:\n\t</p>\n\t<div>\n\t\t<code>'a+b+c+d'</code>\n\t</div>\n</div>\n"
+  "title": "Проверка на равенство в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/conditions/equality-checking/",
+  "contentHTML": "\n<p>\n\tДля проверки двух значений на равенство используется\n\tоператор <code>==</code>. Давайте для примера проверим,\n\tчто переменная <code>$test</code> равна <code>0</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = 0; // пусть значение переменной равно 0\n\t\n\tif ($test == 0) {\n\t\techo '+++'; // сработает это, так как переменная равна 0\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tПоменяем значение переменной так, чтобы условие\n\tне выполнялось:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = 1; // пусть значение переменной равно 1\n\t\n\tif ($test == 0) {\n\t\techo '+++';\n\t} else {\n\t\techo '---'; // сработает это, так как переменная НЕ равна 0\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте то, что переменная <code>$test</code>\n\t\tравна <code>10</code>.\n\t</p>\n</div>\n"
 }

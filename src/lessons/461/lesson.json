@@ -1,8 +1,0 @@
-{
-  "number": 461,
-  "title": "Вставка элементов перед элементами на JavaScript",
-  "topic": "Манипулирование элементами",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-before/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/insertBefore/\"><code>insertBefore</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент #elem:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul id=\"parent\"&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li id=\"elem\"&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n&lt;/ul&gt;</code>\n\t</div>\n\t<p>\n\t\tВставьте перед этим элементом элемент с текстом\n\t\t<code>'new'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tклик на вставленный элемент приводил к тому,\n\t\tчто в конец его текста будет добавляться\n\t\t<code>'!'</code>.\n\t</p>\n</div>\n"
-}

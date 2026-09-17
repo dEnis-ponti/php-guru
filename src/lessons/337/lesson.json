@@ -1,8 +1,8 @@
 {
   "number": 337,
-  "title": "Попадание даты в промежуток",
-  "topic": "Время",
-  "inTopicNumber": 25,
-  "url": "https://code.mu/ru/javascript/book/prime/time/interval-hitting/",
-  "contentHTML": "\n<p>\n\tПусть есть три промежутка: с <code>1</code> января\n\tпо <code>8</code> марта, с <code>9</code> марта по <code>17</code>\n\tиюня, с <code>18</code> июня по <code>31</code> декабря.\n\tПусть у нас также есть какая-то дата, содержащая\n\tмесяц и день. Давайте определим, в какой\n\tпромежуток попадает эта дата:\n</p>\n<div>\n\t<code>let date = '08-20';\n\nif (date &gt;= '01-01' &amp;&amp; date &lt;= '03-08') {\n\tconsole.log('1 промежуток');\n}\n\nif (date &gt;= '03-09' &amp;&amp; date &lt;= '06-17') {\n\tconsole.log('2 промежуток');\n}\n\nif (date &gt;= '06-18' &amp;&amp; date &lt;= '12-31') {\n\tconsole.log('3 промежуток');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДана дата, содержащая месяц и день. Определите\n\t\tзнак Зодиака, на которую приходится эта дата.\n\t</p>\n</div>\n"
+  "title": "Абсолютные пути к папке и файлу скрипта в PHP",
+  "topic": "Файловая система",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/php/book/prime/fs/script-absolute-path/",
+  "contentHTML": "\n<p>\n\tИногда нам нужно получить не путь к корню\n\tсайта, а путь к папке со скриптом.\n</p>\n<p>\n\tЭто будут разные пути в том случае, если\n\tзапускаемый скрипт находится не в корне сайта,\n\tа в подпапке, например, так:\n</p>\n<div><div><ul><li>/script/<ul><li>index.php</li></ul></li></ul></div></div>\n<p>\n\tВ этом случае путь к папке со скриптом находится\n\tв константе <code>__DIR__</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\techo __DIR__;\n?&gt;</code>\n</div>\n<p>\n\tМожно также получить путь к самому файлу\n\tскрипта с помощью константы <code>__FILE__</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\techo __FILE__;\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tНапишите код, который прочитает содержимое\n\t\tтекстового файла:\n\t</p>\n\t<div><div><ul><li>/script1/<ul><li>/script2/<ul><li>index.php</li></ul></li></ul></li><li>/dir/<ul><li>test.txt</li></ul></li></ul></div></div>\n</div>\n<div>\n\t<p>\n\t\tНапишите код, который прочитает содержимое\n\t\tтекстового файла:\n\t</p>\n\t<div><div><ul><li>/script1/<ul><li>/script2/<ul><li>/script3/<ul><li>index.php</li></ul></li></ul></li></ul></li><li>/dir1/<ul><li>/dir2/<ul><li>/dir3/<ul><li>test.txt</li></ul></li></ul></li></ul></li></ul></div></div>\n</div>\n"
 }

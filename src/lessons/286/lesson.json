@@ -1,8 +1,8 @@
 {
   "number": 286,
-  "title": "Поиск по массиву через коллбэк на JavaScript",
-  "topic": "Перебирающие методы",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/enumeration/find/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/find/\"><code>find</code></a>\n\t<a href=\"/ru/javascript/manual/array/findIndex/\"><code>findIndex</code></a>\n\t<a href=\"/ru/javascript/manual/array/findLast/\"><code>findLast</code></a>\n\t<a href=\"/ru/javascript/manual/array/findLastIndex/\"><code>findLastIndex</code></a>\n</div>\n"
+  "title": "Короткая команда echo в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/php/book/prime/forming/short-echo-tag/",
+  "contentHTML": "\n<p>\n\tСуществует специальная короткая форма\n\tкоманды <code>echo</code>. Давайте посмотрим\n\tкак она выглядит. Пусть у нас есть\n\tвывод данных в верстку:\n</p>\n<div>\n\t<code>&lt;p&gt;&lt;?php echo 'text'; ?&gt;&lt;/p&gt;</code>\n</div>\n<p>\n\tМожно сократить вывод, используя специальный\n\tкороткий тег PHP:\n</p>\n<div>\n\t<code>&lt;p&gt;&lt;?= 'text' ?&gt;&lt;/p&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУпростите следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;p&gt;&lt;?php echo date('w'); ?&gt;&lt;/p&gt;</code>\n\t</div>\n</div>\n"
 }

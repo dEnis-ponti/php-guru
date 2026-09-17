@@ -1,8 +1,8 @@
 {
   "number": 161,
-  "title": "Заполнение массива в JavaScript",
-  "topic": "Циклы",
-  "inTopicNumber": 19,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/arrays-filling/",
-  "contentHTML": "\n<p>\n\tВ цикле можно заполнять массивы\n\tданными. Для этого следует использовать\n\tметод <code>push</code>:\n</p>\n<div>\n\t<code>let arr = [];\n\nfor (let i = 1; i &lt;= 5; i++) {\n\tarr.push(i);\n}\n\nconsole.log(arr); // выведет [1, 2, 3, 4, 5]</code>\n</div>\n<div>\n\t<p>\n\t\tИспользуя цикл и метод <code>push</code> заполните\n\t\tмассив числами от <code>1</code> до <code>10</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tИспользуя цикл и метод <code>push</code> заполните\n\t\tмассив <code>10</code>-ю буквами <code>'x'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Переберите его циклом\n\t\tи запишите в новый массив только положительные\n\t\tиз чисел.\n\t</p>\n</div>\n"
+  "title": "Подсчет подстрок в PHP",
+  "topic": "Строковые функции",
+  "inTopicNumber": 14,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/string/counting/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/string/str_word_count/\"><code>str_word_count</code></a>\n\t<a href=\"/ru/php/manual/string/substr_count/\"><code>substr_count</code></a>\n\t<a href=\"/ru/php/manual/string/mb_substr_count/\"><code>mb_substr_count</code></a>\n\t<a href=\"/ru/php/manual/string/count_chars/\"><code>count_chars</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'aaa bbb ccc';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПодсчитайте количество слов в этой строке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'hello hello world hello';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПодсчитайте сколько раз подстрока <code>'hello'</code> встречается в строке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = '※※※';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПодсчитайте сколько раз подстрока <code>'※'</code> встречается в строке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'abracadabra';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПодсчитайте сколько раз каждый символ встречается в строке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'The quick brown fox jumps over the lazy dog';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПодсчитайте количество слов длиннее трех символов.\n\t</p>\n</div>\n"
 }

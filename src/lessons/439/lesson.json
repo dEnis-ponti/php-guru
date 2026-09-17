@@ -1,8 +1,8 @@
 {
   "number": 439,
-  "title": "Контекст через стрелочную функцию в JavaScript",
-  "topic": "Контекст",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/context/arrow-function-solution/",
-  "contentHTML": "\n<p>\n\tТретье решение проблемы заключается в использовании\n\t<a href=\"/ru/javascript/book/prime/functions/nested/arrow-functions/\">стрелочных\n\tфункций</a>, которые не так давно появились\n\tв JavaScript. Такие функции, помимо всего\n\tпрочего, не имеют своего контекста, а сохраняют\n\tконтекст родителя. Исправим нашу проблему\n\tс помощью стрелочной функции:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nelem.addEventListener('blur', parent);\n\nfunction parent() {\n\tconsole.log(this.value); // выведет 'text'\n\t\n\tlet child = () =&gt; {\n\t\tconsole.log(this.value); // выведет 'text'\n\t}\n\tchild();\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВозьмите код из предыдущей задачи и исправьте\n\t\tпроблему кода с помощью изученного третьего\n\t\tспособа.\n\t</p>\n</div>\n"
+  "title": "Тайтлы в массиве в PHP",
+  "topic": "Движок сайта",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/php/book/prime/driver/files-array-title/",
+  "contentHTML": "\n<p>\n\tСделаем теперь файл, в котором в виде массива\n\tбудем хранить урлы страниц и соответствующие\n\tим тайтлы:\n</p>\n<div>\n\t<code>&lt;?php\n\treturn [\n\t\t'/page1'         =&gt; 'page 1 title',\n\t\t'/dir/page2'     =&gt; 'page 2 title',\n\t\t'/dir/sub/page3' =&gt; 'page 3 title',\n\t];\n?&gt;</code>\n</div>\n<p>\n\tНа странице <code>index.php</code> получим массив\n\tтайтлов в переменную:\n</p>\n<div>\n\t<code>&lt;?php\n\t$titles = require 'titles.php';\n?&gt;</code>\n</div>\n<p>\n\tПолучим тайтл запрошенной страницы:\n</p>\n<div>\n\t<code>&lt;?php\n\t$title = $titles[$url];\n?&gt;</code>\n</div>\n<p>\n\tЗаменим в файле шаблона соответствующую команду\n\tна наш тайтл:\n</p>\n<div>\n\t<code>&lt;?php\n\t$layout = str_replace('{{ title }}', $title, $layout);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tРеализуйте в вашем движке тайтлы, хранящиеся\n\t\tв массиве.\n\t</p>\n</div>\n"
 }

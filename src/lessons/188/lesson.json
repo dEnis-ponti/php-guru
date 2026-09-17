@@ -1,8 +1,8 @@
 {
   "number": 188,
-  "title": "Экстремальные числа в JavaScript",
-  "topic": "Стандартные методы",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/extremum/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.max/\"><code>Math.max</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.min/\"><code>Math.min</code></a>\n</div>\n<div>\n\t<p>\n\t\tДаны числа <code>4</code>, <code>-2</code>, <code>5</code>,\n\t\t<code>19</code>, <code>-130</code>, <code>0</code>, <code>10</code>.\n\t\tНайдите минимальное и максимальное число.\n\t</p>\n</div>\n"
+  "title": "Сравнение строк с датами на PHP",
+  "topic": "Время",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/php/book/prime/time/string-comparison/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть две даты в следующем текстовом\n\tформате:\n</p>\n<div>\n\t<code>&lt;?php\n\t$date1 = '2020-12-01';\n\t$date2 = '2019-12-01';\n?&gt;</code>\n</div>\n<p>\n\tВ таком случае можно выполнить сравнение\n\tэтих дат и узнать, какая из этих дат больше:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($date1 &gt; $date2);\n?&gt;</code>\n</div>\n<p>\n\tКаким образом происходит сравнение этих дат?\n\tДело в том, что наши даты представляют собой\n\tстроки и PHP сравнивает их как строки.\n\tTo есть он сначала сравнивает первые символы\n\tдвух дат: если они одинаковы, то PHP\n\tсравнивает вторые символы, и так далее, пока\n\tне найдет отличия. Благодаря тому, что в\n\tнашем формате даты сначала расположен год,\n\tпотом месяц, а потом день, и возможно такое\n\tсравнение.\n</p>\n<p>\n\tВажно также, чтобы даты были в одном формате.\n\tВ нашем случае разделителями частей дат являются\n\tдефисы. Это, конечно же, не обязательно.\n\tНапример, можно поставить точки:\n</p>\n<div>\n\t<code>&lt;?php\n\t$date1 = '2020.12.01';\n\t$date2 = '2019.12.01';\n?&gt;</code>\n</div>\n<p>\n\tИли вообще убрать разделители:\n</p>\n<div>\n\t<code>&lt;?php\n\t$date1 = '20201201';\n\t$date2 = '20191201';\n?&gt;</code>\n</div>\n<p>\n\tГлавное, чтобы сравнение было корректным,\n\tразмещение должно быть следующим: сначала\n\tгод, потом месяц, потом день.\n</p>\n<div>\n\t<p>\n\t\tНапишите код, который сравнит две приведенные\n\t\tниже даты и выведет сообщение о том, какая\n\t\tиз них больше:\n\t</p>\n\t<div>\n\t\t<code>$date1 = '2020-11-30';\n$date2 = '2020-12-01';</code>\n\t</div>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 151,
-  "title": "Накопление элементов массивов в циклах JavaScript",
-  "topic": "Циклы",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/array-elements-accumulation/",
-  "contentHTML": "\n<p>\n\tДавайте с помощью цикла найдем сумму\n\tэлементов массива:\n</p>\n<div>\n\t<code>let arr = [1, 2, 3, 4, 5];\nlet res = 0;\n\nfor (let elem of arr) {\n\tres += elem;\n}\n\nconsole.log(res); // искомая сумма</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму элементов\n\t\tэтого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму элементов\n\t\tмассива, являющихся четными числами.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму квадратов элементов\n\t\tэтого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите произведение элементов\n\t\tэтого массива.\n\t</p>\n</div>\n"
+  "title": "Проверка строк в PHP",
+  "topic": "Строковые функции",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/string/checking/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/string/str_starts_with/\"><code>str_starts_with</code></a>\n\t<a href=\"/ru/php/manual/string/str_ends_with/\"><code>str_ends_with</code></a>\n\t<a href=\"/ru/php/manual/string/str_contains/\"><code>str_contains</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'document.pdf';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте заканчивается ли строка на <code>'.pdf'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'https://example.com';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте начинается ли строка с <code>'https://'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'The quick brown fox';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте содержит ли строка подстроку <code>'fox'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'image.png';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте заканчивается ли строка на <code>'.png'</code> или <code>'.jpg'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'admin@example.com';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте содержит ли строка символ <code>'@'</code> и заканчивается на <code>'.com'</code>.\n\t</p>\n</div>\n"
 }

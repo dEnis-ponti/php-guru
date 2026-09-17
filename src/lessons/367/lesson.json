@@ -1,8 +1,8 @@
 {
   "number": 367,
-  "title": "Получение атрибутов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/getting-method/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/getAttribute/\"><code>getAttribute</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"text\"&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите значение его атрибута <code>value</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" class=\"www zzz\"&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите значение его атрибута <code>class</code>.\n\t</p>\n</div>\n"
+  "title": "Получение результата в виде массива при SQL запросе в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/php/book/prime/database/result-array-getting/",
+  "contentHTML": "\n<p>\n\tПри считывании по рядам можно не выводить\n\tкаждого работника, а записывать их в какой-нибудь\n\tмассив:\n</p>\n<div>\n\t<code>&lt;?php\n\t$row1 = mysqli_fetch_assoc($res);\n\t$data[] = $row1;\n\t\n\t$row2 = mysqli_fetch_assoc($res);\n\t$data[] = $row2;\n\t\n\t$row3 = mysqli_fetch_assoc($res);\n\t$data[] = $row3;\n\t\n\t$row4 = mysqli_fetch_assoc($res);\n\t$data[] = $row4;\n\t\n\t$row5 = mysqli_fetch_assoc($res);\n\t$data[] = $row5;\n\t\n\t$row6 = mysqli_fetch_assoc($res);\n\t$data[] = $row6;\n?&gt;</code>\n</div>\n<p>\n\tВ результате в переменной <code>$data</code> получится\n\tследующий двухмерный массив:\n</p>\n<div>\n\t<code>&lt;?php\n\t[\n\t\t['id' =&gt; 1, 'name' =&gt; 'user1', 'age' =&gt; 23, 'salary' =&gt; 400],\n\t\t['id' =&gt; 2, 'name' =&gt; 'user2', 'age' =&gt; 25, 'salary' =&gt; 500],\n\t\t['id' =&gt; 3, 'name' =&gt; 'user3', 'age' =&gt; 23, 'salary' =&gt; 500],\n\t\t['id' =&gt; 4, 'name' =&gt; 'user4', 'age' =&gt; 30, 'salary' =&gt; 900],\n\t\t['id' =&gt; 5, 'name' =&gt; 'user5', 'age' =&gt; 27, 'salary' =&gt; 500],\n\t\t['id' =&gt; 6, 'name' =&gt; 'user6', 'age' =&gt; 28, 'salary' =&gt; 900],\n\t]\n?&gt;</code>\n</div>\n"
 }

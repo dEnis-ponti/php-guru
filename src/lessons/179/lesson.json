@@ -1,8 +1,8 @@
 {
   "number": 179,
-  "title": "Перебор многомерных объектов в JavaScript",
-  "topic": "Многомерность",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/multi/objects-iteration/",
-  "contentHTML": "\n<p>\n\tПусть дан следующий двухмерный объект:\n</p>\n<div>\n\t<code>let obj = {\n\ta: {\n\t\t1: 'a1',\n\t\t2: 'a2',\n\t\t3: 'a3',\n\t},\n\tb: {\n\t\t1: 'b1',\n\t\t2: 'b2',\n\t\t3: 'b3',\n\t},\n\tc: {\n\t\t1: 'c1',\n\t\t2: 'c2',\n\t\t3: 'c3',\n\t},\n}</code>\n</div>\n<p>\n\tДавайте выведем все его элементы на экран.\n\tДля этого нам необходимо запустить два вложенных\n\tдруг в друга цикла <code>for-in</code>:\n</p>\n<div>\n\t<code>for (let key in obj) {\n\tlet subObj = obj[key];\n\t\n\tfor (let subKey in subObj) {\n\t\tconsole.log(subObj[subKey]);\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий объект:\n\t</p>\n\t<div>\n\t\t<code>let obj = {\n\t1: {\n\t\t1: 11,\n\t\t2: 12,\n\t\t3: 13,\n\t},\n\t2: {\n\t\t1: 21,\n\t\t2: 22,\n\t\t3: 23,\n\t},\n\t3: {\n\t\t1: 24,\n\t\t2: 25,\n\t\t3: 26,\n\t},\n}</code>\n\t</div>\n\t<p>\n\t\tИспользуя циклы, найдите сумму элементов\n\t\tэтого объекта.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий объект:\n\t</p>\n\t<div>\n\t\t<code>let obj = {\n\t1: {\n\t\t1: {\n\t\t\t1: 111,\n\t\t\t2: 112,\n\t\t\t3: 113,\n\t\t},\n\t\t2: {\n\t\t\t1: 121,\n\t\t\t2: 122,\n\t\t\t3: 123,\n\t\t},\n\t},\n\t2: {\n\t\t1: {\n\t\t\t1: 211,\n\t\t\t2: 212,\n\t\t\t3: 213,\n\t\t},\n\t\t2: {\n\t\t\t1: 221,\n\t\t\t2: 222,\n\t\t\t3: 223,\n\t\t},\n\t},\n\t3: {\n\t\t1: {\n\t\t\t1: 311,\n\t\t\t2: 312,\n\t\t\t3: 313,\n\t\t},\n\t\t2: {\n\t\t\t1: 321,\n\t\t\t2: 322,\n\t\t\t3: 323,\n\t\t},\n\t},\n}</code>\n\t</div>\n\t<p>\n\t\tИспользуя циклы, найдите сумму элементов\n\t\tэтого объекта.\n\t</p>\n</div>\n"
+  "title": "Случайный элемент массива в PHP",
+  "topic": "Рандом",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/random/array-elem/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/array/array_rand/\"><code>array_rand</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['a' =&gt; 1, 'b' =&gt; 2, 'c' =&gt; 3];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран случайный ключ из данного\n\t\tмассива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['a' =&gt; 1, 'b' =&gt; 2, 'c' =&gt; 3];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран случайный элемент данного\n\t\tмассива.\n\t</p>\n</div>\n"
 }

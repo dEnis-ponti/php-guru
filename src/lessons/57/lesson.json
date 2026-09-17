@@ -1,8 +1,8 @@
 {
   "number": 57,
-  "title": "Операции для изменения переменной в JavaScript",
-  "topic": "Основы",
-  "inTopicNumber": 57,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/operations-variable-changing/",
-  "contentHTML": "\n<p>\n\tНад текущим значением переменной\n\tможно производить какие-то операции, а затем\n\tзаписывать результат обратно в эту же переменную.\n\tСмотрите пример:\n</p>\n<div>\n\t<code>let num = 1;   // объявляем переменную num и записываем в нее значение 1\nnum = num + 2; // записываем в num ее саму плюс 2\nalert(num);    // выведет 3</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let num = 1;\nnum = num + 1;\nnum = num + 1;\n\nalert(num);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let num = 1;\nnum = num + 2;\nnum = num + 3;\n\nalert(num);</code>\n\t</div>\n</div>\n"
+  "title": "Хитрость с ключами в PHP",
+  "topic": "Массивы",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/php/book/prime/arrays/keys-trick/",
+  "contentHTML": "\n<p>\n\tНе очень удобно расставлять ключи всем элементам\n\tдля того, чтобы нумерация началась не с нуля,\n\tа с единицы. К счастью, на самом деле достаточно\n\tпервому элементу поставить ключ <code>1</code>\n\tи дальше PHP сам автоматически расставит\n\tключи по порядку.\n</p>\n<p>\n\tДавайте попробуем:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [1 =&gt; 'a', 'b', 'c', 'd'];\n\t\n\techo $arr[1]; // выведет 'a'\n\techo $arr[2]; // выведет 'b'\n\techo $arr[3]; // выведет 'c'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСоставьте массив с названиями месяцев. Пусть\n\t\tв нем январь имеет ключ <code>1</code>.\n\t</p>\n</div>\n"
 }

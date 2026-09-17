@@ -4,7 +4,7 @@ const fs = require('fs');           // ✅ Правильно: fs для зап�
 const path = require('path');       // Добавим path, если понадобится
 const cheerio = require('cheerio');
 
-const baseUrl = 'https://code.mu/ru/javascript/book/prime/';
+const baseUrl = 'https://code.mu/ru/php/book/prime/';
 
 async function fetchLessonUrls() {
   try {

@@ -1,8 +1,0 @@
-{
-  "number": 458,
-  "title": "Навешивание обработчиков в цикле на JavaScript",
-  "topic": "Манипулирование элементами",
-  "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/loop-binding-handlers/",
-  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы научились создавать\n\tновые элементы в цикле. Давайте теперь будем\n\tнавешивать обработчики событий при создании\n\tновых элементов.\n</p>\n<p>\n\tПусть у нас опять есть вот такой див-родитель:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;&lt;/div&gt;</code>\n</div>\n<p>\n\tЗапустим цикл, который добавит в конец нашего\n\tдива <code>9</code> новых абзацев, навесив на них\n\tобработчик клика:\n</p>\n<div>\n\t<code>let parent = document.querySelector('#parent');\n\nfor (let i = 1; i &lt;= 9; i++) {\n\tlet p = document.createElement('p');\n\tp.textContent = '!';\n\t\n\t// Навешиваем обработчик клика:\n\tp.addEventListener('click', function() {\n\t\tconsole.log(this.textContent);\n\t});\n\t\n\tparent.appendChild(p);\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан див. Запустите цикл, который добавит\n\t\tв наш див <code>5</code> инпутов. Пусть дан также\n\t\tабзац. Сделайте так, чтобы каждый из новых\n\t\tинпутов по потери фокуса записывал свой текст\n\t\tв абзац.\n\t</p>\n</div>\n"
-}

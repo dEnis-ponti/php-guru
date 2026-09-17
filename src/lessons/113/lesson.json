@@ -1,8 +1,8 @@
 {
   "number": 113,
-  "title": "Логическое И в JavaScript",
-  "topic": "Условия",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-and/",
-  "contentHTML": "\n<p>\n\tМожно группировать операции сравнения\n\tс помощью оператора <code>&amp;&amp;</code>,\n\tпредставляющего собой логическое И.\n\tВ следующем примере, если переменная\n\t<code>num</code> больше нуля и <i>одновременно</i>\n\tменьше <code>10</code>, только тогда выведется\n\t<code>'+++'</code>:\n</p>\n<div>\n\t<code>let num = 3;\n\nif (num &gt; 0 &amp;&amp; num &lt; 10) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tУсловия могут налагаться не на одну переменную,\n\tа на разные. В следующем примере, если переменная\n\t<code>num1</code> равна <code>2</code> и одновременно\n\tпеременная <code>num2</code> равна <code>3</code>,\n\tтолько тогда условие будет истинно:\n</p>\n<div>\n\t<code>let num1 = 2;\nlet num2 = 3;\n\nif (num1 == 2 &amp;&amp; num2 == 3) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>num</code> больше нуля и\n\t\tменьше <code>5</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>num</code> больше или равна\n\t\t<code>10</code> и меньше или равна <code>20</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>num1</code> равна или меньше\n\t\t<code>1</code>, а переменная <code>num2</code> больше\n\t\tили равна <code>3</code>.\n\t</p>\n</div>\n"
+  "title": "Ключи в цикле foreach в PHP",
+  "topic": "Циклы",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/loops/foreach-keys/",
+  "contentHTML": "\n<p>\n\tВ цикле <code>foreach</code> можно получать не\n\tтолько элементы перебираемого массива, но\n\tи ключи. В таком случае после as следует\n\tуказать такую конструкцию: <code>$key =&gt; $elem</code>.\n\tВ переменной <code>$key</code> будут хранится\n\tключи, а в переменной <code>$elem</code> - соответствующие\n\tэтим ключам элементы.\n</p>\n<p>\n\tЧтобы посмотреть на практике, как работать\n\tс ключами, давайте сделаем следующее - при\n\tкаждом проходе цикла будем выводить на экран\n\tключ массива и соответствующий ему элемент\n\tчерез дефис:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = ['a' =&gt; 1, 'b' =&gt; 2, 'c' =&gt; 3, 'd' =&gt; 4, 'e' =&gt; 5];\n\t\n\tforeach ($arr as $key =&gt; $elem) {\n\t\techo $key . '-' . $elem;\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['user1' =&gt; 30, 'user2' =&gt; 32, 'user3' =&gt; 33];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tС помощью цикла <code>foreach</code> выведите на\n\t\tэкран имена юзеров и соответствующие им возраста.\n\t</p>\n</div>\n"
 }

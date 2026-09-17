@@ -1,8 +1,8 @@
 {
   "number": 144,
-  "title": "Перебор массива циклом for-of в JavaScript",
-  "topic": "Циклы",
+  "title": "Функции округления в PHP",
+  "topic": "Математические функции",
   "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/for-of/",
-  "contentHTML": "\n<p>\n\tЦикл <code>for-of</code> позволяет последовательно\n\tперебирать элементы массивов.\n\tОн имеет следующий синтаксис:\n</p>\n<div>\n\t<code>for (let переменнаяДляЭлемента of массив) {\n\t/*\n\t\tВ переменнуюДляЭлемента по очереди\n\t\tбудут попадать элементы перебираемого массива.\n\t*/\n}</code>\n</div>\n<p>\n\tДавайте посмотрим на примере.\n\tПусть дан следующий массив:\n</p>\n<div>\n\t<code>let arr = [1, 2, 3, 4, 5];</code>\n</div>\n<p>\n\tПереберем этот массив циклом и\n\tвыведем его элементы в консоль:\n</p>\n<div>\n\t<code>for (let elem of arr) {\n\tconsole.log(elem);\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль все элементы\n\t\tследующего массива:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['a', 'b', 'c', 'd', 'e'];</code>\n\t</div>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/math/rounding/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/math/round/\"><code>round</code></a>\n\t<a href=\"/ru/php/manual/math/ceil/\"><code>ceil</code></a>\n\t<a href=\"/ru/php/manual/math/floor/\"><code>floor</code></a>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>379</code>.\n\t\tРезультат округлите до целых, до десятых,\n\t\tдо сотых.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>587</code>.\n\t\tОкруглите результат в большую и меньшую сторону,\n\t\tзапишите результаты округления в ассоциативный\n\t\tмассив с ключами <code>'floor'</code> и <code>'ceil'</code>.\n\t</p>\n</div>\n"
 }

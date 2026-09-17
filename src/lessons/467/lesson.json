@@ -1,8 +1,0 @@
-{
-  "number": 467,
-  "title": "Практика на создание списков ul на JavaScript",
-  "topic": "Практика",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/lists-creating/",
-  "contentHTML": "\n<div>\n\t<p>\n\t\tДан <code>ul</code>:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul id=\"elem\"&gt;&lt;/ul&gt;</code>\n\t</div>\n\t<p>\n\t\tДан массив. Вставьте элементы этого массива\n\t\tв конец <code>ul</code> так, чтобы каждый элемент\n\t\tстоял в своем <code>li</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tпо клику на любой из вставленных элементов\n\t\tна экран выводился текст этого элемента.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tпо клику на <code>li</code> ей в конец добавлялся\n\t\t<code>'!'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tпо повторное нажатие на <code>li</code> не приводило\n\t\tк добавлению второго <code>'!'</code>.\n\t</p>\n</div>\n"
-}

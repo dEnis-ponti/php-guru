@@ -1,8 +1,8 @@
 {
   "number": 256,
-  "title": "Нюансы коллбэков в JavaScript",
-  "topic": "Вложенные функции",
-  "inTopicNumber": 15,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/nested/callbacks-nuances/",
-  "contentHTML": "\n<p>\n\tКоллбэки не обязательно должны\n\tбыть анонимными функциями.\n\tПусть для примера у нас есть\n\tследующая функция:\n</p>\n<div>\n\t<code>function square(num) {\n\treturn num ** 2;\n}</code>\n</div>\n<p>\n\tДавайте с ее помощью возведем каждый элемент\n\tмассива в квадрат:\n</p>\n<div>\n\t<code>function square(num) {\n\treturn num * num;\n}\n\nlet result = each([1, 2, 3, 4, 5], square);\nconsole.log(result);</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью следующей функции\n\t\tвозведите все элементы массива\n\t\tв куб:\n\t</p>\n\t<div>\n\t\t<code>function cube(num) {\n\treturn num ** 3;\n}</code>\n\t</div>\n</div>\n"
+  "title": "Именованные карманы внутри регулярки PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 34,
+  "url": "https://code.mu/ru/php/book/prime/regular/expression-named-pockets/",
+  "contentHTML": "\n<p>\n\tВспомним, как мы пользовались карманами в\n\tсамом регулярном выражении:\n</p>\n<div>\n\t<code>&lt;?php\n\t$res = preg_replace('#([a-z])\\1#', '!', $str);\n?&gt;</code>\n</div>\n<p>\n\tИногда бывают ситуации, когда удобнее обращаться\n\tк карману не по его номеру, а по имени. Для\n\tэтого нам нужно дать карману имя:\n</p>\n<div>\n\t<code>&lt;?php\n\t$res = preg_replace('#(?&lt;letter&gt;[a-z])#', '!', $str);\n?&gt;</code>\n</div>\n<p>\n\tТеперь мы можем обратиться к этому карману\n\tчерез синтаксис <code>\\k&lt;name&gt;</code>, вот так:\n</p>\n<div>\n\t<code>&lt;?php\n\t$res = preg_replace('#(?&lt;letter&gt;[a-z])\\k&lt;letter&gt;#', '!', $str);\n?&gt;</code>\n</div>\n<p class=\"notice\">\n\tОписанные именованные карманы имеют еще несколько\n\tальтернативных синтаксисов: <code>(?P=name)</code>,\n\t<code>\\k'name'</code>, <code>\\k{name}</code>.\n</p>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = '12:59:59 12:59:12 09:45:09';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tНайдите все подстроки со временем, в которых\n\t\tчас совпадает с секундами.\n\t</p>\n</div>\n"
 }

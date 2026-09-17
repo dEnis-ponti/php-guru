@@ -1,8 +1,8 @@
 {
   "number": 146,
-  "title": "Цикл while в JavaScript",
-  "topic": "Циклы",
+  "title": "Модули в PHP",
+  "topic": "Математические функции",
   "inTopicNumber": 4,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/while/",
-  "contentHTML": "\n<p>\n\tЦикл <code>while</code> будет выполняться до тех пор,\n\tпока <i>истинно</i> выражение, переданное\n\tему параметром. Он позволяет выполнять\n\tпроизвольное количество итераций.\n\tВот его синтаксис:\n</p>\n<div>\n\t<code>while ( пока выражение истинно ) {\n\tвыполняем этот код циклически;\n\tв начале каждого цикла проверяем выражение в круглых скобках\n}</code>\n</div>\n<p>\n\tЦикл закончится, когда выражение перестанет\n\tбыть истинным. Если оно было ложным изначально\n\t- то он не выполнится ни разу.\n</p>\n<p>\n\tДавайте для примера последовательно выведем\n\tс помощью цикла <code>while</code> числа от одного\n\tдо пяти:\n</p>\n<div>\n\t<code>let i = 1;\n\nwhile (i &lt;= 5) {\n\tconsole.log(i);\n\ti++;\n}</code>\n</div>\n<p>\n\tА теперь сделаем обратный отсчет:\n</p>\n<div>\n\t<code>let i = 10;\n\nwhile (i &gt; 0) {\n\tconsole.log(i);\n\ti--;\n}</code>\n</div>\n<p>\n\tА теперь будем делить заданное число на\n\t<code>2</code> столько раз, пока результат не\n\tстанет меньше <code>10</code>:\n</p>\n<div>\n\t<code>let num = 500;\n\nwhile (num &gt; 10) {\n\tnum = num / 2;\n}\n\nconsole.log(num); // результат</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль числа от <code>1</code> до <code>100</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль числа от <code>11</code> до <code>33</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль числа от <code>100</code> до <code>1</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДано число <code>num</code> с неким начальным значением.\n\t\tУмножайте его на <code>3</code> столько раз, пока\n\t\tрезультат умножения не станет больше <code>1000</code>.\n\t\tКакое число получится? Посчитайте количество\n\t\tитераций, необходимых для этого.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/math/abs/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/math/abs/\"><code>abs</code></a>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные <code>$a</code> и <code>$b</code>.\n\t\tНайдите модуль разности <code>$a</code> и <code>$b</code>.\n\t\tПроверьте работу скрипта самостоятельно для\n\t\tразличных <code>$a</code> и <code>$b</code>.\n\t</p>\n</div>\n"
 }

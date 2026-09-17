@@ -1,8 +1,8 @@
 {
   "number": 70,
-  "title": "Длина массива в JavaScript",
-  "topic": "Массивы",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/arrays/length/",
-  "contentHTML": "\n<p>\n\tДлина массива находится с помощью\n\tсвойства <code>length</code>:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\nconsole.log(arr.length) // выведет 3</code>\n</div>\n<p>\n\tЗная длину массива, можно получить\n\tего последний элемент:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\nconsole.log(arr[arr.length - 1]) // выведет 'c'</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с произвольными элементами.\n\t\tВыведите на экран количество элементов в\n\t\tэтом массиве.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с произвольными элементами.\n\t\tВыведите на экран последний элемент\n\t\tэтого массива.\n\t</p>\n</div>\n"
+  "title": "Проверка на неравенство в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/conditions/inequality-checking/",
+  "contentHTML": "\n<p>\n\tСуществует также оператор <code>!=</code>, который\n\tнаоборот, проверяет на неравенство. Давайте\n\tдля примера проверим, что <code>test</code> переменная\n\tне равна <code>0</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = 1; // пусть значение переменной равно 1\n\t\n\tif ($test != 0) {\n\t\techo '+++'; // сработает это, так как переменная НЕ равна 0\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tПоменяем значение переменной:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = 0; // пусть значение переменной равно 0\n\t\n\tif ($test != 0) {\n\t\techo '+++';\n\t} else {\n\t\techo '---'; // сработает это, так как переменная равна 0\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте то, что переменная <code>$test</code>\n\t\tне равна <code>10</code>.\n\t</p>\n</div>\n"
 }

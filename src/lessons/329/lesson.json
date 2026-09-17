@@ -1,8 +1,8 @@
 {
   "number": 329,
-  "title": "Разность моментов",
-  "topic": "Время",
-  "inTopicNumber": 17,
-  "url": "https://code.mu/ru/javascript/book/prime/time/moments/difference-points/",
-  "contentHTML": "\n<p>\n\tДавайте найдем разность между двумя моментами\n\tвремени:\n</p>\n<div>\n\t<code>let date1 = new Date();\nlet date2 = new Date(2015, 4, 25, 12, 59, 59);\n\nconsole.log(date1 - date2); // разность в миллисекундах</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, сколько дней между <code>1</code> января\n\t\tи <code>10</code> сентября текущего года.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОпределите, сколько дней между <code>20</code>\n\t\tчислом текущего месяца и <code>10</code> числом\n\t\tследующего.\n\t</p>\n</div>\n"
+  "title": "Удаление кук в PHP",
+  "topic": "Cookies",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/cookie/removing/",
+  "contentHTML": "\n<p>\n\tВ PHP нет встроенного механизма для удаления\n\tкук. Поэтому удаляют куки хитрым способом\n\t- устанавливая время 'смерти' куки на текущий\n\tмомент:\n</p>\n<div>\n\t<code>&lt;?php\n\tsetcookie('test', '', time());\n?&gt;</code>\n</div>\n<p>\n\tУдаление куки приведет к изменению <code>$_COOKIE</code>\n\tтолько после перезагрузки страницы:\n</p>\n<div>\n\t<code>&lt;?php\n\tsetcookie('test', '', time());\n\tvar_dump($_COOKIE['test']); // первый раз выведет значение куки\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУдалите какую-нибудь куку. Обновите страницу\n\t\tи убедитесь, что она удалилась.\n\t</p>\n</div>\n"
 }

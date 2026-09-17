@@ -1,8 +1,0 @@
-{
-  "number": 465,
-  "title": "Проверка элементов в JavaScript",
-  "topic": "Манипулирование элементами",
-  "inTopicNumber": 11,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/elements-checking/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/matches/\"><code>matches</code></a>\n\t<a href=\"/ru/javascript/manual/dom/contains/\"><code>contains</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\" class=\"www\"&gt;&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте, является ли этот элемент элементом\n\t\tс классом <code>www</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан элемент. Проверьте, является ли этот\n\t\tэлемент абзацем.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДаны две переменные <code>elem1</code> и <code>elem2</code>,\n\t\tсодержащие два элемента:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem1\"&gt;\n\t&lt;p id=\"elem2\"&gt;&lt;/p&gt;\n&lt;/div&gt;</code>\n\t\t<code>let elem1 = document.querySelector('#elem1');\nlet elem2 = document.querySelector('#elem2');</code>\n\t</div>\n\t<p>\n\t\tПроверьте, является ли элемент из <code>elem2</code> потомком\n\t\tэлемента из <code>elem1</code>.\n\t</p>\n</div>\n"
-}

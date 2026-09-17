@@ -1,8 +1,8 @@
 {
   "number": 360,
-  "title": "Добавление анонимных обработчиков в цикле в JavaScript",
-  "topic": "Введение в DOM",
-  "inTopicNumber": 22,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/loop-anonymous-handlers/",
-  "contentHTML": "\n<p>\n\tВ качестве обработчиков, навешиваемых в цикле,\n\tможно использовать и анонимные функции.\n\tЭто делает код более компактным и избавляет\n\tнас от придумывания имени для функции, которая\n\tиспользуется только в одном месте.\n</p>\n<p>\n\tДавайте навесим на элементы\n\tанонимные обработчики:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', function() {\n\t\tconsole.log(this.textContent);\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;div&gt;1&lt;/div&gt;\n&lt;div&gt;2&lt;/div&gt;\n&lt;div&gt;3&lt;/div&gt;\n&lt;div&gt;4&lt;/div&gt;\n&lt;div&gt;5&lt;/div&gt;</code>\n\t\t<code>let divs = document.querySelectorAll('div');\n\nfor (let div of divs) {\n\tdiv.addEventListener('click', func);\n}\n\nfunction func() {\n\tthis.textContent++;\n}</code>\n\t</div>\n\t<p>\n\t\tСделайте функцию-обработчик анонимной.\n\t</p>\n</div>\n"
+  "title": "Подготовительные манипуляции для работы с SQL в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/database/preparatory-manipulations/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся работать с базами\n\tданных через PHP. Для этого прежде всего\n\tнеобходимо установить соединение с сервером\n\tбазы данных.\n</p>\n<p>\n\tДелается это с помощью функции <code>mysql_connect</code>,\n\tкоторая принимает <code>3</code> параметра: имя\n\tхоста (сервера), имя пользователя, под которым\n\tмы работаем с базой и пароль для этого пользователя.\n</p>\n<p>\n\tЕсли вы работаете на своем компьютере, то\n\tэто будут <code>localhost</code>, <code>root</code> и\n\tпароль в виде пустой строки (на некоторых\n\tсерверах он тоже может быть <code>root</code>).\n\tЕсли ваша база данных в интернете - то эти\n\tданные выдает вам хостинг.\n</p>\n<p>\n\tИтак, давайте установим соединение с базой данных:\n</p>\n<div>\n\t<code>&lt;?php\n\t$host = 'localhost'; // имя хоста\n\t$user = 'root';      // имя пользователя\n\t$pass = '';          // пароль\n\t$name = 'mydb';      // имя базы данных\n\t\n\t$link = mysqli_connect($host, $user, $pass, $name);\n?&gt;</code>\n</div>\n<p>\n\tЕсли указанные нами доступы правильные, то\n\tустановится соединение к базе данных. При\n\tэтом в переменную <code>$link</code> запишется\n\tспециальный объект соединения, который мы\n\tбудем использовать в дальнейшем для всех\n\tобращений к нашей базе данных.\n</p>\n"
 }

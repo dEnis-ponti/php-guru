@@ -1,8 +1,8 @@
 {
   "number": 159,
-  "title": "Область видимости в циклах JavaScript",
-  "topic": "Циклы",
-  "inTopicNumber": 17,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/scope/",
-  "contentHTML": "\n<p>\n\tДавайте посмотрим, какой областью видимости\n\tобладают переменные при работе с циклами.\n\tОбъявим какую-нибудь переменную внутри цикла:\n</p>\n<div>\n\t<code>for (let i = 1; i &lt;= 9; i++) {\n\tlet num = 3;\n\tconsole.log(num); // выведет 3\n}</code>\n</div>\n<p>\n\tЕсли же попытаться вывести эту переменную\n\tснаружи цикла, то мы получим ошибку:\n</p>\n<div>\n\t<code>for (let i = 1; i &lt;= 9; i++) {\n\tlet num = 3;\n}\n\nconsole.log(num); // выдаст ошибку</code>\n</div>\n<p>\n\tПри необходимости можно объявить переменную\n\tснаружи цикла - тогда она будет доступна\n\tкак внутри цикла, так и снаружи:\n</p>\n<div>\n\t<code>let num; // объявим переменную снаружи цикла\n\nfor (let i = 1; i &lt;= 9; i++) {\n\tnum = 3; // установим ей значение\n}\n\nconsole.log(num); // выведет 3</code>\n</div>\n"
+  "title": "Функции для HTML тегов в PHP",
+  "topic": "Строковые функции",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/string/tags/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/string/htmlspecialchars/\"><code>htmlspecialchars</code></a>\n\t<a href=\"/ru/php/manual/string/strip_tags/\"><code>strip_tags</code></a>\n</div>\t\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'aaa &lt;b&gt;bbb&lt;/b&gt; ccc';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tУдалите теги из этой строки.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = '\n\t\t&lt;p&gt;aaa&lt;/p&gt;\n\t\t&lt;b&gt;bbb&lt;/b&gt;\n\t\t&lt;s&gt;ccc&lt;/s&gt;\n\t\t&lt;i&gt;ddd&lt;/i&gt;\n\t';\n?&gt;</code>\n\t</div>\n\t<p>\n\t</p><p>\n\t\tУдалите все теги из этой строки,\n\t\tкроме тегов <code>b</code> и <code>i</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'aaa &lt;b&gt;bbb&lt;/b&gt; &lt;i&gt;ccc&lt;/i&gt;';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tВыведите ее на экран так,\n\t\tчтобы теги не преобразовались\n\t\tв команды браузера.\n\t</p>\n</div>\n"
 }

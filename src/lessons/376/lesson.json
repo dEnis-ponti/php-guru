@@ -1,8 +1,8 @@
 {
   "number": 376,
-  "title": "Удаление CSS классов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-removing/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/classList/remove/\"><code>classList.remove</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem\" class=\"www ggg zzz\"&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tУдалите у него класс <code>www</code> и класс <code>zzz</code>.\n\t</p>\n</div>\n"
+  "title": "Сортировка записей через SQL запрос в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 20,
+  "url": "https://code.mu/ru/php/book/prime/database/notes-sorting/",
+  "contentHTML": "\n<p>\n\tС помощью команды <code>ORDER BY</code> можно сортировать\n\tстроки результата.\n</p>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tВыберем из нашей таблицы <code>users</code> всех\n\tюзеров и отсортируем их по возрасту от меньшего\n\tк большему:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users ORDER BY age\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tПоменяем порядок сортировки с помощью команды\n\t<code>DESC</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users ORDER BY age DESC\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tВыберем всех юзеров с зарплатой <code>500</code>\n\tи отсортируем их по возрасту от меньшего\n\tк большему:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users WHERE salary=500 ORDER BY age\";\n?&gt;</code>\n</div>\n\n<h2>Пример <span ⋯n=\"sect\"></span></h2>\n<p>\n\tМожно сортировать не по одному полю, а по\n\tнескольким. Давайте для примера выберем всех\n\tюзеров и отсортируем их сначала по возрастанию\n\tвозраста, а юзеров с одинаковыми возрастами\n\tотсортируем по возрастанию зарплаты:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT * FROM users ORDER BY age, salary\";\n?&gt;</code>\n</div>\n\n<h2>Практические задачи</h2>\n<div>\n\t<p>\n\t\tДостаньте всех юзеров и отсортируйте их по\n\t\tвозрастанию зарплаты.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДостаньте всех юзеров и отсортируйте их по\n\t\tубыванию зарплаты.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДостаньте всех юзеров и отсортируйте их по имени.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДостаньте юзеров с зарплатой <code>500</code> и\n\t\tотсортируйте их по возрасту.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДостаньте всех юзеров и отсортируйте их по\n\t\tимени и по зарплате.\n\t</p>\n</div>\n"
 }

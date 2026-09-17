@@ -1,8 +1,8 @@
 {
   "number": 154,
-  "title": "Необязательность скобок в циклах в JavaScript",
-  "topic": "Циклы",
-  "inTopicNumber": 12,
-  "url": "https://code.mu/ru/javascript/book/prime/loops/braces-optionality/",
-  "contentHTML": "\n<p>\n\tВ циклах фигурные скобки не обязательны.\n\tЕсли их опустить, то цикл выполнит\n\tтолько одну строку под ним.\n</p>\n<p>\n\tДавайте посмотрим на примере. Пусть у нас\n\tесть некоторый цикл с фигурными скобками:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++) {\n\tconsole.log(i); // выведет числа от 0 до 9\n}</code>\n</div>\n<p>\n\tОпустим фигурные скобки - и результат от\n\tэтого не изменится:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++)\n\tconsole.log(i); // выведет числа от 0 до 9</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код\n\t\tбез фигурных скобок:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];\n\nfor (let elem of arr) {\n\tconsole.log(elem);\n}</code>\n\t</div>\n</div>\n"
+  "title": "Очистка концов строки в PHP",
+  "topic": "Строковые функции",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/string/trimming/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/string/trim/\"><code>trim</code></a>\n\t<a href=\"/ru/php/manual/string/ltrim/\"><code>ltrim</code></a>\n\t<a href=\"/ru/php/manual/string/rtrim/\"><code>rtrim</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка. Очистите ее от концевых пробелов.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'/php/'</code>. Сделайте из нее\n\t\tстроку <code>'php'</code>, удалив концевые слеши.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'text text text.'</code>.\n\t\tВ конце этой строки может быть точка, а может\n\t\tи не быть. Сделайте так, чтобы в конце этой\n\t\tстроки гарантировано стояла точка. To есть:\n\t\tесли этой точки нет - ее надо добавить, а\n\t\tесли есть - ничего не делать. Задачу решите\n\t\tчерез <code>rtrim</code> без всяких ифов.\n\t</p>\n</div>\n"
 }

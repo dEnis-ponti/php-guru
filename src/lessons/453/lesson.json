@@ -1,8 +1,0 @@
-{
-  "number": 453,
-  "title": "Задержка перед выполнением в JavaScript",
-  "topic": "Таймеры",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/timers/delay/",
-  "contentHTML": "\n<p>\n\tДавайте теперь разберем функцию <code>setTimeout</code>,\n\tкоторая позволяет сделать задержку перед\n\tзапуском кода. Эта задержка, в отличии от\n\tфункции setInterval, случится только один раз.\n</p>\n<p>\n\tПервым параметром <code>setTimeout</code> принимает\n\tисходный код функции, а вторым - задержку\n\tв миллисекундах перед запуском этой функции.\n</p>\n<p>\n\tПосмотрим работу функции на каком-нибудь\n\tпримере. Пусть у нас есть вот такая кнопка:\n</p>\n<div>\n\t<code>&lt;input type=\"submit\" id=\"elem\"&gt;</code>\n</div>\n<p>\n\tПолучим ссылку на нашу\n\tкнопку в переменную:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');</code>\n</div>\n<p>\n\tДавайте теперь сделаем так, чтобы по нажатию на\n\tкнопку на экран вывелся <code>alert</code>, но\n\tне сразу, а через <code>3</code> секунды после нажатия:\n</p>\n<div>\n\t<code>elem.addEventListener('click', function() {\n\tsetTimeout(function() {\n\t\talert('!');\n\t}, 3000);\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДан абзац. Напишите код, который выведет\n\t\tсообщение в этот абзац через <code>10</code> секунд\n\t\tпосле загрузки страницы.\n\t</p>\n</div>\n"
-}

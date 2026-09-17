@@ -1,8 +1,8 @@
 {
   "number": 211,
-  "title": "Применение return в циклах в JavaScript",
-  "topic": "Пользовательские функции",
-  "inTopicNumber": 10,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-loop-applying/",
-  "contentHTML": "\n<p>\n\tTo, что <code>return</code> расположен внутри цикла,\n\tне всегда может быть ошибкой. В следующем\n\tпримере сделана функция, которая определяет,\n\tсколько первых элементов массива нужно сложить,\n\tчтобы сумма стала больше или равна <code>10</code>:\n</p>\n<div>\n\t<code>function func(arr) {\n\tlet sum = 0;\n\t\n\tfor (let i = 0; i &lt; arr.length; i++) {\n\t\tsum += arr[i];\n\t\t\n\t\t// Если сумма больше или равна 10:\n\t\tif (sum &gt;= 10) {\n\t\t\treturn i + 1; // выходим из цикла и из функции\n\t\t}\n\t}\n}\n\nlet res = func([1, 2, 3, 4, 5]);\nconsole.log(res);</code>\n</div>\n<p>\n\tА в следующем примере сделана функция, которая\n\tвычисляет, сколько целых чисел, начиная с\n\t<code>1</code>, нужно сложить, чтобы результат\n\tбыл больше <code>100</code>:\n</p>\n<div>\n\t<code>function func() {\n\tlet sum = 0;\n\tlet i = 1;\n\t\n\twhile (true) { // бесконечный цикл\n\t\tsum += i;\n\t\t\n\t\tif (sum &gt;= 100) {\n\t\t\treturn i; // цикл крутится пока не выйдет тут\n\t\t}\n\t\t\n\t\ti++;\n\t}\n}\n\nconsole.log( func() );</code>\n</div>\n<div>\n\t<p>\n\t\tНапишите функцию, которая параметром будет\n\t\tпринимать число и делить его на <code>2</code>\n\t\tстолько раз, пока результат не станет меньше\n\t\t<code>10</code>. Пусть функция возвращает количество\n\t\tитераций, которое потребовалось для достижения\n\t\tрезультата.\n\t</p>\n</div>\n"
+  "title": "Внутренние переменные функций в PHP",
+  "topic": "Область видимости",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/scope/inner-variables/",
+  "contentHTML": "\n<p>\n\tПеременные, объявленные внутри функции,\n\tне видны снаружи. Давайте посмотрим\n\tна примере. Пусть у нас есть\n\tследующая переменная:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func()\n\t{\n\t\t$num = 1;\n\t}\n?&gt;</code>\n</div>\n<p>\n\tДавайте попытаемся вывести\n\tпеременную <code>$num</code> снаружи\n\tфункции:\n</p>\n<div>\n\t<code>&lt;?php\n\tfunction func()\n\t{\n\t\t$num = 1;\n\t}\n\t\n\tfunc();\n\techo $num; // ошибка\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tРасскажите, каким будет\n\t\tрезультат выполнения кода:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tfunction func()\n\t{\n\t\t$aaa = '!!!';\n\t}\n\t\n\tfunc();\n\techo $aaa;\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tРасскажите, каким будет\n\t\tрезультат выполнения кода:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tfunction func($aaa)\n\t{\n\t\t$aaa = 222;\n\t}\n\t\n\tfunc(111);\n\techo $aaa;\n?&gt;</code>\n\t</div>\n</div>\n"
 }

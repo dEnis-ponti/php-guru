@@ -1,8 +1,8 @@
 {
   "number": 259,
-  "title": "Доступ к внешним переменным функций в JavaScript",
-  "topic": "Замыкания",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/closures/outer-variables-access/",
-  "contentHTML": "\n<p>\n\tДавайте рассмотрим следующий код:\n</p>\n<div>\n\t<code>let num = 1; // задаем значение переменной\n\nfunction func() {\n\tconsole.log(num); // выводим его в консоль\n}\n\nfunc(); // вызываем функцию</code>\n</div>\n<p>\n\tКак я уже упоминал ранее, значение переменной\n\tне обязательно должно быть перед определением\n\tфункции, главное, чтобы оно стояло перед\n\tее вызовом:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log(num);\n}\n\nlet num = 1;\nfunc();</code>\n</div>\n<p>\n\tНа самом деле это не совсем так. Наша функция\n\tдаже до своего вызова знает значение переменной\n\t<code>num</code>:\n</p>\n<div>\n\t<code>let num = 1;\n\nfunction func() {\n\tconsole.log(num); // функция уже знает, что num = 1\n}</code>\n</div>\n<p>\n\tВот более сложный пример:\n</p>\n<div>\n\t<code>let num = 1; // функция в этот момент узнает, что num = 1\n\nfunction func() {\n\tconsole.log(num);\n}\n\nnum = 2; // функция в этот момент узнает, что num = 2</code>\n</div>\n<p>\n\tДобавим вызовы функции:\n</p>\n<div>\n\t<code>let num = 1; // функция в этот момент узнает, что num = 1\nfunc(); // выведет 1\n\nfunction func() {\n\tconsole.log(num);\n}\n\nfunc(); // выведет 1\nnum = 2; // функция в этот момент узнает, что num = 2\nfunc(); // выведет 2</code>\n</div>\n<p>\n\tЕще раз: на самом деле функция знает значения\n\tвнешних переменных, даже не будучи вызванной.\n</p>\n"
+  "title": "Просмотр назад в регулярках PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 37,
+  "url": "https://code.mu/ru/php/book/prime/regular/viewing-back/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы разобрали просмотр вперед.\n\tАналогичным образом есть <dfn>позитивный просмотр\n\tназад</dfn> - <code>(?&lt;= )</code>. В следующем\n\tпримере замена произойдет, только если перед\n\t<code>'aaa'</code> стоит <code>'x'</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tpreg_replace('#(?&lt;=x)aaa#', '!', 'xaaa'); // вернет 'x!'\n?&gt;</code>\n</div>\n<p>\n\tИ есть также <dfn>негативный просмотр назад</dfn>\n\t- <code>(?&lt;! )</code>. В следующем примере замена\n\tпроизойдет, только если перед <code>'aaa'</code>\n\tне стоит <code>'x'</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tpreg_replace('#(?&lt;!x)aaa#', '!', 'baaa'); // вернет 'b!'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДана строка с переменными:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = '$aaa $bbb $ccc';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите массив имен переменных из этой строки\n\t\t(без доллара).\n\t</p>\n</div>\n"
 }

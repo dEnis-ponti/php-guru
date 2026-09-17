@@ -1,8 +1,8 @@
 {
   "number": 300,
-  "title": "Пропуск элементов массива при деструктуризации в JavaScript",
-  "topic": "Деструктуризация",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/skip-elements/",
-  "contentHTML": "\n<p>\n\tМожно начать записывать в переменные не сначала\n\tмассива, а пропустить некоторые значения.\n\tДавайте, к примеру, пропустим год, а месяц\n\tи день запишем в переменные. Для этого при\n\tуказании переменных перед первой переменной\n\tпоставим запятую, вот так: <code>[, month, day]</code>:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31];\nlet [, month, day] = arr;\n\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 31</code>\n</div>\n<p>\n\tМожно пропустить не одно значение, а несколько:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31];\nlet [,, day] = arr;\n\nconsole.log(day);   // выведет 31</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде части массива записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['John', 'Smit', 'development', 'programmer', 2000];\n\nlet department = arr[2];\nlet position   = arr[3];</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+  "title": "Скрытие формы после отправки в PHP",
+  "topic": "Формы",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/php/book/prime/forms/hiding-after-submit/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть форма, в которую вводятся\n\tдва числа. Пусть также после отправки формы\n\tмы выводим на экран сумму этих чисел:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;input name=\"test1\"&gt;\n\t&lt;input name=\"test2\"&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;\n\n&lt;?php\n\tif (!empty($_GET)) {\n\t\techo $_GET['test1'] + $_GET['test2'];\n\t}\n?&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы форма пряталась\n\tпосле отправки. Для этого код формы нужно\n\tразместить внутри условия:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (empty($_GET)) {\n?&gt;\n\t&lt;form action=\"\" method=\"GET\"&gt;\n\t\t&lt;input name=\"test1\"&gt;\n\t\t&lt;input name=\"test2\"&gt;\n\t\t&lt;input type=\"submit\"&gt;\n\t&lt;/form&gt;\n&lt;?php\n\t} else {\n\t\techo $_GET['test1'] + $_GET['test2'];\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью формы спросите имя пользователя.\n\t\tПосле отправки формы поприветствуйте пользователя\n\t\tпо имени, а форму уберите.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 287,
-  "title": "Свертка массива на JavaScript",
-  "topic": "Перебирающие методы",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/enumeration/reduce/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/reduce/\"><code>reduce</code></a>\n\t<a href=\"/ru/javascript/manual/array/reduceRight/\"><code>reduceRight</code></a>\n</div>\n"
+  "title": "Вставка PHP переменной в HTML код",
+  "topic": "Формирование строк",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/php/book/prime/forming/variable-output/",
+  "contentHTML": "\n<p>\n\tПусть теперь у нас есть некоторый абзац,\n\tвыше которого определена переменная PHP:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'text';\n?&gt;\n&lt;p&gt;text&lt;/p&gt;</code>\n</div>\n<p>\n\tМы можем выполнить вставку нашей переменной\n\tвовнутрь абзаца:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'text';\n?&gt;\n&lt;p&gt;&lt;?php echo $str; ?&gt;&lt;/p&gt;</code>\n</div>\n<p>\n\tА можем упросить вставку переменной, используя\n\tкороткий PHP тег:\n</p>\n<div>\n\t<code>&lt;?php\n\t$str = 'text';\n?&gt;\n&lt;p&gt;&lt;?= $str ?&gt;&lt;/p&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДаны три переменные:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str1 = 'text1';\n\t$str2 = 'text2';\n\t$str3 = 'text3';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tТакже даны три абзаца:\n\t</p>\n\t<div>\n\t\t<code>&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tВыполните вставку текста переменных в соответствующие\n\t\tабзацы.\n\t</p>\n</div>\n"
 }

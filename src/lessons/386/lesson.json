@@ -1,8 +1,8 @@
 {
   "number": 386,
-  "title": "Нахождение родителей элементов в JavaScript",
-  "topic": "Поиск",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/searching/elements-parents/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/parentElement/\"><code>parentElement</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент <code>#elem</code>:\n\t</p>\n\t<div>\n\t\t<code>&lt;div&gt;\n\t&lt;ul&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t\t&lt;li id=\"elem\"&gt;text&lt;/li&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;/ul&gt;\n&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tНайдите его родителя и задайте ему красную\n\t\tграницу.\n\t</p>\n</div>\n"
+  "title": "Несколько потомков в родственных связях в PHP",
+  "topic": "Организация БД",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/database/organization/several-descendants/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке отец мог иметь только\n\tодного сына. Это достигалось за счет того,\n\tчто у отца была связь <code>son_id</code>.\n</p>\n<p>\n\tПусть теперь отец может иметь несколько сыновей.\n\tВ этом случае мы по-прежнему можем сделать\n\tтолько одну таблицу, которая будет связана\n\tсама с собой. Toлько в поле связи будем хранить\n\tне <code>id</code> сына, а <code>id</code> отца. В этом\n\tслучае несколько юзеров смогут сослаться\n\tна своего отца - и тем самым отец будет иметь\n\tнесколько сыновей:\n</p>\n<div>\n\t<table>\n\t\t<caption>users</caption>\n\t\t<tbody><tr>\n\t\t\t<th>id</th>\n\t\t\t<th>name</th>\n\t\t\t<th>father_id</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>1</td>\n\t\t\t<td>user1</td>\n\t\t\t<td>3</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2</td>\n\t\t\t<td>user2</td>\n\t\t\t<td>3</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>3</td>\n\t\t\t<td>user3</td>\n\t\t\t<td>4</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>4</td>\n\t\t\t<td>user4</td>\n\t\t\t<td>null</td>\n\t\t</tr>\n\t</tbody></table>\n</div>\n<p>\n\tПолучить юзера вместе с его отцом можно следующим\n\tобразом:\n</p>\n<div>\n\t<code>SELECT\n\tusers.name as user_name,\n\tfathers.name as father_name\nFROM\n\tusers\nLEFT JOIN users as fathers ON fathers.id=users.father_id</code>\n</div>\n<div>\n\t<p>\n\t\tПусть у нас есть юзеры. Каждый юзер имеет\n\t\tотца и мать. Распишите структуру хранения.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНапишите запрос, который достанет юзера вместе\n\t\tс его отцом и матерью.\n\t</p>\n</div>\n"
 }

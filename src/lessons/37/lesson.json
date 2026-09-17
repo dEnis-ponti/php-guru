@@ -1,8 +1,8 @@
 {
   "number": 37,
-  "title": "Значение NaN",
+  "title": "Автоматическое преобразование к строке в PHP",
   "topic": "Основы",
   "inTopicNumber": 37,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/NaN/",
-  "contentHTML": "\n<p>\n\tЗначение <code>NaN</code> (<span>Not-A-Number</span>)\n\tобозначает <dfn>не число</dfn>. Такое значение\n\tполучается тогда, когда вы пытаетесь делать\n\tматематические операции не с числами, а с\n\tчем-то другим. К примеру, такое значение даст\n\tпопытка умножить строку на число:\n</p>\n<div>\n\t<code>alert('abc' * 3); // выведет NaN</code>\n</div>\n<p>\n\tЛюбые операции с <code>NaN</code> приводят к тому,\n\tчто результатом все равно остается <code>NaN</code>:\n</p>\n<div>\n\t<code>alert(NaN + 1); // выведет NaN</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте две строки. Перемножьте их друг\n\t\tна друга. Выведите результат умножения на экран.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/conversion-to-string/",
+  "contentHTML": "\n<p>\n\tАналогичное преобразование будет происходить\n\tс числами, над которыми мы пытаемся выполнить\n\tоперацию, разрешенную только для строк:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 1;\n\t$b = 2;\n\t\n\techo $a . $b; // выведет '12'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДаны три переменные:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$a = 1;\n\t$b = 2;\n\t$c = 3;\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tСложите значения этих\n\t\tпеременных как строки.\n\t</p>\n</div>\n"
 }

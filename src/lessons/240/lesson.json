@@ -1,8 +1,8 @@
 {
   "number": 240,
-  "title": "Объект с анонимными функциями в JavaScript",
-  "topic": "Типы функций",
-  "inTopicNumber": 16,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/types/anonymous-functions-object/",
-  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы делали массив,\n\tсостоящий из функций. Давайте теперь вместо\n\tмассива сделаем объект с ключами, значениями\n\tкоторых будут функции:\n</p>\n<div>\n\t<code>let obj = {\n\tfunc1: function() {console.log(1)},\n\tfunc2: function() {console.log(2)},\n\tfunc3: function() {console.log(3)},\n};</code>\n</div>\n<p>\n\tВоспользуемся нашим объектом:\n</p>\n<div>\n\t<code>let obj = {\n\tfunc1: function() {console.log(1)},\n\tfunc2: function() {console.log(2)},\n\tfunc3: function() {console.log(3)},\n};\n\nobj.func1(); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте объект с тремя функциями. Пусть\n\t\tпервая возвращает через <code>return</code> число\n\t\t<code>1</code>, вторая - число <code>2</code>, третья\n\t\t- число <code>3</code>. С помощью созданных функций\n\t\tвыведите в консоль сумму возвращаемых чисел.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПереберите созданный объект циклом и выведите\n\t\tрезультаты работы функций в консоль.\n\t</p>\n</div>\n"
+  "title": "Конец или начало слова в регулярках PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 18,
+  "url": "https://code.mu/ru/php/book/prime/regular/words-boundary/",
+  "contentHTML": "\n<p>\n\tКоманда <code>\\b</code> обозначает начало или конец\n\tслова, а <code>\\B</code>, соответственно, - не\n\tначало и не конец слова. Что такое слово?\n\tНа первый взгляд кажется, что это нечто,\n\tограниченное пробелами, но это не совсем так.\n</p>\n<p>\n\tПосмотрите на следующую строку: <code>house\n\twith fence</code>. Подстрока <code>'with'</code> -\n\tэто слово (по обоим краям пробелы), однако\n\tи <code>'house'</code>, и <code>'fence'</code> тоже слова,\n\tкоторые стоят в начале и в конце строки.\n</p>\n<p>\n\tДавайте посмотрим на практическое применение\n\tданной команды.\n</p>\n<p>\n\tВ следующем примере шаблон поиска такой:\n\t<i>начало слова, маленькие латинские буквы\n\tодин или более раз, конец слова</i>. Таким\n\tобразом, регулярка найдет все слова и заменит\n\tих на <code>'!'</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\techo preg_replace('#\\b[a-z]+\\b#', '!', 'axx bxx xxx exx'); // выведет '! ! ! !'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДана строка:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$str = 'aaa xaa aaa xbb aaa';\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tНапишите регулярку, которая найдет строки\n\t\tпо шаблону: <i>буква <code>'x'</code> в начале\n\t\tслова</i>.\n\t</p>\n</div>\n"
 }

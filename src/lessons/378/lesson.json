@@ -1,8 +1,8 @@
 {
   "number": 378,
-  "title": "Чередование CSS классов в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 12,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-toggling/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/classList/toggle/\"><code>classList.toggle</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент. Добавьте ему класс <code>www</code>,\n\t\tесли его нет и удалите - если есть.\n\t</p>\n</div>\n"
+  "title": "Подсчет количества через SQL запрос в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/php/book/prime/database/quantity-counting/",
+  "contentHTML": "\n<p>\n\tС помощью команды <code>COUNT</code> можно подсчитать\n\tколичество строк в выборке.\n</p>\n<p>\n\tДавайте, например, подсчитаем всех юзеров\n\tв таблице:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT COUNT(*) FROM users\";\n?&gt;</code>\n</div>\n<p>\n\tА теперь подсчитаем всех, у кого зарплата\n\tравна <code>900</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"SELECT COUNT(*) FROM users WHERE salary=900\";\n?&gt;</code>\n</div>\n"
 }

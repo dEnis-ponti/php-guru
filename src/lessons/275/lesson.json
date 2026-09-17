@@ -1,8 +1,8 @@
 {
   "number": 275,
-  "title": "Работа с рекурсией в JavaScript",
-  "topic": "Рекурсия",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/intro/",
-  "contentHTML": "\n<p>\n\tВ программировании есть такое понятие, как\n\t<dfn>рекурсия</dfn> - это когда функция вызывает\n\tсама себя. Давайте посмотрим на примере.\n\tВыведем с помощью рекурсии числа от <code>1</code>\n\tдо <code>10</code>:\n</p>\n<div>\n\t<code>let i = 1;\n\nfunction func(){\n\tconsole.log(i);\n\ti++;\n\t\n\tif (i &lt;= 10){\n\t\tfunc(); // здесь функция вызывает сама себя\n\t}\n}\nfunc();</code>\n</div>\n<p>\n\tДавайте обсудим, как работает этот код.\n</p>\n<p>\n\tУ нас есть глобальная переменная <code>i</code>\n\tи функция <code>func</code>, внутри которой в консоль\n\tвыводится содержимое переменной <code>i</code>,\n\tа затем делается <code>++</code>.\n</p>\n<p>\n\tЕсли наша переменная <code>i</code> меньше или\n\tравна <code>10</code>, то функция вызывается повторно.\n\tТак как переменная <code>i</code> - глобальная,\n\tто при каждом новом вызове функции в ней\n\tбудет заданное при предыдущем вызове значение\n\tпеременной <code>i</code>.\n</p>\n<p>\n\tПолучится, что функция будет вызывать сама\n\tсебя до тех пор, пока <code>i</code> не станет\n\tбольше <code>10</code>.\n</p>\n<p>\n\tУчтите, что в нашем случае нельзя функцию\n\tзапустить без <code>if</code> - если это сделать,\n\tто получится бесконечный вызов функций.\n</p>\n"
+  "title": "Вставка элементов массивов в цикле в PHP",
+  "topic": "Формирование строк",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/php/book/prime/forming/loop-arrays-insertion/",
+  "contentHTML": "\n<p>\n\tМожно также вставлять элементы при переборе\n\tмассивов циклом:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [1, 2, 3, 4, 5];\n\t\n\tforeach ($arr as $elem) {\n\t\techo \"xxx $elem yyy\";\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tУпростите следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['a' =&gt; 1, 'b' =&gt; 2, 'c' =&gt; 3];\n\n\tforeach ($arr as $key =&gt; $elem) {\n\t\techo 'pair: ' . $elem . ' ' . $key . '&lt;br&gt;';\n\t}\n?&gt;</code>\n\t</div>\n</div>\n"
 }

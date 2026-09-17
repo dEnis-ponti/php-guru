@@ -1,8 +1,8 @@
 {
   "number": 38,
-  "title": "Infinity и -Infinity в JavaScript",
+  "title": "Нюансы преобразования к строке в PHP",
   "topic": "Основы",
   "inTopicNumber": 38,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/infinity/",
-  "contentHTML": "\n<p>\n\tЗначения <code>Infinity</code> и <code>-Infinity</code>\n\tобозначают соответственно бесконечность и\n\tминус бесконечность. Такие значения получаются,\n\tесли какое-то число поделить на ноль - в\n\tэтом случае JavaScript не выдает ошибку,\n\tкак в других языках программирования, а возвращает\n\tэти значения:\n</p>\n<div>\n\t<code>alert( 1 / 0); // выведет Infinity\nalert(-1 / 0); // выведет -Infinity</code>\n</div>\n<div>\n\t<p>\n\t\tПоделите число <code>10</code> на <code>0</code>. Выведите\n\t\tрезультат на экран.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПоделите число <code>-10</code> на <code>0</code>. Выведите\n\t\tрезультат на экран.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/nuances-to-string/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы научились\n\tскладывать числа как строки.\n\tПри таком сложении, однако, есть нюансы,\n\tкогда складываются не переменные,\n\tа сразу числа.\n</p>\n<p>\n\tДело в том, что точка используется не\n\tтолько для сложения строк, но и для\n\tотделения дробной части от целой.\n</p>\n<p>\n\tЕсли вокруг точки поставить пробелы,\n\tто проблем не будет:\n</p>\n<div>\n\t<code>&lt;?php\n\techo 1 . 2; // выведет '12'\n?&gt;</code>\n</div>\n<p>\n\tА если убрать пробелы вокруг точки,\n\tто мы получим дробь, а не сложение строк:\n</p>\n<div>\n\t<code>&lt;?php\n\techo 1.2; // выведет 1.2\n?&gt;</code>\n</div>\n<p>\n\tИз-за таких нюансов можно легко получить\n\tошибку, если с одной стороны точки поставить\n\tпробел, а с другой - нет:\n</p>\n<div>\n\t<code>&lt;?php\n\techo 1. 2; // выдаст ошибку\n?&gt;</code>\n</div>\n<p>\n\tС переменными, однако, такой проблемы не будет:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 1;\n\t$b = 2;\n\t\n\techo $a.$b; // выведет '12', а не ошибку\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tАвтор кода хотел сложить\n\t\tчисла <code>3</code> и <code>4</code>\n\t\tкак строки:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\techo 3.4;\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tКод, однако, работает неверно.\n\t\tИсправьте ошибку автора кода.\n\t</p>\n</div>\n"
 }

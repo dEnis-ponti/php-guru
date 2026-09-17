@@ -1,8 +1,8 @@
 {
   "number": 98,
-  "title": "Отличаем массивы от объектов в JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 19,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/differ-arrays-objects/",
-  "contentHTML": "\n<p>\n\tКак было указано выше, оператор <code>typeof</code>\n\tне позволяет различать массивы и объекты.\n\tИногда, однако, это необходимо сделать.\n\tНа помощь придет функция <code>Array.isArray()</code>:\n</p>\n<div>\n\t<code>console.log( Array.isArray([]) ); // выведет true\nconsole.log( Array.isArray({}) ); // выведет false</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( Array.isArray([1, 2, 3]) );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( Array.isArray({x: 1, y: 2, z: 3}) );</code>\n\t</div>\n</div>\n"
+  "title": "Необязательность default в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 32,
+  "url": "https://code.mu/ru/php/book/prime/conditions/default-optionality/",
+  "contentHTML": "\n<p>\n\tБлок <code>default</code> является необязательным.\n\tДавайте его уберем из предыдущего кода:\n</p>\n<div>\n\t<code>&lt;?php\n\t$num = 1;\n\t\n\tswitch ($num) {\n\t\tcase 1:\n\t\t\techo 'variant 1';\n\t\tbreak;\n\t\tcase 2:\n\t\t\techo 'variant 2';\n\t\tbreak;\n\t\tcase 3:\n\t\t\techo 'variant 3';\n\t\tbreak;\n\t}\n?&gt;</code>\n</div>\n"
 }

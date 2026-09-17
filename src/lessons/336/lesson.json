@@ -1,8 +1,8 @@
 {
   "number": 336,
-  "title": "Сравнение даты без года в JavaScript",
-  "topic": "Время",
-  "inTopicNumber": 24,
-  "url": "https://code.mu/ru/javascript/book/prime/time/comparison-without-year/",
-  "contentHTML": "\n<p>\n\tНеобязательно сравнивать года. Дата может\n\tсостоять просто из месяца и дня:\n</p>\n<div>\n\t<code>let date1 = '12-01';\nlet date2 = '11-01';\n\nconsole.log(date1 &gt; date2);</code>\n</div>\n<div>\n\t<p>\n\t\tНапишите код, который сравнит две приведенные\n\t\tниже даты и выведет сообщение о том, какая\n\t\tиз них больше:\n\t</p>\n\t<div>\n\t\t<code>let date1 = '09-21';\nlet date2 = '09-23';</code>\n\t</div>\n</div>\n"
+  "title": "Преимущества абсолютного пути в PHP",
+  "topic": "Файловая система",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/fs/absolute-paths-advantages/",
+  "contentHTML": "\n<p>\n\tИспользование абсолютного пути удобно, когда\n\tфайл с нашим скриптом и прочитываемый файл\n\tнаходятся в подпапках нашего сайта.\n</p>\n<p>\n\tДавайте посмотрим на примере. Пусть у нас\n\tесть следующая структура файлов:\n</p>\n<div><div><ul><li>/script/<ul><li>index.php</li></ul></li><li>/directory/<ul><li>test.txt</li></ul></li></ul></div></div>\n<p>\n\tПрочитаем наш файл, используя относительный путь:\n</p>\n<div>\n\t<code>&lt;?php\n\techo file_get_contents('../directory/test.txt');\n?&gt;</code>\n</div>\n<p>\n\tА теперь прочитаем наш файл, используя абсолютный\n\tпуть:\n</p>\n<div>\n\t<code>&lt;?php\n\t$root = $_SERVER['DOCUMENT_ROOT'];\n\techo file_get_contents($root . '/directory/test.txt');\n?&gt;</code>\n</div>\n<p>\n\tВо втором случае, даже если мы переместим\n\tфайл со скриптом в другое место, путь к файлу\n\tне придется менять, ведь он задается от корня\n\tсайта.\n</p>\n"
 }

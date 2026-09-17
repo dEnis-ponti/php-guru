@@ -1,8 +1,8 @@
 {
   "number": 398,
-  "title": "Работа с текстареа в JavaScript",
-  "topic": "Формы",
-  "inTopicNumber": 1,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/form/textarea/",
-  "contentHTML": "\n<p>\n\tВ данном разделе учебника мы изучим\n\tработу с более сложными возможностями форм.\n\tНачнем изучение с тега <a href=\"/ru/markup/manual/html/tag/textarea/\"><code>textarea</code></a>,\n\tпредставляющего собой многострочное поле ввода.\n</p>\n<p>\n\tПри работе с данным тегом есть некоторый\n\tнюанс. Суть в следующем: текст, который будет\n\tстоять в теге по умолчанию, располагается\n\tмежду открывающем и закрывающем тегом <code>textarea</code>:\n</p>\n<div>\n\t<code>&lt;textarea id=\"elem\"&gt;text&lt;/textarea&gt;</code>\n</div>\n\t<p>\n\t\t<span></span>:\n\t</p>\n\t<div>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<iframe data-e=\"iframe\" srcdoc=\"<!DOCTYPE html>\n\t<head>\n\t\t<base target=&quot;_blank&quot;>\n\t\t<meta charset=&quot;utf-8&quot;>\n\t\t<meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;>\n\t\t\n\t\t<style>\n\t\t\t\n\t\t</style>\n\t\t<style>\n\t\t\t\n\t\t</style>\n\t</head>\n\t<body>\n\t\t\n\t\t<textarea id=&quot;elem&quot;>text</textarea>\n\t\t\n\t\t<script>\n\t\t\t\n\t\t\t\n\t\t</script>\n\t</body>\n</html>\"></iframe>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n<p>\n\tОднако, не смотря на это, прочитывать и записывать\n\tтекст тега следует не через свойство <code>innerHTML</code>,\n\tа через <code>value</code>. Для примера выведем\n\tтекст приведенного выше <code>textarea</code>:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nconsole.log(elem.value); // выведет 'text'</code>\n</div>\n<div>\n\t<p>\n\t\tДан текстареа и абзац. По потери фокуса в\n\t\tтекстареа запишите его текст в абзац.\n\t</p>\n</div>\n"
+  "title": "Массив заголовков HTTP запроса в PHP",
+  "topic": "Работа с HTTP",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/http/request-headers-array/",
+  "contentHTML": "\n<p>\n\tМожно получить все HTTP заголовки запроса\n\tв виде массива (работает не под всеми\n\tсерверами). Это делается с помощью\n\tследующей функции:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = getallheaders();\n\tvar_dump($arr);\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПолучите массив заголовков.\n\t\tПереберите этот массив циклом\n\t\tи выведите на экран имена заголовков\n\t\tи их значения.\n\t</p>\n</div>\n"
 }

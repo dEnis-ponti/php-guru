@@ -1,8 +1,8 @@
 {
   "number": 293,
-  "title": "Оператор spread и числа в JavaScript",
-  "topic": "Оператор spread",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/spread/numbers-splitting/",
-  "contentHTML": "\n<p>\n\tОператор spread не применим к числам:\n</p>\n<div>\n\t<code>let arr = [...12345]; // будет ошибка</code>\n</div>\n<p>\n\tДля решения проблемы следует преобразовывать\n\tчисло в строку, вот так:\n</p>\n<div>\n\t<code>let arr = [...String(12345)]; // получится массив ['1', '2', '3', '4', '5']</code>\n</div>\n"
+  "title": "Циклы и вставка элементов массива в разрыв PHP кода",
+  "topic": "Формирование строк",
+  "inTopicNumber": 23,
+  "url": "https://code.mu/ru/php/book/prime/forming/loops-array-breaking/",
+  "contentHTML": "\n<p>\n\tПусть у нас дан массив:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [1, 2, 3, 4, 5];\n?&gt;</code>\n</div>\n<p>\n\tДавайте выведем каждый элемент этого массива\n\tв своем абзаце:\n</p>\n<div>\n\t<code>&lt;?php\n\tforeach ($arr as $elem) {\n\t\techo '&lt;p&gt;' . $elem . '&lt;/p&gt;';\n\t}\n?&gt;</code>\n</div>\n<p>\n\tМожно переписать код с разрывом PHP:\n</p>\n<div>\n\t<code>&lt;?php foreach ($arr as $elem) { ?&gt;\n\t&lt;p&gt;&lt;?= $elem ?&gt;&lt;/p&gt;\n&lt;?php } ?&gt;</code>\n</div>\n<p>\n\tДля простоты можно воспользоваться альтернативным\n\tсинтаксисом:\n</p>\n<div>\n\t<code>&lt;?php foreach ($arr as $elem): ?&gt;\n\t&lt;p&gt;&lt;?= $elem ?&gt;&lt;/p&gt;\n&lt;?php endforeach; ?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['user1', 'user2', 'user3'];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tС помощью этого массива и цикла сформируйте\n\t\tследующий HTML код:\n\t</p>\n\t<div>\n\t\t<code>&lt;div&gt;\n\t&lt;h2&gt;user1&lt;/h2&gt;\n\t&lt;p&gt;text&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n\t&lt;h2&gt;user2&lt;/h2&gt;\n\t&lt;p&gt;text&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n\t&lt;h2&gt;user3&lt;/h2&gt;\n\t&lt;p&gt;text&lt;/p&gt;\n&lt;/div&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = [\n\t\t[\n\t\t\t'name' =&gt; 'user1',\n\t\t\t'age'  =&gt; 30,\n\t\t],\n\t\t[\n\t\t\t'name' =&gt; 'user2',\n\t\t\t'age'  =&gt; 31,\n\t\t],\n\t\t[\n\t\t\t'name' =&gt; 'user3',\n\t\t\t'age'  =&gt; 32,\n\t\t],\n\t];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tС помощью этого массива и цикла сформируйте\n\t\tследующий HTML код:\n\t</p>\n\t<div>\n\t\t<code>&lt;div&gt;\n\t&lt;p&gt;name: user1&lt;/p&gt;\n\t&lt;p&gt;age: 30&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n\t&lt;p&gt;name: user2&lt;/p&gt;\n\t&lt;p&gt;age: 31&lt;/p&gt;\n&lt;/div&gt;\n&lt;div&gt;\n\t&lt;p&gt;name: user3&lt;/p&gt;\n\t&lt;p&gt;age: 32&lt;/p&gt;\n&lt;/div&gt;</code>\n\t</div>\n</div>\n"
 }

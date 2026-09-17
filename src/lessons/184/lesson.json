@@ -1,8 +1,8 @@
 {
   "number": 184,
-  "title": "Добавление элементов в многомерные массивы JavaScript",
-  "topic": "Многомерность",
-  "inTopicNumber": 15,
-  "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-elements-adding/",
-  "contentHTML": "\n<p>\n\tПусть у нас есть вот такой массив с юзерами:\n</p>\n<div>\n\t<code>let users = [\n\t{\n\t\tname: 'name1',\n\t\tsurn: 'surn1',\n\t},\n\t{\n\t\tname: 'name2',\n\t\tsurn: 'surn2',\n\t},\n\t{\n\t\tname: 'name3',\n\t\tsurn: 'surn3',\n\t},\n];</code>\n</div>\n<p>\n\tДавайте добавим в этот массив еще одного\n\tюзера. Для этого параметром метода <code>push</code>\n\tпередадим новый объект с юзером:\n</p>\n<div>\n\t<code>users.push({\n\tname: 'name4',\n\tsurn: 'surn4',\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДобавьте в следующий массив\n\t\tеще одного работника:\n\t</p>\n\t<div>\n\t\t<code>let employees = [\n\t{\n\t\tname: 'name1',\n\t\tsalary: 300,\n\t\tage: 28,\n\t},\n\t{\n\t\tname: 'name2',\n\t\tsalary: 400,\n\t\tage: 29,\n\t},\n\t{\n\t\tname: 'name3',\n\t\tsalary: 500,\n\t\tage: 30,\n\t},\n];</code>\n\t</div>\n</div>\n"
+  "title": "Разбор дат в свободном формате в PHP",
+  "topic": "Время",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/php/book/prime/time/parsing/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/time/func/strtotime/\"><code>strtotime</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана дата в формате <span>2025-12-31</span>. С\n\t\tпомощью функции <code>strtotime</code> и функции\n\t\t<code>date</code> преобразуйте ее в формат <span>31-12-2025</span>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПолучите дату следующего понедельника\n\t\tв формате <span>месяц.день.год</span>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПолучите дату первого числа следующего месяца\n\t\tв формате <span>месяц.день.год</span>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана дата <code>'2023-12-25'</code>.\n\t\tУзнайте, какой день недели был в эту дату.\n\t</p>\n</div>\n"
 }

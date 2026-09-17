@@ -1,8 +1,8 @@
 {
   "number": 296,
-  "title": "Функция, сливающая массивы в двухмерный в JavaScript",
-  "topic": "Оператор rest",
+  "title": "Получение данных форм в PHP",
+  "topic": "Формы",
   "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/rest/arrays-two-dimensional/",
-  "contentHTML": "\n<p>\n\tДавайте сделаем функцию <code>unite</code>, которая\n\tпараметрами будет принимать произвольное\n\tколичество массивов и сливать их в один двухмерный.\n</p>\n<p>\n\tВот пример работы описанной функции:\n</p>\n<div>\n\t<code>let result = unite([1, 2, 3], [4, 5, 6], [7, 8, 9]);\nconsole.log(result); // выведет [ [1, 2, 3,] [4, 5, 6], [7, 8, 9] ]</code>\n</div>\n<p>\n\tНе смотря на достаточную сложность функции,\n\tее реализация с помощью оператора rest будет\n\tочень лаконичной:\n</p>\n<div>\n\t<code>function unite(...arrs) {\n\treturn arrs;\n}</code>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/forms/data-getting/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть файл <code>form.php</code>, а\n\tв нем HTML форма, отправляющаяся на страницу\n\t<code>result.php</code>. На этой странице мы можем\n\tполучить данные формы с помощью специальных\n\tпеременных <code>$_GET</code>, <code>$_POST</code> и\n\t<code>$_REQUEST</code>.\n</p>\n<p>\n\tЭти переменные содержат в себе массив данных\n\tотправленной формы. При этом ключами этого\n\tмассива будут имена инпутов, а значениями\n\t- те данные, которые были введены в эти инпуты.\n</p>\n<p>\n\tПри этом, если форма была отправлена методом\n\tGET, то данные будут в массиве <code>$_GET</code>,\n\tа если методом POST, то данные будут соответственно\n\tв массиве <code>$_POST</code>. А в переменной <code>$_REQUEST</code>\n\tбудут лежать данные формы, отправленные любым\n\tиз методов.\n</p>\n"
 }

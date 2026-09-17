@@ -1,8 +1,8 @@
 {
   "number": 267,
-  "title": "Присваивание функции в переменную в JavaScript",
-  "topic": "IIFE",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/assignment-to-variable/",
-  "contentHTML": "\n<p>\n\tПусть теперь наша вызываемая на месте функция\n\tне выводит что-то в консоль, а возвращает\n\tчерез <code>return</code>:\n</p>\n<div>\n\t<code>+function() {\n\treturn '!';\n}();</code>\n</div>\n<p>\n\tДавайте присвоим результат работы нашей функции\n\tв переменную и выведем его в консоль. Так как в\n\tданном случае идет присваивание\n\tв переменную, то плюс уже не нужен:\n</p>\n<div>\n\t<code>let result = function() {\n\treturn '!';\n}();\n\nconsole.log(result); // выведет '!'</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let result = function() {\n\treturn '!';\n}();\n\t\t\nconsole.log(result);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let result = function() {\n\treturn '!';\n};\n\t\t\nconsole.log(result);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let result = function() {\n\treturn '!';\n};\n\t\t\nconsole.log(result());</code>\n\t</div>\n</div>\n"
+  "title": "Несколько модификаторов регулярок в PHP",
+  "topic": "Регулярные выражения",
+  "inTopicNumber": 45,
+  "url": "https://code.mu/ru/php/book/prime/regular/modifiers/multiple/",
+  "contentHTML": "\n<p>\n\tПосле ограничителя можно писать несколько\n\tмодификаторов. Пример:\n</p>\n<div>\n\t<code>&lt;?php\n\tpreg_replace('#[a-z]+#iU', '!', 'aaa bbb');\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tРасскажите, как меняют поведение регулярки\n\t\tмодификаторы в следующем коде:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tpreg_replace('#[a-z]+#Uu', '!', 'aaa bbb');\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tРасскажите, как меняют поведение регулярки\n\t\tмодификаторы в следующем коде:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tpreg_replace('#[a-z]+#Xx', '!', 'aaa bbb');\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tРасскажите, как меняют поведение регулярки\n\t\tмодификаторы в следующем коде:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tpreg_replace('#[a-z]+#ui', '!', 'aaa bbb');\n?&gt;</code>\n\t</div>\n</div>\n"
 }

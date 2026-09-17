@@ -1,8 +1,0 @@
-{
-  "number": 460,
-  "title": "Вставка элементов в начало или в конец на JavaScript",
-  "topic": "Манипулирование элементами",
-  "inTopicNumber": 6,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-edge/",
-  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/append/\"><code>append</code></a>\n\t<a href=\"/ru/javascript/manual/dom/prepend/\"><code>prepend</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан <code>ul</code>:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul id=\"elem\"&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n&lt;/ul&gt;</code>\n\t</div>\n\t<p>\n\t\tВставьте ему в начало элемент с текстом <code>'start'</code>,\n\t\tа в конец - элемент с текстом <code>'finish'</code>.\n\t</p>\n</div>\n"
-}

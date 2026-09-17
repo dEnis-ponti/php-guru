@@ -1,8 +1,0 @@
-{
-  "number": 450,
-  "title": "Практика на таймеры и работу с DOM в JavaScript",
-  "topic": "Таймеры",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/timers/dom/",
-  "contentHTML": "\n<p>\n\tПусть у нас дан инпут:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\" value=\"1\"&gt;</code>\n</div>\n<p>\n\tДавайте сделаем таймер, который каждую секунду\n\tувеличивать значение атрибута <code>value</code>\n\tнашего инпута на единицу:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\n\nsetInterval(function() {\n\telem.value = Number(elem.value) + 1;\n}, 1000);</code>\n</div>\n<div>\n\t<p>\n\t\tОбъясните, зачем в приведенном выше коде\n\t\tиспользуется функция <code>Number</code>. Что будет,\n\t\tесли не написать эту функцию в данном коде?\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть в инпуте в атрибуте <code>value</code> изначально\n\t\tзаписано число <code>10</code>. Запустите таймер,\n\t\tкоторый каждую секунду будет уменьшать это\n\t\tчисло на единицу.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы,\n\t\tкак только содержимое инпута станет равно\n\t\tнулю, таймер прекратил свою работу.\n\t</p>\n</div>\n"
-}

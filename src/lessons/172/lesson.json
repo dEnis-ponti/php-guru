@@ -1,8 +1,8 @@
 {
   "number": 172,
-  "title": "Произвольные массивы в JavaScript",
-  "topic": "Многомерность",
-  "inTopicNumber": 3,
-  "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-arbitrary/",
-  "contentHTML": "\n<p>\n\tМногомерные массивы не обязательно должны\n\tбыть такими, как мы рассмотрели выше. Посмотрите,\n\tнапример, на следующий массив:\n</p>\n<div>\n\t<code>let arr = [['a', 'b', [1, 2, 3], [4, 5]], ['d', ['e', 'f']]];</code>\n</div>\n<p>\n\tКак вы видите, этот массив \"неправильный\".\n\tВ нем рядом с обычными элементами (например,\n\t<code>'a'</code>, <code>'b'</code>) располагаются массивы\n\t(<code>[1, 2, 3]</code> и <code>[4, 5]</code>).\n\tПерепишем наш массив в более понятном виде:\n</p>\n<div>\n\t<code>let arr = [\n\t[\n\t\t'a', 'b', [1, 2, 3], [4, 5],\n\t],\n\t[\n\t\t'd', ['e', 'f'],\n\t],\n];</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [[1, 2, 3, [4, 5, [6, 7]]], [8, [9, 10]]];</code>\n\t</div>\n\t<p>\n\t\tВручную, без цикла, найдите сумму\n\t\tэлементов этого массива.\n\t</p>\n</div>\n"
+  "title": "Замена в массивах в PHP",
+  "topic": "Функции массивов",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/php/book/prime/inbuilt/array/replacing/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/php/manual/array/array_replace/\"><code>array_replace</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = ['a', 'b', 'c', 'd', 'e'];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tПоменяйте элемент с ключом <code>0</code> на <code>'!'</code>,\n\t\tа элемент с ключом <code>3</code> - на <code>'!!'</code>.\n\t</p>\n</div>\n"
 }

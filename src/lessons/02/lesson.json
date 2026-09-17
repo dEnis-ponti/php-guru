@@ -1,8 +1,8 @@
 {
   "number": 2,
-  "title": "Запуск JavaScript",
+  "title": "Начало работы с PHP",
   "topic": "Основы",
   "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/run/",
-  "contentHTML": "\n<p>\n\tJavaScript код пишется прямо на HTML\n\tстранице внутри тега <code>script</code>.\n\tЭтот тег можно размещать в любом\n\tместе страницы. Смотрите пример:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;Это заголовок тайтл&lt;/title&gt;\n\t\t&lt;script&gt;\n\t\t\tздесь пишем JavaScript код\n\t\t&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\tЭто основное содержимое страницы.\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/start/",
+  "contentHTML": "\n<p>\n\tДля запуска PHP локально на вашем компьютере\n\tнеобходима программа-сервер. Для windows\n\tлучший вариант - <a href=\"https://ospanel.io/\">OpenServer</a>,\n\tдля linux - <a href=\"https://help.ubuntu.ru/wiki/lamp\">LAMP</a>,\n\tдля macos - <a href=\"https://www.mamp.info/\">MAMP</a>.\n</p>\n<p>\n\tУстановка такого сервера займет некоторое\n\tвремя. Чтобы не останавливаться в обучении,\n\tвыполняйте пока PHP код в онлайн редакторе,\n\tнапример, в <a href=\"https://www.writephponline.com/\">этом</a>.\n</p>\n"
 }

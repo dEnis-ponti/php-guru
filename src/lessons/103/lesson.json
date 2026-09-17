@@ -1,8 +1,8 @@
 {
   "number": 103,
-  "title": "Поиск ошибок в коде с объектами JavaScript",
-  "topic": "Объекты",
-  "inTopicNumber": 24,
-  "url": "https://code.mu/ru/javascript/book/prime/objects/mistakes/",
-  "contentHTML": "\n<p>\n\tВ следующих задачах некоторый программист написал код\n\tи, возможно, допустил в нем ошибки. Вы должны проверить,\n\tделает ли код то, что описано. Если код\n\tработает некорректно, вы должны исправить ошибки.\n</p>\n<div>\n\t<p>\n\t\tКод должен вывести элемент объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log(obj[x]);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести элемент объекта\n\t\tпо ключу из переменной:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nlet key = 'x';\n\nconsole.log(obj.key);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести сумму элементов объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nlet sum = obj[x] + obj[y] + obj[x];\n\nconsole.log(obj);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести количество элементов объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log(obj.length);</code>\n\t</div>\n</div>\n"
+  "title": "Цепочки операторов объединения с null в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 37,
+  "url": "https://code.mu/ru/php/book/prime/conditions/null-coalescing-chaining/",
+  "contentHTML": "\n<p>\n\tОператоры объединения можно вызывать\n\tдруг за другом цепочкой. В следующем примере\n\tв переменную запишется либо первый элемент массива,\n\tлибо второй элемент массива, либо заданная строка,\n\tесли этих элементов нет:\n</p>\n<div>\n\t<code>&lt;?php\n\t$elem = $arr['test1'] ?? $arr['test2'] ?? 'empty';\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код через\n\t\tизученный оператор:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\tif (isset($user['name'])) {\n\t\t$res = $user['name'];\n\t} elseif (isset($user['surname'])) {\n\t\t$res = $user['surname'];\n\t} else {\n\t\t$res = '';\n\t}\n?&gt;</code>\n\t</div>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 41,
-  "title": "Ошибки в консоли JavaScript",
+  "title": "Преобразование дроби к целому числу в PHP",
   "topic": "Основы",
   "inTopicNumber": 41,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/console-error/",
-  "contentHTML": "\n<p>\n\tКогда вы в вашем коде допускаете синтаксическую\n\tошибку, JavaScript выведет информацию об\n\tэтом в консоль. Такая ошибка будет выведена\n\tкрасным цветом, а справа от нее будет указан\n\tномер строки, на которой случилась эта ошибка.\n\tЭтот номер является ссылкой - на него можно\n\tнажать и в консоли откроется ваш код на строке\n\tс ошибкой.\n</p>\n<p>\n\tДавайте попробуем на практике.\n\tОбратимся к несуществуещей переменной.\n\tВ этом случае JavaScript выдаст\n\tошибку:\n</p>\n<div>\n\t<code>alert(eee); // Uncaught ReferenceError: eee is not defined</code>\n</div>\n<div>\n\t<p>\n\t\tСознательно допустите ошибку в вашем\n\t\tкоде. Убедитесь, что ошибка появляется\n\t\tв консоли. Определите, в какой строке\n\t\tкода случилась ошибка.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/fraction-to-integer/",
+  "contentHTML": "\n<p>\n\tИспользование команды <code>int</code> для дроби\n\tприведет к тому, что от дроби извлечется\n\tтолько целая часть:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = (int) '1.2';\n\tvar_dump($test); // выведет 1\n?&gt;</code>\n</div>\n<p>\n\tАналогичным образом команда сработает в том\n\tслучае, если у нас не строка с дробью, а\n\tпросто дробь как число:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = (int) 1.2;\n\tvar_dump($test); // выведет 1\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПреобразуйте следующую строку в целое число:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$test = '12.345';\n?&gt;</code>\n\t</div>\n</div>\n"
 }

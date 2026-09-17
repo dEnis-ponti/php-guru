@@ -1,8 +1,8 @@
 {
   "number": 42,
-  "title": "Константы в JavaScript",
+  "title": "Преобразование числа к строке в PHP",
   "topic": "Основы",
   "inTopicNumber": 42,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/constants/",
-  "contentHTML": "\n<p>\n\tКроме переменных в JavaScript можно создавать\n\tеще и <dfn>константы</dfn>. В них можно записывать\n\tданные только один раз, а затем их значения\n\tнельзя изменять. Константы объявляются с\n\tпомощью оператора <code>const</code>.\n</p>\n<p>\n\tОбычно константы используются для значений,\n\tкоторые не должны быть случайно изменены\n\tв коде. Для примера сделаем константу, в\n\tкоторой будет хранится значение числа пи:\n</p>\n<div>\n\t<code>const pi = 3.14;</code>\n</div>\n<p>\n\tОбычно константы записываются большими буквами,\n\tчтобы их можно было отличить от обычных переменных:\n</p>\n<div>\n\t<code>const PI = 3.14;</code>\n</div>\n<p>\n\tДавайте попробуем изменить значение нашей\n\tконстанты:\n</p>\n<div>\n\t<code>const PI = 3.14;\nPI = 3; // выдаст ошибку</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте константу <code>PI</code> и с ее помощью\n\t\tвычислите длину какой-нибудь окружности по\n\t\tее радиусу.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/number-to-string/",
+  "contentHTML": "\n<p>\n\tМожно также преобразовать число к строке:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = (string) 123;\n\tvar_dump($test); // выведет '123'\n?&gt;</code>\n</div>\n<p>\n\tАналогичным образом будет работать преобразование\n\tдробного числа:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = (string) 1.2;\n\tvar_dump($test); // выведет '1.2'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tПреобразуйте следующее число в строку:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$test = 12345;\n?&gt;</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПреобразуйте следующее число в строку:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$test = 12.345;\n?&gt;</code>\n\t</div>\n</div>\n"
 }

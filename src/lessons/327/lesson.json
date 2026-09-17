@@ -1,8 +1,8 @@
 {
   "number": 327,
-  "title": "День следующего или предыдущего месяца",
-  "topic": "Время",
-  "inTopicNumber": 15,
-  "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-current-month/",
-  "contentHTML": "\n<p>\n\tДавайте узнаем день недели первого числа\n\tпредыдущего месяца. Для этого от текущего\n\tмесяца отнимем единицу:\n</p>\n<div>\n\t<code>let now = new Date();\n\nlet date = new Date(now.getFullYear(), now.getMonth() - 1, 1);\nconsole.log(date.getDay());</code>\n</div>\n<div>\n\t<p>\n\t\tВопрос: не будет ли проблемы, если текущий\n\t\tмесяц январь? Ведь он имеет номер <code>0</code>,\n\t\tи при вычитании из него единицы мы получим\n\t\tминус первый месяц.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОпределите, какой день недели был месяц назад\n\t\tв такой же день месяца, как сегодня.\n\t</p>\n</div>\n"
+  "title": "Счетчик обновления страницы на куках в PHP",
+  "topic": "Cookies",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/php/book/prime/cookie/page-reloading-counter/",
+  "contentHTML": "\n<p>\n\tДавайте сделаем счетчик обновления страницы:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (!isset($_COOKIE['counter'])) { // первый заход на страницу\n\t\tsetcookie('counter', 1);\n\t\t$_COOKIE['counter'] = 1;\n\t} else {\n\t\tsetcookie('counter', $_COOKIE['counter'] + 1);\n\t\t$_COOKIE['counter'] = $_COOKIE['counter'] + 1;\n\t}\n\t\n\techo $_COOKIE['counter'];\n?&gt;</code>\n</div>\n<p>\n\tМожно упростить код с помощью оператора <code>++</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (!isset($_COOKIE['counter'])) { // первый заход на страницу\n\t\tsetcookie('counter', 1);\n\t\t$_COOKIE['counter'] = 1;\n\t} else {\n\t\tsetcookie('counter', ++$_COOKIE['counter']);\n\t}\n\t\n\techo $_COOKIE['counter'];\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в куку момент времени захода пользователя\n\t\tна страницу. При обновлении страницы выведите\n\t\tна экран, сколько времени прошло с момента\n\t\tпервого захода на страницу.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 137,
-  "title": "Проверка длины строк и массивов в JavaScript",
-  "topic": "Условия",
-  "inTopicNumber": 34,
-  "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/strings-arrays-length/",
-  "contentHTML": "\n<p>\n\tПусть у нас есть переменная <code>str</code>,\n\tв которой хранится некоторая\n\tпроизвольная строка:\n</p>\n<div>\n\t<code>let str = '12345';</code>\n</div>\n<p>\n\tДавайте напишем условие, которое выведет\n\tсообщение в консоль, если длина строки\n\tравна или больше трех символов:\n</p>\n<div>\n\t<code>let str = '12345';\n\nif (str.length &gt;= 3) {\n\tconsole.log('!');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВ переменной <code>arr</code> содержится некоторый\n\t\tмассив с числами. Напишите условие, которое\n\t\tпроверит, что в массиве <code>3</code> элемента.\n\t\tЕсли это так, выведите на экран сумму элементов\n\t\tмассива.\n\t</p>\n</div>\n"
+  "title": "Перебор трехмерного массива в PHP",
+  "topic": "Многомерность",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/multi/three-dimensional-iteration/",
+  "contentHTML": "\n<p>\n\tА вот для перебора трехмерного массива уже\n\tнужно использовать три вложенных цикла. Пусть\n\tдля примера у нас дан вот такой массив:\n</p>\n<div>\n\t<code>&lt;?php\n\t$arr = [\n\t\t[\n\t\t\t['a', 'b'],\n\t\t\t['c', 'd'],\n\t\t],\n\t\t[\n\t\t\t['e', 'f'],\n\t\t\t['g', 'h'],\n\t\t],\n\t\t[\n\t\t\t['i', 'j'],\n\t\t\t['k', 'l'],\n\t\t],\n\t];\n?&gt;</code>\n</div>\n<p>\n\tДавайте выведем все его элементы на экран:\n</p>\n<div>\n\t<code>&lt;?php\n\tforeach ($arr as $sub) {\n\t\tforeach ($sub as $subsub) {\n\t\t\tforeach ($subsub as $elem) {\n\t\t\t\techo $elem;\n\t\t\t}\n\t\t}\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>&lt;?php\n\t$arr = [\n\t\t[\n\t\t\t[1, 2, 3],\n\t\t\t[6, 7, 8],\n\t\t\t[3, 8, 4],\n\t\t\t[6, 7, 9],\n\t\t],\n\t\t[\n\t\t\t[9, 1, 2],\n\t\t\t[4, 5, 6],\n\t\t],\n\t\t[\n\t\t\t[9, 1, 2],\n\t\t\t[4, 5, 6],\n\t\t\t[5, 6, 3],\n\t\t],\n\t];\n?&gt;</code>\n\t</div>\n\t<p>\n\t\tС помощью трех вложенных циклов найдите сумму\n\t\tэлементов этого массива.\n\t</p>\n</div>\n"
 }

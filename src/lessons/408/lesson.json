@@ -1,8 +1,8 @@
 {
   "number": 408,
-  "title": "Атрибут value в выпадающих списках в JavaScript",
-  "topic": "Выпадающие списки",
-  "inTopicNumber": 2,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/value-attribute/",
-  "contentHTML": "\n<p>\n\tКак правило, пунктам списка добавляют атрибут\n\t<code>value</code>. В этом случае свойство value\n\tселекта будет содержать не текст <code>option</code>,\n\tа значение его атрибута <code>value</code>.\n</p>\n<p>\n\tДавайте переделаем наш селект:\n</p>\n<div>\n\t<code>&lt;select id=\"select\"&gt;\n\t&lt;option value=\"1\"&gt;one&lt;/option&gt;\n\t&lt;option value=\"2\" selected&gt;two&lt;/option&gt;\n\t&lt;option value=\"3\"&gt;three&lt;/option&gt;\n&lt;/select&gt;</code>\n</div>\n<p>\n\tПроверим, чему теперь равно выбранное значение:\n</p>\n<div>\n\t<code>select.addEventListener('change', function(){\n\tconsole.log(this.value);\n});</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте выпадающий список с названиями дней\n\t\tнедели. В качестве атрибутов <code>value</code>\n\t\tпунктов списка добавьте номера дней недели\n\t\tот <code>1</code> до <code>7</code>. По изменению списка\n\t\tвыведите на экран сообщение о том, выбран\n\t\tвыходной день или рабочий.\n\t</p>\n</div>\n"
+  "title": "Флеш сообщения в PHP",
+  "topic": "Редиректы",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/php/book/prime/http/redirect/flash-message/",
+  "contentHTML": "\n<p>\n\tИногда при редиректе нужно передать некоторую\n\tинформацию с одной страницы на другую. Например,\n\tчтобы вывести на целевой странице какое-нибудь\n\tтекст для пользователя\n</p>\n<p>\n\tТакие сообщения называются <dfn>флеш</dfn>\n\tсообщениями. Такое название выбрано потому,\n\tчто сообщение должно показаться только один\n\tраз, а при обновлении страницы исчезнуть.\n</p>\n<p>\n\tДавайте реализуем описанное. Пусть на странице\n\t<code>page.php</code> мы записываем в сессию некоторое\n\tсообщение и выполняем редирект на другую страницу:\n</p>\n<div>\n\t<code>&lt;?php\n\tsession_start();\n\t\n\t$_SESSION['flash'] = 'message';\n\theader('Location: index.php');\n\tdie();\n?&gt;</code>\n</div>\n<p>\n\tНа странице <code>index.php</code> выведем сообщение\n\tи удалим его из сессии во избежание повторного\n\tпоказа:\n</p>\n<div>\n\t<code>&lt;?php\n\tsession_start();\n\t\n\tif (isset($_SESSION['flash'])) {\n\t\techo $_SESSION['flash'];\n\t\tunset($_SESSION['flash']);\n\t}\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tРеализуйте описанные флеш сообщения. Проверьте\n\t\tих работу.\n\t</p>\n</div>\n"
 }

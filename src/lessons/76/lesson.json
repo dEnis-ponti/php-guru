@@ -1,8 +1,8 @@
 {
   "number": 76,
-  "title": "Добавление элементов через push в JavaScript",
-  "topic": "Массивы",
-  "inTopicNumber": 9,
-  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-push-adding/",
-  "contentHTML": "\n<p>\n\tС помощью специального метода <code>push</code>\n\tможно добавлять элементы в конец\n\tмассива. Давайте посмотрим,\n\tкак это делается. Пусть у нас\n\tесть следующий массив:\n</p>\n<div>\n\t<code>let arr = [];</code>\n</div>\n<p>\n\tДобавим ему в конец\n\tтри элемента:\n</p>\n<div>\n\t<code>arr.push('a');\narr.push('b');\narr.push('c');</code>\n</div>\n<p>\n\tПосмотрим, что получилось:\n</p>\n<div>\n\t<code>console.log(arr); // выведет ['a', 'b', 'c']</code>\n</div>\n<div>\n\t<p>\n\t\tЗаполните массив числами\n\t\t<code>1</code>, <code>2</code> и <code>3</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть дан такой массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3];</code>\n\t</div>\n\t<p>\n\t\tДобавьте ему в конец элементы <code>4</code> и <code>5</code>.\n\t</p>\n</div>\n"
+  "title": "Нюансы при сравнении типов данных в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/php/book/prime/conditions/comparison-nuances/",
+  "contentHTML": "\n<p>\n\tОбратите внимание на следующий код:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (0 == '') {\n\t\techo '+++';\n\t} else {\n\t\techo '---'; // сработает это\n\t}\n?&gt;</code>\n</div>\n<p>\n\tИ на следующий:\n</p>\n<div>\n\t<code>&lt;?php\n\tif (0 == '0') {\n\t\techo '+++'; // сработает это\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n"
 }

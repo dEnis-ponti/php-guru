@@ -1,8 +1,8 @@
 {
   "number": 373,
-  "title": "Обращение к атрибутам через методы в JavaScript",
-  "topic": "Атрибуты",
-  "inTopicNumber": 7,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/data-methods/",
-  "contentHTML": "\n<p>\n\tК пользовательским атрибутам можно также\n\tобращаться с помощью методов типа <code>getAttribute</code>,\n\tв этом случае следует писать полное название\n\tатрибута:\n</p>\n<div>\n\t<code>&lt;div id=\"elem\" data-num=\"1000\" data-my-num=\"2000\"&gt;&lt;/div&gt;</code>\n\t<code>let elem = document.querySelector('#elem');\n\nconsole.log(elem.getAttribute('data-num'));    // выведет 1000\nconsole.log(elem.getAttribute('data-my-num')); // выведет 2000</code>\n</div>\n<div>\n\t<p>\n\t\tДаны абзацы. Переберите их циклом и каждому\n\t\tабзацу в атрибут <code>data-num</code> запишите\n\t\tпорядковый номер этого абзаца. Используйте\n\t\tметод <code>setAttribute</code>.\n\t</p>\n</div>\n"
+  "title": "Вставка записей при отсутствующих столбцах через SQL запрос в PHP",
+  "topic": "Базы данных",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/php/book/prime/database/insertion-missing-columns/",
+  "contentHTML": "\n<p>\n\tЧто будет, если не указать значение какого-либо\n\tстолбца? Давайте, например, укажем только\n\tимя и возраст:\n</p>\n<div>\n\t<code>&lt;?php\n\t$query = \"INSERT INTO users (name, age) VALUES ('user', 30)\";\n\tmysqli_query($link, $query) or die(mysqli_error($link));\n?&gt;</code>\n</div>\n<p>\n\tВ таком случае не указанные столбцы возьмут\n\tзначение по умолчанию. Если такое значение\n\tне указано в PhpMyAdmin, то это приведет\n\tк ошибке и такой запрос откажется выполнятся.\n</p>\n<div>\n\t<p>\n\t\tДобавьте нового юзера <code>'xxxx'</code>,\n\t\tне указав ему возраст и зарплату.\n\t</p>\n</div>\n"
 }

@@ -1,8 +1,8 @@
 {
   "number": 312,
-  "title": "Деструктуризация oбъектов параметров функций в JavaScript",
-  "topic": "Деструктуризация",
-  "inTopicNumber": 15,
-  "url": "https://code.mu/ru/javascript/book/prime/destructuring/function-parameters-objects/",
-  "contentHTML": "\n<p>\n\tАналогичным образом можно деструктуризировать\n\tпараметры-объекты:\n</p>\n<div>\n\t<code>function func({year, month, day}) {\n\tconsole.log(year);  // выведет 2025\n\tconsole.log(month); // выведет 12\n\tconsole.log(day);   // выведет 31\n}\n\nfunc({year: 2025, month: 12, day: 31,});</code>\n</div>\n<div>\n\t<p>\n\t\tПеределайте следующий код через деструктуризацию\n\t\tсогласно изученной теории:\n\t</p>\n\t<div>\n\t\t<code>function func(options) {\n\tlet color  = options.color;\n\tlet width  = options.width;\n\tlet height = options.height;\n}\n\nfunc( {color: 'red', width: 400, height: 500} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПеределайте следующий код через деструктуризацию\n\t\tсогласно изученной теории:\n\t</p>\n\t<div>\n\t\t<code>function func(options) {\n\tlet width  = options.width;\n\tlet height = options.height;\n\t\n\tlet color;\n\tif (options.color !== undefined) {\n\t\tcolor = options.color;\n\t} else {\n\t\tcolor = 'black';\n\t}\n}\n\nfunc( {color: 'red', width: 400, height: 500} );</code>\n\t</div>\n</div>\n"
+  "title": "Атрибут value в селектах в PHP",
+  "topic": "Формы",
+  "inTopicNumber": 19,
+  "url": "https://code.mu/ru/php/book/prime/forms/select-attribute-value/",
+  "contentHTML": "\n<p>\n\tДавайте для пунктов списка укажем атрибут\n\t<code>value</code>:\n</p>\n<div>\n\t<code>&lt;form action=\"\" method=\"GET\"&gt;\n\t&lt;select name=\"test\"&gt;\n\t\t&lt;option value=\"1\"&gt;item1&lt;/option&gt;\n\t\t&lt;option value=\"2\"&gt;item2&lt;/option&gt;\n\t\t&lt;option value=\"3\"&gt;item3&lt;/option&gt;\n\t&lt;/select&gt;\n\t&lt;input type=\"submit\"&gt;\n&lt;/form&gt;</code>\n</div>\n<p>\n\tВ этом случае на сервер будет отправляться\n\tименно значение этого атрибута:\n</p>\n<div>\n\t<code>&lt;?php\n\tvar_dump($_GET['test']); // '1', '2' или '3'\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tОбъясните, чем удобнее такой подход.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью выпадающего списка попросите пользователя\n\t\tвыбрать его язык.\n\t</p>\n</div>\n"
 }

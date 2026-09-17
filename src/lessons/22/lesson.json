@@ -1,8 +1,8 @@
 {
   "number": 22,
-  "title": "Дроби в JavaScript",
+  "title": "Дроби в PHP",
   "topic": "Основы",
   "inTopicNumber": 22,
-  "url": "https://code.mu/ru/javascript/book/prime/basis/fractions/",
-  "contentHTML": "\n<p>\n\tВ JavaScript можно работать с десятичными\n\tдробями. При этом целая и дробная\n\tчасти отделяются друг от друга\n\tточкой. Смотрите пример:\n</p>\n<div>\n\t<code>let a = 0.5;\nalert(a); // выведет 0.5</code>\n</div>\n<p>\n\tСмотрите еще пример:\n</p>\n<div>\n\t<code>let a = 0.5 + 0.5;\nalert(a); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную <code>a</code> число <code>1.5</code>,\n\t\tа в переменную <code>b</code> - число <code>0.75</code>.\n\t\tНайдите сумму значений этих переменных и\n\t\tвыведите ее на экран.\n\t</p>\n</div>\n"
+  "url": "https://code.mu/ru/php/book/prime/basis/fractions/",
+  "contentHTML": "\n<p>\n\tВ PHP также существуют и десятичные дроби.\n\tВ них целая и дробная части отделяются друг\n\tот друга точкой. Смотрите пример:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 0.5;\n\techo $a; // выведет 0.5\n?&gt;</code>\n</div>\n<p>\n\tСмотрите еще пример:\n</p>\n<div>\n\t<code>&lt;?php\n\t$a = 0.5 + 0.5;\n\techo $a; // выведет 1\n?&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную <code>$a</code> число <code>1.5</code>,\n\t\tа в переменную <code>$b</code> - число <code>0.75</code>.\n\t\tНайдите сумму значений этих переменных и\n\t\tвыведите ее на экран.\n\t</p>\n</div>\n"
 }

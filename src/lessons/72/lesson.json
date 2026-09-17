@@ -1,8 +1,8 @@
 {
   "number": 72,
-  "title": "Перезапись элементов массива в JavaScript",
-  "topic": "Массивы",
-  "inTopicNumber": 5,
-  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-rewriting/",
-  "contentHTML": "\n<p>\n\tМожно также прочитывать текущее значение\n\tэлемента, выполнять с ним какие-то операции\n\tи записывать измененное значение обратно\n\tв этот элемент:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\n\narr[0] = arr[0] + '!';\narr[1] = arr[1] + '!';\narr[2] = arr[2] + '!';\n\nconsole.log(arr); // выведет ['a!', 'b!', 'c!']</code>\n</div>\n<p>\n\tПредыдущий код можно переписать через оператор\n\t<code>+=</code>:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\n\narr[0] += '!';\narr[1] += '!';\narr[2] += '!';\n\nconsole.log(arr); // выведет ['a!', 'b!', 'c!']</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с числами. Прибавьте к каждому\n\t\tэлементу массива число <code>3</code>. Выведите\n\t\tна экран измененный массив.\n\t</p>\n</div>\n"
+  "title": "Типы данных и конструкция if-else в PHP",
+  "topic": "Условия",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/php/book/prime/conditions/data-types/",
+  "contentHTML": "\n<p>\n\tПри использовании конструкции <code>if</code> можно\n\tсравнивать и строки. Для примера пусть в\n\tпеременной <code>$test</code> хранится какая-то\n\tстрока, например такая:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = 'abc';\n?&gt;</code>\n</div>\n<p>\n\tДавайте проверим, равно ли содержимое переменной\n\t<code>$test</code> строке <code>'abc'</code>:\n</p>\n<div>\n\t<code>&lt;?php\n\t$test = 'abc';\n\t\n\tif ($test == 'abc') {\n\t\techo '+++'; // сработает это, так как переменная равна 'abc'\n\t} else {\n\t\techo '---';\n\t}\n?&gt;</code>\n</div>\n"
 }

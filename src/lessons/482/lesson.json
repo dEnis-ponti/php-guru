@@ -1,8 +1,0 @@
-{
-  "number": 482,
-  "title": "Кнопки для скрытия и показа элемента на JavaScript",
-  "topic": "Практика",
-  "inTopicNumber": 17,
-  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/hide-show-button/",
-  "contentHTML": "\n<p>\n\tВ данном разделе мы научимся скрывать\n\tи показывать элементы страницы. Как обычно,\n\tначнем с чего-то простого, и будем постепенно\n\tусложнять.\n</p>\n<p>\n\tПусть для разминки у нас есть абзац и две кнопки:\n</p>\n<div>\n\t<code>&lt;p id=\"elem\"&gt;text&lt;/p&gt;\n&lt;input type=\"submit\" id=\"show\" value=\"show\"&gt;\n&lt;input type=\"submit\" id=\"hide\" value=\"hide\"&gt;</code>\n</div>\n<p>\n\tПолучим ссылки на наши элементы в переменные:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nlet show = document.querySelector('#show');\nlet hide = document.querySelector('#hide');</code>\n</div>\n<p>\n\tДавайте теперь сделаем так, чтобы по клику\n\tна одну кнопку наш абзац скрывался, а на\n\tдругую - показывался. Будем для этого давать\n\tили убирать элементу соответствующий CSS класс:\n</p>\n<div>\n\t<code>.hidden {\n\tdisplay: none;\n}</code>\n</div>\n<p>\n\tРешим нашу задачу:\n</p>\n<div>\n\t<code>hide.addEventListener('click', function() {\n\telem.classList.add('hidden');\n});\n\nshow.addEventListener('click', function() {\n\telem.classList.remove('hidden');\n});</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте мой код так, чтобы была только\n\t\tодна кнопка. Пусть по первому клику на эту\n\t\tкнопку элемент показывается, а по второму\n\t\t- скрывается.\n\t</p>\n</div>\n"
-}
