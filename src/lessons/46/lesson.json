@@ -1,0 +1,8 @@
+{
+  "number": 46,
+  "title": "Преобразование некорректных чисел в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 46,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/incorrect-numbers-conversion/",
+  "contentHTML": "\n<p>\n\tПри попытке преобразовать строку, содержащую\n\tне только цифры, но и другие символы, функция\n\t<code>Number</code> вернет своим результатом значение\n\t<code>NaN</code>:\n</p>\n<div>\n\t<code>alert(Number('2s')); // выведет NaN</code>\n</div>\n<p>\n\tToт же эффект даст использование плюса:\n</p>\n<div>\n\t<code>alert(+'2s'); // выведет NaN</code>\n</div>\n"
+}

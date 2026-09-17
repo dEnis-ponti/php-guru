@@ -1,0 +1,8 @@
+{
+  "number": 490,
+  "title": "Передача порядкового номера в коллбэк на JavaScript",
+  "topic": "Функции и DOM",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/functions/callback-sequence-number-passing/",
+  "contentHTML": "\n<p>\n\tДавайте сделаем так, чтобы, если в нашей\n\tфункции-коллбэке написан второй параметр,\n\tв него пусть попадает порядковый номер элемента\n\tв найденном наборе элементов:\n</p>\n<div>\n\t<code>forEach('.elem', function(elem, index) {\n\tconsole.log(elem);  // выведет элемент\n\tconsole.log(index); // выведет порядковый номер элемента\n});</code>\n</div>\n<p>\n\tС помощью этого параметра мы можем, к примеру,\n\tдобавить в конец каждому элементу его порядковый\n\tномер:\n</p>\n<div>\n\t<code>forEach('.elem', function(elem, index) {\n\telem.textContent = elem.textContent + index;\n});</code>\n</div>\n<p>\n\tДавайте переделаем код нашей функции forEach\n\tдля осуществления описанного:\n</p>\n<div>\n\t<code>function forEach(selector, func) {\n\tlet elems = document.querySelectorAll(selector);\n\t\n\tfor (let i = 0; i &lt; elems.length; i++) {\n\t\tfunc(elems[i], i);\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДаны абзацы. С помощью созданной нами функции\n\t\t<code>forEach</code> для каждого абзаца добавьте\n\t\tему в начало его порядковый номер.\n\t</p>\n</div>\n"
+}

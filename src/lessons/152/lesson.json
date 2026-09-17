@@ -1,0 +1,8 @@
+{
+  "number": 152,
+  "title": "Формирование строк через циклы в JavaScript",
+  "topic": "Циклы",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/javascript/book/prime/loops/string-forming/",
+  "contentHTML": "\n<p>\n\tС помощью циклов можно формировать строки.\n\tДавайте для примера сделаем строку,\n\tзаполненную десятью буквами <code>'x'</code>:\n</p>\n<div>\n\t<code>let str = '';\n\nfor (let i = 0; i &lt; 10; i++) {\n\tstr += 'x';\n}\n\nconsole.log(str); // выведет 'xxxxxxxxxx'</code>\n</div>\n<p>\n\tА теперь сделаем строку <code>'12345'</code>.\n\tДля этого будем прибавлять к нашей\n\tпеременной счетчик цикла:\n</p>\n<div>\n\t<code>let str = '';\n\nfor (let i = 1; i &lt;= 5; i++) {\n\tstr += i;\n}\n\nconsole.log(str); // выведет '12345'</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла сформируйте строку,\n\t\tзаполненную <code>5</code>-тью дефисами.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла сформируйте строку \n\t\t<code>'123456789'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла сформируйте строку\n\t\t<code>'987654321'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла сформируйте строку\n\t\t<code>'-1-2-3-4-5-6-7-8-9-'</code>.\n\t</p>\n</div>\n"
+}

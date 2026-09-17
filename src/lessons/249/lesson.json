@@ -1,0 +1,8 @@
+{
+  "number": 249,
+  "title": "Параметры внешней функции в JavaScript",
+  "topic": "Вложенные функции",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/nested/outer-function-parameters/",
+  "contentHTML": "\n<p>\n\tПараметры внешней функции также будут доступны\n\tво внутренней:\n</p>\n<div>\n\t<code>function test(num) {\n\tfunction func() {\n\t\tconsole.log(num); // выведет 1\n\t}\n\t\n\tfunc(); // вызываем внутреннюю функцию\n};\n\ntest(1); // передаем параметром число</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function test(num1, num2) {\n\tfunction func() {\n\t\tconsole.log(num1 + num2);\n\t}\n\t\n\tfunc();\n}\n\ntest(1, 2);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function test(num1, num2) {\n\tfunction func() {\n\t\tconsole.log(num1 + num2);\n\t}\n\t\n\tnum1 = 2;\n\tfunc();\n}\n\ntest(1, 2);</code>\n\t</div>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 25,
+  "title": "Остаток от деления в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 25,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/division-remainder/",
+  "contentHTML": "\n<p>\n\tСуществует специальный оператор <code>%</code>,\n\tс помощью которого можно найти остаток от\n\tделения одного числа на другое:\n</p>\n<div>\n\t<code>alert(10 % 3); // выведет 1</code>\n</div>\n<p>\n\tЕсли одно число делится нацело на второе\n\t- остаток будет равен нулю:\n</p>\n<div>\n\t<code>alert(10 % 2); // выведет 0</code>\n</div>\n<p>\n\tОператор <code>%</code>, конечно же, можно применять\n\tне только к числам, но и к переменным:\n</p>\n<div>\n\t<code>let a = 10;\nlet b = 3;\nalert(a % b); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tНайдите остаток от деления\n\t\tследующих переменных:\n\t</p>\n\t<div>\n\t\t<code>let a = 13;\nlet b = 5;</code>\n\t</div>\n</div>\n"
+}

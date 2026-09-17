@@ -1,0 +1,8 @@
+{
+  "number": 310,
+  "title": "Объявление переменных при деструктуризации объектов в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/variables-declaration/",
+  "contentHTML": "\n<p>\n\tНе обязательно объявлять переменные при деструктуризации.\n\tОни могут быть объявлены заранее:\n</p>\n<div>\n\t<code>let obj = {\n\tyear:  2025,\n\tmonth: 12,\n\tday:   31,\n};\n\nlet year, month, day; // объявим переменные заранее</code>\n</div>\n<p>\n\tТут, однако, в отличии от массивов, есть\n\tнюансы. Без команды <code>let</code> перед фигурными\n\tскобками эти фигурные скобки не будут восприняты\n\tJavaScript как команда на деструктуризацию\n\t(а будут восприняты как блок кода):\n</p>\n<div>\n\t<code>{year, month, day} = obj; // не будет работать</code>\n</div>\n<p>\n\tДля решения проблемы команду на деструктуризацию\n\tобъекта нужно брать в круглые скобки:\n</p>\n<div>\n\t<code>({year, month, day} = obj);</code>\n</div>\n"
+}

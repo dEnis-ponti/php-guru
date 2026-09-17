@@ -1,0 +1,8 @@
+{
+  "number": 347,
+  "title": "Обработчики разных событий в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/different-events-handlers/",
+  "contentHTML": "\n<p>\n\tКроме клика по элементу, существуют и другие\n\tсобытия. Например, с помощью события <code>dblclick</code>\n\tможно отловить двойной клик по элементу,\n\tс помощью события <code>mouseover</code> - наведение\n\tкурсора на элемент, а с помощью события <code>mouseout</code>\n\t- уход курсора с элемента. \n</p>\n<p>\n\tПри этом к одному элементу можно привязывать\n\tобработчики различных типов событий. Давайте,\n\tнапример, привяжем к одному элементу реакцию\n\tна наведение курсора и реакцию на уход:\n</p>\n<div>\n\t<code>button.addEventListener('mouseover', function() {\n\tconsole.log('1');\n});\nbutton.addEventListener('mouseout', function() {\n\tconsole.log('2');\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДана кнопка. По двойному клику по ней выведите\n\t\tкакое-нибудь сообщение.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана кнопка. По наведению на нее выведите\n\t\tкакое-нибудь сообщение.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана кнопка. По уходу курсора с нее выведите\n\t\tкакое-нибудь сообщение.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана кнопка. По наведению на нее выведите\n\t\tодно сообщение, а по уходу с нее - другое.\n\t</p>\n</div>\n"
+}

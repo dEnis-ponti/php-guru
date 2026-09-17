@@ -1,0 +1,8 @@
+{
+  "number": 474,
+  "title": "Самоудаление новых элементов на JavaScript",
+  "topic": "Практика",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/new-elements-removing/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы в вами научились делать\n\tтак, чтобы элементы удаляли сами себя по клику.\n</p>\n<p>\n\tПусть теперь элементов в родителе изначально нет:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;&lt;/div&gt;</code>\n</div>\n<p>\n\tДавайте в цикле создадим <code>9</code> новых абзацев,\n\tпри этом сделаем так, чтобы любой абзац удалялся\n\tпо клику на нем:\n</p>\n<div>\n\t<code>let parent = document.querySelector('#parent');\n\nfor (let i = 1; i &lt;= 9; i++) {\n\tlet p = document.createElement('p');\n\tp.textContent = i;\n\t\n\tp.addEventListener('click', function() {\n\t\tthis.remove();\n\t});\n\t\n\tparent.appendChild(p);\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul id=\"parent\"&gt;\n\t&lt;li&gt;1&lt;/li&gt;\n\t&lt;li&gt;2&lt;/li&gt;\n\t&lt;li&gt;3&lt;/li&gt;\n&lt;/ul&gt;\n\n&lt;input type=\"submit\" id=\"button\"&gt;</code>\n\t</div>\n\t<p>\n\t\tСделайте так, чтобы по клику на кнопку в\n\t\tсписок добавлялся новый элемент. Сделайте\n\t\tтак, чтобы любая <code>li</code> удалялась по клику на\n\t\tнее. Речь идет как о тех <code>li</code>, которые уже\n\t\tесть в списке, так о новых, созданных после\n\t\tнажатия на кнопку.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 441,
+  "title": "Метод call с параметрами в JavaScript",
+  "topic": "Контекст",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/context/call-method-parameters/",
+  "contentHTML": "\n<p>\n\tПусть теперь функция <code>func</code> принимает\n\tнекоторые параметры, назовем их <code>param1</code>\n\tи <code>param2</code>:\n</p>\n<div>\n\t<code>function func(param1, param2) {\n\tconsole.log(this.value + param1 + param2);\n}</code>\n</div>\n<p>\n\tПри вызове функции через <code>call</code> можно\n\tпередать эти параметры вот так:\n</p>\n<div>\n\t<code>func.call(elem, param1, param2);</code>\n</div>\n<div>\n\t<p>\n\t\tПусть дан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"hello\"&gt;</code>\n\t\t<code>let elem = document.querySelector('#elem');\n\nfunction func(surname, name) {\n\tconsole.log(this.value + ', ' + name + ' ' + surname);\n}\n\nfunc(); // тут должно вывести 'hello, John Smit'</code>\n\t</div>\n\t<p>\n\t\tДобавьте в последнюю строчку метод <code>call</code>\n\t\tтак, чтобы на экран вывелось <code>'hello,\n\t\tJohn Smit'</code>. Слово <code>'hello'</code> должно\n\t\tвзяться из value инпута, а <code>'John'</code>\n\t\tи <code>'Smit'</code> должны быть параметрами функциями.\n\t</p>\n</div>\n"
+}

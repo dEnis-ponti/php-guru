@@ -1,0 +1,8 @@
+{
+  "number": 232,
+  "title": "Toчка с запятой при объявлении функций в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-types-semicolon/",
+  "contentHTML": "\n<p>\n\tПри объявлении функции как Function Declaration\n\tпосле фигурной скобки <code>}</code> точка с запятой\n\tне ставится:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log('!');\n}</code>\n</div>\n<p>\n\tЕсли же функция объявлена Function Expression,\n\tто после <code>}</code> ставится точка с запятой:\n</p>\n<div>\n\t<code>let func = function() {\n\tconsole.log('!');\n};</code>\n</div>\n<p>\n\tПочему: потому что в JavaScript любое выражение\n\tдолжно заканчиваться точкой с запятой, а\n\tв данном случае у нас как раз-таки выражение.\n\tЭта точка с запятой не обязательна, так как\n\tJavaScript вообще разрешает их не ставить,\n\tно желательна. Ставьте всегда:)\n</p>\n<div>\n\t<p>\n\t\tРасставьте точки с запятой во всех необходимых\n\t\tместах:\n\t</p>\n\t<div>\n\t\t<code>let func1 = function() {console.log('!')}\nlet func2 = function() {\n\tconsole.log('!')\n}\nfunction func3() {\n\tconsole.log('!')\n}</code>\n\t</div>\n</div>\n"
+}

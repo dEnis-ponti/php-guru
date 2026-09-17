@@ -1,0 +1,8 @@
+{
+  "number": 319,
+  "title": "Получение времени в формате timestamp в JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/time/timestamp-format/",
+  "contentHTML": "\n<p>\n\tПри работе с датой существует специальный\n\tформат timestamp, который в JavaScript показывает\n\tколичество миллисекунд, прошедшее с <code>1</code>-го\n\tянваря <code>1970</code> года по текущий (или заданный)\n\tмомент времени.\n</p>\n<p>\n\tСуществует специальный метод <code>getTime</code>,\n\tс помощью которого можно получить время в\n\tформате timestamp. Давайте, например, получим\n\tтекущий момент времени в этом формате:\n</p>\n<div>\n\t<code>let date = new Date();\nconsole.log(date.getTime());</code>\n</div>\n<p>\n\tПолучим заданный момент времени в формате\n\ttimestamp:\n</p>\n<div>\n\t<code>let date = new Date(2015, 11, 4, 23, 59, 59);\nconsole.log(date.getTime());</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран timestamp, соответствующий\n\t\tдате <code>1</code> января <code>2025</code> года.\n\t</p>\n</div>\n"
+}

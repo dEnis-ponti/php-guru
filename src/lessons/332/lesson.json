@@ -1,0 +1,8 @@
+{
+  "number": 332,
+  "title": "Конец дня в JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 20,
+  "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-end/",
+  "contentHTML": "\n<p>\n\tДавайте получим объект с датой, содержащий\n\tконец текущего дня:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59);</code>\n</div>\n<p>\n\tМожно посчитать концом текущего дня полночь\n\tследующего (разница в <code>1</code> секунду):\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);</code>\n</div>\n<p>\n\tКак вы уже знаете, нули в таком случае можно\n\tопустить:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);</code>\n</div>\n<p>\n\tКстати, полночью также будет является время\n\t<code>24</code>:00:00 текущего дня:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 24, 0, 0);</code>\n</div>\n<p>\n\tОпустим нули:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 24);</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, сколько часов осталось до конца дня.\n\t</p>\n</div>\n"
+}

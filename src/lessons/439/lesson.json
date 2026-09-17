@@ -1,0 +1,8 @@
+{
+  "number": 439,
+  "title": "Контекст через стрелочную функцию в JavaScript",
+  "topic": "Контекст",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/context/arrow-function-solution/",
+  "contentHTML": "\n<p>\n\tТретье решение проблемы заключается в использовании\n\t<a href=\"/ru/javascript/book/prime/functions/nested/arrow-functions/\">стрелочных\n\tфункций</a>, которые не так давно появились\n\tв JavaScript. Такие функции, помимо всего\n\tпрочего, не имеют своего контекста, а сохраняют\n\tконтекст родителя. Исправим нашу проблему\n\tс помощью стрелочной функции:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nelem.addEventListener('blur', parent);\n\nfunction parent() {\n\tconsole.log(this.value); // выведет 'text'\n\t\n\tlet child = () =&gt; {\n\t\tconsole.log(this.value); // выведет 'text'\n\t}\n\tchild();\n}</code>\n</div>\n<div>\n\t<p>\n\t\tВозьмите код из предыдущей задачи и исправьте\n\t\tпроблему кода с помощью изученного третьего\n\t\tспособа.\n\t</p>\n</div>\n"
+}

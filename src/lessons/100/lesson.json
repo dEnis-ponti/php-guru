@@ -1,0 +1,8 @@
+{
+  "number": 100,
+  "title": "Передача объектов по ссылке в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 21,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/passing-by-reference/",
+  "contentHTML": "\n<p>\n\tМассивы и объекты несколько отличаются от\n\tостальных примитивных типов данных.\n\tОтличие в том, что переменная,\n\tхранящая массив, на самом деле\n\tне содержит его, а просто <dfn>ссылается</dfn>\n\tна него.\n</p>\n<p>\n\tНа практике это означает, что\n\tпри записи объекта в другую переменную,\n\tобе переменных будут ссылаться\n\tна один и тот же объект.\n\tДавайте попробуем на практике.\n\tПусть у нас есть следующий объект:\n</p>\n<div>\n\t<code>let obj1 = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tПрисвоим его из одной переменной\n\tв другую:\n</p>\n<div>\n\t<code>let obj2 = obj1;</code>\n</div>\n<p>\n\tИзменим одну из переменных:\n</p>\n<div>\n\t<code>obj2.a = '!';</code>\n</div>\n<p>\n\tВ результате изменения будут\n\tвидны и в другой переменной:\n</p>\n<div>\n\t<code>console.log(obj1); // {a: '!', b: 2, c: 3}</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr1 = [1, 2, 3];\nlet arr2 = arr1;\n\narr1[0] = 'a';\nconsole.log(arr2);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr1 = [1, 2, 3];\nlet arr2 = arr1;\n\narr1[0] = 'a';\narr2[1] = 'b';\n\nconsole.log(arr1);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr1 = [1, 2, 3];\nlet arr2 = arr1;\n\narr1[0] = 'a';\narr2[0] = 'b';\n\nconsole.log(arr2);</code>\n\t</div>\n</div>\n"
+}

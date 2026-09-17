@@ -1,0 +1,8 @@
+{
+  "number": 345,
+  "title": "Один обработчик ко многим элементам в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/many-elements-handler/",
+  "contentHTML": "\n<p>\n\tОдну функцию можно привязать сразу к нескольким\n\tэлементам. Пусть для примера у нас есть следующая\n\tфункция:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log('!!!');\n}</code>\n</div>\n<p>\n\tЕсть также две кнопки:\n</p>\n<div>\n\t<code>&lt;input id=\"button1\" type=\"submit\" value=\"button1\"&gt;\n&lt;input id=\"button2\" type=\"submit\" value=\"button2\"&gt;</code>\n</div>\n<p>\n\tПолучим ссылки на эти кнопки в переменные:\n</p>\n<div>\n\t<code>let button1 = document.querySelector('#button1');\nlet button2 = document.querySelector('#button2');</code>\n</div>\n<p>\n\tА теперь давайте привяжем нашу функцию <code>func</code>\n\tи к первой, и ко второй кнопке:\n</p>\n<div>\n\t<code>button1.addEventListener('click', func);\nbutton2.addEventListener('click', func);</code>\n</div>\n<div>\n\t<p>\n\t\tДаны <code>5</code> абзацев:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem1\"&gt;text&lt;/p&gt;\n&lt;p id=\"elem2\"&gt;text&lt;/p&gt;\n&lt;p id=\"elem3\"&gt;text&lt;/p&gt;\n&lt;p id=\"elem4\"&gt;text&lt;/p&gt;\n&lt;p id=\"elem5\"&gt;text&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tДана следующая функция:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tconsole.log('message');\n}</code>\n\t</div>\n\t<p>\n\t\tПривяжите эту функцию ко всем <code>5</code>-ти абзацам.\n\t</p>\n</div>\n"
+}

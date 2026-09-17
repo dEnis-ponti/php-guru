@@ -1,0 +1,8 @@
+{
+  "number": 61,
+  "title": "Неточные вычисления в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 61,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/inaccurate-calculations/",
+  "contentHTML": "\n<p>\n\tДроби хранятся в компьютерах в таком\n\tвиде, что часто могут быть представлены\n\tнеточно. В этом случае вас может\n\tждать некоторый сюрприз, когда\n\tбанальная операция выдает странный\n\tрезультат. Пример:\n</p>\n<div>\n\t<code>let a = 0.1 + 0.2;\nalert(a); // выведет 0.30000000000000004</code>\n</div>\n<p>\n\tДля борьбы с таким поведением можно\n\tприменить специальный метод <code>toFixed</code>,\n\tвыполняющий округление до заданного\n\tзнака в дробной части. Давайте округлим\n\tнаш результат:\n</p>\n<div>\n\t<code>let a = 0.1 + 0.2;\nalert(a.toFixed(2)); // выведет '0.30'</code>\n</div>\n<p>\n\tМетод <code>toFixed</code> отдает результат в виде\n\tстроки. Можно преобразовать его результат\n\tв число:\n</p>\n<div>\n\t<code>let a = 0.1 + 0.2;\nalert(+a.toFixed(2)); // выведет 0.3</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что будет результатом\n\t\tследующей операции:\n\t</p>\n\t<div>\n\t\t<code>alert(0.1 * 0.2);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что будет результатом\n\t\tследующей операции:\n\t</p>\n\t<div>\n\t\t<code>alert(0.3 - 0.1);</code>\n\t</div>\n</div>\n"
+}

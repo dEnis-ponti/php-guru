@@ -1,0 +1,8 @@
+{
+  "number": 132,
+  "title": "Логические операции в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 29,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-operations/",
+  "contentHTML": "\n<p>\n\tОператоры сравнения можно использовать\n\tвне конструкций <code>if</code>. Смотрите\n\tпример:\n</p>\n<div>\n\t<code>console.log(1 == 1); // выведет true\nconsole.log(1 == 2); // выведет false</code>\n</div>\n<p>\n\tМожно сравнивать переменные:\n</p>\n<div>\n\t<code>let a = 1;\nlet b = 2;\n\nconsole.log(a == b);</code>\n</div>\n<p>\n\tМожно не выводить результат сразу в консоль,\n\tа присвоить его какой-нибудь переменной:\n</p>\n<div>\n\t<code>let a = 1;\nlet b = 2;\n\nlet result = a == b;\nconsole.log(result);</code>\n</div>\n<div>\n\t<p>\n\t\tПусть даны следующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let a = 2 * (3 - 1);\nlet b = 6 - 2;</code>\n\t</div>\n\t<p>\n\t\tИспользуя оператор <code>==</code>, узнайте,\n\t\tравны ли значения этих переменных или нет.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть даны следующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let a = 5 * (7 - 4);\nlet b = 1 + 2 + 7;</code>\n\t</div>\n\t<p>\n\t\tИспользуя оператор <code>&gt;</code>, узнайте,\n\t\tбольше ли переменная <code>a</code>, чем <code>b</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть даны следующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let a = 2 ** 4;\nlet b = 4 ** 2;</code>\n\t</div>\n\t<p>\n\t\tИспользуя операцию оператор <code>!=</code>,\n\t\tузнайте, разные ли значения\n\t\tэтих переменных или нет.\n\t</p>\n</div>\n"
+}

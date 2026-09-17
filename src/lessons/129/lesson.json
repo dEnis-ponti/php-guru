@@ -1,0 +1,8 @@
+{
+  "number": 129,
+  "title": "Конструкция switch-case в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 26,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/switch-case/",
+  "contentHTML": "\n<p>\n\tС помощью конструкции <code>switch-case</code>\n\tможно выполнять различный код, в зависимости\n\tот значения переменной.\n\tВот синтаксис этой конструкции:\n</p>\n<div>\n\t<code>switch (переменная) {\n\tcase 'значение1':\n\t\t/*\n\t\t\tздесь код, который выполнится в случае,\n\t\t\tесли переменная имеет значение1\n\t\t*/\n\tbreak;\n\tcase 'значение2':\n\t\t/*\n\t\t\tздесь код, который выполнится в случае,\n\t\t\tесли переменная имеет значение2\n\t\t*/\n\tbreak;\n\tcase 'значение3':\n\t\t/*\n\t\t\tздесь код, который выполнится в случае,\n\t\t\tесли переменная имеет значение3\n\t\t*/\n\tbreak;\n\tdefault:\n\t\t/*\n\t\t\tздесь код, который выполнится в случае,\n\t\t\tесли не совпала ни с одним значением\n\t\t*/\n\tbreak;\n}</code>\n</div>\n<p>\n\tНапишем пример кода с конструкцией\n\t<code>switch-case</code>:\n</p>\n<div>\n\t<code>let num = 1;\n\nswitch (num) {\n\tcase 1:\n\t\tconsole.log('value1');\n\tbreak;\n\tcase 2:\n\t\tconsole.log('value2');\n\tbreak;\n\tcase 3:\n\t\tconsole.log('value3');\n\tbreak;\n\tdefault:\n\t\tconsole.log('incorrect value');\n\tbreak;\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код через <code>switch-case</code>:\n\t</p>\n\t<div>\n\t\t<code>let lang = 'ru';\n\nif (lang == 'ru') {\n\tconsole.log('rus');\n} else if (lang == 'en') {\n\tconsole.log('eng');\n} else if (lang == 'de') {\n\tconsole.log('deu');\n} else {\n\tconsole.log('language not supported');\n}</code>\n\t</div>\n</div>\n"
+}

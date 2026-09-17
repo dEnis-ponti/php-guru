@@ -1,0 +1,8 @@
+{
+  "number": 303,
+  "title": "Значения по умолчанию при деструктуризации массива в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/default-values/",
+  "contentHTML": "\n<p>\n\tДля переменных можно указывать значения по\n\tумолчанию. В этом случае, если переменной\n\tне хватит элемента массива - возьмется значение\n\tпо умолчанию. В следующем примере переменной\n\t<code>day</code> по умолчанию указано значение <code>1</code>:\n</p>\n<div>\n\t<code>let arr = [2025, 12];\nlet [year, month, day = 1] = arr;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 1</code>\n</div>\n<p>\n\tА вот если для переменной <code>day</code> будет\n\tзначение в массиве - значение по умолчанию\n\tбудет проигнорировано:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31];\nlet [year, month, day = 1] = arr;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 31</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде части массива записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['John', 'Smit', 'development', 'programmer'];\n\nlet name       = arr[0];\nlet surname    = arr[1];\nlet department = arr[2];\n\nlet position;\nif (arr[3] !== undefined) {\n\tposition = arr[3];\n} else {\n\tposition = 'trainee';\n}</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+}

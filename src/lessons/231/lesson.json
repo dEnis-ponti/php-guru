@@ -1,0 +1,8 @@
+{
+  "number": 231,
+  "title": "Разница объявлений функции",
+  "topic": "Типы функций",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-types-difference/",
+  "contentHTML": "\n<p>\n\tОба способа объявления функции эквивалентны,\n\tно есть существенная разница: функции, объявленные\n\tкак Function Declaration, будут доступны,\n\tдаже если обратится к ним до того, как они\n\tбыли объявлены.\n</p>\n<p>\n\tСмотрите пример:\n</p>\n<div>\n\t<code>// Обращаемся к функции до ее объявления:\nfunc(); //выведет '!'\n\nfunction func() {\n\tconsole.log('!');\n}</code>\n</div>\n<p>\n\tА функциональные выражения создаются в момент\n\tвыполнения кода и недоступны выше. Поэтому\n\tтакой код выдаст ошибку:\n</p>\n<div>\n\t<code>func(); //ошибка, такой функции еще нет!\n\nlet func = function() {\n\tconsole.log('!');\n};</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте функцию как Function Declaration.\n\t\tПроверьте то, что она будет доступна выше\n\t\tместа своего объявления.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСоздайте функцию как Function Expression.\n\t\tПроверьте то, что она не будет доступна выше\n\t\tместа своего объявления.\n\t</p>\n</div>\n"
+}

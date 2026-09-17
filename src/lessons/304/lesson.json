@@ -1,0 +1,8 @@
+{
+  "number": 304,
+  "title": "Функции по умолчанию при деструктуризации массива в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/functions-default-values/",
+  "contentHTML": "\n<p>\n\tВ качестве значения по умолчанию можно также\n\tуказывать функцию. Пусть, к примеру, у нас\n\tесть функция, возвращающая текущий день месяца:\n</p>\n<div>\n\t<code>function func() {\n\treturn (new Date).getDate();\n}</code>\n</div>\n<p>\n\tДавайте укажем эту функцию в качестве значения\n\tпеременной <code>day</code>:\n</p>\n<div>\n\t<code>let [year, month, day = func()] = arr;</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте полученный выше код так, чтобы\n\t\tпри отсутствии в массиве значения для месяца\n\t\tпо умолчанию брался текущий месяц, а при\n\t\tотсутствии значения для года - соответственно\n\t\tтекущий год.\n\t</p>\n</div>\n"
+}

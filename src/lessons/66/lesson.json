@@ -1,0 +1,8 @@
+{
+  "number": 66,
+  "title": "Практика на операции в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 66,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/practicum/operations/",
+  "contentHTML": "\n<p>\n\tДавайте узнаем сколько секунд в часе. Как\n\tизвестно, в минуте <code>60</code> секунд, а в\n\tчасе - <code>60</code> минут. Следовательно, чтобы\n\tнайти количество секунд в часе, необходимо\n\t<code>60</code> умножить на <code>60</code>:\n</p>\n<div>\n\t<code>alert(60 * 60);</code>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество секунд в сутках.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество секунд в <code>30</code> сутках.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество секунд в году.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество минут в сутках.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество минут в году.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество байт в мегабайте.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество байт в гигабайте.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество байт в <code>10</code> гигабайтах.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество байт в терабайте.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите количество килобайт в терабайте.\n\t</p>\n</div>\n"
+}

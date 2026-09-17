@@ -1,0 +1,8 @@
+{
+  "number": 256,
+  "title": "Нюансы коллбэков в JavaScript",
+  "topic": "Вложенные функции",
+  "inTopicNumber": 15,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/nested/callbacks-nuances/",
+  "contentHTML": "\n<p>\n\tКоллбэки не обязательно должны\n\tбыть анонимными функциями.\n\tПусть для примера у нас есть\n\tследующая функция:\n</p>\n<div>\n\t<code>function square(num) {\n\treturn num ** 2;\n}</code>\n</div>\n<p>\n\tДавайте с ее помощью возведем каждый элемент\n\tмассива в квадрат:\n</p>\n<div>\n\t<code>function square(num) {\n\treturn num * num;\n}\n\nlet result = each([1, 2, 3, 4, 5], square);\nconsole.log(result);</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью следующей функции\n\t\tвозведите все элементы массива\n\t\tв куб:\n\t</p>\n\t<div>\n\t\t<code>function cube(num) {\n\treturn num ** 3;\n}</code>\n\t</div>\n</div>\n"
+}

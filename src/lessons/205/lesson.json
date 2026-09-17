@@ -1,0 +1,8 @@
+{
+  "number": 205,
+  "title": "Параметры-переменные функций в JavaScript",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/basis/parameters-variables/",
+  "contentHTML": "\n<p>\n\tВ параметры функции можно передавать\n\tпеременные. Давайте посмотрим на примере.\n\tПусть у нас есть следующая функция:\n</p>\n<div>\n\t<code>function func(num) {\n\tconsole.log(num ** 2);\n}</code>\n</div>\n<p>\n\tПусть у нас есть переменная:\n</p>\n<div>\n\t<code>let param = 2;</code>\n</div>\n<p>\n\tВызовем нашу функцию, передав\n\tей параметром число из переменной:\n</p>\n<div>\n\t<code>let param = 2;\nfunc(param);</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>func</code>, которая параметром\n\t\tбудет принимать <code>3</code> числа и выводить\n\t\tв консоль их сумму. Пусть даны <code>3</code> переменные\n\t\tс числами:\n\t</p>\n\t<div>\n\t\t<code>let param1 = 1;\nlet param2 = 2;\nlet param3 = 3;</code>\n\t</div>\n\t<p>\n\t\tС помощью созданной вами функции выведите\n\t\tв консоль сумму значений эти переменных.\n\t</p>\n</div>\n"
+}

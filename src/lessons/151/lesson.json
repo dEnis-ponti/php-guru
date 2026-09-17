@@ -1,0 +1,8 @@
+{
+  "number": 151,
+  "title": "Накопление элементов массивов в циклах JavaScript",
+  "topic": "Циклы",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/loops/array-elements-accumulation/",
+  "contentHTML": "\n<p>\n\tДавайте с помощью цикла найдем сумму\n\tэлементов массива:\n</p>\n<div>\n\t<code>let arr = [1, 2, 3, 4, 5];\nlet res = 0;\n\nfor (let elem of arr) {\n\tres += elem;\n}\n\nconsole.log(res); // искомая сумма</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму элементов\n\t\tэтого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму элементов\n\t\tмассива, являющихся четными числами.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите сумму квадратов элементов\n\t\tэтого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [2, 5, 9, 3, 1, 4];</code>\n\t</div>\n\t<p>\n\t\tНайдите произведение элементов\n\t\tэтого массива.\n\t</p>\n</div>\n"
+}

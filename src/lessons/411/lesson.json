@@ -1,0 +1,8 @@
+{
+  "number": 411,
+  "title": "Получение пунктов выпадающего списка на JavaScript",
+  "topic": "Выпадающие списки",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/items-getting/",
+  "contentHTML": "\n<p>\n\tПусть у нас дан некоторый выпадающий список:\n</p>\n<div>\n\t<code>&lt;select id=\"select\"&gt;\n\t&lt;option value=\"one\"&gt;один&lt;/option&gt;\n\t&lt;option value=\"two\"&gt;два&lt;/option&gt;\n\t&lt;option value=\"three\"&gt;три&lt;/option&gt;\n&lt;/select&gt;</code>\n</div>\n<p>\n\tВопрос: как нам получить все пункты этого\n\tсписка? Самый простой способ - это воспользоваться\n\tсоответствующим селектором:\n</p>\n<div>\n\t<code>let options = document.querySelectorAll('#select option');\nconsole.log(options);</code>\n</div>\n<p>\n\tМожно вести не поиск по всему документу, а конкретно\n\tв нашем селекте:\n</p>\n<div>\n\t<code>let select  = document.querySelector('#select');\nlet options = select.querySelectorAll('option');\nconsole.log(options);</code>\n</div>\n"
+}

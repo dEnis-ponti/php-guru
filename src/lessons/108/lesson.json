@@ -1,0 +1,8 @@
+{
+  "number": 108,
+  "title": "Сравнение переменных в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/variables-comparison/",
+  "contentHTML": "\n<p>\n\tВ примерах выше мы сравнивали переменную\n\tс каким-то числом. Но никто не запрещает\n\tнам сравнивать две переменные. Смотрите пример:\n</p>\n<div>\n\t<code>let test1 = 1;\nlet test2 = 2;\n\nif (test2 &gt; test1) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные <code>test1</code> и <code>test2</code>.\n\t\tПроверьте, значение какой из этих переменных\n\t\tбольше и выведите соответствующее сообщение.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные <code>test1</code> и <code>test2</code>.\n\t\tПроверьте, равны ли их значения и выведите\n\t\tсоответствующее сообщение.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 379,
+  "title": "Стилизация элементов через атрибут style в JavaScript",
+  "topic": "Стилизация",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/style-attribute/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся добавлять CSS стили\n\tэлементам. Это делается путем изменения атрибута\n\t<a href=\"/ru/markup/manual/html/attr/style/\"><code>style</code></a>.\n\tК примеру, чтобы поменять цвет, нужно построить\n\tследующую цепочку: <code>elem.style.color</code>,\n\tи присвоить ей нужное значение цвета.\n</p>\n<p>\n\tПосмотрим на примере. Пусть у нас есть вот\n\tтакой элемент:\n</p>\n<div>\n\t<code>&lt;p id=\"elem\"&gt;text&lt;/p&gt;</code>\n</div>\n<p>\n\tСделаем этот элемент красного цвета:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nelem.style.color = 'red';</code>\n</div>\n<div>\n\t<p>\n\t\tДан див и кнопка. По клику на кнопку добавьте\n\t\tдиву ширину, высоту и границу.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 229,
+  "title": "Совпадение имени функции и переменной в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-variable-same-name/",
+  "contentHTML": "\n<p>\n\tИз описанного выше следует, что существование\n\tпеременной и функции с одинаковым именем\n\tлегко может привести к проблеме.\n</p>\n<p>\n\tВ следующем примере функция <code>func</code> будет\n\tзатерта и вместо нее станет строка <code>'string'</code>:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}\n\nfunc = 'string'; // затрем переменную с функцией строкой\nfunc(); // получим ошибку, т.к. func - не функция</code>\n</div>\n<div>\n\t<p>\n\t\tЧтобы такого не происходило, следует придерживаться\n\t\tправила, общего для всех языков программирования:\n\t\tфункции должны быть глаголами, а переменные\n\t\t- существительными.\n\t</p>\n</div>\n"
+}

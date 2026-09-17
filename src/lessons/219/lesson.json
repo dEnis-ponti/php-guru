@@ -1,0 +1,8 @@
+{
+  "number": 219,
+  "title": "Локальные переменные в функциях в JavaScript",
+  "topic": "Переменные функций",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/variables/local/",
+  "contentHTML": "\n<p>\n\tПеременные, определенные внутри функции,\n\tназываются <dfn>локальными</dfn>. В отличии от\n\tглобальных переменных, локальные переменные\n\tвидны только внутри функции, и не видны снаружи:\n</p>\n<div>\n\t<code>function func() {\n\tlet num = 5; // локальная переменная\n\tconsole.log(num);\n}\n\nconsole.log(num); // ничего не выведет, а выдаст ошибку в консоль</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 5;\n\treturn num;\n}\n\nconsole.log(num);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 5;\n\treturn num;\n}\n\nconsole.log(func());</code>\n\t</div>\n</div>\n"
+}

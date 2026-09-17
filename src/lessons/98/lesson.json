@@ -1,0 +1,8 @@
+{
+  "number": 98,
+  "title": "Отличаем массивы от объектов в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 19,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/differ-arrays-objects/",
+  "contentHTML": "\n<p>\n\tКак было указано выше, оператор <code>typeof</code>\n\tне позволяет различать массивы и объекты.\n\tИногда, однако, это необходимо сделать.\n\tНа помощь придет функция <code>Array.isArray()</code>:\n</p>\n<div>\n\t<code>console.log( Array.isArray([]) ); // выведет true\nconsole.log( Array.isArray({}) ); // выведет false</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( Array.isArray([1, 2, 3]) );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( Array.isArray({x: 1, y: 2, z: 3}) );</code>\n\t</div>\n</div>\n"
+}

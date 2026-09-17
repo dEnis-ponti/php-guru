@@ -1,0 +1,8 @@
+{
+  "number": 124,
+  "title": "Необязательность конструкции else в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 21,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/else-optionality/",
+  "contentHTML": "\n<p>\n\tКонструкция <code>else</code> не является\n\tобязательной. В следующем примере в\n\tконсоль выведется сообщение только в\n\tтом случае, если значение переменной равно\n\t<code>1</code>. В противном случае просто ничего\n\tне случится:\n</p>\n<div>\n\t<code>let test = 1;\n\nif (test == 1) {\n\tconsole.log('+++');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> равна <code>10</code>,\n\t\tто пусть на экран выведется <code>'yes'</code>.\n\t\tВ противном случае пусть ничего не произойдет.\n\t</p>\n</div>\n"
+}

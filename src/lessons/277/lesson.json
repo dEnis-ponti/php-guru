@@ -1,0 +1,8 @@
+{
+  "number": 277,
+  "title": "Сумма элементов массива при рекурсии в JavaScript",
+  "topic": "Рекурсия",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/array-sum/",
+  "contentHTML": "\n<p>\n\tДавайте теперь не будем выводить элементы\n\tмассива в консоль, а найдем сумму элементов\n\tэтого массива:\n</p>\n<div>\n\t<code>function getSum(arr) {\n\tlet sum = arr.shift();\n\t\n\tif (arr.length !== 0) {\n\t\tsum += getSum(arr);\n\t}\n\t\n\treturn sum;\n}\n\nconsole.log(getSum([1, 2, 3]));</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];</code>\n\t</div>\n\t<p>\n\t\tС помощью рекурсии найдите сумму\n\t\tквадратов элементов этого массива.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 197,
+  "title": "Части массивов в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/array/parts/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/slice/\"><code>slice</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3, 4, 5]</code>\n\t</div>\n\t<p>\n\t\tСделайте из этого массива следующий:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3]</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3, 4, 5]</code>\n\t</div>\n\t<p>\n\t\tИспользуя этот массив, запишите в новую переменную\n\t\tследующий массив:\n\t</p>\n\t<div>\n\t\t<code>[4, 5]</code>\n\t</div>\n</div>\n"
+}

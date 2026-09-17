@@ -1,0 +1,8 @@
+{
+  "number": 150,
+  "title": "Накопление чисел в циклах JavaScript",
+  "topic": "Циклы",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/loops/numbers-accumulation/",
+  "contentHTML": "\n<p>\n\tДавайте с помощью цикла найдем сумму целых\n\tчисел от <code>1</code> до <code>100</code>. Для решения\n\tтакой задачи в цикле перебираются числа\n\tи их сумма последовательно записывается\n\tв какую-то переменную:\n</p>\n<div>\n\t<code>let res = 0;\n\nfor (let i = 1; i &lt;= 100; i++) {\n\tres = res + i;\n}\n\nconsole.log(res); // искомая сумма</code>\n</div>\n<p>\n\tМожно упростить решение через оператор\n\t<code>+=</code>:\n</p>\n<div>\n\t<code>let res = 0;\n\nfor (let i = 1; i &lt;= 100; i++) {\n\tres += i;\n}\n\nconsole.log(res);</code>\n</div>\n<div>\n\t<p>\n\t\tНайдите сумму четных чисел от <code>2</code> до\n\t\t<code>100</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите сумму нечетных чисел от <code>1</code>\n\t\tдо <code>99</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите произведение целых чисел от <code>1</code>\n\t\tдо <code>20</code>.\n\t</p>\n</div>\n"
+}

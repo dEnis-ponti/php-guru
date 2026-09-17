@@ -1,0 +1,8 @@
+{
+  "number": 27,
+  "title": "Приоритет возведения в степень",
+  "topic": "Основы",
+  "inTopicNumber": 27,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-powering-precedence/",
+  "contentHTML": "\n<p>\n\tОперация возведения в степень имеет приоритет\n\tперед умножением и делением. В следующем\n\tпримере вначале выполнится возведение\n\tв степень, а затем умножение:\n</p>\n<div>\n\t<code>alert(2 * 2 ** 3);</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 3 * 2 ** 3;\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = (3 * 2) ** 3;\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 3 * 2 ** (3 + 1);\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 2 ** 3 * 3;\nalert(a);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let a = 3 * 2 ** 3 * 3;\nalert(a);</code>\n\t</div>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 456,
+  "title": "Привязывание событий при вставке элементов",
+  "topic": "Манипулирование элементами",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-binding-events/",
+  "contentHTML": "\n<p>\n\tДавайте теперь при вставке элементов будем\n\tпривязывать к ним обработчики событий.\n</p>\n<p>\n\tПусть, к примеру, у нас есть вот такой родительский\n\tэлемент:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;\n\t&lt;p&gt;1&lt;/p&gt;\n\t&lt;p&gt;2&lt;/p&gt;\n\t&lt;p&gt;3&lt;/p&gt;\n&lt;/div&gt;</code>\n</div>\n<p>\n\tДавайте добавим в конец этого родителя еще\n\tодин абзац, установив ему обработчик клика:\n</p>\n<div>\n\t<code>let parent = document.querySelector('#parent');\n\nlet p = document.createElement('p');\np.textContent = '!';\n\np.addEventListener('click', function() {\n\tconsole.log(this.textContent); // по клику выведем текст абзаца\n});\n\nparent.appendChild(p);</code>\n</div>\n<div>\n\t<p>\n\t\tДан <code>ol</code> и кнопка. Сделайте так, чтобы по клику\n\t\tна кнопку в конец <code>ol</code> добавлялся тег <code>li</code>.\n\t\tСделайте так, чтобы по клику на любой из\n\t\tдобавленных <code>li</code> в конец его текста записывался\n\t\tвосклицательный знак.\n\t</p>\n</div>\n"
+}

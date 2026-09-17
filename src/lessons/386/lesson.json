@@ -1,0 +1,8 @@
+{
+  "number": 386,
+  "title": "Нахождение родителей элементов в JavaScript",
+  "topic": "Поиск",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/searching/elements-parents/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/parentElement/\"><code>parentElement</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент <code>#elem</code>:\n\t</p>\n\t<div>\n\t\t<code>&lt;div&gt;\n\t&lt;ul&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t\t&lt;li id=\"elem\"&gt;text&lt;/li&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;/ul&gt;\n&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tНайдите его родителя и задайте ему красную\n\t\tграницу.\n\t</p>\n</div>\n"
+}

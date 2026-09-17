@@ -1,0 +1,8 @@
+{
+  "number": 409,
+  "title": "Изменение выбранного пункта списка на JavaScript",
+  "topic": "Выпадающие списки",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/selected-item-changing/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы научились получать\n\tвыбранный пункт списка. Давайте теперь будем\n\tизменять выбранный пункт с помощью JavaScript.\n</p>\n<p>\n\tДля этого в свойство <code>value</code> селекта\n\tзапишем значение атрибута <code>value</code> того\n\t<code>option</code>, который мы хотим выбрать.\n</p>\n<p>\n\tПусть у нас есть следующий селект:\n</p>\n<div>\n\t<code>&lt;select id=\"select\"&gt;\n\t&lt;option value=\"one\"&gt;один&lt;/option&gt;\n\t&lt;option value=\"two\" selected&gt;два&lt;/option&gt;\n\t&lt;option value=\"three\"&gt;три&lt;/option&gt;\n&lt;/select&gt;</code>\n</div>\n<p>\n\tПусть также есть кнопка:\n</p>\n<div>\n\t<code>&lt;input type=\"submit\" id=\"button\"&gt;</code>\n</div>\n<p>\n\tПолучим ссылки на селект и кнопку в переменные:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');\nlet button = document.querySelector('#button');</code>\n</div>\n<p>\n\tА теперь давайте сделаем так, что бы при\n\tнажатии на кнопку наш селект сменил выбор:\n</p>\n<div>\n\t<code>button.addEventListener('click', function() {\n\tselect.value = 'one';\n});</code>\n</div>\n<div>\n\t<p>\n\t\tЕсли у нашего списка нет атрибутов <code>value</code>,\n\t\tто в свойство <code>value</code> селекта нужно\n\t\tзаписывать текст тега <code>option</code>, который\n\t\tмы хотим выбрать.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте выпадающий список с названиями месяцев.\n\t\tСделайте так, чтобы JavaScript по умолчанию\n\t\tвыбирал в этом списке текущий месяц.\n\t</p>\n</div>\n"
+}

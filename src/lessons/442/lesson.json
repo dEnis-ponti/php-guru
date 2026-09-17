@@ -1,0 +1,8 @@
+{
+  "number": 442,
+  "title": "Привязывание контекста через метод apply в JavaScript",
+  "topic": "Контекст",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/javascript/book/prime/context/apply-method/",
+  "contentHTML": "\n<p>\n\tДавайте теперь рассмотрим метод <code>apply</code>\n\tдля привязывания контекста. Он работает практически\n\tтак же, как и метод call. Разница заключается\n\tв том, что в apply параметры передаются в\n\tвиде массива, а не перечисляются через запятую.\n\tВ зависимости от задачи бывает удобен то\n\tодин, то другой метод.\n</p>\n<p>\n\tВот пример передачи параметров в метод apply:\n</p>\n<div>\n\t<code>func.apply(elem, [param1, param2]);</code>\n</div>\n<div>\n\t<p>\n\t\tПусть дан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"hello\"&gt;</code>\n\t\t<code>let elem = document.querySelector('#elem');\n\nfunction func(surname, name) {\n\tconsole.log(this.value + ', ' + surname + ' ' + name);\n}\n\nfunc(); // тут должно вывести 'hello, John Smit'</code>\n\t</div>\n\t<p>\n\t\tДобавьте в последнюю строчку метод <code>apply</code>\n\t\tтак, чтобы на экран вывелось <code>'hello,\n\t\tJohn Smit'</code>. Слово <code>'hello'</code> должно\n\t\tвзяться из value инпута, а <code>'John'</code>\n\t\tи <code>'Smit'</code> должны быть параметрами функциями.\n\t</p>\n</div>\n"
+}

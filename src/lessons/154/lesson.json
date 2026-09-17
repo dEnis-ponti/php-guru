@@ -1,0 +1,8 @@
+{
+  "number": 154,
+  "title": "Необязательность скобок в циклах в JavaScript",
+  "topic": "Циклы",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/loops/braces-optionality/",
+  "contentHTML": "\n<p>\n\tВ циклах фигурные скобки не обязательны.\n\tЕсли их опустить, то цикл выполнит\n\tтолько одну строку под ним.\n</p>\n<p>\n\tДавайте посмотрим на примере. Пусть у нас\n\tесть некоторый цикл с фигурными скобками:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++) {\n\tconsole.log(i); // выведет числа от 0 до 9\n}</code>\n</div>\n<p>\n\tОпустим фигурные скобки - и результат от\n\tэтого не изменится:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++)\n\tconsole.log(i); // выведет числа от 0 до 9</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код\n\t\tбез фигурных скобок:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];\n\nfor (let elem of arr) {\n\tconsole.log(elem);\n}</code>\n\t</div>\n</div>\n"
+}

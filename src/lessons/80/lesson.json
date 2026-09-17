@@ -1,0 +1,8 @@
+{
+  "number": 80,
+  "title": "Объекты в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/intro/",
+  "contentHTML": "\n<p>\n\tВ JavaScript есть специальные структуры данных,\n\tкоторые называются <dfn>объектами</dfn> (в других\n\tязыках программирования они называются\n\t<dfn>ассоциативными</dfn> массивами или <dfn>хешами</dfn>).\n</p>\n<p>\n\tОбъекты создаются с помощью фигурных скобок\n\t<code>{ }</code>, внутри которых пишутся элементы\n\tэтого объекта в формате <span>ключ: значение</span>.\n</p>\n<p>\n\tДавайте создадим пустой объект:\n</p>\n<div>\n\t<code>let obj = {};</code>\n</div>\n<p>\n\tА теперь создадим объект с данными:\n</p>\n<div>\n\t<code>let obj = {1: 'a', 2: 'b', 3: 'c'};</code>\n</div>\n<p>\n\tВыведем элемент объекта по его ключу:\n</p>\n<div>\n\t<code>console.log(obj[1]); // выведет 'a'</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте объект с ключами от <code>1</code>\n\t\tдо <code>7</code>, в качестве значений содержащий\n\t\tимена дней недели. Выведите на экран\n\t\tвсе его элементы.\n\t</p>\n</div>\n"
+}

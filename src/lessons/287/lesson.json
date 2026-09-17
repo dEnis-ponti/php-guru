@@ -1,0 +1,8 @@
+{
+  "number": 287,
+  "title": "Свертка массива на JavaScript",
+  "topic": "Перебирающие методы",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/enumeration/reduce/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/reduce/\"><code>reduce</code></a>\n\t<a href=\"/ru/javascript/manual/array/reduceRight/\"><code>reduceRight</code></a>\n</div>\n"
+}

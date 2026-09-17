@@ -1,0 +1,8 @@
+{
+  "number": 14,
+  "title": "Объявление нескольких переменных в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 14,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/variables-multiple/",
+  "contentHTML": "\n<p>\n\tДавайте объявим несколько переменных:\n</p>\n<div>\n\t<code>let a = 1;\nlet b = 2;\nlet c = 3;</code>\n</div>\n<p>\n\tПриведенный выше код можно упростить, написав\n\t<code>let</code> один раз и после него перечислив\n\tнужные переменные с их значениями, вот так:\n</p>\n<div>\n\t<code>let a = 1, b = 2, c = 3;</code>\n</div>\n<p>\n\tМожно вначале объявить все переменные, а\n\tпотом присваивать им значения:\n</p>\n<div>\n\t<code>let a, b, c; // объявляем все 3 переменные\n\n// Присваиваем переменным значения:\na = 1;\nb = 2;\nc = 3;</code>\n</div>\n<div>\n\t<p>\n\t\tСамостоятельно опробуйте все описанные способы\n\t\tобъявления переменных.\n\t</p>\n</div>\n"
+}

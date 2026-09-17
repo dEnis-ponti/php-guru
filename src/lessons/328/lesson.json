@@ -1,0 +1,8 @@
+{
+  "number": 328,
+  "title": "День следующего или предыдущего года",
+  "topic": "Время",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-sibling-year/",
+  "contentHTML": "\n<p>\n\tДавайте получим объект с датой, содержащий\n\t<code>21</code> января следующего года. Для этого\n\tприбавим к текущему году единицу:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear() + 1, 0, 21);</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, какой день недели будет <code>31</code>\n\t\tдекабря следующего года.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОпределите, какой день недели будет через\n\t\tгод в такую же дату, как сегодня.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОпределите, какой день недели был год назад\n\t\tв такую же дату, как сегодня.\n\t</p>\n</div>\n"
+}

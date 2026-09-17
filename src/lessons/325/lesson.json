@@ -1,0 +1,8 @@
+{
+  "number": 325,
+  "title": "Проверка корректности даты в JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/javascript/book/prime/time/correctness/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся проверять дату на\n\tкорректность. Например, <code>31</code> января\n\t- это корректная дата, а <code>32</code> января\n\t- некорректная. Как вы знаете, JavaScript\n\tавтоматически корректирует даты. В нашем\n\tслучае это значит, что <code>32</code> января автоматически\n\tстанет <code>1</code> февраля.\n</p>\n<p>\n\tТакое свойство JavaScript можно использовать\n\tдля того, чтобы проверить дату на существование.\n\tКак будем проверять: создадим объект с датой\n\tи посмотрим, поменялись ли части даты или\n\tнет. Другими словами, выполнил ли JavaScript\n\tкорректировку нашей даты или нет. Если выполнил\n\t- значит переданная нами дата некорректна,\n\tа если не выполнил - корректна.\n</p>\n<p>\n\tДавайте сделаем описанное:\n</p>\n<div>\n\t<code>let year  = 2025;\nlet month = 0;\nlet day   = 32;\n\nlet date = new Date(year, month, day);\n\nif (date.getFullYear() == year &amp;&amp; date.getMonth() == month &amp;&amp; date.getDate() == day) {\n\tconsole.log('корректна');\n} else {\n\tconsole.log('некорректна');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>checkDate</code>, которая\n\t\tбудет выполнять описанную проверку. Пусть\n\t\tфункция возвращает <code>true</code>, если дата\n\t\tкорректна и <code>false</code>, если нет. Пример\n\t\tработы этой функции для <code>31</code> января\n\t\tи <code>32</code> января:\n\t</p>\n\t<div>\n\t\t<code>console.log(checkDate(2025, 0, 31)); // выведет true\nconsole.log(checkDate(2025, 0, 32)); // выведет false</code>\n\t</div>\n</div>\n"
+}

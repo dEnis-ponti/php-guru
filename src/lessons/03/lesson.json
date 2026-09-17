@@ -1,0 +1,8 @@
+{
+  "number": 3,
+  "title": "Первая программа на JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/first-program/",
+  "contentHTML": "\n<p>\n\tДавайте напишем нашу первую программу на\n\tJavaScript. Вот она:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;Моя первая программа&lt;/title&gt;\n\t\t&lt;script&gt;\n\t\t\talert('Привет, мир!');\n\t\t&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\tмоя первая программа\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<p>\n\tСкопируйте этот код и разместите в HTML файле.\n\tЗатем откройте этот файл в браузере - и вы\n\tувидите диалоговое окошко с текстом.\n</p>\n<div>\n\t<p>\n\t\tСделайте файл с вашей первой\n\t\tпрограммой. Выведите в ней\n\t\tна экран какой-нибудь текст.\n\t</p>\n</div>\n"
+}

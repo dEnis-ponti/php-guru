@@ -1,0 +1,8 @@
+{
+  "number": 341,
+  "title": "Получение DOM элемента в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/element-getting/",
+  "contentHTML": "\n<p>\n\tСейчас мы научимся получать DOM элементы\n\tстраницы, чтобы в дальнейшем производить\n\tс ними какие-нибудь манипуляции.\n</p>\n<p>\n\tПусть у нас есть некоторая кнопка:\n</p>\n<div>\n\t<code>&lt;input id=\"button\" type=\"submit\"&gt;</code>\n</div>\n<p>\n\tДавайте получим ссылку на эту кнопку в переменную.\n\tДля этого следует использовать метод <code>querySelector</code>\n\tспециального объекта <code>document</code>. Этот\n\tметод параметром принимает CSS селектор и\n\tвозвращает ссылку на найденный по этому селектору\n\tэлемент.\n</p>\n<p>\n\tУ нашей кнопочки есть атрибут <code>id</code> со\n\tзначением <code>button</code>. Значит, мы можем\n\tнайти это кнопку по селектору <code>#button</code>.\n\tИтак, давайте найдем нашу кнопочку и запишем\n\tссылку на нее в переменную:\n</p>\n<div>\n\t<code>let button = document.querySelector('#button');\nconsole.log(button);</code>\n</div>\n<div>\n\t<p>\n\t\tДаны <code>3</code> абзаца:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem1\"&gt;1&lt;/p&gt;\n&lt;p id=\"elem2\"&gt;2&lt;/p&gt;\n&lt;p id=\"elem3\"&gt;3&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tЗапишите ссылку на каждый из абзацев в отдельную\n\t\tпеременную и выведите содержимое каждой из\n\t\tэтих переменных в консоль.\n\t</p>\n</div>\n"
+}

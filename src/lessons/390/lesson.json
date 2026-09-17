@@ -1,0 +1,8 @@
+{
+  "number": 390,
+  "title": "Поиск элемента по имени тега в JavaScript",
+  "topic": "Поиск",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/searching/by-tag/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/getElementsByTagName/\"><code>getElementsByTagName</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан список:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n\t&lt;li&gt;text&lt;/li&gt;\n&lt;/ul&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите все теги <code>li</code> по имени тега\n\t\tи сделайте их текст красного цвета.\n\t</p>\n</div>\n"
+}

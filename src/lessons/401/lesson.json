@@ -1,0 +1,8 @@
+{
+  "number": 401,
+  "title": "Чередование атрибутов без значений",
+  "topic": "Формы",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/attributes-without-values-alternation/",
+  "contentHTML": "\n<p>\n\tПусть дан заблокированный инпут и кнопка:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\" disabled&gt;\n&lt;input id=\"button\" type=\"submit\"&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы каждое нажатие\n\tна кнопку приводило к смене состояния инпута\n\t- с заблокированного на разблокированное и\n\tнаоборот. Для начала получим ссылки на наши\n\tэлементы в переменные:\n</p>\n<div>\n\t<code>let elem   = document.querySelector('#elem');\nlet button = document.querySelector('#button');</code>\n</div>\n<p>\n\tА теперь реализуем задуманное:\n</p>\n<div>\n\t<code>button.addEventListener('click', function() {\n\tif (elem.disabled) {\n\t\telem.disabled = false;\n\t} else {\n\t\telem.disabled = true;\n\t}\n});</code>\n</div>\n<p>\n\tЗадачу, однако, можно решить меньшим количеством\n\tкода:\n</p>\n<div>\n\t<code>button.addEventListener('click', function() {\n\telem.disabled = !elem.disabled;\n});</code>\n</div>\n<div>\n\t<p>\n\t\tОбъясните, как работает приведенный код.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан чекбокс и кнопка. Сделайте так, чтобы\n\t\tкаждый клик по кнопке приводил к смене состояния\n\t\tчекбокса.\n\t</p>\n</div>\n"
+}

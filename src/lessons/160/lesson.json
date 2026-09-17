@@ -1,0 +1,8 @@
+{
+  "number": 160,
+  "title": "Вложенные циклы и область видимости в JavaScript",
+  "topic": "Циклы",
+  "inTopicNumber": 18,
+  "url": "https://code.mu/ru/javascript/book/prime/loops/nested-loops-and-scope/",
+  "contentHTML": "\n<p>\n\tЕсли у нас есть цикл в цикле, то переменные,\n\tобъявленные во внешнем цикле, будут доступны\n\tво внутреннем. В следующем примере переменная\n\t<code>num</code> доступна во внутреннем цикле:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++) {\n\tlet num = 3;\n\t\n\tfor (let j = 0; j &lt;= 9; j++) {\n\t\tconsole.log(num); // выведет 3\n\t}\n}</code>\n</div>\n<p>\n\tА вот снаружи внешнего цикла переменная <code>num</code>\n\tнедоступна:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++) {\n\tlet num = 3;\n\t\n\tfor (let j = 0; j &lt;= 9; j++) {\n\t\t\n\t}\n}\n\nconsole.log(num); // выдаст ошибку</code>\n</div>\n<p>\n\tПеременные, объявленные во внутреннем цикле,\n\tнедоступны снаружи:\n</p>\n<div>\n\t<code>for (let i = 0; i &lt;= 9; i++) {\n\tfor (let j = 0; j &lt;= 9; j++) {\n\t\tlet num = 3;\n\t}\n\t\n\tconsole.log(num); // выдаст ошибку\n}\n\nconsole.log(num); // выдаст ошибку</code>\n</div>\n"
+}

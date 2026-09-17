@@ -1,0 +1,8 @@
+{
+  "number": 53,
+  "title": "Неизменяемость строк в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 53,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/string-immutability/",
+  "contentHTML": "\n<p>\n\tСимволы строк можно читать, но нельзя\n\tизменять. Следующий пример кода выдаст\n\tошибку (в строгом режиме):\n</p>\n<div>\n\t<code>let str = 'abcde';\nstr[0] = '!';</code>\n</div>\n"
+}

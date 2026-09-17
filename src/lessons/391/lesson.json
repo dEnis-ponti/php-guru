@@ -1,0 +1,8 @@
+{
+  "number": 391,
+  "title": "Поиск элемента по имени класса в JavaScript",
+  "topic": "Поиск",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/searching/by-class/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/getElementsByClassName/\"><code>getElementsByClassName</code></a>\n</div>\n<div>\n\t<p>\n\t\tДаны элементы:\n\t</p>\n\t<div>\n\t\t<code>&lt;p class=\"www\"&gt;elem 1&lt;/p&gt;\n&lt;p class=\"www\"&gt;elem 2&lt;/p&gt;\n&lt;p class=\"www\"&gt;elem 3&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите эти элементы по имени класса и сделайте\n\t\tих текст красного цвета.\n\t</p>\n</div>\n"
+}

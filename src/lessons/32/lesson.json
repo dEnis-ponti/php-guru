@@ -1,0 +1,8 @@
+{
+  "number": 32,
+  "title": "Многострочность",
+  "topic": "Основы",
+  "inTopicNumber": 32,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/template-strings-multiline/",
+  "contentHTML": "\n<p>\n\tВ JavaScript строках, созданных через одинарные\n\tили двойные кавычки, не допустим перенос\n\tстроки. To есть вот так не будет работать:\n</p>\n<div>\n\t<code>let str = 'abc\ndef'; // так не будет работать</code>\n</div>\n<p>\n\tИ так не будет работать:\n</p>\n<div>\n\t<code>let str = \"abc\ndef\"; // так не будет работать</code>\n</div>\n<p>\n\tА вот косые кавычки специально предназначены\n\tдля создания многострочных строк:\n</p>\n<div>\n\t<code>let str = `abc\ndef`; // так будет работать</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную <code>str</code> строку,\n\t\tсостоящую из символов <code>'a'</code>, <code>'b'</code>,\n\t\t<code>'c'</code>, причем после каждого символа,\n\t\tкроме последнего, должен стоять перенос строки.\n\t</p>\n</div>\n"
+}

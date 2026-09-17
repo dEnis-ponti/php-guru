@@ -1,0 +1,8 @@
+{
+  "number": 193,
+  "title": "Поиск по строкам в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/searching/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/includes/\"><code>includes</code></a>\n\t<a href=\"/ru/javascript/manual/string/startsWith/\"><code>startsWith</code></a>\n\t<a href=\"/ru/javascript/manual/string/endsWith/\"><code>endsWith</code></a>\n\t<a href=\"/ru/javascript/manual/string/indexOf/\"><code>indexOf</code></a>\n\t<a href=\"/ru/javascript/manual/string/lastIndexOf/\"><code>lastIndexOf</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка. Проверьте, начинается ли эта\n\t\tстрока на <code>'http://'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка. Проверьте, заканчивается ли\n\t\tэта строка на <code>'.html'</code>.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 271,
+  "title": "Множественные вызовы IIFE в JavaScript",
+  "topic": "IIFE",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/multiple-calling/",
+  "contentHTML": "\n<p>\n\tПусть вам предложат хитрую задачу: сделать\n\tнесколько вызывающих скобок, вот так:\n</p>\n<div>\n\t<code>(function() {\n\t// какой-то код\n})()(); // несколько вызывающих скобок</code>\n</div>\n<p>\n\tЕсли поразмыслить, то становится очевидно,\n\tчто в данном случае вызов функции на месте\n\tдолжен возвращать анонимную функцию, вот так:\n</p>\n<div>\n\t<code>(function() {\n\treturn function() {\n\t\tconsole.log('!');\n\t};\n})()(); // выведет '!'</code>\n</div>\n<div>\n\t<p>\n\t\tДопишите следующий код так, чтобы его запуск\n\t\tвыводил <code>'!'</code>:\n\t</p>\n\t<div>\n\t\t<code>(function() {\n\t// какой-то код\n})()()();</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДопишите следующий код так, чтобы его запуск\n\t\tвыводил сумму переданных параметрами чисел:\n\t</p>\n\t<div>\n\t\t<code>(function() {\n\t// какой-то код\n})(1)(2);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДопишите следующий код так, чтобы его запуск\n\t\tвыводил сумму переданных параметрами чисел:\n\t</p>\n\t<div>\n\t\t<code>(function() {\n\t// какой-то код\n})(1)(2)(3);</code>\n\t</div>\n</div>\n"
+}

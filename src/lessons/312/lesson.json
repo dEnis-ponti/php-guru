@@ -1,0 +1,8 @@
+{
+  "number": 312,
+  "title": "Деструктуризация oбъектов параметров функций в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 15,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/function-parameters-objects/",
+  "contentHTML": "\n<p>\n\tАналогичным образом можно деструктуризировать\n\tпараметры-объекты:\n</p>\n<div>\n\t<code>function func({year, month, day}) {\n\tconsole.log(year);  // выведет 2025\n\tconsole.log(month); // выведет 12\n\tconsole.log(day);   // выведет 31\n}\n\nfunc({year: 2025, month: 12, day: 31,});</code>\n</div>\n<div>\n\t<p>\n\t\tПеределайте следующий код через деструктуризацию\n\t\tсогласно изученной теории:\n\t</p>\n\t<div>\n\t\t<code>function func(options) {\n\tlet color  = options.color;\n\tlet width  = options.width;\n\tlet height = options.height;\n}\n\nfunc( {color: 'red', width: 400, height: 500} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПеределайте следующий код через деструктуризацию\n\t\tсогласно изученной теории:\n\t</p>\n\t<div>\n\t\t<code>function func(options) {\n\tlet width  = options.width;\n\tlet height = options.height;\n\t\n\tlet color;\n\tif (options.color !== undefined) {\n\t\tcolor = options.color;\n\t} else {\n\t\tcolor = 'black';\n\t}\n}\n\nfunc( {color: 'red', width: 400, height: 500} );</code>\n\t</div>\n</div>\n"
+}

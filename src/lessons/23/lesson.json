@@ -1,0 +1,8 @@
+{
+  "number": 23,
+  "title": "Отрицательные числа в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 23,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/negative-numbers/",
+  "contentHTML": "\n<p>\n\tЧисла могут быть отрицательными.\n\tДля этого перед числом необходимо\n\tпоставить знак минус:\n</p>\n<div>\n\t<code>let a = -1;\nalert(a); // выведет -1</code>\n</div>\n<p>\n\tЗнак минус можно писать как к числам, так\n\tи к переменным:\n</p>\n<div>\n\t<code>let a = 1;\nlet b = -a; // записали в b содержимое a с обратным знаком\nalert(b);   // выведет -1</code>\n</div>\n<p>\n\tИли вот так:\n</p>\n<div>\n\t<code>let a = 1;\nalert(-a); // выведет -1</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте переменную <code>a</code> со значением\n\t\t<code>-100</code>. Выведите это значение на экран.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСоздайте переменную <code>a</code>, запишите в\n\t\tнее какое-нибудь положительное или отрицательное\n\t\tчисло. Выведите на экран это число с обратным\n\t\tзнаком.\n\t</p>\n</div>\n"
+}

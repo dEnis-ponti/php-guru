@@ -1,0 +1,8 @@
+{
+  "number": 394,
+  "title": "Перебор узлов циклом в JavaScript",
+  "topic": "Узлы",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/loop-iteration/",
+  "contentHTML": "\n<p>\n\tКак вы уже должны знать, в свойстве <a href=\"/ru/javascript/manual/dom/children/\"><code>children</code></a>\n\tсодержатся все DOM элементы, являющиеся непосредственными\n\tпотомками данного элемента. Существует аналогичное\n\tсвойство <code>childNodes</code>, которое содержит\n\tв себе все потомки-узлы элемента.\n</p>\n<p>\n\tДавайте, например, с помощью этого свойства\n\tвыведем различные узлы из нашего элемента:\n</p>\n<div>\n\t<code>console.log(elem.childNodes[0]);\nconsole.log(elem.childNodes[1]);\nconsole.log(elem.childNodes[2]);</code>\n</div>\n<p>\n\tА теперь давайте переберем узлы элемента циклом:\n</p>\n<div>\n\t<code>for (let node of elem.childNodes) {\n\tconsole.log(node);\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан див:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\"&gt;txt&lt;b&gt;tag&lt;/b&gt;&lt;!--com--&gt;txt&lt;b&gt;tag&lt;/b&gt;&lt;!--com--&gt;&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tПереберите циклом все узлы этого дива и выведите\n\t\tих в консоль.\n\t</p>\n</div>\n"
+}

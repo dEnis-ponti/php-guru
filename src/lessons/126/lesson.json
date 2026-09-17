@@ -1,0 +1,8 @@
+{
+  "number": 126,
+  "title": "Проблема необязательности фигурных скобок в if-else",
+  "topic": "Условия",
+  "inTopicNumber": 23,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/braces-optionality-problem/",
+  "contentHTML": "\n<p>\n\tНе смотря на то, что JavaScript допускает\n\tпоказанные выше сокращения с фигурными скобками,\n\tя в общем-то не рекомендую так делать, так\n\tкак это рассадник трудноуловимых ошибок.\n\tПусть к примеру есть следующий код:\n</p>\n<div>\n\t<code>let test = 3;\n\nif (test &gt; 0)\n\tconsole.log(test);</code>\n</div>\n<p>\n\tПусть теперь мы решили в том случае, если\n\tусловие выполняется, выводить еще и второе\n\tсообщение с текстом <code>'+++'</code>:\n</p>\n<div>\n\t<code>let test = 3;\n\nif (test &gt; 0)\n\tconsole.log(test);\n\tconsole.log('+++');</code>\n</div>\n<p>\n\tОднако, без фигурных скобок внутри условия\n\tнаходится только первое сообщение.\n\tTo есть первая строка будет срабатывать\n\tпри верном условии, а вторая - всегда.\n</p>\n<p>\n\tФактически наш код эквивалентен такому:\n</p>\n<div>\n\t<code>let test = 3;\n\nif (test &gt; 0) {\n\tconsole.log(test);\n}\n\nconsole.log('+++'); // эта строка оказалась снаружи условия</code>\n</div>\n<p>\n\tА мы бы хотели такой код:\n</p>\n<div>\n\t<code>let test = 3;\n\nif (test &gt; 0) {\n\tconsole.log(test);\n\tconsole.log('+++'); // эта строка внутри условия\n}</code>\n</div>\n<p>\n\tИменно поэтому рекомендуется всегда выполнять\n\tрасстановку фигурных скобок, дабы не попадать\n\tв такого рода ошибки.\n</p>\n"
+}

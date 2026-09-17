@@ -1,0 +1,8 @@
+{
+  "number": 476,
+  "title": "Создание ссылок для удаление элементов на JavaScript",
+  "topic": "Практика",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/creating-removing-links/",
+  "contentHTML": "\n<p>\n\tПусть теперь у нас есть много абзацев:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;\n\t&lt;p&gt;text1&lt;/p&gt;\n\t&lt;p&gt;text2&lt;/p&gt;\n\t&lt;p&gt;text3&lt;/p&gt;\n&lt;/div&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы каждому абзацу\n\tв конец добавлялась ссылка на его удаление.\n</p>\n<p>\n\tДля начала давайте просто реализуем добавление\n\tссылок:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('#parent p');\n\nfor (let elem of elems) {\n\tlet remove = document.createElement('a');\n\tremove.href = '';\n\tremove.textContent = 'remove';\n\t\n\telem.appendChild(remove);\n}</code>\n</div>\n<p>\n\tДавайте теперь сделаем так, чтобы по нажатию\n\tна ссылку, удалялся соответствующий ей абзац:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('#parent p');\n\nfor (let elem of elems) {\n\tlet remove = document.createElement('a');\n\tremove.href = '';\n\tremove.textContent = 'remove';\n\telem.appendChild(remove);\n\t\n\tremove.addEventListener('click', function(event) {\n\t\telem.remove();\n\t\tevent.preventDefault();\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан тег <code>ul</code>. Добавьте в конец каждого\n\t\tтега <code>li</code> ссылку на удаления этого <code>li</code>\n\t\tиз списка.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана HTML таблица. Добавьте в нее еще одну\n\t\tколонку, в которой для каждого ряда таблицы\n\t\tбудет стоять ссылка на удаление этого ряда.\n\t</p>\n</div>\n"
+}

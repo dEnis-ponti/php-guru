@@ -1,0 +1,8 @@
+{
+  "number": 201,
+  "title": "Поиск ошибок в коде со стандартными методами JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/mistakes/",
+  "contentHTML": "\n<p>\n\tВ следующих задачах некоторый программист написал код\n\tи, возможно, допустил в нем ошибки. Вы должны проверить,\n\tделает ли код то, что описано. Если код\n\tработает некорректно, вы должны исправить ошибки.\n</p>\n<div>\n\t<p>\n\t\tКод должен найти сумму цифр числа:\n\t</p>\n\t<div>\n\t\t<code>let num = 12345;\nlet arr = num.split('');\n\nlet sum = 0;\nfor (let digit of arr) {\n\tsum += digit;\n}\n\nconsole.log(sum);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен найти сумму цифр числа:\n\t</p>\n\t<div>\n\t\t<code>let num = 12345;\nlet arr = String(num).split('');\n\nlet sum = 0;\nfor (let digit of arr) {\n\tsum += digit;\n}\n\nconsole.log(sum);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен найти сумму цифр числа:\n\t</p>\n\t<div>\n\t\t<code>let num = 12345;\nlet arr = String(num).split('');\n\nlet sum = 0;\nfor (let digit of arr) {\n\tsum = Number(digit);\n}\n\nconsole.log(sum); // почему-то выводит 5, а не 15</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен найти сумму цифр числа:\n\t</p>\n\t<div>\n\t\t<code>let num = 12345;\nlet arr = String(num).split('');\n\nlet sum = '';\nfor (let digit of arr) {\n\tsum += Number(digit);\n}\n\nconsole.log(sum);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен найти произведение цифр числа:\n\t</p>\n\t<div>\n\t\t<code>let num = 12345;\nlet arr = String(num).split('');\n\nlet prod = 0;\nfor (let digit of arr) {\n\tprod *= digit;\n}\n\nconsole.log(prod);</code>\n\t</div>\n</div>\n"
+}

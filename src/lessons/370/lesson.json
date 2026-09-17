@@ -1,0 +1,8 @@
+{
+  "number": 370,
+  "title": "Проверка наличия атрибутов в JavaScript",
+  "topic": "Атрибуты",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/checking-method/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/hasAttribute/\"><code>hasAttribute</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"text\"&gt;</code>\n\t</div>\n\t<p>\n\t\tПроверьте наличие у него атрибута <code>value</code>.\n\t</p>\n</div>\n"
+}

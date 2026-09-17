@@ -1,0 +1,8 @@
+{
+  "number": 34,
+  "title": "Значение undefined",
+  "topic": "Основы",
+  "inTopicNumber": 34,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/undefined/",
+  "contentHTML": "\n<p>\n\tЗначение <code>undefined</code> обозначает неопределенность.\n\tТакое значение будет у переменной, если мы\n\tобъявили ее, но не записали в нее значение:\n</p>\n<div>\n\t<code>let a;\nalert(a); // выведет undefined</code>\n</div>\n<p>\n\tЭто значение можно присвоить переменной явно:\n</p>\n<div>\n\t<code>let a = undefined;\nalert(a); // выведет undefined</code>\n</div>\n<div>\n\t<p>\n\t\tОбъявите переменную, не задавая ей значения.\n\t\tВыведите значение созданной переменной на экран.\n\t</p>\n</div>\n"
+}

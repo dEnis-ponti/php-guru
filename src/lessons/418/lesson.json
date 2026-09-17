@@ -1,0 +1,8 @@
+{
+  "number": 418,
+  "title": "Тип события в объекте Event в JavaScript",
+  "topic": "Объект Event",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/event-type/",
+  "contentHTML": "\n<p>\n\tОбъект <code>Event</code> также содержит в себе\n\tтип произошедшего события. Под типом понимается\n\tназвание <code>click</code>, <code>mouseover</code> и\n\tтак далее. Тип события содержит свойство\n\t<code>type</code>:\n</p>\n<div>\n\t<code>elem.addEventListener('click', function(event) {\n\tconsole.log(event.type); // выведет 'click'\n});</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде к двум событиям привязан\n\t\tодин и тот же обработчик:\n\t</p>\n\t<div>\n\t\t<code>&lt;button id=\"elem\"&gt;text&lt;/button&gt;</code>\n\t\t<code>let elem = document.querySelector('#elem');\n\nelem.addEventListener('click', func);\nelem.addEventListener('dblclick', func);\n\nfunction func() {\n\t\n}</code>\n\t</div>\n\t<p>\n\t\tДопишите код функции <code>func</code> так, чтобы\n\t\tпри клике на элемент этот элемент красился\n\t\tв зеленый цвет, а при двойном клике - в красный.\n\t</p>\n</div>\n"
+}

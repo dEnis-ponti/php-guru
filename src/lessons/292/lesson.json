@@ -1,0 +1,8 @@
+{
+  "number": 292,
+  "title": "Оператор spread для строк в JavaScript",
+  "topic": "Оператор spread",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/spread/strings-splitting/",
+  "contentHTML": "\n<p>\n\tОператор spread, примененный к строке, разбивает\n\tэту строку посимвольно:\n</p>\n<div>\n\t<code>...'abcde'; // разобьет строку в символы через запятую: 'a','b','c','d','e'</code>\n</div>\n<p>\n\tРезультат такого разбиения можно передать\n\tв параметры функции:\n</p>\n<div>\n\t<code>function func(s1, s2, s3, s4, s5) {\n\treturn s1 + '-' + s2 + '-' + s3 + '-' + s4 + '-' + s5;\n}\n\nconsole.log( func(...'abcde') ); // выведет 'a-b-c-d-e'</code>\n</div>\n<p>\n\tА можно преобразовать этот результат в массив:\n</p>\n<div>\n\t<code>let arr = [...'abcde']; // получим массив ['a', 'b', 'c', 'd', 'e']</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = [...'12345'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['a', ...'12345'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = [...'12345', ...'56789'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr1 = ['a', 'b', 'c'];\nlet arr2 = [...arr1, ...'12345'];\n\nconsole.log(arr2);</code>\n\t</div>\n</div>\n"
+}

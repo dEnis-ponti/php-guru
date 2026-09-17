@@ -1,0 +1,8 @@
+{
+  "number": 223,
+  "title": "Совпадение имен с параметрами в JavaScript",
+  "topic": "Переменные функций",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/variables/parameters-names-coincidence/",
+  "contentHTML": "\n<p>\n\tПараметры функции являются локальными переменными\n\tвнутри нее. Давайте назовем параметр функции\n\tтаким же именем, как и внешнюю глобальную\n\tпеременную:\n</p>\n<div>\n\t<code>function func(num) {\n\tconsole.log(num);\n}\n\nlet num = 1;\nfunc(num);</code>\n</div>\n<p>\n\tВ данном случае у нас получится так, что\n\tснаружи функции будет переменная <code>num</code>\n\tи внутри функции будет переменная <code>num</code>.\n\tНо это будут разные переменные: изменение\n\tпеременной внутри функции будет\tприводить\n\tк изменению локальной переменной\n\tфункции. А внешняя переменная внутри\n\tфункции будет недоступна и не сможет быть\n\tизменена никаким способом. Проверим:\n</p>\n<div>\n\t<code>function func(num) {\n\tnum = 2; // меняем локальную переменную\n}\n\nlet num = 1;\nfunc(num);\nconsole.log(num); // выведет 1 - ничего не поменялось</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func(num) {\n\tnum = 2;\n}\n\nlet num = 1;\nfunc(num);\nconsole.log(num);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tnum = 2;\n}\n\nlet num = 1;\nfunc();\nconsole.log(num);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tlet num = 2;\n}\n\nlet num = 1;\nfunc();\nconsole.log(num);</code>\n\t</div>\n</div>\n"
+}

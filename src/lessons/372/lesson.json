@@ -1,0 +1,8 @@
+{
+  "number": 372,
+  "title": "Имена атрибутов с дефисами в JavaScript",
+  "topic": "Атрибуты",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/data-hyphenated-names/",
+  "contentHTML": "\n<p>\n\tПользовательские атрибуты могут содержать\n\tдефисы в своем названии, например, вот так:\n</p>\n<div>\n\t<code>&lt;div id=\"elem\" data-my-test=\"1000\"&gt;&lt;/div&gt;</code>\n</div>\n<p>\n\tДля обращения к таким атрибутам следует использовать\n\tcamelCase:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nconsole.log(elem.dataset.myTest);</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\" data-product-price=\"1000\" data-product-amount=\"5\"&gt;\n\tтовар яблоки\n&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tСделайте так, чтобы по клику на див в конец\n\t\tего текста добавлялась стоимость покупки,\n\t\tравная цене, умноженной на количество.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 280,
+  "title": "Манипуляции с элементами в JavaScript",
+  "topic": "Рекурсия",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/structures-manipulations/",
+  "contentHTML": "\n<p>\n\tДавайте что-нибудь сделаем с перебираемыми\n\tэлементами массива, к примеру, запишем им\n\tв конец знак <code>'!'</code>.\n\tВ этом случае нам придется воспользоваться\n\tобычным циклом <code>for</code>, а не <code>for-of</code>,\n\tвот так:\n</p>\n<div>\n\t<code>function func(arr) {\n\tfor (let i = 0; i &lt; arr.length; i++) {\n\t\tif (typeof arr[i] == 'object') {\n\t\t\tarr[i] = func(arr[i]);\n\t\t} else {\n\t\t\tarr[i] = arr[i] + '!';\n\t\t}\n\t}\n\t\n\treturn arr;\n}\n\nconsole.log(func([1, [2, 7, 8], [3, 4, [5, 6]]]));</code>\n</div>\n<div>\n\t<p>\n\t\tДан многомерный массив произвольного уровня\n\t\tвложенности, например, такой:\n\t</p>\n\t<div>\n\t\t<code>[1, [2, 7, 8], [3, 4], [5, [6, 7]]]</code>\n\t</div>\n\t<p>\n\t\tВозведите все элементы-числа этого массива\n\t\tв квадрат.\n\t</p>\n</div>\n"
+}

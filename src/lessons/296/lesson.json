@@ -1,0 +1,8 @@
+{
+  "number": 296,
+  "title": "Функция, сливающая массивы в двухмерный в JavaScript",
+  "topic": "Оператор rest",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/rest/arrays-two-dimensional/",
+  "contentHTML": "\n<p>\n\tДавайте сделаем функцию <code>unite</code>, которая\n\tпараметрами будет принимать произвольное\n\tколичество массивов и сливать их в один двухмерный.\n</p>\n<p>\n\tВот пример работы описанной функции:\n</p>\n<div>\n\t<code>let result = unite([1, 2, 3], [4, 5, 6], [7, 8, 9]);\nconsole.log(result); // выведет [ [1, 2, 3,] [4, 5, 6], [7, 8, 9] ]</code>\n</div>\n<p>\n\tНе смотря на достаточную сложность функции,\n\tее реализация с помощью оператора rest будет\n\tочень лаконичной:\n</p>\n<div>\n\t<code>function unite(...arrs) {\n\treturn arrs;\n}</code>\n</div>\n"
+}

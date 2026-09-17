@@ -1,0 +1,8 @@
+{
+  "number": 295,
+  "title": "Функция, находящая сумму чисел с помощью операторов rest и spread в JavaScript",
+  "topic": "Оператор rest",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/rest/digits-sum/",
+  "contentHTML": "\n<p>\n\tДавайте напишем функцию, которая будет принимать\n\tпараметрами произвольное количество чисел\n\tи возвращать их сумму.\n</p>\n<p>\n\tВот примеры работы нашей функции:\n</p>\n<div>\n\t<code>console.log( func(1, 2, 3)       ); // выведет 6\nconsole.log( func(1, 2, 3, 4)    ); // выведет 10\nconsole.log( func(1, 2, 3, 4, 5) ); // выведет 15</code>\n</div>\n<p>\n\tДля начала давайте сделаем так, чтобы все\n\tпереданные параметрами числа попадали в массив:\n</p>\n<div>\n\t<code>function func(...nums) {\n\tconsole.log(nums);\n}\n\nfunc(1, 2, 3); // выведет [1, 2, 3]</code>\n</div>\n<p>\n\tА теперь запустим цикл по переданному массиву\n\tи найдем сумму переданных чисел:\n</p>\n<div>\n\t<code>function func(...nums) {\n\tlet sum = 0;\n\t\n\tfor (let num of nums) {\n\t\tsum += num;\n\t}\n\t\n\treturn sum;\n}\n\nlet result = func(1, 2, 3);\nconsole.log(result); // выведет 6</code>\n</div>\n<div>\n\t<p>\n\t\tНапишите функцию, которая будет принимать\n\t\tпараметрами произвольное количество чисел\n\t\tи возвращать их среднее арифметическое.\n\t</p>\n</div>\n"
+}

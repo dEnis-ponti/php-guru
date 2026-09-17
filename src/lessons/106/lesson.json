@@ -1,0 +1,8 @@
+{
+  "number": 106,
+  "title": "Проверка на равенство в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/equality-checking/",
+  "contentHTML": "\n<p>\n\tДля проверки двух значений на равенство\n\tиспользуется оператор <code>==</code>. Давайте для\n\tпримера проверим, что <code>test</code>\n\tпеременная равна <code>0</code>:\n</p>\n<div>\n\t<code>let test = 0;\n\nif (test == 0) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tПоменяем значение переменной так,\n\tчтобы условие не выполнялось:\n</p>\n<div>\n\t<code>let test = 1;\n\nif (test == 0) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---'); // сработает это\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> равна <code>10</code>.\n\t</p>\n</div>\n"
+}

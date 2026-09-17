@@ -1,0 +1,8 @@
+{
+  "number": 117,
+  "title": "Инвертирование логических выражений в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 14,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-statements-inverting/",
+  "contentHTML": "\n<p>\n\tРассмотрим следующий код:\n</p>\n<div>\n\t<code>if (num &gt; 0 &amp;&amp; num &lt; 5) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tСейчас наше условие такое: <code>num</code> должно\n\tбыть от <code>0</code> до <code>5</code>. Давайте инвертируем\n\tэто условие, то есть превратим его в его\n\tпротивоположность.\n\tПротивоположное условие получится таким:\n\t<code>num</code> должно быть меньше или равно <code>0</code>\n\tИЛИ больше или равно <code>5</code>:\n</p>\n<div>\n\t<code>if (num &lt;= 0 || num &gt;= 5) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tКак вы видите, чтобы инвертировать условие,\n\tприходится несколько задуматься. Гораздо\n\tпроще будет использовать оператор <code>!</code>,\n\tпредставляющий собой логическое <code>НЕ</code>.\n\tС помощью этого оператора нам достаточно\n\tпоставить знак <code>!</code> перед изначальным\n\tусловием - и оно инвертируется само:\n</p>\n<div>\n\t<code>if ( !(num &gt; 0 &amp;&amp; num &lt; 5) ) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>if (num1 &gt;= 0 || num2 &lt;= 10) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n\t<p>\n\t\tИспользуя оператор <code>!</code> инвертируйте\n\t\tприведенное условие.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 133,
+  "title": "Функция confirm в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 30,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/confirm/",
+  "contentHTML": "\n<p>\n\tФункция <code>confirm</code> вызывает окошко\n\tс вопросом, на который нужно ответить\n\tпользователю, и двумя кнопками для ответа:\n\tс кнопкой <code>'ОК'</code> и с кнопкой <code>'Отмена'</code>.\n\tЕсли пользователь нажмет <code>'ОК'</code> - то\n\tфункция вернет <code>true</code>, а если <code>'Отмена'</code>\n\t- то вернет <code>false</code>.\n</p>\n<p>\n\tВ следующем примере функция <code>confirm</code>\n\tвыведет диалоговое окно с вопросом. Если\n\tвы нажмете <code>'Ок'</code>, то в переменную <code>ok</code>\n\tзапишется <code>true</code>, а если нажмете <code>'Отмена'</code>\n\t- то <code>false</code>:\n</p>\n<div>\n\t<code>let ok = confirm('Текст вопроса');\nconsole.log(ok);</code>\n</div>\n<p>\n\tИспользуем конструкцию <code>if</code> для обработки\n\tответа пользователя:\n</p>\n<div>\n\t<code>let ok = confirm('Текст вопроса');\n\nif (ok) {\n\tconsole.log('вы ответили да');\n} else {\n\tconsole.log('вы ответили нет');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tСпросите у пользователя, есть ли ему уже\n\t\t<code>18</code> лет. Если есть - выведите на экран\n\t\tсообщение с текстом для взрослых, а если нет,\n\t\tвыведите сообщение о том, что доступ\n\t\tпользователю запрещен.\n\t</p>\n</div>\n"
+}

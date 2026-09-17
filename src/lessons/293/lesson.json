@@ -1,0 +1,8 @@
+{
+  "number": 293,
+  "title": "Оператор spread и числа в JavaScript",
+  "topic": "Оператор spread",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/spread/numbers-splitting/",
+  "contentHTML": "\n<p>\n\tОператор spread не применим к числам:\n</p>\n<div>\n\t<code>let arr = [...12345]; // будет ошибка</code>\n</div>\n<p>\n\tДля решения проблемы следует преобразовывать\n\tчисло в строку, вот так:\n</p>\n<div>\n\t<code>let arr = [...String(12345)]; // получится массив ['1', '2', '3', '4', '5']</code>\n</div>\n"
+}

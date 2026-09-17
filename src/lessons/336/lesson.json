@@ -1,0 +1,8 @@
+{
+  "number": 336,
+  "title": "Сравнение даты без года в JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 24,
+  "url": "https://code.mu/ru/javascript/book/prime/time/comparison-without-year/",
+  "contentHTML": "\n<p>\n\tНеобязательно сравнивать года. Дата может\n\tсостоять просто из месяца и дня:\n</p>\n<div>\n\t<code>let date1 = '12-01';\nlet date2 = '11-01';\n\nconsole.log(date1 &gt; date2);</code>\n</div>\n<div>\n\t<p>\n\t\tНапишите код, который сравнит две приведенные\n\t\tниже даты и выведет сообщение о том, какая\n\t\tиз них больше:\n\t</p>\n\t<div>\n\t\t<code>let date1 = '09-21';\nlet date2 = '09-23';</code>\n\t</div>\n</div>\n"
+}

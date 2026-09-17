@@ -1,0 +1,8 @@
+{
+  "number": 159,
+  "title": "Область видимости в циклах JavaScript",
+  "topic": "Циклы",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/javascript/book/prime/loops/scope/",
+  "contentHTML": "\n<p>\n\tДавайте посмотрим, какой областью видимости\n\tобладают переменные при работе с циклами.\n\tОбъявим какую-нибудь переменную внутри цикла:\n</p>\n<div>\n\t<code>for (let i = 1; i &lt;= 9; i++) {\n\tlet num = 3;\n\tconsole.log(num); // выведет 3\n}</code>\n</div>\n<p>\n\tЕсли же попытаться вывести эту переменную\n\tснаружи цикла, то мы получим ошибку:\n</p>\n<div>\n\t<code>for (let i = 1; i &lt;= 9; i++) {\n\tlet num = 3;\n}\n\nconsole.log(num); // выдаст ошибку</code>\n</div>\n<p>\n\tПри необходимости можно объявить переменную\n\tснаружи цикла - тогда она будет доступна\n\tкак внутри цикла, так и снаружи:\n</p>\n<div>\n\t<code>let num; // объявим переменную снаружи цикла\n\nfor (let i = 1; i &lt;= 9; i++) {\n\tnum = 3; // установим ей значение\n}\n\nconsole.log(num); // выведет 3</code>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 121,
+  "title": "Сокращенная форма проверки на ложь в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 18,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/shorthand-false-checking/",
+  "contentHTML": "\n<p>\n\tПусть теперь мы хотим проверить\n\tзначение переменной на ложь.\n\tЭто можно сделать следующим\n\tобразом:\n</p>\n<div>\n\t<code>let test = true;\n\nif (test === false) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tМожно также написать эквивалентный\n\tкод с отрицанием:\n</p>\n<div>\n\t<code>let test = true;\n\nif (test !== true) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tПриведенный код может быть переписан\n\tв сокращенной форме следующим образом:\n</p>\n<div>\n\t<code>let test = true;\n\nif (!test) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код с использованием\n\t\tсокращенной формы:\n\t</p>\n\t<div>\n\t\t<code>let test = true;\n\nif (test == false) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код с использованием\n\t\tсокращенной формы:\n\t</p>\n\t<div>\n\t\t<code>let test = true;\n\nif (test != true) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код с использованием\n\t\tсокращенной формы:\n\t</p>\n\t<div>\n\t\t<code>let test = true;\n\nif (test != false) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n</div>\n"
+}

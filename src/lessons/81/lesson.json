@@ -1,0 +1,8 @@
+{
+  "number": 81,
+  "title": "Вывод всего объекта в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/entire-object-display/",
+  "contentHTML": "\n<p>\n\tСодержимое всего объекта нельзя нормально\n\tпосмотреть через функцию <code>alert</code>:\n</p>\n<div>\n\t<code>let obj = {1: 'a', 2: 'b', 3: 'c'};\nalert(obj); // выведет [Object object]</code>\n</div>\n<p>\n\tЧтобы посмотреть содержимое всего объекта,\n\tнужно вывести его в консоль:\n</p>\n<div>\n\t<code>let obj = {1: 'a', 2: 'b', 3: 'c'};\nconsole.log(obj); // выведет сам объект</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте объект с ключами от <code>1</code>\n\t\tдо <code>12</code>, в качестве значений содержащий\n\t\tназвания месяцев. Выведите этот объект\n\t\tв консоль.\n\t</p>\n</div>\n"
+}

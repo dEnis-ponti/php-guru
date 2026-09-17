@@ -1,0 +1,8 @@
+{
+  "number": 22,
+  "title": "Дроби в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/fractions/",
+  "contentHTML": "\n<p>\n\tВ JavaScript можно работать с десятичными\n\tдробями. При этом целая и дробная\n\tчасти отделяются друг от друга\n\tточкой. Смотрите пример:\n</p>\n<div>\n\t<code>let a = 0.5;\nalert(a); // выведет 0.5</code>\n</div>\n<p>\n\tСмотрите еще пример:\n</p>\n<div>\n\t<code>let a = 0.5 + 0.5;\nalert(a); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tЗапишите в переменную <code>a</code> число <code>1.5</code>,\n\t\tа в переменную <code>b</code> - число <code>0.75</code>.\n\t\tНайдите сумму значений этих переменных и\n\t\tвыведите ее на экран.\n\t</p>\n</div>\n"
+}

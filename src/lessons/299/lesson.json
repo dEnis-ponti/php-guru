@@ -1,0 +1,8 @@
+{
+  "number": 299,
+  "title": "Деструктуризация массива из функции в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/function-result/",
+  "contentHTML": "\n<p>\n\tМассив для деструктуризации не обязательно\n\tдолжен хранится в переменной. Он также может\n\tбыть результатом работы функции. Посмотрим\n\tна примере. Пусть дана вот такая функция:\n</p>\n<div>\n\t<code>function func() {\n\treturn [2025, 12, 31];\n}</code>\n</div>\n<p>\n\tДеструктуризируем возвращаемое этой функцией\n\tзначение:\n</p>\n<div>\n\t<code>let [year, month, day] = func();</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде части массива записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\treturn ['John', 'Smit', 'development', 'programmer', 2000];\n}\n\nlet arr = func();\n\nlet name       = arr[0];\nlet surname    = arr[1];\nlet department = arr[2];\nlet position   = arr[3];\nlet salary     = arr[4];</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+}

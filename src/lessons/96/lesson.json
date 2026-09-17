@@ -1,0 +1,8 @@
+{
+  "number": 96,
+  "title": "Типизация объектов в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/typing/",
+  "contentHTML": "\n<p>\n\tОбъекты имеют свой тип данных,\n\tкоторый называется <code>'object'</code>.\n\tПроверим с помощью оператора <code>typeof</code>:\n</p>\n<div>\n\t<code>console.log(typeof {}); // выведет 'object'</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( typeof {x: 1, y: 2, z: 3} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( typeof {} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log( typeof obj );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log( typeof obj['x'] );</code>\n\t</div>\n</div>\n"
+}

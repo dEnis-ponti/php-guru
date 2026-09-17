@@ -1,0 +1,8 @@
+{
+  "number": 191,
+  "title": "Регистр символов в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/case/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/toUpperCase/\"><code>toUpperCase</code></a>\n\t<a href=\"/ru/javascript/manual/string/toLowerCase/\"><code>toLowerCase</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'js'</code>. Сделайте из нее\n\t\tстроку <code>'JS'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'JS'</code>. Сделайте из нее\n\t\tстроку <code>'js'</code>.\n\t</p>\n</div>\n"
+}

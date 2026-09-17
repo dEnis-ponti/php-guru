@@ -1,0 +1,8 @@
+{
+  "number": 55,
+  "title": "Строки с цифрами в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 55,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/digits-strings/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть строка, содержащая\n\tтолько цифры:\n</p>\n<div>\n\t<code>let test = '12345'; // строка с цифрами</code>\n</div>\n<p>\n\tДавайте найдем, например, сумму первого и\n\tвторого ее символов:\n</p>\n<div>\n\t<code>let test = '12345';\nalert(test[0] + test[1]); // выведет '12' - суммирует как строки</code>\n</div>\n<p>\n\tКак вы видите, символы нашей строки также\n\tявляются строками и суммируются как строки.\n\tПусть мы хотим суммировать их как числа.\n\tИспользуем для этого функцию <code>Number</code>:\n</p>\n<div>\n\t<code>let test = '12345'; // строка\nalert(Number(test[0]) + Number(test[1])); // выведет 3</code>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'12345'</code>. Найдите сумму\n\t\tцифр этой строки.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 97,
+  "title": "Массивы как объекты в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 18,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/arrays-as-objects/",
+  "contentHTML": "\n<p>\n\tМассивы на самом деле являются частным\n\tслучаем объектов. В этом можно убедится,\n\tесли проверить массив через оператор\n\t<code>typeof</code>:\n</p>\n<div>\n\t<code>console.log(typeof []); // выведет 'object'</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( typeof {x: 1, y: 2, z: 3} );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>console.log( typeof [1, 2, 3] );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3];\nconsole.log( typeof arr );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3];\nconsole.log( typeof arr[0] );</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите,\n\t\tчто выведется в консоль:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['1', '2', '3'];\nconsole.log( typeof arr[0] );</code>\n\t</div>\n</div>\n"
+}

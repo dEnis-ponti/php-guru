@@ -1,0 +1,8 @@
+{
+  "number": 289,
+  "title": "Использование spread в JavaScript",
+  "topic": "Оператор spread",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/spread/advanced-examples/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть вот такая функция с <code>5</code>-тью\n\tпараметрами:\n</p>\n<div>\n\t<code>function func(num1, num2, num3, num4, num5) {\n\treturn num1 + num2 + num3 + num4 + num5;\n}</code>\n</div>\n<p>\n\tМы можем с помощью <code>spread</code> передать\n\tв эту функцию один массив:\n</p>\n<div>\n\t<code>func(...[1, 2, 3, 4, 5]);</code>\n</div>\n<p>\n\tНо это не обязательно!\n</p>\n<p>\n\tМожно передать два массива:\n</p>\n<div>\n\t<code>func(...[1, 2], ...[3, 4, 5]);</code>\n</div>\n<p>\n\tМожно передать часть параметров обычным способом,\n\tа часть - с помощью spread:\n</p>\n<div>\n\t<code>func(1, 2, ...[3, 4, 5]);</code>\n</div>\n<p>\n\tИли вот так:\n</p>\n<div>\n\t<code>func(1, ...[2, 3, 4], 5);</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>function func(n1, n2, n3, n4, n5, n6, n7, n8) {\n\treturn (n1 + n2 + n3 + n4) * (n5 + n6 + n7 + n8);\n}\n\nconsole.log( func(1, ...[2, 3, 4], 5, ...[6], ...[7, 8]) );</code>\n\t</div>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 227,
+  "title": "Запись функции в другую переменную в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-to-variable/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть наша функция <code>func</code>:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log('!');\n}</code>\n</div>\n<p>\n\tДавайте скопируем ее исходный код в переменную\n\t<code>test</code>:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log('!');\n}\n\nlet test = func; // теперь test такая же функция, как и func\n\n// Проверим:\ntest(); //выведет '!'\nfunc(); //выведет '!'</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>func1</code>, которая будет\n\t\tвозвращать через <code>return</code> число <code>3</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСкопируйте исходный код функции <code>func1</code>,\n\t\tв переменную <code>func2</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль сумму результатов работы\n\t\tфункций <code>func1</code> и <code>func2</code>.\n\t</p>\n</div>\n"
+}

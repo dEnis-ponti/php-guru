@@ -1,0 +1,8 @@
+{
+  "number": 253,
+  "title": "Любой уровень вложенности в JavaScript",
+  "topic": "Вложенные функции",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/nested/any-level-nesting/",
+  "contentHTML": "\n<p>\n\tМогут быть и такие вызовы функций: <code>func()()()</code>\n\tи <code>func()()()()</code> - и так далее до бесконечности.\n</p>\n<p>\n\tДля этого нужно, чтобы внутренняя функция\n\tтоже возвращала функцию, та - еще одну и\n\tтак далее. Вот пример:\n</p>\n<div>\n\t<code>function func() {\n\treturn function() {\n\t\treturn function() {\n\t\t\treturn '!';\n\t\t};\n\t};\n}\n\nconsole.log( func()()() ); // выведет '!'</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>func</code>, которая будучи\n\t\tвызвана вот так: <code>func()()()()()</code>, вернет\n\t\t<code>'!'</code>.\n\t</p>\n</div>\n"
+}

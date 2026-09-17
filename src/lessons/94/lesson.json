@@ -1,0 +1,8 @@
+{
+  "number": 94,
+  "title": "Оператор in в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 15,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/operator-in/",
+  "contentHTML": "\n<p>\n\tС помощью оператора <code>in</code> можно проверять\n\tналичие свойства в объекте. Давайте посмотрим\n\tна примере. Пусть у нас дан вот такой объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте проверим наличие в нашем объекте\n\tкакого-нибудь свойства:\n</p>\n<div>\n\t<code>console.log('b' in obj); // выведет true</code>\n</div>\n<p>\n\tА теперь выполним проверку для несуществующего\n\tсвойства:\n</p>\n<div>\n\t<code>console.log('x' in obj); // выведет false</code>\n</div>\n<div>\n\t<p>\n\t\tСкажите, что выведется в консоль в результате\n\t\tвыполнения следующего кода:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\n\nconsole.log('x' in obj);\nconsole.log('w' in obj);</code>\n\t</div>\n</div>\n"
+}

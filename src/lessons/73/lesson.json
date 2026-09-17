@@ -1,0 +1,8 @@
+{
+  "number": 73,
+  "title": "Инкремент и декремент элементов массива в JavaScript",
+  "topic": "Массивы",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-incrementation/",
+  "contentHTML": "\n<p>\n\tМожно также применять операции инкремента\n\tи декремента:\n</p>\n<div>\n\t<code>let arr = [1, 2, 3, 4];\n\narr[0]++;\n++arr[1];\narr[2]--;\n--arr[3];\n\nconsole.log(arr); // выведет [2, 3, 2, 3]</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с элементами <code>1</code>, <code>2</code>\n\t\tи <code>3</code>. С помощью оператора <code>++</code>\n\t\tувеличьте каждый элемент массива на единицу.\n\t</p>\n</div>\n"
+}

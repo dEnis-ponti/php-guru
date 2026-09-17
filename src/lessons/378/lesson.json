@@ -1,0 +1,8 @@
+{
+  "number": 378,
+  "title": "Чередование CSS классов в JavaScript",
+  "topic": "Атрибуты",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-toggling/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/classList/toggle/\"><code>classList.toggle</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент. Добавьте ему класс <code>www</code>,\n\t\tесли его нет и удалите - если есть.\n\t</p>\n</div>\n"
+}

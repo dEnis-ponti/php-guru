@@ -1,0 +1,8 @@
+{
+  "number": 63,
+  "title": "Проблема с типами в функции prompt в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 63,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/prompt-types-problem/",
+  "contentHTML": "\n<p>\n\tУчтите, что функция <code>prompt</code> всегда\n\tвозвращает строку, даже если пользователь\n\tвводил число. Для примера рассмотрите следующий\n\tскрипт:\n</p>\n<div>\n\t<code>let num1 = prompt('Введите первое число');\nlet num2 = prompt('Введите второе число');\n\nalert(num1 + num2); // сложит числа как строки</code>\n</div>\n<div>\n\t<p>\n\t\tПеределайте приведенный выше код так, чтобы\n\t\tсуммировались числа, а не строки.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью функции <code>prompt</code> спросите\n\t\tу пользователя сторону квадрата. Выведите\n\t\tна экран площадь введенного квадрата.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью двух функций <code>prompt</code> спросите\n\t\tу пользователя стороны прямоугольника. Выведите\n\t\tна экран периметр введенного прямоугольника.\n\t</p>\n</div>\n"
+}

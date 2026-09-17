@@ -1,0 +1,8 @@
+{
+  "number": 17,
+  "title": "Математические операции с числами в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/math-operations-numbers/",
+  "contentHTML": "\n<p>\n\tСложение:\n</p>\n<div>\n\t<code>let a = 1 + 2;\nalert(a); // выведет 3</code>\n</div>\n<p>\n\tВычитание:\n</p>\n<div>\n\t<code>let b = 3 - 2;\nalert(b); // выведет 1</code>\n</div>\n<p>\n\tУмножение:\n</p>\n<div>\n\t<code>let c = 3 * 2;\nalert(c); // выведет 6</code>\n</div>\n<p>\n\tДеление:\n</p>\n<div>\n\t<code>let d = 4 / 2;\nalert(d); // выведет 2</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте переменную <code>a</code>. Запишите в\n\t\tнее сумму чисел <code>1</code>, <code>2</code> и <code>3</code>.\n\t\tС помощью функции <code>alert</code> выведите на\n\t\tэкран содержимое переменной <code>a</code>.\n\t</p>\n</div>\n"
+}

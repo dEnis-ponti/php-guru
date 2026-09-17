@@ -1,0 +1,8 @@
+{
+  "number": 305,
+  "title": "Объявление переменных при деструктуризации массива в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/variables-declaration/",
+  "contentHTML": "\n<p>\n\tНе обязательно объявлять переменные при деструктуризации.\n\tОни могут быть объявлены заранее и тогда\n\tпри присваивании не нужно будет писать команду\n\t<code>let</code>:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31];\nlet year;\nlet month;\nlet day;\n\n[year, month, day] = arr;</code>\n</div>\n<p>\n\tЕсть, однако, нюансы. Посмотрите на следующий код:\n</p>\n<div>\n\t<code>let arr = [2025, 12, 31];\nlet year;\n\nlet [year, month, day] = arr;</code>\n</div>\n<p>\n\tКак вы видите, переменная <code>year</code> была\n\tобъявлена заранее, но переменные <code>month</code>\n\tи <code>day</code> - нет. Поэтому автор кода решил\n\tнаписать <code>let</code> перед деструктуризирующим\n\tприсваиванием.\n</p>\n<p>\n\tЭто, однако, приведет к ошибке, так как нельзя\n\tодну и туже переменную объявлять два раза\n\tчерез <code>let</code> (получится, что <code>year</code>\n\tобъявлена два раза).\n</p>\n"
+}

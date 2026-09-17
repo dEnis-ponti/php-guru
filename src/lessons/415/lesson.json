@@ -1,0 +1,8 @@
+{
+  "number": 415,
+  "title": "Получение выбранного оптиона в JavaScript",
+  "topic": "Выпадающие списки",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/selected-options-getting/",
+  "contentHTML": "\n<p>\n\tИспользуя все изученное, можно получить выбранный\n\tтег <code>option</code> следующим образом:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');\nconsole.log(select[select.selectedIndex]);</code>\n</div>\n<div>\n\t<p>\n\t\tДан селект и кнопка. По нажатию на кнопку\n\t\tвыведите на экран текст отмеченного пункта списка.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан селект и кнопка. По нажатию на кнопку\n\t\tдобавьте в конец текста выбранного пункта\n\t\tвосклицательный знак.\n\t</p>\n</div>\n"
+}

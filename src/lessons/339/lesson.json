@@ -1,0 +1,8 @@
+{
+  "number": 339,
+  "title": "Основы работы с DOM в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/intro/",
+  "contentHTML": "\n<p>\n\tВ предыдущих уроках мы изучали базовые\n\tвозможности языка JavaScript. Начиная с данного\n\tурока мы займемся тем, для чего собственно\n\tJavaScript и предназначен - мы будем изменять\n\tэлементы HTML страницы и реагировать\n\tна действия пользователя. Наши скрипты станут\n\tболее зрелищными и полезными.\n</p>\n<p>\n\tВо всех следующих уроках ваш JavaScript \n\tкод должен быть размещен ниже HTML кода,\n\tк которому он обращается. To есть структура\n\tвашего кода должна выглядеть следующим образом:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\tваши html теги\n\t\t\n\t\t&lt;script&gt;\n\t\t\tваш JavaScript код\n\t\t&lt;/script&gt;\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<p>\n\tЛибо следующим образом, если вы пишите\n\tJavaScript код в отдельном файле:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\tваши html теги\n\t\t\n\t\t&lt;script src=\"index.js\"&gt;&lt;/script&gt;\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tВ дальнейшем для краткости я не буду приводить\n\t\tполный код, а буду просто указывать, что\n\t\tнужно писать в HTML части, а что - в JavaScript\n\t\tчасти.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте файл с указанной структурой кода.\n\t</p>\n</div>\n"
+}

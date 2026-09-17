@@ -1,0 +1,8 @@
+{
+  "number": 40,
+  "title": "Тип данных в консоли JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 40,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/console-data/",
+  "contentHTML": "\n<p>\n\tВ консоли разным цветом выводятся\n\tстроки и числа. Это часто помогает\n\tнайти ошибки в программах.\n</p>\n<p>\n\tДавайте выведем рядом число\n\tи строку, чтобы можно было\n\tувидеть разницу в цвете:\n</p>\n<div>\n\t<code>console.log(123);\nconsole.log('123');</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите в консоль все известные\n\t\tвам типы данных. Посмотрите, чем\n\t\tотличается их цвет.\n\t</p>\n</div>\n"
+}

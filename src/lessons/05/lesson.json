@@ -1,0 +1,8 @@
+{
+  "number": 5,
+  "title": "Дальнейшие примеры",
+  "topic": "Основы",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/next-examples/",
+  "contentHTML": "\n<p>\n\tВ дальнейшем я не буду расписывать то, как\n\tподключается JavaScript, а буду просто писать\n\tJavaScript код, подразумевая, что вы его\n\tбудете записывать в тегах <code>script</code>.\n\tС учетом этого замечания наша программа станет\n\tвыглядеть вот так:\n</p>\n<div>\n\t<code>alert('Привет, мир!');</code>\n</div>\n"
+}

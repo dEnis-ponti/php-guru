@@ -1,0 +1,8 @@
+{
+  "number": 369,
+  "title": "Удаление атрибутов в JavaScript",
+  "topic": "Атрибуты",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/removing-method/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/removeAttribute/\"><code>removeAttribute</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"text\"&gt;</code>\n\t</div>\n\t<p>\n\t\tУдалите у него атрибут <code>value</code>.\n\t</p>\n</div>\n"
+}

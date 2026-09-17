@@ -1,0 +1,8 @@
+{
+  "number": 212,
+  "title": "Прием работы с return в JavaScript",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-trick/",
+  "contentHTML": "\n<p>\n\tСуществуют некоторые приемы работы с <code>return</code>,\n\tупрощающие код. Рассмотрим, к примеру, следующий\n\tкод:\n</p>\n<div>\n\t<code>function func(num) {\n\tlet res;\n\t\n\tif (num &gt;= 0) {\n\t\tres = Math.sqrt(num);\n\t} else {\n\t\tres = 0;\n\t}\n\t\n\treturn res;\n}\n\nconsole.log(func(3));</code>\n</div>\n<p>\n\tКак вы видите, в данном коде в зависимости\n\tот условия в переменную <code>res</code> будет\n\tпопадать либо одно, либо другое значение.\n\tА последней строкой функции содержимое переменной\n\t<code>res</code> возвращается через <code>return</code>.\n</p>\n<p>\n\tДавайте перепишем этот код в более сокращенной\n\tформе, избавившись от ненужной здесь переменной\n\t<code>res</code>:\n</p>\n<div>\n\t<code>function func(num) {\n\tif (num &gt;= 0) {\n\t\treturn Math.sqrt(num);\n\t} else {\n\t\treturn 0;\n\t}\n}\n\nconsole.log(func(3));</code>\n</div>\n<div>\n\t<p>\n\t\tДана следующая функция:\n\t</p>\n\t<div>\n\t\t<code>function func(num1, num2) {\n\tlet res;\n\t\n\tif (num1 &gt; 0 &amp;&amp; num2 &gt; 0) {\n\t\tres = num1 * num2;\n\t} else {\n\t\tres = num1 - num2;\n\t}\n\t\n\treturn res;\n}\n\nconsole.log(func(3, 4));</code>\n\t</div>\n\t<p>\n\t\tПерепишите ее в сокращенной форме согласно\n\t\tизученной теории.\n\t</p>\n</div>\n"
+}

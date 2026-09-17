@@ -1,0 +1,8 @@
+{
+  "number": 56,
+  "title": "Обращение к цифрам числа в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 56,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/strings-accessing/",
+  "contentHTML": "\n<p>\n\tПусть теперь в переменной у нас хранится\n\tне число в кавычках, а просто число. В этом\n\tслучае попытка обратится к его отдельному\n\tсимволу выдаст <code>undefined</code>, так как\n\tтакое обращение работает только для строк:\n</p>\n<div>\n\t<code>let test = 12345;\nalert(test[0]); // выдаст undefined</code>\n</div>\n<p>\n\tДля решения проблемы преобразуем наше число\n\tв строку:\n</p>\n<div>\n\t<code>let test = String(12345); // строка\nalert(test[0]); // выведет '1' - все работает</code>\n</div>\n<p>\n\tПусть мы теперь хотим найти сумму первых\n\tдвух цифр:\n</p>\n<div>\n\t<code>let test = String(12345); // строка\nalert(test[0] + test[1]); // выведет '12' - суммирует как строки</code>\n</div>\n<p>\n\tДобавим функцию <code>Number</code> для того, чтобы\n\tсимволы суммировались как числа:\n</p>\n<div>\n\t<code>let test = String(12345); // строка\nalert(Number(test[0]) + Number(test[1])); // выведет 3</code>\n</div>\n<p>\n\tНапоминаю, что проблема такого рода возникнет\n\tтолько при суммировании. При умножении, например,\n\tпреобразование к числам можно не выполнять:\n</p>\n<div>\n\t<code>let test = String(12345); // строка\nalert(test[1] * test[2]); // выведет 6</code>\n</div>\n<div>\n\t<p>\n\t\tДано число <code>12345</code>. Найдите сумму цифр\n\t\tэтого числа.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДано число <code>12345</code>. Найдите произведение\n\t\tцифр этого числа.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДано число <code>12345</code>. Переставьте цифры\n\t\tэтого числа в обратном порядке.\n\t</p>\n</div>\n"
+}

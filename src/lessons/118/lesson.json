@@ -1,0 +1,8 @@
+{
+  "number": 118,
+  "title": "Условия с булевыми значениями в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 15,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/boolean-values-conditions/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть какая-то переменная,\n\tкоторая может принимать значения\n\t<code>true</code> или <code>false</code>:\n</p>\n<div>\n\t<code>let test = true;</code>\n</div>\n<p>\n\tДавайте напишем <code>if</code>, проверяющий нашу\n\tпеременную на значение <code>true</code>:\n</p>\n<div>\n\t<code>let test = true;\n\nif (test === true) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> равна <code>true</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> равна <code>false</code>.\n\t</p>\n</div>\n"
+}

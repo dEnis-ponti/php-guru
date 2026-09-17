@@ -1,0 +1,8 @@
+{
+  "number": 241,
+  "title": "Применение объекта с функциями в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/anonymous-functions-object-applying/",
+  "contentHTML": "\n<p>\n\tДавайте сделаем объект с двумя функциями,\n\tкаждая из которых параметром будет принимать\n\tчисло. Пусть первая функция возводит переданное\n\tчисло в квадрат, а вторая функция - в куб.\n\tРеализуем:\n</p>\n<div>\n\t<code>let math = {\n\tsquare: function(num) {return num * num},\n\tcube: function(num) {return num * num * num},\n};</code>\n</div>\n<p>\n\tВоспользуемся нашими функциями:\n</p>\n<div>\n\t<code>let math = {\n\tsquare: function(num) {return num * num},\n\tcube: function(num) {return num * num * num},\n};\n\nconsole.log( math.square(2) ); // выведет 4\nconsole.log( math.cube(2) ); // выведет 8</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте объект с тремя функциями, каждая\n\t\tиз которых будет принимать параметром массив\n\t\tс числами. Сделайте так, чтобы первая функция\n\t\tвозвращала сумму элементов массива, вторая\n\t\tфункция - сумму квадратов, а третья - сумму кубов.\n\t</p>\n</div>\n"
+}

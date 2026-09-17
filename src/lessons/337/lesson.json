@@ -1,0 +1,8 @@
+{
+  "number": 337,
+  "title": "Попадание даты в промежуток",
+  "topic": "Время",
+  "inTopicNumber": 25,
+  "url": "https://code.mu/ru/javascript/book/prime/time/interval-hitting/",
+  "contentHTML": "\n<p>\n\tПусть есть три промежутка: с <code>1</code> января\n\tпо <code>8</code> марта, с <code>9</code> марта по <code>17</code>\n\tиюня, с <code>18</code> июня по <code>31</code> декабря.\n\tПусть у нас также есть какая-то дата, содержащая\n\tмесяц и день. Давайте определим, в какой\n\tпромежуток попадает эта дата:\n</p>\n<div>\n\t<code>let date = '08-20';\n\nif (date &gt;= '01-01' &amp;&amp; date &lt;= '03-08') {\n\tconsole.log('1 промежуток');\n}\n\nif (date &gt;= '03-09' &amp;&amp; date &lt;= '06-17') {\n\tconsole.log('2 промежуток');\n}\n\nif (date &gt;= '06-18' &amp;&amp; date &lt;= '12-31') {\n\tconsole.log('3 промежуток');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДана дата, содержащая месяц и день. Определите\n\t\tзнак Зодиака, на которую приходится эта дата.\n\t</p>\n</div>\n"
+}

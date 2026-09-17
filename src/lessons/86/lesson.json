@@ -1,0 +1,8 @@
+{
+  "number": 86,
+  "title": "Добавление элементов в объекты в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/elements-adding/",
+  "contentHTML": "\n<p>\n\tВ объекты можно добавлять новые\n\tэлементы, записывая их в нужные ключи.\n\tДавайте посмотрим, как это делается.\n\tПусть у нас есть следующий объект:\n</p>\n<div>\n\t<code>let obj = {};</code>\n</div>\n<p>\n\tДобавим в него новые элементы:\n</p>\n<div>\n\t<code>obj['a'] = 1;\nobj['b'] = 2;\nobj['c'] = 3;</code>\n</div>\n<p>\n\tМожно воспользоваться\n\tальтернативным синтаксисом:\n</p>\n<div>\n\t<code>obj.a = 1;\nobj.b = 2;\nobj.c = 3;</code>\n</div>\n<p>\n\tПроверим содержимое объекта:\n</p>\n<div>\n\t<code>console.log(obj);</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте пустой объект,\n\t\tа затем заполните его\n\t\tзначениями.\n\t</p>\n</div>\n"
+}

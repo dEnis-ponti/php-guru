@@ -1,0 +1,8 @@
+{
+  "number": 189,
+  "title": "Рандом в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/random/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.random/\"><code>Math.random</code></a>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран случайное целое число от\n\t\t<code>1</code> до <code>100</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tС помощью цикла заполните массив <code>10</code>-ю\n\t\tслучайными целыми числами.\n\t</p>\n</div>\n"
+}

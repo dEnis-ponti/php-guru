@@ -1,0 +1,8 @@
+{
+  "number": 463,
+  "title": "Смежная вставка тегов на JavaScript",
+  "topic": "Манипулирование элементами",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-adjacent-tag/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/insertAdjacentHTML/\"><code>insertAdjacentHTML</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\" style=\"border: 1px solid red;\"&gt;\n\t&lt;p&gt;text&lt;/p&gt;\n\t&lt;p&gt;text&lt;/p&gt;\n\t&lt;p&gt;text&lt;/p&gt;\n&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tДан элемент. Вставьте перед ним следующий тег:\n\t</p>\n\t<div>\n\t\t<code>&lt;div class=\"www\"&gt;&lt;p&gt;text&lt;/p&gt;&lt;p&gt;text&lt;/p&gt;&lt;input&gt;&lt;/div&gt;</code>\n\t</div>\n</div>\n"
+}

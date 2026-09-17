@@ -1,0 +1,8 @@
+{
+  "number": 38,
+  "title": "Infinity и -Infinity в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 38,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/infinity/",
+  "contentHTML": "\n<p>\n\tЗначения <code>Infinity</code> и <code>-Infinity</code>\n\tобозначают соответственно бесконечность и\n\tминус бесконечность. Такие значения получаются,\n\tесли какое-то число поделить на ноль - в\n\tэтом случае JavaScript не выдает ошибку,\n\tкак в других языках программирования, а возвращает\n\tэти значения:\n</p>\n<div>\n\t<code>alert( 1 / 0); // выведет Infinity\nalert(-1 / 0); // выведет -Infinity</code>\n</div>\n<div>\n\t<p>\n\t\tПоделите число <code>10</code> на <code>0</code>. Выведите\n\t\tрезультат на экран.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПоделите число <code>-10</code> на <code>0</code>. Выведите\n\t\tрезультат на экран.\n\t</p>\n</div>\n"
+}

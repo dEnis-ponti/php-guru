@@ -1,0 +1,8 @@
+{
+  "number": 138,
+  "title": "Проверка символов строки в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 35,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/strings-characters/",
+  "contentHTML": "\n<p>\n\tПусть дана некоторая строка, состоящая из цифр:\n</p>\n<div>\n\t<code>let str = '12345';</code>\n</div>\n<p>\n\tДавайте проверим, равен ли первый символ\n\tэтой строки числу <code>1</code>:\n</p>\n<div>\n\t<code>let str = '12345';\n\nif (str[0] == 1) {\n\tconsole.log('!');\n}</code>\n</div>\n<p>\n\tПроверим теперь последний символ на равенство\n\tчислу <code>5</code>:\n</p>\n<div>\n\t<code>let str = '12345';\nlet last = str[str.length - 1];\n\nif (last == 5) {\n\tconsole.log('!');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДана переменная, содержащая некоторую строку.\n\t\tПроверьте, что эта строка начинается\n\t\tна символ <code>'a'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана переменная, содержащая некоторую строку.\n\t\tПроверьте, что эта строка заканчивается\n\t\tна символ <code>'x'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана переменная, содержащая некоторую строку.\n\t\tПроверьте, что эта строка начинается\n\t\tна символ <code>'a'</code> или символ <code>'b'</code>.\n\t</p>\n</div>\n"
+}

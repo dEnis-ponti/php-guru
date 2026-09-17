@@ -1,0 +1,8 @@
+{
+  "number": 225,
+  "title": "Исходный код функции и ее результат в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-code-result/",
+  "contentHTML": "\n<p>\n\tВ JavaScript можно написать имя\n\tфункции без круглых скобок. В этом\n\tслучае мы увидим не результат работы\n\tфункции, а ее исходный код.\n</p>\n<p>\n\tДавайте попробуем. Пусть у нас есть\n\tкакая-то функция, например, такая:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}</code>\n</div>\n<p>\n\tДавайте вызовем эту функцию, написав ее имя\n\tи круглые скобки. В этом случае мы\n\tувидим результат работы функции:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}\n\nconsole.log(func()); // выведет '!'</code>\n</div>\n<p>\n\tА теперь давайте попробуем опустить после\n\tимени функции круглые скобки.\n\tВ этом случае мы увидим исходный\n\tкод нашей функции:\n</p>\n<div>\n\t<code>function func() {\n\treturn '!';\n}\n\nconsole.log(func); // увидим код функции</code>\n</div>\n<div>\n\t<p>\n\t\tЗапустите приведенный выше код у себя и убедитесь\n\t\tв том, что в консоль выводится исходный код функции.\n\t</p>\n</div>\n"
+}

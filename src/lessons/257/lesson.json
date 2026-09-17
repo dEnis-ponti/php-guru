@@ -1,0 +1,8 @@
+{
+  "number": 257,
+  "title": "Стрелочные функции в JavaScript",
+  "topic": "Вложенные функции",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/nested/arrow-functions/",
+  "contentHTML": "\n<p>\n\tДавайте теперь рассмотрим <dfn>стрелочные функции</dfn>,\n\tупрощающие синтаксис функций.\n</p>\n<p>\n\tВ следующем примере кода первой написана\n\tобычная функция, а второй - соответствующая\n\tей стрелочная (обе функции делают одно и тоже):\n</p>\n<div>\n\t<code>let func1 = function(num1, num2) {\n\tlet result = num1 * num2;\n\treturn result;\n}\n\nlet func2 = (num1, num2) =&gt; {\n\tlet result = num1 * num2;\n\treturn result;\n}</code>\n</div>\n<p>\n\tЕсли в функции одна строка кода, то в стрелочных\n\tфункциях можно не писать <code>return</code> и\n\tфигурные скобки:\n</p>\n<div>\n\t<code>let func1 = function(num1, num2) {\n\treturn num1 * num2\n}\n\nlet func2 = (num1, num2) =&gt; num1 * num2;</code>\n</div>\n<p>\n\tЕсли параметр стрелочной функции один - круглые\n\tскобки можно не писать:\n</p>\n<div>\n\t<code>let func1 = function(num) {\n\treturn num * num;\n}\n\nlet func2 = num =&gt; num * num</code>\n</div>\n<p>\n\tЕсли в функции вообще нет параметров - нужно\n\tписать пустые круглые скобки:\n</p>\n<div>\n\t<code>let func1 = function() {\n\tconsole.log('!!!');\n}\n\nlet func2 = () =&gt; console.log('!!!')</code>\n</div>\n"
+}

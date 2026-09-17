@@ -1,0 +1,8 @@
+{
+  "number": 501,
+  "title": "Передача настроек модуля через замыкания в JavaScript",
+  "topic": "Модули через замыкания",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/modules/passing-settings/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть следующий модуль:\n</p>\n<div>\n\t<code>;(function(root, type, amount) {\n\tlet parent = document.querySelector(root);\n\t\n\tfor (let i = 1; i &lt;= amount; i++) {\n\t\tlet elem = document.createElement(type);\n\t\tparent.append(elem);\n\t}\n})('#parent', 'p', 5);</code>\n</div>\n<p>\n\tКак вы видите, в этот модуль передаются три\n\tнастройки: селектор родительского элемента,\n\tтип элемента для создания и количество элементов.\n</p>\n<p>\n\tКак правило такие настройки делают в виде объекта:\n</p>\n<div>\n\t<code>let config = {\n\troot:  '#parent',\n\ttype:  'p',\n\tamount: 5\n}</code>\n</div>\n<p>\n\tДавайте передадим параметром модуля наш объект:\n</p>\n<div>\n\t<code>;(function(config) {\n\tlet parent = document.querySelector(config.root);\n\t\n\tfor (let i = 1; i &lt;= config.amount; i++) {\n\t\tlet elem = document.createElement(config.type);\n\t\tparent.append(elem);\n\t}\n})(config);</code>\n</div>\n<p>\n\tБолее принято выполнять деструктуризацию\n\tобъекта с настройками:\n</p>\n<div>\n\t<code>;(function({root, type, amount}) {\n\tlet parent = document.querySelector(root);\n\t\n\tfor (let i = 1; i &lt;= amount; i++) {\n\t\tlet elem = document.createElement(type);\n\t\tparent.append(elem);\n\t}\n})(config);</code>\n</div>\n"
+}

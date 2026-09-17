@@ -1,0 +1,8 @@
+{
+  "number": 498,
+  "title": "Практическое применение",
+  "topic": "Модули через замыкания",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/modules/modules-clousures-usage/",
+  "contentHTML": "\n<p>\n\tПусть у нас даны два дива с числами:\n</p>\n<div>\n\t<code>&lt;div id=\"div1\"&gt;10&lt;/div&gt;\n&lt;div id=\"div2\"&gt;10&lt;/div&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы по клику по первому\n\tдиву его значение возводилось в квадрат,\n\tа по клику по второму диву - в куб.\n</p>\n<p>\n\tОрганизуем наш код в виде двух модулей:\n</p>\n<div>\n\t<code>;(function() {\n\tlet elem = document.querySelector('#div1'); // первый див\n\t\n\tfunction func(num) {\n\t\treturn num * num; // возведем в квадрат\n\t}\n\t\n\telem.addEventListener('click', function() {\n\t\tthis.textContent = func(elem.textContent);\n\t});\n})();\n\n;(function() {\n\tlet elem = document.querySelector('#div2'); // второй див\n\t\n\tfunction func(num) {\n\t\treturn num * num * num; // возведем в куб\n\t}\n\t\n\telem.addEventListener('click', function() {\n\t\tthis.textContent = func(elem.textContent);\n\t});\n})();</code>\n</div>\n<p>\n\tТеперь в каждом из модулей мы можем использовать\n\tлюбые переменные и функции, не боясь того,\n\tчто они будут конфликтовать с другими переменными\n\tи функциями нашего скрипта.\n</p>\n<p>\n\tНапример, оба элемента мы храним в переменной\n\t<code>elem</code> - каждый в своей переменной своего\n\tмодуля.\n\tЕсли бы модулей здесь не было, пришлось бы\n\tвводить разные переменные для хранения наши\n\tэлементов.\n\tА с модулями мы можем спокойно использовать\n\tнашу переменную, не боясь того, что\n\tкто-то захочет также использовать эту переменную.\n</p>\n"
+}

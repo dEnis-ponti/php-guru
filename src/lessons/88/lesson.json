@@ -1,0 +1,8 @@
+{
+  "number": 88,
+  "title": "Массив ключей объекта в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/keys-array/",
+  "contentHTML": "\n<p>\n\tМожно получить массив ключей\n\tобъекта. Давайте посмотрим,\n\tкак это делается. Пусть у нас\n\tесть следующий объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tПолучим массив его ключей:\n</p>\n<div>\n\t<code>let keys = Object.keys(obj);</code>\n</div>\n<p>\n\tВыведем этот массив в консоль:\n</p>\n<div>\n\t<code>console.log(keys);</code>\n</div>\n<div>\n\t<p>\n\t\tПолучите массив ключей следующего\n\t\tобъекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};</code>\n\t</div>\n</div>\n"
+}

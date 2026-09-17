@@ -1,0 +1,8 @@
+{
+  "number": 488,
+  "title": "Функции для работы с группой DOM элементов",
+  "topic": "Функции и DOM",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/functions/elements-group-functions/",
+  "contentHTML": "\n<p>\n\tДавайте теперь напишем функцию, которая параметром\n\tбудет принимать селектор группы элементов\n\tи их новый текст. Пусть эта функция устанавливает\n\tвсем подпадающим под селектор элементам новый\n\tтекст.\n</p>\n<p>\n\tРеализуем описанную функцию:\n</p>\n<div>\n\t<code>function setText(selector, text) {\n\tlet elems = document.querySelectorAll(selector);\n\t\n\tfor (let elem of elems) {\n\t\telem.textContent = text;\n\t}\n}</code>\n</div>\n<p>\n\tДавайте проверим ее на группе следующих элементов:\n</p>\n<div>\n\t<code>&lt;p class=\"elem\"&gt;&lt;/p&gt;\n&lt;p class=\"elem\"&gt;&lt;/p&gt;\n&lt;p class=\"elem\"&gt;&lt;/p&gt;</code>\n</div>\n<p>\n\tУстановим всем элементам с классом <code>elem</code>\n\tновый текст:\n</p>\n<div>\n\t<code>setText('.elem', 'text');</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>appendText</code>, которая\n\t\tпервым параметром будет принимать селектор,\n\t\tа вторым - текст. Сделайте так, чтобы данная\n\t\tфункция добавляла текст в конец переданных\n\t\tэлементов.\n\t</p>\n</div>\n"
+}

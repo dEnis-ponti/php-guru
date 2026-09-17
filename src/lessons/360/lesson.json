@@ -1,0 +1,8 @@
+{
+  "number": 360,
+  "title": "Добавление анонимных обработчиков в цикле в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/loop-anonymous-handlers/",
+  "contentHTML": "\n<p>\n\tВ качестве обработчиков, навешиваемых в цикле,\n\tможно использовать и анонимные функции.\n\tЭто делает код более компактным и избавляет\n\tнас от придумывания имени для функции, которая\n\tиспользуется только в одном месте.\n</p>\n<p>\n\tДавайте навесим на элементы\n\tанонимные обработчики:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', function() {\n\t\tconsole.log(this.textContent);\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;div&gt;1&lt;/div&gt;\n&lt;div&gt;2&lt;/div&gt;\n&lt;div&gt;3&lt;/div&gt;\n&lt;div&gt;4&lt;/div&gt;\n&lt;div&gt;5&lt;/div&gt;</code>\n\t\t<code>let divs = document.querySelectorAll('div');\n\nfor (let div of divs) {\n\tdiv.addEventListener('click', func);\n}\n\nfunction func() {\n\tthis.textContent++;\n}</code>\n\t</div>\n\t<p>\n\t\tСделайте функцию-обработчик анонимной.\n\t</p>\n</div>\n"
+}

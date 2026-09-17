@@ -1,0 +1,8 @@
+{
+  "number": 128,
+  "title": "Вложенные конструкции if-else в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 25,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/nested-if-else/",
+  "contentHTML": "\n<p>\n\tКонструкции <code>if-else</code> можно вкладывать\n\tдруг в друга произвольным образом. Смотрите\n\tпример:\n</p>\n<div>\n\t<code>let num = 3;\n\nif (num &gt;= 0) {\n\tif (num &lt;= 5) {\n\t\tconsole.log('меньше или равно 5');\n\t} else {\n\t\tconsole.log('больше 5');\n\t}\n} else {\n\tconsole.log('меньше нуля');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПусть в переменной <code>num</code> хранится число.\n\t\tЕсли это число попадает в диапазон от <code>10</code>\n\t\tдо <code>99</code>, то найдите сумму цифр этого числа.\n\t\tЕсли полученная сумма меньше или равна <code>9</code>,\n\t\tто выведите сообщение о том, что\n\t\tсумма цифр однозначна, в противном случае\n\t\tвыведите сообщение о том, что сумма цифр\n\t\tдвухзначна.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 78,
+  "title": "Оператор delete в массивах в JavaScript",
+  "topic": "Массивы",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/arrays/operator-delete/",
+  "contentHTML": "\n<p>\n\tМожно удалять элементы массивов\n\tс помощью оператора <code>delete</code>.\n\tДавайте посмотрим на примерах.\n\tПусть у нас дан вот такой массив:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];</code>\n</div>\n<p>\n\tДавайте удалим один из элементов нашего массива:\n</p>\n<div>\n\t<code>delete arr[1];</code>\n</div>\n<p>\n\tВ результате элемент удалится, но массив\n\tстанет разреженным:\n</p>\n<div>\n\t<code>console.log(arr); // выведет ['a',, 'c']</code>\n</div>\n<div>\n\t<p>\n\t\tДан массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['a', 'b', 'c', 'd', 'e'];</code>\n\t</div>\n\t<p>\n\t\tУдалите из него два элемента. Проверьте,\n\t\tкакое станет значение свойства <code>length</code>\n\t\tпосле этого.\n\t</p>\n</div>\n"
+}

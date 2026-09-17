@@ -1,0 +1,8 @@
+{
+  "number": 417,
+  "title": "Координаты события в JavaScript",
+  "topic": "Объект Event",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/event-coordinates/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/event/clientX/\"><code>clientX</code></a>\n\t<a href=\"/ru/javascript/manual/event/clientY/\"><code>clientY</code></a>\n\t<a href=\"/ru/javascript/manual/event/pageX/\"><code>pageX</code></a>\n\t<a href=\"/ru/javascript/manual/event/pageY/\"><code>pageY</code></a>\n</div>\n\n<div>\n\t<p>\n\t\tСделайте так, чтобы при движении мышки по\n\t\tстранице, отображались координаты курсора,\n\t\tподобно тому, как это сделано в следующем образце:\n\t</p>\n\t<div>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<a href=\"\" data-e=\"link\">\n\t\t\t\t\t\t\t<span data-e=\"text\"></span>\n\t\t\t\t\t\t\t<div data-e=\"code\"></div>\n\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 367,
+  "title": "Получение атрибутов в JavaScript",
+  "topic": "Атрибуты",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/getting-method/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/dom/getAttribute/\"><code>getAttribute</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"text\"&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите значение его атрибута <code>value</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан элемент:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" class=\"www zzz\"&gt;</code>\n\t</div>\n\t<p>\n\t\tПолучите значение его атрибута <code>class</code>.\n\t</p>\n</div>\n"
+}

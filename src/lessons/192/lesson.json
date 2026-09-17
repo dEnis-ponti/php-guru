@@ -1,0 +1,8 @@
+{
+  "number": 192,
+  "title": "Вырезание строк в в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/cutting/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/substr/\"><code>substr</code></a>\n\t<a href=\"/ru/javascript/manual/string/substring/\"><code>substring</code></a>\n\t<a href=\"/ru/javascript/manual/string/slice/\"><code>slice</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'i study javascript'</code>. Вырежьте\n\t\tиз нее слово <code>'study'</code> и слово <code>'javascript'</code>\n\t\tтремя разными способами (через <code>substr</code>,\n\t\t<code>substring</code>, <code>slice</code>).\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 70,
+  "title": "Длина массива в JavaScript",
+  "topic": "Массивы",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/arrays/length/",
+  "contentHTML": "\n<p>\n\tДлина массива находится с помощью\n\tсвойства <code>length</code>:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\nconsole.log(arr.length) // выведет 3</code>\n</div>\n<p>\n\tЗная длину массива, можно получить\n\tего последний элемент:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\nconsole.log(arr[arr.length - 1]) // выведет 'c'</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с произвольными элементами.\n\t\tВыведите на экран количество элементов в\n\t\tэтом массиве.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с произвольными элементами.\n\t\tВыведите на экран последний элемент\n\t\tэтого массива.\n\t</p>\n</div>\n"
+}

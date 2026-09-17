@@ -1,0 +1,8 @@
+{
+  "number": 107,
+  "title": "Проверка на неравенство в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/inequality-checking/",
+  "contentHTML": "\n<p>\n\tОператор <code>!=</code> проверяет на неравенство.\n\tДавайте для примера проверим, что переменная\n\t<code>test</code> не равна <code>0</code>:\n</p>\n<div>\n\t<code>let test = 1;\n\nif (test != 0) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tПоменяем значение переменной:\n</p>\n<div>\n\t<code>let test = 0;\n\nif (test != 0) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---'); // сработает это\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>test</code> не равна <code>10</code>.\n\t</p>\n</div>\n"
+}

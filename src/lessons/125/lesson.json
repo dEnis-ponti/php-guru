@@ -1,0 +1,8 @@
+{
+  "number": 125,
+  "title": "Необязательность фигурных скобок в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/braces-optionality/",
+  "contentHTML": "\n<p>\n\tВ случае, если в фигурных скобках <code>if</code>\n\tили <code>else</code> будет только одно выражение,\n\tможно эти фигурные скобки не писать. Пусть,\n\tк примеру, дан вот такой код со всеми скобками:\n</p>\n<div>\n\t<code>if (test === 0) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tМожно сократить его вот так:\n</p>\n<div>\n\t<code>if (test === 0) console.log('+++'); else console.log('---');</code>\n</div>\n<p>\n\tИли так:\n</p>\n<div>\n\t<code>if (test === 0) {\n\tconsole.log('+++');\n} else console.log('---');</code>\n</div>\n<p>\n\tМожно также убрать все скобки, но оформить\n\tвсе не в линию, а вот так:\n</p>\n<div>\n\t<code>if (test === 0)\n\tconsole.log('+++');\nelse\n\tconsole.log('--');</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код в сокращенной форме:\n\t</p>\n\t<div>\n\t\t<code>if (test &gt; 0) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код в сокращенной форме:\n\t</p>\n\t<div>\n\t\t<code>if (test &gt; 0) {\n\tconsole.log('+++');\n}</code>\n\t</div>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 48,
+  "title": "Преобразование к строке в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 48,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/conversion-to-string/",
+  "contentHTML": "\n<p>\n\tИногда нужно выполнить обратное преобразование\n\t- из числа в строку. Для этого предназначена\n\tфункция <code>String</code>:\n</p>\n<div>\n\t<code>let str = String(123); // теперь в переменной строка '123'</code>\n</div>\n<p>\n\tЕще пример:\n</p>\n<div>\n\t<code>let num1 = 1;\nlet num2 = 2;\n\nalert(String(num1) + String(num2)); // выведет '12'</code>\n</div>\n<div>\n\t<p>\n\t\tДаны две переменные с числами. Сложите значения\n\t\tэтих переменных как строки и выведите результат\n\t\tна экран.\n\t</p>\n</div>\n"
+}

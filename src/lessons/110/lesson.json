@@ -1,0 +1,8 @@
+{
+  "number": 110,
+  "title": "Равенство строк и чисел в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/strings-numbers-equality/",
+  "contentHTML": "\n<p>\n\tКак вы знаете, число в кавычках представляет\n\tсобой строку. Например, <code>'3'</code> - это\n\tстрока. Однако, при сравнении таких строк\n\tс настоящими числами JavaScript считает,\n\tчто строка в кавычках равна такому же числу.\n</p>\n<p>\n\tДавайте для примера сравним строку <code>'3'</code>\n\tи число <code>3</code>:\n</p>\n<div>\n\t<code>if ('3' == 3) {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные:\n\t</p>\n\t<div>\n\t\t<code>let test1 = '123';\nlet test2 = 123;</code>\n\t</div>\n\t<p>\n\t\tПроверьте, равны ли значения переменных\n\t\tи выведите соответствующее\n\t\tсообщение.\n\t</p>\n</div>\n"
+}

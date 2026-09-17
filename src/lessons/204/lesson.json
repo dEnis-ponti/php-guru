@@ -1,0 +1,8 @@
+{
+  "number": 204,
+  "title": "Несколько параметров функций в JavaScript",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/basis/several-parameters/",
+  "contentHTML": "\n<p>\n\tФункция может принимать не один параметр,\n\tа несколько. В этом случае их нужно перечислить\n\tчерез запятую. Давайте для примера сделаем\n\tфункцию, параметром принимающую два числа\n\tи выводящую в консоль их сумму:\n</p>\n<div>\n\t<code>function func(num1, num2) {\n\tconsole.log(num1 + num2);\n}</code>\n</div>\n<p>\n\tПроверим работу нашей функции:\n</p>\n<div>\n\t<code>func(1, 2); // выведет 3</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию, которая параметрами принимает\n\t\t<code>3</code> числа и выводит в консоль сумму этих\n\t\tчисел.\n\t</p>\n</div>\n"
+}

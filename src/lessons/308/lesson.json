@@ -1,0 +1,8 @@
+{
+  "number": 308,
+  "title": "Значения по умолчанию при деструктуризации объектов в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/default-values/",
+  "contentHTML": "\n<p>\n\tПри деструктуризации объектов можно также\n\tуказывать значения по умолчанию. При этом,\n\tв отличии от деструктуризации массивов, необязательной\n\tможет быть любая переменная - не обязательно\n\tс конца массива. Давайте, например, укажем\n\tзначение по умолчанию для переменной <code>year</code>:\n</p>\n<div>\n\t<code>let obj = {\n\tmonth: 12,\n\tday:   31,\n};\n\nlet {year = 2025, month, day} = obj;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 1\nconsole.log(day);   // выведет 31</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде части объекта записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let options = {\n\twidth:  400,\n\theight: 500,\n};\n\nlet color;\nif (options.color !== undefined) {\n\tcolor = options.color;\n} else {\n\tcolor = 'black';\n}\n\nlet width  = options.width;\nlet height = options.height;</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+}

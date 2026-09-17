@@ -1,0 +1,8 @@
+{
+  "number": 436,
+  "title": "Решение проблемы с контекстом в JavaScript",
+  "topic": "Контекст",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/context/solving-context-problem/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке вы увидели, как теряется\n\tконтекст во внутренней функции. Давайте решим\n\tэту проблему. Существует несколько способов\n\tрешения. Давайте их разберем в следующих уроках.\n</p>\n"
+}

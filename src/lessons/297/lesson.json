@@ -1,0 +1,8 @@
+{
+  "number": 297,
+  "title": "Функция, сливающая массивы в один в JavaScript",
+  "topic": "Оператор rest",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/rest/arrays-into-one/",
+  "contentHTML": "\n<p>\n\tДавайте теперь реализуем функцию <code>merge</code>,\n\tпараметрами принимающую произвольное количество\n\tмассивов и сливающую их элементы в один массив.\n</p>\n<p>\n\tВот пример работы нашей функции:\n</p>\n<div>\n\t<code>let result = merge([1, 2, 3], [4, 5, 6], [7, 8, 9]);\nconsole.log(result); // выведет [1, 2, 3, 4, 5, 6, 7, 8, 9]</code>\n</div>\n<p>\n\tПриступим к реализации. Давайте для начала\n\tполучим переданные массивы в виде одного\n\tдвухмерного:\n</p>\n<div>\n\t<code>merge([1, 2, 3], [4, 5, 6], [7, 8, 9]);\n\nfunction merge(...arrs){\n\tconsole.log(arrs); // выведет  [ [1, 2, 3,] [4, 5, 6], [7, 8, 9] ]\n}</code>\n</div>\n<p>\n\tДавайте теперь сольем этот двухмерный массив\n\tв одномерный. Используем для этого метод\n\t<code>concat</code> и оператор spread:\n</p>\n<div>\n\t<code>let arrs   = [ [1, 2, 3,], [4, 5, 6], [7, 8, 9] ];\n\nlet result = [].concat(...arrs);\nconsole.log(result); // выведет [1, 2, 3, 4, 5, 6, 7, 8, 9]</code>\n</div>\n<p>\n\tДавайте добавим этот код в нашу функцию <code>merge</code>:\n</p>\n<div>\n\t<code>function merge(...arrs) {\n\treturn [].concat(...arrs);\n}\n\nlet result = merge([1, 2, 3], [4, 5, 6], [7, 8, 9]);\nconsole.log(result); // выведет [1, 2, 3, 4, 5, 6, 7, 8, 9]</code>\n</div>\n<p>\n\tКак вы видите, эта функция также получилась\n\tочень лаконичной.\n</p>\n"
+}

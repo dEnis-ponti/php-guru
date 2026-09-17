@@ -1,0 +1,8 @@
+{
+  "number": 459,
+  "title": "Удаление элементов на JavaScript",
+  "topic": "Манипулирование элементами",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/elements-removing/",
+  "contentHTML": "\n<p>\n\tДавайте теперь научимся удалять элементы.\n\tДля этого нужно использовать\n\tметод <code>remove</code>. Посмотрим\n\tна примере, как это делается.\n\tПусть у нас есть абзацы:\n</p>\n<div>\n\t<code>&lt;p&gt;elem 1&lt;/p&gt;\n&lt;p&gt;elem 2&lt;/p&gt;\n&lt;p&gt;elem 3&lt;/p&gt;\n&lt;p&gt;elem 4&lt;/p&gt;\n&lt;p&gt;elem 5&lt;/p&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы любой абзац\n\tудалялся по клику на нем:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', function() {\n\t\telem.remove();\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul&gt;\n\t&lt;li&gt;1&lt;/li&gt;\n\t&lt;li&gt;2&lt;/li&gt;\n\t&lt;li&gt;3&lt;/li&gt;\n&lt;/ul&gt;</code>\n\t</div>\n\t<p>\n\t\tСделайте так, чтобы любая <code>li</code> удалялась\n\t\tпо клику на нее.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;ul id=\"parent\"&gt;\n\t&lt;li&gt;1&lt;/li&gt;\n\t&lt;li&gt;2&lt;/li&gt;\n\t&lt;li&gt;3&lt;/li&gt;\n&lt;/ul&gt;\n\n&lt;input type=\"submit\" id=\"button\"&gt;</code>\n\t</div>\n\t<p>\n\t\tСделайте так, чтобы по каждому клику на кнопку\n\t\tудалялся последний элемент из <code>#parent</code>.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 399,
+  "title": "Атрибут disabled в JavaScript",
+  "topic": "Формы",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/disabled/",
+  "contentHTML": "\n<p>\n\tВ HTML существуют специальные атрибуты без\n\tзначений, например, атрибут <a href=\"/ru/markup/manual/html/attr/disabled/\"><code>disabled</code></a>,\n\tиспользуемый для блокировки элементов. Для\n\tтого, чтобы установить такой атрибут, соответствующему\n\tсвойству требуется присвоить значение <code>true</code>,\n\tа чтобы убрать - значение <code>false</code>.\n</p>\n<p>\n\tДавайте посмотрим на практике. Пусть у нас\n\tесть заблокированый инпут:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\" disabled&gt;</code>\n</div>\n<p>\n\tДавайте выведем значение атрибута <code>disabled</code>\n\tэтого инпута:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nconsole.log(elem.disabled); // выведет true</code>\n</div>\n<p>\n\tА теперь давайте отблокируем его:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nelem.disabled = false;</code>\n</div>\n<div>\n\t<p>\n\t\tДан инпут и кнопка. По нажатию на кнопку\n\t\tзаблокируйте инпут.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан инпут и две кнопки. Пусть нажатие на\n\t\tпервую кнопку блокирует инпут, а нажатие\n\t\tна вторую - отблокирует.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан инпут и кнопка. По нажатию на кнопку\n\t\tузнайте, заблокирован инпут или нет.\n\t</p>\n</div>\n"
+}

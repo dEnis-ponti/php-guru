@@ -1,0 +1,8 @@
+{
+  "number": 36,
+  "title": "Значения true и false",
+  "topic": "Основы",
+  "inTopicNumber": 36,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/boolean/",
+  "contentHTML": "\n<p>\n\tЗначения <code>true</code> и <code>false</code> обозначают\n\tистину и ложь соответственно. Они используются\n\tдля таких вещей, которые предполагают два\n\tварианта ответа - да или нет.\n</p>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>true</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>false</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n"
+}

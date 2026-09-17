@@ -1,0 +1,8 @@
+{
+  "number": 93,
+  "title": "Вычисляемые свойства в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 14,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/computed-properties/",
+  "contentHTML": "\n<p>\n\tПри объявлении объекта имена его свойств\n\tмогут браться из переменных. Такие свойства\n\tназываются <dfn>вычисляемыми</dfn>.\n\tДавайте посмотрим, как это делается.\n\tПусть у нас есть следующий объект:\n</p>\n<div>\n\t<code>let obj = {\n\ta: 1,\n\tb: 2,\n\tc: 3\n};</code>\n</div>\n<p>\n\tПусть имя некоторого свойства хранится\n\tв переменной:\n</p>\n<div>\n\t<code>let key = 'a';</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы вместо\n\tимени свойства взялось значение\n\tиз нашей переменной. Для этого\n\tпеременную следует взять в квадратные\n\tскобки:\n</p>\n<div>\n\t<code>let obj = {\n\t[key]: 1,\n\tb: 2,\n\tc: 3\n};</code>\n</div>\n<p>\n\tПри объявлении вычисляемых свойств можно\n\tвыполнять некоторый код. Пример:\n</p>\n<div>\n\t<code>let obj = {\n\t[key + '1']: 1,\n\t[key + '2']: 2,\n\t[key + '3']: 3\n};</code>\n</div>\n<div>\n\t<p>\n\t\tВ следующем коде ключ должен был\n\t\tвзяться из переменной. Исправьте\n\t\tдопущенную ошибку:\n\t</p>\n\t<div>\n\t\t<code>let key = 'x';\n\nlet obj = {\n\tkey: 1,\n\ty: 2,\n\tz: 3\n};</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДан объект:\n\t</p>\n\t<div>\n\t\t<code>let obj = {\n\tx: 1,\n\ty: 2,\n\tz: 3\n};</code>\n\t</div>\n\t<p>\n\t\tДаны переменные:\n\t</p>\n\t<div>\n\t\t<code>let key1 = 'x';\nlet key2 = 'y';\nlet key3 = 'z';</code>\n\t</div>\n\t<p>\n\t\tСделайте так, чтобы ключи объекта\n\t\tбрались из этих переменных.\n\t</p>\n</div>\n"
+}

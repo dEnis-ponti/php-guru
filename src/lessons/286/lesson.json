@@ -1,0 +1,8 @@
+{
+  "number": 286,
+  "title": "Поиск по массиву через коллбэк на JavaScript",
+  "topic": "Перебирающие методы",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/enumeration/find/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/find/\"><code>find</code></a>\n\t<a href=\"/ru/javascript/manual/array/findIndex/\"><code>findIndex</code></a>\n\t<a href=\"/ru/javascript/manual/array/findLast/\"><code>findLast</code></a>\n\t<a href=\"/ru/javascript/manual/array/findLastIndex/\"><code>findLastIndex</code></a>\n</div>\n"
+}

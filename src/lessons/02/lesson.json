@@ -1,0 +1,8 @@
+{
+  "number": 2,
+  "title": "Запуск JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/run/",
+  "contentHTML": "\n<p>\n\tJavaScript код пишется прямо на HTML\n\tстранице внутри тега <code>script</code>.\n\tЭтот тег можно размещать в любом\n\tместе страницы. Смотрите пример:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;Это заголовок тайтл&lt;/title&gt;\n\t\t&lt;script&gt;\n\t\t\tздесь пишем JavaScript код\n\t\t&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\tЭто основное содержимое страницы.\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n"
+}

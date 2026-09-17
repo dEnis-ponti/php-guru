@@ -1,0 +1,8 @@
+{
+  "number": 502,
+  "title": "Параметры по умолчанию",
+  "topic": "Модули через замыкания",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/modules/passing-settings-default-parameters/",
+  "contentHTML": "\n<p>\n\tПусть мы хотим разрешить при использовании\n\tмодуля не указывать все настройки. Если какая-то\n\tиз настроек не будет указана, то она примет\n\tзначение по умолчанию.\n</p>\n<p>\n\tК примеру, в нашем случае можно сделать так,\n\tчтобы тип по умолчанию принимал значение\n\t<code>p</code>, а количество - значение <code>5</code>:\n</p>\n<div>\n\t<code>;(function({root, type = 'p', amount = 5}) {\n\tlet parent = document.querySelector(root);\n\t\n\tfor (let i = 1; i &lt;= amount; i++) {\n\t\tlet elem = document.createElement(type);\n\t\tparent.append(elem);\n\t}\n})(config);</code>\n</div>\n<p>\n\tВ этом случае мы легко можем по-разному конфигурировать\n\tнаш модуль. К примеру, укажем только родительский\n\tэлемент:\n</p>\n<div>\n\t<code>let config = {\n\troot:  '#parent',\n}</code>\n</div>\n<p>\n\tА теперь укажем родительский элемент и количество.\n\tПри этом нам не нужно будет указывать тип\n\t- ведь элементы объекта настроек не имеют\n\tпорядка, и мы можем опускать их как угодно.\n\tИтак, вот наша настройка:\n</p>\n<div>\n\t<code>let config = {\n\troot:  '#parent',\n\tamount: 10\n}</code>\n</div>\n"
+}

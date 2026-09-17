@@ -1,0 +1,4042 @@
+[
+  {
+    "number": 1,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/intro/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 2,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/run/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 3,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/first-program/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 4,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/first-program-analysis/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 5,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/next-examples/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 6,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/files-script/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 7,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/files-script-multiple/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 8,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/files-script-note/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 9,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/files-caching/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 10,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/strict-mode/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 11,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/comments/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 12,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/variables/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 13,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/variables-using/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 14,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/variables-multiple/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 15,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/variables-changes/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 16,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/variables-multiple-let/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 17,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/math-operations-numbers/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 18,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/math-operations-variables/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 19,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/math-operations-priority/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 20,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/math-operations-equal/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 21,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/math-operations-parentheses/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 22,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/fractions/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 22
+  },
+  {
+    "number": 23,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/negative-numbers/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 23
+  },
+  {
+    "number": 24,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-plus/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 24
+  },
+  {
+    "number": 25,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/division-remainder/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 25
+  },
+  {
+    "number": 26,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-powering/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 26
+  },
+  {
+    "number": 27,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-powering-precedence/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 27
+  },
+  {
+    "number": 28,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/strings/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 28
+  },
+  {
+    "number": 29,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/strings-concatenation/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 29
+  },
+  {
+    "number": 30,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/strings-length/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 30
+  },
+  {
+    "number": 31,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/template-strings/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 31
+  },
+  {
+    "number": 32,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/template-strings-multiline/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 32
+  },
+  {
+    "number": 33,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/special-values/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 33
+  },
+  {
+    "number": 34,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/undefined/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 34
+  },
+  {
+    "number": 35,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/null/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 35
+  },
+  {
+    "number": 36,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/boolean/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 36
+  },
+  {
+    "number": 37,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/NaN/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 37
+  },
+  {
+    "number": 38,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/infinity/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 38
+  },
+  {
+    "number": 39,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/console/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 39
+  },
+  {
+    "number": 40,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/console-data/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 40
+  },
+  {
+    "number": 41,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/console-error/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 41
+  },
+  {
+    "number": 42,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/constants/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 42
+  },
+  {
+    "number": 43,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/automatic-types-conversion/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 43
+  },
+  {
+    "number": 44,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/conversion-to-number/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 44
+  },
+  {
+    "number": 45,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/short-number-conversion/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 45
+  },
+  {
+    "number": 46,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/incorrect-numbers-conversion/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 46
+  },
+  {
+    "number": 47,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-extraction/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 47
+  },
+  {
+    "number": 48,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/conversion-to-string/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 48
+  },
+  {
+    "number": 49,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/string-conversion-applying/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 49
+  },
+  {
+    "number": 50,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/logical-type-conversion/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 50
+  },
+  {
+    "number": 51,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/conversion-to-logical-type/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 51
+  },
+  {
+    "number": 52,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/string-characters/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 52
+  },
+  {
+    "number": 53,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/string-immutability/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 53
+  },
+  {
+    "number": 54,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/last-string-character/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 54
+  },
+  {
+    "number": 55,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/digits-strings/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 55
+  },
+  {
+    "number": 56,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/strings-accessing/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 56
+  },
+  {
+    "number": 57,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/operations-variable-changing/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 57
+  },
+  {
+    "number": 58,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/operations-variable-shorthand/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 58
+  },
+  {
+    "number": 59,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/incrementation/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 59
+  },
+  {
+    "number": 60,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/prefix-postfix-type/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 60
+  },
+  {
+    "number": 61,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/inaccurate-calculations/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 61
+  },
+  {
+    "number": 62,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/prompt/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 62
+  },
+  {
+    "number": 63,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/prompt-types-problem/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 63
+  },
+  {
+    "number": 64,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/document-write/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 64
+  },
+  {
+    "number": 65,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/mistakes/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 65
+  },
+  {
+    "number": 66,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/practicum/operations/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 66
+  },
+  {
+    "number": 67,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/basis/practicum/formulas/",
+    "topic": "Основы",
+    "topicKey": "Bs",
+    "inTopicNumber": 67
+  },
+  {
+    "number": 68,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/intro/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 69,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-getting/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 70,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/length/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 71,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-changing/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 72,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-rewriting/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 73,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-incrementation/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 74,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-keys-adding/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 75,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/sparse-arrays/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 76,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-push-adding/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 77,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/vars-keys/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 78,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/operator-delete/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 79,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/arrays/mistakes/",
+    "topic": "Массивы",
+    "topicKey": "Ar",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 80,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/intro/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 81,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/entire-object-display/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 82,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/string-keys/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 83,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/properties/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 84,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/keys-restrictions/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 85,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/elements-changing/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 86,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/elements-adding/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 87,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/disorder/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 88,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/keys-array/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 89,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/length/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 90,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/vars-keys/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 91,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/element-accessing-mistake/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 92,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/property-accessing-mistake/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 93,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/computed-properties/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 94,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/operator-in/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 95,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/operator-delete/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 96,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/typing/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 97,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/arrays-as-objects/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 98,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/differ-arrays-objects/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 99,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/objects-primitives/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 100,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/passing-by-reference/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 101,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/constants/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 22
+  },
+  {
+    "number": 102,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/constants-programming-way/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 23
+  },
+  {
+    "number": 103,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/objects/mistakes/",
+    "topic": "Объекты",
+    "topicKey": "Ob",
+    "inTopicNumber": 24
+  },
+  {
+    "number": 104,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/if-else/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 105,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/less-more-operators/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 106,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/equality-checking/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 107,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/inequality-checking/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 108,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/variables-comparison/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 109,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/strings-equality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 110,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/strings-numbers-equality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 111,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/values-types-equality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 112,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/values-types-inequality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 113,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-and/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 114,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-or/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 115,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-operators-priority/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 116,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/conditions-grouping/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 117,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-statements-inverting/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 118,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/boolean-values-conditions/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 119,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/comparison-with-boolean/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 120,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/shorthand-true-checking/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 121,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/shorthand-false-checking/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 122,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/shorthand-checking/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 123,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/shorthand-compound-statements/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 124,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/else-optionality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 125,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/braces-optionality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 22
+  },
+  {
+    "number": 126,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/braces-optionality-problem/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 23
+  },
+  {
+    "number": 127,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/else-if/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 24
+  },
+  {
+    "number": 128,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/nested-if-else/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 25
+  },
+  {
+    "number": 129,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/switch-case/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 26
+  },
+  {
+    "number": 130,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/break-optionality/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 27
+  },
+  {
+    "number": 131,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/ternary-operator/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 28
+  },
+  {
+    "number": 132,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-operations/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 29
+  },
+  {
+    "number": 133,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/confirm/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 30
+  },
+  {
+    "number": 134,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/scope/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 31
+  },
+  {
+    "number": 135,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/scope-nuances/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 32
+  },
+  {
+    "number": 136,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/hours-parts/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 33
+  },
+  {
+    "number": 137,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/strings-arrays-length/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 34
+  },
+  {
+    "number": 138,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/strings-characters/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 35
+  },
+  {
+    "number": 139,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/numbers-digits/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 36
+  },
+  {
+    "number": 140,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/examples/division-remainders/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 37
+  },
+  {
+    "number": 141,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/mistakes/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 38
+  },
+  {
+    "number": 142,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/conditions/practicum/",
+    "topic": "Условия",
+    "topicKey": "Cd",
+    "inTopicNumber": 39
+  },
+  {
+    "number": 143,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/intro/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 144,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/for-of/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 145,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/for-in/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 146,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/while/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 147,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/for/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 148,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/array-for/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 149,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/conditions/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 150,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/numbers-accumulation/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 151,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/array-elements-accumulation/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 152,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/string-forming/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 153,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/numbers-digits/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 154,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/braces-optionality/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 155,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/braces-optionality-problem/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 156,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/break/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 157,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/continue/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 158,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/nested/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 159,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/scope/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 160,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/nested-loops-and-scope/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 161,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/arrays-filling/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 162,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/arrays-changing/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 163,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/objects-filling/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 164,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/objects-changing/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 22
+  },
+  {
+    "number": 165,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/flags/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 23
+  },
+  {
+    "number": 166,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/coding/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 24
+  },
+  {
+    "number": 167,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/debugging/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 25
+  },
+  {
+    "number": 168,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/mistakes/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 26
+  },
+  {
+    "number": 169,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/loops/practicum/",
+    "topic": "Циклы",
+    "topicKey": "Lp",
+    "inTopicNumber": 27
+  },
+  {
+    "number": 170,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 171,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-three-dimensional/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 172,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-arbitrary/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 173,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-iteration/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 174,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-iteration-for/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 175,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-filling/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 176,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-filling-ploblems/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 177,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-filling-order/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 178,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/objects/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 179,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/objects-iteration/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 180,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/structures/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 181,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/structures-iteration/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 182,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/array-of-objects/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 183,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/vars-keys/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 184,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-elements-adding/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 185,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/multi/objects-elements-adding/",
+    "topic": "Многомерность",
+    "topicKey": "Mu",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 186,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/powering/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 187,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/rounding/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 188,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/extremum/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 189,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/random/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 190,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/abs/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 191,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/case/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 192,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/cutting/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 193,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/searching/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 194,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/replacing/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 195,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/splitting/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 196,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/array/boundary-elements/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 197,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/array/parts/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 198,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/array/cutting/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 199,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/array/searching/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 200,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/object/Object.keys/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 201,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/inbuilt/mistakes/",
+    "topic": "Стандартные методы",
+    "topicKey": "SM",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 202,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/intro/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 203,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/parameters/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 204,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/several-parameters/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 205,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/parameters-variables/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 206,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/optional-parameters/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 207,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 208,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/sequential-calling/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 209,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-nuance/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 210,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-loop/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 211,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-loop-applying/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 212,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-trick/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 213,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/flags/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 214,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/logical-operators/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 215,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/advices/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 216,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/mistakes/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 217,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/basis/practicum/",
+    "topic": "Пользовательские функции",
+    "topicKey": "FB",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 218,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/global/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 219,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/local/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 220,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/names-coincidence/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 221,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/global-variables-changing/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 222,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/global-variables-and-parameters/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 223,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/parameters-names-coincidence/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 224,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/variables/parameters-objects/",
+    "topic": "Переменные функций",
+    "topicKey": "FV",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 225,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-code-result/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 226,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-as-variable/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 227,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-to-variable/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 228,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-variable-assigning/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 229,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-variable-same-name/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 230,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-types/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 231,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-types-difference/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 232,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-types-semicolon/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 233,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/expressions-nuances/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 234,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/expression-name/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 235,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/named-functional-expressions/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 236,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-type-check/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 237,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/left-expression/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 238,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/right-expression/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 239,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/anonymous-functions-array/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 240,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/anonymous-functions-object/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 241,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/types/anonymous-functions-object-applying/",
+    "topic": "Типы функций",
+    "topicKey": "FT",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 242,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/functions-as-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 243,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/named-functions-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 244,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/passing-functions-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 245,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/number-as-parameter/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 246,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/passing-functions-applying/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 247,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/inner-functions/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 248,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/inner-functions-scope/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 249,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/outer-function-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 250,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/outer-inner-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 251,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/same-name-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 252,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/function-returning-function/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 253,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/any-level-nesting/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 254,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/returning-function-parameters/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 255,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/callbacks/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 256,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/callbacks-nuances/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 257,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/arrow-functions/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 258,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/nested/arrow-functions-applying/",
+    "topic": "Вложенные функции",
+    "topicKey": "FN",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 259,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/outer-variables-access/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 260,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/lexical-environment/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 261,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/lexical-environment-applying/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 262,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/intro/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 263,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/counter/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 264,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/counter-nuance-local/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 265,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/closures/counter-nuance-global/",
+    "topic": "Замыкания",
+    "topicKey": "Cl",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 266,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/intro/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 267,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/assignment-to-variable/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 268,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/applying/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 269,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/round-brackets/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 270,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/parameters/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 271,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/multiple-calling/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 272,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/pitfalls/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 273,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/protective-semicolon/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 274,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/closures/",
+    "topic": "IIFE",
+    "topicKey": "FC",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 275,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/intro/",
+    "topic": "Рекурсия",
+    "topicKey": "Rc",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 276,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/example-parameter/",
+    "topic": "Рекурсия",
+    "topicKey": "Rc",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 277,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/array-sum/",
+    "topic": "Рекурсия",
+    "topicKey": "Rc",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 278,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/multi-structures/",
+    "topic": "Рекурсия",
+    "topicKey": "Rc",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 279,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/structures-sum/",
+    "topic": "Рекурсия",
+    "topicKey": "Rc",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 280,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/functions/recursion/structures-manipulations/",
+    "topic": "Рекурсия",
+    "topicKey": "Rc",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 281,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/map/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 282,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/forEach/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 283,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/filter/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 284,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/every/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 285,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/some/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 286,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/find/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 287,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/enumeration/reduce/",
+    "topic": "Перебирающие методы",
+    "topicKey": "IM",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 288,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/spread/intro/",
+    "topic": "Оператор spread",
+    "topicKey": "SO",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 289,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/spread/advanced-examples/",
+    "topic": "Оператор spread",
+    "topicKey": "SO",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 290,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/spread/extreme-array-values/",
+    "topic": "Оператор spread",
+    "topicKey": "SO",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 291,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/spread/array-merging/",
+    "topic": "Оператор spread",
+    "topicKey": "SO",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 292,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/spread/strings-splitting/",
+    "topic": "Оператор spread",
+    "topicKey": "SO",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 293,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/spread/numbers-splitting/",
+    "topic": "Оператор spread",
+    "topicKey": "SO",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 294,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/rest/intro/",
+    "topic": "Оператор rest",
+    "topicKey": "RO",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 295,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/rest/digits-sum/",
+    "topic": "Оператор rest",
+    "topicKey": "RO",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 296,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/rest/arrays-two-dimensional/",
+    "topic": "Оператор rest",
+    "topicKey": "RO",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 297,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/rest/arrays-into-one/",
+    "topic": "Оператор rest",
+    "topicKey": "RO",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 298,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/intro/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 299,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/function-result/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 300,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/skip-elements/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 301,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/excess-values/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 302,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/rest/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 303,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/default-values/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 304,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/functions-default-values/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 305,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/arrays/variables-declaration/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 306,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/intro/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 307,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/variables-names/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 308,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/default-values/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 309,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/variables-default-values/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 310,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/variables-declaration/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 311,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/function-parameters/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 312,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/destructuring/function-parameters-objects/",
+    "topic": "Деструктуризация",
+    "topicKey": "Dst",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 313,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/object-Date/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 314,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/formatting/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 315,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/format-changing/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 316,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/weekday-getting/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 317,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/word-output/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 318,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/time-setting/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 319,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/timestamp-format/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 320,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/timestamp-difference/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 321,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/objects-difference/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 322,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/auto-adjustment/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 323,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/month-last-day/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 324,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/leap-year/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 325,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/correctness/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 326,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-current-year/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 327,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-current-month/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 328,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-sibling-year/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 329,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/difference-points/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 330,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/points-day/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 331,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-beginning/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 332,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/day-end/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 333,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/loop-check/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 334,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/moments/practucum/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 22
+  },
+  {
+    "number": 335,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/string-comparison/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 23
+  },
+  {
+    "number": 336,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/comparison-without-year/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 24
+  },
+  {
+    "number": 337,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/interval-hitting/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 25
+  },
+  {
+    "number": 338,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/time/objects-comparing/",
+    "topic": "Время",
+    "topicKey": "Tm",
+    "inTopicNumber": 26
+  },
+  {
+    "number": 339,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/intro/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 340,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/dom-elements/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 341,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/element-getting/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 342,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/element-getting-advanced-selectors/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 343,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/events-handlers-binding/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 344,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/named-event-handlers/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 345,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/many-elements-handler/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 346,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/several-handlers/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 347,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/different-events-handlers/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 348,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/element-text/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 349,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/element-html/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 350,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/attributes-via-properties/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 351,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/text-fields/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 352,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/text-fields-focus/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 353,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/exception-attributes/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 354,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/chaining/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 355,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/chaining-advantages/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 356,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/this/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 357,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/this-advantage/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 358,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/elements-group-getting/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 359,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/loop-named-handlers/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 360,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/loop-anonymous-handlers/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 22
+  },
+  {
+    "number": 361,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/handlers-unbinding/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 23
+  },
+  {
+    "number": 362,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/loop-handlers-unbinding/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 24
+  },
+  {
+    "number": 363,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/anonymous-handlers-unbinding/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 25
+  },
+  {
+    "number": 364,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/coding/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 26
+  },
+  {
+    "number": 365,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/mistakes/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 27
+  },
+  {
+    "number": 366,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/basis/practicum/",
+    "topic": "Введение в DOM",
+    "topicKey": "Dm",
+    "inTopicNumber": 28
+  },
+  {
+    "number": 367,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/getting-method/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 368,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/setting-method/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 369,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/removing-method/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 370,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/checking-method/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 371,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/data/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 372,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/data-hyphenated-names/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 373,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/data-methods/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 374,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-array/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 375,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-adding/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 376,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-removing/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 377,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-checking/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 378,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/attributes/classes-toggling/",
+    "topic": "Атрибуты",
+    "topicKey": "At",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 379,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/style-attribute/",
+    "topic": "Стилизация",
+    "topicKey": "St",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 380,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/hyphenated-properties/",
+    "topic": "Стилизация",
+    "topicKey": "St",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 381,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/exception/",
+    "topic": "Стилизация",
+    "topicKey": "St",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 382,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/classes/",
+    "topic": "Стилизация",
+    "topicKey": "St",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 383,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/classes-advantages/",
+    "topic": "Стилизация",
+    "topicKey": "St",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 384,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/applying/",
+    "topic": "Стилизация",
+    "topicKey": "St",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 385,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/elements-descendants/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 386,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/elements-parents/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 387,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/all-parents/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 388,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/siblings/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 389,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/by-id/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 390,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/by-tag/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 391,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/by-class/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 392,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/searching/inside-element/",
+    "topic": "Поиск",
+    "topicKey": "Sr",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 393,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/intro/",
+    "topic": "Узлы",
+    "topicKey": "Nd",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 394,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/loop-iteration/",
+    "topic": "Узлы",
+    "topicKey": "Nd",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 395,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/name/",
+    "topic": "Узлы",
+    "topicKey": "Nd",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 396,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/type/",
+    "topic": "Узлы",
+    "topicKey": "Nd",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 397,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/nodes/text/",
+    "topic": "Узлы",
+    "topicKey": "Nd",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 398,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/textarea/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 399,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/disabled/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 400,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/checkbox/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 401,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/attributes-without-values-alternation/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 402,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/radio/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 403,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/onchange/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 404,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/oninput/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 405,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/focus-blur/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 406,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/mistakes/",
+    "topic": "Формы",
+    "topicKey": "Fm",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 407,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/intro/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 408,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/value-attribute/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 409,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/selected-item-changing/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 410,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/selected-item-number/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 411,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/items-getting/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 412,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/items-as-array/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 413,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/options/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 414,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/options-selecting/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 415,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/selected-options-getting/",
+    "topic": "Выпадающие списки",
+    "topicKey": "Sl",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 416,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/intro/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 417,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/event-coordinates/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 418,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/event-type/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 419,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/event-element/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 420,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/pressed-keys-getting/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 421,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/keys-modifiers/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 422,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/cancel-default-action/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 423,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/events-bubbling/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 424,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/bubbling-target-element/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 425,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/bubbling/intro/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 426,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/bubbling/multiple-handlers/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 427,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/bubbling/immediate-termination/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 428,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/bubbling/usage/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 429,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/events-capturing/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 430,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/new-elements-handlers/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 431,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/events-delegation/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 432,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/object-Event/universal-events-delegation/",
+    "topic": "Объект Event",
+    "topicKey": "OE",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 433,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/intro/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 434,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/unbound-function-context/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 435,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/context-losing/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 436,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/solving-context-problem/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 437,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/variable-solution/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 438,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/passing-parameter-solution/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 439,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/arrow-function-solution/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 440,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/call-method/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 441,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/call-method-parameters/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 442,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/apply-method/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 443,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/context/bind-method/",
+    "topic": "Контекст",
+    "topicKey": "Cx",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 444,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/launching/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 445,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/counter/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 446,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/timer-stopping/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 447,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/launch-button/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 448,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/multiple-launch/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 449,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/stop-button/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 450,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/dom/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 451,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/timers-context-losing/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 452,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/practicum/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 453,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/delay/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 454,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/timers/delay-timer/",
+    "topic": "Таймеры",
+    "topicKey": "Tr",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 455,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/creating-and-inserting-elements/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 456,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-binding-events/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 457,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/loop-elements-creating/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 458,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/loop-binding-handlers/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 459,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/elements-removing/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 460,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-edge/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 461,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-before/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 462,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-adjacently/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 463,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/insertion-adjacent-tag/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 464,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/elements-cloning/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 465,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/elements-checking/",
+    "topic": "Манипулирование элементами",
+    "topicKey": "Mn",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 466,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-creating-via-array/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 467,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/lists-creating/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 468,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/tables-creating/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 469,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/tables-consistent-filling/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 470,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/table-creating-via-array/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 471,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/table-creating-via-objects-array/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 472,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/table-rows-cols-adding/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 473,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/tables-cells-modification/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 474,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/new-elements-removing/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 475,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/removing-link/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 10
+  },
+  {
+    "number": 476,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/creating-removing-links/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 11
+  },
+  {
+    "number": 477,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/single-element-editing/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 12
+  },
+  {
+    "number": 478,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/edit-hiding-text/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 13
+  },
+  {
+    "number": 479,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-group-editing/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 14
+  },
+  {
+    "number": 480,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/removing-and-editing-together/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 15
+  },
+  {
+    "number": 481,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-stylization/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 16
+  },
+  {
+    "number": 482,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/hide-show-button/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 17
+  },
+  {
+    "number": 483,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/many-elements-with-showing-buttons/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 18
+  },
+  {
+    "number": 484,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-activations/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 19
+  },
+  {
+    "number": 485,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/activation-styles-alternation/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 20
+  },
+  {
+    "number": 486,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-changing-training/",
+    "topic": "Практика",
+    "topicKey": "Pr",
+    "inTopicNumber": 21
+  },
+  {
+    "number": 487,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/dom-element-functions/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 488,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/elements-group-functions/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 489,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/callback-passing/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 490,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/callback-sequence-number-passing/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 491,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/passing-element-as-parameter/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 492,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/passing-group-as-parameter/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 493,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/tables-creating-function/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 494,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/returning-table/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 495,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/dom/functions/tables-creating-function-array/",
+    "topic": "Функции и DOM",
+    "topicKey": "FD",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 496,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/variables-conflicts/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 1
+  },
+  {
+    "number": 497,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/modules-clousures/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 2
+  },
+  {
+    "number": 498,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/modules-clousures-usage/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 3
+  },
+  {
+    "number": 499,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/passing-parameters/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 4
+  },
+  {
+    "number": 500,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/passing-parent-elements/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 5
+  },
+  {
+    "number": 501,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/passing-settings/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 6
+  },
+  {
+    "number": 502,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/passing-settings-default-parameters/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 7
+  },
+  {
+    "number": 503,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/variables-functions-export/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 8
+  },
+  {
+    "number": 504,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/variables-functions-export-object/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 9
+  },
+  {
+    "number": 505,
+    "title": "",
+    "url": "https://code.mu/ru/javascript/book/prime/modules/libraries/",
+    "topic": "Модули через замыкания",
+    "topicKey": "MC",
+    "inTopicNumber": 10
+  }
+]

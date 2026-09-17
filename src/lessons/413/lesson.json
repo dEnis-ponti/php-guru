@@ -1,0 +1,8 @@
+{
+  "number": 413,
+  "title": "Работа с пунктами выпадающего списка на JavaScript",
+  "topic": "Выпадающие списки",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/options/",
+  "contentHTML": "\n<p>\n\tПусть у нас в переменной есть ссылка на тег\n\t<code>option</code>. Например, полученная следующим\n\tобразом:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');\nlet option = select[0];</code>\n</div>\n<p>\n\tВ этом случае в свойстве <code>text</code> будет\n\tхранится текст оптиона, в свойстве <code>value</code>\n\t- значение одноименного атрибута, а в свойстве\n\t<code>selected</code> - значение <code>true</code> или\n\t<code>false</code> в зависимости от того, выбранный\n\tпункт списка или нет:\n</p>\n<div>\n\t<code>console.log(option.text);\nconsole.log(option.value);\nconsole.log(option.selected);</code>\n</div>\n<div>\n\t<p>\n\t\tПереберите пункты списка циклом и для выбранного\n\t\tпункта в конец текста добавьте восклицательный\n\t\tзнак, а для невыбранных пунктов - вопросительный.\n\t</p>\n</div>\n"
+}

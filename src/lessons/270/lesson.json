@@ -1,0 +1,8 @@
+{
+  "number": 270,
+  "title": "Параметры функции при вызове на месте в JavaScript",
+  "topic": "IIFE",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/IIFE/parameters/",
+  "contentHTML": "\n<p>\n\tПусть наша функция, которую мы собираемся\n\tвызывать на месте, параметром принимает строку\n\tдля вывода:\n</p>\n<div>\n\t<code>function(str) {\n\tconsole.log(str);\n}</code>\n</div>\n<p>\n\tДавайте вызовем нашу функцию на месте, передав\n\tей строку для вывода в консоль:\n</p>\n<div>\n\t<code>(function(str) {\n\tconsole.log(str); // выведет '!!!'\n})('!!!');</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, не запуская код, что выведется\n\t\tв консоль:\n\t</p>\n\t<div>\n\t\t<code>(function(num1, num2) {\n\tconsole.log(num1 + num2);\n})(1, 2);</code>\n\t</div>\n</div>\n"
+}

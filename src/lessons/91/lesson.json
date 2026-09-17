@@ -1,0 +1,8 @@
+{
+  "number": 91,
+  "title": "Ошибка обращения к элементу по ключу в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/element-accessing-mistake/",
+  "contentHTML": "\n<p>\n\tПри обращению к элементу объекта через\n\tквадратные скобки имена ключей нужно брать\n\tв кавычки, а имена переменных - нет.\n\tНе понимание этого часто может приводить\n\tк ошибкам. Поэтому давайте еще раз\n\tобсудим правила обращения.\n</p>\n<p>\n\tВ следующем коде мы из объекта\n\tполучаем элемент с ключом <code>'key'</code>:\n</p>\n<div>\n\t<code>console.log(obj['key']);</code>\n</div>\n<p>\n\tА в следующем коде мы из объекта\n\tполучаем элемент с ключом, имя\n\tкоторого хранится в переменной <code>key</code>:\n</p>\n<div>\n\t<code>console.log(obj[key]);</code>\n</div>\n<div>\n\t<p>\n\t\tИсправьте ошибку, допущенную в следующем коде:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log(obj[x]);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tИсправьте ошибку, допущенную в следующем коде:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nlet key = 'x';\nconsole.log(obj['key']);</code>\n\t</div>\n</div>\n"
+}

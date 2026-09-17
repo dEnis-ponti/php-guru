@@ -1,0 +1,8 @@
+{
+  "number": 35,
+  "title": "Значение null",
+  "topic": "Основы",
+  "inTopicNumber": 35,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/null/",
+  "contentHTML": "\n<p>\n\tЗначение <code>null</code> обозначает \"ничего\".\n\tК примеру, мы можем присвоить переменной\n\tтакое значение в знак того, что там\n\tничего не лежит:\n</p>\n<div>\n\t<code>let a = null;\nalert(a); // выведет null</code>\n</div>\n<div>\n\t<p>\n\t\tПрисвойте переменной значение <code>null</code>.\n\t\tВыведите эту переменную на экран.\n\t</p>\n</div>\n"
+}

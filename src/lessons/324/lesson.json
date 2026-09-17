@@ -1,0 +1,8 @@
+{
+  "number": 324,
+  "title": "Определение високосного года в JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/time/leap-year/",
+  "contentHTML": "\n<p>\n\tИспользуя изученные ранее приемы, мы можем легко\n\tопределить для любого года, високосный он\n\tили нет: просто необходимо узнать, сколько\n\tдней в феврале. Для этого нам нужно взять\n\tнулевой день марта:\n</p>\n<div>\n\t<code>let date = new Date(2020, 2, 0);\nconsole.log(date.getDate()); // выведет 29, тк 2020 год - високосный</code>\n</div>\n<p>\n\tУсовершенствуем наш код так, чтобы тип года\n\tвыводился текстом:\n</p>\n<div>\n\t<code>let date = new Date(2020, 2, 0);\n\nif (date.getDate() == 29) {\n\tconsole.log('високосный');\n} else {\n\tconsole.log('обычный');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>isLeap</code>, которая параметром\n\t\tбудет принимать год и возвращать <code>true</code>,\n\t\tесли этого год високосный, и <code>false</code>\n\t\t- если нет.\n\t</p>\n</div>\n"
+}

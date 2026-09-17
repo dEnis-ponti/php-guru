@@ -1,0 +1,8 @@
+{
+  "number": 115,
+  "title": "Приоритет логических операторов в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-operators-priority/",
+  "contentHTML": "\n<p>\n\tОперация <code>&amp;&amp;</code> имеет приоритет над <code>||</code>.\n\tВ следующем примере условие будет истинно,\n\tесли переменная <code>num</code> от <code>0</code> до\n\t<code>5</code> ИЛИ от <code>10</code> до <code>20</code>:\n</p>\n<div>\n\t<code>let num = 3;\n\nif (num &gt; 0 &amp;&amp; num &lt; 5 || num &gt; 10 &amp;&amp; num &lt; 20) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tРасскажите порядок выполнения\n\t\tсравнения в следующем условии:\n\t</p>\n\t<div>\n\t\t<code>if (num == 0 || num &gt; 1 &amp;&amp; num &lt; 5 ) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n</div>\n"
+}

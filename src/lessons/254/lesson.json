@@ -1,0 +1,8 @@
+{
+  "number": 254,
+  "title": "Параметры возвращаемой функции в JavaScript",
+  "topic": "Вложенные функции",
+  "inTopicNumber": 13,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/nested/returning-function-parameters/",
+  "contentHTML": "\n<p>\n\tВ изученные нами вызовы функций можно передавать\n\tпараметры. В следующем примере внутренняя\n\tфункция ожидает параметром строку и выводит\n\tее в консоль:\n</p>\n<div>\n\t<code>function func() {\n\treturn function(str) {\n\t\treturn str;\n\t};\n}</code>\n</div>\n<p>\n\tВнутренней функции соответствует вторая скобка\n\tпри вызове, значит в эту вторую скобку и\n\tпередаем желаемую строку:\n</p>\n<div>\n\t<code>function func() {\n\treturn function(str) {\n\t\treturn str;\n\t};\n}\n\nconsole.log( func()('!') ); // выведет '!'</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы и первая функция\n\tпринимала параметр, и вторая. А результатом\n\tвызова сделаем сумму этих параметров:\n</p>\n<div>\n\t<code>function func(num1) {\n\treturn function(num2) {\n\t\treturn num1 + num2;\n\t};\n}\n\nconsole.log( func(1)(2) ); // выведет 3</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>func</code>, которая будучи\n\t\tвызвана вот так: <code>func(2)(3)(4)</code>, вернет\n\t\tсумму переданных в параметры чисел.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>func</code>, которая будучи\n\t\tвызвана вот так: <code>func(2)(3)(4)(5)()</code>,\n\t\tвернет массив переданных в параметры чисел.\n\t</p>\n</div>\n"
+}

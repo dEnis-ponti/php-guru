@@ -1,0 +1,8 @@
+{
+  "number": 446,
+  "title": "Остановка таймера JavaScript",
+  "topic": "Таймеры",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/timers/timer-stopping/",
+  "contentHTML": "\n<p>\n\tВы уже знаете, как запустить таймер, давайте\n\tтеперь научимся его останавливать. Для этого\n\tвам необходимо знать, что каждый таймер,\n\tзапущенный с помощью функции <code>setInterval</code>,\n\tимеет уникальный номер. Этот номер возвращает\n\tфункция <code>setInterval</code> в момент запуска\n\tтаймера:\n</p>\n<div>\n\t<code>let timerId = setInterval(function() {\n\tconsole.log('!')\n}, 1000);\n\nalert(timerId); // выведет номер таймера</code>\n</div>\n<p>\n\tДля остановки таймера используется функция\n\t<code>clearInterval</code>, которая принимает уникальный\n\tномер того таймера, который нужно остановить.\n</p>\n<p>\n\tДля примера давайте запустим таймер, выводящий\n\tв консоль числа по возрастанию, начиная с\n\t<code>1</code>. Остановим таймер, как только на\n\tэкран будет выведено число <code>10</code>:\n</p>\n<div>\n\t<code>let i = 0;\n\nlet timerId = setInterval(function() {\n\tconsole.log(++i);\n\t\n\tif (i &gt;= 10) {\n\t\tclearInterval(timerId);\n\t}\n}, 1000);</code>\n</div>\n<div>\n\t<p>\n\t\tПусть дана переменная, в которой изначально\n\t\tхранится число <code>10</code>. Запустите таймер,\n\t\tкоторый каждую секунду будет уменьшать значение\n\t\tэтой переменной на <code>1</code> и выводить это\n\t\tзначение в консоль. Как только значение переменной\n\t\tдостигнет нуля - остановите таймер.\n\t</p>\n</div>\n"
+}

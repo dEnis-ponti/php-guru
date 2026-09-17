@@ -1,0 +1,8 @@
+{
+  "number": 346,
+  "title": "Несколько обработчиков одного события в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/several-handlers/",
+  "contentHTML": "\n<p>\n\tК одному элементу можно привязать сразу несколько\n\tфункций. Давайте посмотрим на примере. Пусть\n\tу нас есть кнопка:\n</p>\n<div>\n\t<code>&lt;input id=\"button\" type=\"submit\"&gt;</code>\n</div>\n<p>\n\tПусть у нас есть две функции:\n</p>\n<div>\n\t<code>function func1() {\n\tconsole.log('1');\n}\n\nfunction func2() {\n\tconsole.log('2');\n}</code>\n</div>\n<p>\n\tПолучим ссылку на нашу кнопку в переменную:\n</p>\n<div>\n\t<code>let button = document.querySelector('#button');</code>\n</div>\n<p>\n\tА теперь давайте привяжем к нашей кнопке\n\tв качестве обработчиков клика и первую, и\n\tвторую функции:\n</p>\n<div>\n\t<code>button.addEventListener('click', func1);\nbutton.addEventListener('click', func2);</code>\n</div>\n<div>\n\t<p>\n\t\tДан абзац:\n\t</p>\n\t<div>\n\t\t<code>&lt;p id=\"elem\"&gt;text&lt;/p&gt;</code>\n\t</div>\n\t<p>\n\t\tДаны следующие функции:\n\t</p>\n\t<div>\n\t\t<code>function func1() {\n\tconsole.log('1');\n}\n\nfunction func2() {\n\tconsole.log('2');\n}\n\nfunction func3() {\n\tconsole.log('3');\n}</code>\n\t</div>\n\t<p>\n\t\tПривяжите все эти функции к нашему абзацу.\n\t</p>\n</div>\n"
+}

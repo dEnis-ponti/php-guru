@@ -1,0 +1,8 @@
+{
+  "number": 316,
+  "title": "Получения дня недели на JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/time/weekday-getting/",
+  "contentHTML": "\n<p>\n\tС помощью объекта <code>Date</code> можно также\n\tполучить номер текущего дня недели. Делается\n\tэто с помощью метода <code>getDay</code>. Этот\n\tметод возвращает числа от <code>0</code> до <code>6</code>-ти,\n\tпричем <i>неделя начинается с воскресенья</i>\n\tи этот день имеет номер <code>0</code>. Понедельник\n\t- это день номер <code>1</code>, вторник - номер\n\t<code>2</code> и так далее.\n</p>\n<p>\n\tДавайте посмотрим работу метода <code>getDay</code>\n\tна примере. Пусть, к примеру, сегодня вторник.\n\tToгда следующий код выведет число <code>2</code>:\n</p>\n<div>\n\t<code>let date = new Date();\nconsole.log(date.getDay());</code>\n</div>\n<div>\n\t<p>\n\t\tВыведите на экран номер текущего дня недели.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОпределите, является ли текущий день недели\n\t\tвыходным или рабочим днем.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tОпределите сколько дней осталось до ближайшего\n\t\tвоскресенья.\n\t</p>\n</div>\n"
+}

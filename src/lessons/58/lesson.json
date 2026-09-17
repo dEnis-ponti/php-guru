@@ -1,0 +1,8 @@
+{
+  "number": 58,
+  "title": "Сокращенные операции в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 58,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/operations-variable-shorthand/",
+  "contentHTML": "\n<p>\n\tДля таких операций, когда в переменную записывается\n\tее текущее значение плюс еще что-то, существует\n\tспециальный сокращенный синтаксис.\n\tВ этом синтаксисе вместо обычного присваивания применяется\n\tспециальный оператор <code>+=</code>. Давайте посмотрим\n\tна примере:\n</p>\n<div>\n\t<code>let num = 1;\nnum += 3; // эквивалентно num = num + 3;</code>\n</div>\n<p>\n\tСуществуют аналогичные операторы для остальных\n\tматематических операций:\n</p>\n<div>\n\t<code>let num = 2;\nnum -= 3; // эквивалентно num = num - 3;</code>\n</div>\n<div>\n\t<code>let num = 2;\nnum *= 3; // эквивалентно num = num * 3;</code>\n</div>\n<div>\n\t<code>let num = 2;\nnum /= 3; // эквивалентно num = num / 3;</code>\n</div>\n<div>\n\t<p>\n\t\tПеределайте этот код так, чтобы в нем использовались\n\t\tописанные сокращенные операции:\n\t</p>\n\t<div>\n\t\t<code>let num = 47;\nnum = num + 7;\nnum = num - 18;\nnum = num * 10;\nnum = num / 15;\nalert(num);</code>\n\t</div>\n</div>\n"
+}

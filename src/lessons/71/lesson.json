@@ -1,0 +1,8 @@
+{
+  "number": 71,
+  "title": "Изменение элементов массива в JavaScript",
+  "topic": "Массивы",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-changing/",
+  "contentHTML": "\n<p>\n\tЭлементы массивов можно изменять:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\n\narr[0] = '!';\nconsole.log(arr); // выведет ['!', 'b', 'c']</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте массив с элементами <code>'a'</code>,\n\t\t<code>'b'</code>, <code>'c'</code>. Запишите вместо первого\n\t\tэлемента число <code>1</code>, вместо второго -\n\t\t<code>2</code>, вместо третьего - <code>3</code>.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 95,
+  "title": "Оператор delete в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/operator-delete/",
+  "contentHTML": "\n<p>\n\tМожно удалять элементы объектов\n\tс помощью оператора <code>delete</code>.\n\tДавайте посмотрим на примерах.\n\tПусть у нас дан вот такой объект:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте удалим один из элементов\n\tнашего объекта:\n</p>\n<div>\n\t<code>delete obj.b;</code>\n</div>\n<p>\n\tПосмотрим, что у нас получилось:\n</p>\n<div>\n\t<code>console.log(obj); // выведет {a: 1, c: 3}</code>\n</div>\n<div>\n\t<p>\n\t\tСкажите, что выведется в консоль в результате\n\t\tвыполнения следующего кода:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\ndelete obj.x;\n\nconsole.log('x' in obj);</code>\n\t</div>\n</div>\n"
+}

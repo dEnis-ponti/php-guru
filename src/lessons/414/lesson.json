@@ -1,0 +1,8 @@
+{
+  "number": 414,
+  "title": "Выбор пункта списка в JavaScript",
+  "topic": "Выпадающие списки",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/options-selecting/",
+  "contentHTML": "\n<p>\n\tВ предыдущих уроках мы обращались к тегу\n\t<code>select</code>, получая или меняя выбранный\n\tпункт списка. Это на самом деле не обязательно.\n\tВедь можно взять и непосредственно какому-нибудь\n\tтегу <code>option</code> установить свойство <code>selected</code>\n\tв значении <code>true</code>.\n</p>\n<p>\n\tК примеру, сделаем выбранным пункт списка\n\tс номером два:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');\nlet option = select[2];\noption.selected = true;</code>\n</div>\n<div>\n\t<p>\n\t\tДан выпадающий список и кнопка. По клику\n\t\tна кнопку сделайте отмеченным последний пункт\n\t\tсписка.\n\t</p>\n</div>\n"
+}

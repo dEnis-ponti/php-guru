@@ -1,0 +1,8 @@
+{
+  "number": 79,
+  "title": "Поиск ошибок в коде с массивами JavaScript",
+  "topic": "Массивы",
+  "inTopicNumber": 12,
+  "url": "https://code.mu/ru/javascript/book/prime/arrays/mistakes/",
+  "contentHTML": "\n<p>\n\tВ следующих задачах некоторый программист написал код\n\tи, возможно, допустил в нем ошибки. Вы должны проверить,\n\tделает ли код то, что описано. Если код\n\tработает некорректно, вы должны исправить ошибки.\n</p>\n<div>\n\t<p>\n\t\tКод должен вывести последний элемент массива:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];\nconsole.log(arr[arr.length]);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен найти сумму элементов массива:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];\nconsole.log(arr[1] + arr[2] + arr[3] + arr[4] + arr[5]);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести длину массива:\n\t</p>\n\t<div>\n\t\t<code>let arr = {1, 2, 3, 4, 5};\nconsole.log(arr.length]);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести длину массива:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];\nconsole.log(arr.lenght);</code>\n\t</div>\n</div>\n"
+}

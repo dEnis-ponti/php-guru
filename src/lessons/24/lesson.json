@@ -1,0 +1,8 @@
+{
+  "number": 24,
+  "title": "Плюс перед числами в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 24,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/numbers-plus/",
+  "contentHTML": "\n<p>\n\tПодобно тому, как перед отрицательными числами\n\tставится знак \"минус\", перед положительными\n\tчислами можно ставить знак \"плюс\".\n</p>\n<p>\n\tФактически этот плюс ничего не делает, но\n\tвполне является допустимым, смотрите пример:\n</p>\n<div>\n\t<code>let a = +1;\nalert(a); // выведет 1</code>\n</div>\n"
+}

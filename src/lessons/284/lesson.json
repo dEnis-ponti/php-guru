@@ -1,0 +1,8 @@
+{
+  "number": 284,
+  "title": "Метод every для проверки массива в JavaScript",
+  "topic": "Перебирающие методы",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/enumeration/every/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/every/\"><code>every</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Проверьте то, что все\n\t\tэлементы в массиве больше нуля.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Проверьте то, что для\n\t\tвсех элементов произведение их значений на\n\t\tих порядковый номер меньше <code>30</code>.\n\t</p>\n</div>\n"
+}

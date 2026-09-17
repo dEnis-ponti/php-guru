@@ -1,0 +1,8 @@
+{
+  "number": 188,
+  "title": "Экстремальные числа в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/extremum/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.max/\"><code>Math.max</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.min/\"><code>Math.min</code></a>\n</div>\n<div>\n\t<p>\n\t\tДаны числа <code>4</code>, <code>-2</code>, <code>5</code>,\n\t\t<code>19</code>, <code>-130</code>, <code>0</code>, <code>10</code>.\n\t\tНайдите минимальное и максимальное число.\n\t</p>\n</div>\n"
+}

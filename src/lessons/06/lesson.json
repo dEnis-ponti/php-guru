@@ -1,0 +1,8 @@
+{
+  "number": 6,
+  "title": "Подключение файла со скриптами JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/files-script/",
+  "contentHTML": "\n<p>\n\tJavaScript код можно писать в отдельном\n\tфайле, который затем будет подключен\n\tк HTML файлу. Давайте посмотрим, как\n\tэто делается.\n</p>\n<p>\n\tДля начала создадим файл с нашим скриптом.\n\tУ этого файла должно быть расширение\n\t<code>.js</code>. Для примера давайте назовем\n\tего <code>script.js</code>. Разместим\n\tв нем какой-нибудь код:\n</p>\n<div>\n\t<code>alert('text');</code>\n</div>\n<p>\n\tДавайте теперь подключим наш файл\n\tсо скриптом к HTML файлу. Для этого\n\tв теге <code>script</code> в атрибуте <code>src</code>\n\tнужно указать путь к файлу со скриптом:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;&lt;/title&gt;\n\t\t&lt;script src=\"script.js\"&gt;&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\t\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте файл со скриптом.\n\t\tПодключите его к вашему HTML\n\t\tфайлу. Проверьте его работу.\n\t</p>\n</div>\n"
+}

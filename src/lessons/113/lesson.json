@@ -1,0 +1,8 @@
+{
+  "number": 113,
+  "title": "Логическое И в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/logical-and/",
+  "contentHTML": "\n<p>\n\tМожно группировать операции сравнения\n\tс помощью оператора <code>&amp;&amp;</code>,\n\tпредставляющего собой логическое И.\n\tВ следующем примере, если переменная\n\t<code>num</code> больше нуля и <i>одновременно</i>\n\tменьше <code>10</code>, только тогда выведется\n\t<code>'+++'</code>:\n</p>\n<div>\n\t<code>let num = 3;\n\nif (num &gt; 0 &amp;&amp; num &lt; 10) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tУсловия могут налагаться не на одну переменную,\n\tа на разные. В следующем примере, если переменная\n\t<code>num1</code> равна <code>2</code> и одновременно\n\tпеременная <code>num2</code> равна <code>3</code>,\n\tтолько тогда условие будет истинно:\n</p>\n<div>\n\t<code>let num1 = 2;\nlet num2 = 3;\n\nif (num1 == 2 &amp;&amp; num2 == 3) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>num</code> больше нуля и\n\t\tменьше <code>5</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>num</code> больше или равна\n\t\t<code>10</code> и меньше или равна <code>20</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПроверьте, что переменная <code>num1</code> равна или меньше\n\t\t<code>1</code>, а переменная <code>num2</code> больше\n\t\tили равна <code>3</code>.\n\t</p>\n</div>\n"
+}

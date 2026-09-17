@@ -1,0 +1,8 @@
+{
+  "number": 330,
+  "title": "Момент времени дня",
+  "topic": "Время",
+  "inTopicNumber": 18,
+  "url": "https://code.mu/ru/javascript/book/prime/time/moments/points-day/",
+  "contentHTML": "\n<p>\n\tДавайте получим объект с датой, содержащий\n\tполдень сегодняшнего дня:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);</code>\n</div>\n<p>\n\tА теперь полдень завтрашнего дня:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 12);</code>\n</div>\n<div>\n\t<p>\n\t\tОпределите, сколько часов прошло между вчерашним\n\t\tполднем и текущим моментом времени.\n\t</p>\n</div>\n"
+}

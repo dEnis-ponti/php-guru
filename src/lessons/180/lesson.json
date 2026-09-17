@@ -1,0 +1,8 @@
+{
+  "number": 180,
+  "title": "Многомерные структуры в JavaScript",
+  "topic": "Многомерность",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/multi/structures/",
+  "contentHTML": "\n<p>\n\tМожно комбинировать многомерные массивы и\n\tобъекты, создавая различные структуры.\n\tДавайте, к примеру, сделаем объект,\n\tсодержащий внутри себя массивы:\n</p>\n<div>\n\t<code>let users = {\n\t'boys':  ['boy1', 'boy2', 'boy3'],\n\t'girls': ['girl1', 'girl2', 'girl3'],\n};</code>\n</div>\n<p>\n\tВыведем какой-нибудь элемент из этого объекта:\n</p>\n<div>\n\t<code>console.log(users['boys'][1]); // выведет 'boy2'</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий объект со студентами:\n\t</p>\n\t<div>\n\t\t<code>let students = {\n\t'group1': ['name11', 'name12', 'name13'],\n\t'group2': ['name21', 'name22', 'name23'],\n\t'group3': ['name31', 'name32', 'name33'],\n};</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран первого студента\n\t\tиз третьей группы.\n\t</p>\n</div>\n"
+}

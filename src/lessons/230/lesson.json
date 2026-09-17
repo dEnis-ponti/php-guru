@@ -1,0 +1,8 @@
+{
+  "number": 230,
+  "title": "Function expression и Function declaration в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/declaration-types/",
+  "contentHTML": "\n<p>\n\tВ JavaScript функцию можно объявить\n\tдвумя способами.\n</p>\n<p>\n\tПервый способ - это просто объявить функцию\n\tчерез <code>function</code>, сразу задав ее имя:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log('!');\n}\n\nfunc(); // выведет '!'</code>\n</div>\n<p>\n\tВторой способ - это сделать безымянную функцию\n\tи записать ее в какую-либо переменную:\n</p>\n<div>\n\t<code>let func = function() {\n\tconsole.log('!');\n};\n\nfunc(); // выведет '!'</code>\n</div>\n<p>\n\tПо научному первый способ называется Function\n\tDeclaration (<span>объявление функции</span>),\n\tа второй - Function Expression (<span>функциональное\n\tвыражение</span>).\n</p>\n<div>\n\t<p>\n\t\tОпределите, является ли представленная функция\n\t\tFunction Declaration или Function Expression:\n\t</p>\n\t<div>\n\t\t<code>function func() {\n\tconsole.log('!');\n}</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tОпределите, является ли представленная функция\n\t\tFunction Declaration или Function Expression:\n\t</p>\n\t<div>\n\t\t<code>let func = function() {\n\tconsole.log('!');\n}</code>\n\t</div>\n</div>\n"
+}

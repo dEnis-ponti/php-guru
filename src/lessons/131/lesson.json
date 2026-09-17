@@ -1,0 +1,8 @@
+{
+  "number": 131,
+  "title": "Тернарный оператор в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 28,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/ternary-operator/",
+  "contentHTML": "\n<p>\n\tВ данном уроке мы рассмотрим специальный\n\t<dfn>тернарный оператор</dfn>, представляющий\n\tсобой сокращенный вариант конструкции\n\t<code>if-else</code>. Его синтаксис выглядит\n\tследующим образом:\n</p>\n<div>\n\t<code>let переменная = условие ? значение1 : значение2;</code>\n</div>\n<p>\n\tОператор работает так: если условие истинно,\n\tто возвращается <code>значение1</code>, в противном\n\tслучае - <code>значение2</code>. Давайте сделаем\n\tпример кода с использованием данного\n\tоператора:\n</p>\n<div>\n\t<code>let age = 17;\nlet adult = age &gt;= 18 ? true: false;\nconsole.log(adult);</code>\n</div>\n<p>\n\tЭтот код в полном виде можно\n\tпереписать следующим образом:\n</p>\n<div>\n\t<code>let age = 17;\nlet adult;\n\nif (age &gt;= 18) {\n\tadult = true;\n} else {\n\tadult = false;\n}\n\nconsole.log(adult);</code>\n</div>\n<div>\n\t<p>\n\t\tТернарный оператор следует использовать\n\t\tтолько в самых простых случаях, так как\n\t\tего использование затрудняет понимание кода.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код через\n\t\tтернарный оператор:\n\t</p>\n\t<div>\n\t\t<code>let num = 1;\nlet res;\n\nif (num &gt;= 0) {\n\tres = '1';\n} else {\n\tres = '2';\n}\n\nconsole.log(res);</code>\n\t</div>\n</div>\n"
+}

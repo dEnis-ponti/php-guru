@@ -1,0 +1,8 @@
+{
+  "number": 33,
+  "title": "Специальные значения в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 33,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/special-values/",
+  "contentHTML": "\n<p>\n\tВ JavaScript, как и в других языках программирования,\n\tсуществуют ключевые слова для некоторых специальных\n\tзначений. Вот они: <code>undefined</code>, <code>null</code>,\n\t<code>true</code>, <code>false</code>, <code>NaN</code>, <code>Infinity</code>,\n\t<code>-Infinity</code>.\n</p>\n"
+}

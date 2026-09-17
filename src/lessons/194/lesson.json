@@ -1,0 +1,8 @@
+{
+  "number": 194,
+  "title": "Замена частей строки в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/replacing/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/replace/\"><code>replace</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'1-2-3-4-5'</code>.\n\t\tПоменяйте все дефисы на точки.\n\t</p>\n</div>\n"
+}

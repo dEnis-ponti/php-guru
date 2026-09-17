@@ -1,0 +1,8 @@
+{
+  "number": 381,
+  "title": "Исключение при стилизации элементов в JavaScript",
+  "topic": "Стилизация",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/exception/",
+  "contentHTML": "\n<p>\n\tСвойство <a href=\"/ru/markup/manual/css/property/float/\"><code>float</code></a>\n\tявляется исключением, так как оно является\n\tспециальным в JavaScript. Для него следует\n\tписать <code>cssFloat</code>:\n</p>\n<div>\n\t<code>elem.style.cssFloat = 'right';</code>\n</div>\n<div>\n\t<p>\n\t\tДан список <a href=\"/ru/markup/manual/html/tag/ul/\"><code>ul</code></a>\n\t\tи кнопка. По клику на кнопку добавьте тегам\n\t\t<code>li</code> свойство <code>float</code> в значении\n\t\t<code>left</code>.\n\t</p>\n</div>\n"
+}

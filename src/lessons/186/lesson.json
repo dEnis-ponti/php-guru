@@ -1,0 +1,8 @@
+{
+  "number": 186,
+  "title": "Степень и корень в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/powering/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.pow/\"><code>Math.pow</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.sqrt/\"><code>Math.sqrt</code></a>\n</div>\n<div>\n\t<p>\n\t\tВозведите <code>2</code> в <code>10</code> степень.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>245</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[4, 2, 5, 19, 13, 0, 10]</code>\n\t</div>\n\t<p>\n\t\tНайдите квадратный корень из суммы кубов\n\t\tего элементов. Для решения воспользуйтесь\n\t\tциклом <code>for</code>.\n\t</p>\n</div>\n"
+}

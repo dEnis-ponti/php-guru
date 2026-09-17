@@ -1,0 +1,8 @@
+{
+  "number": 103,
+  "title": "Поиск ошибок в коде с объектами JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 24,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/mistakes/",
+  "contentHTML": "\n<p>\n\tВ следующих задачах некоторый программист написал код\n\tи, возможно, допустил в нем ошибки. Вы должны проверить,\n\tделает ли код то, что описано. Если код\n\tработает некорректно, вы должны исправить ошибки.\n</p>\n<div>\n\t<p>\n\t\tКод должен вывести элемент объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log(obj[x]);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести элемент объекта\n\t\tпо ключу из переменной:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nlet key = 'x';\n\nconsole.log(obj.key);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести сумму элементов объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nlet sum = obj[x] + obj[y] + obj[x];\n\nconsole.log(obj);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tКод должен вывести количество элементов объекта:\n\t</p>\n\t<div>\n\t\t<code>let obj = {x: 1, y: 2, z: 3};\nconsole.log(obj.length);</code>\n\t</div>\n</div>\n"
+}

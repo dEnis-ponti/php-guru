@@ -1,0 +1,8 @@
+{
+  "number": 31,
+  "title": "Шаблонные строки в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 31,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/template-strings/",
+  "contentHTML": "\n<p>\n\tСуществует специальный\n\tтип кавычек - косые:\n</p>\n<div>\n\t<code>let str = `abc`;\nalert(str); // выведет 'abc'</code>\n</div>\n<p>\n\tВ косых кавычках можно выполнять\n\tвставку переменных. Для этого имя\n\tпеременной нужно написать в\n\tконструкции <code>${}</code>.\n</p>\n<p>\n\tДавайте посмотрим на примере.\n\tПусть мы хотим выполнить сложение\n\tстрок и переменной:\n</p>\n<div>\n\t<code>let str = 'xxx';\nlet txt = 'aaa ' + str + ' bbb';</code>\n</div>\n<p>\n\tЭтот код можно переписать следующим\n\tобразом:\n</p>\n<div>\n\t<code>let str = 'xxx';\nlet txt = `aaa ${str} bbb`;</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код через\n\t\tвставку переменных:\n\t</p>\n\t<div>\n\t\t<code>let str1 = 'xxx';\nlet str2 = 'yyy';\nlet txt  = 'aaa ' + str1 + ' bbb ' + str2 + ' ccc';</code>\n\t</div>\n</div>\n"
+}

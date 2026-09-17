@@ -1,0 +1,8 @@
+{
+  "number": 333,
+  "title": "Циклическая проверка моментов времени в JavaScript",
+  "topic": "Время",
+  "inTopicNumber": 21,
+  "url": "https://code.mu/ru/javascript/book/prime/time/moments/loop-check/",
+  "contentHTML": "\n<p>\n\tДавайте найдем все первые числа месяцев текущего\n\tгода, которые являются воскресеньем:\n</p>\n<div>\n\t<code>let now  = new Date();\nlet year = now.getFullYear();\n\nfor (let month = 0; month &lt;= 11; month++) {\n\tlet date = new Date(year, month, 1);\n\t\n\tif (date.getDay() == 0) {\n\t\tconsole.log(year + '-' + month + '-1');\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tРассмотрите промежуток от <code>2000</code> года\n\t\tдо текущего года. Определите, сколько раз\n\t\t<code>1</code> января в этом промежутке попадало\n\t\tна выходной день, то есть на субботу или\n\t\tна воскресенье.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 437,
+  "title": "Контекст через переменную в JavaScript",
+  "topic": "Контекст",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/context/variable-solution/",
+  "contentHTML": "\n<p>\n\tРешение следующее: во внешней функции запишем\n\t<code>this</code> в любую переменную и эта переменная\n\tбудет доступна во внутренней функции, как\n\tи все переменные (обычно эту переменную называют\n\t<code>self</code>). Таким образом мы передадим\n\t<code>this</code> из внешней функции во внутреннюю:\n</p>\n<div>\n\t<code>\"use strict\";\n\nlet elem = document.querySelector('#elem');\nelem.addEventListener('blur', parent);\n\nfunction parent() {\n\tconsole.log(this.value); // выведет 'text'\n\t\n\tlet self = this; // запишем this в любую переменную, например, в self\n\t\n\tfunction child() {\n\t\tconsole.log(self.value); // выведет 'text'\n\t}\n\tchild();\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПусть дан такой код:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"elem\" value=\"3\"&gt;</code>\n\t\t<code>\"use strict\";\n\nlet elem = document.querySelector('#elem');\nelem.addEventListener('blur', func);\n\nfunction func() {\n\talert( square() );\n\t\n\tfunction square() {\n\t\treturn this.value * this.value;\n\t}\n}</code>\n\t</div>\n\t<p>\n\t\tАвтор кода хотел, чтобы по потери фокуса\n\t\tна экран вывелся квадрат числа из <code>value</code>\n\t\tинпута. Однако, почему-то при потери фокуса\n\t\tв консоль выдается ошибка. Исправьте ошибку\n\t\tавтора кода. Напишите текст, в котором вы\n\t\tдадите объяснение автору кода, почему возникла\n\t\tего ошибка.\n\t</p>\n</div>\n"
+}

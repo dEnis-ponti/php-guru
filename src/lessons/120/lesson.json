@@ -1,0 +1,8 @@
+{
+  "number": 120,
+  "title": "Сокращенная форма проверки на истину в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 17,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/shorthand-true-checking/",
+  "contentHTML": "\n<p>\n\tПусть мы хотим узнать, равна ли переменная\n\t<code>test</code> значению <code>true</code>.\n\tВ этом случае конструкцию <code>if</code>\n\tможно записать так:\n</p>\n<div>\n\t<code>let test = true;\n\nif (test == true) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<p>\n\tПри программировании такие проверки требуются\n\tочень часто, поэтому для них существует более\n\tизящная сокращенная форма: вместо\n\t<code>if (test == true)</code> можно написать\n\tпросто <code>if (test)</code>.\n</p>\n<p>\n\tДавайте перепишем наш код в сокращенной форме:\n</p>\n<div>\n\t<code>let test = true;\n\nif (test) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tПерепишите следующий код с использованием\n\t\tсокращенной формы:\n\t</p>\n\t<div>\n\t\t<code>let test = true;\n\nif (test === true) {\n\tconsole.log('+++');\n} else {\n\tconsole.log('---');\n}</code>\n\t</div>\n</div>\n"
+}

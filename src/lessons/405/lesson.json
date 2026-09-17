@@ -1,0 +1,8 @@
+{
+  "number": 405,
+  "title": "Методы focus и blur в JavaScript",
+  "topic": "Формы",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/focus-blur/",
+  "contentHTML": "\n<p>\n\tВы уже знаете, что такое фокус ввода. Вы\n\tтакже знаете, как установить или потерять\n\tфокус: для установки нужно нажать в поле\n\tввода, а для потери - в какое-то другое место.\n</p>\n<p>\n\tВ JavaScript, однако, существуют специальные\n\tметоды, которые позволяют принудительно установить\n\tфокус в инпут или убрать его оттуда. Это\n\tметоды <code>focus</code> и <code>blur</code>.\n</p>\n<p>\n\tДавайте посмотрим их работу на примере. Пусть\n\tу нас есть вот инпут и кнопка:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\" value=\"text\"&gt;\n&lt;input type=\"submit\" id=\"button\"&gt;</code>\n</div>\n<p>\n\tДавайте по нажатию на кнопку установим фокус\n\tввода на наш инпут:\n</p>\n<div>\n\t<code>let elem   = document.querySelector('#elem');\nlet button = document.querySelector('#button');\n\nbutton.addEventListener('click', function() {\n\telem.focus();\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДаны два инпута. Сделайте так, чтобы после\n\t\tввода двух символов фокус ввода переходил\n\t\tко второму инпуту, а после ввода двух символов\n\t\tв этот инпут - фокус из него убирался.\n\t</p>\n</div>\n"
+}

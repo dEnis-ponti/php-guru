@@ -1,0 +1,8 @@
+{
+  "number": 281,
+  "title": "Метод map для перебора массива в JavaScript",
+  "topic": "Перебирающие методы",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/enumeration/map/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/map/\"><code>map</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Используя метод <code>map</code>\n\t\tизвлеките из каждого элемента массива квадратный\n\t\tкорень и запишите результат в новый массив.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив со строками. Используя метод <code>map</code>\n\t\tв конец значению каждого элемента массива\n\t\tдобавьте символ <code>'!'</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан массив со строками. Используя метод <code>map</code>\n\t\tпереверните символы каждой строки в обратном\n\t\tпорядке.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = ['123', '456', '789'];</code>\n\t</div>\n\t<p>\n\t\tИспользуя метод <code>map</code> преобразуйте этот\n\t\tмассив в следующий:\n\t</p>\n\t<div>\n\t\t<code>let arr = [\n\t[1, 2, 3],\n\t[4, 5, 6],\n\t[7, 8, 9]\n];</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tДан массив с числами. Используя метод <code>map</code>\n\t\tзапишите в каждый элемент массива значение\n\t\tэтого элемента, умноженное на его порядковый\n\t\tномер в массиве.\n\t</p>\n</div>\n"
+}

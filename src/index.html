@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Рабочая тетрадь — code.mu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <!-- 🔝 Верхняя навигация -->
+    <header class="main-header">
+      <h1>JavaScript Курс</h1>
+      <nav class="top-nav">
+        <a href="#" id="nav-lessons">📚 Уроки</a> |
+        <a href="#" id="nav-roadmap">🗺️ Roadmap</a>
+      </nav>
+    </header>
+
+    <!-- 🔽 Основная структура -->
+    <div class="app-container">
+      <!-- Боковая панель (остаётся всегда) -->
+      <nav id="sidebar">
+        <h2>Содержание</h2>
+        <ul id="lesson-list"></ul>
+      </nav>
+
+      <!-- Основной контент (будет меняться: уроки или roadmap) -->
+      <main id="content">
+        <div id="lesson-view">
+          <h1>Выберите урок</h1>
+          <p>Нажмите на урок в левой панели, чтобы начать.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Подключаем скрипты -->
+  <script src="/roadmap/roadmap.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

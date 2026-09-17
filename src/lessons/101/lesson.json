@@ -1,0 +1,8 @@
+{
+  "number": 101,
+  "title": "Константы с массивами или объектами в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 22,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/constants/",
+  "contentHTML": "\n<p>\n\tКонстанты, содержащие массивы и объекты,\n\tработают интересным образом. JavaScript не\n\tразрешает изменять значения этих констант,\n\tно изменять свойства объектов и значения\n\tэлементов массивов - можно.\n</p>\n<p>\n\tДавайте посмотрим на примерах. Пусть у нас\n\tдан вот такой объект:\n</p>\n<div>\n\t<code>const obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте попробуем записать в него что-то другое:\n</p>\n<div>\n\t<code>obj = 123; // ошибка</code>\n</div>\n<p>\n\tДавайте попробуем записать в константу другой\n\tобъект:\n</p>\n<div>\n\t<code>obj = {x: 1, y: 2, z: 3}; // ошибка</code>\n</div>\n<p>\n\tОднако, если мы попробуем изменить свойство\n\tобъекта, то это сработает:\n</p>\n<div>\n\t<code>obj.a = '+'; // работает!</code>\n</div>\n<div>\n\t<p>\n\t\tЧто выведется в результате выполнения следующего\n\t\tкода:\n\t</p>\n\t<div>\n\t\t<code>const arr = ['a', 'b', 'c'];\narr[1] = '!';\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tЧто выведется в результате выполнения следующего\n\t\tкода:\n\t</p>\n\t<div>\n\t\t<code>const arr = ['a', 'b', 'c'];\narr = [1, 2, 3];\nconsole.log(arr);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tЧто выведется в результате выполнения следующего\n\t\tкода:\n\t</p>\n\t<div>\n\t\t<code>const arr = ['a', 'b', 'c'];\narr = ['a', 'b', 'c'];\nconsole.log(arr);</code>\n\t</div>\n</div>\n"
+}

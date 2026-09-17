@@ -1,0 +1,8 @@
+{
+  "number": 457,
+  "title": "Создание элементов в цикле на JavaScript",
+  "topic": "Манипулирование элементами",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/manipulation/loop-elements-creating/",
+  "contentHTML": "\n<p>\n\tВ предыдущих уроках мы создавали по\n\tодному новому элементу. Давайте теперь сделаем\n\tтак, чтобы новые элементы создавались в цикле.\n</p>\n<p>\n\tПусть для примера у нас есть вот такой див-родитель:\n</p>\n<div>\n\t<code>&lt;div id=\"parent\"&gt;&lt;/div&gt;</code>\n</div>\n<p>\n\tДавайте запустим цикл, который добавит в\n\tконец нашего дива <code>9</code> новых абзацев:\n</p>\n<div>\n\t<code>let parent = document.querySelector('#parent');\n\nfor (let i = 1; i &lt;= 9; i++) {\n\tlet p = document.createElement('p');\n\tp.textContent = '!';\n\t\n\tparent.appendChild(p);\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан пустой <code>ul</code>. Запустите цикл, который вставит\n\t\tв него <code>10</code> тегов <code>li</code>. Сделайте так,\n\t\tчтобы текстом каждой <code>li</code> был ее порядковый номер.\n\t</p>\n</div>\n"
+}

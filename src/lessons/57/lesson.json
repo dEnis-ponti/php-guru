@@ -1,0 +1,8 @@
+{
+  "number": 57,
+  "title": "Операции для изменения переменной в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 57,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/operations-variable-changing/",
+  "contentHTML": "\n<p>\n\tНад текущим значением переменной\n\tможно производить какие-то операции, а затем\n\tзаписывать результат обратно в эту же переменную.\n\tСмотрите пример:\n</p>\n<div>\n\t<code>let num = 1;   // объявляем переменную num и записываем в нее значение 1\nnum = num + 2; // записываем в num ее саму плюс 2\nalert(num);    // выведет 3</code>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let num = 1;\nnum = num + 1;\nnum = num + 1;\n\nalert(num);</code>\n\t</div>\n</div>\n<div>\n\t<p>\n\t\tНе запуская код, определите, что выведется\n\t\tна экран:\n\t</p>\n\t<div>\n\t\t<code>let num = 1;\nnum = num + 2;\nnum = num + 3;\n\nalert(num);</code>\n\t</div>\n</div>\n"
+}

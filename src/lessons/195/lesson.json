@@ -1,0 +1,8 @@
+{
+  "number": 195,
+  "title": "Разбиение строк в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 10,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/string/splitting/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/string/split/\"><code>split</code></a>\n\t<a href=\"/ru/javascript/manual/array/join/\"><code>join</code></a>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'1-2-3-4-5'</code>. С помощью\n\t\tметода <code>split</code> запишите каждое число\n\t\tэтой строки в отдельный элемент массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана строка <code>'12345'</code>. С помощью метода\n\t\t<code>split</code> запишите каждый символ этой\n\t\tстроки в отдельный элемент массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3, 4, 5];</code>\n\t</div>\n\t<p>\n\t\tС помощью метода <code>join</code> слейте его в\n\t\tстроку <code>'1-2-3-4-5'</code>.\n\t</p>\n</div>\n"
+}

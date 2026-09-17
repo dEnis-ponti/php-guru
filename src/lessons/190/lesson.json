@@ -1,0 +1,8 @@
+{
+  "number": 190,
+  "title": "Модули в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/abs/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.abs/\"><code>Math.abs</code></a>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные <code>a</code> и <code>b</code>.\n\t\tНайдите модуль разности <code>a</code> и <code>b</code>.\n\t\tПроверьте работу скрипта самостоятельно для\n\t\tразличных <code>a</code> и <code>b</code>.\n\t</p>\n</div>\n"
+}

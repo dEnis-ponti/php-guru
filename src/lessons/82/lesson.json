@@ -1,0 +1,8 @@
+{
+  "number": 82,
+  "title": "Строковые ключи объектов в JavaScript",
+  "topic": "Объекты",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/objects/string-keys/",
+  "contentHTML": "\n<p>\n\tКлючами объектов могут быть строки:\n</p>\n<div>\n\t<code>let obj = {'a': 1, 'b': 2, 'c': 3};</code>\n</div>\n<p>\n\tПри этом ключи-строки принято\n\tв кавычки не брать:\n</p>\n<div>\n\t<code>let obj = {a: 1, b: 2, c: 3};</code>\n</div>\n<p>\n\tДавайте выведем элемент нашего\n\tобъекта по ключу:\n</p>\n<div>\n\t<code>console.log(obj['a']); // выведет 1</code>\n</div>\n<div>\n\t<p>\n\t\tСоздайте объект <code>user</code> с ключами\n\t\t<code>'name'</code>, <code>'surname'</code>, <code>'patronymic'</code>\n\t\tи какими-то произвольными значениями.\n\t\tВыведите на экран фамилию, имя и отчество\n\t\tчерез пробел.\n\t</p>\n</div>\n"
+}

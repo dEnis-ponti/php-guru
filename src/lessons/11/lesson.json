@@ -1,0 +1,8 @@
+{
+  "number": 11,
+  "title": "Комментарии в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/comments/",
+  "contentHTML": "\n<p>\n\tПодобно языкам HTML и CSS в языке JavaScript\n\tможно оставлять комментарии. Они бывают\n\tоднострочными и многострочными.\n</p>\n<p>\n\tВот пример однострочного комментария:\n</p>\n<div>\n\t<code>alert('text'); // комментарий</code>\n</div>\n<p>\n\tВот пример многострочного комментария:\n</p>\n<div>\n\t<code>/*\n\tкомментарий\n*/\nalert('text');</code>\n</div>\n<div>\n\t<p>\n\t\tПопробуйте оба типа комментариев.\n\t</p>\n</div>\n"
+}

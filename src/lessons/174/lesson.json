@@ -1,0 +1,8 @@
+{
+  "number": 174,
+  "title": "Перебор через обычный for в JavaScript",
+  "topic": "Многомерность",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/multi/arrays-iteration-for/",
+  "contentHTML": "\n<p>\n\tМассивы также можно перебирать не через цикл\n\t<code>for-of</code>, а через обычный <code>for</code>:\n</p>\n<div>\n\t<code>let arr = [[1, 2, 3, 4, 5], [6, 7, 8], [9, 10]];\n\nfor (let i = 0; i &lt; arr.length; i++) {\n\tfor (let j = 0; j &lt; arr[i].length; j++) {\n\t\tconsole.log(arr[i][j]);\n\t}\n}</code>\n</div>\n<div>\n\t<p>\n\t\tРешите предыдущие две задачи через цикл <code>for</code>.\n\t</p>\n</div>\n"
+}

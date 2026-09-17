@@ -1,0 +1,8 @@
+{
+  "number": 479,
+  "title": "Редактирование в группе элементов на JavaScript",
+  "topic": "Практика",
+  "inTopicNumber": 14,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/practice/elements-group-editing/",
+  "contentHTML": "\n<p>\n\tПусть теперь у нас есть не один абзац, а много:\n</p>\n<div>\n\t<code>&lt;p&gt;text1&lt;/p&gt;\n&lt;p&gt;text2&lt;/p&gt;\n&lt;p&gt;text3&lt;/p&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы по клику на любой\n\tабзац в нем появлялся инпут для редактирование.\n</p>\n<p>\n\tНа самом деле такая задача для нас не представляет\n\tсложности, так как почти весь код был получен\n\tнами в предыдущем уроке.\n</p>\n<p>\n\tДля решения нашей задачи просто запустим\n\tцикл по абзацам и в цикле используем код\n\tпредыдущего урока (этот код даже не понадобится\n\tизменять):\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', function func() {\n\t\tlet input = document.createElement('input');\n\t\tinput.value = elem.textContent;\n\t\t\n\t\telem.textContent = '';\n\t\telem.appendChild(input);\n\t\t\n\t\tinput.addEventListener('blur', function() {\n\t\t\telem.textContent = this.value;\n\t\t\telem.addEventListener('click', func);\n\t\t});\n\t\t\n\t\telem.removeEventListener('click', func);\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан тег <code>ul</code>. Сделайте так, чтобы по\n\t\tклику на любую <code>li</code> в ней появлялся\n\t\tинпут, с помощью которого можно будет поредактировать\n\t\tтекст этой <code>li</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана HTML таблица. Сделайте так, чтобы по\n\t\tклику на любую ячейку в ней появлялся инпут\n\t\tдля редактирования текста этой ячейки.\n\t</p>\n</div>\n"
+}

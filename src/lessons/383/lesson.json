@@ -1,0 +1,8 @@
+{
+  "number": 383,
+  "title": "Преимущество стилизации с помощью CSS классов в JavaScript",
+  "topic": "Стилизация",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/stylization/classes-advantages/",
+  "contentHTML": "\n<p>\n\tИспользование классов вместо изменения стилей\n\tнапрямую имеет еще одно преимущество. Легким\n\tдвижением руки можно сделать так, что стили\n\tэлементов будут чередоваться.\n</p>\n<p>\n\tНапример, можно сделать так, что при первом\n\tклике на абзац он будет красится в определенный\n\tцвет, а при повторном клике - возвращать\n\tсебе исходный цвет. Для этого нужно просто\n\tметод <code>add</code> поменять на метод <code>toggle</code>:\n</p>\n<div>\n\t<code>let elems = document.querySelectorAll('p');\n\nfor (let elem of elems) {\n\telem.addEventListener('click', function() {\n\t\tthis.classList.toggle('colored');\n\t});\n}</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте предыдущую задачу так, чтобы\n\t\tповторное нажатие на кнопку отменяло действие\n\t\tэтой кнопки.\n\t</p>\n</div>\n"
+}

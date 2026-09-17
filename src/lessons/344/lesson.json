@@ -1,0 +1,8 @@
+{
+  "number": 344,
+  "title": "Именованные обработчики событий в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/named-event-handlers/",
+  "contentHTML": "\n<p>\n\tВ предыдущих уроках мы использовали\n\tв качестве обработчиков событий анонимные\n\tфункции. Это на самом деле не обязательно\n\t- функция может быть и обычной, с именем.\n\tПусть для примера у нас есть такая функция:\n</p>\n<div>\n\t<code>function func() {\n\tconsole.log('!!!');\n}</code>\n</div>\n<p>\n\tПусть также есть кнопка:\n</p>\n<div>\n\t<code>&lt;input id=\"button\" type=\"submit\"&gt;</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы по клику на кнопку\n\tвыполнилась наша функция <code>func</code>. Для\n\tэтого параметром <code>addEventListener</code>\n\tпередадим имя нашей функции, вот так:\n</p>\n<div>\n\t<code>let button = document.querySelector('#button');\nbutton.addEventListener('click', func);\n\nfunction func() {\n\tconsole.log('!!!');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий HTML код:\n\t</p>\n\t<div>\n\t\t<code>&lt;input id=\"button1\" type=\"submit\" value=\"button1\"&gt;\n&lt;input id=\"button2\" type=\"submit\" value=\"button2\"&gt;</code>\n\t</div>\n\t<p>\n\t\tДаны следующие функции:\n\t</p>\n\t<div>\n\t\t<code>function func1() {\n\tconsole.log(1);\n}\n\nfunction func2() {\n\tconsole.log(2);\n}</code>\n\t</div>\n\t<p>\n\t\tСделайте так, чтобы по клику на первую кнопку\n\t\tвыполнилась функция <code>func1</code>, а по клику\n\t\tна вторую - функция <code>func2</code>.\n\t</p>\n</div>\n"
+}

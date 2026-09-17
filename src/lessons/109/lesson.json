@@ -1,0 +1,8 @@
+{
+  "number": 109,
+  "title": "Равенство строк в JavaScript",
+  "topic": "Условия",
+  "inTopicNumber": 6,
+  "url": "https://code.mu/ru/javascript/book/prime/conditions/strings-equality/",
+  "contentHTML": "\n<p>\n\tПри использовании конструкции <code>if</code> можно\n\tсравнивать и строки. Для примера пусть в\n\tпеременной <code>test</code> хранится какая-то\n\tстрока, например <code>'abc'</code>:\n</p>\n<div>\n\t<code>let test = 'abc';</code>\n</div>\n<p>\n\tДавайте проверим, равно ли содержимое переменной\n\t<code>test</code> строке <code>'abc'</code>:\n</p>\n<div>\n\t<code>let test = 'abc';\n\nif (test == 'abc') {\n\tconsole.log('+++'); // сработает это\n} else {\n\tconsole.log('---');\n}</code>\n</div>\n<div>\n\t<p>\n\t\tДаны переменные <code>test1</code> и <code>test2</code>,\n\t\tсодержащие строки. Проверьте, равны ли их\n\t\tзначения и выведите соответствующее\n\t\tсообщение.\n\t</p>\n</div>\n"
+}

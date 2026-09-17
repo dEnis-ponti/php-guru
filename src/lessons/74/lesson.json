@@ -1,0 +1,8 @@
+{
+  "number": 74,
+  "title": "Добавление элементов по ключам JavaScript",
+  "topic": "Массивы",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/arrays/elements-keys-adding/",
+  "contentHTML": "\n<p>\n\tЭлементы в массив не обязательно добавлять\n\tсразу в момент объявления этого массива.\n\tМожно вначале объявить этот массив,\n\tа затем добавить в него необходимые\n\tэлементы, вот так:\n</p>\n<div>\n\t<code>let arr = [];\n\narr[0] = 'a';\narr[1] = 'b';\narr[2] = 'c';\n\nconsole.log(arr); // выведет ['a', 'b', 'c']</code>\n</div>\n<p>\n\tМожно также добавлять элементы\n\tв массив, уже заполненный данными:\n</p>\n<div>\n\t<code>let arr = ['a', 'b', 'c'];\n\narr[3] = 'd';\nconsole.log(arr); // выведет ['a', 'b', 'c', 'd']</code>\n</div>\n<div>\n\t<p>\n\t\tС помощью описанного приема создайте массив\n\t\tс элементами <code>1</code>, <code>2</code> и <code>3</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть дан такой массив:\n\t</p>\n\t<div>\n\t\t<code>let arr = [1, 2, 3];</code>\n\t</div>\n\t<p>\n\t\tДобавьте ему в конец элементы <code>4</code> и <code>5</code>.\n\t</p>\n</div>\n"
+}

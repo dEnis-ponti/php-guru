@@ -1,0 +1,8 @@
+{
+  "number": 487,
+  "title": "Функции для работы с DOM элементом на JavaScript",
+  "topic": "Функции и DOM",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/functions/dom-element-functions/",
+  "contentHTML": "\n<p>\n\tСейчас мы научимся делать вспомогательные\n\tфункции, выполняющие какие-либо операции\n\tс DOM. Например, давайте сделаем функцию,\n\tкоторая первым параметром будет принимать\n\t<code>id</code> элемента, а вторым - текст элемента,\n\tи будет устанавливать этому элементу новый текст.\n</p>\n<p>\n\tВот описанная функция:\n</p>\n<div>\n\t<code>function setText(id, text) {\n\tlet elem = document.getElementById(id);\n\telem.textContent = text;\n}</code>\n</div>\n<p>\n\tДавайте опробуем ее работу. Пусть у нас есть\n\tдва абзаца:\n</p>\n<div>\n\t<code>&lt;p id=\"elem1\"&gt;&lt;/p&gt;\n&lt;p id=\"elem2\"&gt;&lt;/p&gt;</code>\n</div>\n<p>\n\tДавайте поменяем текст этим абзацам, воспользовавшись\n\tсозданной нами функцией:\n</p>\n<div>\n\t<code>setText('elem1', 'text1');\nsetText('elem2', 'text2');</code>\n</div>\n<div>\n\t<p>\n\t\tМодифицируйте созданную мною функцию так,\n\t\tчтобы параметром она принимала не <code>id</code>\n\t\tэлемента, а произвольный CSS селектор.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте функцию <code>setAttr</code>, которая\n\t\tбудет менять атрибут DOM элементу. Пусть\n\t\tпервым параметром функция принимает селектор\n\t\tэлемента, вторым - имя атрибута, а третьим\n\t\t- его новое значение.\n\t</p>\n</div>\n"
+}

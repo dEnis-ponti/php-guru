@@ -1,0 +1,8 @@
+{
+  "number": 16,
+  "title": "Несколько let для одной переменной",
+  "topic": "Основы",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/variables-multiple-let/",
+  "contentHTML": "\n<p>\n\tОдну и ту же переменную нельзя объявить несколько\n\tраз через <code>let</code>. К примеру, следующий\n\tкод приведет к ошибке:\n</p>\n<div>\n\t<code>let a = 1;\nalert(a);\n\nlet a = 2;\nalert(a);</code>\n</div>\n<p>\n\tЗдесь есть два варианта решения проблемы.\n\tМожно просто ввести две разных переменных:\n</p>\n<div>\n\t<code>let a = 1;\nalert(a);\n\nlet b = 2;\nalert(b);</code>\n</div>\n<p>\n\tА можно вначале объявить переменную <code>a</code>,\n\tа затем делать операции с нею:\n</p>\n<div>\n\t<code>let a;\n\na = 1;\nalert(a);\n\na = 2;\nalert(a);</code>\n</div>\n"
+}

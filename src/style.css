@@ -1,0 +1,214 @@
+/* src/style.css */
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  height: 100%;
+}
+
+#app {
+  display: flex;
+  min-height: 100vh;
+}
+
+#sidebar {
+  width: 280px;
+  background: #f4f4f4;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+#sidebar h2 {
+  margin-top: 0;
+  font-size: 1.4em;
+  color: #333;
+}
+
+#lesson-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#lesson-list li {
+  margin-bottom: 6px;
+}
+
+#lesson-list a {
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 0.95em;
+  display: block;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+#lesson-list a:hover {
+  background: #e0e0e0;
+}
+
+#lesson-list .active {
+  background: #d0e5ff;
+  font-weight: bold;
+}
+
+#content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+#lesson-view h1 {
+  color: #202020;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.code-block {
+  background: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 12px;
+  margin: 15px 0;
+  font-family: 'Courier New', monospace;
+  overflow-x: auto;
+}
+
+.exercise {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f9f9f9;
+  border-left: 4px solid #1a73e8;
+}
+
+.exercise h3 {
+  margin-top: 0;
+  color: #1a73e8;
+}
+
+/* src/style.css — новые стили */
+
+.topic-item {
+  margin-bottom: 10px;
+}
+
+.topic-toggle {
+  font-weight: bold;
+  color: #1a73e8;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: #eef5fd;
+  user-select: none;
+  transition: background 0.2s;
+}
+
+.topic-toggle:hover {
+  background: #dbeafe;
+}
+
+.lesson-sublist {
+  list-style: none;
+  padding-left: 10px;
+  margin-top: 4px;
+}
+
+.lesson-item a {
+  display: block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: background 0.2s;
+}
+
+.lesson-item a:hover {
+  background: #f0f0f0;
+}
+
+.lesson-item a.active {
+  background: #d0e5ff;
+  font-weight: bold;
+}
+
+.main-header {
+  background: #f3f3f3;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.top-nav a {
+  text-decoration: none;
+  color: #1a73e8;
+  font-weight: 500;
+}
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+.app-container {
+  display: flex;
+  min-height: calc(100vh - 50px);
+  max-width: 1440px;
+  padding: 100px 50px;
+}
+
+#lesson-view {
+  padding: 20px;
+  flex-grow: 1;
+  background: #fff;
+  overflow-y: auto;
+}
+
+#lesson-view div p {
+  font-size: 28px;
+}
+
+.markdown-content {
+  font-size: 24px;
+  line-height: 1.6;
+  color: #333;
+  max-width: 700px; /* Оптимальная ширина для чтения */
+  margin: 0 auto 20px auto; /* Центрируем и добавляем отступ снизу */
+  padding: 0 15px; /* Отступы по бокам на узких экранах */
+  word-wrap: break-word; /* Перенос длинных слов и строк */
+}
+
+.markdown-content pre {
+  overflow-x: auto; /* Горизонтальный скролл для длинных блоков кода */
+  background: #f4f4f4;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.markdown-content p,
+.markdown-content ul,
+.markdown-content ol,
+.markdown-content h3 {
+  margin-bottom: 1em;
+}
+
+.markdown-content h3 {
+  color: #1a73e8;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 4px;
+}

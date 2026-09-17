@@ -1,0 +1,8 @@
+{
+  "number": 187,
+  "title": "Функции округления в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 2,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/math/rounding/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/math/Math.round/\"><code>Math.round</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.ceil/\"><code>Math.ceil</code></a>\n\t<a href=\"/ru/javascript/manual/math/Math.floor/\"><code>Math.floor</code></a>\n\t<a href=\"/ru/javascript/manual/math/toFixed/\"><code>toFixed</code></a>\n\t<a href=\"/ru/javascript/manual/math/toPrecision/\"><code>toPrecision</code></a>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>379</code>.\n\t\tРезультат округлите до целых, до десятых,\n\t\tдо сотых.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите квадратный корень из <code>587</code>.\n\t\tОкруглите результат в большую и меньшую стороны,\n\t\tзапишите результаты округления в объект с\n\t\tключами <code>'floor'</code> и <code>'ceil'</code>.\n\t</p>\n</div>\n"
+}

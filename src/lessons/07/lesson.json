@@ -1,0 +1,8 @@
+{
+  "number": 7,
+  "title": "Несколько файлов со скриптами JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 7,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/files-script-multiple/",
+  "contentHTML": "\n<p>\n\tМожно подключать не один,\n\tа несколько файлов с помощью\n\tнескольких тегов <code>script</code>:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;&lt;/title&gt;\n\t\t&lt;script src=\"script1.js\"&gt;&lt;/script&gt;\n\t\t&lt;script src=\"script2.js\"&gt;&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\t\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте три файла со скриптами.\n\t\tПодключите их к вашему HTML\n\t\tфайлу. Проверьте их работу.\n\t</p>\n</div>\n"
+}

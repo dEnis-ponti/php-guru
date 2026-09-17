@@ -1,0 +1,8 @@
+{
+  "number": 494,
+  "title": "Возврат таблицы из функции на JavaScript",
+  "topic": "Функции и DOM",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/functions/returning-table/",
+  "contentHTML": "\n<p>\n\tВ предыдущем уроке мы сделали функцию\n\t<code>createTable</code>. Давайте модифицируем\n\tэту функцию так, чтобы она не добавляла таблицу\n\tв какой-то элемент, а просто возвращала ее\n\tчерез <code>return</code>.\n</p>\n<p>\n\tTo есть приведенный код предыдущего урока\n\tпреобразуется вот в такой:\n</p>\n<div>\n\t<code>let div = document.querySelector('#elem');\nlet table = createTable(3, 4);\ndiv.appendChild(table);</code>\n</div>\n<p>\n\tМожно переписать короче:\n</p>\n<div>\n\t<code>let div = document.querySelector('#elem');\ndiv.appendChild(createTable(3, 4));</code>\n</div>\n<p>\n\tПолучение ссылки на таблицу может понадобится\n\tдля того, чтобы что-то сделать с созданной\n\tтаблицей. К примеру, давайте покрасим ее\n\tцвет текста в красный:\n</p>\n<div>\n\t<code>let div = document.querySelector('#elem');\n\nlet table = createTable(3, 4);\ntable.style.color = 'red';\n\ndiv.appendChild(table);</code>\n</div>\n<div>\n\t<p>\n\t\tПеределайте вашу функцию <code>createTable</code>\n\t\tв соответствии с описанным в теории.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tПусть у нас есть вот такой див с абзацами:\n\t</p>\n\t<div>\n\t\t<code>&lt;div id=\"elem\"&gt;\n\t&lt;p&gt;1&lt;/p&gt;\n\t&lt;p&gt;2&lt;/p&gt;\n\t&lt;p&gt;3&lt;/p&gt;\n&lt;/div&gt;</code>\n\t</div>\n\t<p>\n\t\tС помощью функции <code>createTable</code> создайте\n\t\tновую таблицу, а затем вставьте ее в конец\n\t\tдива.\n\t</p>\n</div>\n"
+}

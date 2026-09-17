@@ -1,0 +1,8 @@
+{
+  "number": 228,
+  "title": "Присваивание функций в переменные в JavaScript",
+  "topic": "Типы функций",
+  "inTopicNumber": 4,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/types/function-variable-assigning/",
+  "contentHTML": "\n<p>\n\tИтак, мы уже выяснили, что название\n\tфункции и ее исходный код отделены друг от\n\tдруга. Поэтому в JavaScript существует альтернативный\n\tсинтаксис для создания функции: создается\n\tфункция без имени и присваивается в какую-нибудь\n\tпеременную. Эта переменная и становится именем\n\tфункции.\n</p>\n<p>\n\tДавайте посмотрим на примере:\n</p>\n<div>\n\t<code>let func = function() {\n\tconsole.log('!');\n};\n\nfunc(); // выведет '!'</code>\n</div>\n<div>\n\t<p>\n\t\tСделайте безымянную функцию, которая будет\n\t\tвозвращать через <code>return</code> число <code>1</code>.\n\t\tЗапишите эту функцию в переменную <code>func1</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте безымянную функцию, которая будет\n\t\tвозвращать через <code>return</code> число <code>2</code>.\n\t\tЗапишите эту функцию в переменную <code>func2</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tНайдите сумму значений функций <code>func1</code>\n\t\tи <code>func2</code>. Выведите эту сумму\n\t\tв консоль.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 206,
+  "title": "Необязательные параметры в JavaScript",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 5,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/basis/optional-parameters/",
+  "contentHTML": "\n<p>\n\tПараметры функций можно делать\n\tне обязательными. Для этого\n\tпараметрам нужно задать значения\n\tпо умолчанию. Пусть для примера\n\tу нас есть следующая функция:\n</p>\n<div>\n\t<code>function func(num) {\n\tconsole.log(num ** 2);\n}</code>\n</div>\n<p>\n\tДавайте сделаем так, чтобы этот параметр\n\tпо умолчанию имел значение <code>0</code>:\n</p>\n<div>\n\t<code>function func(num = 0) {\n\tconsole.log(num ** 2);\n}</code>\n</div>\n<p>\n\tПроверим работу нашей функции\n\tс параметром:\n</p>\n<div>\n\t<code>func(2); // выведет 4</code>\n</div>\n<p>\n\tПроверим работу нашей функции\n\tбез параметра:\n</p>\n<div>\n\t<code>func(); // выведет 0</code>\n</div>\n<div>\n\t<p>\n\t\tДана функция:\n\t</p>\n\t<div>\n\t\t<code>function func(num = 5) {\n\tconsole.log(num * num);\n}</code>\n\t</div>\n\t<p>\n\t\tЭта функция вызывается следующим образом:\n\t</p>\n\t<div>\n\t\t<code>func(2);\nfunc(3);\nfunc();</code>\n\t</div>\n\t<p>\n\t\tРасскажите, каким будет результат каждого\n\t\tиз вызовов функции.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДана функция:\n\t</p>\n\t<div>\n\t\t<code>function func(num1 = 0, num2 = 0) {\n\tconsole.log(num1 + num2);\n}</code>\n\t</div>\n\t<p>\n\t\tЭта функция вызывается следующим образом:\n\t</p>\n\t<div>\n\t\t<code>func(2, 3);\nfunc(3);\nfunc();</code>\n\t</div>\n\t<p>\n\t\tРасскажите, каким будет результат каждого\n\t\tиз вызовов функции.\n\t</p>\n</div>\n"
+}

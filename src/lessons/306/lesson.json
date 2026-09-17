@@ -1,0 +1,8 @@
+{
+  "number": 306,
+  "title": "Деструктуризация объектов в JavaScript",
+  "topic": "Деструктуризация",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/destructuring/objects/intro/",
+  "contentHTML": "\n<p>\n\tМожно также делать и деструктуризацию\n\tобъектов. Пусть, к примеру, у нас есть\n\tследующий объект:\n</p>\n<div>\n\t<code>let obj = {\n\tyear:  2025,\n\tmonth: 12,\n\tday:   31,\n};</code>\n</div>\n<p>\n\tДавайте выполним его деструктуризацию:\n</p>\n<div>\n\t<code>let obj = {\n\tyear:  2025,\n\tmonth: 12,\n\tday:   31,\n};\n\nlet {year, month, day} = obj;\n\nconsole.log(year);  // выведет 2025\nconsole.log(month); // выведет 12\nconsole.log(day);   // выведет 31</code>\n</div>\n<p>\n\tПри деструктуризации объектов имена переменных\n\tдолжны совпадать с ключами объекта, порядок\n\tпеременных и элементов в объекте не имеет значения\n</p>\n<div>\n\t<p>\n\t\tВ следующем коде части объекта записываются\n\t\tв соответствующие переменные:\n\t</p>\n\t<div>\n\t\t<code>let options = {\n\tcolor: 'red',\n\twidth:  400,\n\theight: 500,\n};\n\nlet color  = options.color;\nlet width  = options.width;\nlet height = options.height;</code>\n\t</div>\n\t<p>\n\t\tПеределайте этот код через деструктуризацию\n\t\tсогласно изученной теории.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 210,
+  "title": "Цикл и return в JavaScript",
+  "topic": "Пользовательские функции",
+  "inTopicNumber": 9,
+  "url": "https://code.mu/ru/javascript/book/prime/functions/basis/return-loop/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть функция, возвращающая сумму\n\tчисел от <code>1</code> до <code>5</code>:\n</p>\n<div>\n\t<code>function func() {\n\tlet sum = 0;\n\t\n\tfor (let i = 1; i &lt;= 5; i++) {\n\t\tsum += i;\n\t}\n\t\n\treturn sum;\n}\n\nlet res = func();\nconsole.log(res); // выведет 15</code>\n</div>\n<p>\n\tПусть теперь мы расположим <code>return</code>\n\tвнутри цикла, вот так:\n</p>\n<div>\n\t<code>function func() {\n\tlet sum = 0;\n\t\n\tfor (let i = 1; i &lt;= 5; i++) {\n\t\tsum += i;\n\t\treturn sum;\n\t}\n}\n\nlet res = func();\nconsole.log(res);</code>\n</div>\n<p>\n\tВ этом случае цикл прокрутится лишь одну\n\tитерацию и произойдет автоматический выход\n\tиз функции (ну и заодно из цикла). А за одну\n\tитерацию цикла в переменной <code>sum</code> окажется\n\tлишь число <code>1</code>, а не вся нужная сумма.\n</p>\n<div>\n\t<p>\n\t\tЧто выведется в консоль в результате выполнения\n\t\tследующего кода:\n\t</p>\n\t<div>\n\t\t<code>function func(num) {\n\tlet sum = 0;\n\t\n\tfor (let i = 1; i &lt;= num; i++) {\n\t\tsum += i;\n\t\treturn sum;\n\t}\n}\n\nconsole.log( func(5) );</code>\n\t</div>\n\t<p>\n\t\tОбъясните почему. Что хотел сделать автор\n\t\tданного кода? Исправьте ошибку автора.\n\t</p>\n</div>\n"
+}

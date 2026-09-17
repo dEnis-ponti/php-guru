@@ -1,0 +1,8 @@
+{
+  "number": 8,
+  "title": "Особенности тега script в JavaScript",
+  "topic": "Основы",
+  "inTopicNumber": 8,
+  "url": "https://code.mu/ru/javascript/book/prime/basis/files-script-note/",
+  "contentHTML": "\n<p>\n\tУчтите, что в теге <code>script</code> можно\n\tлибо писать код, либо подключить файл.\n\tПопытка сделать это одновременно\n\tне будет работать. Поэтому следующий код\n\tне рабочий:\n</p>\n<div>\n\t<code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n\t&lt;head&gt;\n\t\t&lt;meta charset=\"utf-8\"&gt;\n\t\t&lt;title&gt;&lt;/title&gt;\n\t\t&lt;script src=\"script.js\"&gt;\n\t\t\talert('text');\n\t\t&lt;/script&gt;\n\t&lt;/head&gt;\n\t&lt;body&gt;\n\t\t\n\t&lt;/body&gt;\n&lt;/html&gt;</code>\n</div>\n"
+}

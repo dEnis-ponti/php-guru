@@ -1,0 +1,8 @@
+{
+  "number": 407,
+  "title": "Работа с выпадающими списками в JavaScript",
+  "topic": "Выпадающие списки",
+  "inTopicNumber": 1,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/select/intro/",
+  "contentHTML": "\n<p>\n\tВ данном уроке мы изучим работу с\n\tтегом <code>select</code>, представляющим собой\n\tвыпадающий список. Если вы не умете работать\n\tс этим тегом на HTML, то для начала изучите\n\tего устройство в справочнике по этой ссылке:\n\t<a href=\"/ru/markup/manual/html/tag/select/\"><code>select</code></a>.\n</p>\n<p>\n\tДавайте посмотрим, как работать с этим тегом\n\tчерез JavaScript. Пусть у нас дан вот такой\n\tвыпадающий список:\n</p>\n<div>\n\t<code>&lt;select id=\"select\"&gt;\n\t&lt;option&gt;one&lt;/option&gt;\n\t&lt;option selected&gt;two&lt;/option&gt;\n\t&lt;option&gt;three&lt;/option&gt;\n&lt;/select&gt;</code>\n</div>\n<p>\n\tПолучим ссылку на селект в переменную:\n</p>\n<div>\n\t<code>let select = document.querySelector('#select');</code>\n</div>\n<p>\n\tДавайте теперь при изменении селекта выведем\n\tна экран текст выбранного пункта списка.\n\tДля этого нужно прочитать свойство value\n\tнашего селекта:\n</p>\n<div>\n\t<code>select.addEventListener('change', function(){\n\tconsole.log(this.value);\n});</code>\n</div>\n<div>\n\t<p>\n\t\tДан селект, абзац и кнопка. По клику на кнопку\n\t\tвыведите текст выбранного пункта списка в абзац.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tСделайте выпадающий список годов от <code>2020</code>\n\t\tдо <code>2030</code>. При выборе какого-нибудь\n\t\tпункта списка выведите сообщение о том, високосный\n\t\tэтот год или нет.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 400,
+  "title": "Работа с чекбоксами в JavaScript",
+  "topic": "Формы",
+  "inTopicNumber": 3,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/form/checkbox/",
+  "contentHTML": "\n<p>\n\tСейчас мы научимся работать с <a href=\"/ru/markup/manual/html/tag/input/checkbox/\">чекбоксами</a>.\n\tЧекбокс представляет собой специальную галочку,\n\tкоторая может находится в двух состояниях:\n\tотмечено и нет.\n</p>\n<p>\n\tЧекбокс создается следующим образом:\n</p>\n<div>\n\t<code>&lt;input type=\"checkbox\" id=\"elem\"&gt;</code>\n</div>\n<p>\n\tЧтобы сделать чекбокс отмеченным - ему нужно\n\tнаписать атрибут <code>checked</code>:\n</p>\n<div>\n\t<code>&lt;input type=\"checkbox\" checked id=\"elem\"&gt;</code>\n</div>\n<p>\n\tДавайте для примера узнаем состояние нашего\n\tчекбокса:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nconsole.log(elem.checked);</code>\n</div>\n<div>\n\t<p>\n\t\tДан чекбокс и две кнопки. По нажатию на первую\n\t\tкнопку установите чекбокс в отмеченное состояние,\n\t\tа по нажатию на вторую - в неотмеченное.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан чекбокс, кнопка и абзац. По нажатию на\n\t\tкнопку, если чекбокс отмечен, выведите в\n\t\tабзац слово <code>'привет'</code>, а если чекбокс\n\t\tне отмечен, то слово <code>'пока'</code>.\n\t</p>\n</div>\n"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 354,
+  "title": "Цепочки методов и свойств в JavaScript",
+  "topic": "Введение в DOM",
+  "inTopicNumber": 16,
+  "url": "https://code.mu/ru/javascript/book/prime/dom/basis/chaining/",
+  "contentHTML": "\n<p>\n\tПусть у нас есть инпут:\n</p>\n<div>\n\t<code>&lt;input id=\"elem\" value=\"text\"&gt;</code>\n</div>\n<p>\n\tДавайте выведем на экран текст инпута:\n</p>\n<div>\n\t<code>let elem = document.querySelector('#elem');\nconsole.log(elem.value); // выведет 'text'</code>\n</div>\n<p>\n\tКак вы видите, мы сначала получаем элемент\n\tпо его <code>id</code>, записываем этот элемент\n\tв переменную <code>elem</code>, а затем выводим\n\tна экран свойство <code>value</code> из этой переменной.\n</p>\n<p>\n\tНа самом деле можно не вводить переменную\n\t<code>elem</code>, а строить цепочку из точек таким\n\tобразом:\n</p>\n<div>\n\t<code>console.log( document.querySelector('#elem').value ); // выведет 'text'</code>\n</div>\n<p>\n\tТаким же образом - цепочкой - можно производить\n\tи перезапись атрибутов:\n</p>\n<div>\n\t<code>document.querySelector('#elem').value = 'www';</code>\n</div>\n<div>\n\t<p>\n\t\tДан следующий код:\n\t</p>\n\t<div>\n\t\t<code>&lt;img id=\"image\" src=\"avatar.png\"&gt;</code>\n\t\t<code>let image = document.querySelector('#image');\nconsole.log(image.src);</code>\n\t</div>\n\t<p>\n\t\tПеределайте приведенный выше код так, чтобы\n\t\tвместо введения переменной <code>image</code> использовалась\n\t\tцепочка.\n\t</p>\n</div>\n"
+}

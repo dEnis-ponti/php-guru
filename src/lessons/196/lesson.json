@@ -1,0 +1,8 @@
+{
+  "number": 196,
+  "title": "Граничные элементы в JavaScript",
+  "topic": "Стандартные методы",
+  "inTopicNumber": 11,
+  "url": "https://code.mu/ru/javascript/book/prime/inbuilt/array/boundary-elements/",
+  "contentHTML": "\n<div>\n\t<a href=\"/ru/javascript/manual/array/shift/\"><code>shift</code></a>\n\t<a href=\"/ru/javascript/manual/array/pop/\"><code>pop</code></a>\n\t<a href=\"/ru/javascript/manual/array/push/\"><code>push</code></a>\n\t<a href=\"/ru/javascript/manual/array/unshift/\"><code>unshift</code></a>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3]</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран первый элемент этого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3]</code>\n\t</div>\n\t<p>\n\t\tВыведите на экран последний элемент этого массива.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3]</code>\n\t</div>\n\t<p>\n\t\tДобавьте ему в конец элементы <code>4</code>, <code>5</code>,\n\t\t<code>6</code>.\n\t</p>\n</div>\n<div>\n\t<p>\n\t\tДан следующий массив:\n\t</p>\n\t<div>\n\t\t<code>[1, 2, 3]</code>\n\t</div>\n\t<p>\n\t\tДобавьте ему в начало элементы <code>4</code>,\n\t\t<code>5</code>, <code>6</code>.\n\t</p>\n</div>\n"
+}
