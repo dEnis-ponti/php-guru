@@ -6,7 +6,8 @@
   "scripts": {
     "predev": "node scripts/generate-index.js",
     "dev": "npm run predev && webpack serve",
-    "build": "npm run predev && webpack"
+    "build": "npm run predev && webpack",
+    "tutor": "php C:\\dev\\php-tutor-agent\\chat.php"
   },
   "keywords": ["javascript", "learn", "course", "tutorial", "beginner", "education", "coding"],
   "author": "Community Contributor",
