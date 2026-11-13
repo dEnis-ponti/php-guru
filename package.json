@@ -7,7 +7,7 @@
     "predev": "node scripts/generate-index.js",
     "dev": "npm run predev && webpack serve",
     "build": "npm run predev && webpack",
-    "tutor": "php C:\\dev\\php-tutor-agent\\chat.php"
+    "tutor": "\"C:\\Users\\dipan\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.4_Microsoft.Winget.Source_8wekyb3d8bbwe\\php.exe\" C:\\dev\\php-tutor-agent\\chat.php"
   },
   "keywords": ["javascript", "learn", "course", "tutorial", "beginner", "education", "coding"],
   "author": "Community Contributor",
