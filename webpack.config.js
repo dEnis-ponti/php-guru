@@ -18,6 +18,12 @@ module.exports = {
     port: 8080,
     open: true,
     hot: true,
+    watchFiles: ['src/lessons/**/*'],
+    // Мини-API: roadmap, чат GigaChat, бэкапы, переиндексация (scripts/dev-api.js)
+    setupMiddlewares: (middlewares, devServer) => {
+      require('./scripts/dev-api').attach(devServer);
+      return middlewares;
+    },
   },
   module: {
     rules: [

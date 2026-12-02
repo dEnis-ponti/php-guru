@@ -1,0 +1,357 @@
+// scripts/dev-api.js
+// Мини-API внутри webpack dev-server (без новых зависимостей).
+// Даёт фронту то, чего браузер не умеет: запись файлов (roadmap.json,
+// свои уроки, бэкапы) и прокси к GigaChat (секреты не попадают в бандл).
+//
+// Подключение: webpack.config.js → devServer.setupMiddlewares.
+
+const fs = require('fs');
+const path = require('path');
+const https = require('https');
+const { execSync } = require('child_process');
+
+const ROOT = path.join(__dirname, '..');
+const LESSONS_DIR = path.join(ROOT, 'src', 'lessons');
+const ROADMAP_FILE = path.join(ROOT, 'src', 'roadmap', 'roadmap.json');
+const KEYS_FILE = path.join(ROOT, 'api-keys.local.json');
+const BACKUPS_DIR = path.join(ROOT, 'backups');
+
+// ---------- утилиты ----------
+
+function sendJson(res, code, obj) {
+  const body = JSON.stringify(obj);
+  res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8' });
+  res.end(body);
+}
+
+function readBody(req) {
+  return new Promise((resolve, reject) => {
+    let data = '';
+    req.on('data', (c) => { data += c; if (data.length > 5e6) req.destroy(); });
+    req.on('end', () => {
+      try { resolve(data ? JSON.parse(data) : {}); }
+      catch (e) { reject(new Error('Невалидный JSON в теле запроса')); }
+    });
+    req.on('error', reject);
+  });
+}
+
+// HTTPS POST без проверки сертификата: серверы Сбера подписаны корневым
+// сертификатом Минцифры, которого нет в стандартном хранилище Node.
+function httpsPost(url, headers, body) {
+  return new Promise((resolve, reject) => {
+    const u = new URL(url);
+    const req = https.request(
+      {
+        hostname: u.hostname,
+        port: u.port || 443,
+        path: u.pathname + u.search,
+        method: 'POST',
+        headers,
+        rejectUnauthorized: false,
+        timeout: 60000,
+      },
+      (res) => {
+        let data = '';
+        res.on('data', (c) => (data += c));
+        res.on('end', () => resolve({ status: res.statusCode, body: data }));
+      }
+    );
+    req.on('error', reject);
+    req.on('timeout', () => req.destroy(new Error('timeout')));
+    req.write(body);
+    req.end();
+  });
+}
+
+function uuid() {
+  const d = require('crypto').randomBytes(16);
+  d[6] = (d[6] & 0x0f) | 0x40;
+  d[8] = (d[8] & 0x3f) | 0x80;
+  return d.toString('hex').replace(/(.{8})(.{4})(.{4})(.{4})(.{12})/, '$1-$2-$3-$4-$5');
+}
+
+// ---------- GigaChat ----------
+
+let gcToken = null; // { token, expires }
+
+function readKeys() {
+  if (!fs.existsSync(KEYS_FILE)) return null;
+  try { return JSON.parse(fs.readFileSync(KEYS_FILE, 'utf-8')).gigachat || null; }
+  catch { return null; }
+}
+
+async function gigachatToken(keys) {
+  if (gcToken && gcToken.expires > Date.now() + 60000) return gcToken.token;
+
+  const auth = Buffer.from(`${keys.client_id}:${keys.client_secret}`).toString('base64');
+  const r = await httpsPost(
+    'https://ngw.devices.sberbank.ru:9443/api/v2/oauth',
+    {
+      'Content-Type': 'application/x-www-form-urlencoded',
+      Accept: 'application/json',
+      RqUID: uuid(),
+      Authorization: `Basic ${auth}`,
+    },
+    `scope=${encodeURIComponent(keys.scope || 'GIGACHAT_API_PERS')}`
+  );
+  const data = JSON.parse(r.body);
+  if (!data.access_token) {
+    throw new Error(`GigaChat OAuth ${r.status}: ${r.body.slice(0, 300)}`);
+  }
+  gcToken = { token: data.access_token, expires: data.expires_at || Date.now() + 1740000 };
+  return gcToken.token;
+}
+
+// Текст урока для системного промпта (HTML → plain text)
+function lessonContext(lessonNumber) {
+  if (!lessonNumber) return null;
+  const file = path.join(LESSONS_DIR, String(lessonNumber), 'lesson.json');
+  if (!fs.existsSync(file)) return null;
+  try {
+    const l = JSON.parse(fs.readFileSync(file, 'utf-8'));
+    const text = String(l.contentHTML || '')
+      .replace(/<script[\s\S]*?<\/script>/gi, '')
+      .replace(/<style[\s\S]*?<\/style>/gi, '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 8000);
+    return { number: l.number, title: l.title, topic: l.topic, text };
+  } catch { return null; }
+}
+
+async function handleChat(req, res) {
+  const keys = readKeys();
+  if (!keys || !keys.client_id || !keys.client_secret) {
+    return sendJson(res, 400, {
+      error: 'Не заданы ключи GigaChat. Заполни api-keys.local.json (см. api-keys.local.json.example) или экран Настройки.',
+    });
+  }
+  const { messages, lessonNumber, model } = await readBody(req);
+  if (!Array.isArray(messages)) return sendJson(res, 400, { error: 'messages должен быть массивом' });
+
+  // Системный промпт: роль тьютора + текст выбранного урока
+  const lesson = lessonContext(lessonNumber);
+  const system = lesson
+    ? `Ты — наставник по PHP для начинающего. Ученик проходит урок №${lesson.number} «${lesson.title}» (тема: ${lesson.topic}). ` +
+      `Отвечай по-русски, кратко и по делу, приводи примеры кода на PHP. Опирайся на текст урока ниже; ` +
+      `если вопрос выходит за его рамки — ответь и мягко свяжи с темой урока.\n\nТекст урока:\n${lesson.text}`
+    : 'Ты — наставник по PHP для начинающего. Отвечай по-русски, кратко и по делу, приводи примеры кода на PHP.';
+
+  const fullMessages = [{ role: 'system', content: system }, ...messages];
+
+  try {
+    const token = await gigachatToken(keys);
+    const r = await httpsPost(
+      'https://gigachat.devices.sberbank.ru/api/v1/chat/completions',
+      { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      JSON.stringify({ model: model || keys.model || 'GigaChat', messages: fullMessages, stream: false })
+    );
+    const data = JSON.parse(r.body);
+    const content = data.choices?.[0]?.message?.content;
+    if (content == null) {
+      return sendJson(res, 502, { error: `GigaChat ${r.status}: ${r.body.slice(0, 300)}` });
+    }
+    sendJson(res, 200, { content, usage: data.usage || null });
+  } catch (e) {
+    sendJson(res, 502, { error: e.message });
+  }
+}
+
+// ---------- roadmap ----------
+
+// Автогенерация узлов из тем уроков (grid), если roadmap.json ещё нет
+function autoRoadmap() {
+  const topics = new Map(); // topic -> min lesson number
+  for (const dir of fs.readdirSync(LESSONS_DIR)) {
+    const file = path.join(LESSONS_DIR, dir, 'lesson.json');
+    if (!/^\d+$/.test(dir) || !fs.existsSync(file)) continue;
+    try {
+      const l = JSON.parse(fs.readFileSync(file, 'utf-8'));
+      const topic = l.topic || 'Без темы';
+      const n = Number(l.number ?? dir);
+      if (!topics.has(topic) || n < topics.get(topic)) topics.set(topic, n);
+    } catch { /* пропускаем битые */ }
+  }
+  const sorted = [...topics.entries()].sort((a, b) => a[1] - b[1]);
+  const COLS = 4, W = 220, H = 90, X0 = 40, Y0 = 40;
+  const nodes = sorted.map(([topic], i) => ({
+    id: 'topic-' + topic.toLowerCase().replace(/[^a-zа-яё0-9]+/giu, '-'),
+    title: topic,
+    topic,
+    x: X0 + (i % COLS) * W,
+    y: Y0 + Math.floor(i / COLS) * H,
+    custom: false,
+  }));
+  // связи «по порядку изучения»
+  const edges = nodes.slice(1).map((n, i) => ({ a: nodes[i].id, b: n.id }));
+  return { version: 1, nodes, edges };
+}
+
+function handleGetRoadmap(req, res) {
+  if (fs.existsSync(ROADMAP_FILE)) {
+    try {
+      return sendJson(res, 200, JSON.parse(fs.readFileSync(ROADMAP_FILE, 'utf-8')));
+    } catch { /* упадём в автогенерацию */ }
+  }
+  sendJson(res, 200, autoRoadmap());
+}
+
+async function handlePutRoadmap(req, res) {
+  const data = await readBody(req);
+  if (!Array.isArray(data.nodes) || !Array.isArray(data.edges)) {
+    return sendJson(res, 400, { error: 'Ожидается {version, nodes[], edges[]}' });
+  }
+  data.version = 1;
+  fs.mkdirSync(path.dirname(ROADMAP_FILE), { recursive: true });
+  fs.writeFileSync(ROADMAP_FILE, JSON.stringify(data, null, 2), 'utf-8');
+  sendJson(res, 200, { ok: true, nodes: data.nodes.length, edges: data.edges.length });
+}
+
+// ---------- уроки ----------
+
+function reindex() {
+  execSync('node scripts/generate-index.js', { cwd: ROOT, stdio: 'pipe' });
+}
+
+async function handleCreateLesson(req, res) {
+  const { title, topic, contentHTML, notes } = await readBody(req);
+  if (!title || !String(title).trim()) return sendJson(res, 400, { error: 'Нужен title' });
+
+  // следующий свободный номер
+  let max = 0;
+  for (const dir of fs.readdirSync(LESSONS_DIR)) {
+    if (/^\d+$/.test(dir)) max = Math.max(max, Number(dir));
+  }
+  const number = max + 1;
+
+  const dir = path.join(LESSONS_DIR, String(number));
+  fs.mkdirSync(dir, { recursive: true });
+  const lesson = {
+    number,
+    title: String(title).trim(),
+    topic: String(topic || 'Мои уроки').trim(),
+    inTopicNumber: 1,
+    url: null,
+    contentHTML: contentHTML || '',
+    custom: true,
+  };
+  fs.writeFileSync(path.join(dir, 'lesson.json'), JSON.stringify(lesson, null, 2), 'utf-8');
+  fs.writeFileSync(path.join(dir, 'notes.md'), `# ${lesson.title}\n\n${notes || '<!-- Ваши заметки -->\n'}`, 'utf-8');
+
+  try { reindex(); } catch (e) { /* индекс пересоберётся при следующем dev-запуске */ }
+
+  sendJson(res, 200, { ok: true, number, topic: lesson.topic });
+}
+
+// ---------- бэкапы / статус ----------
+
+function handleBackup(req, res) {
+  const stamp = new Date().toISOString().replace(/[:T]/g, '-').slice(0, 16);
+  const name = `lessons-${stamp}`;
+  const dest = path.join(BACKUPS_DIR, name);
+  fs.cpSync(LESSONS_DIR, dest, { recursive: true });
+  sendJson(res, 200, { ok: true, name });
+}
+
+function dirSize(dir) {
+  let size = 0;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, entry.name);
+    if (entry.isDirectory()) size += dirSize(p);
+    else size += fs.statSync(p).size;
+  }
+  return size;
+}
+
+function handleBackups(req, res) {
+  const list = fs.existsSync(BACKUPS_DIR)
+    ? fs.readdirSync(BACKUPS_DIR)
+        .filter((d) => fs.statSync(path.join(BACKUPS_DIR, d)).isDirectory())
+        .sort()
+        .reverse()
+        .map((name) => {
+          const dir = path.join(BACKUPS_DIR, name);
+          const lessonsCount = fs.readdirSync(dir).filter((d) => /^\d+$/.test(d)).length;
+          return {
+            name,
+            lessonsCount,
+            size: dirSize(dir),
+            created: fs.statSync(dir).mtime.toISOString(),
+          };
+        })
+    : [];
+  sendJson(res, 200, { backups: list });
+}
+
+function handleStatus(req, res) {
+  let lessons = 0, topics = new Set();
+  for (const dir of fs.readdirSync(LESSONS_DIR)) {
+    const file = path.join(LESSONS_DIR, dir, 'lesson.json');
+    if (/^\d+$/.test(dir) && fs.existsSync(file)) {
+      lessons++;
+      try { topics.add(JSON.parse(fs.readFileSync(file, 'utf-8')).topic || 'Без темы'); } catch {}
+    }
+  }
+  const indexFile = path.join(ROOT, 'dist', 'lessons', '_index.json');
+  sendJson(res, 200, {
+    lessons,
+    topics: topics.size,
+    indexDate: fs.existsSync(indexFile) ? fs.statSync(indexFile).mtime.toISOString() : null,
+    keysConfigured: Boolean(readKeys()?.client_id),
+    roadmapExists: fs.existsSync(ROADMAP_FILE),
+  });
+}
+
+async function handleSaveKeys(req, res) {
+  const { client_id, client_secret, scope, model } = await readBody(req);
+  if (!client_id || !client_secret) return sendJson(res, 400, { error: 'Нужны client_id и client_secret' });
+  fs.writeFileSync(KEYS_FILE, JSON.stringify({
+    gigachat: {
+      client_id: String(client_id).trim(),
+      client_secret: String(client_secret).trim(),
+      scope: scope || 'GIGACHAT_API_PERS',
+      model: model || 'GigaChat',
+    },
+  }, null, 2), 'utf-8');
+  gcToken = null; // сброс кэша токена
+  sendJson(res, 200, { ok: true });
+}
+
+// ---------- роутер ----------
+
+const routes = {
+  'GET /api/status': handleStatus,
+  'GET /api/roadmap': handleGetRoadmap,
+  'PUT /api/roadmap': handlePutRoadmap,
+  'POST /api/lessons': handleCreateLesson,
+  'POST /api/chat': handleChat,
+  'GET /api/keys': (req, res) => sendJson(res, 200, { configured: Boolean(readKeys()?.client_id) }),
+  'POST /api/keys': handleSaveKeys,
+  'POST /api/backup': handleBackup,
+  'GET /api/backups': handleBackups,
+  'POST /api/reindex': (req, res) => {
+    try {
+      reindex();
+      const indexFile = path.join(ROOT, 'dist', 'lessons', '_index.json');
+      const lessonsCount = fs.existsSync(indexFile)
+        ? JSON.parse(fs.readFileSync(indexFile, 'utf-8')).length
+        : 0;
+      sendJson(res, 200, { ok: true, lessonsCount });
+    } catch (e) { sendJson(res, 500, { error: e.message }); }
+  },
+};
+
+function attach(devServer) {
+  devServer.app.use('/api', (req, res) => {
+    const handler = routes[`${req.method} /api${req.path}`];
+    if (!handler) return sendJson(res, 404, { error: `Нет маршрута ${req.method} /api${req.path}` });
+    Promise.resolve(handler(req, res)).catch((e) => sendJson(res, 500, { error: e.message }));
+  });
+  console.log('[dev-api] /api/* endpoints подключены');
+}
+
+module.exports = { attach };
