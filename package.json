@@ -1,7 +1,7 @@
 {
-  "name": "code-guru",
-  "version": "1.0.0",
-  "description": "Интерактивный курс по изучению JavaScript для начинающих. Основы, DOM, события, работа с данными и многое другое. Практические уроки и упражнения.",
+  "name": "php-guru",
+  "version": "2.0.0",
+  "description": "Интерактивная рабочая тетрадь по PHP: уроки с code.mu, roadmap технологии, ИИ-тьютор (Yandex AI Studio / GigaChat), бэкапы и прогресс обучения.",
   "main": "index.js",
   "scripts": {
     "predev": "node scripts/generate-index.js",
@@ -9,12 +9,22 @@
     "build": "npm run predev && webpack",
     "tutor": "\"C:\\Users\\dipan\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.4_Microsoft.Winget.Source_8wekyb3d8bbwe\\php.exe\" C:\\dev\\php-tutor-agent\\chat.php"
   },
-  "keywords": ["javascript", "learn", "course", "tutorial", "beginner", "education", "coding"],
-  "author": "Community Contributor",
-  "homepage": "https://github.com/username/code-guru#readme",
+  "keywords": [
+    "php",
+    "learn",
+    "course",
+    "tutorial",
+    "roadmap",
+    "ai-tutor",
+    "yandexgpt",
+    "gigachat",
+    "education"
+  ],
+  "author": "dEnis-ponti",
+  "homepage": "https://github.com/dEnis-ponti/php-guru#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/username/code-guru.git"
+    "url": "https://github.com/dEnis-ponti/php-guru.git"
   },
   "license": "ISC",
   "devDependencies": {
