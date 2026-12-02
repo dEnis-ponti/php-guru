@@ -25,6 +25,9 @@ export default async function renderSettings(root) {
           <label>Client Secret
             <input type="password" id="key-client-secret" autocomplete="off" />
           </label>
+          <label>Authorization Key <small>(проще всего: одна строка из кнопки «Получить ключ» — тогда Client ID/Secret можно оставить пустыми)</small>
+            <input type="password" id="key-auth-key" autocomplete="off" />
+          </label>
           <label>Scope
             <select id="key-scope">
               <option value="GIGACHAT_API_PERS">GIGACHAT_API_PERS (физлицо)</option>
@@ -94,6 +97,7 @@ export default async function renderSettings(root) {
       await api.saveKeys({
         client_id: $('#key-client-id').value.trim(),
         client_secret: $('#key-client-secret').value.trim(),
+        auth_key: $('#key-auth-key').value.trim(),
         scope: $('#key-scope').value,
         model: $('#key-model').value,
       });

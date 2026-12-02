@@ -84,7 +84,10 @@ function readKeys() {
 async function gigachatToken(keys) {
   if (gcToken && gcToken.expires > Date.now() + 60000) return gcToken.token;
 
-  const auth = Buffer.from(`${keys.client_id}:${keys.client_secret}`).toString('base64');
+  // Готовый Authorization Key из личного кабинета или base64(client_id:client_secret)
+  const auth = keys.auth_key
+    ? String(keys.auth_key).trim()
+    : Buffer.from(`${keys.client_id}:${keys.client_secret}`).toString('base64');
   const r = await httpsPost(
     'https://ngw.devices.sberbank.ru:9443/api/v2/oauth',
     {
@@ -125,7 +128,7 @@ function lessonContext(lessonNumber) {
 
 async function handleChat(req, res) {
   const keys = readKeys();
-  if (!keys || !keys.client_id || !keys.client_secret) {
+  if (!keys || (!keys.auth_key && (!keys.client_id || !keys.client_secret))) {
     return sendJson(res, 400, {
       error: 'Не заданы ключи GigaChat. Заполни api-keys.local.json (см. api-keys.local.json.example) или экран Настройки.',
     });
@@ -146,7 +149,8 @@ async function handleChat(req, res) {
   try {
     const token = await gigachatToken(keys);
     const r = await httpsPost(
-      'https://gigachat.devices.sberbank.ru/api/v1/chat/completions',
+      // Целевой URL для новых подключений (с 17.07.2026): api.giga.chat
+      'https://api.giga.chat/v1/chat/completions',
       { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
       JSON.stringify({ model: model || keys.model || 'GigaChat', messages: fullMessages, stream: false })
     );
@@ -301,18 +305,22 @@ function handleStatus(req, res) {
     lessons,
     topics: topics.size,
     indexDate: fs.existsSync(indexFile) ? fs.statSync(indexFile).mtime.toISOString() : null,
-    keysConfigured: Boolean(readKeys()?.client_id),
+    keysConfigured: (() => { const k = readKeys(); return Boolean(k && (k.auth_key || k.client_id)); })(),
     roadmapExists: fs.existsSync(ROADMAP_FILE),
   });
 }
 
 async function handleSaveKeys(req, res) {
-  const { client_id, client_secret, scope, model } = await readBody(req);
-  if (!client_id || !client_secret) return sendJson(res, 400, { error: 'Нужны client_id и client_secret' });
+  const { client_id, client_secret, auth_key, scope, model } = await readBody(req);
+  const hasPair = client_id && client_secret;
+  if (!hasPair && !auth_key) {
+    return sendJson(res, 400, { error: 'Нужны client_id + client_secret ИЛИ готовый Authorization Key' });
+  }
   fs.writeFileSync(KEYS_FILE, JSON.stringify({
     gigachat: {
-      client_id: String(client_id).trim(),
-      client_secret: String(client_secret).trim(),
+      client_id: String(client_id || '').trim(),
+      client_secret: String(client_secret || '').trim(),
+      auth_key: String(auth_key || '').trim(),
       scope: scope || 'GIGACHAT_API_PERS',
       model: model || 'GigaChat',
     },
@@ -329,7 +337,10 @@ const routes = {
   'PUT /api/roadmap': handlePutRoadmap,
   'POST /api/lessons': handleCreateLesson,
   'POST /api/chat': handleChat,
-  'GET /api/keys': (req, res) => sendJson(res, 200, { configured: Boolean(readKeys()?.client_id) }),
+  'GET /api/keys': (req, res) => {
+    const k = readKeys();
+    return sendJson(res, 200, { configured: Boolean(k && (k.auth_key || k.client_id)) });
+  },
   'POST /api/keys': handleSaveKeys,
   'POST /api/backup': handleBackup,
   'GET /api/backups': handleBackups,

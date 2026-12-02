@@ -1,7 +1,8 @@
 {
   "gigachat": {
-    "client_id": "ВСТАВЬ_client_id_с_developers.sber.ru",
-    "client_secret": "ВСТАВЬ_client_secret",
+    "auth_key": "ВСТАВЬ_Authorization_Key_из_личного_кабинета (проще всего)",
+    "client_id": "",
+    "client_secret": "",
     "scope": "GIGACHAT_API_PERS",
     "model": "GigaChat"
   }
