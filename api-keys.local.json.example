@@ -1,6 +1,12 @@
 {
+  "provider": "yandex",
+  "yandex": {
+    "api_key": "ВСТАВЬ_secret_API-ключа_сервисного_аккаунта",
+    "folder_id": "ВСТАВЬ_идентификатор_каталога_b1g...",
+    "model": "yandexgpt-lite/latest"
+  },
   "gigachat": {
-    "auth_key": "ВСТАВЬ_Authorization_Key_из_личного_кабинета (проще всего)",
+    "auth_key": "",
     "client_id": "",
     "client_secret": "",
     "scope": "GIGACHAT_API_PERS",

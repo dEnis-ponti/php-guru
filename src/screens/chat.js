@@ -168,7 +168,7 @@ export default async function renderChat(root, lessonParam) {
     } catch (err) {
       history.push({
         role: 'assistant',
-        content: `⚠️ Ошибка: ${err.message}\n\nПроверьте ключи GigaChat на экране «Настройки».`,
+        content: `⚠️ Ошибка: ${err.message}\n\nПроверьте ключи на экране «Настройки».`,
       });
     }
     saveHistory();

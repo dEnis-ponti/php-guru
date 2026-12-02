@@ -75,10 +75,24 @@ function uuid() {
 
 let gcToken = null; // { token, expires }
 
-function readKeys() {
+function readAllKeys() {
   if (!fs.existsSync(KEYS_FILE)) return null;
-  try { return JSON.parse(fs.readFileSync(KEYS_FILE, 'utf-8')).gigachat || null; }
+  try { return JSON.parse(fs.readFileSync(KEYS_FILE, 'utf-8')); }
   catch { return null; }
+}
+
+function readKeys() {
+  return readAllKeys()?.gigachat || null;
+}
+
+// Активный провайдер: явный выбор в файле ключей, иначе — кто настроен
+function activeProvider(all) {
+  if (!all) return null;
+  if (all.provider) return all.provider;
+  if (all.yandex?.api_key) return 'yandex';
+  const g = all.gigachat;
+  if (g && (g.auth_key || (g.client_id && g.client_secret))) return 'gigachat';
+  return null;
 }
 
 async function gigachatToken(keys) {
@@ -127,10 +141,11 @@ function lessonContext(lessonNumber) {
 }
 
 async function handleChat(req, res) {
-  const keys = readKeys();
-  if (!keys || (!keys.auth_key && (!keys.client_id || !keys.client_secret))) {
+  const all = readAllKeys();
+  const provider = activeProvider(all);
+  if (!provider) {
     return sendJson(res, 400, {
-      error: 'Не заданы ключи GigaChat. Заполни api-keys.local.json (см. api-keys.local.json.example) или экран Настройки.',
+      error: 'Не заданы ключи. Заполни api-keys.local.json (см. api-keys.local.json.example) или экран Настройки (Яндекс или GigaChat).',
     });
   }
   const { messages, lessonNumber, model } = await readBody(req);
@@ -147,22 +162,52 @@ async function handleChat(req, res) {
   const fullMessages = [{ role: 'system', content: system }, ...messages];
 
   try {
-    const token = await gigachatToken(keys);
-    const r = await httpsPost(
-      // Целевой URL для новых подключений (с 17.07.2026): api.giga.chat
-      'https://api.giga.chat/v1/chat/completions',
-      { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-      JSON.stringify({ model: model || keys.model || 'GigaChat', messages: fullMessages, stream: false })
-    );
-    const data = JSON.parse(r.body);
-    const content = data.choices?.[0]?.message?.content;
-    if (content == null) {
-      return sendJson(res, 502, { error: `GigaChat ${r.status}: ${r.body.slice(0, 300)}` });
+    if (provider === 'yandex') {
+      return await chatYandex(all.yandex, fullMessages, model, res);
     }
-    sendJson(res, 200, { content, usage: data.usage || null });
+    return await chatGigachat(all.gigachat, fullMessages, model, res);
   } catch (e) {
     sendJson(res, 502, { error: e.message });
   }
+}
+
+// Yandex AI Studio: OpenAI-совместимый endpoint, Bearer API-ключ,
+// модель — URI вида gpt://<folder_id>/<модель>/latest
+async function chatYandex(keys, messages, model, res) {
+  if (!keys?.api_key || !keys?.folder_id) {
+    return sendJson(res, 400, { error: 'Для Яндекса нужны api_key и folder_id (экран Настройки).' });
+  }
+  const modelUri = `gpt://${keys.folder_id}/${model || keys.model || 'yandexgpt-lite/latest'}`;
+  const r = await httpsPost(
+    'https://llm.api.cloud.yandex.net/v1/chat/completions',
+    { 'Content-Type': 'application/json', Authorization: `Bearer ${keys.api_key}` },
+    JSON.stringify({ model: modelUri, messages, stream: false })
+  );
+  const data = JSON.parse(r.body);
+  const content = data.choices?.[0]?.message?.content;
+  if (content == null) {
+    return sendJson(res, 502, { error: `Yandex ${r.status}: ${r.body.slice(0, 300)}` });
+  }
+  sendJson(res, 200, { content, usage: data.usage || null, provider: 'yandex' });
+}
+
+async function chatGigachat(keys, messages, model, res) {
+  if (!keys || (!keys.auth_key && (!keys.client_id || !keys.client_secret))) {
+    return sendJson(res, 400, { error: 'Не заданы ключи GigaChat (экран Настройки).' });
+  }
+  const token = await gigachatToken(keys);
+  const r = await httpsPost(
+    // Целевой URL для новых подключений (с 17.07.2026): api.giga.chat
+    'https://api.giga.chat/v1/chat/completions',
+    { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    JSON.stringify({ model: model || keys.model || 'GigaChat', messages, stream: false })
+  );
+  const data = JSON.parse(r.body);
+  const content = data.choices?.[0]?.message?.content;
+  if (content == null) {
+    return sendJson(res, 502, { error: `GigaChat ${r.status}: ${r.body.slice(0, 300)}` });
+  }
+  sendJson(res, 200, { content, usage: data.usage || null, provider: 'gigachat' });
 }
 
 // ---------- roadmap ----------
@@ -305,28 +350,47 @@ function handleStatus(req, res) {
     lessons,
     topics: topics.size,
     indexDate: fs.existsSync(indexFile) ? fs.statSync(indexFile).mtime.toISOString() : null,
-    keysConfigured: (() => { const k = readKeys(); return Boolean(k && (k.auth_key || k.client_id)); })(),
+    keysConfigured: Boolean(activeProvider(readAllKeys())),
+    provider: activeProvider(readAllKeys()),
     roadmapExists: fs.existsSync(ROADMAP_FILE),
   });
 }
 
 async function handleSaveKeys(req, res) {
-  const { client_id, client_secret, auth_key, scope, model } = await readBody(req);
-  const hasPair = client_id && client_secret;
-  if (!hasPair && !auth_key) {
-    return sendJson(res, 400, { error: 'Нужны client_id + client_secret ИЛИ готовый Authorization Key' });
-  }
-  fs.writeFileSync(KEYS_FILE, JSON.stringify({
-    gigachat: {
+  const body = await readBody(req);
+  const provider = body.provider === 'gigachat' ? 'gigachat' : 'yandex';
+
+  const current = readAllKeys() || {};
+  const out = { ...current, provider };
+
+  if (provider === 'yandex') {
+    const { api_key, folder_id, model } = body;
+    if (!api_key || !folder_id) {
+      return sendJson(res, 400, { error: 'Для Яндекса нужны API-ключ и Folder ID' });
+    }
+    out.yandex = {
+      api_key: String(api_key).trim(),
+      folder_id: String(folder_id).trim(),
+      model: model || 'yandexgpt-lite/latest',
+    };
+  } else {
+    const { client_id, client_secret, auth_key, scope, model } = body;
+    const hasPair = client_id && client_secret;
+    if (!hasPair && !auth_key) {
+      return sendJson(res, 400, { error: 'Нужны client_id + client_secret ИЛИ готовый Authorization Key' });
+    }
+    out.gigachat = {
       client_id: String(client_id || '').trim(),
       client_secret: String(client_secret || '').trim(),
       auth_key: String(auth_key || '').trim(),
       scope: scope || 'GIGACHAT_API_PERS',
       model: model || 'GigaChat',
-    },
-  }, null, 2), 'utf-8');
+    };
+  }
+
+  fs.writeFileSync(KEYS_FILE, JSON.stringify(out, null, 2), 'utf-8');
   gcToken = null; // сброс кэша токена
-  sendJson(res, 200, { ok: true });
+  sendJson(res, 200, { ok: true, provider });
 }
 
 // ---------- роутер ----------
@@ -338,8 +402,11 @@ const routes = {
   'POST /api/lessons': handleCreateLesson,
   'POST /api/chat': handleChat,
   'GET /api/keys': (req, res) => {
-    const k = readKeys();
-    return sendJson(res, 200, { configured: Boolean(k && (k.auth_key || k.client_id)) });
+    const all = readAllKeys();
+    return sendJson(res, 200, {
+      configured: Boolean(activeProvider(all)),
+      provider: activeProvider(all),
+    });
   },
   'POST /api/keys': handleSaveKeys,
   'POST /api/backup': handleBackup,
