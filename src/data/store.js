@@ -2,6 +2,7 @@
 import { api } from './api.js';
 
 let lessonsCache = null;
+let ytLessonsCache = null;
 let roadmapCache = null;
 
 export async function getLessons(force = false) {
@@ -12,9 +13,22 @@ export async function getLessons(force = false) {
   return lessonsCache;
 }
 
-export async function getLesson(number) {
+export async function getYtLessons(force = false) {
+  if (ytLessonsCache && !force) return ytLessonsCache;
+  const res = await fetch('./lessons-yt/_index.json');
+  if (!res.ok) throw new Error('Не удалось загрузить lessons-yt/_index.json');
+  ytLessonsCache = await res.json();
+  return ytLessonsCache;
+}
+
+// Универсальная ссылка на урок: 5 (code.mu) или "yt:5" (YouTube-курс)
+export async function getLesson(ref) {
+  if (String(ref).startsWith('yt:')) {
+    const n = String(ref).slice(3);
+    return (await getYtLessons()).find((l) => l.number == n) || null;
+  }
   const lessons = await getLessons();
-  return lessons.find((l) => l.number == number) || null;
+  return lessons.find((l) => l.number == ref) || null;
 }
 
 export async function getRoadmap(force = false) {
@@ -29,7 +43,13 @@ export function setRoadmapCache(roadmap) {
 
 export function invalidate() {
   lessonsCache = null;
+  ytLessonsCache = null;
   roadmapCache = null;
+}
+
+// Ключ прогресса: "5" для code.mu, "yt:5" для YouTube-курса
+export function progressKey(lesson) {
+  return lesson.source === 'youtube' ? `yt:${lesson.number}` : String(lesson.number);
 }
 
 // Порядок тем для экрана уроков — из roadmap (по координатам узлов с темой),
@@ -51,15 +71,15 @@ const DONE_KEY = 'completedLessons';
 
 export function getCompleted() {
   try {
-    return new Set(JSON.parse(localStorage.getItem(DONE_KEY) || '[]'));
+    return new Set((JSON.parse(localStorage.getItem(DONE_KEY) || '[]')).map(String));
   } catch (_) {
     return new Set();
   }
 }
 
-export function toggleCompleted(number) {
+export function toggleCompleted(key) {
   const done = getCompleted();
-  const key = Number(number);
+  key = String(key);
   if (done.has(key)) done.delete(key);
   else done.add(key);
   localStorage.setItem(DONE_KEY, JSON.stringify([...done]));

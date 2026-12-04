@@ -40,8 +40,9 @@ module.exports = {
     }),
     new CopyPlugin({
       patterns: [
-        { from: 'src/lessons', to: 'lessons' },   // уроки
-        { from: 'src/style.css', to: 'style.css' }, // CSS
+        { from: 'src/lessons', to: 'lessons' },       // уроки code.mu
+        { from: 'src/lessons-yt', to: 'lessons-yt' }, // YouTube-курс
+        { from: 'src/style.css', to: 'style.css' },   // CSS
       ],
     }),
   ],

@@ -12,6 +12,7 @@ const { execSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..');
 const LESSONS_DIR = path.join(ROOT, 'src', 'lessons');
+const LESSONS_YT_DIR = path.join(ROOT, 'src', 'lessons-yt');
 const ROADMAP_FILE = path.join(ROOT, 'src', 'roadmap', 'roadmap.json');
 const KEYS_FILE = path.join(ROOT, 'api-keys.local.json');
 const BACKUPS_DIR = path.join(ROOT, 'backups');
@@ -121,9 +122,13 @@ async function gigachatToken(keys) {
 }
 
 // Текст урока для системного промпта (HTML → plain text)
-function lessonContext(lessonNumber) {
-  if (!lessonNumber) return null;
-  const file = path.join(LESSONS_DIR, String(lessonNumber), 'lesson.json');
+// ref: "101" (code.mu, src/lessons) или "yt:5" (YouTube-курс, src/lessons-yt)
+function lessonContext(ref) {
+  if (!ref) return null;
+  const isYt = String(ref).startsWith('yt:');
+  const n = isYt ? String(ref).slice(3) : String(ref);
+  const dir = path.join(isYt ? LESSONS_YT_DIR : LESSONS_DIR, isYt ? n.padStart(3, '0') : n);
+  const file = path.join(dir, 'lesson.json');
   if (!fs.existsSync(file)) return null;
   try {
     const l = JSON.parse(fs.readFileSync(file, 'utf-8'));
@@ -136,7 +141,13 @@ function lessonContext(lessonNumber) {
       .replace(/\s+/g, ' ')
       .trim()
       .slice(0, 8000);
-    return { number: l.number, title: l.title, topic: l.topic, text };
+    return {
+      number: l.code || l.number,
+      title: l.title,
+      topic: l.topic,
+      videoUrl: l.source === 'youtube' ? l.url : null,
+      text,
+    };
   } catch { return null; }
 }
 
@@ -154,9 +165,13 @@ async function handleChat(req, res) {
   // Системный промпт: роль тьютора + текст выбранного урока
   const lesson = lessonContext(lessonNumber);
   const system = lesson
-    ? `Ты — наставник по PHP для начинающего. Ученик проходит урок №${lesson.number} «${lesson.title}» (тема: ${lesson.topic}). ` +
-      `Отвечай по-русски, кратко и по делу, приводи примеры кода на PHP. Опирайся на текст урока ниже; ` +
-      `если вопрос выходит за его рамки — ответь и мягко свяжи с темой урока.\n\nТекст урока:\n${lesson.text}`
+    ? `Ты — наставник по PHP для начинающего. Ученик проходит урок «${lesson.title}» (${lesson.topic}). ` +
+      (lesson.videoUrl
+        ? `Это видеоурок с YouTube (${lesson.videoUrl}) — ученик смотрит ролик, а ты помогаешь разобраться. ` : '') +
+      `Отвечай по-русски, кратко и по делу, приводи примеры кода на PHP. ` +
+      (lesson.text
+        ? `Опирайся на материал урока ниже; если вопрос выходит за его рамки — ответь и мягко свяжи с темой урока.\n\nМатериал урока:\n${lesson.text}`
+        : `Текст урока недоступен — опирайся на название и тему, отвечай по существу вопроса.`)
     : 'Ты — наставник по PHP для начинающего. Отвечай по-русски, кратко и по делу, приводи примеры кода на PHP.';
 
   const fullMessages = [{ role: 'system', content: system }, ...messages];

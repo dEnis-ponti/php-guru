@@ -41,7 +41,7 @@ export default async function renderRoadmap(root) {
   function topicProgress(topic) {
     const list = lessons.filter((l) => l.topic === topic);
     if (!list.length) return null;
-    const passed = list.filter((l) => done.has(Number(l.number))).length;
+    const passed = list.filter((l) => done.has(String(l.number))).length;
     return { passed, total: list.length };
   }
 

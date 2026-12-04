@@ -1,12 +1,18 @@
-// src/screens/lessons.js — экран уроков (группировка по темам из roadmap)
-import { getLessons, getRoadmap, topicOrder, getCompleted, toggleCompleted } from '../data/store.js';
+// src/screens/lessons.js — экран уроков: code.mu + YouTube-курс (переключатель источника)
+import { getLessons, getYtLessons, getRoadmap, topicOrder, getCompleted, toggleCompleted, progressKey } from '../data/store.js';
 
 const wampVH = 'http://php-guru';
 
-export default async function renderLessons(root, openLessonId) {
+const SOURCES = {
+  codemu: { label: '📘 code.mu', indexDir: 'lessons', pad: 2 },
+  youtube: { label: '▶️ YouTube', indexDir: 'lessons-yt', pad: 3 },
+};
+
+export default async function renderLessons(root, openRef) {
   root.innerHTML = `
     <nav id="sidebar">
       <h2>Содержание</h2>
+      <div class="source-toggle" id="source-toggle"></div>
       <ul id="lesson-list"></ul>
     </nav>
     <main id="content">
@@ -19,43 +25,76 @@ export default async function renderLessons(root, openLessonId) {
 
   const lessonListEl = root.querySelector('#lesson-list');
   const lessonViewEl = root.querySelector('#lesson-view');
+  const toggleEl = root.querySelector('#source-toggle');
 
-  const [lessons, roadmap] = await Promise.all([
+  // Источник: из открытого урока, из localStorage, по умолчанию code.mu
+  let source = 'codemu';
+  if (String(openRef || '').startsWith('yt:')) source = 'youtube';
+  else if (!openRef) source = localStorage.getItem('lessonSource') || 'codemu';
+
+  const [codemuLessons, ytLessons, roadmap] = await Promise.all([
     getLessons(),
-    getRoadmap().catch(() => null), // roadmap не критичен
+    getYtLessons().catch(() => []),
+    getRoadmap().catch(() => null),
   ]);
 
-  const order = topicOrder(lessons, roadmap);
+  function lessonsOf(src) {
+    return src === 'youtube' ? ytLessons : codemuLessons;
+  }
 
-  // Группируем уроки по topic
-  const grouped = lessons.reduce((acc, lesson) => {
-    if (!acc[lesson.topic]) acc[lesson.topic] = [];
-    acc[lesson.topic].push(lesson);
-    return acc;
-  }, {});
+  // Порядок тем: code.mu — из roadmap, YouTube — порядок секций в outline
+  function orderedTopics(src, grouped) {
+    if (src === 'youtube') return Object.keys(grouped); // уже в порядке outline
+    const order = topicOrder(codemuLessons, roadmap);
+    return Object.keys(grouped).sort((a, b) => {
+      const ia = order.indexOf(a);
+      const ib = order.indexOf(b);
+      if (ia === -1 && ib === -1) return a.localeCompare(b);
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    });
+  }
 
-  const sortedTopics = Object.keys(grouped).sort((a, b) => {
-    const ia = order.indexOf(a);
-    const ib = order.indexOf(b);
-    if (ia === -1 && ib === -1) return a.localeCompare(b);
-    if (ia === -1) return 1;
-    if (ib === -1) return -1;
-    return ia - ib;
-  });
+  function renderToggle() {
+    toggleEl.innerHTML = Object.entries(SOURCES)
+      .map(([key, s]) => `<button class="source-btn ${key === source ? 'active' : ''}" data-source="${key}">${s.label}</button>`)
+      .join('');
+    toggleEl.querySelectorAll('.source-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        source = btn.dataset.source;
+        localStorage.setItem('lessonSource', source);
+        renderToggle();
+        renderList();
+        lessonViewEl.innerHTML = '<h1>Выберите урок</h1><p>Нажмите на урок в левой панели, чтобы начать.</p>';
+      });
+    });
+  }
 
   function renderList() {
+    const lessons = lessonsOf(source);
     const done = getCompleted();
 
-    lessonListEl.innerHTML = sortedTopics.map((topic) => {
-      const id = topic.toLowerCase().replace(/\s+/g, '-');
+    const grouped = lessons.reduce((acc, lesson) => {
+      if (!acc[lesson.topic]) acc[lesson.topic] = [];
+      acc[lesson.topic].push(lesson);
+      return acc;
+    }, {});
+
+    lessonListEl.innerHTML = orderedTopics(source, grouped).map((topic) => {
+      const id = topic.toLowerCase().replace(/[^a-zа-яё0-9]+/giu, '-');
       const lessonsHTML = grouped[topic]
         .map((lesson) => {
-          const isDone = done.has(Number(lesson.number));
+          const key = progressKey(lesson);
+          const isDone = done.has(key);
+          const label = lesson.code
+            ? `<strong>${lesson.code}</strong> ${escapeHtml(lesson.title)}`
+            : `<strong>${String(lesson.number).padStart(2, '0')}</strong> ${lesson.title || '<<БЕЗ НАЗВАНИЯ>>'}`;
           return `
             <li class="lesson-item">
-              <a href="#/lessons/${lesson.number}" data-id="${lesson.number}">
-                <span class="lesson-done ${isDone ? 'done' : ''}" data-done-id="${lesson.number}" title="Отметить пройденным">${isDone ? '✔' : '○'}</span>
-                <strong>${String(lesson.number).padStart(2, '0')}</strong> ${lesson.title || '<<БЕЗ НАЗВАНИЯ>>'}
+              <a href="#/lessons/${key}" data-ref="${key}">
+                <span class="lesson-done ${isDone ? 'done' : ''}" data-done-key="${key}" title="Отметить пройденным">${isDone ? '✔' : '○'}</span>
+                ${label}
               </a>
             </li>
           `;
@@ -64,17 +103,12 @@ export default async function renderLessons(root, openLessonId) {
 
       return `
         <li class="topic-item">
-          <div class="topic-toggle" data-topic="${id}" data-name="${topic}">
-            ${topic} ▼
-          </div>
-          <ul class="lesson-sublist" id="topic-${id}" style="display: none;">
-            ${lessonsHTML}
-          </ul>
+          <div class="topic-toggle" data-topic="${id}" data-name="${topic}">${topic} ▼</div>
+          <ul class="lesson-sublist" id="topic-${id}" style="display: none;">${lessonsHTML}</ul>
         </li>
       `;
     }).join('');
 
-    // Раскрытие тем
     lessonListEl.querySelectorAll('.topic-toggle').forEach((toggle) => {
       const originalName = toggle.dataset.name;
       toggle.addEventListener('click', function () {
@@ -86,20 +120,18 @@ export default async function renderLessons(root, openLessonId) {
       toggle.textContent = `${originalName} ▼`;
     });
 
-    // Клики по урокам
-    lessonListEl.querySelectorAll('a[data-id]').forEach((link) => {
+    lessonListEl.querySelectorAll('a[data-ref]').forEach((link) => {
       link.addEventListener('click', (e) => {
         e.preventDefault();
-        loadLesson(link.dataset.id);
+        loadLesson(link.dataset.ref);
       });
     });
 
-    // Отметки «пройдено»
     lessonListEl.querySelectorAll('.lesson-done').forEach((mark) => {
       mark.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
-        toggleCompleted(mark.dataset.doneId);
+        toggleCompleted(mark.dataset.doneKey);
         renderList();
         highlightActive();
       });
@@ -107,55 +139,82 @@ export default async function renderLessons(root, openLessonId) {
   }
 
   function highlightActive() {
-    const lastId = localStorage.getItem('lastLessonId');
-    lessonListEl.querySelectorAll('#lesson-list a').forEach((a) => a.classList.remove('active'));
-    const activeLink = lessonListEl.querySelector(`#lesson-list a[data-id="${lastId}"]`);
+    const lastRef = localStorage.getItem('lastLessonRef');
+    lessonListEl.querySelectorAll('a[data-ref]').forEach((a) => a.classList.remove('active'));
+    const activeLink = lessonListEl.querySelector(`a[data-ref="${CSS.escape(lastRef || '')}"]`);
     if (activeLink) {
       activeLink.classList.add('active');
       activeLink.scrollIntoView({ block: 'nearest' });
     }
   }
 
-  // Загрузка конкретного урока
-  async function loadLesson(id) {
-    const lesson = lessons.find((l) => l.number == id);
+  // Загрузка конкретного урока (ref: "5" или "yt:5")
+  async function loadLesson(ref) {
+    const lesson = lessonsOf(source).find((l) => progressKey(l) === String(ref));
     if (!lesson) return;
 
-    localStorage.setItem('lastLessonId', id);
-    history.replaceState(null, null, `#/lessons/${id}`);
+    localStorage.setItem('lastLessonRef', String(ref));
+    localStorage.setItem('lastLessonId', lesson.number); // legacy
+    history.replaceState(null, null, `#/lessons/${ref}`);
 
     lessonViewEl.innerHTML = '';
 
     const titleEl = document.createElement('h1');
-    titleEl.textContent = `${String(lesson.number).padStart(2, '0')}. ${lesson.title}`;
+    titleEl.textContent = lesson.code
+      ? `${lesson.code}. ${lesson.title}`
+      : `${String(lesson.number).padStart(2, '0')}. ${lesson.title}`;
     lessonViewEl.appendChild(titleEl);
 
+    const key = progressKey(lesson);
+    const done = getCompleted().has(key);
     const meta = document.createElement('p');
     meta.className = 'lesson-meta';
-    const done = getCompleted().has(Number(id));
+    const srcLabel = lesson.source === 'youtube' ? '▶️ Смотреть на YouTube' : '→ Урок на code.mu';
     meta.innerHTML = `
-      <small><a href="${lesson.url}" target="_blank">→ Урок на code.mu</a></small>
-      <small><a href="#/chat/${id}">🤖 Обсудить с тьютором</a></small>
+      <small><a href="${lesson.url}" target="_blank">${srcLabel}</a></small>
+      <small><a href="#/chat/${key}">🤖 Обсудить с тьютором</a></small>
       <button class="btn-done" id="btn-toggle-done">${done ? '✔ Пройдено' : 'Отметить пройденным'}</button>
     `;
     lessonViewEl.appendChild(meta);
     meta.querySelector('#btn-toggle-done').addEventListener('click', (e) => {
-      const nowDone = toggleCompleted(id);
+      const nowDone = toggleCompleted(key);
       e.target.textContent = nowDone ? '✔ Пройдено' : 'Отметить пройденным';
       renderList();
     });
 
+    // YouTube: встроенный плеер
+    if (lesson.source === 'youtube' && lesson.videoId) {
+      const playerWrap = document.createElement('div');
+      playerWrap.className = 'yt-player';
+      const duration = lesson.duration
+        ? `<p class="yt-duration">⏱ ${Math.floor(lesson.duration / 60)} мин ${lesson.duration % 60} сек</p>`
+        : '';
+      playerWrap.innerHTML = `
+        <iframe src="https://www.youtube-nocookie.com/embed/${lesson.videoId}"
+          title="${escapeHtml(lesson.title)}" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen loading="lazy"></iframe>
+        ${duration}
+      `;
+      lessonViewEl.appendChild(playerWrap);
+    }
+
     const contentDiv = document.createElement('div');
-    contentDiv.innerHTML = lesson.contentHTML;
+    if (lesson.contentHTML) {
+      contentDiv.innerHTML = lesson.contentHTML;
+    } else if (lesson.source === 'youtube') {
+      contentDiv.innerHTML = '<p><em>Транскрипт этого ролика пока не выгружен. Смотрите видео; текст появится после выгрузки субтитров (scraper/youtube-subs + fetch-youtube-course).</em></p>';
+    }
     lessonViewEl.appendChild(contentDiv);
 
-    await loadExercises(id);
+    await loadExercises(lesson);
     highlightActive();
   }
 
   // Решения и заметки из папки урока
-  async function loadExercises(id) {
-    const folder = `./lessons/${String(id).padStart(2, '0')}`;
+  async function loadExercises(lesson) {
+    const pad = SOURCES[source].pad;
+    const folder = `./${SOURCES[source].indexDir}/${String(lesson.number).padStart(pad, '0')}`;
     const exercisesFolder = `${folder}/exercises`;
     const notesPath = `${folder}/notes.md`;
 
@@ -177,7 +236,7 @@ export default async function renderLessons(root, openLessonId) {
         exercisesContainer.appendChild(notesDiv);
       }
     } catch (_) {
-      console.warn(`Не удалось загрузить notes.md для урока ${id}`);
+      console.warn(`Не удалось загрузить notes.md для урока ${lesson.number}`);
     }
 
     for (let i = 1; ; i++) {
@@ -190,7 +249,7 @@ export default async function renderLessons(root, openLessonId) {
         exerciseDiv.className = 'exercise';
         exerciseDiv.innerHTML = `
           <h3>Задача ${i}</h3>
-          <a href="${filePath.replace(/\./, wampVH).replace('/lessons/', '/src/lessons/').replace(/\.php$/, '')}" target="_blank" tabindex="1">Перейти к файлу решения &rarr;</a>
+          <a href="${filePath.replace(/\./, wampVH).replace(/\/(lessons[^/]*)\//, '/src/$1/').replace(/\.php$/, '')}" target="_blank" tabindex="1">Перейти к файлу решения &rarr;</a>
           <pre class="code-block"><code>${escapeHtml(code)}</code></pre>
         `;
         exercisesContainer.appendChild(exerciseDiv);
@@ -212,15 +271,17 @@ export default async function renderLessons(root, openLessonId) {
     return div.innerHTML;
   }
 
+  renderToggle();
   renderList();
 
   // Открыть урок: из параметра роута, последний просмотренный или первый
-  const lastId = localStorage.getItem('lastLessonId');
-  if (openLessonId && lessons.some((l) => l.number == openLessonId)) {
-    loadLesson(openLessonId);
-  } else if (lessons.some((l) => l.number == lastId)) {
-    loadLesson(lastId);
+  const lessons = lessonsOf(source);
+  const lastRef = localStorage.getItem('lastLessonRef');
+  if (openRef && lessons.some((l) => progressKey(l) === String(openRef))) {
+    loadLesson(openRef);
+  } else if (lessons.some((l) => progressKey(l) === lastRef)) {
+    loadLesson(lastRef);
   } else if (lessons.length > 0) {
-    loadLesson(lessons[0].number);
+    loadLesson(progressKey(lessons[0]));
   }
 }

@@ -1,11 +1,20 @@
 // src/screens/chat.js — диалог с тьютором (GigaChat через /api/chat)
 import { api } from '../data/api.js';
-import { getLessons, getLesson, invalidate } from '../data/store.js';
+import { getLessons, getYtLessons, getLesson, invalidate, progressKey } from '../data/store.js';
 
 const MAX_HISTORY = 10;
 
 export default async function renderChat(root, lessonParam) {
   const lessons = await getLessons();
+  const ytLessons = await getYtLessons().catch(() => []);
+
+  const options = (list) => list
+    .map((l) => {
+      const key = progressKey(l);
+      const num = l.code || String(l.number).padStart(2, '0');
+      return `<option value="${key}">${num}. ${escapeHtml(l.title)}</option>`;
+    })
+    .join('');
 
   root.innerHTML = `
     <main class="chat-screen">
@@ -13,12 +22,8 @@ export default async function renderChat(root, lessonParam) {
         <h2>🤖 Тьютор</h2>
         <select id="chat-lesson">
           <option value="">— общие вопросы по PHP —</option>
-          ${lessons
-            .map(
-              (l) =>
-                `<option value="${l.number}">${String(l.number).padStart(2, '0')}. ${escapeHtml(l.title)}</option>`
-            )
-            .join('')}
+          <optgroup label="📘 code.mu">${options(lessons)}</optgroup>
+          ${ytLessons.length ? `<optgroup label="▶️ YouTube-курс">${options(ytLessons)}</optgroup>` : ''}
         </select>
       </div>
       <div id="chat-log" class="chat-log"></div>
@@ -37,7 +42,7 @@ export default async function renderChat(root, lessonParam) {
   let currentLesson = null;
   let history = [];
 
-  const historyKey = () => (currentLesson ? `chat:${currentLesson.number}` : 'chat:general');
+  const historyKey = () => (currentLesson ? `chat:${progressKey(currentLesson)}` : 'chat:general');
 
   function loadHistory() {
     try {
@@ -75,8 +80,8 @@ export default async function renderChat(root, lessonParam) {
       const info = document.createElement('div');
       info.className = 'chat-context';
       info.innerHTML = `
-        Контекст: урок ${String(currentLesson.number).padStart(2, '0')} «${escapeHtml(currentLesson.title)}»
-        <a href="#/lessons/${currentLesson.number}">📖 открыть урок</a>
+        Контекст: урок ${escapeHtml(currentLesson.code || String(currentLesson.number).padStart(2, '0'))} «${escapeHtml(currentLesson.title)}»
+        <a href="#/lessons/${progressKey(currentLesson)}">📖 открыть урок</a>
       `;
       logEl.appendChild(info);
     }
@@ -161,7 +166,7 @@ export default async function renderChat(root, lessonParam) {
 
     try {
       const res = await api.chat({
-        lessonNumber: currentLesson ? currentLesson.number : null,
+        lessonNumber: currentLesson ? progressKey(currentLesson) : null,
         messages: history.slice(-MAX_HISTORY),
       });
       history.push({ role: 'assistant', content: res.content });
@@ -196,10 +201,13 @@ export default async function renderChat(root, lessonParam) {
     }
   });
 
-  // Открытие по ссылке #/chat/42
-  if (lessonParam && lessons.some((l) => l.number == lessonParam)) {
-    select.value = lessonParam;
-    currentLesson = await getLesson(lessonParam);
+  // Открытие по ссылке #/chat/42 или #/chat/yt:5
+  if (lessonParam) {
+    const found = await getLesson(lessonParam).catch(() => null);
+    if (found) {
+      select.value = lessonParam;
+      currentLesson = found;
+    }
   }
 
   loadHistory();

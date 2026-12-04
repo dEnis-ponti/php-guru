@@ -1,0 +1,3 @@
+# 3.22 Refactor cURL to Guzzle With Retry Logic - Multiple API Integrations
+
+<!-- Ваши заметки -->

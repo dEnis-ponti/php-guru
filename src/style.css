@@ -427,3 +427,56 @@ body, html {
   border-top: 1px solid #eee;
   margin: 16px 0;
 }
+
+/* --- YouTube-курс --- */
+.source-toggle {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.source-btn {
+  padding: 6px 14px;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+.source-btn.active {
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #fff;
+}
+.yt-player {
+  margin: 16px 0;
+  max-width: 720px;
+}
+.yt-player iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 8px;
+  background: #000;
+}
+.yt-duration {
+  color: #666;
+  font-size: 13px;
+  margin: 4px 0 12px;
+}
+.yt-no-transcript {
+  padding: 12px;
+  background: #fff8e1;
+  border-left: 4px solid #f9ab00;
+  font-size: 14px;
+  color: #555;
+}
+.yt-timecode {
+  display: inline-block;
+  padding: 1px 6px;
+  margin-right: 4px;
+  border-radius: 4px;
+  background: #eef5fd;
+  color: #1a73e8;
+  font-size: 12px;
+  text-decoration: none;
+}
