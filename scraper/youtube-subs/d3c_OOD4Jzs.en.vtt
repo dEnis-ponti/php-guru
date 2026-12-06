@@ -1,0 +1,2992 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:04.666 --> 00:00:05.687 align:start position:0%
+ 
+Floating-
+
+00:00:05.687 --> 00:00:05.719 align:start position:0%
+Floating-
+ 
+
+00:00:05.719 --> 00:00:06.805 align:start position:0%
+Floating-
+point <00:00:05.958><c>numbers </c><00:00:06.197><c>are </c><00:00:06.436><c>numbers </c><00:00:06.675><c>that</c>
+
+00:00:06.805 --> 00:00:06.837 align:start position:0%
+point numbers are numbers that
+ 
+
+00:00:06.837 --> 00:00:07.763 align:start position:0%
+point numbers are numbers that
+have <00:00:07.013><c>a </c><00:00:07.189><c>decimal</c>
+
+00:00:07.763 --> 00:00:07.795 align:start position:0%
+have a decimal
+ 
+
+00:00:07.795 --> 00:00:08.927 align:start position:0%
+have a decimal
+point.  <00:00:08.273><c>So, </c><00:00:08.751><c>we</c>
+
+00:00:08.927 --> 00:00:08.971 align:start position:0%
+point.  So, we
+ 
+
+00:00:08.971 --> 00:00:10.160 align:start position:0%
+point.  So, we
+can <00:00:09.352><c>give </c><00:00:09.733><c>X </c><00:00:10.114><c>the</c>
+
+00:00:10.160 --> 00:00:10.204 align:start position:0%
+can give X the
+ 
+
+00:00:10.204 --> 00:00:11.632 align:start position:0%
+can give X the
+value <00:00:10.898><c>13.5.  </c><00:00:11.592><c>Then,</c>
+
+00:00:11.632 --> 00:00:11.672 align:start position:0%
+value 13.5.  Then,
+ 
+
+00:00:11.672 --> 00:00:12.946 align:start position:0%
+value 13.5.  Then,
+if <00:00:12.083><c>we </c><00:00:12.494><c>output </c><00:00:12.905><c>X</c>
+
+00:00:12.946 --> 00:00:12.986 align:start position:0%
+if we output X
+ 
+
+00:00:12.986 --> 00:00:13.823 align:start position:0%
+if we output X
+through <00:00:13.324><c>echo, </c><00:00:13.662><c>we</c>
+
+00:00:13.823 --> 00:00:13.863 align:start position:0%
+through echo, we
+ 
+
+00:00:13.863 --> 00:00:15.020 align:start position:0%
+through echo, we
+get <00:00:14.391><c>13.5.  </c><00:00:14.919><c>We</c>
+
+00:00:15.020 --> 00:00:15.046 align:start position:0%
+get 13.5.  We
+ 
+
+00:00:15.046 --> 00:00:15.631 align:start position:0%
+get 13.5.  We
+can <00:00:15.325><c>also</c>
+
+00:00:15.631 --> 00:00:15.656 align:start position:0%
+can also
+ 
+
+00:00:15.656 --> 00:00:16.521 align:start position:0%
+can also
+write
+
+00:00:16.521 --> 00:00:16.546 align:start position:0%
+write
+ 
+
+00:00:16.546 --> 00:00:17.360 align:start position:0%
+write
+floating <00:00:16.800><c>point </c><00:00:17.054><c>numbers </c><00:00:17.308><c>in</c>
+
+00:00:17.360 --> 00:00:17.385 align:start position:0%
+floating point numbers in
+ 
+
+00:00:17.385 --> 00:00:18.199 align:start position:0%
+floating point numbers in
+exponential
+
+00:00:18.199 --> 00:00:18.225 align:start position:0%
+exponential
+ 
+
+00:00:18.225 --> 00:00:19.843 align:start position:0%
+exponential
+form.  <00:00:18.695><c>For </c><00:00:19.165><c>example, </c><00:00:19.635><c>we</c>
+
+00:00:19.843 --> 00:00:19.895 align:start position:0%
+form.  For example, we
+ 
+
+00:00:19.895 --> 00:00:21.701 align:start position:0%
+form.  For example, we
+can <00:00:20.565><c>convert</c>
+
+00:00:21.701 --> 00:00:21.752 align:start position:0%
+can convert
+ 
+
+00:00:21.752 --> 00:00:23.145 align:start position:0%
+can convert
+this <00:00:21.949><c>to </c><00:00:22.146><c>13.5 </c><00:00:22.343><c>e </c><00:00:22.540><c>3, </c><00:00:22.737><c>and </c><00:00:22.934><c>that</c>
+
+00:00:23.145 --> 00:00:23.197 align:start position:0%
+this to 13.5 e 3, and that
+ 
+
+00:00:23.197 --> 00:00:25.464 align:start position:0%
+this to 13.5 e 3, and that
+would <00:00:23.889><c>equal </c><00:00:24.581><c>13,500. </c><00:00:25.273><c>We</c>
+
+00:00:25.464 --> 00:00:25.511 align:start position:0%
+would equal 13,500. We
+ 
+
+00:00:25.511 --> 00:00:26.604 align:start position:0%
+would equal 13,500. We
+can <00:00:26.034><c>also</c>
+
+00:00:26.604 --> 00:00:26.651 align:start position:0%
+can also
+ 
+
+00:00:26.651 --> 00:00:28.076 align:start position:0%
+can also
+use
+
+00:00:28.076 --> 00:00:28.124 align:start position:0%
+use
+ 
+
+00:00:28.124 --> 00:00:29.501 align:start position:0%
+use
+negative <00:00:29.454><c>numbers,</c>
+
+00:00:29.501 --> 00:00:29.549 align:start position:0%
+negative numbers,
+ 
+
+00:00:29.549 --> 00:00:31.401 align:start position:0%
+negative numbers,
+such <00:00:29.824><c>as </c><00:00:30.099><c>e-3, </c><00:00:30.374><c>which </c><00:00:30.649><c>would </c><00:00:30.924><c>give</c>
+
+00:00:31.401 --> 00:00:31.449 align:start position:0%
+such as e-3, which would give
+ 
+
+00:00:31.449 --> 00:00:32.833 align:start position:0%
+such as e-3, which would give
+0.0135.  <00:00:31.672><c>And </c><00:00:31.895><c>the </c><00:00:32.118><c>data </c><00:00:32.341><c>type </c><00:00:32.564><c>of </c><00:00:32.787><c>X</c>
+
+00:00:32.833 --> 00:00:32.877 align:start position:0%
+0.0135.  And the data type of X
+ 
+
+00:00:32.877 --> 00:00:34.255 align:start position:0%
+0.0135.  And the data type of X
+will <00:00:33.183><c>also </c><00:00:33.489><c>be </c><00:00:33.795><c>float.  </c><00:00:34.101><c>We</c>
+
+00:00:34.255 --> 00:00:34.293 align:start position:0%
+will also be float.  We
+ 
+
+00:00:34.293 --> 00:00:35.750 align:start position:0%
+will also be float.  We
+can <00:00:34.945><c>check </c><00:00:35.597><c>this</c>
+
+00:00:35.750 --> 00:00:35.788 align:start position:0%
+can check this
+ 
+
+00:00:35.788 --> 00:00:37.130 align:start position:0%
+can check this
+with <00:00:36.420><c>var_dump </c><00:00:37.052><c>and</c>
+
+00:00:37.130 --> 00:00:37.168 align:start position:0%
+with var_dump and
+ 
+
+00:00:37.168 --> 00:00:38.433 align:start position:0%
+with var_dump and
+confirm <00:00:37.446><c>that </c><00:00:37.724><c>it </c><00:00:38.002><c>is </c><00:00:38.280><c>a</c>
+
+00:00:38.433 --> 00:00:38.472 align:start position:0%
+confirm that it is a
+ 
+
+00:00:38.472 --> 00:00:39.698 align:start position:0%
+confirm that it is a
+floating
+
+00:00:39.698 --> 00:00:39.737 align:start position:0%
+floating
+ 
+
+00:00:39.737 --> 00:00:41.124 align:start position:0%
+floating
+point <00:00:40.050><c>number.  </c><00:00:40.363><c>Even </c><00:00:40.676><c>if </c><00:00:40.989><c>we</c>
+
+00:00:41.124 --> 00:00:41.157 align:start position:0%
+point number.  Even if we
+ 
+
+00:00:41.157 --> 00:00:42.123 align:start position:0%
+point number.  Even if we
+specify <00:00:41.407><c>a </c><00:00:41.657><c>positive</c>
+
+00:00:42.123 --> 00:00:42.156 align:start position:0%
+specify a positive
+ 
+
+00:00:42.156 --> 00:00:43.421 align:start position:0%
+specify a positive
+number <00:00:42.355><c>without </c><00:00:42.554><c>a </c><00:00:42.753><c>decimal</c>
+
+00:00:43.421 --> 00:00:43.454 align:start position:0%
+number without a decimal
+ 
+
+00:00:43.454 --> 00:00:44.486 align:start position:0%
+number without a decimal
+part, <00:00:44.287><c>it</c>
+
+00:00:44.486 --> 00:00:44.520 align:start position:0%
+part, it
+ 
+
+00:00:44.520 --> 00:00:45.693 align:start position:0%
+part, it
+will <00:00:44.744><c>still </c><00:00:44.968><c>be </c><00:00:45.192><c>a </c><00:00:45.416><c>float.</c>
+
+00:00:45.693 --> 00:00:45.728 align:start position:0%
+will still be a float.
+ 
+
+00:00:45.728 --> 00:00:46.381 align:start position:0%
+will still be a float.
+Additionally, <00:00:45.985><c>as </c><00:00:46.242><c>we</c>
+
+00:00:46.381 --> 00:00:46.415 align:start position:0%
+Additionally, as we
+ 
+
+00:00:46.415 --> 00:00:47.343 align:start position:0%
+Additionally, as we
+discussed <00:00:47.275><c>with</c>
+
+00:00:47.343 --> 00:00:47.378 align:start position:0%
+discussed with
+ 
+
+00:00:47.378 --> 00:00:48.340 align:start position:0%
+discussed with
+integers,
+
+00:00:48.340 --> 00:00:48.375 align:start position:0%
+integers,
+ 
+
+00:00:48.375 --> 00:00:49.406 align:start position:0%
+integers,
+starting <00:00:48.707><c>with </c><00:00:49.039><c>PHP </c><00:00:49.371><c>7.4,</c>
+
+00:00:49.406 --> 00:00:49.440 align:start position:0%
+starting with PHP 7.4,
+ 
+
+00:00:49.440 --> 00:00:50.368 align:start position:0%
+starting with PHP 7.4,
+you <00:00:49.629><c>can </c><00:00:49.818><c>add</c>
+
+00:00:50.368 --> 00:00:50.402 align:start position:0%
+you can add
+ 
+
+00:00:50.402 --> 00:00:51.709 align:start position:0%
+you can add
+underscores <00:00:50.883><c>to </c><00:00:51.364><c>numbers</c>
+
+00:00:51.709 --> 00:00:51.743 align:start position:0%
+underscores to numbers
+ 
+
+00:00:51.743 --> 00:00:52.396 align:start position:0%
+underscores to numbers
+for <00:00:51.984><c>better</c>
+
+00:00:52.396 --> 00:00:52.430 align:start position:0%
+for better
+ 
+
+00:00:52.430 --> 00:00:53.709 align:start position:0%
+for better
+readability.  <00:00:53.551><c>You</c>
+
+00:00:53.709 --> 00:00:53.748 align:start position:0%
+readability.  You
+ 
+
+00:00:53.748 --> 00:00:54.935 align:start position:0%
+readability.  You
+can <00:00:54.896><c>write,</c>
+
+00:00:54.935 --> 00:00:54.975 align:start position:0%
+can write,
+ 
+
+00:00:54.975 --> 00:00:56.043 align:start position:0%
+can write,
+for <00:00:55.489><c>example, </c><00:00:56.003><c>13,000</c>
+
+00:00:56.043 --> 00:00:56.083 align:start position:0%
+for example, 13,000
+ 
+
+00:00:56.083 --> 00:00:57.626 align:start position:0%
+for example, 13,000
+by <00:00:56.280><c>adding </c><00:00:56.477><c>an </c><00:00:56.674><c>underscore</c>
+
+00:00:57.626 --> 00:00:58.496 align:start position:0%
+by adding an underscore
+, <00:00:57.724><c>and </c><00:00:57.822><c>that </c><00:00:57.920><c>is </c><00:00:58.018><c>perfectly</c>
+
+00:00:58.496 --> 00:00:58.536 align:start position:0%
+, and that is perfectly
+ 
+
+00:00:58.536 --> 00:00:59.947 align:start position:0%
+, and that is perfectly
+acceptable.  <00:00:59.168><c>If </c><00:00:59.800><c>we</c>
+
+00:00:59.947 --> 00:00:59.984 align:start position:0%
+acceptable.  If we
+ 
+
+00:00:59.984 --> 00:01:01.338 align:start position:0%
+acceptable.  If we
+refresh <00:01:00.386><c>the </c><00:01:00.788><c>page, </c><00:01:01.190><c>we</c>
+
+00:01:01.338 --> 00:01:01.375 align:start position:0%
+refresh the page, we
+ 
+
+00:01:01.375 --> 00:01:02.699 align:start position:0%
+refresh the page, we
+will <00:01:01.628><c>get </c><00:01:01.881><c>a </c><00:01:02.134><c>float.  </c><00:01:02.387><c>Now</c>
+
+00:01:02.699 --> 00:01:02.730 align:start position:0%
+will get a float.  Now
+ 
+
+00:01:02.730 --> 00:01:03.565 align:start position:0%
+will get a float.  Now
+we <00:01:02.843><c>can </c><00:01:02.956><c>remove </c><00:01:03.069><c>the</c>
+
+00:01:03.565 --> 00:01:03.596 align:start position:0%
+we can remove the
+ 
+
+00:01:03.596 --> 00:01:04.524 align:start position:0%
+we can remove the
+exponential
+
+00:01:04.524 --> 00:01:04.555 align:start position:0%
+exponential
+ 
+
+00:01:04.555 --> 00:01:05.456 align:start position:0%
+exponential
+form.  <00:01:04.775><c>Let's </c><00:01:04.995><c>refresh</c>
+
+00:01:05.456 --> 00:01:05.489 align:start position:0%
+form.  Let's refresh
+ 
+
+00:01:05.489 --> 00:01:06.738 align:start position:0%
+form.  Let's refresh
+the <00:01:05.894><c>page </c><00:01:06.299><c>and </c><00:01:06.704><c>see</c>
+
+00:01:06.738 --> 00:01:06.771 align:start position:0%
+the page and see
+ 
+
+00:01:06.771 --> 00:01:07.815 align:start position:0%
+the page and see
+how <00:01:07.199><c>it </c><00:01:07.627><c>works.</c>
+
+00:01:07.815 --> 00:01:07.838 align:start position:0%
+how it works.
+ 
+
+00:01:07.838 --> 00:01:08.727 align:start position:0%
+how it works.
+Also, <00:01:08.259><c>as </c><00:01:08.680><c>with</c>
+
+00:01:08.727 --> 00:01:08.750 align:start position:0%
+Also, as with
+ 
+
+00:01:08.750 --> 00:01:09.405 align:start position:0%
+Also, as with
+integers,
+
+00:01:09.405 --> 00:01:09.428 align:start position:0%
+integers,
+ 
+
+00:01:09.428 --> 00:01:10.037 align:start position:0%
+integers,
+the <00:01:09.709><c>size </c><00:01:09.990><c>of</c>
+
+00:01:10.037 --> 00:01:10.060 align:start position:0%
+the size of
+ 
+
+00:01:10.060 --> 00:01:10.738 align:start position:0%
+the size of
+floating-point <00:01:10.282><c>numbers </c><00:01:10.504><c>is</c>
+
+00:01:10.738 --> 00:01:11.300 align:start position:0%
+floating-point numbers is
+ 
+
+00:01:11.300 --> 00:01:11.323 align:start position:0%
+ 
+ 
+
+00:01:11.323 --> 00:01:12.212 align:start position:0%
+ 
+platform-dependent, <00:01:11.486><c>and </c><00:01:11.649><c>this </c><00:01:11.812><c>can </c><00:01:11.975><c>be</c>
+
+00:01:12.212 --> 00:01:12.235 align:start position:0%
+platform-dependent, and this can be
+ 
+
+00:01:12.235 --> 00:01:12.820 align:start position:0%
+platform-dependent, and this can be
+checked
+
+00:01:12.820 --> 00:01:12.843 align:start position:0%
+checked
+ 
+
+00:01:12.843 --> 00:01:13.755 align:start position:0%
+checked
+using <00:01:13.288><c>defined</c>
+
+00:01:13.755 --> 00:01:13.779 align:start position:0%
+using defined
+ 
+
+00:01:13.779 --> 00:01:14.497 align:start position:0%
+using defined
+constants.  <00:01:14.277><c>These</c>
+
+00:01:14.497 --> 00:01:14.552 align:start position:0%
+constants.  These
+ 
+
+00:01:14.552 --> 00:01:16.587 align:start position:0%
+constants.  These
+constants <00:01:15.212><c>seem </c><00:01:15.872><c>to </c><00:01:16.532><c>be</c>
+
+00:01:16.587 --> 00:01:16.642 align:start position:0%
+constants seem to be
+ 
+
+00:01:16.642 --> 00:01:18.623 align:start position:0%
+constants seem to be
+called <00:01:17.908><c>PHP_FLOAT_MAX</c>
+
+00:01:18.623 --> 00:01:18.678 align:start position:0%
+called PHP_FLOAT_MAX
+ 
+
+00:01:18.678 --> 00:01:20.027 align:start position:0%
+called PHP_FLOAT_MAX
+and <00:01:19.341><c>PHP_FLOAT_MIN.  </c><00:01:20.004><c>So,</c>
+
+00:01:20.027 --> 00:01:20.050 align:start position:0%
+and PHP_FLOAT_MIN.  So,
+ 
+
+00:01:20.050 --> 00:01:20.843 align:start position:0%
+and PHP_FLOAT_MIN.  So,
+let's <00:01:20.390><c>check</c>
+
+00:01:20.843 --> 00:01:20.865 align:start position:0%
+let's check
+ 
+
+00:01:20.865 --> 00:01:25.318 align:start position:0%
+let's check
+this <00:01:21.946><c>out.  </c><00:01:23.027><c>PHP_FLOAT_MAX </c><00:01:24.108><c>and </c><00:01:25.189><c>PHP_FLOAT_MIN.</c>
+
+00:01:25.318 --> 00:01:25.418 align:start position:0%
+this out.  PHP_FLOAT_MAX and PHP_FLOAT_MIN.
+ 
+
+00:01:25.418 --> 00:01:26.128 align:start position:0%
+this out.  PHP_FLOAT_MAX and PHP_FLOAT_MIN.
+So, <00:01:25.728><c>you </c><00:01:26.038><c>can</c>
+
+00:01:26.128 --> 00:01:26.150 align:start position:0%
+So, you can
+ 
+
+00:01:26.150 --> 00:01:26.838 align:start position:0%
+So, you can
+use <00:01:26.815><c>them.</c>
+
+00:01:26.838 --> 00:01:26.938 align:start position:0%
+use them.
+ 
+
+00:01:26.938 --> 00:01:27.605 align:start position:0%
+use them.
+Let's <00:01:27.099><c>output </c><00:01:27.260><c>the</c>
+
+00:01:27.605 --> 00:01:27.627 align:start position:0%
+Let's output the
+ 
+
+00:01:27.627 --> 00:01:28.467 align:start position:0%
+Let's output the
+maximum <00:01:27.875><c>value </c><00:01:28.123><c>of</c>
+
+00:01:28.467 --> 00:01:29.265 align:start position:0%
+maximum value of
+, <00:01:28.585><c>and </c><00:01:28.703><c>we'll </c><00:01:28.821><c>see </c><00:01:28.939><c>that </c><00:01:29.057><c>it's </c><00:01:29.175><c>a</c>
+
+00:01:29.265 --> 00:01:29.286 align:start position:0%
+, and we'll see that it's a
+ 
+
+00:01:29.286 --> 00:01:30.084 align:start position:0%
+, and we'll see that it's a
+pretty <00:01:29.674><c>large </c><00:01:30.062><c>number.</c>
+
+00:01:30.084 --> 00:01:30.184 align:start position:0%
+pretty large number.
+ 
+
+00:01:30.184 --> 00:01:31.105 align:start position:0%
+pretty large number.
+The <00:01:30.422><c>main </c><00:01:30.660><c>thing </c><00:01:30.898><c>to</c>
+
+00:01:31.105 --> 00:01:31.131 align:start position:0%
+The main thing to
+ 
+
+00:01:31.131 --> 00:01:32.078 align:start position:0%
+The main thing to
+remember <00:01:31.450><c>when </c><00:01:31.769><c>working</c>
+
+00:01:32.078 --> 00:01:32.103 align:start position:0%
+remember when working
+ 
+
+00:01:32.103 --> 00:01:33.101 align:start position:0%
+remember when working
+with <00:01:32.641><c>floating-</c>
+
+00:01:33.101 --> 00:01:33.127 align:start position:0%
+with floating-
+ 
+
+00:01:33.127 --> 00:01:33.844 align:start position:0%
+with floating-
+point <00:01:33.297><c>numbers </c><00:01:33.467><c>is </c><00:01:33.637><c>their</c>
+
+00:01:33.844 --> 00:01:33.869 align:start position:0%
+point numbers is their
+ 
+
+00:01:33.869 --> 00:01:34.740 align:start position:0%
+point numbers is their
+limited <00:01:34.714><c>precision.</c>
+
+00:01:34.740 --> 00:01:35.608 align:start position:0%
+limited precision.
+ 
+
+00:01:35.608 --> 00:01:37.202 align:start position:0%
+limited precision.
+For <00:01:36.075><c>example, </c><00:01:36.542><c>if </c><00:01:37.009><c>we</c>
+
+00:01:37.202 --> 00:01:37.250 align:start position:0%
+For example, if we
+ 
+
+00:01:37.250 --> 00:01:39.087 align:start position:0%
+For example, if we
+take <00:01:37.673><c>the </c><00:01:38.096><c>expression </c><00:01:38.519><c>floor </c><00:01:38.942><c>(0.1</c>
+
+00:01:39.087 --> 00:01:39.135 align:start position:0%
+take the expression floor (0.1
+ 
+
+00:01:39.135 --> 00:01:40.826 align:start position:0%
+take the expression floor (0.1
++ <00:01:39.463><c>0.7)*10, </c><00:01:39.791><c>you </c><00:01:40.119><c>would </c><00:01:40.447><c>think </c><00:01:40.775><c>the</c>
+
+00:01:40.826 --> 00:01:40.875 align:start position:0%
++ 0.7)*10, you would think the
+ 
+
+00:01:40.875 --> 00:01:42.614 align:start position:0%
++ 0.7)*10, you would think the
+result <00:01:41.551><c>would </c><00:01:42.227><c>be</c>
+
+00:01:42.614 --> 00:01:42.662 align:start position:0%
+result would be
+ 
+
+00:01:42.662 --> 00:01:43.871 align:start position:0%
+result would be
+eight, <00:01:43.822><c>right?</c>
+
+00:01:43.871 --> 00:01:47.456 align:start position:0%
+eight, right?
+ 
+
+00:01:47.456 --> 00:01:49.308 align:start position:0%
+ 
+Since <00:01:47.816><c>0.1 </c><00:01:48.176><c>+ </c><00:01:48.536><c>0.7 </c><00:01:48.896><c>is </c><00:01:49.256><c>0.8,</c>
+
+00:01:49.308 --> 00:01:49.357 align:start position:0%
+Since 0.1 + 0.7 is 0.8,
+ 
+
+00:01:49.357 --> 00:01:51.161 align:start position:0%
+Since 0.1 + 0.7 is 0.8,
+multiplying <00:01:49.710><c>by </c><00:01:50.063><c>10 </c><00:01:50.416><c>will </c><00:01:50.769><c>be</c>
+
+00:01:51.161 --> 00:01:51.210 align:start position:0%
+multiplying by 10 will be
+ 
+
+00:01:51.210 --> 00:01:52.526 align:start position:0%
+multiplying by 10 will be
+eight, <00:01:51.551><c>and </c><00:01:51.892><c>floor </c><00:01:52.233><c>should</c>
+
+00:01:52.526 --> 00:01:52.575 align:start position:0%
+eight, and floor should
+ 
+
+00:01:52.575 --> 00:01:53.940 align:start position:0%
+eight, and floor should
+round <00:01:53.160><c>this </c><00:01:53.745><c>to</c>
+
+00:01:53.940 --> 00:01:53.989 align:start position:0%
+round this to
+ 
+
+00:01:53.989 --> 00:01:56.837 align:start position:0%
+round this to
+eight.  <00:01:54.925><c>If </c><00:01:55.861><c>I </c><00:01:56.797><c>update,</c>
+
+00:01:56.837 --> 00:01:56.878 align:start position:0%
+eight.  If I update,
+ 
+
+00:01:56.878 --> 00:01:58.133 align:start position:0%
+eight.  If I update,
+we'll <00:01:57.485><c>get </c><00:01:58.092><c>seven.</c>
+
+00:01:58.133 --> 00:01:58.837 align:start position:0%
+we'll get seven.
+ 
+
+00:01:58.837 --> 00:02:00.166 align:start position:0%
+we'll get seven.
+The <00:01:59.160><c>reason </c><00:01:59.483><c>for </c><00:01:59.806><c>this </c><00:02:00.129><c>is</c>
+
+00:02:00.166 --> 00:02:00.201 align:start position:0%
+The reason for this is
+ 
+
+00:02:00.201 --> 00:02:01.425 align:start position:0%
+The reason for this is
+that <00:02:00.326><c>0.1 </c><00:02:00.451><c>or </c><00:02:00.576><c>0.7 </c><00:02:00.701><c>do </c><00:02:00.826><c>not </c><00:02:00.951><c>have </c><00:02:01.076><c>an</c>
+
+00:02:01.425 --> 00:02:01.460 align:start position:0%
+that 0.1 or 0.7 do not have an
+ 
+
+00:02:01.460 --> 00:02:01.950 align:start position:0%
+that 0.1 or 0.7 do not have an
+exact
+
+00:02:01.950 --> 00:02:01.985 align:start position:0%
+exact
+ 
+
+00:02:01.985 --> 00:02:03.000 align:start position:0%
+exact
+representation <00:02:02.930><c>as</c>
+
+00:02:03.000 --> 00:02:04.014 align:start position:0%
+representation as
+ 
+
+00:02:04.014 --> 00:02:04.049 align:start position:0%
+ 
+ 
+
+00:02:04.049 --> 00:02:05.169 align:start position:0%
+ 
+floating-point <00:02:04.399><c>numbers </c><00:02:04.749><c>in </c><00:02:05.099><c>the</c>
+
+00:02:05.169 --> 00:02:05.204 align:start position:0%
+floating-point numbers in the
+ 
+
+00:02:05.204 --> 00:02:06.358 align:start position:0%
+floating-point numbers in the
+binary <00:02:05.536><c>number </c><00:02:05.868><c>system</c>
+
+00:02:06.358 --> 00:02:07.233 align:start position:0%
+binary number system
+ 
+
+00:02:07.233 --> 00:02:07.268 align:start position:0%
+ 
+ 
+
+00:02:07.268 --> 00:02:08.387 align:start position:0%
+ 
+used
+
+00:02:08.387 --> 00:02:08.422 align:start position:0%
+used
+ 
+
+00:02:08.422 --> 00:02:09.472 align:start position:0%
+used
+internally <00:02:09.332><c>to</c>
+
+00:02:09.472 --> 00:02:09.507 align:start position:0%
+internally to
+ 
+
+00:02:09.507 --> 00:02:11.495 align:start position:0%
+internally to
+store <00:02:09.764><c>them.  </c><00:02:10.021><c>Therefore, </c><00:02:10.278><c>some </c><00:02:10.535><c>accuracy </c><00:02:10.792><c>is </c><00:02:11.049><c>lost </c><00:02:11.306><c>during</c>
+
+00:02:11.495 --> 00:02:11.525 align:start position:0%
+store them.  Therefore, some accuracy is lost during
+ 
+
+00:02:11.525 --> 00:02:12.258 align:start position:0%
+store them.  Therefore, some accuracy is lost during
+internal
+
+00:02:12.258 --> 00:02:12.289 align:start position:0%
+internal
+ 
+
+00:02:12.289 --> 00:02:13.114 align:start position:0%
+internal
+conversion <00:02:13.052><c>to</c>
+
+00:02:13.114 --> 00:02:13.144 align:start position:0%
+conversion to
+ 
+
+00:02:13.144 --> 00:02:14.091 align:start position:0%
+conversion to
+binary <00:02:13.724><c>format</c>
+
+00:02:14.091 --> 00:02:15.252 align:start position:0%
+binary format
+ 
+
+00:02:15.252 --> 00:02:15.282 align:start position:0%
+ 
+ 
+
+00:02:15.282 --> 00:02:17.127 align:start position:0%
+ 
+.  <00:02:15.946><c>In </c><00:02:16.610><c>this</c>
+
+00:02:17.127 --> 00:02:17.179 align:start position:0%
+.  In this
+ 
+
+00:02:17.179 --> 00:02:18.573 align:start position:0%
+.  In this
+case, <00:02:17.501><c>0.1 </c><00:02:17.823><c>+ </c><00:02:18.145><c>0.7*10 </c><00:02:18.467><c>is</c>
+
+00:02:18.573 --> 00:02:18.625 align:start position:0%
+case, 0.1 + 0.7*10 is
+ 
+
+00:02:18.625 --> 00:02:20.433 align:start position:0%
+case, 0.1 + 0.7*10 is
+actually <00:02:19.115><c>equal </c><00:02:19.605><c>to</c>
+
+00:02:20.433 --> 00:02:20.485 align:start position:0%
+actually equal to
+ 
+
+00:02:20.485 --> 00:02:22.702 align:start position:0%
+actually equal to
+this <00:02:21.177><c>number.  </c><00:02:21.869><c>And </c><00:02:22.561><c>as</c>
+
+00:02:22.702 --> 00:02:22.737 align:start position:0%
+this number.  And as
+ 
+
+00:02:22.737 --> 00:02:24.101 align:start position:0%
+this number.  And as
+you <00:02:23.034><c>know, </c><00:02:23.331><c>the </c><00:02:23.628><c>floor </c><00:02:23.925><c>function</c>
+
+00:02:24.101 --> 00:02:24.136 align:start position:0%
+you know, the floor function
+ 
+
+00:02:24.136 --> 00:02:25.151 align:start position:0%
+you know, the floor function
+simply <00:02:24.363><c>discards </c><00:02:24.590><c>the</c>
+
+00:02:25.151 --> 00:02:25.186 align:start position:0%
+simply discards the
+ 
+
+00:02:25.186 --> 00:02:26.200 align:start position:0%
+simply discards the
+fractional <00:02:25.448><c>part </c><00:02:25.710><c>of</c>
+
+00:02:26.200 --> 00:02:26.235 align:start position:0%
+fractional part of
+ 
+
+00:02:26.235 --> 00:02:27.522 align:start position:0%
+fractional part of
+numbers.  <00:02:26.706><c>In </c><00:02:27.177><c>this</c>
+
+00:02:27.522 --> 00:02:27.556 align:start position:0%
+numbers.  In this
+ 
+
+00:02:27.556 --> 00:02:28.071 align:start position:0%
+numbers.  In this
+case,
+
+00:02:28.071 --> 00:02:28.105 align:start position:0%
+case,
+ 
+
+00:02:28.105 --> 00:02:29.306 align:start position:0%
+case,
+by <00:02:28.459><c>applying </c><00:02:28.813><c>floor </c><00:02:29.167><c>to</c>
+
+00:02:29.306 --> 00:02:29.341 align:start position:0%
+by applying floor to
+ 
+
+00:02:29.341 --> 00:02:30.268 align:start position:0%
+by applying floor to
+this <00:02:29.735><c>number, </c><00:02:30.129><c>we</c>
+
+00:02:30.268 --> 00:02:30.302 align:start position:0%
+this number, we
+ 
+
+00:02:30.302 --> 00:02:31.332 align:start position:0%
+this number, we
+remove <00:02:30.748><c>all </c><00:02:31.194><c>those</c>
+
+00:02:31.332 --> 00:02:31.366 align:start position:0%
+remove all those
+ 
+
+00:02:31.366 --> 00:02:32.498 align:start position:0%
+remove all those
+decimal <00:02:31.720><c>places, </c><00:02:32.074><c>and </c><00:02:32.428><c>we're</c>
+
+00:02:32.498 --> 00:02:32.533 align:start position:0%
+decimal places, and we're
+ 
+
+00:02:32.533 --> 00:02:34.165 align:start position:0%
+decimal places, and we're
+left <00:02:33.011><c>with </c><00:02:33.489><c>seven.  </c><00:02:33.967><c>That's</c>
+
+00:02:34.165 --> 00:02:34.198 align:start position:0%
+left with seven.  That's
+ 
+
+00:02:34.198 --> 00:02:35.485 align:start position:0%
+left with seven.  That's
+why <00:02:34.561><c>we </c><00:02:34.924><c>get </c><00:02:35.287><c>seven</c>
+
+00:02:35.485 --> 00:02:35.518 align:start position:0%
+why we get seven
+ 
+
+00:02:35.518 --> 00:02:37.146 align:start position:0%
+why we get seven
+at <00:02:35.885><c>the </c><00:02:36.252><c>output.  </c><00:02:36.619><c>I </c><00:02:36.986><c>know</c>
+
+00:02:37.146 --> 00:02:37.186 align:start position:0%
+at the output.  I know
+ 
+
+00:02:37.186 --> 00:02:38.403 align:start position:0%
+at the output.  I know
+I <00:02:37.372><c>introduced </c><00:02:37.558><c>a </c><00:02:37.744><c>lot </c><00:02:37.930><c>of</c>
+
+00:02:38.403 --> 00:02:38.443 align:start position:0%
+I introduced a lot of
+ 
+
+00:02:38.443 --> 00:02:39.346 align:start position:0%
+I introduced a lot of
+concepts <00:02:38.816><c>here, </c><00:02:39.189><c>like</c>
+
+00:02:39.346 --> 00:02:39.385 align:start position:0%
+concepts here, like
+ 
+
+00:02:39.385 --> 00:02:40.839 align:start position:0%
+concepts here, like
+multiplication, <00:02:40.092><c>addition, </c><00:02:40.799><c>the</c>
+
+00:02:40.839 --> 00:02:40.878 align:start position:0%
+multiplication, addition, the
+ 
+
+00:02:40.878 --> 00:02:42.352 align:start position:0%
+multiplication, addition, the
+floor <00:02:41.252><c>method, </c><00:02:41.626><c>etc.  </c><00:02:42.000><c>Just</c>
+
+00:02:42.352 --> 00:02:42.381 align:start position:0%
+floor method, etc.  Just
+ 
+
+00:02:42.381 --> 00:02:43.526 align:start position:0%
+floor method, etc.  Just
+don't <00:02:42.704><c>worry </c><00:02:43.027><c>about </c><00:02:43.350><c>them</c>
+
+00:02:43.526 --> 00:02:43.556 align:start position:0%
+don't worry about them
+ 
+
+00:02:43.556 --> 00:02:44.701 align:start position:0%
+don't worry about them
+too <00:02:43.927><c>much </c><00:02:44.298><c>right </c><00:02:44.669><c>now.</c>
+
+00:02:44.701 --> 00:02:44.801 align:start position:0%
+too much right now.
+ 
+
+00:02:44.801 --> 00:02:45.600 align:start position:0%
+too much right now.
+We <00:02:44.854><c>will </c><00:02:44.907><c>look </c><00:02:44.960><c>at</c>
+
+00:02:45.600 --> 00:02:45.632 align:start position:0%
+We will look at
+ 
+
+00:02:45.632 --> 00:02:46.847 align:start position:0%
+We will look at
+operators <00:02:45.866><c>in </c><00:02:46.100><c>a </c><00:02:46.334><c>separate</c>
+
+00:02:46.847 --> 00:02:46.879 align:start position:0%
+operators in a separate
+ 
+
+00:02:46.879 --> 00:02:48.062 align:start position:0%
+operators in a separate
+video.  <00:02:47.263><c>I </c><00:02:47.647><c>just </c><00:02:48.031><c>want</c>
+
+00:02:48.062 --> 00:02:48.091 align:start position:0%
+video.  I just want
+ 
+
+00:02:48.091 --> 00:02:49.057 align:start position:0%
+video.  I just want
+you <00:02:48.212><c>to </c><00:02:48.333><c>know </c><00:02:48.454><c>what </c><00:02:48.575><c>to </c><00:02:48.696><c>look </c><00:02:48.817><c>out </c><00:02:48.938><c>for</c>
+
+00:02:49.057 --> 00:02:49.086 align:start position:0%
+you to know what to look out for
+ 
+
+00:02:49.086 --> 00:02:50.169 align:start position:0%
+you to know what to look out for
+when <00:02:49.598><c>working </c><00:02:50.110><c>with</c>
+
+00:02:50.169 --> 00:02:50.198 align:start position:0%
+when working with
+ 
+
+00:02:50.198 --> 00:02:51.134 align:start position:0%
+when working with
+floating
+
+00:02:51.134 --> 00:02:51.164 align:start position:0%
+floating
+ 
+
+00:02:51.164 --> 00:02:52.233 align:start position:0%
+floating
+point <00:02:51.397><c>numbers.  </c><00:02:51.630><c>So, </c><00:02:51.863><c>as </c><00:02:52.096><c>you</c>
+
+00:02:52.233 --> 00:02:52.267 align:start position:0%
+point numbers.  So, as you
+ 
+
+00:02:52.267 --> 00:02:53.357 align:start position:0%
+point numbers.  So, as you
+know, <00:02:52.607><c>floor </c><00:02:52.947><c>just</c>
+
+00:02:53.357 --> 00:02:53.391 align:start position:0%
+know, floor just
+ 
+
+00:02:53.391 --> 00:02:54.651 align:start position:0%
+know, floor just
+rounds <00:02:54.004><c>everything </c><00:02:54.617><c>down,</c>
+
+00:02:54.651 --> 00:02:54.685 align:start position:0%
+rounds everything down,
+ 
+
+00:02:54.685 --> 00:02:55.775 align:start position:0%
+rounds everything down,
+and <00:02:55.025><c>the </c><00:02:55.365><c>opposite </c><00:02:55.705><c>is</c>
+
+00:02:55.775 --> 00:02:55.809 align:start position:0%
+and the opposite is
+ 
+
+00:02:55.809 --> 00:02:56.660 align:start position:0%
+and the opposite is
+ceiling <00:02:56.047><c>or </c><00:02:56.285><c>ceil, </c><00:02:56.523><c>which</c>
+
+00:02:56.660 --> 00:02:56.694 align:start position:0%
+ceiling or ceil, which
+ 
+
+00:02:56.694 --> 00:02:57.954 align:start position:0%
+ceiling or ceil, which
+actually <00:02:57.273><c>rounds</c>
+
+00:02:57.954 --> 00:02:57.988 align:start position:0%
+actually rounds
+ 
+
+00:02:57.988 --> 00:02:59.207 align:start position:0%
+actually rounds
+everything <00:02:58.261><c>up.  </c><00:02:58.534><c>And </c><00:02:58.807><c>if </c><00:02:59.080><c>we</c>
+
+00:02:59.207 --> 00:02:59.239 align:start position:0%
+everything up.  And if we
+ 
+
+00:02:59.239 --> 00:03:00.409 align:start position:0%
+everything up.  And if we
+refresh <00:02:59.808><c>this </c><00:03:00.377><c>page,</c>
+
+00:03:00.409 --> 00:03:00.440 align:start position:0%
+refresh this page,
+ 
+
+00:03:00.440 --> 00:03:01.547 align:start position:0%
+refresh this page,
+we <00:03:00.977><c>get </c><00:03:01.514><c>eight,</c>
+
+00:03:01.547 --> 00:03:01.578 align:start position:0%
+we get eight,
+ 
+
+00:03:01.578 --> 00:03:02.559 align:start position:0%
+we get eight,
+as <00:03:02.527><c>expected.</c>
+
+00:03:02.559 --> 00:03:02.659 align:start position:0%
+as expected.
+ 
+
+00:03:02.659 --> 00:03:03.393 align:start position:0%
+as expected.
+Now <00:03:02.982><c>let's</c>
+
+00:03:03.393 --> 00:03:03.423 align:start position:0%
+Now let's
+ 
+
+00:03:03.423 --> 00:03:04.157 align:start position:0%
+Now let's
+do <00:03:03.864><c>another</c>
+
+00:03:04.157 --> 00:03:04.187 align:start position:0%
+do another
+ 
+
+00:03:04.187 --> 00:03:05.304 align:start position:0%
+do another
+example <00:03:04.436><c>with </c><00:03:04.685><c>ceiling </c><00:03:04.934><c>where </c><00:03:05.183><c>it</c>
+
+00:03:05.304 --> 00:03:05.333 align:start position:0%
+example with ceiling where it
+ 
+
+00:03:05.333 --> 00:03:05.950 align:start position:0%
+example with ceiling where it
+will <00:03:05.499><c>lead </c><00:03:05.665><c>to </c><00:03:05.831><c>an</c>
+
+00:03:05.950 --> 00:03:05.980 align:start position:0%
+will lead to an
+ 
+
+00:03:05.980 --> 00:03:06.744 align:start position:0%
+will lead to an
+unexpected
+
+00:03:06.744 --> 00:03:06.773 align:start position:0%
+unexpected
+ 
+
+00:03:06.773 --> 00:03:08.166 align:start position:0%
+unexpected
+result.  <00:03:07.840><c>So</c>
+
+00:03:08.166 --> 00:03:08.221 align:start position:0%
+result.  So
+ 
+
+00:03:08.221 --> 00:03:10.344 align:start position:0%
+result.  So
+let's <00:03:08.856><c>change </c><00:03:09.491><c>this </c><00:03:10.126><c>to</c>
+
+00:03:10.344 --> 00:03:10.398 align:start position:0%
+let's change this to
+ 
+
+00:03:10.398 --> 00:03:11.541 align:start position:0%
+let's change this to
+0.1 <00:03:10.629><c>+ </c><00:03:10.860><c>0.2*10, </c><00:03:11.091><c>and </c><00:03:11.322><c>you</c>
+
+00:03:11.541 --> 00:03:11.596 align:start position:0%
+0.1 + 0.2*10, and you
+ 
+
+00:03:11.596 --> 00:03:13.174 align:start position:0%
+0.1 + 0.2*10, and you
+would <00:03:12.049><c>think </c><00:03:12.502><c>that </c><00:03:12.955><c>would</c>
+
+00:03:13.174 --> 00:03:13.229 align:start position:0%
+would think that would
+ 
+
+00:03:13.229 --> 00:03:15.352 align:start position:0%
+would think that would
+return <00:03:13.855><c>three </c><00:03:14.481><c>because</c>
+
+00:03:15.352 --> 00:03:15.406 align:start position:0%
+return three because
+ 
+
+00:03:15.406 --> 00:03:17.311 align:start position:0%
+return three because
+0.1 <00:03:15.632><c>+ </c><00:03:15.858><c>0.2 </c><00:03:16.084><c>is </c><00:03:16.310><c>0.3*10, </c><00:03:16.536><c>which </c><00:03:16.762><c>is</c>
+
+00:03:17.311 --> 00:03:17.366 align:start position:0%
+0.1 + 0.2 is 0.3*10, which is
+ 
+
+00:03:17.366 --> 00:03:19.325 align:start position:0%
+0.1 + 0.2 is 0.3*10, which is
+three, <00:03:17.774><c>and </c><00:03:18.182><c>then </c><00:03:18.590><c>ceiling </c><00:03:18.998><c>should</c>
+
+00:03:19.325 --> 00:03:19.380 align:start position:0%
+three, and then ceiling should
+ 
+
+00:03:19.380 --> 00:03:22.428 align:start position:0%
+three, and then ceiling should
+just <00:03:20.321><c>return </c><00:03:21.262><c>three.  </c><00:03:22.203><c>But</c>
+
+00:03:22.428 --> 00:03:22.465 align:start position:0%
+just return three.  But
+ 
+
+00:03:22.465 --> 00:03:23.590 align:start position:0%
+just return three.  But
+actually <00:03:22.915><c>it </c><00:03:23.365><c>gives</c>
+
+00:03:23.590 --> 00:03:23.628 align:start position:0%
+actually it gives
+ 
+
+00:03:23.628 --> 00:03:27.146 align:start position:0%
+actually it gives
+four.  <00:03:24.322><c>This </c><00:03:25.016><c>is </c><00:03:25.710><c>because </c><00:03:26.404><c>0.1 </c><00:03:27.098><c>+</c>
+
+00:03:27.146 --> 00:03:27.195 align:start position:0%
+four.  This is because 0.1 +
+ 
+
+00:03:27.195 --> 00:03:29.094 align:start position:0%
+four.  This is because 0.1 +
+0.2 <00:03:27.475><c>is </c><00:03:27.755><c>actually </c><00:03:28.035><c>equal </c><00:03:28.315><c>to</c>
+
+00:03:29.094 --> 00:03:29.142 align:start position:0%
+0.2 is actually equal to
+ 
+
+00:03:29.142 --> 00:03:31.041 align:start position:0%
+0.2 is actually equal to
+something <00:03:29.604><c>like </c><00:03:30.066><c>0.30000, </c><00:03:30.528><c>with </c><00:03:30.990><c>a</c>
+
+00:03:31.041 --> 00:03:31.090 align:start position:0%
+something like 0.30000, with a
+ 
+
+00:03:31.090 --> 00:03:32.891 align:start position:0%
+something like 0.30000, with a
+bunch <00:03:31.254><c>of </c><00:03:31.418><c>zeros </c><00:03:31.582><c>and </c><00:03:31.746><c>a </c><00:03:31.910><c>four </c><00:03:32.074><c>at </c><00:03:32.238><c>the </c><00:03:32.402><c>end</c>
+
+00:03:32.891 --> 00:03:36.077 align:start position:0%
+bunch of zeros and a four at the end
+.  <00:03:33.893><c>And </c><00:03:34.895><c>when </c><00:03:35.897><c>you</c>
+
+00:03:36.077 --> 00:03:36.122 align:start position:0%
+.  And when you
+ 
+
+00:03:36.122 --> 00:03:37.602 align:start position:0%
+.  And when you
+multiply <00:03:36.447><c>that </c><00:03:36.772><c>by </c><00:03:37.097><c>10, </c><00:03:37.422><c>you</c>
+
+00:03:37.602 --> 00:03:37.647 align:start position:0%
+multiply that by 10, you
+ 
+
+00:03:37.647 --> 00:03:39.037 align:start position:0%
+multiply that by 10, you
+get <00:03:37.972><c>3,000, </c><00:03:38.297><c>and </c><00:03:38.622><c>at </c><00:03:38.947><c>the</c>
+
+00:03:39.037 --> 00:03:39.082 align:start position:0%
+get 3,000, and at the
+ 
+
+00:03:39.082 --> 00:03:40.771 align:start position:0%
+get 3,000, and at the
+end, <00:03:39.557><c>four.  </c><00:03:40.032><c>And </c><00:03:40.507><c>when</c>
+
+00:03:40.771 --> 00:03:40.804 align:start position:0%
+end, four.  And when
+ 
+
+00:03:40.804 --> 00:03:42.017 align:start position:0%
+end, four.  And when
+you <00:03:41.296><c>apply </c><00:03:41.788><c>ceiling</c>
+
+00:03:42.017 --> 00:03:42.050 align:start position:0%
+you apply ceiling
+ 
+
+00:03:42.050 --> 00:03:43.231 align:start position:0%
+you apply ceiling
+to <00:03:42.356><c>this </c><00:03:42.662><c>number, </c><00:03:42.968><c>it</c>
+
+00:03:43.231 --> 00:03:43.263 align:start position:0%
+to this number, it
+ 
+
+00:03:43.263 --> 00:03:44.346 align:start position:0%
+to this number, it
+rounds <00:03:44.214><c>to</c>
+
+00:03:44.346 --> 00:03:44.378 align:start position:0%
+rounds to
+ 
+
+00:03:44.378 --> 00:03:45.362 align:start position:0%
+rounds to
+four, <00:03:45.231><c>not</c>
+
+00:03:45.362 --> 00:03:45.395 align:start position:0%
+four, not
+ 
+
+00:03:45.395 --> 00:03:46.641 align:start position:0%
+four, not
+three, <00:03:45.788><c>because </c><00:03:46.181><c>you </c><00:03:46.574><c>have</c>
+
+00:03:46.641 --> 00:03:46.674 align:start position:0%
+three, because you have
+ 
+
+00:03:46.674 --> 00:03:47.428 align:start position:0%
+three, because you have
+that <00:03:46.903><c>last</c>
+
+00:03:47.428 --> 00:03:47.461 align:start position:0%
+that last
+ 
+
+00:03:47.461 --> 00:03:48.641 align:start position:0%
+that last
+decimal <00:03:48.543><c>place—</c>
+
+00:03:48.641 --> 00:03:50.009 align:start position:0%
+decimal place—
+four.  <00:03:48.935><c>If </c><00:03:49.229><c>there </c><00:03:49.523><c>were </c><00:03:49.817><c>a</c>
+
+00:03:50.009 --> 00:03:50.041 align:start position:0%
+four.  If there were a
+ 
+
+00:03:50.041 --> 00:03:50.797 align:start position:0%
+four.  If there were a
+zero <00:03:50.251><c>here, </c><00:03:50.461><c>it </c><00:03:50.671><c>wouldn't</c>
+
+00:03:50.797 --> 00:03:50.829 align:start position:0%
+zero here, it wouldn't
+ 
+
+00:03:50.829 --> 00:03:51.901 align:start position:0%
+zero here, it wouldn't
+round <00:03:51.774><c>to</c>
+
+00:03:51.901 --> 00:03:51.932 align:start position:0%
+round to
+ 
+
+00:03:51.932 --> 00:03:52.563 align:start position:0%
+round to
+four, <00:03:52.216><c>it </c><00:03:52.500><c>would</c>
+
+00:03:52.563 --> 00:03:52.594 align:start position:0%
+four, it would
+ 
+
+00:03:52.594 --> 00:03:53.761 align:start position:0%
+four, it would
+remain <00:03:53.729><c>three.</c>
+
+00:03:53.761 --> 00:03:53.861 align:start position:0%
+remain three.
+ 
+
+00:03:53.861 --> 00:03:54.854 align:start position:0%
+remain three.
+So, <00:03:54.196><c>in </c><00:03:54.531><c>essence,</c>
+
+00:03:54.854 --> 00:03:54.881 align:start position:0%
+So, in essence,
+ 
+
+00:03:54.881 --> 00:03:55.928 align:start position:0%
+So, in essence,
+never <00:03:55.874><c>trust</c>
+
+00:03:55.928 --> 00:03:55.955 align:start position:0%
+never trust
+ 
+
+00:03:55.955 --> 00:03:56.760 align:start position:0%
+never trust
+floating-point <00:03:56.187><c>numbers </c><00:03:56.419><c>to </c><00:03:56.651><c>the</c>
+
+00:03:56.760 --> 00:03:56.787 align:start position:0%
+floating-point numbers to the
+ 
+
+00:03:56.787 --> 00:03:57.646 align:start position:0%
+floating-point numbers to the
+last <00:03:57.189><c>digit </c><00:03:57.591><c>and</c>
+
+00:03:57.646 --> 00:03:57.673 align:start position:0%
+last digit and
+ 
+
+00:03:57.673 --> 00:03:58.693 align:start position:0%
+last digit and
+never <00:03:58.156><c>compare</c>
+
+00:03:58.693 --> 00:03:58.720 align:start position:0%
+never compare
+ 
+
+00:03:58.720 --> 00:03:59.230 align:start position:0%
+never compare
+such <00:03:58.962><c>numbers</c>
+
+00:03:59.230 --> 00:03:59.257 align:start position:0%
+such numbers
+ 
+
+00:03:59.257 --> 00:04:00.089 align:start position:0%
+such numbers
+directly <00:03:59.982><c>for</c>
+
+00:04:00.089 --> 00:04:00.116 align:start position:0%
+directly for
+ 
+
+00:04:00.116 --> 00:04:01.058 align:start position:0%
+directly for
+equality.  <00:04:00.327><c>I'll </c><00:04:00.538><c>leave </c><00:04:00.749><c>a</c>
+
+00:04:01.058 --> 00:04:01.084 align:start position:0%
+equality.  I'll leave a
+ 
+
+00:04:01.084 --> 00:04:02.060 align:start position:0%
+equality.  I'll leave a
+link <00:04:01.302><c>in </c><00:04:01.520><c>the </c><00:04:01.738><c>description </c><00:04:01.956><c>where</c>
+
+00:04:02.060 --> 00:04:02.086 align:start position:0%
+link in the description where
+ 
+
+00:04:02.086 --> 00:04:03.063 align:start position:0%
+link in the description where
+you <00:04:02.343><c>can </c><00:04:02.600><c>read</c>
+
+00:04:03.063 --> 00:04:03.089 align:start position:0%
+you can read
+ 
+
+00:04:03.089 --> 00:04:03.937 align:start position:0%
+you can read
+more <00:04:03.885><c>about</c>
+
+00:04:03.937 --> 00:04:03.963 align:start position:0%
+more about
+ 
+
+00:04:03.963 --> 00:04:04.914 align:start position:0%
+more about
+floating <00:04:04.228><c>point </c><00:04:04.493><c>numbers </c><00:04:04.758><c>and</c>
+
+00:04:04.914 --> 00:04:04.939 align:start position:0%
+floating point numbers and
+ 
+
+00:04:04.939 --> 00:04:05.685 align:start position:0%
+floating point numbers and
+how <00:04:05.080><c>to </c><00:04:05.221><c>properly</c>
+
+00:04:05.685 --> 00:04:05.710 align:start position:0%
+how to properly
+ 
+
+00:04:05.710 --> 00:04:06.533 align:start position:0%
+how to properly
+compare <00:04:06.070><c>them </c><00:04:06.430><c>for</c>
+
+00:04:06.533 --> 00:04:06.559 align:start position:0%
+compare them for
+ 
+
+00:04:06.559 --> 00:04:07.547 align:start position:0%
+compare them for
+equality.  <00:04:06.827><c>Let </c><00:04:07.095><c>me</c>
+
+00:04:07.547 --> 00:04:07.572 align:start position:0%
+equality.  Let me
+ 
+
+00:04:07.572 --> 00:04:08.500 align:start position:0%
+equality.  Let me
+show <00:04:07.848><c>you </c><00:04:08.124><c>what </c><00:04:08.400><c>I</c>
+
+00:04:08.500 --> 00:04:08.525 align:start position:0%
+show you what I
+ 
+
+00:04:08.525 --> 00:04:09.277 align:start position:0%
+show you what I
+mean <00:04:08.750><c>by </c><00:04:08.975><c>directly</c>
+
+00:04:09.277 --> 00:04:09.302 align:start position:0%
+mean by directly
+ 
+
+00:04:09.302 --> 00:04:10.205 align:start position:0%
+mean by directly
+comparing
+
+00:04:10.205 --> 00:04:10.230 align:start position:0%
+comparing
+ 
+
+00:04:10.230 --> 00:04:10.883 align:start position:0%
+comparing
+floating <00:04:10.543><c>point </c><00:04:10.856><c>numbers.</c>
+
+00:04:10.883 --> 00:04:10.983 align:start position:0%
+floating point numbers.
+ 
+
+00:04:10.983 --> 00:04:12.631 align:start position:0%
+floating point numbers.
+Let's <00:04:11.384><c>say </c><00:04:11.785><c>you </c><00:04:12.186><c>have </c><00:04:12.587><c>x</c>
+
+00:04:12.631 --> 00:04:12.676 align:start position:0%
+Let's say you have x
+ 
+
+00:04:12.676 --> 00:04:14.370 align:start position:0%
+Let's say you have x
+equal <00:04:13.054><c>to </c><00:04:13.432><c>0.23 </c><00:04:13.810><c>and </c><00:04:14.188><c>y</c>
+
+00:04:14.370 --> 00:04:14.414 align:start position:0%
+equal to 0.23 and y
+ 
+
+00:04:14.414 --> 00:04:16.108 align:start position:0%
+equal to 0.23 and y
+equal <00:04:14.735><c>to </c><00:04:15.056><c>1 </c><00:04:15.377><c>minus </c><00:04:15.698><c>0.77, </c><00:04:16.019><c>and</c>
+
+00:04:16.108 --> 00:04:16.152 align:start position:0%
+equal to 1 minus 0.77, and
+ 
+
+00:04:16.152 --> 00:04:17.757 align:start position:0%
+equal to 1 minus 0.77, and
+let's <00:04:16.865><c>output </c><00:04:17.578><c>them</c>
+
+00:04:17.757 --> 00:04:17.801 align:start position:0%
+let's output them
+ 
+
+00:04:17.801 --> 00:04:19.354 align:start position:0%
+let's output them
+through <00:04:18.308><c>var_dump.  </c><00:04:18.815><c>We </c><00:04:19.322><c>see</c>
+
+00:04:19.354 --> 00:04:19.385 align:start position:0%
+through var_dump.  We see
+ 
+
+00:04:19.385 --> 00:04:20.196 align:start position:0%
+through var_dump.  We see
+that <00:04:19.494><c>they </c><00:04:19.603><c>are </c><00:04:19.712><c>both </c><00:04:19.821><c>the</c>
+
+00:04:20.196 --> 00:04:20.227 align:start position:0%
+that they are both the
+ 
+
+00:04:20.227 --> 00:04:21.319 align:start position:0%
+that they are both the
+same, <00:04:21.287><c>right?</c>
+
+00:04:21.319 --> 00:04:21.419 align:start position:0%
+same, right?
+ 
+
+00:04:21.419 --> 00:04:23.664 align:start position:0%
+same, right?
+Both <00:04:21.965><c>are </c><00:04:22.511><c>equal </c><00:04:23.057><c>to </c><00:04:23.603><c>0.23.</c>
+
+00:04:23.664 --> 00:04:23.764 align:start position:0%
+Both are equal to 0.23.
+ 
+
+00:04:23.764 --> 00:04:24.641 align:start position:0%
+Both are equal to 0.23.
+What <00:04:24.123><c>if </c><00:04:24.482><c>we</c>
+
+00:04:24.641 --> 00:04:24.681 align:start position:0%
+What if we
+ 
+
+00:04:24.681 --> 00:04:26.770 align:start position:0%
+What if we
+compare <00:04:25.708><c>them?  </c><00:04:26.735><c>So</c>
+
+00:04:26.770 --> 00:04:26.805 align:start position:0%
+compare them?  So
+ 
+
+00:04:26.805 --> 00:04:28.027 align:start position:0%
+compare them?  So
+if <00:04:27.102><c>we </c><00:04:27.399><c>write </c><00:04:27.696><c>if </c><00:04:27.993><c>x</c>
+
+00:04:28.027 --> 00:04:28.062 align:start position:0%
+if we write if x
+ 
+
+00:04:28.062 --> 00:04:28.936 align:start position:0%
+if we write if x
+equals <00:04:28.796><c>y—don't</c>
+
+00:04:28.936 --> 00:04:28.971 align:start position:0%
+equals y—don't
+ 
+
+00:04:28.971 --> 00:04:29.914 align:start position:0%
+equals y—don't
+worry <00:04:29.337><c>about </c><00:04:29.703><c>the</c>
+
+00:04:29.914 --> 00:04:29.949 align:start position:0%
+worry about the
+ 
+
+00:04:29.949 --> 00:04:31.311 align:start position:0%
+worry about the
+if <00:04:31.276><c>conditional,</c>
+
+00:04:31.311 --> 00:04:31.346 align:start position:0%
+if conditional,
+ 
+
+00:04:31.346 --> 00:04:32.708 align:start position:0%
+if conditional,
+we'll <00:04:31.730><c>talk </c><00:04:32.114><c>about </c><00:04:32.498><c>that</c>
+
+00:04:32.708 --> 00:04:32.743 align:start position:0%
+we'll talk about that
+ 
+
+00:04:32.743 --> 00:04:34.106 align:start position:0%
+we'll talk about that
+in <00:04:33.127><c>a </c><00:04:33.511><c>separate </c><00:04:33.895><c>video—but</c>
+
+00:04:34.106 --> 00:04:34.141 align:start position:0%
+in a separate video—but
+ 
+
+00:04:34.141 --> 00:04:35.328 align:start position:0%
+in a separate video—but
+if <00:04:34.525><c>we </c><00:04:34.909><c>do </c><00:04:35.293><c>that,</c>
+
+00:04:35.328 --> 00:04:35.363 align:start position:0%
+if we do that,
+ 
+
+00:04:35.363 --> 00:04:36.551 align:start position:0%
+if we do that,
+let's <00:04:35.922><c>print </c><00:04:36.481><c>"</c>
+
+00:04:36.551 --> 00:04:37.913 align:start position:0%
+let's print "
+yes," <00:04:36.818><c>otherwise </c><00:04:37.085><c>let's </c><00:04:37.352><c>print</c>
+
+00:04:37.913 --> 00:04:37.948 align:start position:0%
+yes," otherwise let's print
+ 
+
+00:04:37.948 --> 00:04:39.438 align:start position:0%
+yes," otherwise let's print
+"no."  <00:04:38.434><c>You </c><00:04:38.920><c>would </c><00:04:39.406><c>think</c>
+
+00:04:39.438 --> 00:04:39.469 align:start position:0%
+"no."  You would think
+ 
+
+00:04:39.469 --> 00:04:40.658 align:start position:0%
+"no."  You would think
+that <00:04:39.855><c>would </c><00:04:40.241><c>print </c><00:04:40.627><c>"yes",</c>
+
+00:04:40.658 --> 00:04:40.690 align:start position:0%
+that would print "yes",
+ 
+
+00:04:40.690 --> 00:04:41.622 align:start position:0%
+that would print "yes",
+right?  <00:04:41.197><c>Because</c>
+
+00:04:41.622 --> 00:04:41.648 align:start position:0%
+right?  Because
+ 
+
+00:04:41.648 --> 00:04:42.312 align:start position:0%
+right?  Because
+technically <00:04:41.874><c>they </c><00:04:42.100><c>are</c>
+
+00:04:42.312 --> 00:04:42.339 align:start position:0%
+technically they are
+ 
+
+00:04:42.339 --> 00:04:43.348 align:start position:0%
+technically they are
+the <00:04:42.564><c>same, </c><00:04:42.789><c>but </c><00:04:43.014><c>if </c><00:04:43.239><c>we</c>
+
+00:04:43.348 --> 00:04:43.375 align:start position:0%
+the same, but if we
+ 
+
+00:04:43.375 --> 00:04:44.225 align:start position:0%
+the same, but if we
+refresh <00:04:43.649><c>the </c><00:04:43.923><c>page </c><00:04:44.197><c>we</c>
+
+00:04:44.225 --> 00:04:44.252 align:start position:0%
+refresh the page we
+ 
+
+00:04:44.252 --> 00:04:45.151 align:start position:0%
+refresh the page we
+get <00:04:44.463><c>"no".  </c><00:04:44.674><c>And </c><00:04:44.885><c>that's </c><00:04:45.096><c>what</c>
+
+00:04:45.151 --> 00:04:45.179 align:start position:0%
+get "no".  And that's what
+ 
+
+00:04:45.179 --> 00:04:46.270 align:start position:0%
+get "no".  And that's what
+I <00:04:45.990><c>mean</c>
+
+00:04:46.270 --> 00:04:47.361 align:start position:0%
+I mean
+when <00:04:46.443><c>I </c><00:04:46.616><c>say </c><00:04:46.789><c>that </c><00:04:46.962><c>you </c><00:04:47.135><c>shouldn't</c>
+
+00:04:47.361 --> 00:04:47.389 align:start position:0%
+when I say that you shouldn't
+ 
+
+00:04:47.389 --> 00:04:48.255 align:start position:0%
+when I say that you shouldn't
+compare
+
+00:04:48.255 --> 00:04:48.283 align:start position:0%
+compare
+ 
+
+00:04:48.283 --> 00:04:49.318 align:start position:0%
+compare
+numbers <00:04:48.344><c>like </c><00:04:48.405><c>that </c><00:04:48.466><c>directly </c><00:04:48.527><c>like </c><00:04:48.588><c>that</c>
+
+00:04:49.318 --> 00:04:49.346 align:start position:0%
+numbers like that directly like that
+ 
+
+00:04:49.346 --> 00:04:50.557 align:start position:0%
+numbers like that directly like that
+.  <00:04:49.640><c>Another </c><00:04:49.934><c>thing </c><00:04:50.228><c>to </c><00:04:50.522><c>be</c>
+
+00:04:50.557 --> 00:04:50.591 align:start position:0%
+.  Another thing to be
+ 
+
+00:04:50.591 --> 00:04:51.824 align:start position:0%
+.  Another thing to be
+aware <00:04:51.789><c>of:</c>
+
+00:04:51.824 --> 00:04:51.858 align:start position:0%
+aware of:
+ 
+
+00:04:51.858 --> 00:04:53.022 align:start position:0%
+aware of:
+some <00:04:52.337><c>operations </c><00:04:52.816><c>or</c>
+
+00:04:53.022 --> 00:04:53.056 align:start position:0%
+some operations or
+ 
+
+00:04:53.056 --> 00:04:54.187 align:start position:0%
+some operations or
+calculations <00:04:53.776><c>can</c>
+
+00:04:54.187 --> 00:04:54.221 align:start position:0%
+calculations can
+ 
+
+00:04:54.221 --> 00:04:55.008 align:start position:0%
+calculations can
+result <00:04:54.546><c>in </c><00:04:54.871><c>an</c>
+
+00:04:55.008 --> 00:04:55.043 align:start position:0%
+result in an
+ 
+
+00:04:55.043 --> 00:04:55.933 align:start position:0%
+result in an
+undefined
+
+00:04:55.933 --> 00:04:55.967 align:start position:0%
+undefined
+ 
+
+00:04:55.967 --> 00:04:56.789 align:start position:0%
+undefined
+value, <00:04:56.275><c>which </c><00:04:56.583><c>is</c>
+
+00:04:56.789 --> 00:04:56.823 align:start position:0%
+value, which is
+ 
+
+00:04:56.823 --> 00:04:57.645 align:start position:0%
+value, which is
+denoted by
+
+00:04:57.645 --> 00:04:57.679 align:start position:0%
+denoted by
+ 
+
+00:04:57.679 --> 00:04:58.995 align:start position:0%
+denoted by
+the <00:04:58.104><c>constant </c><00:04:58.529><c>NaN.  </c><00:04:58.954><c>So,</c>
+
+00:04:58.995 --> 00:04:59.035 align:start position:0%
+the constant NaN.  So,
+ 
+
+00:04:59.035 --> 00:05:00.235 align:start position:0%
+the constant NaN.  So,
+if <00:04:59.315><c>we </c><00:04:59.595><c>output</c>
+
+00:05:00.235 --> 00:05:00.275 align:start position:0%
+if we output
+ 
+
+00:05:00.275 --> 00:05:01.395 align:start position:0%
+if we output
+the <00:05:00.595><c>constant </c><00:05:00.915><c>NaN, </c><00:05:01.235><c>we</c>
+
+00:05:01.395 --> 00:05:01.435 align:start position:0%
+the constant NaN, we
+ 
+
+00:05:01.435 --> 00:05:02.955 align:start position:0%
+the constant NaN, we
+will <00:05:01.805><c>see </c><00:05:02.175><c>the </c><00:05:02.545><c>value </c><00:05:02.915><c>NaN.</c>
+
+00:05:02.955 --> 00:05:03.055 align:start position:0%
+will see the value NaN.
+ 
+
+00:05:03.055 --> 00:05:03.982 align:start position:0%
+will see the value NaN.
+As <00:05:03.329><c>you </c><00:05:03.603><c>know, </c><00:05:03.877><c>NaN</c>
+
+00:05:03.982 --> 00:05:04.017 align:start position:0%
+As you know, NaN
+ 
+
+00:05:04.017 --> 00:05:05.323 align:start position:0%
+As you know, NaN
+means <00:05:04.326><c>"not </c><00:05:04.635><c>a </c><00:05:04.944><c>number" </c><00:05:05.253><c>and</c>
+
+00:05:05.323 --> 00:05:05.357 align:start position:0%
+means "not a number" and
+ 
+
+00:05:05.357 --> 00:05:06.697 align:start position:0%
+means "not a number" and
+you <00:05:05.758><c>can </c><00:05:06.159><c>get </c><00:05:06.560><c>this</c>
+
+00:05:06.697 --> 00:05:06.732 align:start position:0%
+you can get this
+ 
+
+00:05:06.732 --> 00:05:07.625 align:start position:0%
+you can get this
+value <00:05:07.350><c>when</c>
+
+00:05:07.625 --> 00:05:07.659 align:start position:0%
+value when
+ 
+
+00:05:07.659 --> 00:05:08.450 align:start position:0%
+value when
+an <00:05:07.951><c>operation </c><00:05:08.243><c>or</c>
+
+00:05:08.450 --> 00:05:08.484 align:start position:0%
+an operation or
+ 
+
+00:05:08.484 --> 00:05:09.824 align:start position:0%
+an operation or
+calculation <00:05:09.206><c>cannot</c>
+
+00:05:09.824 --> 00:05:09.859 align:start position:0%
+calculation cannot
+ 
+
+00:05:09.859 --> 00:05:10.546 align:start position:0%
+calculation cannot
+be <00:05:10.065><c>performed </c><00:05:10.271><c>and </c><00:05:10.477><c>the</c>
+
+00:05:10.546 --> 00:05:10.581 align:start position:0%
+be performed and the
+ 
+
+00:05:10.581 --> 00:05:11.886 align:start position:0%
+be performed and the
+result <00:05:10.970><c>is </c><00:05:11.359><c>"not </c><00:05:11.748><c>a</c>
+
+00:05:11.886 --> 00:05:11.921 align:start position:0%
+result is "not a
+ 
+
+00:05:11.921 --> 00:05:13.048 align:start position:0%
+result is "not a
+number".  <00:05:12.893><c>One</c>
+
+00:05:13.048 --> 00:05:13.087 align:start position:0%
+number".  One
+ 
+
+00:05:13.087 --> 00:05:14.559 align:start position:0%
+number".  One
+such <00:05:13.668><c>calculation </c><00:05:14.249><c>might</c>
+
+00:05:14.559 --> 00:05:14.597 align:start position:0%
+such calculation might
+ 
+
+00:05:14.597 --> 00:05:15.991 align:start position:0%
+such calculation might
+be <00:05:14.936><c>the </c><00:05:15.275><c>logarithm </c><00:05:15.614><c>of </c><00:05:15.953><c>-1,</c>
+
+00:05:15.991 --> 00:05:16.030 align:start position:0%
+be the logarithm of -1,
+ 
+
+00:05:16.030 --> 00:05:17.231 align:start position:0%
+be the logarithm of -1,
+which <00:05:16.320><c>would </c><00:05:16.610><c>result </c><00:05:16.900><c>in </c><00:05:17.190><c>NaN.</c>
+
+00:05:17.231 --> 00:05:17.331 align:start position:0%
+which would result in NaN.
+ 
+
+00:05:17.331 --> 00:05:18.409 align:start position:0%
+which would result in NaN.
+There <00:05:17.594><c>is </c><00:05:17.857><c>also </c><00:05:18.120><c>another</c>
+
+00:05:18.409 --> 00:05:18.445 align:start position:0%
+There is also another
+ 
+
+00:05:18.445 --> 00:05:19.810 align:start position:0%
+There is also another
+constant <00:05:19.379><c>called</c>
+
+00:05:19.810 --> 00:05:19.846 align:start position:0%
+constant called
+ 
+
+00:05:19.846 --> 00:05:21.032 align:start position:0%
+constant called
+"infinity"
+
+00:05:21.032 --> 00:05:21.068 align:start position:0%
+"infinity"
+ 
+
+00:05:21.068 --> 00:05:22.362 align:start position:0%
+"infinity"
+which <00:05:21.451><c>is </c><00:05:21.834><c>denoted </c><00:05:22.217><c>as</c>
+
+00:05:22.362 --> 00:05:22.398 align:start position:0%
+which is denoted as
+ 
+
+00:05:22.398 --> 00:05:23.332 align:start position:0%
+which is denoted as
+INF <00:05:22.661><c>and </c><00:05:22.924><c>if </c><00:05:23.187><c>we</c>
+
+00:05:23.332 --> 00:05:23.368 align:start position:0%
+INF and if we
+ 
+
+00:05:23.368 --> 00:05:24.159 align:start position:0%
+INF and if we
+derive <00:05:23.691><c>it </c><00:05:24.014><c>we</c>
+
+00:05:24.159 --> 00:05:24.195 align:start position:0%
+derive it we
+ 
+
+00:05:24.195 --> 00:05:25.361 align:start position:0%
+derive it we
+get <00:05:24.538><c>INF.  </c><00:05:24.881><c>And </c><00:05:25.224><c>you</c>
+
+00:05:25.361 --> 00:05:25.395 align:start position:0%
+get INF.  And you
+ 
+
+00:05:25.395 --> 00:05:26.524 align:start position:0%
+get INF.  And you
+get <00:05:25.680><c>this </c><00:05:25.965><c>when </c><00:05:26.250><c>you</c>
+
+00:05:26.524 --> 00:05:26.558 align:start position:0%
+get this when you
+ 
+
+00:05:26.558 --> 00:05:27.584 align:start position:0%
+get this when you
+go <00:05:26.934><c>outside </c><00:05:27.310><c>the</c>
+
+00:05:27.584 --> 00:05:27.618 align:start position:0%
+go outside the
+ 
+
+00:05:27.618 --> 00:05:28.781 align:start position:0%
+go outside the
+range <00:05:27.900><c>of </c><00:05:28.182><c>the </c><00:05:28.464><c>float </c><00:05:28.746><c>type.</c>
+
+00:05:28.781 --> 00:05:28.881 align:start position:0%
+range of the float type.
+ 
+
+00:05:28.881 --> 00:05:29.806 align:start position:0%
+range of the float type.
+So <00:05:29.026><c>if </c><00:05:29.171><c>you </c><00:05:29.316><c>take </c><00:05:29.461><c>the</c>
+
+00:05:29.806 --> 00:05:29.840 align:start position:0%
+So if you take the
+ 
+
+00:05:29.840 --> 00:05:31.177 align:start position:0%
+So if you take the
+maximum
+
+00:05:31.177 --> 00:05:31.211 align:start position:0%
+maximum
+ 
+
+00:05:31.211 --> 00:05:32.376 align:start position:0%
+maximum
+float <00:05:31.320><c>value </c><00:05:31.429><c>in </c><00:05:31.538><c>PHP </c><00:05:31.647><c>and </c><00:05:31.756><c>multiply</c>
+
+00:05:32.376 --> 00:05:32.410 align:start position:0%
+float value in PHP and multiply
+ 
+
+00:05:32.410 --> 00:05:33.301 align:start position:0%
+float value in PHP and multiply
+it <00:05:32.661><c>by </c><00:05:32.912><c>two, </c><00:05:33.163><c>you</c>
+
+00:05:33.301 --> 00:05:33.336 align:start position:0%
+it by two, you
+ 
+
+00:05:33.336 --> 00:05:33.952 align:start position:0%
+it by two, you
+get
+
+00:05:33.952 --> 00:05:33.987 align:start position:0%
+get
+ 
+
+00:05:33.987 --> 00:05:34.981 align:start position:0%
+get
+infinity.
+
+00:05:34.981 --> 00:05:35.081 align:start position:0%
+infinity.
+ 
+
+00:05:35.081 --> 00:05:35.981 align:start position:0%
+infinity.
+Since <00:05:35.287><c>this </c><00:05:35.493><c>number </c><00:05:35.699><c>is</c>
+
+00:05:35.981 --> 00:05:36.009 align:start position:0%
+Since this number is
+ 
+
+00:05:36.009 --> 00:05:36.515 align:start position:0%
+Since this number is
+impossible
+
+00:05:36.515 --> 00:05:36.543 align:start position:0%
+impossible
+ 
+
+00:05:36.543 --> 00:05:37.584 align:start position:0%
+impossible
+to <00:05:36.775><c>represent, </c><00:05:37.007><c>it </c><00:05:37.239><c>is </c><00:05:37.471><c>the</c>
+
+00:05:37.584 --> 00:05:37.612 align:start position:0%
+to represent, it is the
+ 
+
+00:05:37.612 --> 00:05:38.709 align:start position:0%
+to represent, it is the
+maximum
+
+00:05:38.709 --> 00:05:38.737 align:start position:0%
+maximum
+ 
+
+00:05:38.737 --> 00:05:39.750 align:start position:0%
+maximum
+floating <00:05:39.018><c>point </c><00:05:39.299><c>value </c><00:05:39.580><c>that</c>
+
+00:05:39.750 --> 00:05:39.778 align:start position:0%
+floating point value that
+ 
+
+00:05:39.778 --> 00:05:40.678 align:start position:0%
+floating point value that
+can <00:05:39.974><c>be </c><00:05:40.170><c>stored </c><00:05:40.366><c>on </c><00:05:40.562><c>the</c>
+
+00:05:40.678 --> 00:05:40.706 align:start position:0%
+can be stored on the
+ 
+
+00:05:40.706 --> 00:05:41.522 align:start position:0%
+can be stored on the
+platform, <00:05:41.029><c>and </c><00:05:41.352><c>when</c>
+
+00:05:41.522 --> 00:05:41.550 align:start position:0%
+platform, and when
+ 
+
+00:05:41.550 --> 00:05:42.590 align:start position:0%
+platform, and when
+multiplied <00:05:41.753><c>by </c><00:05:41.956><c>two, </c><00:05:42.159><c>it </c><00:05:42.362><c>is</c>
+
+00:05:42.590 --> 00:05:42.619 align:start position:0%
+multiplied by two, it is
+ 
+
+00:05:42.619 --> 00:05:43.322 align:start position:0%
+multiplied by two, it is
+output <00:05:43.209><c>as</c>
+
+00:05:43.322 --> 00:05:43.350 align:start position:0%
+output as
+ 
+
+00:05:43.350 --> 00:05:44.485 align:start position:0%
+output as
+infinity.  <00:05:44.460><c>So,</c>
+
+00:05:44.485 --> 00:05:44.509 align:start position:0%
+infinity.  So,
+ 
+
+00:05:44.509 --> 00:05:45.239 align:start position:0%
+infinity.  So,
+essentially, <00:05:45.093><c>any</c>
+
+00:05:45.239 --> 00:05:45.264 align:start position:0%
+essentially, any
+ 
+
+00:05:45.264 --> 00:05:45.946 align:start position:0%
+essentially, any
+calculation <00:05:45.800><c>that</c>
+
+00:05:45.946 --> 00:05:45.970 align:start position:0%
+calculation that
+ 
+
+00:05:45.970 --> 00:05:46.700 align:start position:0%
+calculation that
+takes <00:05:46.652><c>a</c>
+
+00:05:46.700 --> 00:05:46.725 align:start position:0%
+takes a
+ 
+
+00:05:46.725 --> 00:05:47.674 align:start position:0%
+takes a
+floating-point <00:05:46.913><c>number </c><00:05:47.101><c>outside </c><00:05:47.289><c>of </c><00:05:47.477><c>its</c>
+
+00:05:47.674 --> 00:05:47.699 align:start position:0%
+floating-point number outside of its
+ 
+
+00:05:47.699 --> 00:05:48.575 align:start position:0%
+floating-point number outside of its
+allowed <00:05:48.551><c>values</c>
+
+00:05:48.575 --> 00:05:48.600 align:start position:0%
+allowed values
+ 
+
+00:05:48.600 --> 00:05:49.111 align:start position:0%
+allowed values
+will <00:05:48.807><c>result </c><00:05:49.014><c>in</c>
+
+00:05:49.111 --> 00:05:49.135 align:start position:0%
+will result in
+ 
+
+00:05:49.135 --> 00:05:50.142 align:start position:0%
+will result in
+infinity.
+
+00:05:50.142 --> 00:05:50.167 align:start position:0%
+infinity.
+ 
+
+00:05:50.167 --> 00:05:51.069 align:start position:0%
+infinity.
+Additionally, <00:05:50.401><c>you </c><00:05:50.635><c>should </c><00:05:50.869><c>never</c>
+
+00:05:51.069 --> 00:05:51.094 align:start position:0%
+Additionally, you should never
+ 
+
+00:05:51.094 --> 00:05:51.971 align:start position:0%
+Additionally, you should never
+compare <00:05:51.382><c>a </c><00:05:51.670><c>variable</c>
+
+00:05:51.971 --> 00:05:51.996 align:start position:0%
+compare a variable
+ 
+
+00:05:51.996 --> 00:05:52.723 align:start position:0%
+compare a variable
+directly <00:05:52.672><c>to</c>
+
+00:05:52.723 --> 00:05:52.748 align:start position:0%
+directly to
+ 
+
+00:05:52.748 --> 00:05:53.725 align:start position:0%
+directly to
+infinity <00:05:53.199><c>or </c><00:05:53.650><c>NaN</c>
+
+00:05:53.725 --> 00:05:54.677 align:start position:0%
+infinity or NaN
+to <00:05:54.176><c>check </c><00:05:54.627><c>whether</c>
+
+00:05:54.677 --> 00:05:54.702 align:start position:0%
+to check whether
+ 
+
+00:05:54.702 --> 00:05:55.629 align:start position:0%
+to check whether
+a <00:05:54.810><c>variable </c><00:05:54.918><c>is </c><00:05:55.026><c>infinite</c>
+
+00:05:55.629 --> 00:05:55.654 align:start position:0%
+a variable is infinite
+ 
+
+00:05:55.654 --> 00:05:56.356 align:start position:0%
+a variable is infinite
+or <00:05:55.823><c>whether </c><00:05:55.992><c>it </c><00:05:56.161><c>is </c><00:05:56.330><c>NaN.</c>
+
+00:05:56.356 --> 00:05:56.456 align:start position:0%
+or whether it is NaN.
+ 
+
+00:05:56.456 --> 00:05:57.624 align:start position:0%
+or whether it is NaN.
+Instead, <00:05:56.867><c>you </c><00:05:57.278><c>should</c>
+
+00:05:57.624 --> 00:05:57.667 align:start position:0%
+Instead, you should
+ 
+
+00:05:57.667 --> 00:05:58.965 align:start position:0%
+Instead, you should
+use the
+
+00:05:58.965 --> 00:05:59.008 align:start position:0%
+use the
+ 
+
+00:05:59.008 --> 00:06:00.436 align:start position:0%
+use the
+built-in <00:05:59.830><c>functions</c>
+
+00:06:00.436 --> 00:06:00.479 align:start position:0%
+built-in functions
+ 
+
+00:06:00.479 --> 00:06:01.518 align:start position:0%
+built-in functions
+is_nan <00:06:00.976><c>and </c><00:06:01.473><c>is_infinite.</c>
+
+00:06:01.518 --> 00:06:01.618 align:start position:0%
+is_nan and is_infinite.
+ 
+
+00:06:01.618 --> 00:06:03.035 align:start position:0%
+is_nan and is_infinite.
+For <00:06:02.033><c>example, </c><00:06:02.448><c>if </c><00:06:02.863><c>we</c>
+
+00:06:03.035 --> 00:06:03.078 align:start position:0%
+For example, if we
+ 
+
+00:06:03.078 --> 00:06:04.709 align:start position:0%
+For example, if we
+assign <00:06:03.421><c>this </c><00:06:03.764><c>to </c><00:06:04.107><c>variable</c>
+
+00:06:04.709 --> 00:06:04.752 align:start position:0%
+assign this to variable
+ 
+
+00:06:04.752 --> 00:06:06.341 align:start position:0%
+assign this to variable
+X, <00:06:05.020><c>remove </c><00:06:05.288><c>it </c><00:06:05.556><c>from </c><00:06:05.824><c>here,</c>
+
+00:06:06.341 --> 00:06:06.384 align:start position:0%
+X, remove it from here,
+ 
+
+00:06:06.384 --> 00:06:07.844 align:start position:0%
+X, remove it from here,
+and <00:06:06.641><c>do </c><00:06:06.898><c>a </c><00:06:07.155><c>var_dump </c><00:06:07.412><c>X, </c><00:06:07.669><c>we'll</c>
+
+00:06:07.844 --> 00:06:07.887 align:start position:0%
+and do a var_dump X, we'll
+ 
+
+00:06:07.887 --> 00:06:09.562 align:start position:0%
+and do a var_dump X, we'll
+see <00:06:08.262><c>that </c><00:06:08.637><c>it's </c><00:06:09.012><c>still </c><00:06:09.387><c>a</c>
+
+00:06:09.562 --> 00:06:09.605 align:start position:0%
+see that it's still a
+ 
+
+00:06:09.605 --> 00:06:11.385 align:start position:0%
+see that it's still a
+float <00:06:10.017><c>data </c><00:06:10.429><c>type.  </c><00:06:10.841><c>But </c><00:06:11.253><c>it's</c>
+
+00:06:11.385 --> 00:06:11.418 align:start position:0%
+float data type.  But it's
+ 
+
+00:06:11.418 --> 00:06:12.550 align:start position:0%
+float data type.  But it's
+not <00:06:11.784><c>actually </c><00:06:12.150><c>a </c><00:06:12.516><c>number,</c>
+
+00:06:12.550 --> 00:06:12.582 align:start position:0%
+not actually a number,
+ 
+
+00:06:12.582 --> 00:06:13.843 align:start position:0%
+not actually a number,
+so <00:06:12.735><c>how </c><00:06:12.888><c>do </c><00:06:13.041><c>we </c><00:06:13.194><c>check</c>
+
+00:06:13.843 --> 00:06:14.199 align:start position:0%
+so how do we check
+if <00:06:14.070><c>it's</c>
+
+00:06:14.199 --> 00:06:14.232 align:start position:0%
+if it's
+ 
+
+00:06:14.232 --> 00:06:15.170 align:start position:0%
+if it's
+infinity?    <00:06:15.137><c>The</c>
+
+00:06:15.170 --> 00:06:15.719 align:start position:0%
+infinity?    The
+ 
+
+00:06:15.719 --> 00:06:17.295 align:start position:0%
+infinity?    The
+is_infinite <00:06:16.628><c>function</c>
+
+00:06:17.295 --> 00:06:17.355 align:start position:0%
+is_infinite function
+ 
+
+00:06:17.355 --> 00:06:19.599 align:start position:0%
+is_infinite function
+returns <00:06:18.446><c>logical </c><00:06:19.537><c>true.</c>
+
+00:06:19.599 --> 00:06:19.726 align:start position:0%
+returns logical true.
+ 
+
+00:06:19.726 --> 00:06:21.319 align:start position:0%
+returns logical true.
+The <00:06:20.113><c>opposite </c><00:06:20.500><c>of </c><00:06:20.887><c>this</c>
+
+00:06:21.319 --> 00:06:21.362 align:start position:0%
+The opposite of this
+ 
+
+00:06:21.362 --> 00:06:22.870 align:start position:0%
+The opposite of this
+is <00:06:21.850><c>is_finite, </c><00:06:22.338><c>which </c><00:06:22.826><c>essentially</c>
+
+00:06:22.870 --> 00:06:22.913 align:start position:0%
+is is_finite, which essentially
+ 
+
+00:06:22.913 --> 00:06:24.463 align:start position:0%
+is is_finite, which essentially
+tells <00:06:23.645><c>you </c><00:06:24.377><c>whether</c>
+
+00:06:24.463 --> 00:06:24.506 align:start position:0%
+tells you whether
+ 
+
+00:06:24.506 --> 00:06:26.163 align:start position:0%
+tells you whether
+a <00:06:24.875><c>number </c><00:06:25.244><c>is </c><00:06:25.613><c>finite.  </c><00:06:25.982><c>So</c>
+
+00:06:26.163 --> 00:06:26.193 align:start position:0%
+a number is finite.  So
+ 
+
+00:06:26.193 --> 00:06:27.029 align:start position:0%
+a number is finite.  So
+in <00:06:26.402><c>this </c><00:06:26.611><c>case</c>
+
+00:06:27.029 --> 00:06:27.058 align:start position:0%
+in this case
+ 
+
+00:06:27.058 --> 00:06:28.073 align:start position:0%
+in this case
+the <00:06:27.304><c>result </c><00:06:27.550><c>will </c><00:06:27.796><c>be </c><00:06:28.042><c>false.</c>
+
+00:06:28.073 --> 00:06:28.173 align:start position:0%
+the result will be false.
+ 
+
+00:06:28.173 --> 00:06:28.803 align:start position:0%
+the result will be false.
+But <00:06:28.425><c>if </c><00:06:28.677><c>we</c>
+
+00:06:28.803 --> 00:06:28.834 align:start position:0%
+But if we
+ 
+
+00:06:28.834 --> 00:06:29.559 align:start position:0%
+But if we
+set <00:06:29.181><c>X </c><00:06:29.528><c>to,</c>
+
+00:06:29.559 --> 00:06:29.591 align:start position:0%
+set X to,
+ 
+
+00:06:29.591 --> 00:06:30.694 align:start position:0%
+set X to,
+say, <00:06:30.079><c>five, </c><00:06:30.567><c>then</c>
+
+00:06:30.694 --> 00:06:30.726 align:start position:0%
+say, five, then
+ 
+
+00:06:30.726 --> 00:06:31.638 align:start position:0%
+say, five, then
+it <00:06:30.900><c>will </c><00:06:31.074><c>be </c><00:06:31.248><c>true.  </c><00:06:31.422><c>To</c>
+
+00:06:31.638 --> 00:06:31.674 align:start position:0%
+it will be true.  To
+ 
+
+00:06:31.674 --> 00:06:33.062 align:start position:0%
+it will be true.  To
+check <00:06:31.994><c>if </c><00:06:32.314><c>a </c><00:06:32.634><c>variable</c>
+
+00:06:33.062 --> 00:06:33.097 align:start position:0%
+check if a variable
+ 
+
+00:06:33.097 --> 00:06:34.023 align:start position:0%
+check if a variable
+is <00:06:33.293><c>not </c><00:06:33.489><c>a </c><00:06:33.685><c>number, </c><00:06:33.881><c>you</c>
+
+00:06:34.023 --> 00:06:34.059 align:start position:0%
+is not a number, you
+ 
+
+00:06:34.059 --> 00:06:35.055 align:start position:0%
+is not a number, you
+use the
+
+00:06:35.055 --> 00:06:35.091 align:start position:0%
+use the
+ 
+
+00:06:35.091 --> 00:06:36.123 align:start position:0%
+use the
+is_nan <00:06:35.500><c>function, </c><00:06:35.909><c>which</c>
+
+00:06:36.123 --> 00:06:36.159 align:start position:0%
+is_nan function, which
+ 
+
+00:06:36.159 --> 00:06:37.565 align:start position:0%
+is_nan function, which
+returns <00:06:36.495><c>true </c><00:06:36.831><c>or </c><00:06:37.167><c>false.  </c><00:06:37.503><c>And</c>
+
+00:06:37.565 --> 00:06:37.596 align:start position:0%
+returns true or false.  And
+ 
+
+00:06:37.596 --> 00:06:38.719 align:start position:0%
+returns true or false.  And
+in <00:06:37.889><c>this </c><00:06:38.182><c>case </c><00:06:38.475><c>it</c>
+
+00:06:38.719 --> 00:06:38.749 align:start position:0%
+in this case it
+ 
+
+00:06:38.749 --> 00:06:39.934 align:start position:0%
+in this case it
+will <00:06:38.995><c>return </c><00:06:39.241><c>false.  </c><00:06:39.487><c>Let's</c>
+
+00:06:39.934 --> 00:06:39.966 align:start position:0%
+will return false.  Let's
+ 
+
+00:06:39.966 --> 00:06:41.086 align:start position:0%
+will return false.  Let's
+take <00:06:40.270><c>the </c><00:06:40.574><c>logarithm</c>
+
+00:06:41.086 --> 00:06:41.118 align:start position:0%
+take the logarithm
+ 
+
+00:06:41.118 --> 00:06:42.269 align:start position:0%
+take the logarithm
+of <00:06:41.309><c>-1, </c><00:06:41.500><c>and </c><00:06:41.691><c>now </c><00:06:41.882><c>this </c><00:06:42.073><c>should</c>
+
+00:06:42.269 --> 00:06:42.301 align:start position:0%
+of -1, and now this should
+ 
+
+00:06:42.301 --> 00:06:43.835 align:start position:0%
+of -1, and now this should
+return <00:06:42.795><c>true.  </c><00:06:43.289><c>That's </c><00:06:43.783><c>right.</c>
+
+00:06:43.835 --> 00:06:43.935 align:start position:0%
+return true.  That's right.
+ 
+
+00:06:43.935 --> 00:06:44.722 align:start position:0%
+return true.  That's right.
+And <00:06:44.107><c>finally, </c><00:06:44.279><c>before </c><00:06:44.451><c>we</c>
+
+00:06:44.722 --> 00:06:44.750 align:start position:0%
+And finally, before we
+ 
+
+00:06:44.750 --> 00:06:45.673 align:start position:0%
+And finally, before we
+end <00:06:45.198><c>the </c><00:06:45.646><c>video,</c>
+
+00:06:45.673 --> 00:06:45.701 align:start position:0%
+end the video,
+ 
+
+00:06:45.701 --> 00:06:46.652 align:start position:0%
+end the video,
+let's <00:06:46.108><c>talk</c>
+
+00:06:46.652 --> 00:06:46.679 align:start position:0%
+let's talk
+ 
+
+00:06:46.679 --> 00:06:47.739 align:start position:0%
+let's talk
+about <00:06:47.195><c>type </c><00:06:47.711><c>casting.</c>
+
+00:06:47.739 --> 00:06:47.839 align:start position:0%
+about type casting.
+ 
+
+00:06:47.839 --> 00:06:49.426 align:start position:0%
+about type casting.
+Suppose <00:06:48.337><c>you </c><00:06:48.835><c>have </c><00:06:49.333><c>an</c>
+
+00:06:49.426 --> 00:06:49.473 align:start position:0%
+Suppose you have an
+ 
+
+00:06:49.473 --> 00:06:51.294 align:start position:0%
+Suppose you have an
+integer <00:06:49.881><c>like </c><00:06:50.289><c>this </c><00:06:50.697><c>and </c><00:06:51.105><c>you</c>
+
+00:06:51.294 --> 00:06:51.341 align:start position:0%
+integer like this and you
+ 
+
+00:06:51.341 --> 00:06:52.975 align:start position:0%
+integer like this and you
+do <00:06:51.632><c>a </c><00:06:51.923><c>var_dump </c><00:06:52.214><c>X, </c><00:06:52.505><c>the</c>
+
+00:06:52.975 --> 00:06:53.022 align:start position:0%
+do a var_dump X, the
+ 
+
+00:06:53.022 --> 00:06:54.707 align:start position:0%
+do a var_dump X, the
+data <00:06:53.331><c>type </c><00:06:53.640><c>will </c><00:06:53.949><c>be </c><00:06:54.258><c>int.  </c><00:06:54.567><c>You</c>
+
+00:06:54.707 --> 00:06:54.742 align:start position:0%
+data type will be int.  You
+ 
+
+00:06:54.742 --> 00:06:55.964 align:start position:0%
+data type will be int.  You
+can <00:06:55.196><c>convert</c>
+
+00:06:55.964 --> 00:06:55.999 align:start position:0%
+can convert
+ 
+
+00:06:55.999 --> 00:06:57.360 align:start position:0%
+can convert
+this <00:06:56.145><c>to </c><00:06:56.291><c>a </c><00:06:56.437><c>float </c><00:06:56.583><c>using </c><00:06:56.729><c>a</c>
+
+00:06:57.360 --> 00:06:57.395 align:start position:0%
+this to a float using a
+ 
+
+00:06:57.395 --> 00:06:58.756 align:start position:0%
+this to a float using a
+float <00:06:58.040><c>cast, </c><00:06:58.685><c>and</c>
+
+00:06:58.756 --> 00:06:58.791 align:start position:0%
+float cast, and
+ 
+
+00:06:58.791 --> 00:06:59.908 align:start position:0%
+float cast, and
+that <00:06:59.000><c>will </c><00:06:59.209><c>simply </c><00:06:59.418><c>cast</c>
+
+00:06:59.908 --> 00:06:59.943 align:start position:0%
+that will simply cast
+ 
+
+00:06:59.943 --> 00:07:02.355 align:start position:0%
+that will simply cast
+the <00:07:00.358><c>number </c><00:07:00.773><c>to </c><00:07:01.188><c>a </c><00:07:01.603><c>float.  </c><00:07:02.018><c>Another</c>
+
+00:07:02.355 --> 00:07:02.388 align:start position:0%
+the number to a float.  Another
+ 
+
+00:07:02.388 --> 00:07:03.704 align:start position:0%
+the number to a float.  Another
+way <00:07:02.514><c>is </c><00:07:02.640><c>to </c><00:07:02.766><c>use </c><00:07:02.892><c>the</c>
+
+00:07:03.704 --> 00:07:03.737 align:start position:0%
+way is to use the
+ 
+
+00:07:03.737 --> 00:07:05.019 align:start position:0%
+way is to use the
+floatval <00:07:04.096><c>function, </c><00:07:04.455><c>which </c><00:07:04.814><c>gives</c>
+
+00:07:05.019 --> 00:07:05.052 align:start position:0%
+floatval function, which gives
+ 
+
+00:07:05.052 --> 00:07:06.098 align:start position:0%
+floatval function, which gives
+essentially <00:07:05.406><c>the </c><00:07:05.760><c>same</c>
+
+00:07:06.098 --> 00:07:06.132 align:start position:0%
+essentially the same
+ 
+
+00:07:06.132 --> 00:07:07.413 align:start position:0%
+essentially the same
+effect, <00:07:06.379><c>but </c><00:07:06.626><c>I </c><00:07:06.873><c>personally</c>
+
+00:07:07.413 --> 00:07:07.447 align:start position:0%
+effect, but I personally
+ 
+
+00:07:07.447 --> 00:07:08.593 align:start position:0%
+effect, but I personally
+don't <00:07:07.716><c>like </c><00:07:07.985><c>calling</c>
+
+00:07:08.593 --> 00:07:08.627 align:start position:0%
+don't like calling
+ 
+
+00:07:08.627 --> 00:07:09.504 align:start position:0%
+don't like calling
+extra <00:07:09.470><c>functions</c>
+
+00:07:09.504 --> 00:07:09.537 align:start position:0%
+extra functions
+ 
+
+00:07:09.537 --> 00:07:10.549 align:start position:0%
+extra functions
+because <00:07:10.212><c>there's</c>
+
+00:07:10.549 --> 00:07:10.583 align:start position:0%
+because there's
+ 
+
+00:07:10.583 --> 00:07:12.111 align:start position:0%
+because there's
+no <00:07:10.898><c>need </c><00:07:11.213><c>for </c><00:07:11.528><c>it.  </c><00:07:11.843><c>If</c>
+
+00:07:12.111 --> 00:07:12.144 align:start position:0%
+no need for it.  If
+ 
+
+00:07:12.144 --> 00:07:13.418 align:start position:0%
+no need for it.  If
+you <00:07:12.345><c>can </c><00:07:12.546><c>just </c><00:07:12.747><c>do </c><00:07:12.948><c>the</c>
+
+00:07:13.418 --> 00:07:13.452 align:start position:0%
+you can just do the
+ 
+
+00:07:13.452 --> 00:07:14.725 align:start position:0%
+you can just do the
+conversion <00:07:13.720><c>to </c><00:07:13.988><c>float </c><00:07:14.256><c>like </c><00:07:14.524><c>this</c>
+
+00:07:14.725 --> 00:07:14.759 align:start position:0%
+conversion to float like this
+ 
+
+00:07:14.759 --> 00:07:15.999 align:start position:0%
+conversion to float like this
+, <00:07:15.000><c>which, </c><00:07:15.241><c>in </c><00:07:15.482><c>my </c><00:07:15.723><c>opinion, </c><00:07:15.964><c>is</c>
+
+00:07:15.999 --> 00:07:16.033 align:start position:0%
+, which, in my opinion, is
+ 
+
+00:07:16.033 --> 00:07:17.317 align:start position:0%
+, which, in my opinion, is
+better.  <00:07:16.278><c>A </c><00:07:16.523><c>few </c><00:07:16.768><c>things </c><00:07:17.013><c>to</c>
+
+00:07:17.317 --> 00:07:18.434 align:start position:0%
+better.  A few things to
+keep <00:07:17.619><c>in </c><00:07:17.921><c>mind</c>
+
+00:07:18.434 --> 00:07:18.464 align:start position:0%
+keep in mind
+ 
+
+00:07:18.464 --> 00:07:19.400 align:start position:0%
+keep in mind
+when <00:07:18.675><c>converting</c>
+
+00:07:19.400 --> 00:07:19.430 align:start position:0%
+when converting
+ 
+
+00:07:19.430 --> 00:07:20.487 align:start position:0%
+when converting
+other <00:07:19.762><c>data </c><00:07:20.094><c>types </c><00:07:20.426><c>to</c>
+
+00:07:20.487 --> 00:07:20.517 align:start position:0%
+other data types to
+ 
+
+00:07:20.517 --> 00:07:21.738 align:start position:0%
+other data types to
+float.  <00:07:20.764><c>When </c><00:07:21.011><c>converting</c>
+
+00:07:21.738 --> 00:07:21.768 align:start position:0%
+float.  When converting
+ 
+
+00:07:21.768 --> 00:07:22.647 align:start position:0%
+float.  When converting
+a <00:07:21.980><c>string, </c><00:07:22.192><c>if </c><00:07:22.404><c>it</c>
+
+00:07:22.647 --> 00:07:22.677 align:start position:0%
+a string, if it
+ 
+
+00:07:22.677 --> 00:07:23.828 align:start position:0%
+a string, if it
+can <00:07:23.020><c>be </c><00:07:23.363><c>represented </c><00:07:23.706><c>as</c>
+
+00:07:23.828 --> 00:07:23.859 align:start position:0%
+can be represented as
+ 
+
+00:07:23.859 --> 00:07:25.010 align:start position:0%
+can be represented as
+a <00:07:24.020><c>number, </c><00:07:24.181><c>that </c><00:07:24.342><c>is, </c><00:07:24.503><c>if </c><00:07:24.664><c>it </c><00:07:24.825><c>is</c>
+
+00:07:25.010 --> 00:07:25.040 align:start position:0%
+a number, that is, if it is
+ 
+
+00:07:25.040 --> 00:07:26.040 align:start position:0%
+a number, that is, if it is
+numeric, <00:07:25.292><c>it </c><00:07:25.544><c>will </c><00:07:25.796><c>be</c>
+
+00:07:26.040 --> 00:07:26.071 align:start position:0%
+numeric, it will be
+ 
+
+00:07:26.071 --> 00:07:26.555 align:start position:0%
+numeric, it will be
+correctly
+
+00:07:26.555 --> 00:07:26.586 align:start position:0%
+correctly
+ 
+
+00:07:26.586 --> 00:07:27.830 align:start position:0%
+correctly
+converted <00:07:26.983><c>to </c><00:07:27.380><c>a </c><00:07:27.777><c>float.</c>
+
+00:07:27.830 --> 00:07:27.857 align:start position:0%
+converted to a float.
+ 
+
+00:07:27.857 --> 00:07:28.768 align:start position:0%
+converted to a float.
+Otherwise, <00:07:28.607><c>it</c>
+
+00:07:28.768 --> 00:07:28.795 align:start position:0%
+Otherwise, it
+ 
+
+00:07:28.795 --> 00:07:29.813 align:start position:0%
+Otherwise, it
+will <00:07:29.098><c>be </c><00:07:29.401><c>converted </c><00:07:29.704><c>to</c>
+
+00:07:29.813 --> 00:07:29.840 align:start position:0%
+will be converted to
+ 
+
+00:07:29.840 --> 00:07:30.950 align:start position:0%
+will be converted to
+zero.  <00:07:30.165><c>So </c><00:07:30.490><c>if </c><00:07:30.815><c>we</c>
+
+00:07:30.950 --> 00:07:30.984 align:start position:0%
+zero.  So if we
+ 
+
+00:07:30.984 --> 00:07:32.288 align:start position:0%
+zero.  So if we
+set <00:07:31.329><c>it </c><00:07:31.674><c>to </c><00:07:32.019><c>something</c>
+
+00:07:32.288 --> 00:07:32.321 align:start position:0%
+set it to something
+ 
+
+00:07:32.321 --> 00:07:33.257 align:start position:0%
+set it to something
+like <00:07:32.538><c>that, </c><00:07:32.755><c>which </c><00:07:32.972><c>is </c><00:07:33.189><c>not</c>
+
+00:07:33.257 --> 00:07:33.291 align:start position:0%
+like that, which is not
+ 
+
+00:07:33.291 --> 00:07:34.595 align:start position:0%
+like that, which is not
+a <00:07:33.433><c>number, </c><00:07:33.575><c>and </c><00:07:33.717><c>convert </c><00:07:33.859><c>it</c>
+
+00:07:34.595 --> 00:07:34.628 align:start position:0%
+a number, and convert it
+ 
+
+00:07:34.628 --> 00:07:35.732 align:start position:0%
+a number, and convert it
+to <00:07:34.753><c>float, </c><00:07:34.878><c>we </c><00:07:35.003><c>get </c><00:07:35.128><c>the</c>
+
+00:07:35.732 --> 00:07:35.765 align:start position:0%
+to float, we get the
+ 
+
+00:07:35.765 --> 00:07:36.801 align:start position:0%
+to float, we get the
+data <00:07:36.043><c>type </c><00:07:36.321><c>float, </c><00:07:36.599><c>but</c>
+
+00:07:36.801 --> 00:07:36.835 align:start position:0%
+data type float, but
+ 
+
+00:07:36.835 --> 00:07:38.342 align:start position:0%
+data type float, but
+the <00:07:37.120><c>number </c><00:07:37.405><c>zero.  </c><00:07:37.690><c>If </c><00:07:37.975><c>there </c><00:07:38.260><c>is</c>
+
+00:07:38.342 --> 00:07:38.383 align:start position:0%
+the number zero.  If there is
+ 
+
+00:07:38.383 --> 00:07:39.285 align:start position:0%
+the number zero.  If there is
+a <00:07:38.813><c>number </c><00:07:39.243><c>here,</c>
+
+00:07:39.285 --> 00:07:39.326 align:start position:0%
+a number here,
+ 
+
+00:07:39.326 --> 00:07:40.844 align:start position:0%
+a number here,
+for <00:07:39.722><c>example </c><00:07:40.118><c>this, </c><00:07:40.514><c>it</c>
+
+00:07:40.844 --> 00:07:40.885 align:start position:0%
+for example this, it
+ 
+
+00:07:40.885 --> 00:07:42.361 align:start position:0%
+for example this, it
+will <00:07:41.322><c>be </c><00:07:41.759><c>converted </c><00:07:42.196><c>to</c>
+
+00:07:42.361 --> 00:07:42.402 align:start position:0%
+will be converted to
+ 
+
+00:07:42.402 --> 00:07:43.646 align:start position:0%
+will be converted to
+15.5.  <00:07:42.632><c>That's </c><00:07:42.862><c>all </c><00:07:43.092><c>for </c><00:07:43.322><c>this</c>
+
+00:07:43.646 --> 00:07:43.678 align:start position:0%
+15.5.  That's all for this
+ 
+
+00:07:43.678 --> 00:07:44.734 align:start position:0%
+15.5.  That's all for this
+video.  <00:07:43.856><c>In </c><00:07:44.034><c>the </c><00:07:44.212><c>next</c>
+
+00:07:44.734 --> 00:07:44.760 align:start position:0%
+video.  In the next
+ 
+
+00:07:44.760 --> 00:07:45.698 align:start position:0%
+video.  In the next
+video <00:07:44.968><c>we'll </c><00:07:45.176><c>talk</c>
+
+00:07:45.698 --> 00:07:45.724 align:start position:0%
+video we'll talk
+ 
+
+00:07:45.724 --> 00:07:46.775 align:start position:0%
+video we'll talk
+about <00:07:46.017><c>lines.  </c><00:07:46.310><c>Thank </c><00:07:46.603><c>you</c>
+
+00:07:46.775 --> 00:07:46.803 align:start position:0%
+about lines.  Thank you
+ 
+
+00:07:46.803 --> 00:07:47.669 align:start position:0%
+about lines.  Thank you
+for <00:07:47.044><c>watching.  </c><00:07:47.285><c>Please </c><00:07:47.526><c>like</c>
+
+00:07:47.669 --> 00:07:48.183 align:start position:0%
+for watching.  Please like
+ 
+
+00:07:48.183 --> 00:07:48.201 align:start position:0%
+ 
+ 
+
+00:07:48.201 --> 00:07:48.645 align:start position:0%
+ 
+and
+
+00:07:48.645 --> 00:07:48.663 align:start position:0%
+and
+ 
+
+00:07:48.663 --> 00:07:49.124 align:start position:0%
+and
+subscribe, <00:07:49.089><c>and</c>
+
+00:07:49.124 --> 00:07:49.142 align:start position:0%
+subscribe, and
+ 
+
+00:07:49.142 --> 00:07:49.551 align:start position:0%
+subscribe, and
+I'll <00:07:49.235><c>see </c><00:07:49.328><c>you </c><00:07:49.421><c>in </c><00:07:49.514><c>the</c>
+
+00:07:49.551 --> 00:07:49.568 align:start position:0%
+I'll see you in the
+ 
+
+00:07:49.568 --> 00:07:51.137 align:start position:0%
+I'll see you in the
+next <00:07:50.119><c>video.</c>
+
