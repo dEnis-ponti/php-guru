@@ -92,18 +92,33 @@ function fmtTime(sec) {
     String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
 }
 
-// Транскрипт → HTML с кликабельными таймкодами (пороги по ~60 сек)
+// Транскрипт → читабельный HTML: абзацы по ~60 сек с кликабельным таймкодом
 function transcriptToHtml(cues, videoId) {
-  const parts = [];
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const paragraphs = [];
+  let current = null;
   let lastMark = -999;
   for (const c of cues) {
-    if (c.start - lastMark >= 60) {
-      parts.push(`<a class="yt-timecode" href="https://youtu.be/${videoId}?t=${c.start}" target="_blank">[${fmtTime(c.start)}]</a>`);
+    if (!current || c.start - lastMark >= 60) {
+      if (current) paragraphs.push(current);
+      current = {
+        time: fmtTime(c.start),
+        url: `https://youtu.be/${videoId}?t=${c.start}`,
+        text: [],
+      };
       lastMark = c.start;
     }
-    parts.push(c.text);
+    current.text.push(c.text);
   }
-  return `<div class="yt-transcript">${parts.join(' ')}</div>`;
+  if (current) paragraphs.push(current);
+
+  const body = paragraphs.map((p) => {
+    let text = esc(p.text.join(' '));
+    // автосубтитры без капитализации — поднимаем первую букву абзаца
+    text = text.replace(/^([a-zа-я])/, (ch) => ch.toUpperCase());
+    return `<p><a class="yt-timecode" href="${p.url}" target="_blank">${p.time}</a>${text}</p>`;
+  });
+  return `<div class="yt-transcript">${body.join('')}</div>`;
 }
 
 async function main() {

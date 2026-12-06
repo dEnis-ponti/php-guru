@@ -200,6 +200,7 @@ export default async function renderLessons(root, openRef) {
     }
 
     const contentDiv = document.createElement('div');
+    contentDiv.className = 'lesson-content';
     if (lesson.contentHTML) {
       contentDiv.innerHTML = lesson.contentHTML;
     } else if (lesson.source === 'youtube') {
