@@ -1,0 +1,2800 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.760 --> 00:00:05.430 align:start position:0%
+ 
+[Music]
+
+00:00:05.430 --> 00:00:05.440 align:start position:0%
+ 
+ 
+
+00:00:05.440 --> 00:00:07.749 align:start position:0%
+ 
+As<00:00:05.680><c> you</c><00:00:05.839><c> know,</c><00:00:06.000><c> we</c><00:00:06.240><c> can</c><00:00:06.400><c> iterate</c><00:00:06.879><c> over</c><00:00:07.120><c> arrays,</c>
+
+00:00:07.749 --> 00:00:07.759 align:start position:0%
+As you know, we can iterate over arrays,
+ 
+
+00:00:07.759 --> 00:00:09.669 align:start position:0%
+As you know, we can iterate over arrays,
+right?<00:00:08.160><c> For</c><00:00:08.240><c> example,</c><00:00:08.720><c> we</c><00:00:08.960><c> can</c><00:00:09.120><c> use</c><00:00:09.280><c> the</c><00:00:09.440><c> for</c>
+
+00:00:09.669 --> 00:00:09.679 align:start position:0%
+right? For example, we can use the for
+ 
+
+00:00:09.679 --> 00:00:11.830 align:start position:0%
+right? For example, we can use the for
+each<00:00:09.920><c> loop</c><00:00:10.160><c> to</c><00:00:10.320><c> iterate</c><00:00:10.719><c> over</c><00:00:10.960><c> this</c><00:00:11.200><c> array</c><00:00:11.599><c> and</c>
+
+00:00:11.830 --> 00:00:11.840 align:start position:0%
+each loop to iterate over this array and
+ 
+
+00:00:11.840 --> 00:00:14.230 align:start position:0%
+each loop to iterate over this array and
+print<00:00:12.240><c> its</c><00:00:12.559><c> keys</c><00:00:12.880><c> and</c><00:00:13.120><c> values.</c><00:00:13.679><c> If</c><00:00:13.840><c> we</c><00:00:14.000><c> try</c>
+
+00:00:14.230 --> 00:00:14.240 align:start position:0%
+print its keys and values. If we try
+ 
+
+00:00:14.240 --> 00:00:16.390 align:start position:0%
+print its keys and values. If we try
+this<00:00:14.400><c> out</c><00:00:14.559><c> in</c><00:00:14.799><c> terminal</c><00:00:15.280><c> and</c><00:00:15.519><c> run</c><00:00:15.759><c> the</c><00:00:16.000><c> code,</c>
+
+00:00:16.390 --> 00:00:16.400 align:start position:0%
+this out in terminal and run the code,
+ 
+
+00:00:16.400 --> 00:00:18.390 align:start position:0%
+this out in terminal and run the code,
+sure<00:00:16.640><c> enough,</c><00:00:17.119><c> everything</c><00:00:17.520><c> works.</c><00:00:18.080><c> We</c><00:00:18.240><c> can</c>
+
+00:00:18.390 --> 00:00:18.400 align:start position:0%
+sure enough, everything works. We can
+ 
+
+00:00:18.400 --> 00:00:20.950 align:start position:0%
+sure enough, everything works. We can
+also<00:00:18.640><c> iterate</c><00:00:19.119><c> over</c><00:00:19.359><c> objects</c><00:00:19.840><c> in</c><00:00:20.080><c> PHP</c><00:00:20.640><c> using</c>
+
+00:00:20.950 --> 00:00:20.960 align:start position:0%
+also iterate over objects in PHP using
+ 
+
+00:00:20.960 --> 00:00:23.189 align:start position:0%
+also iterate over objects in PHP using
+for<00:00:21.279><c> each</c><00:00:21.520><c> loop.</c><00:00:21.920><c> And</c><00:00:22.080><c> by</c><00:00:22.320><c> default,</c><00:00:22.800><c> it</c><00:00:23.039><c> will</c>
+
+00:00:23.189 --> 00:00:23.199 align:start position:0%
+for each loop. And by default, it will
+ 
+
+00:00:23.199 --> 00:00:25.109 align:start position:0%
+for each loop. And by default, it will
+iterate<00:00:23.680><c> over</c><00:00:24.000><c> all</c><00:00:24.240><c> the</c><00:00:24.480><c> visible</c><00:00:24.800><c> or</c>
+
+00:00:25.109 --> 00:00:25.119 align:start position:0%
+iterate over all the visible or
+ 
+
+00:00:25.119 --> 00:00:27.109 align:start position:0%
+iterate over all the visible or
+accessible<00:00:25.760><c> properties</c><00:00:26.240><c> of</c><00:00:26.480><c> the</c><00:00:26.640><c> object.</c>
+
+00:00:27.109 --> 00:00:27.119 align:start position:0%
+accessible properties of the object.
+ 
+
+00:00:27.119 --> 00:00:28.390 align:start position:0%
+accessible properties of the object.
+Let's<00:00:27.359><c> test</c><00:00:27.599><c> this</c><00:00:27.760><c> out.</c><00:00:27.920><c> But</c><00:00:28.000><c> I</c><00:00:28.160><c> have</c><00:00:28.240><c> an</c>
+
+00:00:28.390 --> 00:00:28.400 align:start position:0%
+Let's test this out. But I have an
+ 
+
+00:00:28.400 --> 00:00:30.230 align:start position:0%
+Let's test this out. But I have an
+invoice<00:00:28.800><c> class</c><00:00:29.039><c> right</c><00:00:29.279><c> here</c><00:00:29.519><c> that</c><00:00:29.840><c> has</c><00:00:30.000><c> two</c>
+
+00:00:30.230 --> 00:00:30.240 align:start position:0%
+invoice class right here that has two
+ 
+
+00:00:30.240 --> 00:00:32.630 align:start position:0%
+invoice class right here that has two
+public<00:00:30.560><c> properties.</c><00:00:31.199><c> One</c><00:00:31.359><c> is</c><00:00:31.519><c> a</c><00:00:31.679><c> generated</c><00:00:32.320><c> ID</c>
+
+00:00:32.630 --> 00:00:32.640 align:start position:0%
+public properties. One is a generated ID
+ 
+
+00:00:32.640 --> 00:00:34.389 align:start position:0%
+public properties. One is a generated ID
+property<00:00:33.120><c> and</c><00:00:33.360><c> the</c><00:00:33.520><c> other</c><00:00:33.680><c> one</c><00:00:33.840><c> is</c><00:00:34.160><c> the</c>
+
+00:00:34.389 --> 00:00:34.399 align:start position:0%
+property and the other one is the
+ 
+
+00:00:34.399 --> 00:00:36.310 align:start position:0%
+property and the other one is the
+promoted<00:00:34.960><c> amount</c><00:00:35.360><c> property</c><00:00:35.840><c> which</c><00:00:36.079><c> gets</c>
+
+00:00:36.310 --> 00:00:36.320 align:start position:0%
+promoted amount property which gets
+ 
+
+00:00:36.320 --> 00:00:37.990 align:start position:0%
+promoted amount property which gets
+accepted<00:00:36.719><c> in</c><00:00:36.880><c> the</c><00:00:37.120><c> constructor.</c><00:00:37.760><c> Let's</c>
+
+00:00:37.990 --> 00:00:38.000 align:start position:0%
+accepted in the constructor. Let's
+ 
+
+00:00:38.000 --> 00:00:40.150 align:start position:0%
+accepted in the constructor. Let's
+replace<00:00:38.320><c> an</c><00:00:38.640><c> array</c><00:00:38.960><c> here</c><00:00:39.200><c> with</c><00:00:39.440><c> an</c><00:00:39.600><c> object</c><00:00:40.000><c> of</c>
+
+00:00:40.150 --> 00:00:40.160 align:start position:0%
+replace an array here with an object of
+ 
+
+00:00:40.160 --> 00:00:42.869 align:start position:0%
+replace an array here with an object of
+an<00:00:40.320><c> invoice</c><00:00:40.800><c> class.</c><00:00:41.200><c> So</c><00:00:41.280><c> we</c><00:00:41.520><c> can</c><00:00:41.680><c> do</c><00:00:41.920><c> new</c><00:00:42.480><c> app</c>
+
+00:00:42.869 --> 00:00:42.879 align:start position:0%
+an invoice class. So we can do new app
+ 
+
+00:00:42.879 --> 00:00:45.030 align:start position:0%
+an invoice class. So we can do new app
+invoice<00:00:43.520><c> and</c><00:00:43.760><c> pass</c><00:00:44.000><c> in</c><00:00:44.160><c> some</c><00:00:44.399><c> amount.</c><00:00:44.800><c> Let's</c>
+
+00:00:45.030 --> 00:00:45.040 align:start position:0%
+invoice and pass in some amount. Let's
+ 
+
+00:00:45.040 --> 00:00:47.029 align:start position:0%
+invoice and pass in some amount. Let's
+try<00:00:45.280><c> to</c><00:00:45.440><c> run</c><00:00:45.600><c> this</c><00:00:45.840><c> code</c><00:00:46.079><c> now.</c><00:00:46.399><c> And</c><00:00:46.559><c> as</c><00:00:46.719><c> you</c><00:00:46.879><c> can</c>
+
+00:00:47.029 --> 00:00:47.039 align:start position:0%
+try to run this code now. And as you can
+ 
+
+00:00:47.039 --> 00:00:49.110 align:start position:0%
+try to run this code now. And as you can
+see<00:00:47.280><c> we</c><00:00:47.440><c> are</c><00:00:47.600><c> getting</c><00:00:47.840><c> the</c><00:00:48.079><c> names</c><00:00:48.399><c> and</c><00:00:48.719><c> values</c>
+
+00:00:49.110 --> 00:00:49.120 align:start position:0%
+see we are getting the names and values
+ 
+
+00:00:49.120 --> 00:00:51.110 align:start position:0%
+see we are getting the names and values
+of<00:00:49.360><c> the</c><00:00:49.600><c> public</c><00:00:50.000><c> property.</c><00:00:50.480><c> So</c><00:00:50.640><c> we're</c><00:00:50.879><c> getting</c>
+
+00:00:51.110 --> 00:00:51.120 align:start position:0%
+of the public property. So we're getting
+ 
+
+00:00:51.120 --> 00:00:54.069 align:start position:0%
+of the public property. So we're getting
+the<00:00:51.520><c> ID</c><00:00:52.079><c> amount</c><00:00:52.719><c> and</c><00:00:52.960><c> the</c><00:00:53.120><c> actual</c><00:00:53.520><c> ID</c><00:00:53.840><c> and</c>
+
+00:00:54.069 --> 00:00:54.079 align:start position:0%
+the ID amount and the actual ID and
+ 
+
+00:00:54.079 --> 00:00:55.910 align:start position:0%
+the ID amount and the actual ID and
+amount<00:00:54.480><c> values.</c><00:00:55.120><c> If</c><00:00:55.360><c> we</c><00:00:55.520><c> change</c><00:00:55.680><c> the</c>
+
+00:00:55.910 --> 00:00:55.920 align:start position:0%
+amount values. If we change the
+ 
+
+00:00:55.920 --> 00:00:58.389 align:start position:0%
+amount values. If we change the
+visibility<00:00:56.399><c> of</c><00:00:56.559><c> the</c><00:00:56.800><c> property</c><00:00:57.199><c> to</c><00:00:57.600><c> protected</c>
+
+00:00:58.389 --> 00:00:58.399 align:start position:0%
+visibility of the property to protected
+ 
+
+00:00:58.399 --> 00:01:01.110 align:start position:0%
+visibility of the property to protected
+or<00:00:58.640><c> to</c><00:00:58.960><c> private</c><00:00:59.520><c> and</c><00:00:59.760><c> we</c><00:00:59.920><c> run</c><00:01:00.160><c> the</c><00:01:00.320><c> code</c><00:01:00.559><c> again,</c>
+
+00:01:01.110 --> 00:01:01.120 align:start position:0%
+or to private and we run the code again,
+ 
+
+00:01:01.120 --> 00:01:03.349 align:start position:0%
+or to private and we run the code again,
+then<00:01:01.359><c> it</c><00:01:01.600><c> no</c><00:01:01.760><c> longer</c><00:01:02.160><c> works.</c><00:01:02.559><c> Now,</c><00:01:02.800><c> iterating</c>
+
+00:01:03.349 --> 00:01:03.359 align:start position:0%
+then it no longer works. Now, iterating
+ 
+
+00:01:03.359 --> 00:01:05.990 align:start position:0%
+then it no longer works. Now, iterating
+over<00:01:03.680><c> objects</c><00:01:04.239><c> this</c><00:01:04.559><c> way</c><00:01:04.799><c> is</c><00:01:05.119><c> not</c><00:01:05.280><c> that</c><00:01:05.600><c> useful</c>
+
+00:01:05.990 --> 00:01:06.000 align:start position:0%
+over objects this way is not that useful
+ 
+
+00:01:06.000 --> 00:01:08.469 align:start position:0%
+over objects this way is not that useful
+and<00:01:06.240><c> also</c><00:01:06.640><c> it</c><00:01:06.880><c> is</c><00:01:07.040><c> not</c><00:01:07.200><c> that</c><00:01:07.520><c> performant.</c><00:01:08.240><c> That</c>
+
+00:01:08.469 --> 00:01:08.479 align:start position:0%
+and also it is not that performant. That
+ 
+
+00:01:08.479 --> 00:01:09.990 align:start position:0%
+and also it is not that performant. That
+being<00:01:08.720><c> said</c><00:01:08.960><c> though,</c><00:01:09.280><c> what</c><00:01:09.439><c> if</c><00:01:09.600><c> we</c><00:01:09.840><c> could</c>
+
+00:01:09.990 --> 00:01:10.000 align:start position:0%
+being said though, what if we could
+ 
+
+00:01:10.000 --> 00:01:12.469 align:start position:0%
+being said though, what if we could
+iterate<00:01:10.479><c> over</c><00:01:10.720><c> objects</c><00:01:11.200><c> in</c><00:01:11.439><c> a</c><00:01:11.600><c> specific</c><00:01:12.080><c> way,</c>
+
+00:01:12.469 --> 00:01:12.479 align:start position:0%
+iterate over objects in a specific way,
+ 
+
+00:01:12.479 --> 00:01:14.630 align:start position:0%
+iterate over objects in a specific way,
+maybe<00:01:12.799><c> iterate</c><00:01:13.200><c> over</c><00:01:13.520><c> some</c><00:01:13.760><c> array</c><00:01:14.159><c> property</c>
+
+00:01:14.630 --> 00:01:14.640 align:start position:0%
+maybe iterate over some array property
+ 
+
+00:01:14.640 --> 00:01:16.950 align:start position:0%
+maybe iterate over some array property
+that<00:01:14.880><c> is</c><00:01:15.040><c> within</c><00:01:15.439><c> this</c><00:01:15.680><c> object</c><00:01:16.240><c> or</c><00:01:16.479><c> have</c><00:01:16.640><c> a</c><00:01:16.799><c> way</c>
+
+00:01:16.950 --> 00:01:16.960 align:start position:0%
+that is within this object or have a way
+ 
+
+00:01:16.960 --> 00:01:19.109 align:start position:0%
+that is within this object or have a way
+to<00:01:17.200><c> define</c><00:01:17.520><c> how</c><00:01:17.759><c> we</c><00:01:18.000><c> want</c><00:01:18.159><c> this</c><00:01:18.400><c> object</c><00:01:18.799><c> to</c><00:01:18.960><c> be</c>
+
+00:01:19.109 --> 00:01:19.119 align:start position:0%
+to define how we want this object to be
+ 
+
+00:01:19.119 --> 00:01:20.950 align:start position:0%
+to define how we want this object to be
+iterated<00:01:19.680><c> over.</c><00:01:20.080><c> That</c><00:01:20.400><c> sounds</c><00:01:20.640><c> more</c>
+
+00:01:20.950 --> 00:01:20.960 align:start position:0%
+iterated over. That sounds more
+ 
+
+00:01:20.960 --> 00:01:23.109 align:start position:0%
+iterated over. That sounds more
+interesting<00:01:21.280><c> and</c><00:01:21.520><c> is</c><00:01:21.759><c> quite</c><00:01:22.000><c> possible</c><00:01:22.400><c> in</c><00:01:22.640><c> PHP</c>
+
+00:01:23.109 --> 00:01:23.119 align:start position:0%
+interesting and is quite possible in PHP
+ 
+
+00:01:23.119 --> 00:01:25.109 align:start position:0%
+interesting and is quite possible in PHP
+and<00:01:23.360><c> we</c><00:01:23.520><c> actually</c><00:01:23.759><c> saw</c><00:01:24.080><c> an</c><00:01:24.240><c> example</c><00:01:24.560><c> of</c><00:01:24.799><c> it</c><00:01:24.960><c> in</c>
+
+00:01:25.109 --> 00:01:25.119 align:start position:0%
+and we actually saw an example of it in
+ 
+
+00:01:25.119 --> 00:01:27.030 align:start position:0%
+and we actually saw an example of it in
+the<00:01:25.280><c> last</c><00:01:25.520><c> lesson</c><00:01:25.920><c> when</c><00:01:26.159><c> we</c><00:01:26.320><c> talked</c><00:01:26.640><c> about</c>
+
+00:01:27.030 --> 00:01:27.040 align:start position:0%
+the last lesson when we talked about
+ 
+
+00:01:27.040 --> 00:01:29.109 align:start position:0%
+the last lesson when we talked about
+date<00:01:27.439><c> period</c><00:01:27.840><c> class.</c><00:01:28.400><c> We</c><00:01:28.560><c> were</c><00:01:28.720><c> able</c><00:01:28.960><c> to</c>
+
+00:01:29.109 --> 00:01:29.119 align:start position:0%
+date period class. We were able to
+ 
+
+00:01:29.119 --> 00:01:31.350 align:start position:0%
+date period class. We were able to
+iterate<00:01:29.600><c> over</c><00:01:30.000><c> date</c><00:01:30.320><c> period</c><00:01:30.720><c> object</c><00:01:31.200><c> right</c>
+
+00:01:31.350 --> 00:01:31.360 align:start position:0%
+iterate over date period object right
+ 
+
+00:01:31.360 --> 00:01:33.270 align:start position:0%
+iterate over date period object right
+and<00:01:31.520><c> we</c><00:01:31.680><c> were</c><00:01:31.840><c> getting</c><00:01:32.159><c> back</c><00:01:32.479><c> each</c><00:01:32.720><c> individual</c>
+
+00:01:33.270 --> 00:01:33.280 align:start position:0%
+and we were getting back each individual
+ 
+
+00:01:33.280 --> 00:01:35.350 align:start position:0%
+and we were getting back each individual
+date.<00:01:33.680><c> If</c><00:01:33.840><c> we</c><00:01:34.000><c> open</c><00:01:34.240><c> the</c><00:01:34.479><c> class</c><00:01:34.720><c> definition</c><00:01:35.200><c> of</c>
+
+00:01:35.350 --> 00:01:35.360 align:start position:0%
+date. If we open the class definition of
+ 
+
+00:01:35.360 --> 00:01:37.350 align:start position:0%
+date. If we open the class definition of
+the<00:01:35.520><c> date</c><00:01:35.920><c> period</c><00:01:36.240><c> class</c><00:01:36.640><c> we</c><00:01:36.799><c> see</c><00:01:36.960><c> that</c><00:01:37.119><c> it</c>
+
+00:01:37.350 --> 00:01:37.360 align:start position:0%
+the date period class we see that it
+ 
+
+00:01:37.360 --> 00:01:39.510 align:start position:0%
+the date period class we see that it
+implements<00:01:37.840><c> the</c><00:01:38.079><c> traversible</c><00:01:38.720><c> interface</c><00:01:39.360><c> and</c>
+
+00:01:39.510 --> 00:01:39.520 align:start position:0%
+implements the traversible interface and
+ 
+
+00:01:39.520 --> 00:01:41.990 align:start position:0%
+implements the traversible interface and
+the<00:01:39.680><c> traversible</c><00:01:40.320><c> interface</c><00:01:40.880><c> is</c><00:01:41.119><c> just</c><00:01:41.360><c> PHP's</c>
+
+00:01:41.990 --> 00:01:42.000 align:start position:0%
+the traversible interface is just PHP's
+ 
+
+00:01:42.000 --> 00:01:44.310 align:start position:0%
+the traversible interface is just PHP's
+internal<00:01:42.479><c> interface</c><00:01:43.119><c> that</c><00:01:43.360><c> is</c><00:01:43.520><c> just</c><00:01:43.759><c> a</c><00:01:44.000><c> base</c>
+
+00:01:44.310 --> 00:01:44.320 align:start position:0%
+internal interface that is just a base
+ 
+
+00:01:44.320 --> 00:01:46.069 align:start position:0%
+internal interface that is just a base
+interface<00:01:44.799><c> that</c><00:01:45.119><c> lets</c><00:01:45.439><c> classes</c><00:01:45.920><c> be</c>
+
+00:01:46.069 --> 00:01:46.079 align:start position:0%
+interface that lets classes be
+ 
+
+00:01:46.079 --> 00:01:48.389 align:start position:0%
+interface that lets classes be
+traversible<00:01:46.799><c> using</c><00:01:47.200><c> for</c><00:01:47.520><c> each</c><00:01:47.759><c> loop.</c><00:01:48.079><c> If</c><00:01:48.240><c> we</c>
+
+00:01:48.389 --> 00:01:48.399 align:start position:0%
+traversible using for each loop. If we
+ 
+
+00:01:48.399 --> 00:01:50.149 align:start position:0%
+traversible using for each loop. If we
+look<00:01:48.560><c> at</c><00:01:48.640><c> its</c><00:01:48.960><c> definition,</c><00:01:49.439><c> we</c><00:01:49.600><c> see</c><00:01:49.759><c> that</c><00:01:49.920><c> it's</c>
+
+00:01:50.149 --> 00:01:50.159 align:start position:0%
+look at its definition, we see that it's
+ 
+
+00:01:50.159 --> 00:01:52.069 align:start position:0%
+look at its definition, we see that it's
+just<00:01:50.320><c> an</c><00:01:50.560><c> empty</c><00:01:50.880><c> interface</c><00:01:51.439><c> without</c><00:01:51.840><c> any</c>
+
+00:01:52.069 --> 00:01:52.079 align:start position:0%
+just an empty interface without any
+ 
+
+00:01:52.079 --> 00:01:54.069 align:start position:0%
+just an empty interface without any
+methods.<00:01:52.640><c> So</c><00:01:52.799><c> it's</c><00:01:53.040><c> just</c><00:01:53.119><c> a</c><00:01:53.360><c> base</c><00:01:53.600><c> interface</c>
+
+00:01:54.069 --> 00:01:54.079 align:start position:0%
+methods. So it's just a base interface
+ 
+
+00:01:54.079 --> 00:01:55.749 align:start position:0%
+methods. So it's just a base interface
+that<00:01:54.320><c> two</c><00:01:54.560><c> other</c><00:01:54.720><c> interfaces</c><00:01:55.439><c> called</c>
+
+00:01:55.749 --> 00:01:55.759 align:start position:0%
+that two other interfaces called
+ 
+
+00:01:55.759 --> 00:01:58.149 align:start position:0%
+that two other interfaces called
+iterator<00:01:56.240><c> aggregate</c><00:01:56.799><c> and</c><00:01:56.960><c> iterator</c><00:01:57.600><c> extend.</c>
+
+00:01:58.149 --> 00:01:58.159 align:start position:0%
+iterator aggregate and iterator extend.
+ 
+
+00:01:58.159 --> 00:02:00.310 align:start position:0%
+iterator aggregate and iterator extend.
+So<00:01:58.320><c> we</c><00:01:58.479><c> can</c><00:01:58.640><c> use</c><00:01:58.880><c> iterator</c><00:01:59.439><c> or</c><00:01:59.680><c> iterator</c>
+
+00:02:00.310 --> 00:02:00.320 align:start position:0%
+So we can use iterator or iterator
+ 
+
+00:02:00.320 --> 00:02:02.469 align:start position:0%
+So we can use iterator or iterator
+aggregate<00:02:00.880><c> to</c><00:02:01.119><c> define</c><00:02:01.439><c> how</c><00:02:01.759><c> objects</c><00:02:02.240><c> of</c>
+
+00:02:02.469 --> 00:02:02.479 align:start position:0%
+aggregate to define how objects of
+ 
+
+00:02:02.479 --> 00:02:04.310 align:start position:0%
+aggregate to define how objects of
+classes<00:02:02.880><c> should</c><00:02:03.119><c> be</c><00:02:03.280><c> iterated.</c><00:02:04.000><c> Let's</c><00:02:04.159><c> say</c>
+
+00:02:04.310 --> 00:02:04.320 align:start position:0%
+classes should be iterated. Let's say
+ 
+
+00:02:04.320 --> 00:02:06.149 align:start position:0%
+classes should be iterated. Let's say
+that<00:02:04.560><c> we</c><00:02:04.719><c> wanted</c><00:02:05.040><c> to</c><00:02:05.200><c> have</c><00:02:05.360><c> a</c><00:02:05.600><c> class</c><00:02:05.840><c> to</c>
+
+00:02:06.149 --> 00:02:06.159 align:start position:0%
+that we wanted to have a class to
+ 
+
+00:02:06.159 --> 00:02:08.389 align:start position:0%
+that we wanted to have a class to
+represent<00:02:06.560><c> a</c><00:02:06.880><c> list</c><00:02:07.040><c> of</c><00:02:07.280><c> invoice</c><00:02:07.759><c> objects</c><00:02:08.160><c> and</c>
+
+00:02:08.389 --> 00:02:08.399 align:start position:0%
+represent a list of invoice objects and
+ 
+
+00:02:08.399 --> 00:02:10.150 align:start position:0%
+represent a list of invoice objects and
+maybe<00:02:08.640><c> have</c><00:02:08.879><c> some</c><00:02:09.119><c> methods</c><00:02:09.520><c> that</c><00:02:09.759><c> work</c><00:02:09.920><c> on</c>
+
+00:02:10.150 --> 00:02:10.160 align:start position:0%
+maybe have some methods that work on
+ 
+
+00:02:10.160 --> 00:02:12.070 align:start position:0%
+maybe have some methods that work on
+those<00:02:10.399><c> objects</c><00:02:10.879><c> and</c><00:02:11.039><c> so</c><00:02:11.200><c> on.</c><00:02:11.599><c> Let's</c><00:02:11.840><c> create</c>
+
+00:02:12.070 --> 00:02:12.080 align:start position:0%
+those objects and so on. Let's create
+ 
+
+00:02:12.080 --> 00:02:14.229 align:start position:0%
+those objects and so on. Let's create
+that<00:02:12.319><c> class.</c><00:02:12.640><c> We</c><00:02:12.879><c> can</c><00:02:12.959><c> call</c><00:02:13.120><c> it</c><00:02:13.360><c> invoice</c><00:02:13.920><c> list</c>
+
+00:02:14.229 --> 00:02:14.239 align:start position:0%
+that class. We can call it invoice list
+ 
+
+00:02:14.239 --> 00:02:16.390 align:start position:0%
+that class. We can call it invoice list
+or<00:02:14.480><c> invoice</c><00:02:15.040><c> collection</c><00:02:15.520><c> which</c><00:02:15.840><c> may</c><00:02:16.080><c> sound</c>
+
+00:02:16.390 --> 00:02:16.400 align:start position:0%
+or invoice collection which may sound
+ 
+
+00:02:16.400 --> 00:02:18.630 align:start position:0%
+or invoice collection which may sound
+familiar<00:02:16.800><c> to</c><00:02:16.959><c> you</c><00:02:17.360><c> if</c><00:02:17.520><c> you've</c><00:02:17.760><c> used</c><00:02:18.080><c> framework</c>
+
+00:02:18.630 --> 00:02:18.640 align:start position:0%
+familiar to you if you've used framework
+ 
+
+00:02:18.640 --> 00:02:20.710 align:start position:0%
+familiar to you if you've used framework
+like<00:02:19.040><c> Laravel</c><00:02:19.599><c> for</c><00:02:19.680><c> example.</c><00:02:20.319><c> So</c><00:02:20.480><c> let's</c>
+
+00:02:20.710 --> 00:02:20.720 align:start position:0%
+like Laravel for example. So let's
+ 
+
+00:02:20.720 --> 00:02:22.390 align:start position:0%
+like Laravel for example. So let's
+change<00:02:20.879><c> it</c><00:02:21.040><c> to</c><00:02:21.280><c> invoice</c><00:02:21.680><c> collection.</c><00:02:22.160><c> The</c>
+
+00:02:22.390 --> 00:02:22.400 align:start position:0%
+change it to invoice collection. The
+ 
+
+00:02:22.400 --> 00:02:23.990 align:start position:0%
+change it to invoice collection. The
+invoice<00:02:22.720><c> collection</c><00:02:23.120><c> class</c><00:02:23.440><c> would</c><00:02:23.599><c> accept</c>
+
+00:02:23.990 --> 00:02:24.000 align:start position:0%
+invoice collection class would accept
+ 
+
+00:02:24.000 --> 00:02:25.910 align:start position:0%
+invoice collection class would accept
+list<00:02:24.239><c> of</c><00:02:24.400><c> invoices</c><00:02:24.879><c> in</c><00:02:25.040><c> the</c><00:02:25.200><c> constructor.</c><00:02:25.760><c> So</c>
+
+00:02:25.910 --> 00:02:25.920 align:start position:0%
+list of invoices in the constructor. So
+ 
+
+00:02:25.920 --> 00:02:27.830 align:start position:0%
+list of invoices in the constructor. So
+we<00:02:26.080><c> can</c><00:02:26.160><c> pass</c><00:02:26.400><c> in</c><00:02:26.560><c> an</c><00:02:26.720><c> array</c><00:02:26.959><c> and</c><00:02:27.280><c> create</c><00:02:27.520><c> few</c>
+
+00:02:27.830 --> 00:02:27.840 align:start position:0%
+we can pass in an array and create few
+ 
+
+00:02:27.840 --> 00:02:29.670 align:start position:0%
+we can pass in an array and create few
+invoice<00:02:28.319><c> objects</c><00:02:28.720><c> here.</c><00:02:29.040><c> So</c><00:02:29.200><c> we</c><00:02:29.360><c> can</c><00:02:29.440><c> create</c>
+
+00:02:29.670 --> 00:02:29.680 align:start position:0%
+invoice objects here. So we can create
+ 
+
+00:02:29.680 --> 00:02:31.910 align:start position:0%
+invoice objects here. So we can create
+an<00:02:29.840><c> invoice</c><00:02:30.239><c> with</c><00:02:30.400><c> amount</c><00:02:30.879><c> 15.</c><00:02:31.360><c> We</c><00:02:31.599><c> can</c><00:02:31.680><c> create</c>
+
+00:02:31.910 --> 00:02:31.920 align:start position:0%
+an invoice with amount 15. We can create
+ 
+
+00:02:31.920 --> 00:02:34.470 align:start position:0%
+an invoice with amount 15. We can create
+an<00:02:32.160><c> invoice</c><00:02:32.560><c> with</c><00:02:32.800><c> amount</c><00:02:33.360><c> 25</c><00:02:34.000><c> and</c><00:02:34.239><c> let's</c>
+
+00:02:34.470 --> 00:02:34.480 align:start position:0%
+an invoice with amount 25 and let's
+ 
+
+00:02:34.480 --> 00:02:37.030 align:start position:0%
+an invoice with amount 25 and let's
+create<00:02:34.720><c> one</c><00:02:34.959><c> more</c><00:02:35.440><c> with</c><00:02:35.680><c> amount</c><00:02:36.319><c> 50.</c><00:02:36.720><c> Let's</c>
+
+00:02:37.030 --> 00:02:37.040 align:start position:0%
+create one more with amount 50. Let's
+ 
+
+00:02:37.040 --> 00:02:38.710 align:start position:0%
+create one more with amount 50. Let's
+get<00:02:37.120><c> rid</c><00:02:37.360><c> of</c><00:02:37.440><c> this</c><00:02:37.680><c> and</c><00:02:37.920><c> let's</c><00:02:38.160><c> create</c><00:02:38.480><c> this</c>
+
+00:02:38.710 --> 00:02:38.720 align:start position:0%
+get rid of this and let's create this
+ 
+
+00:02:38.720 --> 00:02:40.710 align:start position:0%
+get rid of this and let's create this
+class<00:02:39.120><c> within</c><00:02:39.440><c> the</c><00:02:39.599><c> app</c><00:02:39.840><c> name</c><00:02:40.160><c> space.</c><00:02:40.480><c> Let's</c>
+
+00:02:40.710 --> 00:02:40.720 align:start position:0%
+class within the app name space. Let's
+ 
+
+00:02:40.720 --> 00:02:42.710 align:start position:0%
+class within the app name space. Let's
+change<00:02:40.879><c> the</c><00:02:41.040><c> argument</c><00:02:41.440><c> name</c><00:02:41.680><c> to</c><00:02:41.840><c> invoices</c><00:02:42.480><c> and</c>
+
+00:02:42.710 --> 00:02:42.720 align:start position:0%
+change the argument name to invoices and
+ 
+
+00:02:42.720 --> 00:02:44.869 align:start position:0%
+change the argument name to invoices and
+let's<00:02:42.959><c> promote</c><00:02:43.360><c> this</c><00:02:43.680><c> so</c><00:02:43.920><c> that</c><00:02:44.160><c> we</c><00:02:44.400><c> have</c><00:02:44.640><c> a</c>
+
+00:02:44.869 --> 00:02:44.879 align:start position:0%
+let's promote this so that we have a
+ 
+
+00:02:44.879 --> 00:02:46.869 align:start position:0%
+let's promote this so that we have a
+property<00:02:45.280><c> called</c><00:02:45.599><c> invoices.</c><00:02:46.319><c> Now</c><00:02:46.560><c> let's</c><00:02:46.720><c> try</c>
+
+00:02:46.869 --> 00:02:46.879 align:start position:0%
+property called invoices. Now let's try
+ 
+
+00:02:46.879 --> 00:02:49.110 align:start position:0%
+property called invoices. Now let's try
+to<00:02:47.040><c> loop</c><00:02:47.280><c> over</c><00:02:47.519><c> this</c><00:02:47.760><c> collection</c><00:02:48.239><c> as</c><00:02:48.480><c> is.</c><00:02:48.800><c> So</c><00:02:48.959><c> I</c>
+
+00:02:49.110 --> 00:02:49.120 align:start position:0%
+to loop over this collection as is. So I
+ 
+
+00:02:49.120 --> 00:02:51.350 align:start position:0%
+to loop over this collection as is. So I
+go<00:02:49.280><c> back</c><00:02:49.360><c> to</c><00:02:49.519><c> the</c><00:02:49.680><c> index.php</c><00:02:50.800><c> and</c><00:02:51.040><c> we</c><00:02:51.200><c> can</c>
+
+00:02:51.350 --> 00:02:51.360 align:start position:0%
+go back to the index.php and we can
+ 
+
+00:02:51.360 --> 00:02:53.670 align:start position:0%
+go back to the index.php and we can
+simply<00:02:51.840><c> try</c><00:02:52.160><c> to</c><00:02:52.319><c> loop</c><00:02:52.640><c> over</c><00:02:53.120><c> invoice</c>
+
+00:02:53.670 --> 00:02:53.680 align:start position:0%
+simply try to loop over invoice
+ 
+
+00:02:53.680 --> 00:02:56.150 align:start position:0%
+simply try to loop over invoice
+collection<00:02:54.239><c> and</c><00:02:54.480><c> then</c><00:02:54.640><c> let's</c><00:02:54.800><c> echo</c><00:02:55.440><c> invoice</c>
+
+00:02:56.150 --> 00:02:56.160 align:start position:0%
+collection and then let's echo invoice
+ 
+
+00:02:56.160 --> 00:02:58.710 align:start position:0%
+collection and then let's echo invoice
+ID<00:02:56.720><c> and</c><00:02:56.959><c> invoice</c><00:02:57.360><c> amount.</c><00:02:57.920><c> Let's</c><00:02:58.160><c> try</c><00:02:58.319><c> to</c><00:02:58.560><c> run</c>
+
+00:02:58.710 --> 00:02:58.720 align:start position:0%
+ID and invoice amount. Let's try to run
+ 
+
+00:02:58.720 --> 00:03:00.309 align:start position:0%
+ID and invoice amount. Let's try to run
+the<00:02:58.959><c> code.</c><00:02:59.200><c> And</c><00:02:59.360><c> we're</c><00:02:59.599><c> getting</c><00:02:59.840><c> warnings</c>
+
+00:03:00.309 --> 00:03:00.319 align:start position:0%
+the code. And we're getting warnings
+ 
+
+00:03:00.319 --> 00:03:02.390 align:start position:0%
+the code. And we're getting warnings
+that<00:03:00.560><c> we're</c><00:03:00.800><c> trying</c><00:03:01.040><c> to</c><00:03:01.280><c> access</c><00:03:01.680><c> the</c><00:03:01.920><c> property</c>
+
+00:03:02.390 --> 00:03:02.400 align:start position:0%
+that we're trying to access the property
+ 
+
+00:03:02.400 --> 00:03:04.710 align:start position:0%
+that we're trying to access the property
+ID<00:03:02.800><c> and</c><00:03:03.040><c> amount</c><00:03:03.519><c> on</c><00:03:03.760><c> an</c><00:03:04.000><c> array.</c><00:03:04.319><c> And</c><00:03:04.560><c> this</c>
+
+00:03:04.710 --> 00:03:04.720 align:start position:0%
+ID and amount on an array. And this
+ 
+
+00:03:04.720 --> 00:03:06.390 align:start position:0%
+ID and amount on an array. And this
+makes<00:03:04.959><c> sense,</c><00:03:05.280><c> right?</c><00:03:05.519><c> Because</c><00:03:05.920><c> when</c><00:03:06.159><c> we</c>
+
+00:03:06.390 --> 00:03:06.400 align:start position:0%
+makes sense, right? Because when we
+ 
+
+00:03:06.400 --> 00:03:08.390 align:start position:0%
+makes sense, right? Because when we
+iterate<00:03:06.800><c> over</c><00:03:07.120><c> objects</c><00:03:07.599><c> like</c><00:03:07.760><c> this,</c><00:03:08.080><c> it's</c>
+
+00:03:08.390 --> 00:03:08.400 align:start position:0%
+iterate over objects like this, it's
+ 
+
+00:03:08.400 --> 00:03:10.390 align:start position:0%
+iterate over objects like this, it's
+trying<00:03:08.560><c> to</c><00:03:08.720><c> iterate</c><00:03:09.200><c> over</c><00:03:09.440><c> all</c><00:03:09.680><c> the</c><00:03:09.920><c> visible</c>
+
+00:03:10.390 --> 00:03:10.400 align:start position:0%
+trying to iterate over all the visible
+ 
+
+00:03:10.400 --> 00:03:12.229 align:start position:0%
+trying to iterate over all the visible
+properties<00:03:10.879><c> and</c><00:03:11.040><c> the</c><00:03:11.200><c> invoice</c><00:03:11.599><c> collection</c>
+
+00:03:12.229 --> 00:03:12.239 align:start position:0%
+properties and the invoice collection
+ 
+
+00:03:12.239 --> 00:03:14.149 align:start position:0%
+properties and the invoice collection
+only<00:03:12.560><c> has</c><00:03:12.720><c> a</c><00:03:12.959><c> single</c><00:03:13.280><c> property</c><00:03:13.760><c> which</c><00:03:14.000><c> is</c>
+
+00:03:14.149 --> 00:03:14.159 align:start position:0%
+only has a single property which is
+ 
+
+00:03:14.159 --> 00:03:16.790 align:start position:0%
+only has a single property which is
+called<00:03:14.400><c> invoices.</c><00:03:15.120><c> So</c><00:03:15.280><c> if</c><00:03:15.440><c> we</c><00:03:15.599><c> w</c><00:03:15.840><c> dump</c><00:03:16.239><c> invoice</c>
+
+00:03:16.790 --> 00:03:16.800 align:start position:0%
+called invoices. So if we w dump invoice
+ 
+
+00:03:16.800 --> 00:03:19.190 align:start position:0%
+called invoices. So if we w dump invoice
+here<00:03:17.280><c> and</c><00:03:17.519><c> run</c><00:03:17.680><c> the</c><00:03:17.920><c> code,</c><00:03:18.400><c> we</c><00:03:18.640><c> see</c><00:03:18.720><c> that</c><00:03:18.959><c> it's</c>
+
+00:03:19.190 --> 00:03:19.200 align:start position:0%
+here and run the code, we see that it's
+ 
+
+00:03:19.200 --> 00:03:21.430 align:start position:0%
+here and run the code, we see that it's
+just<00:03:19.360><c> an</c><00:03:19.599><c> array</c><00:03:19.840><c> of</c><00:03:20.159><c> invoices.</c><00:03:20.959><c> So</c><00:03:21.120><c> this</c><00:03:21.280><c> is</c>
+
+00:03:21.430 --> 00:03:21.440 align:start position:0%
+just an array of invoices. So this is
+ 
+
+00:03:21.440 --> 00:03:23.030 align:start position:0%
+just an array of invoices. So this is
+not<00:03:21.599><c> what</c><00:03:21.760><c> we're</c><00:03:22.000><c> trying</c><00:03:22.159><c> to</c><00:03:22.319><c> do.</c><00:03:22.640><c> Instead,</c>
+
+00:03:23.030 --> 00:03:23.040 align:start position:0%
+not what we're trying to do. Instead,
+ 
+
+00:03:23.040 --> 00:03:24.710 align:start position:0%
+not what we're trying to do. Instead,
+what<00:03:23.280><c> we</c><00:03:23.440><c> want</c><00:03:23.599><c> to</c><00:03:23.760><c> do</c><00:03:23.920><c> is</c><00:03:24.080><c> that</c><00:03:24.319><c> when</c><00:03:24.480><c> we</c>
+
+00:03:24.710 --> 00:03:24.720 align:start position:0%
+what we want to do is that when we
+ 
+
+00:03:24.720 --> 00:03:26.630 align:start position:0%
+what we want to do is that when we
+iterate<00:03:25.200><c> over</c><00:03:25.519><c> collection</c><00:03:25.920><c> like</c><00:03:26.159><c> this,</c><00:03:26.480><c> we</c>
+
+00:03:26.630 --> 00:03:26.640 align:start position:0%
+iterate over collection like this, we
+ 
+
+00:03:26.640 --> 00:03:28.470 align:start position:0%
+iterate over collection like this, we
+want<00:03:26.800><c> to</c><00:03:26.959><c> iterate</c><00:03:27.360><c> over</c><00:03:27.599><c> the</c><00:03:27.840><c> invoices</c>
+
+00:03:28.470 --> 00:03:28.480 align:start position:0%
+want to iterate over the invoices
+ 
+
+00:03:28.480 --> 00:03:30.550 align:start position:0%
+want to iterate over the invoices
+property<00:03:29.040><c> that</c><00:03:29.280><c> is</c><00:03:29.440><c> within</c><00:03:29.840><c> the</c><00:03:30.080><c> invoice</c>
+
+00:03:30.550 --> 00:03:30.560 align:start position:0%
+property that is within the invoice
+ 
+
+00:03:30.560 --> 00:03:32.470 align:start position:0%
+property that is within the invoice
+collection<00:03:31.120><c> class.</c><00:03:31.599><c> So</c><00:03:31.760><c> basically,</c><00:03:32.080><c> we</c><00:03:32.319><c> want</c>
+
+00:03:32.470 --> 00:03:32.480 align:start position:0%
+collection class. So basically, we want
+ 
+
+00:03:32.480 --> 00:03:34.630 align:start position:0%
+collection class. So basically, we want
+to<00:03:32.640><c> run</c><00:03:32.799><c> that</c><00:03:33.040><c> loop</c><00:03:33.440><c> over</c><00:03:33.760><c> this</c><00:03:34.159><c> property</c>
+
+00:03:34.630 --> 00:03:34.640 align:start position:0%
+to run that loop over this property
+ 
+
+00:03:34.640 --> 00:03:36.309 align:start position:0%
+to run that loop over this property
+here.<00:03:34.959><c> We</c><00:03:35.200><c> can</c><00:03:35.360><c> do</c><00:03:35.519><c> that</c><00:03:35.680><c> by</c><00:03:36.000><c> either</c>
+
+00:03:36.309 --> 00:03:36.319 align:start position:0%
+here. We can do that by either
+ 
+
+00:03:36.319 --> 00:03:38.550 align:start position:0%
+here. We can do that by either
+implementing<00:03:37.120><c> iterator</c><00:03:37.760><c> interface</c><00:03:38.239><c> or</c>
+
+00:03:38.550 --> 00:03:38.560 align:start position:0%
+implementing iterator interface or
+ 
+
+00:03:38.560 --> 00:03:40.630 align:start position:0%
+implementing iterator interface or
+iterator<00:03:39.120><c> aggregate</c><00:03:39.680><c> interface.</c><00:03:40.239><c> And</c><00:03:40.400><c> we're</c>
+
+00:03:40.630 --> 00:03:40.640 align:start position:0%
+iterator aggregate interface. And we're
+ 
+
+00:03:40.640 --> 00:03:42.070 align:start position:0%
+iterator aggregate interface. And we're
+going<00:03:40.720><c> to</c><00:03:40.879><c> cover</c><00:03:41.200><c> both.</c><00:03:41.599><c> But</c><00:03:41.760><c> let's</c><00:03:42.000><c> start</c>
+
+00:03:42.070 --> 00:03:42.080 align:start position:0%
+going to cover both. But let's start
+ 
+
+00:03:42.080 --> 00:03:44.149 align:start position:0%
+going to cover both. But let's start
+with<00:03:42.239><c> the</c><00:03:42.400><c> iterator</c><00:03:42.959><c> interface</c><00:03:43.440><c> first.</c><00:03:43.840><c> So</c><00:03:44.000><c> we</c>
+
+00:03:44.149 --> 00:03:44.159 align:start position:0%
+with the iterator interface first. So we
+ 
+
+00:03:44.159 --> 00:03:45.830 align:start position:0%
+with the iterator interface first. So we
+need<00:03:44.239><c> to</c><00:03:44.400><c> implement</c><00:03:44.879><c> the</c><00:03:45.120><c> iterator</c>
+
+00:03:45.830 --> 00:03:45.840 align:start position:0%
+need to implement the iterator
+ 
+
+00:03:45.840 --> 00:03:47.589 align:start position:0%
+need to implement the iterator
+interface.<00:03:46.319><c> And</c><00:03:46.480><c> we</c><00:03:46.640><c> need</c><00:03:46.720><c> to</c><00:03:46.959><c> implement</c><00:03:47.360><c> all</c>
+
+00:03:47.589 --> 00:03:47.599 align:start position:0%
+interface. And we need to implement all
+ 
+
+00:03:47.599 --> 00:03:49.350 align:start position:0%
+interface. And we need to implement all
+the<00:03:47.840><c> methods</c><00:03:48.159><c> that</c><00:03:48.400><c> are</c><00:03:48.560><c> provided</c><00:03:49.040><c> within</c>
+
+00:03:49.350 --> 00:03:49.360 align:start position:0%
+the methods that are provided within
+ 
+
+00:03:49.360 --> 00:03:51.509 align:start position:0%
+the methods that are provided within
+that<00:03:49.599><c> interface.</c><00:03:50.239><c> And</c><00:03:50.400><c> that</c><00:03:50.640><c> interface</c><00:03:51.200><c> has</c>
+
+00:03:51.509 --> 00:03:51.519 align:start position:0%
+that interface. And that interface has
+ 
+
+00:03:51.519 --> 00:03:53.430 align:start position:0%
+that interface. And that interface has
+five<00:03:51.760><c> methods</c><00:03:52.159><c> that</c><00:03:52.400><c> we</c><00:03:52.560><c> need</c><00:03:52.720><c> to</c><00:03:52.959><c> provide</c><00:03:53.200><c> the</c>
+
+00:03:53.430 --> 00:03:53.440 align:start position:0%
+five methods that we need to provide the
+ 
+
+00:03:53.440 --> 00:03:55.589 align:start position:0%
+five methods that we need to provide the
+implementation<00:03:54.080><c> for.</c><00:03:54.560><c> It</c><00:03:54.799><c> has</c><00:03:55.040><c> current,</c>
+
+00:03:55.589 --> 00:03:55.599 align:start position:0%
+implementation for. It has current,
+ 
+
+00:03:55.599 --> 00:03:58.309 align:start position:0%
+implementation for. It has current,
+next,<00:03:56.159><c> key,</c><00:03:56.640><c> valid,</c><00:03:57.120><c> and</c><00:03:57.360><c> rewind.</c><00:03:57.920><c> So</c><00:03:58.080><c> let's</c>
+
+00:03:58.309 --> 00:03:58.319 align:start position:0%
+next, key, valid, and rewind. So let's
+ 
+
+00:03:58.319 --> 00:03:59.990 align:start position:0%
+next, key, valid, and rewind. So let's
+review<00:03:58.640><c> these</c><00:03:58.879><c> methods</c><00:03:59.200><c> and</c><00:03:59.360><c> fill</c><00:03:59.599><c> them</c><00:03:59.760><c> in.</c>
+
+00:03:59.990 --> 00:04:00.000 align:start position:0%
+review these methods and fill them in.
+ 
+
+00:04:00.000 --> 00:04:01.589 align:start position:0%
+review these methods and fill them in.
+The<00:04:00.239><c> first</c><00:04:00.400><c> method</c><00:04:00.720><c> which</c><00:04:00.959><c> is</c><00:04:01.120><c> current</c>
+
+00:04:01.589 --> 00:04:01.599 align:start position:0%
+The first method which is current
+ 
+
+00:04:01.599 --> 00:04:03.509 align:start position:0%
+The first method which is current
+supposed<00:04:01.920><c> to</c><00:04:02.080><c> return</c><00:04:02.400><c> the</c><00:04:02.720><c> current</c><00:04:03.120><c> element</c>
+
+00:04:03.509 --> 00:04:03.519 align:start position:0%
+supposed to return the current element
+ 
+
+00:04:03.519 --> 00:04:05.830 align:start position:0%
+supposed to return the current element
+or<00:04:03.760><c> the</c><00:04:03.920><c> current</c><00:04:04.319><c> invoice</c><00:04:04.959><c> from</c><00:04:05.200><c> the</c><00:04:05.439><c> invoice</c>
+
+00:04:05.830 --> 00:04:05.840 align:start position:0%
+or the current invoice from the invoice
+ 
+
+00:04:05.840 --> 00:04:08.229 align:start position:0%
+or the current invoice from the invoice
+list.<00:04:06.319><c> So</c><00:04:06.480><c> we</c><00:04:06.720><c> can</c><00:04:06.879><c> simply</c><00:04:07.200><c> use</c><00:04:07.439><c> the</c><00:04:07.760><c> current</c>
+
+00:04:08.229 --> 00:04:08.239 align:start position:0%
+list. So we can simply use the current
+ 
+
+00:04:08.239 --> 00:04:11.110 align:start position:0%
+list. So we can simply use the current
+function<00:04:08.879><c> and</c><00:04:09.120><c> pass</c><00:04:09.439><c> in</c><00:04:09.840><c> the</c><00:04:10.080><c> invoices</c><00:04:10.720><c> array</c>
+
+00:04:11.110 --> 00:04:11.120 align:start position:0%
+function and pass in the invoices array
+ 
+
+00:04:11.120 --> 00:04:13.030 align:start position:0%
+function and pass in the invoices array
+to<00:04:11.280><c> it</c><00:04:11.439><c> and</c><00:04:11.680><c> it</c><00:04:11.840><c> should</c><00:04:12.000><c> work.</c><00:04:12.319><c> So</c><00:04:12.480><c> let's</c><00:04:12.640><c> echo</c>
+
+00:04:13.030 --> 00:04:13.040 align:start position:0%
+to it and it should work. So let's echo
+ 
+
+00:04:13.040 --> 00:04:15.030 align:start position:0%
+to it and it should work. So let's echo
+out<00:04:13.280><c> the</c><00:04:13.519><c> method</c><00:04:13.920><c> name</c><00:04:14.159><c> using</c><00:04:14.480><c> the</c><00:04:14.640><c> magic</c>
+
+00:04:15.030 --> 00:04:15.040 align:start position:0%
+out the method name using the magic
+ 
+
+00:04:15.040 --> 00:04:17.030 align:start position:0%
+out the method name using the magic
+constant<00:04:15.519><c> and</c><00:04:15.760><c> let's</c><00:04:16.000><c> move</c><00:04:16.160><c> on.</c><00:04:16.479><c> Next</c><00:04:16.799><c> let's</c>
+
+00:04:17.030 --> 00:04:17.040 align:start position:0%
+constant and let's move on. Next let's
+ 
+
+00:04:17.040 --> 00:04:19.270 align:start position:0%
+constant and let's move on. Next let's
+fill<00:04:17.199><c> in</c><00:04:17.440><c> the</c><00:04:17.680><c> next</c><00:04:17.919><c> method</c><00:04:18.320><c> and</c><00:04:18.560><c> this</c><00:04:18.799><c> method</c>
+
+00:04:19.270 --> 00:04:19.280 align:start position:0%
+fill in the next method and this method
+ 
+
+00:04:19.280 --> 00:04:21.430 align:start position:0%
+fill in the next method and this method
+should<00:04:19.600><c> bring</c><00:04:19.759><c> the</c><00:04:20.000><c> internal</c><00:04:20.400><c> pointer</c><00:04:20.959><c> to</c><00:04:21.199><c> the</c>
+
+00:04:21.430 --> 00:04:21.440 align:start position:0%
+should bring the internal pointer to the
+ 
+
+00:04:21.440 --> 00:04:23.909 align:start position:0%
+should bring the internal pointer to the
+next<00:04:21.759><c> element</c><00:04:22.240><c> and</c><00:04:22.400><c> we</c><00:04:22.639><c> can</c><00:04:22.800><c> use</c><00:04:23.040><c> the</c><00:04:23.280><c> PHP's</c>
+
+00:04:23.909 --> 00:04:23.919 align:start position:0%
+next element and we can use the PHP's
+ 
+
+00:04:23.919 --> 00:04:26.150 align:start position:0%
+next element and we can use the PHP's
+function<00:04:24.320><c> called</c><00:04:24.639><c> next</c><00:04:24.960><c> to</c><00:04:25.199><c> do</c><00:04:25.440><c> exactly</c><00:04:25.840><c> that.</c>
+
+00:04:26.150 --> 00:04:26.160 align:start position:0%
+function called next to do exactly that.
+ 
+
+00:04:26.160 --> 00:04:28.870 align:start position:0%
+function called next to do exactly that.
+So<00:04:26.400><c> we</c><00:04:26.560><c> can</c><00:04:26.720><c> return</c><00:04:27.360><c> next</c><00:04:27.759><c> and</c><00:04:28.000><c> then</c><00:04:28.240><c> pass</c><00:04:28.560><c> in</c>
+
+00:04:28.870 --> 00:04:28.880 align:start position:0%
+So we can return next and then pass in
+ 
+
+00:04:28.880 --> 00:04:31.189 align:start position:0%
+So we can return next and then pass in
+the<00:04:29.120><c> invoices</c><00:04:29.759><c> array.</c><00:04:30.080><c> And</c><00:04:30.240><c> then</c><00:04:30.400><c> we</c><00:04:30.639><c> can</c><00:04:30.800><c> also</c>
+
+00:04:31.189 --> 00:04:31.199 align:start position:0%
+the invoices array. And then we can also
+ 
+
+00:04:31.199 --> 00:04:33.510 align:start position:0%
+the invoices array. And then we can also
+copy<00:04:31.520><c> this</c><00:04:31.680><c> echo</c><00:04:32.080><c> statement</c><00:04:32.479><c> from</c><00:04:32.720><c> here</c><00:04:33.199><c> into</c>
+
+00:04:33.510 --> 00:04:33.520 align:start position:0%
+copy this echo statement from here into
+ 
+
+00:04:33.520 --> 00:04:35.110 align:start position:0%
+copy this echo statement from here into
+here.<00:04:33.840><c> The</c><00:04:34.080><c> next</c><00:04:34.240><c> method</c><00:04:34.479><c> that</c><00:04:34.720><c> we</c><00:04:34.880><c> need</c><00:04:34.960><c> to</c>
+
+00:04:35.110 --> 00:04:35.120 align:start position:0%
+here. The next method that we need to
+ 
+
+00:04:35.120 --> 00:04:37.110 align:start position:0%
+here. The next method that we need to
+fill<00:04:35.360><c> in</c><00:04:35.520><c> is</c><00:04:35.759><c> the</c><00:04:36.000><c> key</c><00:04:36.240><c> method.</c><00:04:36.639><c> And</c><00:04:36.800><c> it</c><00:04:36.960><c> should</c>
+
+00:04:37.110 --> 00:04:37.120 align:start position:0%
+fill in is the key method. And it should
+ 
+
+00:04:37.120 --> 00:04:39.030 align:start position:0%
+fill in is the key method. And it should
+simply<00:04:37.440><c> return</c><00:04:37.759><c> the</c><00:04:38.000><c> key</c><00:04:38.240><c> of</c><00:04:38.479><c> the</c><00:04:38.639><c> current</c>
+
+00:04:39.030 --> 00:04:39.040 align:start position:0%
+simply return the key of the current
+ 
+
+00:04:39.040 --> 00:04:41.430 align:start position:0%
+simply return the key of the current
+element<00:04:39.520><c> of</c><00:04:39.759><c> an</c><00:04:40.000><c> array.</c><00:04:40.479><c> And</c><00:04:40.639><c> we</c><00:04:40.800><c> can</c><00:04:40.960><c> use</c>
+
+00:04:41.430 --> 00:04:41.440 align:start position:0%
+element of an array. And we can use
+ 
+
+00:04:41.440 --> 00:04:44.230 align:start position:0%
+element of an array. And we can use
+PHP's<00:04:42.080><c> function</c><00:04:42.639><c> key</c><00:04:42.960><c> for</c><00:04:43.199><c> this</c><00:04:43.520><c> and</c><00:04:43.759><c> pass</c><00:04:44.000><c> in</c>
+
+00:04:44.230 --> 00:04:44.240 align:start position:0%
+PHP's function key for this and pass in
+ 
+
+00:04:44.240 --> 00:04:46.710 align:start position:0%
+PHP's function key for this and pass in
+the<00:04:44.560><c> invoices</c><00:04:45.360><c> array.</c><00:04:45.840><c> And</c><00:04:46.000><c> let's</c><00:04:46.240><c> add</c><00:04:46.400><c> the</c>
+
+00:04:46.710 --> 00:04:46.720 align:start position:0%
+the invoices array. And let's add the
+ 
+
+00:04:46.720 --> 00:04:48.629 align:start position:0%
+the invoices array. And let's add the
+echo<00:04:47.120><c> statement</c><00:04:47.600><c> here</c><00:04:47.840><c> as</c><00:04:48.000><c> well.</c><00:04:48.320><c> And</c><00:04:48.479><c> the</c>
+
+00:04:48.629 --> 00:04:48.639 align:start position:0%
+echo statement here as well. And the
+ 
+
+00:04:48.639 --> 00:04:50.950 align:start position:0%
+echo statement here as well. And the
+next<00:04:48.800><c> method</c><00:04:49.120><c> we</c><00:04:49.360><c> need</c><00:04:49.440><c> to</c><00:04:49.600><c> fill</c><00:04:49.759><c> in</c><00:04:50.000><c> is</c><00:04:50.320><c> valid.</c>
+
+00:04:50.950 --> 00:04:50.960 align:start position:0%
+next method we need to fill in is valid.
+ 
+
+00:04:50.960 --> 00:04:52.710 align:start position:0%
+next method we need to fill in is valid.
+It<00:04:51.120><c> basically</c><00:04:51.600><c> needs</c><00:04:51.840><c> to</c><00:04:52.000><c> check</c><00:04:52.240><c> if</c><00:04:52.479><c> the</c>
+
+00:04:52.710 --> 00:04:52.720 align:start position:0%
+It basically needs to check if the
+ 
+
+00:04:52.720 --> 00:04:54.870 align:start position:0%
+It basically needs to check if the
+current<00:04:53.040><c> position</c><00:04:53.759><c> is</c><00:04:54.000><c> valid.</c><00:04:54.479><c> If</c><00:04:54.720><c> this</c>
+
+00:04:54.870 --> 00:04:54.880 align:start position:0%
+current position is valid. If this
+ 
+
+00:04:54.880 --> 00:04:56.870 align:start position:0%
+current position is valid. If this
+method<00:04:55.280><c> returns</c><00:04:55.759><c> false</c><00:04:56.080><c> then</c><00:04:56.240><c> the</c><00:04:56.400><c> for</c><00:04:56.639><c> each</c>
+
+00:04:56.870 --> 00:04:56.880 align:start position:0%
+method returns false then the for each
+ 
+
+00:04:56.880 --> 00:04:58.550 align:start position:0%
+method returns false then the for each
+loop<00:04:57.120><c> will</c><00:04:57.440><c> stop.</c><00:04:57.840><c> So</c><00:04:57.919><c> there</c><00:04:58.080><c> are</c><00:04:58.160><c> a</c><00:04:58.240><c> few</c><00:04:58.400><c> ways</c>
+
+00:04:58.550 --> 00:04:58.560 align:start position:0%
+loop will stop. So there are a few ways
+ 
+
+00:04:58.560 --> 00:05:00.629 align:start position:0%
+loop will stop. So there are a few ways
+you<00:04:58.720><c> could</c><00:04:58.880><c> check</c><00:04:59.199><c> the</c><00:04:59.440><c> valid</c><00:04:59.919><c> here.</c><00:05:00.320><c> But</c><00:05:00.479><c> we</c>
+
+00:05:00.629 --> 00:05:00.639 align:start position:0%
+you could check the valid here. But we
+ 
+
+00:05:00.639 --> 00:05:02.790 align:start position:0%
+you could check the valid here. But we
+could<00:05:00.800><c> simply</c><00:05:01.199><c> use</c><00:05:01.440><c> the</c><00:05:01.759><c> current</c><00:05:02.160><c> function</c><00:05:02.560><c> to</c>
+
+00:05:02.790 --> 00:05:02.800 align:start position:0%
+could simply use the current function to
+ 
+
+00:05:02.800 --> 00:05:05.110 align:start position:0%
+could simply use the current function to
+get<00:05:02.960><c> the</c><00:05:03.199><c> current</c><00:05:03.440><c> element</c><00:05:03.919><c> of</c><00:05:04.160><c> the</c><00:05:04.560><c> array</c><00:05:04.880><c> and</c>
+
+00:05:05.110 --> 00:05:05.120 align:start position:0%
+get the current element of the array and
+ 
+
+00:05:05.120 --> 00:05:07.749 align:start position:0%
+get the current element of the array and
+if<00:05:05.280><c> it</c><00:05:05.520><c> returns</c><00:05:06.000><c> false</c><00:05:06.479><c> then</c><00:05:06.800><c> it</c><00:05:07.039><c> is</c><00:05:07.199><c> no</c><00:05:07.440><c> longer</c>
+
+00:05:07.749 --> 00:05:07.759 align:start position:0%
+if it returns false then it is no longer
+ 
+
+00:05:07.759 --> 00:05:09.830 align:start position:0%
+if it returns false then it is no longer
+valid.<00:05:08.160><c> So</c><00:05:08.320><c> we</c><00:05:08.560><c> can</c><00:05:08.639><c> do</c><00:05:08.800><c> something</c><00:05:09.120><c> like</c><00:05:09.360><c> this</c>
+
+00:05:09.830 --> 00:05:09.840 align:start position:0%
+valid. So we can do something like this
+ 
+
+00:05:09.840 --> 00:05:12.870 align:start position:0%
+valid. So we can do something like this
+return<00:05:10.400><c> current</c><00:05:11.120><c> this</c><00:05:11.600><c> invoices</c><00:05:12.479><c> does</c><00:05:12.720><c> not</c>
+
+00:05:12.870 --> 00:05:12.880 align:start position:0%
+return current this invoices does not
+ 
+
+00:05:12.880 --> 00:05:14.870 align:start position:0%
+return current this invoices does not
+equal<00:05:13.199><c> to</c><00:05:13.440><c> false.</c><00:05:13.840><c> And</c><00:05:14.000><c> the</c><00:05:14.160><c> last</c><00:05:14.320><c> method</c><00:05:14.639><c> we</c>
+
+00:05:14.870 --> 00:05:14.880 align:start position:0%
+equal to false. And the last method we
+ 
+
+00:05:14.880 --> 00:05:17.189 align:start position:0%
+equal to false. And the last method we
+need<00:05:15.039><c> to</c><00:05:15.280><c> implement</c><00:05:15.840><c> is</c><00:05:16.080><c> the</c><00:05:16.320><c> rewind</c><00:05:16.720><c> method</c>
+
+00:05:17.189 --> 00:05:17.199 align:start position:0%
+need to implement is the rewind method
+ 
+
+00:05:17.199 --> 00:05:18.870 align:start position:0%
+need to implement is the rewind method
+which<00:05:17.440><c> gets</c><00:05:17.759><c> called</c><00:05:18.000><c> at</c><00:05:18.160><c> the</c><00:05:18.400><c> beginning</c><00:05:18.639><c> of</c>
+
+00:05:18.870 --> 00:05:18.880 align:start position:0%
+which gets called at the beginning of
+ 
+
+00:05:18.880 --> 00:05:21.110 align:start position:0%
+which gets called at the beginning of
+the<00:05:19.039><c> for</c><00:05:19.360><c> each</c><00:05:19.600><c> loop.</c><00:05:20.000><c> It</c><00:05:20.160><c> needs</c><00:05:20.400><c> to</c><00:05:20.560><c> reset</c><00:05:20.880><c> the</c>
+
+00:05:21.110 --> 00:05:21.120 align:start position:0%
+the for each loop. It needs to reset the
+ 
+
+00:05:21.120 --> 00:05:23.189 align:start position:0%
+the for each loop. It needs to reset the
+array<00:05:21.600><c> pointer</c><00:05:22.080><c> back</c><00:05:22.320><c> to</c><00:05:22.479><c> the</c><00:05:22.720><c> beginning.</c><00:05:23.039><c> So</c>
+
+00:05:23.189 --> 00:05:23.199 align:start position:0%
+array pointer back to the beginning. So
+ 
+
+00:05:23.199 --> 00:05:25.670 align:start position:0%
+array pointer back to the beginning. So
+we<00:05:23.360><c> can</c><00:05:23.520><c> use</c><00:05:23.680><c> PHP's</c><00:05:24.240><c> reset</c><00:05:24.639><c> function</c><00:05:25.039><c> to</c><00:05:25.280><c> reset</c>
+
+00:05:25.670 --> 00:05:25.680 align:start position:0%
+we can use PHP's reset function to reset
+ 
+
+00:05:25.680 --> 00:05:27.510 align:start position:0%
+we can use PHP's reset function to reset
+the<00:05:25.919><c> array.</c><00:05:26.400><c> So</c><00:05:26.479><c> we</c><00:05:26.720><c> can</c><00:05:26.800><c> pass</c><00:05:27.039><c> in</c><00:05:27.280><c> these</c>
+
+00:05:27.510 --> 00:05:27.520 align:start position:0%
+the array. So we can pass in these
+ 
+
+00:05:27.520 --> 00:05:29.830 align:start position:0%
+the array. So we can pass in these
+invoices<00:05:28.080><c> to</c><00:05:28.240><c> it.</c><00:05:28.560><c> And</c><00:05:28.800><c> rewind</c><00:05:29.280><c> actually</c><00:05:29.600><c> does</c>
+
+00:05:29.830 --> 00:05:29.840 align:start position:0%
+invoices to it. And rewind actually does
+ 
+
+00:05:29.840 --> 00:05:31.909 align:start position:0%
+invoices to it. And rewind actually does
+not<00:05:30.000><c> return</c><00:05:30.320><c> anything.</c><00:05:30.720><c> And</c><00:05:30.960><c> also</c><00:05:31.280><c> the</c><00:05:31.520><c> method</c>
+
+00:05:31.909 --> 00:05:31.919 align:start position:0%
+not return anything. And also the method
+ 
+
+00:05:31.919 --> 00:05:33.830 align:start position:0%
+not return anything. And also the method
+next<00:05:32.320><c> does</c><00:05:32.560><c> not</c><00:05:32.720><c> return</c><00:05:33.120><c> anything.</c><00:05:33.520><c> So</c><00:05:33.600><c> we</c>
+
+00:05:33.830 --> 00:05:33.840 align:start position:0%
+next does not return anything. So we
+ 
+
+00:05:33.840 --> 00:05:35.350 align:start position:0%
+next does not return anything. So we
+don't<00:05:33.919><c> need</c><00:05:34.000><c> to</c><00:05:34.160><c> return</c><00:05:34.479><c> anything</c><00:05:34.800><c> from</c><00:05:35.039><c> here.</c>
+
+00:05:35.350 --> 00:05:35.360 align:start position:0%
+don't need to return anything from here.
+ 
+
+00:05:35.360 --> 00:05:37.350 align:start position:0%
+don't need to return anything from here.
+And<00:05:35.520><c> let's</c><00:05:35.759><c> add</c><00:05:35.919><c> the</c><00:05:36.080><c> echo</c><00:05:36.400><c> statement</c><00:05:36.880><c> to</c><00:05:37.120><c> the</c>
+
+00:05:37.350 --> 00:05:37.360 align:start position:0%
+And let's add the echo statement to the
+ 
+
+00:05:37.360 --> 00:05:39.749 align:start position:0%
+And let's add the echo statement to the
+valid<00:05:37.919><c> and</c><00:05:38.160><c> to</c><00:05:38.400><c> rewind.</c><00:05:38.960><c> And</c><00:05:39.199><c> let's</c><00:05:39.360><c> try</c><00:05:39.600><c> to</c>
+
+00:05:39.749 --> 00:05:39.759 align:start position:0%
+valid and to rewind. And let's try to
+ 
+
+00:05:39.759 --> 00:05:41.990 align:start position:0%
+valid and to rewind. And let's try to
+run<00:05:40.000><c> this</c><00:05:40.160><c> code.</c><00:05:40.560><c> Let's</c><00:05:40.800><c> open</c><00:05:41.039><c> the</c><00:05:41.280><c> terminal.</c>
+
+00:05:41.990 --> 00:05:42.000 align:start position:0%
+run this code. Let's open the terminal.
+ 
+
+00:05:42.000 --> 00:05:43.590 align:start position:0%
+run this code. Let's open the terminal.
+Run<00:05:42.240><c> the</c><00:05:42.400><c> code.</c><00:05:42.800><c> And</c><00:05:42.960><c> we're</c><00:05:43.120><c> getting</c><00:05:43.360><c> this</c>
+
+00:05:43.590 --> 00:05:43.600 align:start position:0%
+Run the code. And we're getting this
+ 
+
+00:05:43.600 --> 00:05:45.189 align:start position:0%
+Run the code. And we're getting this
+error<00:05:43.759><c> because</c><00:05:44.000><c> I</c><00:05:44.240><c> forgot</c><00:05:44.479><c> to</c><00:05:44.720><c> change</c><00:05:44.960><c> the</c>
+
+00:05:45.189 --> 00:05:45.199 align:start position:0%
+error because I forgot to change the
+ 
+
+00:05:45.199 --> 00:05:47.749 align:start position:0%
+error because I forgot to change the
+property<00:05:45.600><c> visibility</c><00:05:46.160><c> to</c><00:05:46.639><c> public</c><00:05:47.280><c> because</c><00:05:47.520><c> we</c>
+
+00:05:47.749 --> 00:05:47.759 align:start position:0%
+property visibility to public because we
+ 
+
+00:05:47.759 --> 00:05:49.189 align:start position:0%
+property visibility to public because we
+set<00:05:48.000><c> it</c><00:05:48.160><c> to</c><00:05:48.320><c> protected</c><00:05:48.720><c> when</c><00:05:48.960><c> I</c><00:05:49.120><c> was</c>
+
+00:05:49.189 --> 00:05:49.199 align:start position:0%
+set it to protected when I was
+ 
+
+00:05:49.199 --> 00:05:50.870 align:start position:0%
+set it to protected when I was
+demonstrating<00:05:49.759><c> it.</c><00:05:50.000><c> So</c><00:05:50.160><c> let's</c><00:05:50.320><c> change</c><00:05:50.560><c> it</c><00:05:50.720><c> to</c>
+
+00:05:50.870 --> 00:05:50.880 align:start position:0%
+demonstrating it. So let's change it to
+ 
+
+00:05:50.880 --> 00:05:52.790 align:start position:0%
+demonstrating it. So let's change it to
+public<00:05:51.199><c> for</c><00:05:51.360><c> now.</c><00:05:51.680><c> Let's</c><00:05:52.000><c> clear</c><00:05:52.240><c> this</c><00:05:52.479><c> out.</c>
+
+00:05:52.790 --> 00:05:52.800 align:start position:0%
+public for now. Let's clear this out.
+ 
+
+00:05:52.800 --> 00:05:54.390 align:start position:0%
+public for now. Let's clear this out.
+Run<00:05:53.039><c> it</c><00:05:53.280><c> again.</c><00:05:53.600><c> And</c><00:05:53.840><c> sure</c><00:05:54.000><c> enough,</c>
+
+00:05:54.390 --> 00:05:54.400 align:start position:0%
+Run it again. And sure enough,
+ 
+
+00:05:54.400 --> 00:05:55.990 align:start position:0%
+Run it again. And sure enough,
+everything<00:05:54.800><c> works.</c><00:05:55.120><c> As</c><00:05:55.360><c> you</c><00:05:55.440><c> can</c><00:05:55.520><c> see,</c><00:05:55.759><c> first</c>
+
+00:05:55.990 --> 00:05:56.000 align:start position:0%
+everything works. As you can see, first
+ 
+
+00:05:56.000 --> 00:05:58.150 align:start position:0%
+everything works. As you can see, first
+it<00:05:56.240><c> calls</c><00:05:56.560><c> the</c><00:05:56.800><c> rewind</c><00:05:57.280><c> method,</c><00:05:57.759><c> then</c><00:05:58.000><c> it</c>
+
+00:05:58.150 --> 00:05:58.160 align:start position:0%
+it calls the rewind method, then it
+ 
+
+00:05:58.160 --> 00:06:00.070 align:start position:0%
+it calls the rewind method, then it
+calls<00:05:58.479><c> the</c><00:05:58.639><c> valid</c><00:05:59.039><c> method,</c><00:05:59.520><c> and</c><00:05:59.680><c> then</c><00:05:59.840><c> it</c>
+
+00:06:00.070 --> 00:06:00.080 align:start position:0%
+calls the valid method, and then it
+ 
+
+00:06:00.080 --> 00:06:01.749 align:start position:0%
+calls the valid method, and then it
+calls<00:06:00.320><c> the</c><00:06:00.560><c> current</c><00:06:00.880><c> method.</c><00:06:01.360><c> The</c><00:06:01.520><c> current</c>
+
+00:06:01.749 --> 00:06:01.759 align:start position:0%
+calls the current method. The current
+ 
+
+00:06:01.759 --> 00:06:03.909 align:start position:0%
+calls the current method. The current
+method<00:06:02.160><c> returns</c><00:06:02.560><c> the</c><00:06:02.800><c> current</c><00:06:03.120><c> object,</c><00:06:03.759><c> which</c>
+
+00:06:03.909 --> 00:06:03.919 align:start position:0%
+method returns the current object, which
+ 
+
+00:06:03.919 --> 00:06:05.830 align:start position:0%
+method returns the current object, which
+is<00:06:04.080><c> the</c><00:06:04.319><c> first</c><00:06:04.479><c> invoice</c><00:06:04.960><c> object,</c><00:06:05.440><c> which</c><00:06:05.680><c> is</c>
+
+00:06:05.830 --> 00:06:05.840 align:start position:0%
+is the first invoice object, which is
+ 
+
+00:06:05.840 --> 00:06:08.070 align:start position:0%
+is the first invoice object, which is
+this.<00:06:06.400><c> And</c><00:06:06.560><c> then</c><00:06:06.720><c> we</c><00:06:06.960><c> are</c><00:06:07.120><c> simply</c><00:06:07.440><c> echoing</c><00:06:07.919><c> out</c>
+
+00:06:08.070 --> 00:06:08.080 align:start position:0%
+this. And then we are simply echoing out
+ 
+
+00:06:08.080 --> 00:06:10.150 align:start position:0%
+this. And then we are simply echoing out
+the<00:06:08.400><c> ID</c><00:06:08.720><c> of</c><00:06:08.880><c> that</c><00:06:09.039><c> object,</c><00:06:09.520><c> which</c><00:06:09.680><c> is</c><00:06:09.840><c> this,</c>
+
+00:06:10.150 --> 00:06:10.160 align:start position:0%
+the ID of that object, which is this,
+ 
+
+00:06:10.160 --> 00:06:11.830 align:start position:0%
+the ID of that object, which is this,
+and<00:06:10.400><c> then</c><00:06:10.560><c> the</c><00:06:10.800><c> amount</c><00:06:11.039><c> of</c><00:06:11.199><c> that</c><00:06:11.440><c> object,</c>
+
+00:06:11.830 --> 00:06:11.840 align:start position:0%
+and then the amount of that object,
+ 
+
+00:06:11.840 --> 00:06:13.749 align:start position:0%
+and then the amount of that object,
+which<00:06:12.080><c> is</c><00:06:12.240><c> 15.</c><00:06:12.720><c> Then</c><00:06:12.880><c> it</c><00:06:13.120><c> calls</c><00:06:13.360><c> the</c><00:06:13.520><c> next</c>
+
+00:06:13.749 --> 00:06:13.759 align:start position:0%
+which is 15. Then it calls the next
+ 
+
+00:06:13.759 --> 00:06:15.590 align:start position:0%
+which is 15. Then it calls the next
+method<00:06:14.080><c> to</c><00:06:14.319><c> advance</c><00:06:14.639><c> the</c><00:06:14.880><c> pointer</c><00:06:15.280><c> to</c><00:06:15.440><c> the</c>
+
+00:06:15.590 --> 00:06:15.600 align:start position:0%
+method to advance the pointer to the
+ 
+
+00:06:15.600 --> 00:06:17.749 align:start position:0%
+method to advance the pointer to the
+next<00:06:15.840><c> element.</c><00:06:16.319><c> calls</c><00:06:16.639><c> the</c><00:06:16.880><c> valid</c><00:06:17.199><c> method</c><00:06:17.520><c> to</c>
+
+00:06:17.749 --> 00:06:17.759 align:start position:0%
+next element. calls the valid method to
+ 
+
+00:06:17.759 --> 00:06:19.510 align:start position:0%
+next element. calls the valid method to
+check<00:06:17.919><c> if</c><00:06:18.080><c> it's</c><00:06:18.319><c> valid</c><00:06:18.720><c> and</c><00:06:18.880><c> then</c><00:06:19.039><c> calls</c><00:06:19.360><c> the</c>
+
+00:06:19.510 --> 00:06:19.520 align:start position:0%
+check if it's valid and then calls the
+ 
+
+00:06:19.520 --> 00:06:21.670 align:start position:0%
+check if it's valid and then calls the
+current<00:06:19.840><c> again</c><00:06:20.240><c> to</c><00:06:20.479><c> get</c><00:06:20.639><c> the</c><00:06:20.880><c> current</c><00:06:21.199><c> element</c>
+
+00:06:21.670 --> 00:06:21.680 align:start position:0%
+current again to get the current element
+ 
+
+00:06:21.680 --> 00:06:23.909 align:start position:0%
+current again to get the current element
+and<00:06:21.840><c> it</c><00:06:22.080><c> returns</c><00:06:22.400><c> the</c><00:06:22.639><c> next</c><00:06:22.960><c> invoice</c><00:06:23.520><c> which</c><00:06:23.759><c> is</c>
+
+00:06:23.909 --> 00:06:23.919 align:start position:0%
+and it returns the next invoice which is
+ 
+
+00:06:23.919 --> 00:06:26.070 align:start position:0%
+and it returns the next invoice which is
+this<00:06:24.160><c> right</c><00:06:24.319><c> here</c><00:06:24.479><c> with</c><00:06:24.720><c> the</c><00:06:24.880><c> amount</c><00:06:25.360><c> 25</c><00:06:25.840><c> and</c>
+
+00:06:26.070 --> 00:06:26.080 align:start position:0%
+this right here with the amount 25 and
+ 
+
+00:06:26.080 --> 00:06:27.749 align:start position:0%
+this right here with the amount 25 and
+we<00:06:26.240><c> see</c><00:06:26.319><c> that</c><00:06:26.560><c> right</c><00:06:26.800><c> here</c><00:06:27.039><c> and</c><00:06:27.280><c> it</c><00:06:27.440><c> repeats</c>
+
+00:06:27.749 --> 00:06:27.759 align:start position:0%
+we see that right here and it repeats
+ 
+
+00:06:27.759 --> 00:06:30.790 align:start position:0%
+we see that right here and it repeats
+that<00:06:28.080><c> as</c><00:06:28.400><c> many</c><00:06:28.639><c> times</c><00:06:29.120><c> as</c><00:06:29.360><c> it</c><00:06:29.600><c> needs</c><00:06:30.000><c> until</c><00:06:30.560><c> the</c>
+
+00:06:30.790 --> 00:06:30.800 align:start position:0%
+that as many times as it needs until the
+ 
+
+00:06:30.800 --> 00:06:32.870 align:start position:0%
+that as many times as it needs until the
+valid<00:06:31.199><c> method</c><00:06:31.600><c> returns</c><00:06:32.080><c> false.</c><00:06:32.400><c> So</c><00:06:32.560><c> as</c><00:06:32.720><c> you</c>
+
+00:06:32.870 --> 00:06:32.880 align:start position:0%
+valid method returns false. So as you
+ 
+
+00:06:32.880 --> 00:06:34.790 align:start position:0%
+valid method returns false. So as you
+can<00:06:32.960><c> see</c><00:06:33.039><c> on</c><00:06:33.280><c> the</c><00:06:33.440><c> last</c><00:06:33.600><c> one</c><00:06:34.000><c> after</c><00:06:34.400><c> printing</c>
+
+00:06:34.790 --> 00:06:34.800 align:start position:0%
+can see on the last one after printing
+ 
+
+00:06:34.800 --> 00:06:37.110 align:start position:0%
+can see on the last one after printing
+50<00:06:35.280><c> it</c><00:06:35.520><c> calls</c><00:06:35.759><c> the</c><00:06:36.000><c> next</c><00:06:36.240><c> method</c><00:06:36.560><c> to</c><00:06:36.800><c> advance</c>
+
+00:06:37.110 --> 00:06:37.120 align:start position:0%
+50 it calls the next method to advance
+ 
+
+00:06:37.120 --> 00:06:39.029 align:start position:0%
+50 it calls the next method to advance
+the<00:06:37.360><c> pointer</c><00:06:37.759><c> to</c><00:06:37.919><c> the</c><00:06:38.080><c> next</c><00:06:38.240><c> element</c><00:06:38.800><c> and</c>
+
+00:06:39.029 --> 00:06:39.039 align:start position:0%
+the pointer to the next element and
+ 
+
+00:06:39.039 --> 00:06:41.029 align:start position:0%
+the pointer to the next element and
+because<00:06:39.360><c> the</c><00:06:39.680><c> next</c><00:06:39.840><c> element</c><00:06:40.240><c> does</c><00:06:40.479><c> not</c><00:06:40.639><c> exist</c>
+
+00:06:41.029 --> 00:06:41.039 align:start position:0%
+because the next element does not exist
+ 
+
+00:06:41.039 --> 00:06:43.350 align:start position:0%
+because the next element does not exist
+it<00:06:41.280><c> returns</c><00:06:41.680><c> false</c><00:06:42.080><c> and</c><00:06:42.240><c> the</c><00:06:42.479><c> valid</c><00:06:42.880><c> returns</c>
+
+00:06:43.350 --> 00:06:43.360 align:start position:0%
+it returns false and the valid returns
+ 
+
+00:06:43.360 --> 00:06:45.350 align:start position:0%
+it returns false and the valid returns
+false<00:06:43.680><c> and</c><00:06:43.919><c> therefore</c><00:06:44.319><c> the</c><00:06:44.479><c> loop</c><00:06:44.800><c> stops.</c><00:06:45.120><c> So</c>
+
+00:06:45.350 --> 00:06:45.360 align:start position:0%
+false and therefore the loop stops. So
+ 
+
+00:06:45.360 --> 00:06:47.350 align:start position:0%
+false and therefore the loop stops. So
+as<00:06:45.520><c> you</c><00:06:45.680><c> can</c><00:06:45.759><c> see</c><00:06:45.919><c> we</c><00:06:46.160><c> have</c><00:06:46.319><c> implemented</c><00:06:47.039><c> a</c>
+
+00:06:47.350 --> 00:06:47.360 align:start position:0%
+as you can see we have implemented a
+ 
+
+00:06:47.360 --> 00:06:49.670 align:start position:0%
+as you can see we have implemented a
+custom<00:06:47.680><c> iterator</c><00:06:48.479><c> a</c><00:06:48.720><c> custom</c><00:06:49.120><c> invoice</c>
+
+00:06:49.670 --> 00:06:49.680 align:start position:0%
+custom iterator a custom invoice
+ 
+
+00:06:49.680 --> 00:06:51.590 align:start position:0%
+custom iterator a custom invoice
+collection<00:06:50.240><c> where</c><00:06:50.479><c> we</c><00:06:50.639><c> are</c><00:06:50.800><c> able</c><00:06:50.960><c> to</c><00:06:51.120><c> iterate</c>
+
+00:06:51.590 --> 00:06:51.600 align:start position:0%
+collection where we are able to iterate
+ 
+
+00:06:51.600 --> 00:06:53.350 align:start position:0%
+collection where we are able to iterate
+our<00:06:51.759><c> invoice</c><00:06:52.240><c> collection</c><00:06:52.639><c> using</c><00:06:52.960><c> the</c><00:06:53.120><c> for</c>
+
+00:06:53.350 --> 00:06:53.360 align:start position:0%
+our invoice collection using the for
+ 
+
+00:06:53.360 --> 00:06:55.189 align:start position:0%
+our invoice collection using the for
+each<00:06:53.600><c> loop</c><00:06:53.840><c> and</c><00:06:54.080><c> access</c><00:06:54.479><c> those</c><00:06:54.800><c> invoice</c>
+
+00:06:55.189 --> 00:06:55.199 align:start position:0%
+each loop and access those invoice
+ 
+
+00:06:55.199 --> 00:06:56.950 align:start position:0%
+each loop and access those invoice
+objects.<00:06:55.840><c> Now</c><00:06:56.080><c> of</c><00:06:56.240><c> course</c><00:06:56.400><c> we</c><00:06:56.560><c> would</c><00:06:56.720><c> also</c>
+
+00:06:56.950 --> 00:06:56.960 align:start position:0%
+objects. Now of course we would also
+ 
+
+00:06:56.960 --> 00:06:58.950 align:start position:0%
+objects. Now of course we would also
+need<00:06:57.120><c> to</c><00:06:57.360><c> build</c><00:06:57.600><c> some</c><00:06:57.919><c> additional</c><00:06:58.319><c> methods</c><00:06:58.720><c> to</c>
+
+00:06:58.950 --> 00:06:58.960 align:start position:0%
+need to build some additional methods to
+ 
+
+00:06:58.960 --> 00:07:00.710 align:start position:0%
+need to build some additional methods to
+the<00:06:59.120><c> invoice</c><00:06:59.520><c> collection</c><00:06:59.919><c> to</c><00:07:00.160><c> make</c><00:07:00.240><c> it</c><00:07:00.479><c> more</c>
+
+00:07:00.710 --> 00:07:00.720 align:start position:0%
+the invoice collection to make it more
+ 
+
+00:07:00.720 --> 00:07:03.670 align:start position:0%
+the invoice collection to make it more
+useful<00:07:01.280><c> such</c><00:07:01.440><c> as</c><00:07:01.680><c> is</c><00:07:02.080><c> empty</c><00:07:02.639><c> count</c><00:07:03.120><c> sorting</c>
+
+00:07:03.670 --> 00:07:03.680 align:start position:0%
+useful such as is empty count sorting
+ 
+
+00:07:03.680 --> 00:07:05.749 align:start position:0%
+useful such as is empty count sorting
+and<00:07:03.840><c> so</c><00:07:04.000><c> on.</c><00:07:04.319><c> Note</c><00:07:04.639><c> that</c><00:07:04.880><c> we</c><00:07:05.120><c> could</c><00:07:05.280><c> also</c><00:07:05.520><c> use</c>
+
+00:07:05.749 --> 00:07:05.759 align:start position:0%
+and so on. Note that we could also use
+ 
+
+00:07:05.759 --> 00:07:07.909 align:start position:0%
+and so on. Note that we could also use
+an<00:07:06.000><c> index</c><00:07:06.400><c> or</c><00:07:06.560><c> a</c><00:07:06.720><c> position</c><00:07:07.199><c> property</c><00:07:07.680><c> here</c>
+
+00:07:07.909 --> 00:07:07.919 align:start position:0%
+an index or a position property here
+ 
+
+00:07:07.919 --> 00:07:09.909 align:start position:0%
+an index or a position property here
+instead<00:07:08.319><c> of</c><00:07:08.479><c> using</c><00:07:08.880><c> PHP's</c><00:07:09.520><c> built-in</c>
+
+00:07:09.909 --> 00:07:09.919 align:start position:0%
+instead of using PHP's built-in
+ 
+
+00:07:09.919 --> 00:07:11.830 align:start position:0%
+instead of using PHP's built-in
+functions.<00:07:10.319><c> So</c><00:07:10.560><c> instead</c><00:07:10.800><c> of</c><00:07:10.960><c> using</c><00:07:11.360><c> current,</c>
+
+00:07:11.830 --> 00:07:11.840 align:start position:0%
+functions. So instead of using current,
+ 
+
+00:07:11.840 --> 00:07:14.390 align:start position:0%
+functions. So instead of using current,
+next<00:07:12.240><c> key</c><00:07:12.560><c> and</c><00:07:12.800><c> reset,</c><00:07:13.360><c> we</c><00:07:13.599><c> could</c><00:07:13.759><c> simply</c><00:07:14.160><c> use</c>
+
+00:07:14.390 --> 00:07:14.400 align:start position:0%
+next key and reset, we could simply use
+ 
+
+00:07:14.400 --> 00:07:16.469 align:start position:0%
+next key and reset, we could simply use
+a<00:07:14.639><c> pointer</c><00:07:15.280><c> property.</c><00:07:15.680><c> So</c><00:07:15.840><c> we</c><00:07:16.080><c> could</c><00:07:16.240><c> create</c>
+
+00:07:16.469 --> 00:07:16.479 align:start position:0%
+a pointer property. So we could create
+ 
+
+00:07:16.479 --> 00:07:18.710 align:start position:0%
+a pointer property. So we could create
+something<00:07:16.720><c> like</c><00:07:16.960><c> private</c><00:07:17.520><c> int</c><00:07:18.000><c> pointer</c><00:07:18.479><c> or</c>
+
+00:07:18.710 --> 00:07:18.720 align:start position:0%
+something like private int pointer or
+ 
+
+00:07:18.720 --> 00:07:20.629 align:start position:0%
+something like private int pointer or
+maybe<00:07:19.039><c> index</c><00:07:19.520><c> or</c><00:07:19.680><c> call</c><00:07:19.840><c> it</c><00:07:20.080><c> whatever</c><00:07:20.319><c> you</c><00:07:20.560><c> need</c>
+
+00:07:20.629 --> 00:07:20.639 align:start position:0%
+maybe index or call it whatever you need
+ 
+
+00:07:20.639 --> 00:07:22.629 align:start position:0%
+maybe index or call it whatever you need
+to.<00:07:20.880><c> We</c><00:07:21.039><c> can</c><00:07:21.120><c> call</c><00:07:21.280><c> it</c><00:07:21.440><c> key</c><00:07:21.840><c> for</c><00:07:21.919><c> example</c><00:07:22.400><c> and</c>
+
+00:07:22.629 --> 00:07:22.639 align:start position:0%
+to. We can call it key for example and
+ 
+
+00:07:22.639 --> 00:07:24.950 align:start position:0%
+to. We can call it key for example and
+then<00:07:22.800><c> we</c><00:07:22.960><c> could</c><00:07:23.199><c> replace</c><00:07:23.680><c> this</c><00:07:24.080><c> simply</c><00:07:24.560><c> by</c>
+
+00:07:24.950 --> 00:07:24.960 align:start position:0%
+then we could replace this simply by
+ 
+
+00:07:24.960 --> 00:07:26.950 align:start position:0%
+then we could replace this simply by
+using<00:07:25.360><c> that</c><00:07:25.599><c> pointer.</c><00:07:26.080><c> So</c><00:07:26.240><c> we</c><00:07:26.479><c> could</c><00:07:26.639><c> return</c>
+
+00:07:26.950 --> 00:07:26.960 align:start position:0%
+using that pointer. So we could return
+ 
+
+00:07:26.960 --> 00:07:29.749 align:start position:0%
+using that pointer. So we could return
+this<00:07:27.199><c> invoices</c><00:07:28.240><c> this</c><00:07:28.560><c> key</c><00:07:28.960><c> and</c><00:07:29.120><c> for</c><00:07:29.280><c> the</c><00:07:29.440><c> next</c>
+
+00:07:29.749 --> 00:07:29.759 align:start position:0%
+this invoices this key and for the next
+ 
+
+00:07:29.759 --> 00:07:32.150 align:start position:0%
+this invoices this key and for the next
+we<00:07:29.919><c> would</c><00:07:30.160><c> simply</c><00:07:30.479><c> need</c><00:07:30.639><c> to</c><00:07:30.960><c> increment</c><00:07:31.759><c> key</c>
+
+00:07:32.150 --> 00:07:32.160 align:start position:0%
+we would simply need to increment key
+ 
+
+00:07:32.160 --> 00:07:34.469 align:start position:0%
+we would simply need to increment key
+and<00:07:32.319><c> for</c><00:07:32.560><c> the</c><00:07:32.720><c> key</c><00:07:33.039><c> we</c><00:07:33.199><c> could</c><00:07:33.440><c> simply</c><00:07:33.840><c> return</c>
+
+00:07:34.469 --> 00:07:34.479 align:start position:0%
+and for the key we could simply return
+ 
+
+00:07:34.479 --> 00:07:36.629 align:start position:0%
+and for the key we could simply return
+the<00:07:34.720><c> key</c><00:07:35.039><c> and</c><00:07:35.280><c> for</c><00:07:35.440><c> valid</c><00:07:35.840><c> we</c><00:07:36.000><c> could</c><00:07:36.160><c> use</c><00:07:36.240><c> the</c><00:07:36.479><c> E</c>
+
+00:07:36.629 --> 00:07:36.639 align:start position:0%
+the key and for valid we could use the E
+ 
+
+00:07:36.639 --> 00:07:39.029 align:start position:0%
+the key and for valid we could use the E
+set<00:07:36.880><c> function</c><00:07:37.280><c> to</c><00:07:37.599><c> check</c><00:07:37.919><c> if</c><00:07:38.240><c> the</c><00:07:38.560><c> key</c><00:07:38.800><c> is</c>
+
+00:07:39.029 --> 00:07:39.039 align:start position:0%
+set function to check if the key is
+ 
+
+00:07:39.039 --> 00:07:41.430 align:start position:0%
+set function to check if the key is
+valid<00:07:39.360><c> or</c><00:07:39.599><c> not.</c><00:07:39.919><c> And</c><00:07:40.160><c> for</c><00:07:40.400><c> rewind,</c><00:07:41.039><c> we</c><00:07:41.199><c> could</c>
+
+00:07:41.430 --> 00:07:41.440 align:start position:0%
+valid or not. And for rewind, we could
+ 
+
+00:07:41.440 --> 00:07:44.150 align:start position:0%
+valid or not. And for rewind, we could
+set<00:07:41.680><c> the</c><00:07:42.000><c> key</c><00:07:42.319><c> back</c><00:07:42.560><c> to</c><00:07:42.800><c> zero.</c><00:07:43.280><c> Now,</c><00:07:43.520><c> if</c><00:07:43.759><c> we</c>
+
+00:07:44.150 --> 00:07:44.160 align:start position:0%
+set the key back to zero. Now, if we
+ 
+
+00:07:44.160 --> 00:07:46.390 align:start position:0%
+set the key back to zero. Now, if we
+clear<00:07:44.400><c> this</c><00:07:44.639><c> out</c><00:07:44.960><c> and</c><00:07:45.199><c> run</c><00:07:45.440><c> the</c><00:07:45.599><c> code</c><00:07:45.840><c> again,</c>
+
+00:07:46.390 --> 00:07:46.400 align:start position:0%
+clear this out and run the code again,
+ 
+
+00:07:46.400 --> 00:07:47.589 align:start position:0%
+clear this out and run the code again,
+everything<00:07:46.639><c> is</c><00:07:46.880><c> still</c><00:07:47.120><c> working.</c><00:07:47.440><c> We're</c>
+
+00:07:47.589 --> 00:07:47.599 align:start position:0%
+everything is still working. We're
+ 
+
+00:07:47.599 --> 00:07:49.110 align:start position:0%
+everything is still working. We're
+getting<00:07:47.840><c> the</c><00:07:48.000><c> first</c><00:07:48.240><c> invoice,</c><00:07:48.720><c> the</c><00:07:48.880><c> second</c>
+
+00:07:49.110 --> 00:07:49.120 align:start position:0%
+getting the first invoice, the second
+ 
+
+00:07:49.120 --> 00:07:50.950 align:start position:0%
+getting the first invoice, the second
+invoice,<00:07:49.520><c> and</c><00:07:49.759><c> third</c><00:07:50.000><c> invoice.</c><00:07:50.639><c> Now,</c><00:07:50.800><c> if</c>
+
+00:07:50.950 --> 00:07:50.960 align:start position:0%
+invoice, and third invoice. Now, if
+ 
+
+00:07:50.960 --> 00:07:52.950 align:start position:0%
+invoice, and third invoice. Now, if
+you're<00:07:51.199><c> iterating</c><00:07:51.680><c> over</c><00:07:52.000><c> simple</c><00:07:52.400><c> arrays</c><00:07:52.800><c> like</c>
+
+00:07:52.950 --> 00:07:52.960 align:start position:0%
+you're iterating over simple arrays like
+ 
+
+00:07:52.960 --> 00:07:54.869 align:start position:0%
+you're iterating over simple arrays like
+this,<00:07:53.199><c> then</c><00:07:53.520><c> implementing</c><00:07:54.080><c> iterator</c><00:07:54.639><c> might</c>
+
+00:07:54.869 --> 00:07:54.879 align:start position:0%
+this, then implementing iterator might
+ 
+
+00:07:54.879 --> 00:07:57.430 align:start position:0%
+this, then implementing iterator might
+be<00:07:55.039><c> overkill.</c><00:07:55.680><c> PHP</c><00:07:56.160><c> has</c><00:07:56.400><c> a</c><00:07:56.560><c> bunch</c><00:07:56.720><c> of</c><00:07:56.960><c> built-in</c>
+
+00:07:57.430 --> 00:07:57.440 align:start position:0%
+be overkill. PHP has a bunch of built-in
+ 
+
+00:07:57.440 --> 00:07:59.670 align:start position:0%
+be overkill. PHP has a bunch of built-in
+iterators<00:07:58.000><c> that</c><00:07:58.319><c> you</c><00:07:58.479><c> could</c><00:07:58.720><c> use</c><00:07:58.960><c> instead.</c><00:07:59.520><c> If</c>
+
+00:07:59.670 --> 00:07:59.680 align:start position:0%
+iterators that you could use instead. If
+ 
+
+00:07:59.680 --> 00:08:01.350 align:start position:0%
+iterators that you could use instead. If
+you<00:07:59.840><c> open</c><00:08:00.000><c> the</c><00:08:00.240><c> SPL</c><00:08:00.639><c> iterators</c>
+
+00:08:01.350 --> 00:08:01.360 align:start position:0%
+you open the SPL iterators
+ 
+
+00:08:01.360 --> 00:08:03.029 align:start position:0%
+you open the SPL iterators
+documentation,<00:08:02.080><c> we</c><00:08:02.319><c> see</c><00:08:02.479><c> a</c><00:08:02.560><c> bunch</c><00:08:02.800><c> of</c>
+
+00:08:03.029 --> 00:08:03.039 align:start position:0%
+documentation, we see a bunch of
+ 
+
+00:08:03.039 --> 00:08:05.029 align:start position:0%
+documentation, we see a bunch of
+built-in<00:08:03.520><c> iterators</c><00:08:04.240><c> right</c><00:08:04.479><c> here.</c><00:08:04.800><c> We</c><00:08:04.960><c> have</c>
+
+00:08:05.029 --> 00:08:05.039 align:start position:0%
+built-in iterators right here. We have
+ 
+
+00:08:05.039 --> 00:08:06.950 align:start position:0%
+built-in iterators right here. We have
+the<00:08:05.199><c> array</c><00:08:05.520><c> iterator.</c><00:08:06.319><c> We</c><00:08:06.400><c> have</c><00:08:06.479><c> the</c><00:08:06.639><c> file</c>
+
+00:08:06.950 --> 00:08:06.960 align:start position:0%
+the array iterator. We have the file
+ 
+
+00:08:06.960 --> 00:08:08.950 align:start position:0%
+the array iterator. We have the file
+system<00:08:07.280><c> iterator.</c><00:08:08.000><c> We</c><00:08:08.160><c> have</c><00:08:08.319><c> directory</c>
+
+00:08:08.950 --> 00:08:08.960 align:start position:0%
+system iterator. We have directory
+ 
+
+00:08:08.960 --> 00:08:11.270 align:start position:0%
+system iterator. We have directory
+iterator,<00:08:09.599><c> recursive</c><00:08:10.160><c> directory</c><00:08:10.720><c> iterator</c>
+
+00:08:11.270 --> 00:08:11.280 align:start position:0%
+iterator, recursive directory iterator
+ 
+
+00:08:11.280 --> 00:08:13.350 align:start position:0%
+iterator, recursive directory iterator
+and<00:08:11.440><c> so</c><00:08:11.599><c> on.</c><00:08:11.919><c> Array</c><00:08:12.240><c> iterator</c><00:08:12.800><c> is</c><00:08:12.960><c> the</c><00:08:13.199><c> one</c>
+
+00:08:13.350 --> 00:08:13.360 align:start position:0%
+and so on. Array iterator is the one
+ 
+
+00:08:13.360 --> 00:08:15.430 align:start position:0%
+and so on. Array iterator is the one
+that<00:08:13.520><c> we're</c><00:08:13.840><c> going</c><00:08:14.000><c> to</c><00:08:14.160><c> use</c><00:08:14.400><c> for</c><00:08:14.639><c> our</c><00:08:14.879><c> case.</c><00:08:15.280><c> So</c>
+
+00:08:15.430 --> 00:08:15.440 align:start position:0%
+that we're going to use for our case. So
+ 
+
+00:08:15.440 --> 00:08:17.670 align:start position:0%
+that we're going to use for our case. So
+we<00:08:15.599><c> could</c><00:08:15.840><c> essentially</c><00:08:16.319><c> use</c><00:08:16.639><c> array</c><00:08:17.039><c> iterator</c>
+
+00:08:17.670 --> 00:08:17.680 align:start position:0%
+we could essentially use array iterator
+ 
+
+00:08:17.680 --> 00:08:19.990 align:start position:0%
+we could essentially use array iterator
+to<00:08:17.919><c> replace</c><00:08:18.400><c> all</c><00:08:18.639><c> of</c><00:08:18.800><c> this</c><00:08:19.039><c> code</c><00:08:19.360><c> right</c><00:08:19.599><c> here.</c>
+
+00:08:19.990 --> 00:08:20.000 align:start position:0%
+to replace all of this code right here.
+ 
+
+00:08:20.000 --> 00:08:22.390 align:start position:0%
+to replace all of this code right here.
+And<00:08:20.160><c> the</c><00:08:20.319><c> way</c><00:08:20.400><c> we</c><00:08:20.639><c> can</c><00:08:20.879><c> use</c><00:08:21.039><c> that</c><00:08:21.360><c> is</c><00:08:21.599><c> by</c><00:08:21.919><c> using</c>
+
+00:08:22.390 --> 00:08:22.400 align:start position:0%
+And the way we can use that is by using
+ 
+
+00:08:22.400 --> 00:08:24.469 align:start position:0%
+And the way we can use that is by using
+iterator<00:08:22.960><c> aggregate.</c><00:08:23.599><c> If</c><00:08:23.759><c> we</c><00:08:23.919><c> open</c><00:08:24.080><c> up</c><00:08:24.240><c> the</c>
+
+00:08:24.469 --> 00:08:24.479 align:start position:0%
+iterator aggregate. If we open up the
+ 
+
+00:08:24.479 --> 00:08:26.469 align:start position:0%
+iterator aggregate. If we open up the
+documentation<00:08:24.960><c> for</c><00:08:25.199><c> the</c><00:08:25.360><c> iterator</c><00:08:25.919><c> aggregate</c>
+
+00:08:26.469 --> 00:08:26.479 align:start position:0%
+documentation for the iterator aggregate
+ 
+
+00:08:26.479 --> 00:08:28.390 align:start position:0%
+documentation for the iterator aggregate
+interface,<00:08:27.039><c> we</c><00:08:27.199><c> see</c><00:08:27.360><c> that</c><00:08:27.520><c> it</c><00:08:27.759><c> has</c><00:08:27.919><c> a</c><00:08:28.160><c> single</c>
+
+00:08:28.390 --> 00:08:28.400 align:start position:0%
+interface, we see that it has a single
+ 
+
+00:08:28.400 --> 00:08:30.469 align:start position:0%
+interface, we see that it has a single
+method<00:08:28.800><c> called</c><00:08:29.120><c> get</c><00:08:29.440><c> iterator</c><00:08:30.080><c> which</c><00:08:30.319><c> should</c>
+
+00:08:30.469 --> 00:08:30.479 align:start position:0%
+method called get iterator which should
+ 
+
+00:08:30.479 --> 00:08:33.430 align:start position:0%
+method called get iterator which should
+return<00:08:30.879><c> the</c><00:08:31.120><c> iterator</c><00:08:31.759><c> or</c><00:08:32.000><c> an</c><00:08:32.240><c> instance</c><00:08:32.800><c> of</c><00:08:33.120><c> a</c>
+
+00:08:33.430 --> 00:08:33.440 align:start position:0%
+return the iterator or an instance of a
+ 
+
+00:08:33.440 --> 00:08:35.430 align:start position:0%
+return the iterator or an instance of a
+traversible<00:08:34.159><c> interface.</c><00:08:34.959><c> So</c><00:08:35.120><c> we</c><00:08:35.279><c> could</c>
+
+00:08:35.430 --> 00:08:35.440 align:start position:0%
+traversible interface. So we could
+ 
+
+00:08:35.440 --> 00:08:37.589 align:start position:0%
+traversible interface. So we could
+simply<00:08:35.919><c> replace</c><00:08:36.320><c> the</c><00:08:36.560><c> iterator</c><00:08:37.120><c> interface</c>
+
+00:08:37.589 --> 00:08:37.599 align:start position:0%
+simply replace the iterator interface
+ 
+
+00:08:37.599 --> 00:08:40.469 align:start position:0%
+simply replace the iterator interface
+here<00:08:37.919><c> with</c><00:08:38.240><c> the</c><00:08:38.640><c> iterator</c><00:08:39.279><c> aggregate</c><00:08:40.080><c> and</c><00:08:40.320><c> get</c>
+
+00:08:40.469 --> 00:08:40.479 align:start position:0%
+here with the iterator aggregate and get
+ 
+
+00:08:40.479 --> 00:08:42.469 align:start position:0%
+here with the iterator aggregate and get
+rid<00:08:40.560><c> of</c><00:08:40.719><c> all</c><00:08:40.880><c> these</c><00:08:41.120><c> methods</c><00:08:41.519><c> from</c><00:08:41.839><c> here</c><00:08:42.240><c> and</c>
+
+00:08:42.469 --> 00:08:42.479 align:start position:0%
+rid of all these methods from here and
+ 
+
+00:08:42.479 --> 00:08:44.550 align:start position:0%
+rid of all these methods from here and
+simply<00:08:42.880><c> provide</c><00:08:43.279><c> implementation</c><00:08:44.080><c> for</c><00:08:44.320><c> a</c>
+
+00:08:44.550 --> 00:08:44.560 align:start position:0%
+simply provide implementation for a
+ 
+
+00:08:44.560 --> 00:08:46.710 align:start position:0%
+simply provide implementation for a
+single<00:08:44.880><c> method</c><00:08:45.279><c> called</c><00:08:45.519><c> get</c><00:08:45.920><c> iterator.</c><00:08:46.480><c> And</c>
+
+00:08:46.710 --> 00:08:46.720 align:start position:0%
+single method called get iterator. And
+ 
+
+00:08:46.720 --> 00:08:48.790 align:start position:0%
+single method called get iterator. And
+now<00:08:46.880><c> we</c><00:08:47.120><c> can</c><00:08:47.200><c> use</c><00:08:47.360><c> one</c><00:08:47.600><c> of</c><00:08:47.680><c> the</c><00:08:47.839><c> built-in</c><00:08:48.320><c> SPL</c>
+
+00:08:48.790 --> 00:08:48.800 align:start position:0%
+now we can use one of the built-in SPL
+ 
+
+00:08:48.800 --> 00:08:51.590 align:start position:0%
+now we can use one of the built-in SPL
+iterators<00:08:49.440><c> or</c><00:08:49.760><c> we</c><00:08:50.000><c> could</c><00:08:50.160><c> use</c><00:08:50.480><c> our</c><00:08:50.800><c> own</c><00:08:51.120><c> custom</c>
+
+00:08:51.590 --> 00:08:51.600 align:start position:0%
+iterators or we could use our own custom
+ 
+
+00:08:51.600 --> 00:08:53.430 align:start position:0%
+iterators or we could use our own custom
+iterator<00:08:52.080><c> that</c><00:08:52.240><c> we</c><00:08:52.399><c> can</c><00:08:52.560><c> abstract</c><00:08:52.959><c> it</c><00:08:53.200><c> away</c>
+
+00:08:53.430 --> 00:08:53.440 align:start position:0%
+iterator that we can abstract it away
+ 
+
+00:08:53.440 --> 00:08:55.350 align:start position:0%
+iterator that we can abstract it away
+into<00:08:53.680><c> a</c><00:08:53.920><c> different</c><00:08:54.240><c> class</c><00:08:54.720><c> and</c><00:08:54.959><c> use</c><00:08:55.120><c> that</c>
+
+00:08:55.350 --> 00:08:55.360 align:start position:0%
+into a different class and use that
+ 
+
+00:08:55.360 --> 00:08:57.430 align:start position:0%
+into a different class and use that
+instead.<00:08:55.839><c> But</c><00:08:56.000><c> SPL</c><00:08:56.480><c> iterators</c><00:08:56.959><c> are</c><00:08:57.200><c> enough</c>
+
+00:08:57.430 --> 00:08:57.440 align:start position:0%
+instead. But SPL iterators are enough
+ 
+
+00:08:57.440 --> 00:08:59.350 align:start position:0%
+instead. But SPL iterators are enough
+for<00:08:57.680><c> the</c><00:08:57.920><c> most</c><00:08:58.080><c> cases.</c><00:08:58.560><c> So</c><00:08:58.720><c> we're</c><00:08:58.959><c> going</c><00:08:59.120><c> to</c>
+
+00:08:59.350 --> 00:08:59.360 align:start position:0%
+for the most cases. So we're going to
+ 
+
+00:08:59.360 --> 00:09:01.350 align:start position:0%
+for the most cases. So we're going to
+use<00:08:59.600><c> the</c><00:08:59.920><c> array</c><00:09:00.240><c> iterator.</c><00:09:00.880><c> So</c><00:09:00.959><c> we're</c><00:09:01.200><c> going</c>
+
+00:09:01.350 --> 00:09:01.360 align:start position:0%
+use the array iterator. So we're going
+ 
+
+00:09:01.360 --> 00:09:03.350 align:start position:0%
+use the array iterator. So we're going
+to<00:09:01.519><c> create</c><00:09:01.760><c> a</c><00:09:01.920><c> new</c><00:09:02.080><c> object</c><00:09:02.399><c> of</c><00:09:02.640><c> that</c><00:09:02.800><c> and</c><00:09:03.120><c> pass</c>
+
+00:09:03.350 --> 00:09:03.360 align:start position:0%
+to create a new object of that and pass
+ 
+
+00:09:03.360 --> 00:09:05.670 align:start position:0%
+to create a new object of that and pass
+in<00:09:03.600><c> the</c><00:09:03.839><c> invoices</c><00:09:04.560><c> as</c><00:09:04.880><c> the</c><00:09:05.040><c> argument.</c><00:09:05.519><c> And</c>
+
+00:09:05.670 --> 00:09:05.680 align:start position:0%
+in the invoices as the argument. And
+ 
+
+00:09:05.680 --> 00:09:07.670 align:start position:0%
+in the invoices as the argument. And
+let's<00:09:05.920><c> get</c><00:09:06.080><c> rid</c><00:09:06.240><c> of</c><00:09:06.399><c> this</c><00:09:06.640><c> key</c><00:09:06.959><c> from</c><00:09:07.200><c> here.</c>
+
+00:09:07.670 --> 00:09:07.680 align:start position:0%
+let's get rid of this key from here.
+ 
+
+00:09:07.680 --> 00:09:09.750 align:start position:0%
+let's get rid of this key from here.
+Let's<00:09:07.920><c> open</c><00:09:08.160><c> up</c><00:09:08.320><c> the</c><00:09:08.560><c> terminal.</c><00:09:09.200><c> Clear</c><00:09:09.519><c> this</c>
+
+00:09:09.750 --> 00:09:09.760 align:start position:0%
+Let's open up the terminal. Clear this
+ 
+
+00:09:09.760 --> 00:09:11.990 align:start position:0%
+Let's open up the terminal. Clear this
+out.<00:09:10.240><c> Run</c><00:09:10.480><c> the</c><00:09:10.720><c> code.</c><00:09:10.959><c> And</c><00:09:11.200><c> as</c><00:09:11.360><c> you</c><00:09:11.519><c> can</c><00:09:11.600><c> see,</c>
+
+00:09:11.990 --> 00:09:12.000 align:start position:0%
+out. Run the code. And as you can see,
+ 
+
+00:09:12.000 --> 00:09:13.350 align:start position:0%
+out. Run the code. And as you can see,
+everything<00:09:12.320><c> is</c><00:09:12.560><c> still</c><00:09:12.800><c> working.</c><00:09:13.120><c> So</c>
+
+00:09:13.350 --> 00:09:13.360 align:start position:0%
+everything is still working. So
+ 
+
+00:09:13.360 --> 00:09:15.110 align:start position:0%
+everything is still working. So
+basically,<00:09:13.839><c> if</c><00:09:14.000><c> you're</c><00:09:14.240><c> working</c><00:09:14.480><c> with</c><00:09:14.800><c> simple</c>
+
+00:09:15.110 --> 00:09:15.120 align:start position:0%
+basically, if you're working with simple
+ 
+
+00:09:15.120 --> 00:09:17.190 align:start position:0%
+basically, if you're working with simple
+arrays<00:09:15.519><c> and</c><00:09:15.760><c> need</c><00:09:15.920><c> the</c><00:09:16.080><c> ability</c><00:09:16.480><c> to</c><00:09:16.640><c> iterate</c>
+
+00:09:17.190 --> 00:09:17.200 align:start position:0%
+arrays and need the ability to iterate
+ 
+
+00:09:17.200 --> 00:09:19.750 align:start position:0%
+arrays and need the ability to iterate
+over<00:09:17.680><c> your</c><00:09:17.920><c> objects</c><00:09:18.399><c> that</c><00:09:18.720><c> contain</c><00:09:19.040><c> the</c><00:09:19.360><c> array</c>
+
+00:09:19.750 --> 00:09:19.760 align:start position:0%
+over your objects that contain the array
+ 
+
+00:09:19.760 --> 00:09:21.750 align:start position:0%
+over your objects that contain the array
+property,<00:09:20.320><c> iterate</c><00:09:20.720><c> aggregate</c><00:09:21.279><c> might</c><00:09:21.519><c> be</c>
+
+00:09:21.750 --> 00:09:21.760 align:start position:0%
+property, iterate aggregate might be
+ 
+
+00:09:21.760 --> 00:09:23.509 align:start position:0%
+property, iterate aggregate might be
+better<00:09:22.080><c> since</c><00:09:22.399><c> you</c><00:09:22.640><c> only</c><00:09:22.800><c> need</c><00:09:22.959><c> to</c><00:09:23.200><c> implement</c>
+
+00:09:23.509 --> 00:09:23.519 align:start position:0%
+better since you only need to implement
+ 
+
+00:09:23.519 --> 00:09:25.509 align:start position:0%
+better since you only need to implement
+a<00:09:23.839><c> single</c><00:09:24.080><c> method.</c><00:09:24.640><c> But</c><00:09:24.720><c> if</c><00:09:24.959><c> you</c><00:09:25.120><c> need</c><00:09:25.279><c> more</c>
+
+00:09:25.509 --> 00:09:25.519 align:start position:0%
+a single method. But if you need more
+ 
+
+00:09:25.519 --> 00:09:27.590 align:start position:0%
+a single method. But if you need more
+control<00:09:26.000><c> and</c><00:09:26.240><c> you're</c><00:09:26.560><c> not</c><00:09:26.720><c> iterating</c><00:09:27.279><c> over</c>
+
+00:09:27.590 --> 00:09:27.600 align:start position:0%
+control and you're not iterating over
+ 
+
+00:09:27.600 --> 00:09:29.269 align:start position:0%
+control and you're not iterating over
+simple<00:09:27.920><c> arrays,</c><00:09:28.399><c> then</c><00:09:28.560><c> you</c><00:09:28.720><c> probably</c><00:09:28.959><c> need</c>
+
+00:09:29.269 --> 00:09:29.279 align:start position:0%
+simple arrays, then you probably need
+ 
+
+00:09:29.279 --> 00:09:31.590 align:start position:0%
+simple arrays, then you probably need
+iterator<00:09:29.839><c> interface</c><00:09:30.399><c> instead.</c><00:09:31.040><c> For</c><00:09:31.200><c> example,</c>
+
+00:09:31.590 --> 00:09:31.600 align:start position:0%
+iterator interface instead. For example,
+ 
+
+00:09:31.600 --> 00:09:33.509 align:start position:0%
+iterator interface instead. For example,
+going<00:09:31.839><c> back</c><00:09:32.000><c> to</c><00:09:32.160><c> the</c><00:09:32.320><c> date</c><00:09:32.640><c> period</c><00:09:32.959><c> class,</c><00:09:33.360><c> if</c>
+
+00:09:33.509 --> 00:09:33.519 align:start position:0%
+going back to the date period class, if
+ 
+
+00:09:33.519 --> 00:09:35.590 align:start position:0%
+going back to the date period class, if
+you<00:09:33.600><c> had</c><00:09:33.760><c> a</c><00:09:33.920><c> similar</c><00:09:34.320><c> class</c><00:09:34.720><c> with</c><00:09:34.959><c> some</c><00:09:35.200><c> custom</c>
+
+00:09:35.590 --> 00:09:35.600 align:start position:0%
+you had a similar class with some custom
+ 
+
+00:09:35.600 --> 00:09:37.190 align:start position:0%
+you had a similar class with some custom
+logic<00:09:36.000><c> in</c><00:09:36.160><c> it</c><00:09:36.240><c> and</c><00:09:36.560><c> wanted</c><00:09:36.800><c> it</c><00:09:36.959><c> to</c><00:09:37.120><c> be</c>
+
+00:09:37.190 --> 00:09:37.200 align:start position:0%
+logic in it and wanted it to be
+ 
+
+00:09:37.200 --> 00:09:38.949 align:start position:0%
+logic in it and wanted it to be
+iterable,<00:09:37.920><c> you</c><00:09:38.080><c> would</c><00:09:38.240><c> probably</c><00:09:38.560><c> want</c><00:09:38.800><c> to</c>
+
+00:09:38.949 --> 00:09:38.959 align:start position:0%
+iterable, you would probably want to
+ 
+
+00:09:38.959 --> 00:09:41.030 align:start position:0%
+iterable, you would probably want to
+implement<00:09:39.360><c> that</c><00:09:39.600><c> iterator</c><00:09:40.240><c> interface</c><00:09:40.800><c> and</c>
+
+00:09:41.030 --> 00:09:41.040 align:start position:0%
+implement that iterator interface and
+ 
+
+00:09:41.040 --> 00:09:42.790 align:start position:0%
+implement that iterator interface and
+then<00:09:41.200><c> provide</c><00:09:41.519><c> the</c><00:09:41.760><c> proper</c><00:09:42.080><c> implementations</c>
+
+00:09:42.790 --> 00:09:42.800 align:start position:0%
+then provide the proper implementations
+ 
+
+00:09:42.800 --> 00:09:44.790 align:start position:0%
+then provide the proper implementations
+for<00:09:43.120><c> those</c><00:09:43.360><c> methods.</c><00:09:43.839><c> Now,</c><00:09:44.080><c> what</c><00:09:44.240><c> if</c><00:09:44.399><c> we</c><00:09:44.640><c> had</c>
+
+00:09:44.790 --> 00:09:44.800 align:start position:0%
+for those methods. Now, what if we had
+ 
+
+00:09:44.800 --> 00:09:46.790 align:start position:0%
+for those methods. Now, what if we had
+another<00:09:45.279><c> collection</c><00:09:45.760><c> class,</c><00:09:46.240><c> maybe</c><00:09:46.480><c> a</c>
+
+00:09:46.790 --> 00:09:46.800 align:start position:0%
+another collection class, maybe a
+ 
+
+00:09:46.800 --> 00:09:48.949 align:start position:0%
+another collection class, maybe a
+customer<00:09:47.279><c> collection</c><00:09:47.760><c> or</c><00:09:48.160><c> payment</c><00:09:48.560><c> profile</c>
+
+00:09:48.949 --> 00:09:48.959 align:start position:0%
+customer collection or payment profile
+ 
+
+00:09:48.959 --> 00:09:50.630 align:start position:0%
+customer collection or payment profile
+collection<00:09:49.440><c> or</c><00:09:49.680><c> something</c><00:09:49.920><c> else?</c><00:09:50.320><c> We</c><00:09:50.480><c> would</c>
+
+00:09:50.630 --> 00:09:50.640 align:start position:0%
+collection or something else? We would
+ 
+
+00:09:50.640 --> 00:09:52.710 align:start position:0%
+collection or something else? We would
+be<00:09:50.800><c> duplicating</c><00:09:51.440><c> this</c><00:09:51.680><c> part</c><00:09:51.920><c> of</c><00:09:52.080><c> code</c><00:09:52.399><c> here,</c>
+
+00:09:52.710 --> 00:09:52.720 align:start position:0%
+be duplicating this part of code here,
+ 
+
+00:09:52.720 --> 00:09:54.470 align:start position:0%
+be duplicating this part of code here,
+right?<00:09:53.120><c> To</c><00:09:53.360><c> avoid</c><00:09:53.600><c> that,</c><00:09:53.839><c> we</c><00:09:54.000><c> could</c><00:09:54.160><c> simply</c>
+
+00:09:54.470 --> 00:09:54.480 align:start position:0%
+right? To avoid that, we could simply
+ 
+
+00:09:54.480 --> 00:09:56.790 align:start position:0%
+right? To avoid that, we could simply
+extract<00:09:54.880><c> this</c><00:09:55.120><c> code</c><00:09:55.600><c> out</c><00:09:55.760><c> of</c><00:09:55.920><c> here</c><00:09:56.240><c> into</c><00:09:56.560><c> a</c>
+
+00:09:56.790 --> 00:09:56.800 align:start position:0%
+extract this code out of here into a
+ 
+
+00:09:56.800 --> 00:09:58.389 align:start position:0%
+extract this code out of here into a
+base<00:09:57.120><c> collection</c><00:09:57.519><c> class.</c><00:09:57.839><c> So</c><00:09:58.080><c> we</c><00:09:58.240><c> could</c>
+
+00:09:58.389 --> 00:09:58.399 align:start position:0%
+base collection class. So we could
+ 
+
+00:09:58.399 --> 00:10:00.790 align:start position:0%
+base collection class. So we could
+simply<00:09:58.800><c> extend</c><00:09:59.360><c> the</c><00:09:59.600><c> collection</c><00:10:00.160><c> class</c><00:10:00.480><c> here</c>
+
+00:10:00.790 --> 00:10:00.800 align:start position:0%
+simply extend the collection class here
+ 
+
+00:10:00.800 --> 00:10:02.870 align:start position:0%
+simply extend the collection class here
+and<00:10:01.040><c> let's</c><00:10:01.360><c> create</c><00:10:01.600><c> that</c><00:10:01.920><c> class</c><00:10:02.399><c> and</c><00:10:02.560><c> we</c><00:10:02.720><c> can</c>
+
+00:10:02.870 --> 00:10:02.880 align:start position:0%
+and let's create that class and we can
+ 
+
+00:10:02.880 --> 00:10:04.790 align:start position:0%
+and let's create that class and we can
+move<00:10:03.120><c> this</c><00:10:03.440><c> out</c><00:10:03.600><c> of</c><00:10:03.760><c> here</c><00:10:04.000><c> and</c><00:10:04.320><c> into</c><00:10:04.560><c> the</c>
+
+00:10:04.790 --> 00:10:04.800 align:start position:0%
+move this out of here and into the
+ 
+
+00:10:04.800 --> 00:10:07.110 align:start position:0%
+move this out of here and into the
+collection<00:10:05.279><c> class</c><00:10:05.920><c> and</c><00:10:06.080><c> we</c><00:10:06.320><c> could</c><00:10:06.560><c> move</c><00:10:06.880><c> the</c>
+
+00:10:07.110 --> 00:10:07.120 align:start position:0%
+collection class and we could move the
+ 
+
+00:10:07.120 --> 00:10:09.430 align:start position:0%
+collection class and we could move the
+implements<00:10:07.760><c> from</c><00:10:08.080><c> here</c><00:10:08.399><c> into</c><00:10:08.720><c> the</c><00:10:08.959><c> collection</c>
+
+00:10:09.430 --> 00:10:09.440 align:start position:0%
+implements from here into the collection
+ 
+
+00:10:09.440 --> 00:10:11.430 align:start position:0%
+implements from here into the collection
+class<00:10:09.760><c> as</c><00:10:10.000><c> well.</c><00:10:10.240><c> And</c><00:10:10.399><c> we</c><00:10:10.640><c> could</c><00:10:10.800><c> provide</c><00:10:11.120><c> some</c>
+
+00:10:11.430 --> 00:10:11.440 align:start position:0%
+class as well. And we could provide some
+ 
+
+00:10:11.440 --> 00:10:13.590 align:start position:0%
+class as well. And we could provide some
+constructor<00:10:11.920><c> here</c><00:10:12.160><c> and</c><00:10:12.399><c> call</c><00:10:12.640><c> this</c><00:10:12.959><c> items</c>
+
+00:10:13.590 --> 00:10:13.600 align:start position:0%
+constructor here and call this items
+ 
+
+00:10:13.600 --> 00:10:15.910 align:start position:0%
+constructor here and call this items
+instead<00:10:14.000><c> of</c><00:10:14.160><c> invoices.</c><00:10:14.959><c> And</c><00:10:15.120><c> let's</c><00:10:15.440><c> make</c><00:10:15.600><c> this</c>
+
+00:10:15.910 --> 00:10:15.920 align:start position:0%
+instead of invoices. And let's make this
+ 
+
+00:10:15.920 --> 00:10:18.310 align:start position:0%
+instead of invoices. And let's make this
+private.<00:10:16.480><c> And</c><00:10:16.720><c> instead</c><00:10:17.040><c> of</c><00:10:17.279><c> using</c><00:10:17.600><c> invoices,</c>
+
+00:10:18.310 --> 00:10:18.320 align:start position:0%
+private. And instead of using invoices,
+ 
+
+00:10:18.320 --> 00:10:21.030 align:start position:0%
+private. And instead of using invoices,
+we'll<00:10:18.720><c> use</c><00:10:19.040><c> items</c><00:10:19.519><c> here.</c><00:10:20.000><c> And</c><00:10:20.240><c> in</c><00:10:20.399><c> here</c><00:10:20.720><c> we</c><00:10:20.880><c> can</c>
+
+00:10:21.030 --> 00:10:21.040 align:start position:0%
+we'll use items here. And in here we can
+ 
+
+00:10:21.040 --> 00:10:23.030 align:start position:0%
+we'll use items here. And in here we can
+get<00:10:21.200><c> rid</c><00:10:21.360><c> of</c><00:10:21.519><c> the</c><00:10:21.760><c> constructor</c><00:10:22.320><c> because</c><00:10:22.560><c> we</c><00:10:22.800><c> no</c>
+
+00:10:23.030 --> 00:10:23.040 align:start position:0%
+get rid of the constructor because we no
+ 
+
+00:10:23.040 --> 00:10:25.269 align:start position:0%
+get rid of the constructor because we no
+longer<00:10:23.279><c> need</c><00:10:23.440><c> it.</c><00:10:23.760><c> And</c><00:10:24.000><c> let's</c><00:10:24.240><c> run</c><00:10:24.399><c> the</c><00:10:24.720><c> code.</c>
+
+00:10:25.269 --> 00:10:25.279 align:start position:0%
+longer need it. And let's run the code.
+ 
+
+00:10:25.279 --> 00:10:27.030 align:start position:0%
+longer need it. And let's run the code.
+And<00:10:25.519><c> everything</c><00:10:25.839><c> still</c><00:10:26.160><c> works.</c><00:10:26.560><c> Before</c><00:10:26.800><c> we</c>
+
+00:10:27.030 --> 00:10:27.040 align:start position:0%
+And everything still works. Before we
+ 
+
+00:10:27.040 --> 00:10:28.630 align:start position:0%
+And everything still works. Before we
+wrap<00:10:27.200><c> up</c><00:10:27.360><c> this</c><00:10:27.600><c> video,</c><00:10:27.920><c> let's</c><00:10:28.160><c> talk</c><00:10:28.320><c> about</c>
+
+00:10:28.630 --> 00:10:28.640 align:start position:0%
+wrap up this video, let's talk about
+ 
+
+00:10:28.640 --> 00:10:30.470 align:start position:0%
+wrap up this video, let's talk about
+type<00:10:28.959><c> hinting.</c><00:10:29.519><c> What</c><00:10:29.680><c> if</c><00:10:29.839><c> we</c><00:10:30.000><c> had</c><00:10:30.079><c> a</c><00:10:30.240><c> function</c>
+
+00:10:30.470 --> 00:10:30.480 align:start position:0%
+type hinting. What if we had a function
+ 
+
+00:10:30.480 --> 00:10:32.710 align:start position:0%
+type hinting. What if we had a function
+or<00:10:30.720><c> a</c><00:10:30.880><c> method</c><00:10:31.120><c> that</c><00:10:31.440><c> expected</c><00:10:32.000><c> an</c><00:10:32.320><c> argument</c>
+
+00:10:32.710 --> 00:10:32.720 align:start position:0%
+or a method that expected an argument
+ 
+
+00:10:32.720 --> 00:10:34.550 align:start position:0%
+or a method that expected an argument
+that<00:10:32.959><c> could</c><00:10:33.120><c> either</c><00:10:33.360><c> be</c><00:10:33.519><c> an</c><00:10:33.760><c> array</c><00:10:34.079><c> or</c><00:10:34.320><c> a</c>
+
+00:10:34.550 --> 00:10:34.560 align:start position:0%
+that could either be an array or a
+ 
+
+00:10:34.560 --> 00:10:36.230 align:start position:0%
+that could either be an array or a
+collection<00:10:34.959><c> or</c><00:10:35.200><c> any</c><00:10:35.440><c> type</c><00:10:35.680><c> that</c><00:10:36.000><c> can</c><00:10:36.160><c> be</c>
+
+00:10:36.230 --> 00:10:36.240 align:start position:0%
+collection or any type that can be
+ 
+
+00:10:36.240 --> 00:10:37.990 align:start position:0%
+collection or any type that can be
+iterated<00:10:36.800><c> over?</c><00:10:37.200><c> For</c><00:10:37.360><c> example,</c><00:10:37.680><c> let's</c><00:10:37.920><c> say</c>
+
+00:10:37.990 --> 00:10:38.000 align:start position:0%
+iterated over? For example, let's say
+ 
+
+00:10:38.000 --> 00:10:39.910 align:start position:0%
+iterated over? For example, let's say
+that<00:10:38.240><c> we</c><00:10:38.399><c> have</c><00:10:38.480><c> a</c><00:10:38.720><c> function</c><00:10:39.040><c> called</c><00:10:39.279><c> fu</c><00:10:39.680><c> here</c>
+
+00:10:39.910 --> 00:10:39.920 align:start position:0%
+that we have a function called fu here
+ 
+
+00:10:39.920 --> 00:10:41.750 align:start position:0%
+that we have a function called fu here
+and<00:10:40.160><c> we're</c><00:10:40.480><c> expecting</c><00:10:41.200><c> some</c><00:10:41.440><c> kind</c><00:10:41.600><c> of</c>
+
+00:10:41.750 --> 00:10:41.760 align:start position:0%
+and we're expecting some kind of
+ 
+
+00:10:41.760 --> 00:10:43.750 align:start position:0%
+and we're expecting some kind of
+iterable<00:10:42.560><c> argument</c><00:10:43.120><c> and</c><00:10:43.279><c> then</c><00:10:43.440><c> we</c><00:10:43.600><c> are</c>
+
+00:10:43.750 --> 00:10:43.760 align:start position:0%
+iterable argument and then we are
+ 
+
+00:10:43.760 --> 00:10:45.750 align:start position:0%
+iterable argument and then we are
+iterating<00:10:44.240><c> over</c><00:10:44.560><c> that</c><00:10:44.800><c> argument.</c><00:10:45.279><c> Now,</c><00:10:45.519><c> how</c>
+
+00:10:45.750 --> 00:10:45.760 align:start position:0%
+iterating over that argument. Now, how
+ 
+
+00:10:45.760 --> 00:10:48.069 align:start position:0%
+iterating over that argument. Now, how
+can<00:10:45.839><c> we</c><00:10:46.079><c> type</c><00:10:46.320><c> hint</c><00:10:46.560><c> this?</c><00:10:47.040><c> If</c><00:10:47.200><c> we</c><00:10:47.360><c> type</c><00:10:47.600><c> hinted</c>
+
+00:10:48.069 --> 00:10:48.079 align:start position:0%
+can we type hint this? If we type hinted
+ 
+
+00:10:48.079 --> 00:10:49.910 align:start position:0%
+can we type hint this? If we type hinted
+as<00:10:48.240><c> array,</c><00:10:48.640><c> then</c><00:10:48.959><c> if</c><00:10:49.120><c> we</c><00:10:49.279><c> pass</c><00:10:49.519><c> in</c><00:10:49.680><c> a</c>
+
+00:10:49.910 --> 00:10:49.920 align:start position:0%
+as array, then if we pass in a
+ 
+
+00:10:49.920 --> 00:10:51.910 align:start position:0%
+as array, then if we pass in a
+collection,<00:10:50.480><c> it's</c><00:10:50.800><c> going</c><00:10:50.959><c> to</c><00:10:51.120><c> fail.</c><00:10:51.600><c> If</c><00:10:51.760><c> we</c>
+
+00:10:51.910 --> 00:10:51.920 align:start position:0%
+collection, it's going to fail. If we
+ 
+
+00:10:51.920 --> 00:10:54.389 align:start position:0%
+collection, it's going to fail. If we
+type<00:10:52.240><c> hinted</c><00:10:52.640><c> as</c><00:10:52.880><c> collection</c><00:10:53.519><c> and</c><00:10:53.760><c> we</c><00:10:53.920><c> pass</c><00:10:54.160><c> in</c>
+
+00:10:54.389 --> 00:10:54.399 align:start position:0%
+type hinted as collection and we pass in
+ 
+
+00:10:54.399 --> 00:10:56.389 align:start position:0%
+type hinted as collection and we pass in
+an<00:10:54.560><c> array,</c><00:10:54.959><c> it's</c><00:10:55.279><c> going</c><00:10:55.360><c> to</c><00:10:55.519><c> fail.</c><00:10:55.920><c> Thanks</c><00:10:56.240><c> to</c>
+
+00:10:56.389 --> 00:10:56.399 align:start position:0%
+an array, it's going to fail. Thanks to
+ 
+
+00:10:56.399 --> 00:10:58.550 align:start position:0%
+an array, it's going to fail. Thanks to
+PHP8,<00:10:57.200><c> we</c><00:10:57.360><c> could</c><00:10:57.519><c> actually</c><00:10:57.839><c> solve</c><00:10:58.079><c> that</c><00:10:58.320><c> by</c>
+
+00:10:58.550 --> 00:10:58.560 align:start position:0%
+PHP8, we could actually solve that by
+ 
+
+00:10:58.560 --> 00:11:01.030 align:start position:0%
+PHP8, we could actually solve that by
+using<00:10:59.200><c> union</c><00:10:59.600><c> types</c><00:10:59.920><c> and</c><00:11:00.079><c> we</c><00:11:00.320><c> could</c><00:11:00.399><c> type</c><00:11:00.720><c> hint</c>
+
+00:11:01.030 --> 00:11:01.040 align:start position:0%
+using union types and we could type hint
+ 
+
+00:11:01.040 --> 00:11:03.110 align:start position:0%
+using union types and we could type hint
+both<00:11:01.279><c> of</c><00:11:01.440><c> this</c><00:11:01.839><c> and</c><00:11:02.000><c> it</c><00:11:02.160><c> will</c><00:11:02.399><c> work.</c><00:11:02.800><c> But</c><00:11:02.959><c> then</c>
+
+00:11:03.110 --> 00:11:03.120 align:start position:0%
+both of this and it will work. But then
+ 
+
+00:11:03.120 --> 00:11:05.829 align:start position:0%
+both of this and it will work. But then
+what<00:11:03.279><c> if</c><00:11:03.440><c> you</c><00:11:03.600><c> had</c><00:11:03.920><c> other</c><00:11:04.320><c> types</c><00:11:04.720><c> of</c><00:11:05.200><c> iterators</c>
+
+00:11:05.829 --> 00:11:05.839 align:start position:0%
+what if you had other types of iterators
+ 
+
+00:11:05.839 --> 00:11:07.990 align:start position:0%
+what if you had other types of iterators
+that<00:11:06.079><c> are</c><00:11:06.240><c> not</c><00:11:06.480><c> collections</c><00:11:07.040><c> and</c><00:11:07.279><c> not</c><00:11:07.440><c> arrays?</c>
+
+00:11:07.990 --> 00:11:08.000 align:start position:0%
+that are not collections and not arrays?
+ 
+
+00:11:08.000 --> 00:11:09.750 align:start position:0%
+that are not collections and not arrays?
+You<00:11:08.160><c> would</c><00:11:08.320><c> have</c><00:11:08.399><c> to</c><00:11:08.560><c> kind</c><00:11:08.720><c> of</c><00:11:08.880><c> chain</c><00:11:09.200><c> this</c><00:11:09.440><c> and</c>
+
+00:11:09.750 --> 00:11:09.760 align:start position:0%
+You would have to kind of chain this and
+ 
+
+00:11:09.760 --> 00:11:11.750 align:start position:0%
+You would have to kind of chain this and
+create<00:11:10.079><c> bunch</c><00:11:10.320><c> of</c><00:11:10.480><c> types</c><00:11:10.880><c> here</c><00:11:11.120><c> which</c><00:11:11.519><c> might</c>
+
+00:11:11.750 --> 00:11:11.760 align:start position:0%
+create bunch of types here which might
+ 
+
+00:11:11.760 --> 00:11:15.110 align:start position:0%
+create bunch of types here which might
+not<00:11:12.000><c> be</c><00:11:12.320><c> ideal.</c><00:11:12.880><c> PHP</c><00:11:13.440><c> 7.1</c><00:11:14.160><c> introduced</c><00:11:14.720><c> a</c><00:11:14.959><c> new</c>
+
+00:11:15.110 --> 00:11:15.120 align:start position:0%
+not be ideal. PHP 7.1 introduced a new
+ 
+
+00:11:15.120 --> 00:11:17.269 align:start position:0%
+not be ideal. PHP 7.1 introduced a new
+pseudo<00:11:15.600><c> type</c><00:11:15.920><c> called</c><00:11:16.320><c> iterable</c><00:11:16.880><c> which</c><00:11:17.120><c> you</c>
+
+00:11:17.269 --> 00:11:17.279 align:start position:0%
+pseudo type called iterable which you
+ 
+
+00:11:17.279 --> 00:11:19.590 align:start position:0%
+pseudo type called iterable which you
+can<00:11:17.440><c> use</c><00:11:17.600><c> to</c><00:11:17.839><c> type</c><00:11:18.160><c> in</c><00:11:18.399><c> all</c><00:11:18.640><c> iterable</c><00:11:19.120><c> types.</c>
+
+00:11:19.590 --> 00:11:19.600 align:start position:0%
+can use to type in all iterable types.
+ 
+
+00:11:19.600 --> 00:11:21.030 align:start position:0%
+can use to type in all iterable types.
+So<00:11:19.680><c> instead</c><00:11:20.000><c> of</c><00:11:20.160><c> doing</c><00:11:20.399><c> something</c><00:11:20.640><c> like</c><00:11:20.800><c> this</c>
+
+00:11:21.030 --> 00:11:21.040 align:start position:0%
+So instead of doing something like this
+ 
+
+00:11:21.040 --> 00:11:22.710 align:start position:0%
+So instead of doing something like this
+or<00:11:21.279><c> using</c><00:11:21.600><c> doc</c><00:11:21.920><c> blocks</c><00:11:22.240><c> or</c><00:11:22.399><c> something</c><00:11:22.560><c> like</c>
+
+00:11:22.710 --> 00:11:22.720 align:start position:0%
+or using doc blocks or something like
+ 
+
+00:11:22.720 --> 00:11:24.710 align:start position:0%
+or using doc blocks or something like
+that,<00:11:22.959><c> you</c><00:11:23.200><c> could</c><00:11:23.360><c> simply</c><00:11:23.680><c> type</c><00:11:24.000><c> in</c><00:11:24.240><c> it</c><00:11:24.399><c> as</c>
+
+00:11:24.710 --> 00:11:24.720 align:start position:0%
+that, you could simply type in it as
+ 
+
+00:11:24.720 --> 00:11:27.670 align:start position:0%
+that, you could simply type in it as
+iterable.<00:11:25.440><c> So</c><00:11:25.760><c> if</c><00:11:25.920><c> we</c><00:11:26.160><c> call</c><00:11:26.480><c> fu</c><00:11:26.880><c> here</c><00:11:27.120><c> and</c><00:11:27.440><c> pass</c>
+
+00:11:27.670 --> 00:11:27.680 align:start position:0%
+iterable. So if we call fu here and pass
+ 
+
+00:11:27.680 --> 00:11:29.670 align:start position:0%
+iterable. So if we call fu here and pass
+in<00:11:27.839><c> invoice</c><00:11:28.320><c> collection,</c><00:11:28.880><c> this</c><00:11:29.120><c> is</c><00:11:29.279><c> going</c><00:11:29.440><c> to</c>
+
+00:11:29.670 --> 00:11:29.680 align:start position:0%
+in invoice collection, this is going to
+ 
+
+00:11:29.680 --> 00:11:32.230 align:start position:0%
+in invoice collection, this is going to
+work.<00:11:30.000><c> If</c><00:11:30.160><c> we</c><00:11:30.399><c> call</c><00:11:30.880><c> fu</c><00:11:31.279><c> and</c><00:11:31.519><c> pass</c><00:11:31.760><c> in</c><00:11:32.000><c> some</c>
+
+00:11:32.230 --> 00:11:32.240 align:start position:0%
+work. If we call fu and pass in some
+ 
+
+00:11:32.240 --> 00:11:34.389 align:start position:0%
+work. If we call fu and pass in some
+array,<00:11:32.720><c> it's</c><00:11:32.959><c> going</c><00:11:33.120><c> to</c><00:11:33.279><c> work</c><00:11:33.760><c> and</c><00:11:33.920><c> so</c><00:11:34.079><c> on.</c>
+
+00:11:34.389 --> 00:11:34.399 align:start position:0%
+array, it's going to work and so on.
+ 
+
+00:11:34.399 --> 00:11:36.310 align:start position:0%
+array, it's going to work and so on.
+Then<00:11:34.560><c> let's</c><00:11:34.800><c> simply</c><00:11:35.120><c> print</c><00:11:35.360><c> the</c><00:11:35.519><c> index</c><00:11:35.920><c> here</c>
+
+00:11:36.310 --> 00:11:36.320 align:start position:0%
+Then let's simply print the index here
+ 
+
+00:11:36.320 --> 00:11:38.389 align:start position:0%
+Then let's simply print the index here
+so<00:11:36.480><c> that</c><00:11:36.640><c> we</c><00:11:36.880><c> can</c><00:11:36.959><c> see</c><00:11:37.120><c> that</c><00:11:37.360><c> loop</c><00:11:37.680><c> is</c><00:11:37.920><c> working.</c>
+
+00:11:38.389 --> 00:11:38.399 align:start position:0%
+so that we can see that loop is working.
+ 
+
+00:11:38.399 --> 00:11:40.790 align:start position:0%
+so that we can see that loop is working.
+Let's<00:11:38.640><c> run</c><00:11:38.880><c> the</c><00:11:39.120><c> code.</c><00:11:39.680><c> And</c><00:11:39.920><c> sure</c><00:11:40.160><c> enough,</c><00:11:40.480><c> it</c>
+
+00:11:40.790 --> 00:11:40.800 align:start position:0%
+Let's run the code. And sure enough, it
+ 
+
+00:11:40.800 --> 00:11:43.670 align:start position:0%
+Let's run the code. And sure enough, it
+prints<00:11:41.120><c> 012.</c><00:11:42.000><c> Let's</c><00:11:42.320><c> pass</c><00:11:42.560><c> in</c><00:11:42.880><c> some</c><00:11:43.360><c> array</c>
+
+00:11:43.670 --> 00:11:43.680 align:start position:0%
+prints 012. Let's pass in some array
+ 
+
+00:11:43.680 --> 00:11:45.670 align:start position:0%
+prints 012. Let's pass in some array
+elements<00:11:44.160><c> here.</c><00:11:44.480><c> And</c><00:11:44.640><c> it's</c><00:11:44.880><c> going</c><00:11:45.040><c> to</c><00:11:45.200><c> print</c>
+
+00:11:45.670 --> 00:11:45.680 align:start position:0%
+elements here. And it's going to print
+ 
+
+00:11:45.680 --> 00:11:48.389 align:start position:0%
+elements here. And it's going to print
+012<00:11:46.480><c> and</c><00:11:46.720><c> 012</c><00:11:47.519><c> again</c><00:11:47.920><c> because</c><00:11:48.160><c> we're</c>
+
+00:11:48.389 --> 00:11:48.399 align:start position:0%
+012 and 012 again because we're
+ 
+
+00:11:48.399 --> 00:11:50.630 align:start position:0%
+012 and 012 again because we're
+iterating<00:11:48.959><c> over</c><00:11:49.279><c> both.</c><00:11:49.760><c> If</c><00:11:49.920><c> we</c><00:11:50.079><c> passed</c><00:11:50.399><c> in</c>
+
+00:11:50.630 --> 00:11:50.640 align:start position:0%
+iterating over both. If we passed in
+ 
+
+00:11:50.640 --> 00:11:52.310 align:start position:0%
+iterating over both. If we passed in
+something<00:11:50.880><c> that's</c><00:11:51.200><c> not</c><00:11:51.440><c> iterable,</c><00:11:52.079><c> something</c>
+
+00:11:52.310 --> 00:11:52.320 align:start position:0%
+something that's not iterable, something
+ 
+
+00:11:52.320 --> 00:11:54.550 align:start position:0%
+something that's not iterable, something
+like<00:11:52.480><c> a</c><00:11:52.720><c> scalar</c><00:11:53.200><c> value</c><00:11:53.600><c> for</c><00:11:53.760><c> example,</c><00:11:54.240><c> this</c><00:11:54.399><c> is</c>
+
+00:11:54.550 --> 00:11:54.560 align:start position:0%
+like a scalar value for example, this is
+ 
+
+00:11:54.560 --> 00:11:56.230 align:start position:0%
+like a scalar value for example, this is
+going<00:11:54.720><c> to</c><00:11:54.880><c> throw</c><00:11:55.040><c> an</c><00:11:55.360><c> error.</c><00:11:55.600><c> This</c><00:11:55.760><c> is</c><00:11:55.839><c> it</c><00:11:56.079><c> for</c>
+
+00:11:56.230 --> 00:11:56.240 align:start position:0%
+going to throw an error. This is it for
+ 
+
+00:11:56.240 --> 00:11:57.670 align:start position:0%
+going to throw an error. This is it for
+this<00:11:56.399><c> video.</c><00:11:56.720><c> The</c><00:11:56.880><c> main</c><00:11:57.120><c> advantage</c><00:11:57.440><c> of</c>
+
+00:11:57.670 --> 00:11:57.680 align:start position:0%
+this video. The main advantage of
+ 
+
+00:11:57.680 --> 00:11:59.750 align:start position:0%
+this video. The main advantage of
+iterators<00:11:58.240><c> in</c><00:11:58.480><c> general</c><00:11:58.800><c> is</c><00:11:59.040><c> that</c><00:11:59.200><c> it</c><00:11:59.440><c> allows</c>
+
+00:11:59.750 --> 00:11:59.760 align:start position:0%
+iterators in general is that it allows
+ 
+
+00:11:59.760 --> 00:12:01.990 align:start position:0%
+iterators in general is that it allows
+lazy<00:12:00.160><c> loading</c><00:12:00.560><c> and</c><00:12:00.800><c> has</c><00:12:01.120><c> reduced</c><00:12:01.519><c> memory</c>
+
+00:12:01.990 --> 00:12:02.000 align:start position:0%
+lazy loading and has reduced memory
+ 
+
+00:12:02.000 --> 00:12:04.069 align:start position:0%
+lazy loading and has reduced memory
+usage.<00:12:02.640><c> And</c><00:12:02.720><c> we'll</c><00:12:02.959><c> get</c><00:12:03.120><c> to</c><00:12:03.279><c> that</c><00:12:03.519><c> later</c><00:12:03.839><c> in</c>
+
+00:12:04.069 --> 00:12:04.079 align:start position:0%
+usage. And we'll get to that later in
+ 
+
+00:12:04.079 --> 00:12:05.670 align:start position:0%
+usage. And we'll get to that later in
+the<00:12:04.240><c> course</c><00:12:04.480><c> once</c><00:12:04.800><c> we</c><00:12:04.959><c> get</c><00:12:05.120><c> to</c><00:12:05.279><c> something</c>
+
+00:12:05.670 --> 00:12:05.680 align:start position:0%
+the course once we get to something
+ 
+
+00:12:05.680 --> 00:12:07.670 align:start position:0%
+the course once we get to something
+called<00:12:06.000><c> generators</c><00:12:06.639><c> topic</c><00:12:07.040><c> with</c><00:12:07.200><c> the</c><00:12:07.360><c> yield</c>
+
+00:12:07.670 --> 00:12:07.680 align:start position:0%
+called generators topic with the yield
+ 
+
+00:12:07.680 --> 00:12:09.509 align:start position:0%
+called generators topic with the yield
+keyword.<00:12:08.240><c> Thank</c><00:12:08.399><c> you</c><00:12:08.560><c> so</c><00:12:08.720><c> much</c><00:12:08.880><c> for</c><00:12:09.200><c> watching.</c>
+
+00:12:09.509 --> 00:12:09.519 align:start position:0%
+keyword. Thank you so much for watching.
+ 
+
+00:12:09.519 --> 00:12:11.269 align:start position:0%
+keyword. Thank you so much for watching.
+Please<00:12:09.760><c> hit</c><00:12:10.000><c> like</c><00:12:10.160><c> and</c><00:12:10.480><c> subscribe</c><00:12:10.880><c> if</c><00:12:11.120><c> you</c>
+
+00:12:11.269 --> 00:12:11.279 align:start position:0%
+Please hit like and subscribe if you
+ 
+
+00:12:11.279 --> 00:12:13.680 align:start position:0%
+Please hit like and subscribe if you
+enjoyed<00:12:11.519><c> it.</c>
+

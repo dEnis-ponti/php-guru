@@ -1,0 +1,1552 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.179 --> 00:00:05.510 align:start position:0%
+ 
+foreign
+
+00:00:05.510 --> 00:00:05.520 align:start position:0%
+ 
+ 
+
+00:00:05.520 --> 00:00:09.230 align:start position:0%
+ 
+hey<00:00:06.120><c> everyone</c><00:00:06.240><c> and</c><00:00:06.839><c> welcome</c><00:00:07.080><c> to</c><00:00:07.440><c> 100</c><00:00:07.859><c> video</c><00:00:08.760><c> of</c>
+
+00:00:09.230 --> 00:00:09.240 align:start position:0%
+hey everyone and welcome to 100 video of
+ 
+
+00:00:09.240 --> 00:00:11.990 align:start position:0%
+hey everyone and welcome to 100 video of
+the<00:00:09.480><c> learn</c><00:00:09.660><c> PHP</c><00:00:10.260><c> the</c><00:00:10.500><c> Right</c><00:00:10.620><c> Way</c><00:00:10.860><c> series</c><00:00:11.160><c> we've</c>
+
+00:00:11.990 --> 00:00:12.000 align:start position:0%
+the learn PHP the Right Way series we've
+ 
+
+00:00:12.000 --> 00:00:14.030 align:start position:0%
+the learn PHP the Right Way series we've
+surely<00:00:12.300><c> come</c><00:00:12.599><c> a</c><00:00:12.840><c> long</c><00:00:12.960><c> way</c><00:00:13.139><c> to</c><00:00:13.500><c> get</c><00:00:13.679><c> to</c><00:00:13.860><c> this</c>
+
+00:00:14.030 --> 00:00:14.040 align:start position:0%
+surely come a long way to get to this
+ 
+
+00:00:14.040 --> 00:00:16.250 align:start position:0%
+surely come a long way to get to this
+point<00:00:14.219><c> it</c><00:00:14.580><c> has</c><00:00:14.759><c> almost</c><00:00:14.940><c> been</c><00:00:15.360><c> uh</c><00:00:15.780><c> two</c><00:00:16.080><c> years</c>
+
+00:00:16.250 --> 00:00:16.260 align:start position:0%
+point it has almost been uh two years
+ 
+
+00:00:16.260 --> 00:00:18.349 align:start position:0%
+point it has almost been uh two years
+since<00:00:16.560><c> I</c><00:00:16.859><c> published</c><00:00:17.340><c> the</c><00:00:17.580><c> very</c><00:00:17.820><c> first</c><00:00:18.060><c> video</c>
+
+00:00:18.349 --> 00:00:18.359 align:start position:0%
+since I published the very first video
+ 
+
+00:00:18.359 --> 00:00:20.929 align:start position:0%
+since I published the very first video
+in<00:00:18.840><c> this</c><00:00:19.020><c> series</c><00:00:19.260><c> now</c><00:00:19.920><c> we</c><00:00:20.160><c> are</c><00:00:20.340><c> very</c><00:00:20.460><c> close</c><00:00:20.699><c> to</c>
+
+00:00:20.929 --> 00:00:20.939 align:start position:0%
+in this series now we are very close to
+ 
+
+00:00:20.939 --> 00:00:23.090 align:start position:0%
+in this series now we are very close to
+the<00:00:21.119><c> finish</c><00:00:21.359><c> line</c><00:00:21.660><c> but</c><00:00:22.140><c> we're</c><00:00:22.439><c> not</c><00:00:22.740><c> finished</c>
+
+00:00:23.090 --> 00:00:23.100 align:start position:0%
+the finish line but we're not finished
+ 
+
+00:00:23.100 --> 00:00:26.090 align:start position:0%
+the finish line but we're not finished
+with<00:00:23.520><c> the</c><00:00:23.640><c> PHP</c><00:00:24.119><c> series</c><00:00:24.480><c> just</c><00:00:24.960><c> yet</c><00:00:25.199><c> there</c><00:00:25.920><c> are</c>
+
+00:00:26.090 --> 00:00:26.100 align:start position:0%
+with the PHP series just yet there are
+ 
+
+00:00:26.100 --> 00:00:27.950 align:start position:0%
+with the PHP series just yet there are
+still<00:00:26.279><c> a</c><00:00:26.460><c> few</c><00:00:26.580><c> topics</c><00:00:27.000><c> that</c><00:00:27.300><c> I</c><00:00:27.480><c> want</c><00:00:27.599><c> to</c><00:00:27.779><c> cover</c>
+
+00:00:27.950 --> 00:00:27.960 align:start position:0%
+still a few topics that I want to cover
+ 
+
+00:00:27.960 --> 00:00:29.870 align:start position:0%
+still a few topics that I want to cover
+but<00:00:28.439><c> I</c><00:00:28.619><c> think</c><00:00:28.740><c> these</c><00:00:29.099><c> topics</c><00:00:29.400><c> are</c><00:00:29.580><c> best</c>
+
+00:00:29.870 --> 00:00:29.880 align:start position:0%
+but I think these topics are best
+ 
+
+00:00:29.880 --> 00:00:32.389 align:start position:0%
+but I think these topics are best
+covered<00:00:30.300><c> with</c><00:00:30.599><c> a</c><00:00:30.840><c> project</c><00:00:31.140><c> instead</c><00:00:31.859><c> of</c><00:00:31.920><c> using</c>
+
+00:00:32.389 --> 00:00:32.399 align:start position:0%
+covered with a project instead of using
+ 
+
+00:00:32.399 --> 00:00:34.850 align:start position:0%
+covered with a project instead of using
+some<00:00:32.759><c> sample</c><00:00:33.239><c> code</c><00:00:33.420><c> so</c><00:00:34.020><c> in</c><00:00:34.200><c> this</c><00:00:34.320><c> video</c><00:00:34.500><c> we're</c>
+
+00:00:34.850 --> 00:00:34.860 align:start position:0%
+some sample code so in this video we're
+ 
+
+00:00:34.860 --> 00:00:36.950 align:start position:0%
+some sample code so in this video we're
+going<00:00:35.100><c> to</c><00:00:35.340><c> review</c><00:00:35.579><c> the</c><00:00:36.059><c> projects</c><00:00:36.540><c> that</c><00:00:36.780><c> we</c>
+
+00:00:36.950 --> 00:00:36.960 align:start position:0%
+going to review the projects that we
+ 
+
+00:00:36.960 --> 00:00:39.170 align:start position:0%
+going to review the projects that we
+will<00:00:37.140><c> be</c><00:00:37.260><c> working</c><00:00:37.500><c> on</c><00:00:37.739><c> for</c><00:00:38.100><c> the</c><00:00:38.340><c> remainder</c><00:00:38.820><c> of</c>
+
+00:00:39.170 --> 00:00:39.180 align:start position:0%
+will be working on for the remainder of
+ 
+
+00:00:39.180 --> 00:00:41.569 align:start position:0%
+will be working on for the remainder of
+the<00:00:39.420><c> series</c><00:00:39.600><c> before</c><00:00:40.320><c> we</c><00:00:40.620><c> do</c><00:00:40.800><c> that</c><00:00:40.980><c> I</c><00:00:41.280><c> want</c><00:00:41.460><c> to</c>
+
+00:00:41.569 --> 00:00:41.579 align:start position:0%
+the series before we do that I want to
+ 
+
+00:00:41.579 --> 00:00:44.090 align:start position:0%
+the series before we do that I want to
+take<00:00:41.760><c> a</c><00:00:42.000><c> second</c><00:00:42.180><c> to</c><00:00:42.840><c> thank</c><00:00:43.200><c> all</c><00:00:43.440><c> of</c><00:00:43.620><c> you</c><00:00:43.739><c> for</c>
+
+00:00:44.090 --> 00:00:44.100 align:start position:0%
+take a second to thank all of you for
+ 
+
+00:00:44.100 --> 00:00:46.130 align:start position:0%
+take a second to thank all of you for
+all<00:00:44.280><c> of</c><00:00:44.399><c> your</c><00:00:44.579><c> support</c><00:00:44.879><c> and</c><00:00:45.420><c> kindness</c><00:00:45.840><c> that</c>
+
+00:00:46.130 --> 00:00:46.140 align:start position:0%
+all of your support and kindness that
+ 
+
+00:00:46.140 --> 00:00:48.049 align:start position:0%
+all of your support and kindness that
+you've<00:00:46.320><c> shown</c><00:00:46.559><c> me</c><00:00:46.800><c> throughout</c><00:00:47.219><c> the</c><00:00:47.399><c> series</c><00:00:47.579><c> I</c>
+
+00:00:48.049 --> 00:00:48.059 align:start position:0%
+you've shown me throughout the series I
+ 
+
+00:00:48.059 --> 00:00:50.270 align:start position:0%
+you've shown me throughout the series I
+honestly<00:00:48.480><c> cannot</c><00:00:49.020><c> thank</c><00:00:49.379><c> you</c><00:00:49.559><c> enough</c><00:00:49.800><c> you've</c>
+
+00:00:50.270 --> 00:00:50.280 align:start position:0%
+honestly cannot thank you enough you've
+ 
+
+00:00:50.280 --> 00:00:52.130 align:start position:0%
+honestly cannot thank you enough you've
+been<00:00:50.399><c> the</c><00:00:50.640><c> greatest</c><00:00:50.820><c> motivator</c><00:00:51.420><c> for</c><00:00:51.719><c> me</c><00:00:51.840><c> to</c>
+
+00:00:52.130 --> 00:00:52.140 align:start position:0%
+been the greatest motivator for me to
+ 
+
+00:00:52.140 --> 00:00:53.930 align:start position:0%
+been the greatest motivator for me to
+keep<00:00:52.260><c> going</c><00:00:52.500><c> and</c><00:00:52.920><c> keep</c><00:00:53.160><c> making</c><00:00:53.399><c> these</c>
+
+00:00:53.930 --> 00:00:53.940 align:start position:0%
+keep going and keep making these
+ 
+
+00:00:53.940 --> 00:00:56.510 align:start position:0%
+keep going and keep making these
+tutorials<00:00:54.480><c> so</c><00:00:54.960><c> thank</c><00:00:55.260><c> you</c><00:00:55.440><c> and</c><00:00:55.980><c> thank</c><00:00:56.399><c> you</c>
+
+00:00:56.510 --> 00:00:56.520 align:start position:0%
+tutorials so thank you and thank you
+ 
+
+00:00:56.520 --> 00:00:59.029 align:start position:0%
+tutorials so thank you and thank you
+again<00:00:56.699><c> also</c><00:00:57.480><c> please</c><00:00:57.719><c> take</c><00:00:57.960><c> a</c><00:00:58.140><c> moment</c><00:00:58.379><c> and</c><00:00:58.680><c> give</c>
+
+00:00:59.029 --> 00:00:59.039 align:start position:0%
+again also please take a moment and give
+ 
+
+00:00:59.039 --> 00:01:00.529 align:start position:0%
+again also please take a moment and give
+yourself<00:00:59.219><c> a</c><00:00:59.699><c> little</c><00:00:59.760><c> pat</c><00:01:00.059><c> on</c><00:01:00.300><c> the</c><00:01:00.420><c> back</c>
+
+00:01:00.529 --> 00:01:00.539 align:start position:0%
+yourself a little pat on the back
+ 
+
+00:01:00.539 --> 00:01:02.270 align:start position:0%
+yourself a little pat on the back
+especially<00:01:01.140><c> if</c><00:01:01.379><c> you've</c><00:01:01.620><c> been</c><00:01:01.800><c> following</c>
+
+00:01:02.270 --> 00:01:02.280 align:start position:0%
+especially if you've been following
+ 
+
+00:01:02.280 --> 00:01:04.310 align:start position:0%
+especially if you've been following
+along<00:01:02.520><c> the</c><00:01:02.879><c> series</c><00:01:03.120><c> and</c><00:01:03.539><c> have</c><00:01:03.840><c> watched</c>
+
+00:01:04.310 --> 00:01:04.320 align:start position:0%
+along the series and have watched
+ 
+
+00:01:04.320 --> 00:01:06.530 align:start position:0%
+along the series and have watched
+multiple<00:01:04.860><c> videos</c><00:01:05.040><c> we</c><00:01:05.460><c> we've</c><00:01:06.000><c> covered</c><00:01:06.299><c> the</c>
+
+00:01:06.530 --> 00:01:06.540 align:start position:0%
+multiple videos we we've covered the
+ 
+
+00:01:06.540 --> 00:01:08.870 align:start position:0%
+multiple videos we we've covered the
+very<00:01:06.780><c> basics</c><00:01:07.200><c> of</c><00:01:07.439><c> PHP</c><00:01:07.920><c> in</c><00:01:08.280><c> the</c><00:01:08.400><c> first</c><00:01:08.520><c> section</c>
+
+00:01:08.870 --> 00:01:08.880 align:start position:0%
+very basics of PHP in the first section
+ 
+
+00:01:08.880 --> 00:01:11.330 align:start position:0%
+very basics of PHP in the first section
+intermediate<00:01:09.780><c> PHP</c><00:01:10.320><c> in</c><00:01:10.680><c> the</c><00:01:10.799><c> second</c><00:01:10.920><c> section</c>
+
+00:01:11.330 --> 00:01:11.340 align:start position:0%
+intermediate PHP in the second section
+ 
+
+00:01:11.340 --> 00:01:14.510 align:start position:0%
+intermediate PHP in the second section
+with<00:01:11.820><c> oop</c><00:01:12.240><c> and</c><00:01:12.720><c> some</c><00:01:12.960><c> Advanced</c><00:01:13.439><c> PHP</c><00:01:13.979><c> in</c><00:01:14.340><c> the</c>
+
+00:01:14.510 --> 00:01:14.520 align:start position:0%
+with oop and some Advanced PHP in the
+ 
+
+00:01:14.520 --> 00:01:16.969 align:start position:0%
+with oop and some Advanced PHP in the
+third<00:01:14.700><c> section</c><00:01:15.119><c> we</c><00:01:15.659><c> went</c><00:01:15.840><c> from</c><00:01:16.080><c> writing</c><00:01:16.619><c> a</c>
+
+00:01:16.969 --> 00:01:16.979 align:start position:0%
+third section we went from writing a
+ 
+
+00:01:16.979 --> 00:01:19.210 align:start position:0%
+third section we went from writing a
+very<00:01:17.100><c> basic</c><00:01:17.580><c> procedural</c><00:01:18.299><c> PHP</c><00:01:18.900><c> to</c>
+
+00:01:19.210 --> 00:01:19.220 align:start position:0%
+very basic procedural PHP to
+ 
+
+00:01:19.220 --> 00:01:21.950 align:start position:0%
+very basic procedural PHP to
+object-oriented<00:01:20.220><c> PHP</c><00:01:20.700><c> and</c><00:01:21.119><c> then</c><00:01:21.240><c> to</c><00:01:21.479><c> using</c>
+
+00:01:21.950 --> 00:01:21.960 align:start position:0%
+object-oriented PHP and then to using
+ 
+
+00:01:21.960 --> 00:01:24.289 align:start position:0%
+object-oriented PHP and then to using
+and<00:01:22.200><c> understanding</c><00:01:22.860><c> more</c><00:01:23.220><c> advanced</c><00:01:23.880><c> topics</c>
+
+00:01:24.289 --> 00:01:24.299 align:start position:0%
+and understanding more advanced topics
+ 
+
+00:01:24.299 --> 00:01:26.630 align:start position:0%
+and understanding more advanced topics
+and<00:01:24.659><c> Frameworks</c><00:01:25.200><c> now</c><00:01:25.680><c> I</c><00:01:25.920><c> know</c><00:01:26.040><c> at</c><00:01:26.340><c> the</c><00:01:26.520><c> very</c>
+
+00:01:26.630 --> 00:01:26.640 align:start position:0%
+and Frameworks now I know at the very
+ 
+
+00:01:26.640 --> 00:01:29.030 align:start position:0%
+and Frameworks now I know at the very
+first<00:01:26.880><c> video</c><00:01:27.180><c> of</c><00:01:27.479><c> the</c><00:01:27.659><c> series</c><00:01:27.900><c> I</c><00:01:28.380><c> said</c><00:01:28.619><c> this</c>
+
+00:01:29.030 --> 00:01:29.040 align:start position:0%
+first video of the series I said this
+ 
+
+00:01:29.040 --> 00:01:31.190 align:start position:0%
+first video of the series I said this
+series<00:01:29.280><c> would</c><00:01:29.640><c> be</c><00:01:29.820><c> split</c><00:01:30.240><c> into</c><00:01:30.659><c> three</c>
+
+00:01:31.190 --> 00:01:31.200 align:start position:0%
+series would be split into three
+ 
+
+00:01:31.200 --> 00:01:33.830 align:start position:0%
+series would be split into three
+sections<00:01:31.799><c> basic</c><00:01:32.340><c> intermediate</c><00:01:33.060><c> and</c><00:01:33.299><c> advanced</c>
+
+00:01:33.830 --> 00:01:33.840 align:start position:0%
+sections basic intermediate and advanced
+ 
+
+00:01:33.840 --> 00:01:37.010 align:start position:0%
+sections basic intermediate and advanced
+which<00:01:34.200><c> is</c><00:01:34.380><c> true</c><00:01:34.740><c> but</c><00:01:35.400><c> I</c><00:01:35.759><c> decided</c><00:01:36.180><c> to</c><00:01:36.420><c> split</c><00:01:36.780><c> the</c>
+
+00:01:37.010 --> 00:01:37.020 align:start position:0%
+which is true but I decided to split the
+ 
+
+00:01:37.020 --> 00:01:39.410 align:start position:0%
+which is true but I decided to split the
+third<00:01:37.200><c> section</c><00:01:37.619><c> and</c><00:01:38.159><c> create</c><00:01:38.400><c> a</c><00:01:38.820><c> kind</c><00:01:39.060><c> of</c><00:01:39.180><c> like</c>
+
+00:01:39.410 --> 00:01:39.420 align:start position:0%
+third section and create a kind of like
+ 
+
+00:01:39.420 --> 00:01:42.530 align:start position:0%
+third section and create a kind of like
+a<00:01:39.659><c> subsection</c><00:01:40.200><c> dedicated</c><00:01:40.979><c> to</c><00:01:41.460><c> the</c><00:01:41.640><c> project</c><00:01:41.880><c> so</c>
+
+00:01:42.530 --> 00:01:42.540 align:start position:0%
+a subsection dedicated to the project so
+ 
+
+00:01:42.540 --> 00:01:44.929 align:start position:0%
+a subsection dedicated to the project so
+the<00:01:42.780><c> project</c><00:01:42.900><c> section</c><00:01:43.380><c> will</c><00:01:43.799><c> be</c><00:01:43.979><c> labeled</c><00:01:44.400><c> as</c>
+
+00:01:44.929 --> 00:01:44.939 align:start position:0%
+the project section will be labeled as
+ 
+
+00:01:44.939 --> 00:01:48.170 align:start position:0%
+the project section will be labeled as
+section<00:01:45.420><c> P</c><00:01:45.780><c> where</c><00:01:46.200><c> P</c><00:01:46.500><c> stands</c><00:01:47.040><c> for</c><00:01:47.159><c> project</c><00:01:47.579><c> and</c>
+
+00:01:48.170 --> 00:01:48.180 align:start position:0%
+section P where P stands for project and
+ 
+
+00:01:48.180 --> 00:01:51.710 align:start position:0%
+section P where P stands for project and
+videos<00:01:48.420><c> will</c><00:01:48.900><c> be</c><00:01:49.020><c> numbered</c><00:01:49.439><c> as</c><00:01:49.680><c> P1</c><00:01:50.159><c> P2</c><00:01:50.700><c> P3</c><00:01:51.240><c> and</c>
+
+00:01:51.710 --> 00:01:51.720 align:start position:0%
+videos will be numbered as P1 P2 P3 and
+ 
+
+00:01:51.720 --> 00:01:53.929 align:start position:0%
+videos will be numbered as P1 P2 P3 and
+so<00:01:51.840><c> on</c><00:01:52.079><c> as</c><00:01:52.560><c> always</c><00:01:52.740><c> the</c><00:01:53.100><c> lesson</c><00:01:53.399><c> numbers</c><00:01:53.579><c> will</c>
+
+00:01:53.929 --> 00:01:53.939 align:start position:0%
+so on as always the lesson numbers will
+ 
+
+00:01:53.939 --> 00:01:55.789 align:start position:0%
+so on as always the lesson numbers will
+be<00:01:54.119><c> in</c><00:01:54.420><c> the</c><00:01:54.540><c> thumbnails</c><00:01:55.140><c> within</c><00:01:55.619><c> the</c>
+
+00:01:55.789 --> 00:01:55.799 align:start position:0%
+be in the thumbnails within the
+ 
+
+00:01:55.799 --> 00:01:57.950 align:start position:0%
+be in the thumbnails within the
+description<00:01:56.100><c> of</c><00:01:56.460><c> the</c><00:01:56.640><c> videos</c><00:01:56.820><c> and</c><00:01:57.420><c> within</c><00:01:57.840><c> the</c>
+
+00:01:57.950 --> 00:01:57.960 align:start position:0%
+description of the videos and within the
+ 
+
+00:01:57.960 --> 00:02:00.230 align:start position:0%
+description of the videos and within the
+GitHub<00:01:58.380><c> outline</c><00:01:58.860><c> repo</c><00:01:59.399><c> for</c><00:01:59.640><c> which</c><00:01:59.880><c> the</c><00:02:00.119><c> link</c>
+
+00:02:00.230 --> 00:02:00.240 align:start position:0%
+GitHub outline repo for which the link
+ 
+
+00:02:00.240 --> 00:02:02.450 align:start position:0%
+GitHub outline repo for which the link
+is<00:02:00.540><c> also</c><00:02:00.899><c> in</c><00:02:01.200><c> the</c><00:02:01.320><c> description</c><00:02:01.619><c> that</c><00:02:02.280><c> being</c>
+
+00:02:02.450 --> 00:02:02.460 align:start position:0%
+is also in the description that being
+ 
+
+00:02:02.460 --> 00:02:04.550 align:start position:0%
+is also in the description that being
+said<00:02:02.759><c> though</c><00:02:03.060><c> all</c><00:02:03.420><c> of</c><00:02:03.600><c> the</c><00:02:03.840><c> remaining</c><00:02:04.259><c> videos</c>
+
+00:02:04.550 --> 00:02:04.560 align:start position:0%
+said though all of the remaining videos
+ 
+
+00:02:04.560 --> 00:02:07.730 align:start position:0%
+said though all of the remaining videos
+will<00:02:05.040><c> still</c><00:02:05.219><c> be</c><00:02:05.479><c> within</c><00:02:06.479><c> this</c><00:02:06.780><c> giant</c><00:02:07.140><c> PHP</c>
+
+00:02:07.730 --> 00:02:07.740 align:start position:0%
+will still be within this giant PHP
+ 
+
+00:02:07.740 --> 00:02:09.949 align:start position:0%
+will still be within this giant PHP
+series<00:02:08.039><c> playlist</c><00:02:08.520><c> it's</c><00:02:09.179><c> just</c><00:02:09.360><c> that</c><00:02:09.599><c> we</c><00:02:09.780><c> are</c>
+
+00:02:09.949 --> 00:02:09.959 align:start position:0%
+series playlist it's just that we are
+ 
+
+00:02:09.959 --> 00:02:12.290 align:start position:0%
+series playlist it's just that we are
+adding<00:02:10.259><c> an</c><00:02:10.380><c> additional</c><00:02:10.800><c> section</c><00:02:11.220><c> to</c><00:02:11.819><c> be</c><00:02:12.000><c> more</c>
+
+00:02:12.290 --> 00:02:12.300 align:start position:0%
+adding an additional section to be more
+ 
+
+00:02:12.300 --> 00:02:14.089 align:start position:0%
+adding an additional section to be more
+organized<00:02:12.840><c> alright</c><00:02:13.379><c> so</c><00:02:13.560><c> let's</c><00:02:13.739><c> talk</c><00:02:13.980><c> about</c>
+
+00:02:14.089 --> 00:02:14.099 align:start position:0%
+organized alright so let's talk about
+ 
+
+00:02:14.099 --> 00:02:16.190 align:start position:0%
+organized alright so let's talk about
+the<00:02:14.520><c> app</c><00:02:14.640><c> the</c><00:02:15.300><c> app</c><00:02:15.480><c> that</c><00:02:15.660><c> we'll</c><00:02:15.840><c> be</c><00:02:16.020><c> building</c>
+
+00:02:16.190 --> 00:02:16.200 align:start position:0%
+the app the app that we'll be building
+ 
+
+00:02:16.200 --> 00:02:18.589 align:start position:0%
+the app the app that we'll be building
+is<00:02:16.620><c> going</c><00:02:16.800><c> to</c><00:02:16.980><c> be</c><00:02:17.280><c> a</c><00:02:17.700><c> simple</c><00:02:17.879><c> very</c><00:02:18.300><c> light</c>
+
+00:02:18.589 --> 00:02:18.599 align:start position:0%
+is going to be a simple very light
+ 
+
+00:02:18.599 --> 00:02:21.050 align:start position:0%
+is going to be a simple very light
+expense<00:02:19.200><c> Tracker</c><00:02:19.739><c> app</c><00:02:19.980><c> it</c><00:02:20.459><c> is</c><00:02:20.640><c> not</c><00:02:20.760><c> going</c><00:02:20.940><c> to</c>
+
+00:02:21.050 --> 00:02:21.060 align:start position:0%
+expense Tracker app it is not going to
+ 
+
+00:02:21.060 --> 00:02:23.089 align:start position:0%
+expense Tracker app it is not going to
+have<00:02:21.300><c> all</c><00:02:21.540><c> the</c><00:02:21.720><c> fancy</c><00:02:22.080><c> features</c><00:02:22.500><c> that</c><00:02:22.739><c> expense</c>
+
+00:02:23.089 --> 00:02:23.099 align:start position:0%
+have all the fancy features that expense
+ 
+
+00:02:23.099 --> 00:02:25.130 align:start position:0%
+have all the fancy features that expense
+trackers<00:02:23.580><c> or</c><00:02:23.760><c> budgeting</c><00:02:24.300><c> apps</c><00:02:24.599><c> on</c><00:02:24.780><c> the</c><00:02:24.959><c> market</c>
+
+00:02:25.130 --> 00:02:25.140 align:start position:0%
+trackers or budgeting apps on the market
+ 
+
+00:02:25.140 --> 00:02:27.589 align:start position:0%
+trackers or budgeting apps on the market
+currently<00:02:25.800><c> have</c><00:02:26.099><c> but</c><00:02:26.700><c> it</c><00:02:26.940><c> will</c><00:02:27.060><c> have</c><00:02:27.300><c> enough</c>
+
+00:02:27.589 --> 00:02:27.599 align:start position:0%
+currently have but it will have enough
+ 
+
+00:02:27.599 --> 00:02:29.809 align:start position:0%
+currently have but it will have enough
+stuff<00:02:27.959><c> there</c><00:02:28.260><c> for</c><00:02:28.620><c> us</c><00:02:28.800><c> to</c><00:02:29.040><c> practice</c><00:02:29.220><c> some</c><00:02:29.700><c> of</c>
+
+00:02:29.809 --> 00:02:29.819 align:start position:0%
+stuff there for us to practice some of
+ 
+
+00:02:29.819 --> 00:02:31.610 align:start position:0%
+stuff there for us to practice some of
+the<00:02:30.000><c> skills</c><00:02:30.300><c> we've</c><00:02:30.599><c> learned</c><00:02:30.900><c> in</c><00:02:31.200><c> this</c><00:02:31.379><c> series</c>
+
+00:02:31.610 --> 00:02:31.620 align:start position:0%
+the skills we've learned in this series
+ 
+
+00:02:31.620 --> 00:02:34.070 align:start position:0%
+the skills we've learned in this series
+The<00:02:32.220><c> Project</c><00:02:32.400><c> does</c><00:02:32.879><c> have</c><00:02:33.060><c> a</c><00:02:33.300><c> name</c><00:02:33.480><c> and</c><00:02:33.900><c> it's</c>
+
+00:02:34.070 --> 00:02:34.080 align:start position:0%
+The Project does have a name and it's
+ 
+
+00:02:34.080 --> 00:02:36.710 align:start position:0%
+The Project does have a name and it's
+called<00:02:34.379><c> expennis</c><00:02:35.099><c> because</c><00:02:35.700><c> you</c><00:02:36.120><c> guys</c><00:02:36.239><c> voted</c>
+
+00:02:36.710 --> 00:02:36.720 align:start position:0%
+called expennis because you guys voted
+ 
+
+00:02:36.720 --> 00:02:39.290 align:start position:0%
+called expennis because you guys voted
+for<00:02:36.900><c> it</c><00:02:37.080><c> and</c><00:02:37.440><c> it</c><00:02:37.680><c> even</c><00:02:37.860><c> has</c><00:02:38.280><c> a</c><00:02:38.580><c> logo</c><00:02:38.819><c> and</c><00:02:39.180><c> a</c>
+
+00:02:39.290 --> 00:02:39.300 align:start position:0%
+for it and it even has a logo and a
+ 
+
+00:02:39.300 --> 00:02:41.390 align:start position:0%
+for it and it even has a logo and a
+domain<00:02:39.660><c> to</c><00:02:39.840><c> go</c><00:02:40.020><c> with</c><00:02:40.260><c> it</c><00:02:40.379><c> also</c><00:02:40.920><c> this</c><00:02:41.220><c> project</c>
+
+00:02:41.390 --> 00:02:41.400 align:start position:0%
+domain to go with it also this project
+ 
+
+00:02:41.400 --> 00:02:44.150 align:start position:0%
+domain to go with it also this project
+can<00:02:41.879><c> be</c><00:02:42.120><c> a</c><00:02:42.540><c> great</c><00:02:42.660><c> starter</c><00:02:43.200><c> point</c><00:02:43.379><c> for</c><00:02:43.800><c> you</c><00:02:43.860><c> to</c>
+
+00:02:44.150 --> 00:02:44.160 align:start position:0%
+can be a great starter point for you to
+ 
+
+00:02:44.160 --> 00:02:46.190 align:start position:0%
+can be a great starter point for you to
+continue<00:02:44.459><c> on</c><00:02:44.879><c> and</c><00:02:45.360><c> keep</c><00:02:45.599><c> adding</c><00:02:46.019><c> more</c>
+
+00:02:46.190 --> 00:02:46.200 align:start position:0%
+continue on and keep adding more
+ 
+
+00:02:46.200 --> 00:02:48.650 align:start position:0%
+continue on and keep adding more
+features<00:02:46.620><c> to</c><00:02:46.860><c> it</c><00:02:47.040><c> as</c><00:02:47.280><c> you</c><00:02:47.519><c> see</c><00:02:47.760><c> it</c><00:02:48.000><c> fit</c><00:02:48.180><c> to</c>
+
+00:02:48.650 --> 00:02:48.660 align:start position:0%
+features to it as you see it fit to
+ 
+
+00:02:48.660 --> 00:02:50.750 align:start position:0%
+features to it as you see it fit to
+practice<00:02:48.959><c> your</c><00:02:49.440><c> skills</c><00:02:49.860><c> now</c><00:02:50.400><c> let's</c><00:02:50.580><c> talk</c>
+
+00:02:50.750 --> 00:02:50.760 align:start position:0%
+practice your skills now let's talk
+ 
+
+00:02:50.760 --> 00:02:52.550 align:start position:0%
+practice your skills now let's talk
+about<00:02:50.940><c> the</c><00:02:51.300><c> possible</c><00:02:51.599><c> features</c><00:02:52.080><c> that</c><00:02:52.379><c> we'll</c>
+
+00:02:52.550 --> 00:02:52.560 align:start position:0%
+about the possible features that we'll
+ 
+
+00:02:52.560 --> 00:02:54.830 align:start position:0%
+about the possible features that we'll
+be<00:02:52.739><c> working</c><00:02:52.920><c> on</c><00:02:53.220><c> the</c><00:02:53.700><c> following</c><00:02:54.060><c> list</c><00:02:54.300><c> is</c><00:02:54.599><c> not</c>
+
+00:02:54.830 --> 00:02:54.840 align:start position:0%
+be working on the following list is not
+ 
+
+00:02:54.840 --> 00:02:56.990 align:start position:0%
+be working on the following list is not
+in<00:02:55.140><c> any</c><00:02:55.260><c> order</c><00:02:55.500><c> and</c><00:02:55.980><c> it</c><00:02:56.160><c> does</c><00:02:56.340><c> not</c><00:02:56.519><c> indicate</c>
+
+00:02:56.990 --> 00:02:57.000 align:start position:0%
+in any order and it does not indicate
+ 
+
+00:02:57.000 --> 00:02:58.970 align:start position:0%
+in any order and it does not indicate
+the<00:02:57.300><c> number</c><00:02:57.480><c> of</c><00:02:57.660><c> videos</c><00:02:57.959><c> either</c><00:02:58.379><c> it's</c>
+
+00:02:58.970 --> 00:02:58.980 align:start position:0%
+the number of videos either it's
+ 
+
+00:02:58.980 --> 00:03:01.369 align:start position:0%
+the number of videos either it's
+basically<00:02:59.340><c> just</c><00:02:59.700><c> a</c><00:02:59.940><c> base</c><00:03:00.180><c> or</c><00:03:00.540><c> brainstormed</c>
+
+00:03:01.369 --> 00:03:01.379 align:start position:0%
+basically just a base or brainstormed
+ 
+
+00:03:01.379 --> 00:03:03.410 align:start position:0%
+basically just a base or brainstormed
+ideas<00:03:01.680><c> of</c><00:03:02.099><c> the</c><00:03:02.340><c> features</c><00:03:02.760><c> that</c><00:03:03.000><c> I</c><00:03:03.120><c> would</c><00:03:03.239><c> like</c>
+
+00:03:03.410 --> 00:03:03.420 align:start position:0%
+ideas of the features that I would like
+ 
+
+00:03:03.420 --> 00:03:06.170 align:start position:0%
+ideas of the features that I would like
+us<00:03:03.720><c> to</c><00:03:04.019><c> implement</c><00:03:04.440><c> together</c><00:03:04.800><c> for</c><00:03:05.340><c> example</c><00:03:05.940><c> we</c>
+
+00:03:06.170 --> 00:03:06.180 align:start position:0%
+us to implement together for example we
+ 
+
+00:03:06.180 --> 00:03:08.210 align:start position:0%
+us to implement together for example we
+have<00:03:06.300><c> user</c><00:03:06.660><c> authentication</c><00:03:07.260><c> because</c><00:03:07.680><c> almost</c>
+
+00:03:08.210 --> 00:03:08.220 align:start position:0%
+have user authentication because almost
+ 
+
+00:03:08.220 --> 00:03:10.729 align:start position:0%
+have user authentication because almost
+every<00:03:08.640><c> app</c><00:03:08.879><c> will</c><00:03:09.300><c> need</c><00:03:09.540><c> some</c><00:03:09.840><c> sort</c><00:03:10.080><c> of</c><00:03:10.260><c> user</c>
+
+00:03:10.729 --> 00:03:10.739 align:start position:0%
+every app will need some sort of user
+ 
+
+00:03:10.739 --> 00:03:12.890 align:start position:0%
+every app will need some sort of user
+login<00:03:10.920><c> registration</c><00:03:11.819><c> and</c><00:03:12.180><c> forgot</c><00:03:12.599><c> password</c>
+
+00:03:12.890 --> 00:03:12.900 align:start position:0%
+login registration and forgot password
+ 
+
+00:03:12.900 --> 00:03:15.649 align:start position:0%
+login registration and forgot password
+features<00:03:13.560><c> right</c><00:03:13.860><c> so</c><00:03:14.280><c> we'll</c><00:03:14.459><c> build</c><00:03:14.760><c> those</c><00:03:15.060><c> and</c>
+
+00:03:15.649 --> 00:03:15.659 align:start position:0%
+features right so we'll build those and
+ 
+
+00:03:15.659 --> 00:03:18.170 align:start position:0%
+features right so we'll build those and
+possibly<00:03:16.080><c> even</c><00:03:16.379><c> email</c><00:03:16.739><c> verification</c><00:03:17.400><c> and</c><00:03:17.940><c> the</c>
+
+00:03:18.170 --> 00:03:18.180 align:start position:0%
+possibly even email verification and the
+ 
+
+00:03:18.180 --> 00:03:20.570 align:start position:0%
+possibly even email verification and the
+two-factor<00:03:18.780><c> authentication</c><00:03:19.440><c> either</c><00:03:19.980><c> via</c>
+
+00:03:20.570 --> 00:03:20.580 align:start position:0%
+two-factor authentication either via
+ 
+
+00:03:20.580 --> 00:03:23.570 align:start position:0%
+two-factor authentication either via
+email<00:03:20.819><c> or</c><00:03:21.300><c> SMS</c><00:03:21.780><c> or</c><00:03:22.080><c> both</c><00:03:22.379><c> this</c><00:03:23.040><c> will</c><00:03:23.159><c> give</c><00:03:23.400><c> us</c>
+
+00:03:23.570 --> 00:03:23.580 align:start position:0%
+email or SMS or both this will give us
+ 
+
+00:03:23.580 --> 00:03:25.550 align:start position:0%
+email or SMS or both this will give us
+the<00:03:23.819><c> opportunity</c><00:03:24.300><c> to</c><00:03:24.659><c> cover</c><00:03:24.840><c> some</c><00:03:25.260><c> security</c>
+
+00:03:25.550 --> 00:03:25.560 align:start position:0%
+the opportunity to cover some security
+ 
+
+00:03:25.560 --> 00:03:28.250 align:start position:0%
+the opportunity to cover some security
+related<00:03:26.280><c> topics</c><00:03:26.819><c> like</c><00:03:27.120><c> csrf</c><00:03:27.959><c> password</c>
+
+00:03:28.250 --> 00:03:28.260 align:start position:0%
+related topics like csrf password
+ 
+
+00:03:28.260 --> 00:03:31.070 align:start position:0%
+related topics like csrf password
+hashing<00:03:28.860><c> rate</c><00:03:29.099><c> limiting</c><00:03:29.700><c> and</c><00:03:29.940><c> so</c><00:03:30.120><c> on</c><00:03:30.300><c> next</c><00:03:30.780><c> we</c>
+
+00:03:31.070 --> 00:03:31.080 align:start position:0%
+hashing rate limiting and so on next we
+ 
+
+00:03:31.080 --> 00:03:33.290 align:start position:0%
+hashing rate limiting and so on next we
+have<00:03:31.260><c> the</c><00:03:31.680><c> core</c><00:03:31.920><c> of</c><00:03:32.220><c> the</c><00:03:32.400><c> project</c><00:03:32.640><c> which</c><00:03:33.180><c> is</c>
+
+00:03:33.290 --> 00:03:33.300 align:start position:0%
+have the core of the project which is
+ 
+
+00:03:33.300 --> 00:03:35.509 align:start position:0%
+have the core of the project which is
+transaction<00:03:33.840><c> management</c><00:03:34.319><c> things</c><00:03:34.980><c> like</c><00:03:35.220><c> being</c>
+
+00:03:35.509 --> 00:03:35.519 align:start position:0%
+transaction management things like being
+ 
+
+00:03:35.519 --> 00:03:38.210 align:start position:0%
+transaction management things like being
+able<00:03:35.819><c> to</c><00:03:36.120><c> create</c><00:03:36.300><c> transactions</c><00:03:37.260><c> manually</c><00:03:37.680><c> and</c>
+
+00:03:38.210 --> 00:03:38.220 align:start position:0%
+able to create transactions manually and
+ 
+
+00:03:38.220 --> 00:03:40.309 align:start position:0%
+able to create transactions manually and
+categorize<00:03:38.760><c> them</c><00:03:39.000><c> in</c><00:03:39.480><c> addition</c><00:03:39.659><c> to</c><00:03:39.959><c> creating</c>
+
+00:03:40.309 --> 00:03:40.319 align:start position:0%
+categorize them in addition to creating
+ 
+
+00:03:40.319 --> 00:03:42.350 align:start position:0%
+categorize them in addition to creating
+transactions<00:03:41.099><c> manually</c><00:03:41.459><c> we</c><00:03:41.819><c> should</c><00:03:42.000><c> also</c><00:03:42.239><c> be</c>
+
+00:03:42.350 --> 00:03:42.360 align:start position:0%
+transactions manually we should also be
+ 
+
+00:03:42.360 --> 00:03:44.570 align:start position:0%
+transactions manually we should also be
+able<00:03:42.599><c> to</c><00:03:42.720><c> import</c><00:03:43.019><c> transactions</c><00:03:43.799><c> from</c><00:03:44.040><c> CSV</c>
+
+00:03:44.570 --> 00:03:44.580 align:start position:0%
+able to import transactions from CSV
+ 
+
+00:03:44.580 --> 00:03:46.910 align:start position:0%
+able to import transactions from CSV
+files<00:03:45.060><c> and</c><00:03:45.360><c> so</c><00:03:45.480><c> on</c><00:03:45.659><c> this</c><00:03:46.080><c> will</c><00:03:46.260><c> allow</c><00:03:46.560><c> us</c><00:03:46.680><c> to</c>
+
+00:03:46.910 --> 00:03:46.920 align:start position:0%
+files and so on this will allow us to
+ 
+
+00:03:46.920 --> 00:03:48.710 align:start position:0%
+files and so on this will allow us to
+practice<00:03:47.159><c> a</c><00:03:47.580><c> lot</c><00:03:47.640><c> of</c><00:03:47.760><c> the</c><00:03:47.940><c> things</c><00:03:48.180><c> that</c><00:03:48.480><c> we've</c>
+
+00:03:48.710 --> 00:03:48.720 align:start position:0%
+practice a lot of the things that we've
+ 
+
+00:03:48.720 --> 00:03:51.170 align:start position:0%
+practice a lot of the things that we've
+covered<00:03:49.080><c> and</c><00:03:49.500><c> learned</c><00:03:49.980><c> in</c><00:03:50.400><c> this</c><00:03:50.580><c> series</c><00:03:50.760><c> we</c>
+
+00:03:51.170 --> 00:03:51.180 align:start position:0%
+covered and learned in this series we
+ 
+
+00:03:51.180 --> 00:03:53.030 align:start position:0%
+covered and learned in this series we
+will<00:03:51.360><c> also</c><00:03:51.599><c> cover</c><00:03:51.780><c> some</c><00:03:52.200><c> additional</c><00:03:52.560><c> topics</c>
+
+00:03:53.030 --> 00:03:53.040 align:start position:0%
+will also cover some additional topics
+ 
+
+00:03:53.040 --> 00:03:55.009 align:start position:0%
+will also cover some additional topics
+like<00:03:53.400><c> remote</c><00:03:53.700><c> file</c><00:03:54.120><c> storage</c><00:03:54.480><c> using</c>
+
+00:03:55.009 --> 00:03:55.019 align:start position:0%
+like remote file storage using
+ 
+
+00:03:55.019 --> 00:03:57.350 align:start position:0%
+like remote file storage using
+third-party<00:03:55.680><c> services</c><00:03:55.860><c> like</c><00:03:56.400><c> S3</c><00:03:56.879><c> or</c>
+
+00:03:57.350 --> 00:03:57.360 align:start position:0%
+third-party services like S3 or
+ 
+
+00:03:57.360 --> 00:03:59.270 align:start position:0%
+third-party services like S3 or
+something<00:03:57.540><c> similar</c><00:03:58.080><c> to</c><00:03:58.379><c> store</c><00:03:58.680><c> transaction</c>
+
+00:03:59.270 --> 00:03:59.280 align:start position:0%
+something similar to store transaction
+ 
+
+00:03:59.280 --> 00:04:01.970 align:start position:0%
+something similar to store transaction
+receipts<00:04:00.120><c> and</c><00:04:00.420><c> files</c><00:04:00.840><c> and</c><00:04:01.319><c> last</c><00:04:01.620><c> but</c><00:04:01.799><c> not</c>
+
+00:04:01.970 --> 00:04:01.980 align:start position:0%
+receipts and files and last but not
+ 
+
+00:04:01.980 --> 00:04:04.309 align:start position:0%
+receipts and files and last but not
+least<00:04:02.280><c> we</c><00:04:02.640><c> will</c><00:04:02.879><c> need</c><00:04:03.239><c> to</c><00:04:03.420><c> have</c><00:04:03.659><c> some</c><00:04:03.959><c> sort</c><00:04:04.140><c> of</c>
+
+00:04:04.309 --> 00:04:04.319 align:start position:0%
+least we will need to have some sort of
+ 
+
+00:04:04.319 --> 00:04:06.470 align:start position:0%
+least we will need to have some sort of
+simple<00:04:04.620><c> dashboard</c><00:04:05.280><c> where</c><00:04:05.879><c> I</c><00:04:06.120><c> will</c><00:04:06.239><c> show</c>
+
+00:04:06.470 --> 00:04:06.480 align:start position:0%
+simple dashboard where I will show
+ 
+
+00:04:06.480 --> 00:04:08.930 align:start position:0%
+simple dashboard where I will show
+statistic<00:04:07.200><c> cards</c><00:04:07.620><c> for</c><00:04:07.980><c> things</c><00:04:08.220><c> like</c><00:04:08.519><c> total</c>
+
+00:04:08.930 --> 00:04:08.940 align:start position:0%
+statistic cards for things like total
+ 
+
+00:04:08.940 --> 00:04:11.869 align:start position:0%
+statistic cards for things like total
+income<00:04:09.360><c> total</c><00:04:09.900><c> expense</c><00:04:10.319><c> total</c><00:04:11.099><c> transactions</c>
+
+00:04:11.869 --> 00:04:11.879 align:start position:0%
+income total expense total transactions
+ 
+
+00:04:11.879 --> 00:04:14.210 align:start position:0%
+income total expense total transactions
+maybe<00:04:12.239><c> aggregate</c><00:04:12.900><c> them</c><00:04:13.080><c> by</c><00:04:13.319><c> categories</c><00:04:13.920><c> and</c>
+
+00:04:14.210 --> 00:04:14.220 align:start position:0%
+maybe aggregate them by categories and
+ 
+
+00:04:14.220 --> 00:04:15.949 align:start position:0%
+maybe aggregate them by categories and
+so<00:04:14.400><c> on</c><00:04:14.519><c> this</c><00:04:14.939><c> will</c><00:04:15.060><c> allow</c><00:04:15.360><c> us</c><00:04:15.480><c> to</c><00:04:15.780><c> practice</c>
+
+00:04:15.949 --> 00:04:15.959 align:start position:0%
+so on this will allow us to practice
+ 
+
+00:04:15.959 --> 00:04:18.530 align:start position:0%
+so on this will allow us to practice
+more<00:04:16.440><c> of</c><00:04:16.560><c> our</c><00:04:16.739><c> skills</c><00:04:17.280><c> and</c><00:04:17.639><c> learn</c><00:04:17.880><c> some</c><00:04:18.239><c> new</c>
+
+00:04:18.530 --> 00:04:18.540 align:start position:0%
+more of our skills and learn some new
+ 
+
+00:04:18.540 --> 00:04:20.930 align:start position:0%
+more of our skills and learn some new
+things<00:04:18.780><c> as</c><00:04:19.199><c> well</c><00:04:19.320><c> like</c><00:04:19.680><c> caching</c><00:04:20.340><c> with</c><00:04:20.699><c> either</c>
+
+00:04:20.930 --> 00:04:20.940 align:start position:0%
+things as well like caching with either
+ 
+
+00:04:20.940 --> 00:04:23.510 align:start position:0%
+things as well like caching with either
+memcache<00:04:21.900><c> or</c><00:04:22.019><c> redis</c><00:04:22.500><c> so</c><00:04:22.919><c> let's</c><00:04:23.100><c> talk</c><00:04:23.340><c> about</c>
+
+00:04:23.510 --> 00:04:23.520 align:start position:0%
+memcache or redis so let's talk about
+ 
+
+00:04:23.520 --> 00:04:25.790 align:start position:0%
+memcache or redis so let's talk about
+the<00:04:23.940><c> tag</c><00:04:24.240><c> that</c><00:04:24.540><c> we'll</c><00:04:24.660><c> be</c><00:04:24.840><c> using</c><00:04:25.139><c> as</c><00:04:25.500><c> far</c><00:04:25.680><c> as</c>
+
+00:04:25.790 --> 00:04:25.800 align:start position:0%
+the tag that we'll be using as far as
+ 
+
+00:04:25.800 --> 00:04:27.530 align:start position:0%
+the tag that we'll be using as far as
+the<00:04:25.979><c> back</c><00:04:26.100><c> end</c><00:04:26.280><c> goals</c><00:04:26.759><c> of</c><00:04:27.000><c> course</c><00:04:27.120><c> we'll</c><00:04:27.360><c> be</c>
+
+00:04:27.530 --> 00:04:27.540 align:start position:0%
+the back end goals of course we'll be
+ 
+
+00:04:27.540 --> 00:04:30.469 align:start position:0%
+the back end goals of course we'll be
+building<00:04:27.720><c> it</c><00:04:28.080><c> using</c><00:04:28.560><c> PHP</c><00:04:29.160><c> we</c><00:04:29.639><c> will</c><00:04:29.820><c> use</c><00:04:30.060><c> slim</c>
+
+00:04:30.469 --> 00:04:30.479 align:start position:0%
+building it using PHP we will use slim
+ 
+
+00:04:30.479 --> 00:04:33.050 align:start position:0%
+building it using PHP we will use slim
+PHP<00:04:30.960><c> framework</c><00:04:31.440><c> as</c><00:04:31.800><c> the</c><00:04:32.040><c> starting</c><00:04:32.160><c> point</c><00:04:32.580><c> to</c>
+
+00:04:33.050 --> 00:04:33.060 align:start position:0%
+PHP framework as the starting point to
+ 
+
+00:04:33.060 --> 00:04:35.510 align:start position:0%
+PHP framework as the starting point to
+handle<00:04:33.479><c> the</c><00:04:33.660><c> routing</c><00:04:34.080><c> and</c><00:04:34.380><c> request</c><00:04:34.740><c> response</c>
+
+00:04:35.510 --> 00:04:35.520 align:start position:0%
+handle the routing and request response
+ 
+
+00:04:35.520 --> 00:04:37.070 align:start position:0%
+handle the routing and request response
+and<00:04:35.639><c> middleware</c><00:04:36.060><c> stuff</c><00:04:36.419><c> we've</c><00:04:36.960><c> already</c>
+
+00:04:37.070 --> 00:04:37.080 align:start position:0%
+and middleware stuff we've already
+ 
+
+00:04:37.080 --> 00:04:39.650 align:start position:0%
+and middleware stuff we've already
+covered<00:04:37.620><c> the</c><00:04:37.860><c> basics</c><00:04:38.220><c> of</c><00:04:38.400><c> slimphp</c><00:04:39.180><c> and</c><00:04:39.479><c> have</c>
+
+00:04:39.650 --> 00:04:39.660 align:start position:0%
+covered the basics of slimphp and have
+ 
+
+00:04:39.660 --> 00:04:41.689 align:start position:0%
+covered the basics of slimphp and have
+set<00:04:39.900><c> it</c><00:04:40.080><c> up</c><00:04:40.199><c> with</c><00:04:40.560><c> the</c><00:04:40.740><c> stack</c><00:04:41.040><c> that</c><00:04:41.340><c> we'll</c><00:04:41.520><c> need</c>
+
+00:04:41.689 --> 00:04:41.699 align:start position:0%
+set it up with the stack that we'll need
+ 
+
+00:04:41.699 --> 00:04:43.670 align:start position:0%
+set it up with the stack that we'll need
+for<00:04:42.000><c> this</c><00:04:42.300><c> project</c><00:04:42.479><c> in</c><00:04:43.020><c> the</c><00:04:43.139><c> last</c><00:04:43.320><c> couple</c><00:04:43.500><c> of</c>
+
+00:04:43.670 --> 00:04:43.680 align:start position:0%
+for this project in the last couple of
+ 
+
+00:04:43.680 --> 00:04:45.830 align:start position:0%
+for this project in the last couple of
+lessons<00:04:44.100><c> we'll</c><00:04:44.639><c> use</c><00:04:44.820><c> Doctrine</c><00:04:45.360><c> orm</c>
+
+00:04:45.830 --> 00:04:45.840 align:start position:0%
+lessons we'll use Doctrine orm
+ 
+
+00:04:45.840 --> 00:04:48.710 align:start position:0%
+lessons we'll use Doctrine orm
+migrations<00:04:46.500><c> some</c><00:04:47.040><c> Symphony</c><00:04:47.520><c> components</c><00:04:48.240><c> twig</c>
+
+00:04:48.710 --> 00:04:48.720 align:start position:0%
+migrations some Symphony components twig
+ 
+
+00:04:48.720 --> 00:04:51.350 align:start position:0%
+migrations some Symphony components twig
+phpdi<00:04:49.620><c> and</c><00:04:49.979><c> so</c><00:04:50.160><c> on</c><00:04:50.280><c> so</c><00:04:50.699><c> that</c><00:04:50.820><c> should</c><00:04:51.000><c> be</c><00:04:51.180><c> good</c>
+
+00:04:51.350 --> 00:04:51.360 align:start position:0%
+phpdi and so on so that should be good
+ 
+
+00:04:51.360 --> 00:04:53.150 align:start position:0%
+phpdi and so on so that should be good
+enough<00:04:51.540><c> to</c><00:04:51.960><c> get</c><00:04:52.139><c> us</c><00:04:52.259><c> started</c><00:04:52.620><c> and</c><00:04:52.860><c> you</c><00:04:52.979><c> should</c>
+
+00:04:53.150 --> 00:04:53.160 align:start position:0%
+enough to get us started and you should
+ 
+
+00:04:53.160 --> 00:04:55.610 align:start position:0%
+enough to get us started and you should
+already<00:04:53.280><c> be</c><00:04:53.639><c> familiar</c><00:04:54.060><c> with</c><00:04:54.360><c> that</c><00:04:54.540><c> because</c><00:04:54.900><c> we</c>
+
+00:04:55.610 --> 00:04:55.620 align:start position:0%
+already be familiar with that because we
+ 
+
+00:04:55.620 --> 00:04:58.490 align:start position:0%
+already be familiar with that because we
+spent<00:04:55.979><c> quite</c><00:04:56.460><c> some</c><00:04:56.639><c> time</c><00:04:56.940><c> on</c><00:04:57.360><c> those</c><00:04:57.600><c> topics</c><00:04:57.960><c> as</c>
+
+00:04:58.490 --> 00:04:58.500 align:start position:0%
+spent quite some time on those topics as
+ 
+
+00:04:58.500 --> 00:05:00.770 align:start position:0%
+spent quite some time on those topics as
+far<00:04:58.680><c> as</c><00:04:58.800><c> the</c><00:04:59.040><c> front</c><00:04:59.220><c> end</c><00:04:59.400><c> goes</c><00:04:59.940><c> I</c><00:05:00.419><c> must</c><00:05:00.540><c> tell</c>
+
+00:05:00.770 --> 00:05:00.780 align:start position:0%
+far as the front end goes I must tell
+ 
+
+00:05:00.780 --> 00:05:02.930 align:start position:0%
+far as the front end goes I must tell
+you<00:05:00.960><c> and</c><00:05:01.259><c> warn</c><00:05:01.620><c> you</c><00:05:01.740><c> that</c><00:05:01.979><c> I'm</c><00:05:02.220><c> terrible</c><00:05:02.639><c> at</c>
+
+00:05:02.930 --> 00:05:02.940 align:start position:0%
+you and warn you that I'm terrible at
+ 
+
+00:05:02.940 --> 00:05:05.629 align:start position:0%
+you and warn you that I'm terrible at
+design<00:05:03.180><c> so</c><00:05:03.720><c> don't</c><00:05:03.960><c> expect</c><00:05:04.199><c> some</c><00:05:04.620><c> fancy</c><00:05:04.919><c> UI</c><00:05:05.220><c> AI</c>
+
+00:05:05.629 --> 00:05:05.639 align:start position:0%
+design so don't expect some fancy UI AI
+ 
+
+00:05:05.639 --> 00:05:07.909 align:start position:0%
+design so don't expect some fancy UI AI
+we<00:05:05.880><c> will</c><00:05:06.120><c> most</c><00:05:06.300><c> likely</c><00:05:06.540><c> use</c><00:05:06.840><c> bootstrap</c><00:05:07.500><c> mainly</c>
+
+00:05:07.909 --> 00:05:07.919 align:start position:0%
+we will most likely use bootstrap mainly
+ 
+
+00:05:07.919 --> 00:05:10.550 align:start position:0%
+we will most likely use bootstrap mainly
+and<00:05:08.340><c> Twig</c><00:05:08.759><c> for</c><00:05:09.000><c> our</c><00:05:09.180><c> templates</c><00:05:09.720><c> I'm</c><00:05:10.259><c> thinking</c>
+
+00:05:10.550 --> 00:05:10.560 align:start position:0%
+and Twig for our templates I'm thinking
+ 
+
+00:05:10.560 --> 00:05:13.550 align:start position:0%
+and Twig for our templates I'm thinking
+of<00:05:10.800><c> providing</c><00:05:11.280><c> the</c><00:05:11.580><c> UI</c><00:05:12.000><c> entirely</c><00:05:12.780><c> so</c><00:05:13.199><c> that</c><00:05:13.380><c> you</c>
+
+00:05:13.550 --> 00:05:13.560 align:start position:0%
+of providing the UI entirely so that you
+ 
+
+00:05:13.560 --> 00:05:15.110 align:start position:0%
+of providing the UI entirely so that you
+don't<00:05:13.740><c> have</c><00:05:13.919><c> to</c><00:05:14.100><c> worry</c><00:05:14.280><c> about</c><00:05:14.520><c> writing</c>
+
+00:05:15.110 --> 00:05:15.120 align:start position:0%
+don't have to worry about writing
+ 
+
+00:05:15.120 --> 00:05:17.510 align:start position:0%
+don't have to worry about writing
+JavaScript<00:05:15.600><c> or</c><00:05:15.840><c> HTML</c><00:05:16.440><c> CSS</c><00:05:16.800><c> because</c><00:05:17.160><c> this</c>
+
+00:05:17.510 --> 00:05:17.520 align:start position:0%
+JavaScript or HTML CSS because this
+ 
+
+00:05:17.520 --> 00:05:19.790 align:start position:0%
+JavaScript or HTML CSS because this
+course<00:05:17.699><c> is</c><00:05:18.060><c> all</c><00:05:18.240><c> about</c><00:05:18.419><c> PHP</c><00:05:19.020><c> I</c><00:05:19.500><c> will</c><00:05:19.680><c> just</c>
+
+00:05:19.790 --> 00:05:19.800 align:start position:0%
+course is all about PHP I will just
+ 
+
+00:05:19.800 --> 00:05:21.830 align:start position:0%
+course is all about PHP I will just
+leave<00:05:19.979><c> some</c><00:05:20.220><c> placeholders</c><00:05:20.940><c> in</c><00:05:21.240><c> the</c><00:05:21.419><c> templates</c>
+
+00:05:21.830 --> 00:05:21.840 align:start position:0%
+leave some placeholders in the templates
+ 
+
+00:05:21.840 --> 00:05:24.110 align:start position:0%
+leave some placeholders in the templates
+that<00:05:22.139><c> can</c><00:05:22.320><c> be</c><00:05:22.500><c> filled</c><00:05:22.860><c> in</c><00:05:22.979><c> so</c><00:05:23.280><c> that</c><00:05:23.580><c> we</c><00:05:23.940><c> can</c>
+
+00:05:24.110 --> 00:05:24.120 align:start position:0%
+that can be filled in so that we can
+ 
+
+00:05:24.120 --> 00:05:26.990 align:start position:0%
+that can be filled in so that we can
+focus<00:05:24.539><c> on</c><00:05:24.960><c> PHP</c><00:05:25.500><c> as</c><00:05:25.919><c> I</c><00:05:26.100><c> mentioned</c><00:05:26.340><c> this</c><00:05:26.759><c> course</c>
+
+00:05:26.990 --> 00:05:27.000 align:start position:0%
+focus on PHP as I mentioned this course
+ 
+
+00:05:27.000 --> 00:05:29.390 align:start position:0%
+focus on PHP as I mentioned this course
+is<00:05:27.300><c> all</c><00:05:27.479><c> about</c><00:05:27.600><c> PHP</c><00:05:28.259><c> and</c><00:05:28.680><c> I</c><00:05:28.860><c> don't</c><00:05:28.979><c> want</c><00:05:29.220><c> to</c>
+
+00:05:29.390 --> 00:05:29.400 align:start position:0%
+is all about PHP and I don't want to
+ 
+
+00:05:29.400 --> 00:05:31.490 align:start position:0%
+is all about PHP and I don't want to
+spend<00:05:29.699><c> a</c><00:05:29.880><c> lot</c><00:05:30.000><c> of</c><00:05:30.120><c> time</c><00:05:30.300><c> writing</c><00:05:30.840><c> markup</c><00:05:31.259><c> or</c>
+
+00:05:31.490 --> 00:05:31.500 align:start position:0%
+spend a lot of time writing markup or
+ 
+
+00:05:31.500 --> 00:05:33.590 align:start position:0%
+spend a lot of time writing markup or
+JavaScript<00:05:31.979><c> within</c><00:05:32.580><c> the</c><00:05:32.759><c> videos</c><00:05:32.940><c> so</c><00:05:33.419><c> I'll</c>
+
+00:05:33.590 --> 00:05:33.600 align:start position:0%
+JavaScript within the videos so I'll
+ 
+
+00:05:33.600 --> 00:05:35.930 align:start position:0%
+JavaScript within the videos so I'll
+probably<00:05:33.900><c> do</c><00:05:34.380><c> those</c><00:05:34.680><c> kind</c><00:05:34.860><c> of</c><00:05:34.979><c> stuff</c><00:05:35.280><c> off</c><00:05:35.699><c> the</c>
+
+00:05:35.930 --> 00:05:35.940 align:start position:0%
+probably do those kind of stuff off the
+ 
+
+00:05:35.940 --> 00:05:38.210 align:start position:0%
+probably do those kind of stuff off the
+recording<00:05:36.360><c> and</c><00:05:36.660><c> provide</c><00:05:37.020><c> them</c><00:05:37.259><c> to</c><00:05:37.500><c> you</c><00:05:37.620><c> in</c><00:05:38.039><c> the</c>
+
+00:05:38.210 --> 00:05:38.220 align:start position:0%
+recording and provide them to you in the
+ 
+
+00:05:38.220 --> 00:05:40.129 align:start position:0%
+recording and provide them to you in the
+repository<00:05:38.759><c> for</c><00:05:39.120><c> the</c><00:05:39.300><c> appropriate</c><00:05:39.720><c> lesson</c>
+
+00:05:40.129 --> 00:05:40.139 align:start position:0%
+repository for the appropriate lesson
+ 
+
+00:05:40.139 --> 00:05:42.529 align:start position:0%
+repository for the appropriate lesson
+now<00:05:40.560><c> speaking</c><00:05:40.919><c> of</c><00:05:41.100><c> the</c><00:05:41.280><c> repository</c><00:05:41.880><c> the</c><00:05:42.360><c> link</c>
+
+00:05:42.529 --> 00:05:42.539 align:start position:0%
+now speaking of the repository the link
+ 
+
+00:05:42.539 --> 00:05:44.510 align:start position:0%
+now speaking of the repository the link
+to<00:05:42.720><c> the</c><00:05:42.840><c> repo</c><00:05:43.259><c> is</c><00:05:43.500><c> in</c><00:05:43.740><c> the</c><00:05:43.860><c> description</c><00:05:44.160><c> of</c>
+
+00:05:44.510 --> 00:05:44.520 align:start position:0%
+to the repo is in the description of
+ 
+
+00:05:44.520 --> 00:05:45.950 align:start position:0%
+to the repo is in the description of
+this<00:05:44.699><c> video</c><00:05:44.940><c> and</c><00:05:45.419><c> it's</c><00:05:45.600><c> a</c><00:05:45.840><c> different</c>
+
+00:05:45.950 --> 00:05:45.960 align:start position:0%
+this video and it's a different
+ 
+
+00:05:45.960 --> 00:05:47.990 align:start position:0%
+this video and it's a different
+repository<00:05:46.800><c> than</c><00:05:47.160><c> the</c><00:05:47.400><c> one</c><00:05:47.520><c> we've</c><00:05:47.820><c> been</c>
+
+00:05:47.990 --> 00:05:48.000 align:start position:0%
+repository than the one we've been
+ 
+
+00:05:48.000 --> 00:05:50.270 align:start position:0%
+repository than the one we've been
+playing<00:05:48.180><c> around</c><00:05:48.479><c> throughout</c><00:05:49.199><c> the</c><00:05:49.380><c> series</c><00:05:49.560><c> the</c>
+
+00:05:50.270 --> 00:05:50.280 align:start position:0%
+playing around throughout the series the
+ 
+
+00:05:50.280 --> 00:05:52.790 align:start position:0%
+playing around throughout the series the
+main<00:05:50.460><c> branch</c><00:05:50.940><c> of</c><00:05:51.240><c> the</c><00:05:51.419><c> repo</c><00:05:51.840><c> will</c><00:05:52.139><c> always</c><00:05:52.440><c> be</c>
+
+00:05:52.790 --> 00:05:52.800 align:start position:0%
+main branch of the repo will always be
+ 
+
+00:05:52.800 --> 00:05:55.249 align:start position:0%
+main branch of the repo will always be
+the<00:05:53.160><c> latest</c><00:05:53.340><c> version</c><00:05:53.820><c> of</c><00:05:54.360><c> the</c><00:05:54.539><c> app</c><00:05:54.720><c> that</c><00:05:55.080><c> we'll</c>
+
+00:05:55.249 --> 00:05:55.259 align:start position:0%
+the latest version of the app that we'll
+ 
+
+00:05:55.259 --> 00:05:57.469 align:start position:0%
+the latest version of the app that we'll
+be<00:05:55.380><c> building</c><00:05:55.620><c> and</c><00:05:56.100><c> individual</c><00:05:56.639><c> branches</c><00:05:57.180><c> will</c>
+
+00:05:57.469 --> 00:05:57.479 align:start position:0%
+be building and individual branches will
+ 
+
+00:05:57.479 --> 00:06:00.050 align:start position:0%
+be building and individual branches will
+be<00:05:57.660><c> named</c><00:05:58.080><c> after</c><00:05:58.500><c> the</c><00:05:58.919><c> lesson</c><00:05:59.280><c> number</c><00:05:59.520><c> which</c>
+
+00:06:00.050 --> 00:06:00.060 align:start position:0%
+be named after the lesson number which
+ 
+
+00:06:00.060 --> 00:06:02.390 align:start position:0%
+be named after the lesson number which
+will<00:06:00.300><c> contain</c><00:06:00.720><c> the</c><00:06:01.080><c> changes</c><00:06:01.560><c> specific</c><00:06:02.039><c> to</c>
+
+00:06:02.390 --> 00:06:02.400 align:start position:0%
+will contain the changes specific to
+ 
+
+00:06:02.400 --> 00:06:04.070 align:start position:0%
+will contain the changes specific to
+that<00:06:02.580><c> lesson</c><00:06:03.000><c> so</c><00:06:03.240><c> if</c><00:06:03.419><c> you</c><00:06:03.539><c> want</c><00:06:03.720><c> to</c><00:06:03.840><c> follow</c>
+
+00:06:04.070 --> 00:06:04.080 align:start position:0%
+that lesson so if you want to follow
+ 
+
+00:06:04.080 --> 00:06:06.409 align:start position:0%
+that lesson so if you want to follow
+along<00:06:04.500><c> step</c><00:06:04.800><c> by</c><00:06:04.979><c> step</c><00:06:05.160><c> up</c><00:06:05.639><c> then</c><00:06:05.940><c> you</c><00:06:06.120><c> should</c><00:06:06.300><c> be</c>
+
+00:06:06.409 --> 00:06:06.419 align:start position:0%
+along step by step up then you should be
+ 
+
+00:06:06.419 --> 00:06:08.810 align:start position:0%
+along step by step up then you should be
+using<00:06:06.840><c> the</c><00:06:07.199><c> branches</c><00:06:07.680><c> named</c><00:06:08.220><c> after</c><00:06:08.520><c> the</c>
+
+00:06:08.810 --> 00:06:08.820 align:start position:0%
+using the branches named after the
+ 
+
+00:06:08.820 --> 00:06:10.430 align:start position:0%
+using the branches named after the
+lesson<00:06:09.180><c> that</c><00:06:09.300><c> you're</c><00:06:09.479><c> watching</c><00:06:09.900><c> and</c><00:06:10.259><c> of</c>
+
+00:06:10.430 --> 00:06:10.440 align:start position:0%
+lesson that you're watching and of
+ 
+
+00:06:10.440 --> 00:06:12.529 align:start position:0%
+lesson that you're watching and of
+course<00:06:10.620><c> each</c><00:06:11.039><c> lesson</c><00:06:11.460><c> will</c><00:06:11.699><c> have</c><00:06:11.880><c> the</c><00:06:12.120><c> link</c><00:06:12.240><c> to</c>
+
+00:06:12.529 --> 00:06:12.539 align:start position:0%
+course each lesson will have the link to
+ 
+
+00:06:12.539 --> 00:06:14.990 align:start position:0%
+course each lesson will have the link to
+the<00:06:12.720><c> repo</c><00:06:13.080><c> in</c><00:06:13.440><c> the</c><00:06:13.560><c> description</c><00:06:13.860><c> otherwise</c><00:06:14.639><c> if</c>
+
+00:06:14.990 --> 00:06:15.000 align:start position:0%
+the repo in the description otherwise if
+ 
+
+00:06:15.000 --> 00:06:16.730 align:start position:0%
+the repo in the description otherwise if
+you<00:06:15.180><c> just</c><00:06:15.360><c> want</c><00:06:15.539><c> to</c><00:06:15.660><c> get</c><00:06:15.900><c> the</c><00:06:16.139><c> latest</c><00:06:16.320><c> version</c>
+
+00:06:16.730 --> 00:06:16.740 align:start position:0%
+you just want to get the latest version
+ 
+
+00:06:16.740 --> 00:06:18.950 align:start position:0%
+you just want to get the latest version
+of<00:06:17.100><c> the</c><00:06:17.340><c> app</c><00:06:17.460><c> you</c><00:06:17.820><c> can</c><00:06:17.940><c> use</c><00:06:18.120><c> the</c><00:06:18.419><c> main</c><00:06:18.600><c> branch</c>
+
+00:06:18.950 --> 00:06:18.960 align:start position:0%
+of the app you can use the main branch
+ 
+
+00:06:18.960 --> 00:06:21.290 align:start position:0%
+of the app you can use the main branch
+which<00:06:19.259><c> will</c><00:06:19.500><c> always</c><00:06:19.680><c> contain</c><00:06:20.280><c> the</c><00:06:20.580><c> up-to-date</c>
+
+00:06:21.290 --> 00:06:21.300 align:start position:0%
+which will always contain the up-to-date
+ 
+
+00:06:21.300 --> 00:06:23.450 align:start position:0%
+which will always contain the up-to-date
+version<00:06:21.660><c> of</c><00:06:22.139><c> the</c><00:06:22.319><c> app</c><00:06:22.440><c> the</c><00:06:22.919><c> final</c><00:06:23.100><c> version</c>
+
+00:06:23.450 --> 00:06:23.460 align:start position:0%
+version of the app the final version
+ 
+
+00:06:23.460 --> 00:06:25.610 align:start position:0%
+version of the app the final version
+that<00:06:23.819><c> will</c><00:06:24.000><c> deploy</c><00:06:24.360><c> to</c><00:06:24.539><c> production</c><00:06:25.020><c> will</c><00:06:25.440><c> be</c>
+
+00:06:25.610 --> 00:06:25.620 align:start position:0%
+that will deploy to production will be
+ 
+
+00:06:25.620 --> 00:06:27.529 align:start position:0%
+that will deploy to production will be
+the<00:06:25.919><c> main</c><00:06:26.100><c> branch</c><00:06:26.460><c> something</c><00:06:27.000><c> I</c><00:06:27.300><c> want</c><00:06:27.419><c> to</c>
+
+00:06:27.529 --> 00:06:27.539 align:start position:0%
+the main branch something I want to
+ 
+
+00:06:27.539 --> 00:06:29.450 align:start position:0%
+the main branch something I want to
+mention<00:06:27.840><c> is</c><00:06:28.319><c> that</c><00:06:28.620><c> there</c><00:06:28.860><c> are</c><00:06:29.039><c> many</c><00:06:29.220><c> different</c>
+
+00:06:29.450 --> 00:06:29.460 align:start position:0%
+mention is that there are many different
+ 
+
+00:06:29.460 --> 00:06:32.090 align:start position:0%
+mention is that there are many different
+ways<00:06:29.940><c> of</c><00:06:30.060><c> implementing</c><00:06:30.660><c> and</c><00:06:30.960><c> doing</c><00:06:31.199><c> things</c><00:06:31.620><c> so</c>
+
+00:06:32.090 --> 00:06:32.100 align:start position:0%
+ways of implementing and doing things so
+ 
+
+00:06:32.100 --> 00:06:34.370 align:start position:0%
+ways of implementing and doing things so
+the<00:06:32.280><c> way</c><00:06:32.460><c> that</c><00:06:32.699><c> I</c><00:06:32.940><c> will</c><00:06:33.120><c> do</c><00:06:33.360><c> it</c><00:06:33.539><c> does</c><00:06:33.900><c> not</c><00:06:34.139><c> mean</c>
+
+00:06:34.370 --> 00:06:34.380 align:start position:0%
+the way that I will do it does not mean
+ 
+
+00:06:34.380 --> 00:06:37.189 align:start position:0%
+the way that I will do it does not mean
+is<00:06:34.860><c> the</c><00:06:35.100><c> only</c><00:06:35.280><c> way</c><00:06:35.580><c> you</c><00:06:36.060><c> can</c><00:06:36.120><c> apply</c><00:06:36.539><c> your</c><00:06:37.020><c> own</c>
+
+00:06:37.189 --> 00:06:37.199 align:start position:0%
+is the only way you can apply your own
+ 
+
+00:06:37.199 --> 00:06:39.830 align:start position:0%
+is the only way you can apply your own
+methods<00:06:37.800><c> and</c><00:06:38.340><c> do</c><00:06:38.520><c> things</c><00:06:38.819><c> in</c><00:06:39.240><c> your</c><00:06:39.419><c> own</c><00:06:39.600><c> way</c>
+
+00:06:39.830 --> 00:06:39.840 align:start position:0%
+methods and do things in your own way
+ 
+
+00:06:39.840 --> 00:06:42.170 align:start position:0%
+methods and do things in your own way
+which<00:06:40.259><c> is</c><00:06:40.500><c> completely</c><00:06:40.860><c> fine</c><00:06:41.220><c> and</c><00:06:41.759><c> I</c><00:06:42.000><c> actually</c>
+
+00:06:42.170 --> 00:06:42.180 align:start position:0%
+which is completely fine and I actually
+ 
+
+00:06:42.180 --> 00:06:44.749 align:start position:0%
+which is completely fine and I actually
+encourage<00:06:42.900><c> you</c><00:06:43.020><c> to</c><00:06:43.380><c> do</c><00:06:43.560><c> so</c><00:06:43.800><c> play</c><00:06:44.280><c> with</c><00:06:44.520><c> it</c>
+
+00:06:44.749 --> 00:06:44.759 align:start position:0%
+encourage you to do so play with it
+ 
+
+00:06:44.759 --> 00:06:47.270 align:start position:0%
+encourage you to do so play with it
+break<00:06:45.060><c> it</c><00:06:45.300><c> fix</c><00:06:45.660><c> it</c><00:06:45.900><c> and</c><00:06:46.259><c> learn</c><00:06:46.440><c> it</c><00:06:46.680><c> that's</c><00:06:47.039><c> the</c>
+
+00:06:47.270 --> 00:06:47.280 align:start position:0%
+break it fix it and learn it that's the
+ 
+
+00:06:47.280 --> 00:06:49.850 align:start position:0%
+break it fix it and learn it that's the
+best<00:06:47.460><c> way</c><00:06:47.699><c> to</c><00:06:48.000><c> learn</c><00:06:48.180><c> in</c><00:06:48.600><c> my</c><00:06:48.780><c> opinion</c><00:06:49.139><c> so</c><00:06:49.620><c> this</c>
+
+00:06:49.850 --> 00:06:49.860 align:start position:0%
+best way to learn in my opinion so this
+ 
+
+00:06:49.860 --> 00:06:51.710 align:start position:0%
+best way to learn in my opinion so this
+is<00:06:49.979><c> it</c><00:06:50.160><c> if</c><00:06:50.400><c> you're</c><00:06:50.580><c> excited</c><00:06:51.000><c> about</c><00:06:51.240><c> this</c>
+
+00:06:51.710 --> 00:06:51.720 align:start position:0%
+is it if you're excited about this
+ 
+
+00:06:51.720 --> 00:06:54.050 align:start position:0%
+is it if you're excited about this
+project<00:06:51.900><c> and</c><00:06:52.380><c> like</c><00:06:52.680><c> my</c><00:06:52.979><c> content</c><00:06:53.340><c> please</c><00:06:53.699><c> smash</c>
+
+00:06:54.050 --> 00:06:54.060 align:start position:0%
+project and like my content please smash
+ 
+
+00:06:54.060 --> 00:06:55.790 align:start position:0%
+project and like my content please smash
+the<00:06:54.180><c> like</c><00:06:54.360><c> button</c><00:06:54.720><c> and</c><00:06:54.840><c> subscribe</c><00:06:55.380><c> to</c><00:06:55.620><c> the</c>
+
+00:06:55.790 --> 00:06:55.800 align:start position:0%
+the like button and subscribe to the
+ 
+
+00:06:55.800 --> 00:06:57.830 align:start position:0%
+the like button and subscribe to the
+channel<00:06:55.919><c> it</c><00:06:56.400><c> will</c><00:06:56.580><c> really</c><00:06:56.759><c> help</c><00:06:57.000><c> me</c><00:06:57.180><c> out</c><00:06:57.479><c> with</c>
+
+00:06:57.830 --> 00:06:57.840 align:start position:0%
+channel it will really help me out with
+ 
+
+00:06:57.840 --> 00:06:59.870 align:start position:0%
+channel it will really help me out with
+YouTube's<00:06:58.380><c> algorithm</c><00:06:58.800><c> also</c><00:06:59.280><c> make</c><00:06:59.580><c> sure</c><00:06:59.699><c> to</c>
+
+00:06:59.870 --> 00:06:59.880 align:start position:0%
+YouTube's algorithm also make sure to
+ 
+
+00:06:59.880 --> 00:07:01.730 align:start position:0%
+YouTube's algorithm also make sure to
+hit<00:07:00.060><c> the</c><00:07:00.240><c> Bell</c><00:07:00.360><c> notification</c><00:07:00.900><c> icon</c><00:07:01.319><c> so</c><00:07:01.560><c> that</c>
+
+00:07:01.730 --> 00:07:01.740 align:start position:0%
+hit the Bell notification icon so that
+ 
+
+00:07:01.740 --> 00:07:03.830 align:start position:0%
+hit the Bell notification icon so that
+you<00:07:01.919><c> get</c><00:07:02.039><c> notified</c><00:07:02.400><c> when</c><00:07:02.880><c> new</c><00:07:03.120><c> videos</c><00:07:03.360><c> are</c>
+
+00:07:03.830 --> 00:07:03.840 align:start position:0%
+you get notified when new videos are
+ 
+
+00:07:03.840 --> 00:07:05.689 align:start position:0%
+you get notified when new videos are
+published<00:07:04.319><c> you</c><00:07:04.620><c> can</c><00:07:04.740><c> also</c><00:07:04.919><c> follow</c><00:07:05.100><c> follow</c><00:07:05.460><c> me</c>
+
+00:07:05.689 --> 00:07:05.699 align:start position:0%
+published you can also follow follow me
+ 
+
+00:07:05.699 --> 00:07:07.730 align:start position:0%
+published you can also follow follow me
+on<00:07:05.880><c> Twitter</c><00:07:06.060><c> because</c><00:07:06.419><c> I</c><00:07:06.780><c> post</c><00:07:06.960><c> updates</c><00:07:07.440><c> there</c>
+
+00:07:07.730 --> 00:07:07.740 align:start position:0%
+on Twitter because I post updates there
+ 
+
+00:07:07.740 --> 00:07:10.010 align:start position:0%
+on Twitter because I post updates there
+as<00:07:07.979><c> well</c><00:07:08.160><c> and</c><00:07:08.580><c> it's</c><00:07:08.759><c> just</c><00:07:08.940><c> a</c><00:07:09.120><c> good</c><00:07:09.240><c> way</c><00:07:09.479><c> to</c><00:07:09.780><c> see</c>
+
+00:07:10.010 --> 00:07:10.020 align:start position:0%
+as well and it's just a good way to see
+ 
+
+00:07:10.020 --> 00:07:11.930 align:start position:0%
+as well and it's just a good way to see
+what<00:07:10.259><c> I'm</c><00:07:10.440><c> up</c><00:07:10.620><c> to</c><00:07:10.740><c> and</c><00:07:11.100><c> what</c><00:07:11.280><c> I'm</c><00:07:11.460><c> working</c><00:07:11.639><c> on</c>
+
+00:07:11.930 --> 00:07:11.940 align:start position:0%
+what I'm up to and what I'm working on
+ 
+
+00:07:11.940 --> 00:07:14.450 align:start position:0%
+what I'm up to and what I'm working on
+next<00:07:12.180><c> as</c><00:07:12.780><c> always</c><00:07:12.960><c> please</c><00:07:13.440><c> feel</c><00:07:13.740><c> free</c><00:07:13.919><c> to</c><00:07:14.220><c> post</c>
+
+00:07:14.450 --> 00:07:14.460 align:start position:0%
+next as always please feel free to post
+ 
+
+00:07:14.460 --> 00:07:17.029 align:start position:0%
+next as always please feel free to post
+any<00:07:14.759><c> questions</c><00:07:15.120><c> concerns</c><00:07:16.020><c> or</c><00:07:16.259><c> feedback</c><00:07:16.680><c> down</c>
+
+00:07:17.029 --> 00:07:17.039 align:start position:0%
+any questions concerns or feedback down
+ 
+
+00:07:17.039 --> 00:07:19.249 align:start position:0%
+any questions concerns or feedback down
+in<00:07:17.280><c> the</c><00:07:17.460><c> comments</c><00:07:17.819><c> so</c><00:07:18.300><c> thank</c><00:07:18.539><c> you</c><00:07:18.660><c> so</c><00:07:18.840><c> much</c><00:07:18.960><c> for</c>
+
+00:07:19.249 --> 00:07:19.259 align:start position:0%
+in the comments so thank you so much for
+ 
+
+00:07:19.259 --> 00:07:21.469 align:start position:0%
+in the comments so thank you so much for
+watching<00:07:19.560><c> and</c><00:07:19.919><c> thank</c><00:07:20.220><c> you</c><00:07:20.340><c> again</c><00:07:20.520><c> for</c><00:07:21.060><c> all</c><00:07:21.300><c> of</c>
+
+00:07:21.469 --> 00:07:21.479 align:start position:0%
+watching and thank you again for all of
+ 
+
+00:07:21.479 --> 00:07:23.210 align:start position:0%
+watching and thank you again for all of
+your<00:07:21.660><c> support</c><00:07:21.900><c> I'll</c><00:07:22.440><c> see</c><00:07:22.680><c> you</c><00:07:22.800><c> in</c><00:07:22.919><c> the</c><00:07:23.039><c> next</c>
+
+00:07:23.210 --> 00:07:23.220 align:start position:0%
+your support I'll see you in the next
+ 
+
+00:07:23.220 --> 00:07:25.189 align:start position:0%
+your support I'll see you in the next
+video<00:07:23.460><c> where</c><00:07:23.819><c> we'll</c><00:07:24.060><c> begin</c><00:07:24.240><c> working</c><00:07:24.720><c> on</c><00:07:25.020><c> the</c>
+
+00:07:25.189 --> 00:07:25.199 align:start position:0%
+video where we'll begin working on the
+ 
+
+00:07:25.199 --> 00:07:25.670 align:start position:0%
+video where we'll begin working on the
+project
+
+00:07:25.670 --> 00:07:25.680 align:start position:0%
+project
+ 
+
+00:07:25.680 --> 00:07:28.749 align:start position:0%
+project
+[Music]
+

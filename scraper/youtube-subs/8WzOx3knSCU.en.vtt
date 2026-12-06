@@ -1,0 +1,3872 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.179 --> 00:00:05.650 align:start position:0%
+ 
+foreign
+
+00:00:05.650 --> 00:00:05.660 align:start position:0%
+ 
+ 
+
+00:00:05.660 --> 00:00:10.190 align:start position:0%
+ 
+request<00:00:06.660><c> forgery</c><00:00:07.440><c> AKA</c><00:00:08.240><c> csrf</c><00:00:09.240><c> let's</c><00:00:09.780><c> dive</c><00:00:10.019><c> into</c>
+
+00:00:10.190 --> 00:00:10.200 align:start position:0%
+request forgery AKA csrf let's dive into
+ 
+
+00:00:10.200 --> 00:00:13.070 align:start position:0%
+request forgery AKA csrf let's dive into
+it<00:00:10.500><c> and</c><00:00:10.860><c> learn</c><00:00:11.040><c> what</c><00:00:11.400><c> csrf</c><00:00:12.059><c> is</c><00:00:12.300><c> and</c><00:00:12.660><c> how</c><00:00:12.960><c> to</c>
+
+00:00:13.070 --> 00:00:13.080 align:start position:0%
+it and learn what csrf is and how to
+ 
+
+00:00:13.080 --> 00:00:15.890 align:start position:0%
+it and learn what csrf is and how to
+protect<00:00:13.440><c> our</c><00:00:13.740><c> application</c><00:00:14.280><c> against</c><00:00:14.900><c> csrf</c>
+
+00:00:15.890 --> 00:00:15.900 align:start position:0%
+protect our application against csrf
+ 
+
+00:00:15.900 --> 00:00:18.550 align:start position:0%
+protect our application against csrf
+attacks<00:00:16.440><c> the</c><00:00:16.800><c> formal</c><00:00:17.160><c> definition</c><00:00:17.400><c> from</c><00:00:18.000><c> the</c>
+
+00:00:18.550 --> 00:00:18.560 align:start position:0%
+attacks the formal definition from the
+ 
+
+00:00:18.560 --> 00:00:21.769 align:start position:0%
+attacks the formal definition from the
+owasp.org<00:00:19.560><c> states</c><00:00:19.920><c> that</c><00:00:20.279><c> csrf</c><00:00:21.000><c> is</c><00:00:21.359><c> an</c><00:00:21.539><c> attack</c>
+
+00:00:21.769 --> 00:00:21.779 align:start position:0%
+owasp.org states that csrf is an attack
+ 
+
+00:00:21.779 --> 00:00:24.349 align:start position:0%
+owasp.org states that csrf is an attack
+that<00:00:22.199><c> forces</c><00:00:22.740><c> an</c><00:00:23.039><c> end</c><00:00:23.160><c> user</c><00:00:23.640><c> to</c><00:00:23.880><c> execute</c>
+
+00:00:24.349 --> 00:00:24.359 align:start position:0%
+that forces an end user to execute
+ 
+
+00:00:24.359 --> 00:00:27.109 align:start position:0%
+that forces an end user to execute
+unwanted<00:00:25.080><c> actions</c><00:00:25.500><c> on</c><00:00:25.800><c> a</c><00:00:26.039><c> web</c><00:00:26.160><c> application</c><00:00:26.699><c> in</c>
+
+00:00:27.109 --> 00:00:27.119 align:start position:0%
+unwanted actions on a web application in
+ 
+
+00:00:27.119 --> 00:00:28.970 align:start position:0%
+unwanted actions on a web application in
+which<00:00:27.359><c> they're</c><00:00:27.720><c> currently</c><00:00:28.199><c> authenticated</c>
+
+00:00:28.970 --> 00:00:28.980 align:start position:0%
+which they're currently authenticated
+ 
+
+00:00:28.980 --> 00:00:31.250 align:start position:0%
+which they're currently authenticated
+With<00:00:29.519><c> a</c><00:00:29.699><c> Little</c><00:00:29.880><c> Help</c><00:00:30.119><c> of</c><00:00:30.359><c> social</c><00:00:30.599><c> engineering</c>
+
+00:00:31.250 --> 00:00:31.260 align:start position:0%
+With a Little Help of social engineering
+ 
+
+00:00:31.260 --> 00:00:34.430 align:start position:0%
+With a Little Help of social engineering
+such<00:00:31.679><c> as</c><00:00:31.800><c> sending</c><00:00:32.340><c> a</c><00:00:32.460><c> link</c><00:00:32.759><c> via</c><00:00:33.360><c> email</c><00:00:33.660><c> or</c><00:00:34.079><c> chat</c>
+
+00:00:34.430 --> 00:00:34.440 align:start position:0%
+such as sending a link via email or chat
+ 
+
+00:00:34.440 --> 00:00:36.950 align:start position:0%
+such as sending a link via email or chat
+an<00:00:34.800><c> attacker</c><00:00:35.219><c> May</c><00:00:35.460><c> trick</c><00:00:35.820><c> the</c><00:00:36.000><c> users</c><00:00:36.360><c> of</c><00:00:36.600><c> a</c><00:00:36.840><c> web</c>
+
+00:00:36.950 --> 00:00:36.960 align:start position:0%
+an attacker May trick the users of a web
+ 
+
+00:00:36.960 --> 00:00:39.229 align:start position:0%
+an attacker May trick the users of a web
+application<00:00:37.500><c> into</c><00:00:37.800><c> executing</c><00:00:38.520><c> actions</c><00:00:39.000><c> of</c>
+
+00:00:39.229 --> 00:00:39.239 align:start position:0%
+application into executing actions of
+ 
+
+00:00:39.239 --> 00:00:41.930 align:start position:0%
+application into executing actions of
+the<00:00:39.480><c> attacker's</c><00:00:40.079><c> choosing</c><00:00:40.440><c> if</c><00:00:40.980><c> a</c><00:00:41.160><c> victim</c><00:00:41.460><c> is</c><00:00:41.760><c> a</c>
+
+00:00:41.930 --> 00:00:41.940 align:start position:0%
+the attacker's choosing if a victim is a
+ 
+
+00:00:41.940 --> 00:00:44.869 align:start position:0%
+the attacker's choosing if a victim is a
+normal<00:00:42.120><c> user</c><00:00:42.660><c> a</c><00:00:43.020><c> successful</c><00:00:43.379><c> csrf</c><00:00:44.100><c> attack</c><00:00:44.340><c> can</c>
+
+00:00:44.869 --> 00:00:44.879 align:start position:0%
+normal user a successful csrf attack can
+ 
+
+00:00:44.879 --> 00:00:47.750 align:start position:0%
+normal user a successful csrf attack can
+force<00:00:45.300><c> the</c><00:00:45.480><c> user</c><00:00:45.840><c> to</c><00:00:46.140><c> perform</c><00:00:46.440><c> State</c><00:00:47.160><c> changing</c>
+
+00:00:47.750 --> 00:00:47.760 align:start position:0%
+force the user to perform State changing
+ 
+
+00:00:47.760 --> 00:00:50.330 align:start position:0%
+force the user to perform State changing
+requests<00:00:48.480><c> like</c><00:00:49.020><c> transferring</c><00:00:49.860><c> funds</c>
+
+00:00:50.330 --> 00:00:50.340 align:start position:0%
+requests like transferring funds
+ 
+
+00:00:50.340 --> 00:00:52.430 align:start position:0%
+requests like transferring funds
+changing<00:00:50.940><c> their</c><00:00:51.180><c> email</c><00:00:51.420><c> address</c><00:00:51.719><c> and</c><00:00:52.200><c> so</c>
+
+00:00:52.430 --> 00:00:52.440 align:start position:0%
+changing their email address and so
+ 
+
+00:00:52.440 --> 00:00:54.529 align:start position:0%
+changing their email address and so
+forth<00:00:52.739><c> if</c><00:00:53.160><c> the</c><00:00:53.340><c> victim</c><00:00:53.640><c> is</c><00:00:53.820><c> an</c><00:00:54.000><c> administrative</c>
+
+00:00:54.529 --> 00:00:54.539 align:start position:0%
+forth if the victim is an administrative
+ 
+
+00:00:54.539 --> 00:00:57.590 align:start position:0%
+forth if the victim is an administrative
+account<00:00:54.960><c> csrf</c><00:00:55.920><c> can</c><00:00:56.280><c> compromise</c><00:00:56.879><c> the</c><00:00:57.239><c> entire</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+account csrf can compromise the entire
+ 
+
+00:00:57.600 --> 00:00:59.990 align:start position:0%
+account csrf can compromise the entire
+web<00:00:58.020><c> application</c><00:00:58.620><c> okay</c><00:00:59.160><c> so</c><00:00:59.520><c> that's</c><00:00:59.699><c> pretty</c>
+
+00:00:59.990 --> 00:01:00.000 align:start position:0%
+web application okay so that's pretty
+ 
+
+00:01:00.000 --> 00:01:02.930 align:start position:0%
+web application okay so that's pretty
+long<00:01:00.300><c> text</c><00:01:00.660><c> but</c><00:01:01.079><c> in</c><00:01:01.320><c> a</c><00:01:01.440><c> nutshell</c><00:01:01.800><c> a</c><00:01:02.280><c> csrf</c>
+
+00:01:02.930 --> 00:01:02.940 align:start position:0%
+long text but in a nutshell a csrf
+ 
+
+00:01:02.940 --> 00:01:05.210 align:start position:0%
+long text but in a nutshell a csrf
+attack<00:01:03.180><c> involves</c><00:01:03.960><c> a</c><00:01:04.260><c> request</c><00:01:04.619><c> that</c><00:01:04.860><c> was</c><00:01:05.040><c> made</c>
+
+00:01:05.210 --> 00:01:05.220 align:start position:0%
+attack involves a request that was made
+ 
+
+00:01:05.220 --> 00:01:08.450 align:start position:0%
+attack involves a request that was made
+made<00:01:05.760><c> on</c><00:01:06.060><c> user's</c><00:01:06.659><c> behalf</c><00:01:07.140><c> without</c><00:01:07.740><c> the</c><00:01:08.159><c> user</c>
+
+00:01:08.450 --> 00:01:08.460 align:start position:0%
+made on user's behalf without the user
+ 
+
+00:01:08.460 --> 00:01:10.670 align:start position:0%
+made on user's behalf without the user
+actually<00:01:08.700><c> intending</c><00:01:09.479><c> to</c><00:01:09.900><c> make</c><00:01:10.080><c> the</c><00:01:10.320><c> request</c>
+
+00:01:10.670 --> 00:01:10.680 align:start position:0%
+actually intending to make the request
+ 
+
+00:01:10.680 --> 00:01:13.730 align:start position:0%
+actually intending to make the request
+it's<00:01:11.220><c> a</c><00:01:11.460><c> forged</c><00:01:11.880><c> request</c><00:01:12.299><c> where</c><00:01:12.780><c> the</c><00:01:13.080><c> user</c><00:01:13.439><c> is</c>
+
+00:01:13.730 --> 00:01:13.740 align:start position:0%
+it's a forged request where the user is
+ 
+
+00:01:13.740 --> 00:01:16.609 align:start position:0%
+it's a forged request where the user is
+tricked<00:01:14.220><c> into</c><00:01:14.460><c> making</c><00:01:15.000><c> that</c><00:01:15.600><c> request</c><00:01:15.960><c> there</c>
+
+00:01:16.609 --> 00:01:16.619 align:start position:0%
+tricked into making that request there
+ 
+
+00:01:16.619 --> 00:01:19.250 align:start position:0%
+tricked into making that request there
+are<00:01:16.799><c> multiple</c><00:01:17.159><c> ways</c><00:01:17.700><c> requests</c><00:01:18.299><c> can</c><00:01:18.659><c> be</c><00:01:18.840><c> forged</c>
+
+00:01:19.250 --> 00:01:19.260 align:start position:0%
+are multiple ways requests can be forged
+ 
+
+00:01:19.260 --> 00:01:21.410 align:start position:0%
+are multiple ways requests can be forged
+for<00:01:19.560><c> example</c><00:01:19.860><c> via</c><00:01:20.400><c> men</c><00:01:20.700><c> in</c><00:01:20.880><c> the</c><00:01:21.000><c> middle</c><00:01:21.119><c> attack</c>
+
+00:01:21.410 --> 00:01:21.420 align:start position:0%
+for example via men in the middle attack
+ 
+
+00:01:21.420 --> 00:01:23.749 align:start position:0%
+for example via men in the middle attack
+a<00:01:21.780><c> JavaScript</c><00:01:22.259><c> code</c><00:01:22.560><c> being</c><00:01:22.860><c> injected</c><00:01:23.460><c> and</c>
+
+00:01:23.749 --> 00:01:23.759 align:start position:0%
+a JavaScript code being injected and
+ 
+
+00:01:23.759 --> 00:01:26.149 align:start position:0%
+a JavaScript code being injected and
+then<00:01:23.880><c> executed</c><00:01:24.479><c> within</c><00:01:24.900><c> the</c><00:01:25.020><c> site</c><00:01:25.200><c> via</c><00:01:25.680><c> xss</c>
+
+00:01:26.149 --> 00:01:26.159 align:start position:0%
+then executed within the site via xss
+ 
+
+00:01:26.159 --> 00:01:28.490 align:start position:0%
+then executed within the site via xss
+vulnerability<00:01:26.939><c> a</c><00:01:27.360><c> request</c><00:01:27.720><c> that</c><00:01:28.080><c> is</c><00:01:28.259><c> made</c>
+
+00:01:28.490 --> 00:01:28.500 align:start position:0%
+vulnerability a request that is made
+ 
+
+00:01:28.500 --> 00:01:30.590 align:start position:0%
+vulnerability a request that is made
+from<00:01:28.799><c> another</c><00:01:29.040><c> site</c><00:01:29.520><c> where</c><00:01:30.000><c> the</c><00:01:30.240><c> hacker</c>
+
+00:01:30.590 --> 00:01:30.600 align:start position:0%
+from another site where the hacker
+ 
+
+00:01:30.600 --> 00:01:32.690 align:start position:0%
+from another site where the hacker
+submits<00:01:31.080><c> a</c><00:01:31.200><c> request</c><00:01:31.500><c> to</c><00:01:31.799><c> the</c><00:01:31.920><c> Target</c><00:01:32.100><c> website</c>
+
+00:01:32.690 --> 00:01:32.700 align:start position:0%
+submits a request to the Target website
+ 
+
+00:01:32.700 --> 00:01:35.270 align:start position:0%
+submits a request to the Target website
+and<00:01:33.119><c> so</c><00:01:33.299><c> on</c><00:01:33.479><c> so</c><00:01:33.960><c> let's</c><00:01:34.140><c> talk</c><00:01:34.320><c> about</c><00:01:34.560><c> how</c>
+
+00:01:35.270 --> 00:01:35.280 align:start position:0%
+and so on so let's talk about how
+ 
+
+00:01:35.280 --> 00:01:38.690 align:start position:0%
+and so on so let's talk about how
+exactly<00:01:35.820><c> a</c><00:01:36.180><c> csrf</c><00:01:36.840><c> attack</c><00:01:37.140><c> is</c><00:01:37.560><c> constructed</c><00:01:38.159><c> and</c>
+
+00:01:38.690 --> 00:01:38.700 align:start position:0%
+exactly a csrf attack is constructed and
+ 
+
+00:01:38.700 --> 00:01:40.969 align:start position:0%
+exactly a csrf attack is constructed and
+how<00:01:38.939><c> it</c><00:01:39.119><c> works</c><00:01:39.420><c> as</c><00:01:39.840><c> you</c><00:01:40.020><c> know</c><00:01:40.140><c> when</c><00:01:40.500><c> we</c><00:01:40.740><c> make</c>
+
+00:01:40.969 --> 00:01:40.979 align:start position:0%
+how it works as you know when we make
+ 
+
+00:01:40.979 --> 00:01:43.490 align:start position:0%
+how it works as you know when we make
+requests<00:01:41.640><c> the</c><00:01:42.180><c> cookies</c><00:01:42.420><c> are</c><00:01:42.960><c> automatically</c>
+
+00:01:43.490 --> 00:01:43.500 align:start position:0%
+requests the cookies are automatically
+ 
+
+00:01:43.500 --> 00:01:45.710 align:start position:0%
+requests the cookies are automatically
+transmitted<00:01:44.159><c> via</c><00:01:44.579><c> the</c><00:01:44.759><c> header</c><00:01:45.119><c> which</c><00:01:45.479><c> can</c>
+
+00:01:45.710 --> 00:01:45.720 align:start position:0%
+transmitted via the header which can
+ 
+
+00:01:45.720 --> 00:01:48.109 align:start position:0%
+transmitted via the header which can
+also<00:01:46.079><c> include</c><00:01:46.560><c> the</c><00:01:46.979><c> session</c><00:01:47.159><c> cookies</c><00:01:47.579><c> that</c>
+
+00:01:48.109 --> 00:01:48.119 align:start position:0%
+also include the session cookies that
+ 
+
+00:01:48.119 --> 00:01:50.510 align:start position:0%
+also include the session cookies that
+could<00:01:48.299><c> be</c><00:01:48.540><c> used</c><00:01:48.780><c> for</c><00:01:49.140><c> authentication</c><00:01:49.799><c> now</c><00:01:50.280><c> if</c>
+
+00:01:50.510 --> 00:01:50.520 align:start position:0%
+could be used for authentication now if
+ 
+
+00:01:50.520 --> 00:01:52.730 align:start position:0%
+could be used for authentication now if
+the<00:01:50.700><c> user</c><00:01:51.060><c> is</c><00:01:51.240><c> already</c><00:01:51.479><c> authenticated</c><00:01:52.320><c> and</c>
+
+00:01:52.730 --> 00:01:52.740 align:start position:0%
+the user is already authenticated and
+ 
+
+00:01:52.740 --> 00:01:55.429 align:start position:0%
+the user is already authenticated and
+then<00:01:52.979><c> the</c><00:01:53.220><c> forged</c><00:01:53.640><c> request</c><00:01:54.000><c> is</c><00:01:54.360><c> made</c><00:01:54.720><c> even</c><00:01:55.140><c> if</c>
+
+00:01:55.429 --> 00:01:55.439 align:start position:0%
+then the forged request is made even if
+ 
+
+00:01:55.439 --> 00:01:57.710 align:start position:0%
+then the forged request is made even if
+it's<00:01:55.619><c> from</c><00:01:55.860><c> another</c><00:01:56.040><c> site</c><00:01:56.460><c> it</c><00:01:57.060><c> can</c><00:01:57.180><c> carry</c><00:01:57.540><c> over</c>
+
+00:01:57.710 --> 00:01:57.720 align:start position:0%
+it's from another site it can carry over
+ 
+
+00:01:57.720 --> 00:02:00.230 align:start position:0%
+it's from another site it can carry over
+the<00:01:58.200><c> same</c><00:01:58.380><c> session</c><00:01:58.619><c> cookie</c><00:01:59.280><c> which</c><00:01:59.579><c> lets</c><00:02:00.000><c> the</c>
+
+00:02:00.230 --> 00:02:00.240 align:start position:0%
+the same session cookie which lets the
+ 
+
+00:02:00.240 --> 00:02:02.450 align:start position:0%
+the same session cookie which lets the
+server<00:02:00.659><c> know</c><00:02:00.899><c> that</c><00:02:01.200><c> the</c><00:02:01.439><c> request</c><00:02:01.740><c> is</c><00:02:02.040><c> legit</c>
+
+00:02:02.450 --> 00:02:02.460 align:start position:0%
+server know that the request is legit
+ 
+
+00:02:02.460 --> 00:02:04.730 align:start position:0%
+server know that the request is legit
+and<00:02:02.700><c> the</c><00:02:02.939><c> user</c><00:02:03.240><c> is</c><00:02:03.420><c> authenticated</c><00:02:04.020><c> now</c><00:02:04.619><c> let's</c>
+
+00:02:04.730 --> 00:02:04.740 align:start position:0%
+and the user is authenticated now let's
+ 
+
+00:02:04.740 --> 00:02:07.190 align:start position:0%
+and the user is authenticated now let's
+look<00:02:04.860><c> at</c><00:02:04.979><c> this</c><00:02:05.159><c> simple</c><00:02:05.640><c> example</c><00:02:06.180><c> user</c><00:02:06.840><c> logs</c>
+
+00:02:07.190 --> 00:02:07.200 align:start position:0%
+look at this simple example user logs
+ 
+
+00:02:07.200 --> 00:02:09.589 align:start position:0%
+look at this simple example user logs
+into<00:02:07.380><c> a</c><00:02:07.680><c> website</c><00:02:07.979><c> it</c><00:02:08.459><c> can</c><00:02:08.580><c> be</c><00:02:08.759><c> a</c><00:02:08.940><c> bank</c><00:02:09.179><c> an</c>
+
+00:02:09.589 --> 00:02:09.599 align:start position:0%
+into a website it can be a bank an
+ 
+
+00:02:09.599 --> 00:02:11.390 align:start position:0%
+into a website it can be a bank an
+expense<00:02:09.959><c> tracker</c><00:02:10.500><c> like</c><00:02:10.739><c> the</c><00:02:10.920><c> one</c><00:02:11.039><c> that</c><00:02:11.280><c> we're</c>
+
+00:02:11.390 --> 00:02:11.400 align:start position:0%
+expense tracker like the one that we're
+ 
+
+00:02:11.400 --> 00:02:13.729 align:start position:0%
+expense tracker like the one that we're
+building<00:02:11.700><c> a</c><00:02:12.239><c> social</c><00:02:12.420><c> media</c><00:02:12.959><c> or</c><00:02:13.200><c> whatever</c><00:02:13.379><c> it</c>
+
+00:02:13.729 --> 00:02:13.739 align:start position:0%
+building a social media or whatever it
+ 
+
+00:02:13.739 --> 00:02:15.890 align:start position:0%
+building a social media or whatever it
+doesn't<00:02:13.860><c> matter</c><00:02:14.099><c> user</c><00:02:14.580><c> logs</c><00:02:15.000><c> into</c><00:02:15.120><c> some</c><00:02:15.660><c> web</c>
+
+00:02:15.890 --> 00:02:15.900 align:start position:0%
+doesn't matter user logs into some web
+ 
+
+00:02:15.900 --> 00:02:18.110 align:start position:0%
+doesn't matter user logs into some web
+application<00:02:16.440><c> the</c><00:02:17.040><c> attacker</c><00:02:17.459><c> then</c><00:02:17.700><c> tries</c><00:02:17.940><c> to</c>
+
+00:02:18.110 --> 00:02:18.120 align:start position:0%
+application the attacker then tries to
+ 
+
+00:02:18.120 --> 00:02:20.510 align:start position:0%
+application the attacker then tries to
+trick<00:02:18.480><c> the</c><00:02:18.599><c> user</c><00:02:18.959><c> into</c><00:02:19.260><c> clicking</c><00:02:19.800><c> a</c><00:02:19.920><c> link</c><00:02:20.160><c> that</c>
+
+00:02:20.510 --> 00:02:20.520 align:start position:0%
+trick the user into clicking a link that
+ 
+
+00:02:20.520 --> 00:02:22.670 align:start position:0%
+trick the user into clicking a link that
+contains<00:02:21.060><c> the</c><00:02:21.360><c> malicious</c><00:02:21.780><c> script</c><00:02:22.080><c> they</c><00:02:22.440><c> do</c>
+
+00:02:22.670 --> 00:02:22.680 align:start position:0%
+contains the malicious script they do
+ 
+
+00:02:22.680 --> 00:02:25.250 align:start position:0%
+contains the malicious script they do
+this<00:02:22.860><c> by</c><00:02:23.459><c> maybe</c><00:02:23.819><c> sending</c><00:02:24.300><c> an</c><00:02:24.480><c> email</c><00:02:24.720><c> something</c>
+
+00:02:25.250 --> 00:02:25.260 align:start position:0%
+this by maybe sending an email something
+ 
+
+00:02:25.260 --> 00:02:27.170 align:start position:0%
+this by maybe sending an email something
+like<00:02:25.560><c> hey</c><00:02:25.860><c> click</c><00:02:26.220><c> on</c><00:02:26.340><c> this</c><00:02:26.580><c> awesome</c><00:02:26.760><c> picture</c>
+
+00:02:27.170 --> 00:02:27.180 align:start position:0%
+like hey click on this awesome picture
+ 
+
+00:02:27.180 --> 00:02:30.050 align:start position:0%
+like hey click on this awesome picture
+or<00:02:27.660><c> look</c><00:02:27.900><c> you</c><00:02:28.440><c> want</c><00:02:28.680><c> a</c><00:02:28.860><c> new</c><00:02:29.040><c> planet</c><00:02:29.280><c> now</c><00:02:29.819><c> when</c>
+
+00:02:30.050 --> 00:02:30.060 align:start position:0%
+or look you want a new planet now when
+ 
+
+00:02:30.060 --> 00:02:32.449 align:start position:0%
+or look you want a new planet now when
+the<00:02:30.239><c> page</c><00:02:30.480><c> is</c><00:02:30.720><c> opened</c><00:02:31.200><c> the</c><00:02:31.560><c> malicious</c><00:02:32.040><c> script</c>
+
+00:02:32.449 --> 00:02:32.459 align:start position:0%
+the page is opened the malicious script
+ 
+
+00:02:32.459 --> 00:02:34.790 align:start position:0%
+the page is opened the malicious script
+is<00:02:32.940><c> executed</c><00:02:33.660><c> and</c><00:02:33.959><c> remember</c><00:02:34.200><c> that</c><00:02:34.560><c> the</c>
+
+00:02:34.790 --> 00:02:34.800 align:start position:0%
+is executed and remember that the
+ 
+
+00:02:34.800 --> 00:02:37.130 align:start position:0%
+is executed and remember that the
+attacker<00:02:35.280><c> does</c><00:02:35.520><c> not</c><00:02:35.640><c> have</c><00:02:35.879><c> to</c><00:02:36.120><c> make</c><00:02:36.420><c> a</c><00:02:36.660><c> user</c>
+
+00:02:37.130 --> 00:02:37.140 align:start position:0%
+attacker does not have to make a user
+ 
+
+00:02:37.140 --> 00:02:39.710 align:start position:0%
+attacker does not have to make a user
+perform<00:02:37.620><c> any</c><00:02:38.220><c> actions</c><00:02:38.819><c> to</c><00:02:39.060><c> execute</c><00:02:39.480><c> the</c>
+
+00:02:39.710 --> 00:02:39.720 align:start position:0%
+perform any actions to execute the
+ 
+
+00:02:39.720 --> 00:02:41.809 align:start position:0%
+perform any actions to execute the
+script<00:02:39.900><c> it</c><00:02:40.260><c> can</c><00:02:40.379><c> be</c><00:02:40.500><c> a</c><00:02:40.680><c> simple</c><00:02:40.860><c> Ajax</c><00:02:41.400><c> request</c>
+
+00:02:41.809 --> 00:02:41.819 align:start position:0%
+script it can be a simple Ajax request
+ 
+
+00:02:41.819 --> 00:02:44.390 align:start position:0%
+script it can be a simple Ajax request
+that<00:02:42.239><c> gets</c><00:02:42.660><c> triggered</c><00:02:43.260><c> as</c><00:02:43.620><c> soon</c><00:02:43.739><c> as</c><00:02:43.920><c> the</c><00:02:44.099><c> user</c>
+
+00:02:44.390 --> 00:02:44.400 align:start position:0%
+that gets triggered as soon as the user
+ 
+
+00:02:44.400 --> 00:02:47.150 align:start position:0%
+that gets triggered as soon as the user
+opens<00:02:44.879><c> the</c><00:02:45.000><c> page</c><00:02:45.239><c> so</c><00:02:45.780><c> what</c><00:02:46.019><c> can</c><00:02:46.200><c> we</c><00:02:46.379><c> do</c><00:02:46.560><c> and</c><00:02:46.920><c> how</c>
+
+00:02:47.150 --> 00:02:47.160 align:start position:0%
+opens the page so what can we do and how
+ 
+
+00:02:47.160 --> 00:02:50.030 align:start position:0%
+opens the page so what can we do and how
+can<00:02:47.340><c> we</c><00:02:47.580><c> mitigate</c><00:02:48.120><c> and</c><00:02:48.420><c> prevent</c><00:02:48.840><c> csrf</c><00:02:49.560><c> attacks</c>
+
+00:02:50.030 --> 00:02:50.040 align:start position:0%
+can we mitigate and prevent csrf attacks
+ 
+
+00:02:50.040 --> 00:02:53.089 align:start position:0%
+can we mitigate and prevent csrf attacks
+a<00:02:50.459><c> popular</c><00:02:50.760><c> and</c><00:02:51.180><c> a</c><00:02:51.360><c> recommended</c><00:02:51.900><c> method</c><00:02:52.440><c> is</c><00:02:52.860><c> to</c>
+
+00:02:53.089 --> 00:02:53.099 align:start position:0%
+a popular and a recommended method is to
+ 
+
+00:02:53.099 --> 00:02:55.610 align:start position:0%
+a popular and a recommended method is to
+use<00:02:53.340><c> a</c><00:02:53.580><c> synchronizer</c><00:02:54.300><c> token</c><00:02:54.840><c> pattern</c><00:02:55.200><c> which</c>
+
+00:02:55.610 --> 00:02:55.620 align:start position:0%
+use a synchronizer token pattern which
+ 
+
+00:02:55.620 --> 00:02:57.830 align:start position:0%
+use a synchronizer token pattern which
+we'll<00:02:55.800><c> look</c><00:02:55.980><c> into</c><00:02:56.220><c> in</c><00:02:56.819><c> this</c><00:02:57.000><c> video</c><00:02:57.180><c> basically</c>
+
+00:02:57.830 --> 00:02:57.840 align:start position:0%
+we'll look into in this video basically
+ 
+
+00:02:57.840 --> 00:03:00.290 align:start position:0%
+we'll look into in this video basically
+we<00:02:58.140><c> generate</c><00:02:58.500><c> a</c><00:02:58.739><c> token</c><00:02:59.099><c> on</c><00:02:59.400><c> the</c><00:02:59.519><c> server</c><00:02:59.879><c> either</c>
+
+00:03:00.290 --> 00:03:00.300 align:start position:0%
+we generate a token on the server either
+ 
+
+00:03:00.300 --> 00:03:03.470 align:start position:0%
+we generate a token on the server either
+for<00:03:00.780><c> each</c><00:03:00.959><c> request</c><00:03:01.379><c> or</c><00:03:01.920><c> per</c><00:03:02.280><c> page</c><00:03:02.700><c> load</c><00:03:03.120><c> per</c>
+
+00:03:03.470 --> 00:03:03.480 align:start position:0%
+for each request or per page load per
+ 
+
+00:03:03.480 --> 00:03:06.229 align:start position:0%
+for each request or per page load per
+request<00:03:03.959><c> might</c><00:03:04.319><c> be</c><00:03:04.560><c> Overkill</c><00:03:05.099><c> and</c><00:03:05.700><c> can</c><00:03:06.000><c> be</c>
+
+00:03:06.229 --> 00:03:06.239 align:start position:0%
+request might be Overkill and can be
+ 
+
+00:03:06.239 --> 00:03:08.630 align:start position:0%
+request might be Overkill and can be
+annoying<00:03:06.720><c> when</c><00:03:07.019><c> making</c><00:03:07.319><c> Ajax</c><00:03:08.040><c> requests</c>
+
+00:03:08.630 --> 00:03:08.640 align:start position:0%
+annoying when making Ajax requests
+ 
+
+00:03:08.640 --> 00:03:11.570 align:start position:0%
+annoying when making Ajax requests
+because<00:03:09.120><c> then</c><00:03:09.660><c> you</c><00:03:09.959><c> have</c><00:03:10.260><c> to</c><00:03:10.680><c> first</c><00:03:10.920><c> fetch</c><00:03:11.459><c> the</c>
+
+00:03:11.570 --> 00:03:11.580 align:start position:0%
+because then you have to first fetch the
+ 
+
+00:03:11.580 --> 00:03:13.850 align:start position:0%
+because then you have to first fetch the
+token<00:03:12.000><c> from</c><00:03:12.300><c> the</c><00:03:12.480><c> server</c><00:03:12.720><c> to</c><00:03:13.019><c> be</c><00:03:13.200><c> able</c><00:03:13.379><c> to</c><00:03:13.620><c> make</c>
+
+00:03:13.850 --> 00:03:13.860 align:start position:0%
+token from the server to be able to make
+ 
+
+00:03:13.860 --> 00:03:16.430 align:start position:0%
+token from the server to be able to make
+that<00:03:14.159><c> request</c><00:03:14.519><c> instead</c><00:03:15.360><c> we</c><00:03:15.659><c> could</c><00:03:15.840><c> have</c><00:03:16.140><c> the</c>
+
+00:03:16.430 --> 00:03:16.440 align:start position:0%
+that request instead we could have the
+ 
+
+00:03:16.440 --> 00:03:18.830 align:start position:0%
+that request instead we could have the
+token<00:03:16.800><c> be</c><00:03:16.980><c> generated</c><00:03:17.459><c> whenever</c><00:03:18.239><c> the</c><00:03:18.540><c> page</c>
+
+00:03:18.830 --> 00:03:18.840 align:start position:0%
+token be generated whenever the page
+ 
+
+00:03:18.840 --> 00:03:21.830 align:start position:0%
+token be generated whenever the page
+initially<00:03:19.500><c> loads</c><00:03:19.980><c> and</c><00:03:20.459><c> then</c><00:03:20.700><c> store</c><00:03:21.120><c> that</c><00:03:21.360><c> in</c><00:03:21.659><c> a</c>
+
+00:03:21.830 --> 00:03:21.840 align:start position:0%
+initially loads and then store that in a
+ 
+
+00:03:21.840 --> 00:03:24.530 align:start position:0%
+initially loads and then store that in a
+session<00:03:22.019><c> and</c><00:03:22.440><c> then</c><00:03:22.680><c> use</c><00:03:23.459><c> it</c><00:03:23.700><c> on</c><00:03:24.120><c> all</c><00:03:24.360><c> the</c>
+
+00:03:24.530 --> 00:03:24.540 align:start position:0%
+session and then use it on all the
+ 
+
+00:03:24.540 --> 00:03:26.809 align:start position:0%
+session and then use it on all the
+subsequent<00:03:25.080><c> requests</c><00:03:25.620><c> until</c><00:03:25.980><c> the</c><00:03:26.400><c> page</c><00:03:26.580><c> again</c>
+
+00:03:26.809 --> 00:03:26.819 align:start position:0%
+subsequent requests until the page again
+ 
+
+00:03:26.819 --> 00:03:29.030 align:start position:0%
+subsequent requests until the page again
+is<00:03:27.120><c> reloaded</c><00:03:27.659><c> or</c><00:03:27.900><c> maybe</c><00:03:28.080><c> the</c><00:03:28.319><c> token</c><00:03:28.739><c> or</c><00:03:28.920><c> the</c>
+
+00:03:29.030 --> 00:03:29.040 align:start position:0%
+is reloaded or maybe the token or the
+ 
+
+00:03:29.040 --> 00:03:31.009 align:start position:0%
+is reloaded or maybe the token or the
+session<00:03:29.280><c> expired</c><00:03:30.180><c> or</c><00:03:30.420><c> something</c><00:03:30.599><c> like</c><00:03:30.840><c> that</c>
+
+00:03:31.009 --> 00:03:31.019 align:start position:0%
+session expired or something like that
+ 
+
+00:03:31.019 --> 00:03:33.410 align:start position:0%
+session expired or something like that
+such<00:03:31.440><c> tokens</c><00:03:31.980><c> need</c><00:03:32.340><c> to</c><00:03:32.459><c> be</c><00:03:32.640><c> unique</c><00:03:33.060><c> and</c>
+
+00:03:33.410 --> 00:03:33.420 align:start position:0%
+such tokens need to be unique and
+ 
+
+00:03:33.420 --> 00:03:36.589 align:start position:0%
+such tokens need to be unique and
+unpredictable<00:03:34.080><c> and</c><00:03:34.739><c> no</c><00:03:34.980><c> md5</c><00:03:35.640><c> is</c><00:03:36.060><c> not</c><00:03:36.360><c> a</c><00:03:36.540><c> good</c>
+
+00:03:36.589 --> 00:03:36.599 align:start position:0%
+unpredictable and no md5 is not a good
+ 
+
+00:03:36.599 --> 00:03:38.930 align:start position:0%
+unpredictable and no md5 is not a good
+option<00:03:36.900><c> to</c><00:03:37.319><c> generate</c><00:03:37.739><c> these</c><00:03:38.040><c> tokens</c><00:03:38.400><c> then</c>
+
+00:03:38.930 --> 00:03:38.940 align:start position:0%
+option to generate these tokens then
+ 
+
+00:03:38.940 --> 00:03:41.809 align:start position:0%
+option to generate these tokens then
+when<00:03:39.360><c> we</c><00:03:39.659><c> make</c><00:03:39.840><c> the</c><00:03:40.140><c> requests</c><00:03:40.799><c> to</c><00:03:41.280><c> the</c><00:03:41.459><c> server</c>
+
+00:03:41.809 --> 00:03:41.819 align:start position:0%
+when we make the requests to the server
+ 
+
+00:03:41.819 --> 00:03:44.449 align:start position:0%
+when we make the requests to the server
+we<00:03:42.120><c> need</c><00:03:42.239><c> to</c><00:03:42.480><c> attach</c><00:03:42.900><c> the</c><00:03:43.260><c> generated</c><00:03:43.739><c> token</c><00:03:44.220><c> to</c>
+
+00:03:44.449 --> 00:03:44.459 align:start position:0%
+we need to attach the generated token to
+ 
+
+00:03:44.459 --> 00:03:46.850 align:start position:0%
+we need to attach the generated token to
+the<00:03:44.640><c> request</c><00:03:44.940><c> as</c><00:03:45.360><c> part</c><00:03:45.599><c> of</c><00:03:45.840><c> the</c><00:03:46.080><c> body</c><00:03:46.260><c> so</c><00:03:46.680><c> we</c>
+
+00:03:46.850 --> 00:03:46.860 align:start position:0%
+the request as part of the body so we
+ 
+
+00:03:46.860 --> 00:03:48.890 align:start position:0%
+the request as part of the body so we
+could<00:03:47.040><c> have</c><00:03:47.280><c> a</c><00:03:47.519><c> hidden</c><00:03:47.879><c> field</c><00:03:48.120><c> within</c><00:03:48.720><c> the</c>
+
+00:03:48.890 --> 00:03:48.900 align:start position:0%
+could have a hidden field within the
+ 
+
+00:03:48.900 --> 00:03:51.350 align:start position:0%
+could have a hidden field within the
+form<00:03:49.140><c> that</c><00:03:49.560><c> will</c><00:03:49.739><c> store</c><00:03:50.099><c> the</c><00:03:50.400><c> generated</c><00:03:50.879><c> token</c>
+
+00:03:51.350 --> 00:03:51.360 align:start position:0%
+form that will store the generated token
+ 
+
+00:03:51.360 --> 00:03:53.570 align:start position:0%
+form that will store the generated token
+and<00:03:51.720><c> then</c><00:03:51.900><c> whenever</c><00:03:52.260><c> the</c><00:03:52.560><c> form</c><00:03:52.739><c> is</c><00:03:53.099><c> submitted</c>
+
+00:03:53.570 --> 00:03:53.580 align:start position:0%
+and then whenever the form is submitted
+ 
+
+00:03:53.580 --> 00:03:55.970 align:start position:0%
+and then whenever the form is submitted
+it's<00:03:53.879><c> going</c><00:03:54.120><c> to</c><00:03:54.299><c> submit</c><00:03:54.780><c> the</c><00:03:55.019><c> token</c><00:03:55.560><c> as</c><00:03:55.739><c> part</c>
+
+00:03:55.970 --> 00:03:55.980 align:start position:0%
+it's going to submit the token as part
+ 
+
+00:03:55.980 --> 00:03:58.070 align:start position:0%
+it's going to submit the token as part
+of<00:03:56.159><c> the</c><00:03:56.340><c> body</c><00:03:56.519><c> another</c><00:03:56.879><c> way</c><00:03:57.299><c> we</c><00:03:57.480><c> can</c><00:03:57.659><c> transmit</c>
+
+00:03:58.070 --> 00:03:58.080 align:start position:0%
+of the body another way we can transmit
+ 
+
+00:03:58.080 --> 00:04:00.470 align:start position:0%
+of the body another way we can transmit
+it<00:03:58.260><c> is</c><00:03:58.440><c> by</c><00:03:58.739><c> using</c><00:03:59.040><c> a</c><00:03:59.280><c> custom</c><00:03:59.400><c> HTTP</c><00:04:00.060><c> request</c>
+
+00:04:00.470 --> 00:04:00.480 align:start position:0%
+it is by using a custom HTTP request
+ 
+
+00:04:00.480 --> 00:04:03.350 align:start position:0%
+it is by using a custom HTTP request
+header<00:04:00.900><c> whenever</c><00:04:01.319><c> we</c><00:04:01.620><c> make</c><00:04:01.860><c> Ajax</c><00:04:02.519><c> calls</c><00:04:03.060><c> we'll</c>
+
+00:04:03.350 --> 00:04:03.360 align:start position:0%
+header whenever we make Ajax calls we'll
+ 
+
+00:04:03.360 --> 00:04:05.449 align:start position:0%
+header whenever we make Ajax calls we'll
+talk<00:04:03.599><c> about</c><00:04:03.780><c> that</c><00:04:04.200><c> once</c><00:04:04.620><c> we</c><00:04:04.739><c> do</c><00:04:04.920><c> so</c><00:04:05.040><c> some</c>
+
+00:04:05.449 --> 00:04:05.459 align:start position:0%
+talk about that once we do so some
+ 
+
+00:04:05.459 --> 00:04:07.670 align:start position:0%
+talk about that once we do so some
+JavaScript<00:04:06.000><c> then</c><00:04:06.540><c> once</c><00:04:06.840><c> we</c><00:04:06.959><c> have</c><00:04:07.080><c> the</c><00:04:07.319><c> token</c>
+
+00:04:07.670 --> 00:04:07.680 align:start position:0%
+JavaScript then once we have the token
+ 
+
+00:04:07.680 --> 00:04:10.250 align:start position:0%
+JavaScript then once we have the token
+attached<00:04:08.159><c> to</c><00:04:08.340><c> the</c><00:04:08.519><c> request</c><00:04:08.879><c> the</c><00:04:09.480><c> server</c><00:04:09.780><c> needs</c>
+
+00:04:10.250 --> 00:04:10.260 align:start position:0%
+attached to the request the server needs
+ 
+
+00:04:10.260 --> 00:04:13.130 align:start position:0%
+attached to the request the server needs
+to<00:04:10.620><c> check</c><00:04:10.980><c> and</c><00:04:11.280><c> verify</c><00:04:11.819><c> and</c><00:04:12.180><c> validate</c><00:04:12.720><c> that</c>
+
+00:04:13.130 --> 00:04:13.140 align:start position:0%
+to check and verify and validate that
+ 
+
+00:04:13.140 --> 00:04:16.430 align:start position:0%
+to check and verify and validate that
+this<00:04:13.379><c> token</c><00:04:13.799><c> is</c><00:04:14.280><c> actually</c><00:04:14.519><c> a</c><00:04:15.120><c> valid</c><00:04:15.480><c> token</c><00:04:16.019><c> and</c>
+
+00:04:16.430 --> 00:04:16.440 align:start position:0%
+this token is actually a valid token and
+ 
+
+00:04:16.440 --> 00:04:19.009 align:start position:0%
+this token is actually a valid token and
+we<00:04:16.560><c> need</c><00:04:16.739><c> to</c><00:04:16.859><c> do</c><00:04:17.100><c> that</c><00:04:17.280><c> on</c><00:04:17.699><c> requests</c><00:04:18.359><c> that</c><00:04:18.720><c> make</c>
+
+00:04:19.009 --> 00:04:19.019 align:start position:0%
+we need to do that on requests that make
+ 
+
+00:04:19.019 --> 00:04:21.349 align:start position:0%
+we need to do that on requests that make
+some<00:04:19.260><c> changes</c><00:04:19.799><c> or</c><00:04:20.160><c> maybe</c><00:04:20.400><c> delete</c><00:04:20.940><c> something</c>
+
+00:04:21.349 --> 00:04:21.359 align:start position:0%
+some changes or maybe delete something
+ 
+
+00:04:21.359 --> 00:04:24.290 align:start position:0%
+some changes or maybe delete something
+or<00:04:21.900><c> create</c><00:04:22.199><c> something</c><00:04:22.560><c> so</c><00:04:23.040><c> basically</c><00:04:23.460><c> on</c><00:04:23.940><c> post</c>
+
+00:04:24.290 --> 00:04:24.300 align:start position:0%
+or create something so basically on post
+ 
+
+00:04:24.300 --> 00:04:27.350 align:start position:0%
+or create something so basically on post
+put<00:04:24.720><c> delete</c><00:04:25.259><c> and</c><00:04:25.800><c> Patch</c><00:04:26.280><c> requests</c><00:04:26.759><c> and</c><00:04:27.000><c> so</c><00:04:27.180><c> on</c>
+
+00:04:27.350 --> 00:04:27.360 align:start position:0%
+put delete and Patch requests and so on
+ 
+
+00:04:27.360 --> 00:04:29.450 align:start position:0%
+put delete and Patch requests and so on
+now<00:04:27.660><c> you</c><00:04:27.840><c> might</c><00:04:28.020><c> be</c><00:04:28.139><c> asking</c><00:04:28.440><c> what</c><00:04:28.740><c> about</c><00:04:28.979><c> the</c>
+
+00:04:29.450 --> 00:04:29.460 align:start position:0%
+now you might be asking what about the
+ 
+
+00:04:29.460 --> 00:04:32.390 align:start position:0%
+now you might be asking what about the
+same<00:04:29.639><c> site</c><00:04:29.940><c> secure</c><00:04:30.540><c> in</c><00:04:30.960><c> HTTP</c><00:04:31.500><c> only</c><00:04:31.800><c> cookie</c>
+
+00:04:32.390 --> 00:04:32.400 align:start position:0%
+same site secure in HTTP only cookie
+ 
+
+00:04:32.400 --> 00:04:34.909 align:start position:0%
+same site secure in HTTP only cookie
+options<00:04:32.699><c> don't</c><00:04:33.060><c> they</c><00:04:33.300><c> prevent</c><00:04:33.780><c> csrf</c><00:04:34.440><c> attacks</c>
+
+00:04:34.909 --> 00:04:34.919 align:start position:0%
+options don't they prevent csrf attacks
+ 
+
+00:04:34.919 --> 00:04:38.150 align:start position:0%
+options don't they prevent csrf attacks
+the<00:04:35.460><c> answer</c><00:04:35.699><c> is</c><00:04:35.940><c> they</c><00:04:36.300><c> help</c><00:04:36.540><c> buy</c><00:04:37.020><c> a</c><00:04:37.259><c> lot</c><00:04:37.380><c> as</c><00:04:38.040><c> we</c>
+
+00:04:38.150 --> 00:04:38.160 align:start position:0%
+the answer is they help buy a lot as we
+ 
+
+00:04:38.160 --> 00:04:40.070 align:start position:0%
+the answer is they help buy a lot as we
+discussed<00:04:38.580><c> in</c><00:04:38.759><c> one</c><00:04:39.000><c> of</c><00:04:39.120><c> the</c><00:04:39.300><c> previous</c><00:04:39.479><c> lessons</c>
+
+00:04:40.070 --> 00:04:40.080 align:start position:0%
+discussed in one of the previous lessons
+ 
+
+00:04:40.080 --> 00:04:41.570 align:start position:0%
+discussed in one of the previous lessons
+where<00:04:40.380><c> we</c><00:04:40.560><c> talked</c><00:04:40.800><c> about</c><00:04:40.979><c> the</c><00:04:41.340><c> session</c>
+
+00:04:41.570 --> 00:04:41.580 align:start position:0%
+where we talked about the session
+ 
+
+00:04:41.580 --> 00:04:44.390 align:start position:0%
+where we talked about the session
+hijacking<00:04:42.360><c> and</c><00:04:42.660><c> fixation</c><00:04:43.199><c> session</c><00:04:43.919><c> cookie</c>
+
+00:04:44.390 --> 00:04:44.400 align:start position:0%
+hijacking and fixation session cookie
+ 
+
+00:04:44.400 --> 00:04:46.730 align:start position:0%
+hijacking and fixation session cookie
+options<00:04:44.759><c> like</c><00:04:45.060><c> same-site</c><00:04:45.600><c> HTTP</c><00:04:46.199><c> only</c><00:04:46.440><c> and</c>
+
+00:04:46.730 --> 00:04:46.740 align:start position:0%
+options like same-site HTTP only and
+ 
+
+00:04:46.740 --> 00:04:49.249 align:start position:0%
+options like same-site HTTP only and
+secure<00:04:47.160><c> basically</c><00:04:47.759><c> prevent</c><00:04:48.240><c> cookies</c><00:04:48.600><c> to</c><00:04:49.080><c> be</c>
+
+00:04:49.249 --> 00:04:49.259 align:start position:0%
+secure basically prevent cookies to be
+ 
+
+00:04:49.259 --> 00:04:52.249 align:start position:0%
+secure basically prevent cookies to be
+sent<00:04:49.500><c> cross-site</c><00:04:50.400><c> secure</c><00:04:51.120><c> is</c><00:04:51.360><c> there</c><00:04:51.540><c> to</c><00:04:51.960><c> make</c>
+
+00:04:52.249 --> 00:04:52.259 align:start position:0%
+sent cross-site secure is there to make
+ 
+
+00:04:52.259 --> 00:04:53.990 align:start position:0%
+sent cross-site secure is there to make
+sure<00:04:52.500><c> that</c><00:04:52.800><c> they</c><00:04:52.979><c> are</c><00:04:53.160><c> sent</c><00:04:53.280><c> only</c><00:04:53.580><c> if</c><00:04:53.820><c> the</c>
+
+00:04:53.990 --> 00:04:54.000 align:start position:0%
+sure that they are sent only if the
+ 
+
+00:04:54.000 --> 00:04:56.749 align:start position:0%
+sure that they are sent only if the
+connection<00:04:54.240><c> is</c><00:04:54.660><c> secure</c><00:04:54.960><c> HTTP</c><00:04:55.800><c> only</c><00:04:56.100><c> means</c><00:04:56.580><c> no</c>
+
+00:04:56.749 --> 00:04:56.759 align:start position:0%
+connection is secure HTTP only means no
+ 
+
+00:04:56.759 --> 00:04:58.969 align:start position:0%
+connection is secure HTTP only means no
+JavaScript<00:04:57.300><c> access</c><00:04:57.600><c> to</c><00:04:57.960><c> the</c><00:04:58.139><c> cookie</c><00:04:58.500><c> and</c><00:04:58.740><c> same</c>
+
+00:04:58.969 --> 00:04:58.979 align:start position:0%
+JavaScript access to the cookie and same
+ 
+
+00:04:58.979 --> 00:05:01.370 align:start position:0%
+JavaScript access to the cookie and same
+site<00:04:59.280><c> is</c><00:04:59.580><c> there</c><00:04:59.759><c> for</c><00:05:00.120><c> cross-site</c><00:05:00.840><c> protection</c>
+
+00:05:01.370 --> 00:05:01.380 align:start position:0%
+site is there for cross-site protection
+ 
+
+00:05:01.380 --> 00:05:03.890 align:start position:0%
+site is there for cross-site protection
+that<00:05:01.860><c> being</c><00:05:02.100><c> said</c><00:05:02.340><c> though</c><00:05:02.639><c> the</c><00:05:02.940><c> csrf</c><00:05:03.600><c> token</c>
+
+00:05:03.890 --> 00:05:03.900 align:start position:0%
+that being said though the csrf token
+ 
+
+00:05:03.900 --> 00:05:05.990 align:start position:0%
+that being said though the csrf token
+should<00:05:04.199><c> still</c><00:05:04.380><c> be</c><00:05:04.560><c> used</c><00:05:04.680><c> as</c><00:05:04.860><c> an</c><00:05:04.979><c> an</c><00:05:05.520><c> additional</c>
+
+00:05:05.990 --> 00:05:06.000 align:start position:0%
+should still be used as an an additional
+ 
+
+00:05:06.000 --> 00:05:08.749 align:start position:0%
+should still be used as an an additional
+layer<00:05:06.540><c> of</c><00:05:06.840><c> security</c><00:05:07.080><c> along</c><00:05:07.800><c> with</c><00:05:08.220><c> the</c><00:05:08.460><c> secure</c>
+
+00:05:08.749 --> 00:05:08.759 align:start position:0%
+layer of security along with the secure
+ 
+
+00:05:08.759 --> 00:05:11.450 align:start position:0%
+layer of security along with the secure
+HTTP<00:05:09.360><c> only</c><00:05:09.660><c> and</c><00:05:10.080><c> same-site</c><00:05:10.620><c> cookie</c><00:05:11.100><c> options</c>
+
+00:05:11.450 --> 00:05:11.460 align:start position:0%
+HTTP only and same-site cookie options
+ 
+
+00:05:11.460 --> 00:05:13.909 align:start position:0%
+HTTP only and same-site cookie options
+since<00:05:11.880><c> they</c><00:05:12.180><c> provide</c><00:05:12.540><c> protection</c><00:05:13.139><c> from</c><00:05:13.680><c> the</c>
+
+00:05:13.909 --> 00:05:13.919 align:start position:0%
+since they provide protection from the
+ 
+
+00:05:13.919 --> 00:05:16.249 align:start position:0%
+since they provide protection from the
+other<00:05:14.100><c> attacks</c><00:05:14.699><c> as</c><00:05:15.060><c> well</c><00:05:15.240><c> there</c><00:05:15.720><c> can</c><00:05:15.900><c> be</c><00:05:16.020><c> some</c>
+
+00:05:16.249 --> 00:05:16.259 align:start position:0%
+other attacks as well there can be some
+ 
+
+00:05:16.259 --> 00:05:18.530 align:start position:0%
+other attacks as well there can be some
+edge<00:05:16.500><c> cases</c><00:05:17.040><c> which</c><00:05:17.400><c> is</c><00:05:17.520><c> why</c><00:05:17.820><c> having</c><00:05:18.120><c> both</c>
+
+00:05:18.530 --> 00:05:18.540 align:start position:0%
+edge cases which is why having both
+ 
+
+00:05:18.540 --> 00:05:21.710 align:start position:0%
+edge cases which is why having both
+layers<00:05:19.080><c> of</c><00:05:19.380><c> security</c><00:05:19.620><c> is</c><00:05:20.400><c> recommended</c><00:05:21.000><c> also</c>
+
+00:05:21.710 --> 00:05:21.720 align:start position:0%
+layers of security is recommended also
+ 
+
+00:05:21.720 --> 00:05:24.050 align:start position:0%
+layers of security is recommended also
+most<00:05:21.960><c> Frameworks</c><00:05:22.680><c> already</c><00:05:22.979><c> come</c><00:05:23.460><c> with</c><00:05:23.820><c> the</c>
+
+00:05:24.050 --> 00:05:24.060 align:start position:0%
+most Frameworks already come with the
+ 
+
+00:05:24.060 --> 00:05:26.810 align:start position:0%
+most Frameworks already come with the
+csrf<00:05:24.840><c> protection</c><00:05:25.199><c> and</c><00:05:25.740><c> if</c><00:05:25.919><c> not</c><00:05:26.100><c> there</c><00:05:26.639><c> are</c>
+
+00:05:26.810 --> 00:05:26.820 align:start position:0%
+csrf protection and if not there are
+ 
+
+00:05:26.820 --> 00:05:28.490 align:start position:0%
+csrf protection and if not there are
+plenty<00:05:27.180><c> of</c><00:05:27.240><c> Open</c><00:05:27.539><c> Source</c><00:05:28.020><c> libraries</c>
+
+00:05:28.490 --> 00:05:28.500 align:start position:0%
+plenty of Open Source libraries
+ 
+
+00:05:28.500 --> 00:05:30.710 align:start position:0%
+plenty of Open Source libraries
+available<00:05:28.800><c> that</c><00:05:29.460><c> can</c><00:05:29.639><c> be</c><00:05:29.820><c> used</c><00:05:30.000><c> so</c><00:05:30.360><c> you</c><00:05:30.539><c> don't</c>
+
+00:05:30.710 --> 00:05:30.720 align:start position:0%
+available that can be used so you don't
+ 
+
+00:05:30.720 --> 00:05:33.469 align:start position:0%
+available that can be used so you don't
+have<00:05:30.900><c> to</c><00:05:31.199><c> build</c><00:05:31.440><c> it</c><00:05:31.680><c> from</c><00:05:32.039><c> scratch</c><00:05:32.340><c> slim</c><00:05:33.000><c> PHP</c>
+
+00:05:33.469 --> 00:05:33.479 align:start position:0%
+have to build it from scratch slim PHP
+ 
+
+00:05:33.479 --> 00:05:36.110 align:start position:0%
+have to build it from scratch slim PHP
+has<00:05:33.900><c> a</c><00:05:34.139><c> first</c><00:05:34.320><c> party</c><00:05:34.680><c> package</c><00:05:35.220><c> for</c><00:05:35.580><c> generating</c>
+
+00:05:36.110 --> 00:05:36.120 align:start position:0%
+has a first party package for generating
+ 
+
+00:05:36.120 --> 00:05:38.870 align:start position:0%
+has a first party package for generating
+csrf<00:05:36.960><c> tokens</c><00:05:37.380><c> and</c><00:05:37.740><c> handling</c><00:05:38.160><c> the</c><00:05:38.460><c> CSR</c>
+
+00:05:38.870 --> 00:05:38.880 align:start position:0%
+csrf tokens and handling the CSR
+ 
+
+00:05:38.880 --> 00:05:40.790 align:start position:0%
+csrf tokens and handling the CSR
+protection<00:05:39.360><c> with</c><00:05:39.960><c> just</c><00:05:40.259><c> a</c><00:05:40.380><c> little</c><00:05:40.500><c> bit</c><00:05:40.680><c> of</c>
+
+00:05:40.790 --> 00:05:40.800 align:start position:0%
+protection with just a little bit of
+ 
+
+00:05:40.800 --> 00:05:42.890 align:start position:0%
+protection with just a little bit of
+setup<00:05:41.160><c> which</c><00:05:41.460><c> is</c><00:05:41.580><c> what</c><00:05:41.880><c> we're</c><00:05:42.000><c> going</c><00:05:42.360><c> to</c><00:05:42.660><c> use</c>
+
+00:05:42.890 --> 00:05:42.900 align:start position:0%
+setup which is what we're going to use
+ 
+
+00:05:42.900 --> 00:05:45.110 align:start position:0%
+setup which is what we're going to use
+in<00:05:43.380><c> this</c><00:05:43.560><c> lesson</c><00:05:43.860><c> and</c><00:05:44.160><c> we'll</c><00:05:44.340><c> go</c><00:05:44.520><c> over</c><00:05:44.699><c> its</c>
+
+00:05:45.110 --> 00:05:45.120 align:start position:0%
+in this lesson and we'll go over its
+ 
+
+00:05:45.120 --> 00:05:46.670 align:start position:0%
+in this lesson and we'll go over its
+source<00:05:45.360><c> codes</c><00:05:45.479><c> to</c><00:05:45.900><c> see</c><00:05:46.139><c> how</c><00:05:46.380><c> it</c><00:05:46.560><c> actually</c>
+
+00:05:46.670 --> 00:05:46.680 align:start position:0%
+source codes to see how it actually
+ 
+
+00:05:46.680 --> 00:05:49.249 align:start position:0%
+source codes to see how it actually
+works<00:05:47.220><c> so</c><00:05:47.940><c> let's</c><00:05:48.180><c> scroll</c><00:05:48.479><c> up</c><00:05:48.660><c> to</c><00:05:48.960><c> the</c>
+
+00:05:49.249 --> 00:05:49.259 align:start position:0%
+works so let's scroll up to the
+ 
+
+00:05:49.259 --> 00:05:51.290 align:start position:0%
+works so let's scroll up to the
+installation<00:05:49.740><c> section</c><00:05:50.220><c> and</c><00:05:50.639><c> we</c><00:05:50.880><c> need</c><00:05:51.000><c> to</c>
+
+00:05:51.290 --> 00:05:51.300 align:start position:0%
+installation section and we need to
+ 
+
+00:05:51.300 --> 00:05:54.830 align:start position:0%
+installation section and we need to
+composer<00:05:51.900><c> require</c><00:05:52.320><c> the</c><00:05:53.039><c> slim</c><00:05:53.340><c> csrf</c><00:05:54.120><c> package</c>
+
+00:05:54.830 --> 00:05:54.840 align:start position:0%
+composer require the slim csrf package
+ 
+
+00:05:54.840 --> 00:05:57.409 align:start position:0%
+composer require the slim csrf package
+so<00:05:55.139><c> let's</c><00:05:55.380><c> open</c><00:05:55.680><c> the</c><00:05:56.100><c> terminal</c><00:05:56.400><c> here</c><00:05:56.699><c> paste</c>
+
+00:05:57.409 --> 00:05:57.419 align:start position:0%
+so let's open the terminal here paste
+ 
+
+00:05:57.419 --> 00:05:59.210 align:start position:0%
+so let's open the terminal here paste
+that<00:05:57.479><c> in</c><00:05:57.660><c> and</c><00:05:58.080><c> while</c><00:05:58.259><c> this</c><00:05:58.560><c> is</c><00:05:58.740><c> installing</c>
+
+00:05:59.210 --> 00:05:59.220 align:start position:0%
+that in and while this is installing
+ 
+
+00:05:59.220 --> 00:06:01.310 align:start position:0%
+that in and while this is installing
+let's<00:05:59.580><c> go</c><00:05:59.759><c> back</c><00:05:59.940><c> to</c><00:06:00.120><c> the</c><00:06:00.300><c> documentation</c><00:06:00.840><c> to</c>
+
+00:06:01.310 --> 00:06:01.320 align:start position:0%
+let's go back to the documentation to
+ 
+
+00:06:01.320 --> 00:06:02.990 align:start position:0%
+let's go back to the documentation to
+see<00:06:01.500><c> how</c><00:06:01.740><c> we</c><00:06:01.919><c> can</c><00:06:02.100><c> actually</c><00:06:02.280><c> set</c><00:06:02.639><c> this</c><00:06:02.820><c> up</c>
+
+00:06:02.990 --> 00:06:03.000 align:start position:0%
+see how we can actually set this up
+ 
+
+00:06:03.000 --> 00:06:06.230 align:start position:0%
+see how we can actually set this up
+seems<00:06:03.660><c> like</c><00:06:03.720><c> we</c><00:06:04.020><c> need</c><00:06:04.199><c> to</c><00:06:04.440><c> register</c><00:06:04.919><c> the</c><00:06:05.460><c> csrf</c>
+
+00:06:06.230 --> 00:06:06.240 align:start position:0%
+seems like we need to register the csrf
+ 
+
+00:06:06.240 --> 00:06:08.930 align:start position:0%
+seems like we need to register the csrf
+key<00:06:07.020><c> in</c><00:06:07.500><c> our</c><00:06:07.680><c> container</c><00:06:08.280><c> so</c><00:06:08.460><c> that</c><00:06:08.639><c> we</c><00:06:08.820><c> can</c>
+
+00:06:08.930 --> 00:06:08.940 align:start position:0%
+key in our container so that we can
+ 
+
+00:06:08.940 --> 00:06:11.210 align:start position:0%
+key in our container so that we can
+reference<00:06:09.360><c> it</c><00:06:09.660><c> anywhere</c><00:06:10.139><c> else</c><00:06:10.380><c> within</c><00:06:11.039><c> the</c>
+
+00:06:11.210 --> 00:06:11.220 align:start position:0%
+reference it anywhere else within the
+ 
+
+00:06:11.220 --> 00:06:13.610 align:start position:0%
+reference it anywhere else within the
+code<00:06:11.340><c> so</c><00:06:11.820><c> let's</c><00:06:11.940><c> go</c><00:06:12.180><c> back</c><00:06:12.360><c> to</c><00:06:12.600><c> the</c><00:06:12.780><c> code</c><00:06:13.020><c> let's</c>
+
+00:06:13.610 --> 00:06:13.620 align:start position:0%
+code so let's go back to the code let's
+ 
+
+00:06:13.620 --> 00:06:16.990 align:start position:0%
+code so let's go back to the code let's
+close<00:06:13.860><c> this</c><00:06:14.220><c> out</c><00:06:14.400><c> we'll</c><00:06:15.000><c> open</c><00:06:15.360><c> the</c><00:06:15.720><c> container</c>
+
+00:06:16.990 --> 00:06:17.000 align:start position:0%
+close this out we'll open the container
+ 
+
+00:06:17.000 --> 00:06:19.909 align:start position:0%
+close this out we'll open the container
+bindings.php<00:06:18.000><c> file</c><00:06:18.360><c> and</c><00:06:18.840><c> in</c><00:06:19.080><c> here</c><00:06:19.320><c> we'll</c>
+
+00:06:19.909 --> 00:06:19.919 align:start position:0%
+bindings.php file and in here we'll
+ 
+
+00:06:19.919 --> 00:06:22.969 align:start position:0%
+bindings.php file and in here we'll
+create<00:06:20.280><c> a</c><00:06:20.639><c> new</c><00:06:20.759><c> section</c><00:06:21.060><c> for</c><00:06:21.539><c> csrf</c><00:06:22.380><c> and</c><00:06:22.860><c> we'll</c>
+
+00:06:22.969 --> 00:06:22.979 align:start position:0%
+create a new section for csrf and we'll
+ 
+
+00:06:22.979 --> 00:06:26.270 align:start position:0%
+create a new section for csrf and we'll
+bind<00:06:23.340><c> this</c><00:06:23.639><c> to</c><00:06:24.060><c> new</c><00:06:24.479><c> guard</c><00:06:25.199><c> so</c><00:06:25.620><c> it</c><00:06:25.919><c> was</c><00:06:25.979><c> slim</c>
+
+00:06:26.270 --> 00:06:26.280 align:start position:0%
+bind this to new guard so it was slim
+ 
+
+00:06:26.280 --> 00:06:28.790 align:start position:0%
+bind this to new guard so it was slim
+csrf<00:06:26.940><c> guard</c><00:06:27.120><c> this</c><00:06:27.660><c> way</c><00:06:27.780><c> and</c><00:06:28.020><c> then</c><00:06:28.199><c> we</c><00:06:28.380><c> need</c><00:06:28.500><c> to</c>
+
+00:06:28.790 --> 00:06:28.800 align:start position:0%
+csrf guard this way and then we need to
+ 
+
+00:06:28.800 --> 00:06:31.670 align:start position:0%
+csrf guard this way and then we need to
+pass<00:06:29.100><c> in</c><00:06:29.520><c> the</c><00:06:30.000><c> response</c><00:06:30.479><c> Factory</c><00:06:30.780><c> interface</c>
+
+00:06:31.670 --> 00:06:31.680 align:start position:0%
+pass in the response Factory interface
+ 
+
+00:06:31.680 --> 00:06:34.010 align:start position:0%
+pass in the response Factory interface
+object<00:06:32.220><c> and</c><00:06:32.699><c> some</c><00:06:32.940><c> other</c><00:06:33.060><c> arguments</c><00:06:33.720><c> which</c>
+
+00:06:34.010 --> 00:06:34.020 align:start position:0%
+object and some other arguments which
+ 
+
+00:06:34.020 --> 00:06:36.230 align:start position:0%
+object and some other arguments which
+we'll<00:06:34.259><c> go</c><00:06:34.560><c> over</c><00:06:34.740><c> in</c><00:06:35.280><c> a</c><00:06:35.400><c> minute</c><00:06:35.520><c> now</c><00:06:35.880><c> the</c>
+
+00:06:36.230 --> 00:06:36.240 align:start position:0%
+we'll go over in a minute now the
+ 
+
+00:06:36.240 --> 00:06:38.029 align:start position:0%
+we'll go over in a minute now the
+response<00:06:36.720><c> Factor</c><00:06:37.080><c> interface</c><00:06:37.560><c> we</c><00:06:37.860><c> already</c>
+
+00:06:38.029 --> 00:06:38.039 align:start position:0%
+response Factor interface we already
+ 
+
+00:06:38.039 --> 00:06:41.090 align:start position:0%
+response Factor interface we already
+have<00:06:38.520><c> that</c><00:06:38.819><c> right</c><00:06:39.360><c> here</c><00:06:39.660><c> so</c><00:06:40.139><c> we</c><00:06:40.380><c> can</c><00:06:40.560><c> basically</c>
+
+00:06:41.090 --> 00:06:41.100 align:start position:0%
+have that right here so we can basically
+ 
+
+00:06:41.100 --> 00:06:44.029 align:start position:0%
+have that right here so we can basically
+inject<00:06:41.699><c> the</c><00:06:42.060><c> response</c><00:06:42.539><c> Factory</c><00:06:42.720><c> interface</c><00:06:43.500><c> in</c>
+
+00:06:44.029 --> 00:06:44.039 align:start position:0%
+inject the response Factory interface in
+ 
+
+00:06:44.039 --> 00:06:46.909 align:start position:0%
+inject the response Factory interface in
+our<00:06:44.340><c> closure</c><00:06:45.060><c> here</c><00:06:45.360><c> and</c><00:06:45.900><c> then</c><00:06:46.080><c> pass</c><00:06:46.380><c> that</c><00:06:46.620><c> down</c>
+
+00:06:46.909 --> 00:06:46.919 align:start position:0%
+our closure here and then pass that down
+ 
+
+00:06:46.919 --> 00:06:49.430 align:start position:0%
+our closure here and then pass that down
+so<00:06:47.400><c> we'll</c><00:06:47.580><c> do</c><00:06:47.819><c> response</c><00:06:48.360><c> Factory</c><00:06:48.539><c> interface</c>
+
+00:06:49.430 --> 00:06:49.440 align:start position:0%
+so we'll do response Factory interface
+ 
+
+00:06:49.440 --> 00:06:52.670 align:start position:0%
+so we'll do response Factory interface
+response<00:06:50.220><c> Factory</c><00:06:50.460><c> and</c><00:06:51.360><c> pass</c><00:06:51.600><c> this</c><00:06:52.020><c> in</c><00:06:52.440><c> here</c>
+
+00:06:52.670 --> 00:06:52.680 align:start position:0%
+response Factory and pass this in here
+ 
+
+00:06:52.680 --> 00:06:55.010 align:start position:0%
+response Factory and pass this in here
+let's<00:06:53.039><c> import</c><00:06:53.400><c> that</c><00:06:53.819><c> and</c><00:06:54.300><c> this</c><00:06:54.479><c> looks</c><00:06:54.780><c> good</c>
+
+00:06:55.010 --> 00:06:55.020 align:start position:0%
+let's import that and this looks good
+ 
+
+00:06:55.020 --> 00:06:57.770 align:start position:0%
+let's import that and this looks good
+enough<00:06:55.259><c> let's</c><00:06:55.860><c> inspect</c><00:06:56.340><c> the</c><00:06:56.819><c> guard</c><00:06:57.060><c> class</c><00:06:57.360><c> now</c>
+
+00:06:57.770 --> 00:06:57.780 align:start position:0%
+enough let's inspect the guard class now
+ 
+
+00:06:57.780 --> 00:07:00.529 align:start position:0%
+enough let's inspect the guard class now
+and<00:06:58.380><c> go</c><00:06:58.800><c> over</c><00:06:58.919><c> some</c><00:06:59.400><c> of</c><00:06:59.580><c> the</c><00:06:59.819><c> arguments</c><00:07:00.300><c> that</c>
+
+00:07:00.529 --> 00:07:00.539 align:start position:0%
+and go over some of the arguments that
+ 
+
+00:07:00.539 --> 00:07:02.990 align:start position:0%
+and go over some of the arguments that
+can<00:07:00.720><c> be</c><00:07:00.900><c> passed</c><00:07:01.380><c> to</c><00:07:01.740><c> this</c><00:07:01.979><c> Constructor</c><00:07:02.460><c> the</c>
+
+00:07:02.990 --> 00:07:03.000 align:start position:0%
+can be passed to this Constructor the
+ 
+
+00:07:03.000 --> 00:07:04.850 align:start position:0%
+can be passed to this Constructor the
+first<00:07:03.120><c> one</c><00:07:03.360><c> as</c><00:07:03.720><c> we</c><00:07:03.900><c> already</c><00:07:04.080><c> saw</c><00:07:04.380><c> is</c><00:07:04.620><c> the</c>
+
+00:07:04.850 --> 00:07:04.860 align:start position:0%
+first one as we already saw is the
+ 
+
+00:07:04.860 --> 00:07:07.790 align:start position:0%
+first one as we already saw is the
+response<00:07:05.580><c> Factory</c><00:07:05.759><c> interface</c><00:07:06.539><c> second</c><00:07:07.080><c> one</c><00:07:07.440><c> is</c>
+
+00:07:07.790 --> 00:07:07.800 align:start position:0%
+response Factory interface second one is
+ 
+
+00:07:07.800 --> 00:07:09.710 align:start position:0%
+response Factory interface second one is
+the<00:07:08.100><c> prefix</c><00:07:08.460><c> and</c><00:07:08.759><c> we're</c><00:07:08.940><c> going</c><00:07:09.120><c> to</c><00:07:09.240><c> keep</c><00:07:09.479><c> this</c>
+
+00:07:09.710 --> 00:07:09.720 align:start position:0%
+the prefix and we're going to keep this
+ 
+
+00:07:09.720 --> 00:07:11.629 align:start position:0%
+the prefix and we're going to keep this
+as<00:07:09.960><c> the</c><00:07:10.139><c> default</c><00:07:10.500><c> if</c><00:07:10.740><c> we</c><00:07:10.919><c> wanted</c><00:07:11.039><c> to</c><00:07:11.280><c> configure</c>
+
+00:07:11.629 --> 00:07:11.639 align:start position:0%
+as the default if we wanted to configure
+ 
+
+00:07:11.639 --> 00:07:14.090 align:start position:0%
+as the default if we wanted to configure
+this<00:07:11.880><c> you</c><00:07:12.120><c> could</c><00:07:12.240><c> add</c><00:07:12.539><c> a</c><00:07:12.720><c> prefix</c><00:07:13.139><c> entry</c><00:07:13.620><c> within</c>
+
+00:07:14.090 --> 00:07:14.100 align:start position:0%
+this you could add a prefix entry within
+ 
+
+00:07:14.100 --> 00:07:16.670 align:start position:0%
+this you could add a prefix entry within
+the<00:07:14.280><c> app</c><00:07:14.460><c> config</c><00:07:14.940><c> file</c><00:07:15.360><c> and</c><00:07:15.780><c> then</c><00:07:16.020><c> add</c><00:07:16.380><c> a</c><00:07:16.560><c> new</c>
+
+00:07:16.670 --> 00:07:16.680 align:start position:0%
+the app config file and then add a new
+ 
+
+00:07:16.680 --> 00:07:18.710 align:start position:0%
+the app config file and then add a new
+property<00:07:17.160><c> within</c><00:07:17.580><c> the</c><00:07:17.699><c> config</c><00:07:18.060><c> class</c><00:07:18.360><c> and</c>
+
+00:07:18.710 --> 00:07:18.720 align:start position:0%
+property within the config class and
+ 
+
+00:07:18.720 --> 00:07:21.110 align:start position:0%
+property within the config class and
+then<00:07:18.840><c> use</c><00:07:19.139><c> that</c><00:07:19.500><c> to</c><00:07:20.039><c> pass</c><00:07:20.520><c> to</c><00:07:20.940><c> this</c>
+
+00:07:21.110 --> 00:07:21.120 align:start position:0%
+then use that to pass to this
+ 
+
+00:07:21.120 --> 00:07:23.390 align:start position:0%
+then use that to pass to this
+Constructor<00:07:21.660><c> the</c><00:07:22.139><c> storage</c><00:07:22.319><c> we're</c><00:07:22.740><c> also</c><00:07:23.220><c> going</c>
+
+00:07:23.390 --> 00:07:23.400 align:start position:0%
+Constructor the storage we're also going
+ 
+
+00:07:23.400 --> 00:07:25.850 align:start position:0%
+Constructor the storage we're also going
+to<00:07:23.639><c> keep</c><00:07:24.060><c> it</c><00:07:24.300><c> as</c><00:07:24.539><c> default</c><00:07:24.900><c> but</c><00:07:25.199><c> you</c><00:07:25.380><c> could</c><00:07:25.560><c> pass</c>
+
+00:07:25.850 --> 00:07:25.860 align:start position:0%
+to keep it as default but you could pass
+ 
+
+00:07:25.860 --> 00:07:28.070 align:start position:0%
+to keep it as default but you could pass
+your<00:07:26.220><c> own</c><00:07:26.460><c> storage</c><00:07:26.819><c> if</c><00:07:27.300><c> you</c><00:07:27.419><c> wanted</c><00:07:27.599><c> to</c><00:07:27.840><c> the</c>
+
+00:07:28.070 --> 00:07:28.080 align:start position:0%
+your own storage if you wanted to the
+ 
+
+00:07:28.080 --> 00:07:30.469 align:start position:0%
+your own storage if you wanted to the
+default<00:07:28.440><c> one</c><00:07:28.620><c> will</c><00:07:29.039><c> be</c><00:07:29.220><c> the</c><00:07:29.520><c> session</c><00:07:29.819><c> which</c>
+
+00:07:30.469 --> 00:07:30.479 align:start position:0%
+default one will be the session which
+ 
+
+00:07:30.479 --> 00:07:32.270 align:start position:0%
+default one will be the session which
+works<00:07:30.840><c> for</c><00:07:31.020><c> us</c><00:07:31.139><c> because</c><00:07:31.440><c> we</c><00:07:31.800><c> are</c><00:07:31.979><c> using</c>
+
+00:07:32.270 --> 00:07:32.280 align:start position:0%
+works for us because we are using
+ 
+
+00:07:32.280 --> 00:07:34.730 align:start position:0%
+works for us because we are using
+session<00:07:32.580><c> based</c><00:07:33.120><c> authentication</c><00:07:33.660><c> anyways</c><00:07:34.319><c> we</c>
+
+00:07:34.730 --> 00:07:34.740 align:start position:0%
+session based authentication anyways we
+ 
+
+00:07:34.740 --> 00:07:37.189 align:start position:0%
+session based authentication anyways we
+are<00:07:34.919><c> also</c><00:07:35.099><c> able</c><00:07:35.400><c> to</c><00:07:35.520><c> pass</c><00:07:35.940><c> the</c><00:07:36.360><c> custom</c><00:07:36.660><c> failure</c>
+
+00:07:37.189 --> 00:07:37.199 align:start position:0%
+are also able to pass the custom failure
+ 
+
+00:07:37.199 --> 00:07:39.050 align:start position:0%
+are also able to pass the custom failure
+Handler<00:07:37.560><c> but</c><00:07:37.919><c> we're</c><00:07:38.099><c> now</c><00:07:38.280><c> going</c><00:07:38.460><c> to</c><00:07:38.580><c> do</c><00:07:38.819><c> that</c>
+
+00:07:39.050 --> 00:07:39.060 align:start position:0%
+Handler but we're now going to do that
+ 
+
+00:07:39.060 --> 00:07:41.270 align:start position:0%
+Handler but we're now going to do that
+for<00:07:39.479><c> now</c><00:07:39.660><c> maybe</c><00:07:40.020><c> we'll</c><00:07:40.259><c> do</c><00:07:40.500><c> it</c><00:07:40.620><c> later</c><00:07:40.800><c> but</c><00:07:41.099><c> for</c>
+
+00:07:41.270 --> 00:07:41.280 align:start position:0%
+for now maybe we'll do it later but for
+ 
+
+00:07:41.280 --> 00:07:42.950 align:start position:0%
+for now maybe we'll do it later but for
+now<00:07:41.400><c> we'll</c><00:07:41.639><c> just</c><00:07:41.819><c> keep</c><00:07:41.940><c> it</c><00:07:42.180><c> with</c><00:07:42.419><c> the</c><00:07:42.599><c> default</c>
+
+00:07:42.950 --> 00:07:42.960 align:start position:0%
+now we'll just keep it with the default
+ 
+
+00:07:42.960 --> 00:07:45.589 align:start position:0%
+now we'll just keep it with the default
+value<00:07:43.259><c> then</c><00:07:43.800><c> we</c><00:07:44.039><c> have</c><00:07:44.160><c> the</c><00:07:44.460><c> storage</c><00:07:44.639><c> limit</c><00:07:45.000><c> and</c>
+
+00:07:45.589 --> 00:07:45.599 align:start position:0%
+value then we have the storage limit and
+ 
+
+00:07:45.599 --> 00:07:47.330 align:start position:0%
+value then we have the storage limit and
+strength<00:07:46.020><c> and</c><00:07:46.259><c> we're</c><00:07:46.440><c> also</c><00:07:46.740><c> going</c><00:07:46.919><c> to</c><00:07:47.039><c> keep</c>
+
+00:07:47.330 --> 00:07:47.340 align:start position:0%
+strength and we're also going to keep
+ 
+
+00:07:47.340 --> 00:07:49.370 align:start position:0%
+strength and we're also going to keep
+this<00:07:47.639><c> with</c><00:07:48.060><c> their</c><00:07:48.240><c> default</c><00:07:48.660><c> values</c><00:07:49.080><c> the</c>
+
+00:07:49.370 --> 00:07:49.380 align:start position:0%
+this with their default values the
+ 
+
+00:07:49.380 --> 00:07:51.350 align:start position:0%
+this with their default values the
+storage<00:07:49.560><c> limit</c><00:07:49.860><c> basically</c><00:07:50.580><c> is</c><00:07:50.759><c> there</c><00:07:51.060><c> to</c>
+
+00:07:51.350 --> 00:07:51.360 align:start position:0%
+storage limit basically is there to
+ 
+
+00:07:51.360 --> 00:07:54.050 align:start position:0%
+storage limit basically is there to
+remove<00:07:51.599><c> older</c><00:07:52.199><c> tokens</c><00:07:52.620><c> from</c><00:07:52.979><c> the</c><00:07:53.220><c> storage</c><00:07:53.460><c> and</c>
+
+00:07:54.050 --> 00:07:54.060 align:start position:0%
+remove older tokens from the storage and
+ 
+
+00:07:54.060 --> 00:07:56.150 align:start position:0%
+remove older tokens from the storage and
+it's<00:07:54.180><c> useful</c><00:07:54.599><c> if</c><00:07:54.960><c> the</c><00:07:55.080><c> tokens</c><00:07:55.440><c> are</c><00:07:55.680><c> generated</c>
+
+00:07:56.150 --> 00:07:56.160 align:start position:0%
+it's useful if the tokens are generated
+ 
+
+00:07:56.160 --> 00:07:58.730 align:start position:0%
+it's useful if the tokens are generated
+per<00:07:56.639><c> request</c><00:07:57.060><c> the</c><00:07:57.539><c> strength</c><00:07:57.900><c> is</c><00:07:58.080><c> used</c><00:07:58.380><c> for</c>
+
+00:07:58.730 --> 00:07:58.740 align:start position:0%
+per request the strength is used for
+ 
+
+00:07:58.740 --> 00:08:01.070 align:start position:0%
+per request the strength is used for
+token<00:07:59.220><c> generation</c><00:07:59.699><c> logic</c><00:08:00.240><c> which</c><00:08:00.539><c> we'll</c><00:08:00.840><c> look</c>
+
+00:08:01.070 --> 00:08:01.080 align:start position:0%
+token generation logic which we'll look
+ 
+
+00:08:01.080 --> 00:08:03.469 align:start position:0%
+token generation logic which we'll look
+at<00:08:01.259><c> in</c><00:08:01.620><c> a</c><00:08:01.740><c> minute</c><00:08:01.860><c> the</c><00:08:02.340><c> persistent</c><00:08:02.819><c> token</c><00:08:03.300><c> mode</c>
+
+00:08:03.469 --> 00:08:03.479 align:start position:0%
+at in a minute the persistent token mode
+ 
+
+00:08:03.479 --> 00:08:06.170 align:start position:0%
+at in a minute the persistent token mode
+is<00:08:03.900><c> something</c><00:08:04.139><c> that</c><00:08:04.440><c> we</c><00:08:04.560><c> will</c><00:08:04.800><c> past</c><00:08:05.460><c> as</c><00:08:05.940><c> true</c>
+
+00:08:06.170 --> 00:08:06.180 align:start position:0%
+is something that we will past as true
+ 
+
+00:08:06.180 --> 00:08:08.510 align:start position:0%
+is something that we will past as true
+instead<00:08:06.780><c> of</c><00:08:06.840><c> keeping</c><00:08:07.259><c> it</c><00:08:07.440><c> as</c><00:08:07.620><c> default</c><00:08:07.979><c> false</c>
+
+00:08:08.510 --> 00:08:08.520 align:start position:0%
+instead of keeping it as default false
+ 
+
+00:08:08.520 --> 00:08:11.330 align:start position:0%
+instead of keeping it as default false
+by<00:08:08.940><c> default</c><00:08:09.300><c> a</c><00:08:09.599><c> new</c><00:08:09.780><c> token</c><00:08:10.199><c> is</c><00:08:10.500><c> generated</c><00:08:10.919><c> for</c>
+
+00:08:11.330 --> 00:08:11.340 align:start position:0%
+by default a new token is generated for
+ 
+
+00:08:11.340 --> 00:08:13.430 align:start position:0%
+by default a new token is generated for
+each<00:08:11.520><c> request</c><00:08:11.940><c> and</c><00:08:12.360><c> that</c><00:08:12.599><c> is</c><00:08:12.780><c> a</c><00:08:12.960><c> good</c><00:08:13.199><c> security</c>
+
+00:08:13.430 --> 00:08:13.440 align:start position:0%
+each request and that is a good security
+ 
+
+00:08:13.440 --> 00:08:16.129 align:start position:0%
+each request and that is a good security
+measure<00:08:14.099><c> but</c><00:08:14.400><c> as</c><00:08:14.520><c> we</c><00:08:14.759><c> discussed</c><00:08:15.180><c> earlier</c><00:08:15.660><c> it</c>
+
+00:08:16.129 --> 00:08:16.139 align:start position:0%
+measure but as we discussed earlier it
+ 
+
+00:08:16.139 --> 00:08:18.230 align:start position:0%
+measure but as we discussed earlier it
+can<00:08:16.259><c> be</c><00:08:16.440><c> annoying</c><00:08:16.919><c> at</c><00:08:17.280><c> times</c><00:08:17.460><c> and</c><00:08:17.880><c> is</c><00:08:18.060><c> not</c>
+
+00:08:18.230 --> 00:08:18.240 align:start position:0%
+can be annoying at times and is not
+ 
+
+00:08:18.240 --> 00:08:20.749 align:start position:0%
+can be annoying at times and is not
+needed<00:08:18.599><c> for</c><00:08:18.840><c> every</c><00:08:19.080><c> use</c><00:08:19.440><c> case</c><00:08:19.680><c> instead</c><00:08:20.460><c> having</c>
+
+00:08:20.749 --> 00:08:20.759 align:start position:0%
+needed for every use case instead having
+ 
+
+00:08:20.759 --> 00:08:22.969 align:start position:0%
+needed for every use case instead having
+a<00:08:21.000><c> token</c><00:08:21.360><c> persisted</c><00:08:21.900><c> throughout</c><00:08:22.440><c> the</c><00:08:22.680><c> request</c>
+
+00:08:22.969 --> 00:08:22.979 align:start position:0%
+a token persisted throughout the request
+ 
+
+00:08:22.979 --> 00:08:25.670 align:start position:0%
+a token persisted throughout the request
+per<00:08:23.280><c> user</c><00:08:23.699><c> session</c><00:08:24.060><c> will</c><00:08:24.539><c> be</c><00:08:24.720><c> enough</c><00:08:24.960><c> so</c><00:08:25.500><c> let's</c>
+
+00:08:25.670 --> 00:08:25.680 align:start position:0%
+per user session will be enough so let's
+ 
+
+00:08:25.680 --> 00:08:28.249 align:start position:0%
+per user session will be enough so let's
+enable<00:08:26.099><c> this</c><00:08:26.520><c> from</c><00:08:26.940><c> our</c><00:08:27.180><c> container</c><00:08:27.780><c> bindings</c>
+
+00:08:28.249 --> 00:08:28.259 align:start position:0%
+enable this from our container bindings
+ 
+
+00:08:28.259 --> 00:08:30.409 align:start position:0%
+enable this from our container bindings
+and<00:08:28.680><c> we'll</c><00:08:28.860><c> simply</c><00:08:29.099><c> use</c><00:08:29.340><c> named</c><00:08:29.759><c> argument</c><00:08:30.120><c> here</c>
+
+00:08:30.409 --> 00:08:30.419 align:start position:0%
+and we'll simply use named argument here
+ 
+
+00:08:30.419 --> 00:08:33.170 align:start position:0%
+and we'll simply use named argument here
+to<00:08:30.720><c> pass</c><00:08:30.900><c> persistent</c><00:08:31.620><c> token</c><00:08:32.099><c> mode</c><00:08:32.339><c> as</c><00:08:32.880><c> true</c>
+
+00:08:33.170 --> 00:08:33.180 align:start position:0%
+to pass persistent token mode as true
+ 
+
+00:08:33.180 --> 00:08:34.969 align:start position:0%
+to pass persistent token mode as true
+alright<00:08:33.719><c> so</c><00:08:33.839><c> let's</c><00:08:34.020><c> go</c><00:08:34.260><c> back</c><00:08:34.440><c> to</c><00:08:34.620><c> the</c><00:08:34.800><c> guard</c>
+
+00:08:34.969 --> 00:08:34.979 align:start position:0%
+alright so let's go back to the guard
+ 
+
+00:08:34.979 --> 00:08:37.909 align:start position:0%
+alright so let's go back to the guard
+class<00:08:35.459><c> and</c><00:08:36.000><c> see</c><00:08:36.180><c> how</c><00:08:36.419><c> the</c><00:08:36.659><c> token</c><00:08:37.080><c> is</c><00:08:37.500><c> generated</c>
+
+00:08:37.909 --> 00:08:37.919 align:start position:0%
+class and see how the token is generated
+ 
+
+00:08:37.919 --> 00:08:40.790 align:start position:0%
+class and see how the token is generated
+so<00:08:38.459><c> let's</c><00:08:38.640><c> scroll</c><00:08:38.940><c> down</c><00:08:39.240><c> here</c><00:08:39.599><c> we</c><00:08:40.320><c> see</c><00:08:40.560><c> this</c>
+
+00:08:40.790 --> 00:08:40.800 align:start position:0%
+so let's scroll down here we see this
+ 
+
+00:08:40.800 --> 00:08:43.310 align:start position:0%
+so let's scroll down here we see this
+set<00:08:41.039><c> storage</c><00:08:41.339><c> method</c><00:08:42.000><c> which</c><00:08:42.419><c> basically</c><00:08:42.899><c> if</c>
+
+00:08:43.310 --> 00:08:43.320 align:start position:0%
+set storage method which basically if
+ 
+
+00:08:43.320 --> 00:08:46.610 align:start position:0%
+set storage method which basically if
+it's<00:08:43.440><c> not</c><00:08:43.740><c> given</c><00:08:44.159><c> it</c><00:08:44.700><c> will</c><00:08:44.880><c> use</c><00:08:45.240><c> sessions</c><00:08:45.959><c> then</c>
+
+00:08:46.610 --> 00:08:46.620 align:start position:0%
+it's not given it will use sessions then
+ 
+
+00:08:46.620 --> 00:08:48.710 align:start position:0%
+it's not given it will use sessions then
+we<00:08:46.920><c> have</c><00:08:47.100><c> some</c><00:08:47.399><c> more</c><00:08:47.580><c> Setter</c><00:08:48.060><c> methods</c><00:08:48.540><c> here</c>
+
+00:08:48.710 --> 00:08:48.720 align:start position:0%
+we have some more Setter methods here
+ 
+
+00:08:48.720 --> 00:08:51.350 align:start position:0%
+we have some more Setter methods here
+and<00:08:49.320><c> we</c><00:08:49.620><c> have</c><00:08:49.800><c> this</c><00:08:50.100><c> create</c><00:08:50.339><c> token</c><00:08:51.000><c> method</c>
+
+00:08:51.350 --> 00:08:51.360 align:start position:0%
+and we have this create token method
+ 
+
+00:08:51.360 --> 00:08:54.410 align:start position:0%
+and we have this create token method
+which<00:08:51.899><c> creates</c><00:08:52.500><c> the</c><00:08:52.980><c> token</c><00:08:53.339><c> it</c><00:08:53.760><c> uses</c><00:08:54.060><c> random</c>
+
+00:08:54.410 --> 00:08:54.420 align:start position:0%
+which creates the token it uses random
+ 
+
+00:08:54.420 --> 00:08:56.030 align:start position:0%
+which creates the token it uses random
+by<00:08:54.660><c> its</c><00:08:54.899><c> function</c><00:08:55.200><c> to</c><00:08:55.620><c> generate</c>
+
+00:08:56.030 --> 00:08:56.040 align:start position:0%
+by its function to generate
+ 
+
+00:08:56.040 --> 00:08:58.370 align:start position:0%
+by its function to generate
+pseudo-random<00:08:56.940><c> bytes</c><00:08:57.300><c> and</c><00:08:57.600><c> then</c><00:08:57.720><c> it</c><00:08:57.899><c> converts</c>
+
+00:08:58.370 --> 00:08:58.380 align:start position:0%
+pseudo-random bytes and then it converts
+ 
+
+00:08:58.380 --> 00:09:01.370 align:start position:0%
+pseudo-random bytes and then it converts
+it<00:08:58.500><c> to</c><00:08:58.620><c> hex</c><00:08:58.980><c> using</c><00:08:59.519><c> bin</c><00:08:59.880><c> to</c><00:09:00.000><c> hex</c><00:09:00.420><c> function</c><00:09:00.779><c> then</c>
+
+00:09:01.370 --> 00:09:01.380 align:start position:0%
+it to hex using bin to hex function then
+ 
+
+00:09:01.380 --> 00:09:04.070 align:start position:0%
+it to hex using bin to hex function then
+we<00:09:01.680><c> have</c><00:09:01.860><c> the</c><00:09:02.220><c> generate</c><00:09:02.760><c> token</c><00:09:03.240><c> method</c><00:09:03.660><c> right</c>
+
+00:09:04.070 --> 00:09:04.080 align:start position:0%
+we have the generate token method right
+ 
+
+00:09:04.080 --> 00:09:06.530 align:start position:0%
+we have the generate token method right
+here<00:09:04.260><c> which</c><00:09:04.740><c> basically</c><00:09:05.580><c> calls</c><00:09:06.120><c> that</c><00:09:06.240><c> create</c>
+
+00:09:06.530 --> 00:09:06.540 align:start position:0%
+here which basically calls that create
+ 
+
+00:09:06.540 --> 00:09:09.410 align:start position:0%
+here which basically calls that create
+token<00:09:07.200><c> method</c><00:09:07.620><c> to</c><00:09:07.920><c> generate</c><00:09:08.399><c> the</c><00:09:08.640><c> token</c><00:09:09.000><c> and</c>
+
+00:09:09.410 --> 00:09:09.420 align:start position:0%
+token method to generate the token and
+ 
+
+00:09:09.420 --> 00:09:12.050 align:start position:0%
+token method to generate the token and
+it<00:09:09.600><c> also</c><00:09:09.899><c> generates</c><00:09:10.440><c> the</c><00:09:10.920><c> name</c><00:09:11.100><c> of</c><00:09:11.519><c> the</c><00:09:11.700><c> token</c>
+
+00:09:12.050 --> 00:09:12.060 align:start position:0%
+it also generates the name of the token
+ 
+
+00:09:12.060 --> 00:09:14.750 align:start position:0%
+it also generates the name of the token
+which<00:09:12.360><c> is</c><00:09:12.540><c> used</c><00:09:12.899><c> to</c><00:09:13.440><c> store</c><00:09:13.680><c> this</c><00:09:14.040><c> token</c><00:09:14.459><c> value</c>
+
+00:09:14.750 --> 00:09:14.760 align:start position:0%
+which is used to store this token value
+ 
+
+00:09:14.760 --> 00:09:17.329 align:start position:0%
+which is used to store this token value
+within<00:09:15.600><c> the</c><00:09:15.779><c> storage</c><00:09:15.959><c> and</c><00:09:16.440><c> in</c><00:09:16.620><c> our</c><00:09:16.800><c> case</c><00:09:16.980><c> that</c>
+
+00:09:17.329 --> 00:09:17.339 align:start position:0%
+within the storage and in our case that
+ 
+
+00:09:17.339 --> 00:09:19.670 align:start position:0%
+within the storage and in our case that
+storage<00:09:17.640><c> is</c><00:09:18.120><c> the</c><00:09:18.300><c> session</c><00:09:18.540><c> so</c><00:09:19.080><c> basically</c><00:09:19.440><c> each</c>
+
+00:09:19.670 --> 00:09:19.680 align:start position:0%
+storage is the session so basically each
+ 
+
+00:09:19.680 --> 00:09:22.009 align:start position:0%
+storage is the session so basically each
+time<00:09:19.980><c> a</c><00:09:20.339><c> new</c><00:09:20.519><c> token</c><00:09:20.880><c> is</c><00:09:21.060><c> generated</c><00:09:21.480><c> it's</c>
+
+00:09:22.009 --> 00:09:22.019 align:start position:0%
+time a new token is generated it's
+ 
+
+00:09:22.019 --> 00:09:24.410 align:start position:0%
+time a new token is generated it's
+stored<00:09:22.440><c> as</c><00:09:22.740><c> a</c><00:09:22.920><c> new</c><00:09:23.100><c> key</c><00:09:23.339><c> within</c><00:09:24.060><c> the</c><00:09:24.240><c> session</c>
+
+00:09:24.410 --> 00:09:24.420 align:start position:0%
+stored as a new key within the session
+ 
+
+00:09:24.420 --> 00:09:26.570 align:start position:0%
+stored as a new key within the session
+storage<00:09:24.899><c> then</c><00:09:25.560><c> we</c><00:09:25.800><c> have</c><00:09:25.980><c> this</c><00:09:26.220><c> key</c><00:09:26.399><c> pair</c>
+
+00:09:26.570 --> 00:09:26.580 align:start position:0%
+storage then we have this key pair
+ 
+
+00:09:26.580 --> 00:09:29.030 align:start position:0%
+storage then we have this key pair
+property<00:09:27.120><c> which</c><00:09:27.540><c> has</c><00:09:27.720><c> two</c><00:09:28.019><c> keys</c><00:09:28.380><c> the</c><00:09:28.620><c> token</c>
+
+00:09:29.030 --> 00:09:29.040 align:start position:0%
+property which has two keys the token
+ 
+
+00:09:29.040 --> 00:09:31.370 align:start position:0%
+property which has two keys the token
+name<00:09:29.220><c> key</c><00:09:29.519><c> and</c><00:09:29.820><c> the</c><00:09:30.000><c> token</c><00:09:30.360><c> value</c><00:09:30.600><c> key</c><00:09:30.959><c> and</c>
+
+00:09:31.370 --> 00:09:31.380 align:start position:0%
+name key and the token value key and
+ 
+
+00:09:31.380 --> 00:09:33.889 align:start position:0%
+name key and the token value key and
+they're<00:09:31.560><c> set</c><00:09:31.860><c> to</c><00:09:32.100><c> the</c><00:09:32.339><c> actual</c><00:09:32.700><c> values</c><00:09:33.300><c> of</c><00:09:33.660><c> the</c>
+
+00:09:33.889 --> 00:09:33.899 align:start position:0%
+they're set to the actual values of the
+ 
+
+00:09:33.899 --> 00:09:36.470 align:start position:0%
+they're set to the actual values of the
+token<00:09:34.320><c> name</c><00:09:34.500><c> and</c><00:09:34.980><c> the</c><00:09:35.220><c> value</c><00:09:35.399><c> of</c><00:09:35.880><c> the</c><00:09:36.120><c> token</c>
+
+00:09:36.470 --> 00:09:36.480 align:start position:0%
+token name and the value of the token
+ 
+
+00:09:36.480 --> 00:09:39.230 align:start position:0%
+token name and the value of the token
+then<00:09:36.959><c> let's</c><00:09:37.200><c> scroll</c><00:09:37.500><c> down</c><00:09:37.740><c> and</c><00:09:38.279><c> we</c><00:09:38.640><c> have</c><00:09:38.880><c> the</c>
+
+00:09:39.230 --> 00:09:39.240 align:start position:0%
+then let's scroll down and we have the
+ 
+
+00:09:39.240 --> 00:09:41.570 align:start position:0%
+then let's scroll down and we have the
+validate<00:09:39.720><c> token</c><00:09:40.260><c> method</c><00:09:40.620><c> which</c><00:09:41.040><c> basically</c>
+
+00:09:41.570 --> 00:09:41.580 align:start position:0%
+validate token method which basically
+ 
+
+00:09:41.580 --> 00:09:44.690 align:start position:0%
+validate token method which basically
+validates<00:09:42.300><c> and</c><00:09:42.540><c> verifies</c><00:09:43.080><c> that</c><00:09:43.380><c> token</c><00:09:43.920><c> using</c>
+
+00:09:44.690 --> 00:09:44.700 align:start position:0%
+validates and verifies that token using
+ 
+
+00:09:44.700 --> 00:09:47.329 align:start position:0%
+validates and verifies that token using
+hash<00:09:45.120><c> equals</c><00:09:45.660><c> function</c><00:09:45.959><c> again</c><00:09:46.560><c> it</c><00:09:46.920><c> gets</c><00:09:47.220><c> the</c>
+
+00:09:47.329 --> 00:09:47.339 align:start position:0%
+hash equals function again it gets the
+ 
+
+00:09:47.339 --> 00:09:50.389 align:start position:0%
+hash equals function again it gets the
+token<00:09:47.760><c> from</c><00:09:48.060><c> the</c><00:09:48.300><c> storage</c><00:09:48.540><c> using</c><00:09:49.320><c> the</c><00:09:49.680><c> name</c><00:09:49.920><c> so</c>
+
+00:09:50.389 --> 00:09:50.399 align:start position:0%
+token from the storage using the name so
+ 
+
+00:09:50.399 --> 00:09:52.790 align:start position:0%
+token from the storage using the name so
+this<00:09:50.700><c> means</c><00:09:51.000><c> that</c><00:09:51.240><c> we</c><00:09:51.540><c> need</c><00:09:51.660><c> to</c><00:09:51.959><c> store</c><00:09:52.260><c> both</c>
+
+00:09:52.790 --> 00:09:52.800 align:start position:0%
+this means that we need to store both
+ 
+
+00:09:52.800 --> 00:09:55.310 align:start position:0%
+this means that we need to store both
+name<00:09:53.220><c> and</c><00:09:53.640><c> the</c><00:09:53.880><c> value</c><00:09:54.120><c> in</c><00:09:54.660><c> the</c><00:09:54.839><c> front</c><00:09:55.019><c> end</c>
+
+00:09:55.310 --> 00:09:55.320 align:start position:0%
+name and the value in the front end
+ 
+
+00:09:55.320 --> 00:09:57.769 align:start position:0%
+name and the value in the front end
+somewhere<00:09:55.800><c> maybe</c><00:09:56.100><c> within</c><00:09:56.640><c> the</c><00:09:56.820><c> form</c><00:09:57.000><c> so</c><00:09:57.540><c> that</c>
+
+00:09:57.769 --> 00:09:57.779 align:start position:0%
+somewhere maybe within the form so that
+ 
+
+00:09:57.779 --> 00:10:00.110 align:start position:0%
+somewhere maybe within the form so that
+they<00:09:58.019><c> are</c><00:09:58.140><c> submitted</c><00:09:58.620><c> along</c><00:09:59.040><c> with</c><00:09:59.640><c> the</c><00:09:59.940><c> post</c>
+
+00:10:00.110 --> 00:10:00.120 align:start position:0%
+they are submitted along with the post
+ 
+
+00:10:00.120 --> 00:10:02.389 align:start position:0%
+they are submitted along with the post
+data<00:10:00.779><c> now</c><00:10:01.080><c> let's</c><00:10:01.260><c> scroll</c><00:10:01.560><c> down</c><00:10:01.740><c> and</c><00:10:02.100><c> as</c><00:10:02.279><c> you</c>
+
+00:10:02.389 --> 00:10:02.399 align:start position:0%
+data now let's scroll down and as you
+ 
+
+00:10:02.399 --> 00:10:04.430 align:start position:0%
+data now let's scroll down and as you
+can<00:10:02.519><c> see</c><00:10:02.640><c> the</c><00:10:03.000><c> default</c><00:10:03.300><c> token</c><00:10:03.839><c> name</c><00:10:04.019><c> key</c><00:10:04.260><c> and</c>
+
+00:10:04.430 --> 00:10:04.440 align:start position:0%
+can see the default token name key and
+ 
+
+00:10:04.440 --> 00:10:06.290 align:start position:0%
+can see the default token name key and
+the<00:10:04.560><c> value</c><00:10:04.680><c> value</c><00:10:05.100><c> keys</c><00:10:05.640><c> are</c><00:10:05.820><c> just</c><00:10:06.060><c> the</c>
+
+00:10:06.290 --> 00:10:06.300 align:start position:0%
+the value value keys are just the
+ 
+
+00:10:06.300 --> 00:10:08.990 align:start position:0%
+the value value keys are just the
+prefixed<00:10:06.899><c> underscore</c><00:10:07.560><c> name</c><00:10:08.160><c> and</c><00:10:08.519><c> underscore</c>
+
+00:10:08.990 --> 00:10:09.000 align:start position:0%
+prefixed underscore name and underscore
+ 
+
+00:10:09.000 --> 00:10:11.329 align:start position:0%
+prefixed underscore name and underscore
+value<00:10:09.540><c> let's</c><00:10:10.080><c> scroll</c><00:10:10.380><c> down</c><00:10:10.560><c> to</c><00:10:10.860><c> the</c><00:10:11.040><c> process</c>
+
+00:10:11.329 --> 00:10:11.339 align:start position:0%
+value let's scroll down to the process
+ 
+
+00:10:11.339 --> 00:10:13.130 align:start position:0%
+value let's scroll down to the process
+method<00:10:11.820><c> because</c><00:10:12.120><c> this</c><00:10:12.420><c> is</c><00:10:12.600><c> what</c><00:10:12.839><c> gets</c>
+
+00:10:13.130 --> 00:10:13.140 align:start position:0%
+method because this is what gets
+ 
+
+00:10:13.140 --> 00:10:15.350 align:start position:0%
+method because this is what gets
+executed<00:10:13.680><c> in</c><00:10:14.220><c> the</c><00:10:14.399><c> middleware</c><00:10:14.760><c> it's</c><00:10:15.060><c> what</c>
+
+00:10:15.350 --> 00:10:15.360 align:start position:0%
+executed in the middleware it's what
+ 
+
+00:10:15.360 --> 00:10:17.750 align:start position:0%
+executed in the middleware it's what
+actually<00:10:15.600><c> verifies</c><00:10:16.380><c> the</c><00:10:16.860><c> token</c><00:10:17.279><c> because</c><00:10:17.519><c> as</c>
+
+00:10:17.750 --> 00:10:17.760 align:start position:0%
+actually verifies the token because as
+ 
+
+00:10:17.760 --> 00:10:19.610 align:start position:0%
+actually verifies the token because as
+you<00:10:17.940><c> know</c><00:10:18.060><c> the</c><00:10:18.360><c> guard</c><00:10:18.540><c> class</c><00:10:18.899><c> is</c><00:10:19.380><c> the</c>
+
+00:10:19.610 --> 00:10:19.620 align:start position:0%
+you know the guard class is the
+ 
+
+00:10:19.620 --> 00:10:21.710 align:start position:0%
+you know the guard class is the
+middleware<00:10:19.980><c> class</c><00:10:20.339><c> we're</c><00:10:20.760><c> binding</c><00:10:21.300><c> it</c><00:10:21.420><c> in</c><00:10:21.600><c> the</c>
+
+00:10:21.710 --> 00:10:21.720 align:start position:0%
+middleware class we're binding it in the
+ 
+
+00:10:21.720 --> 00:10:23.329 align:start position:0%
+middleware class we're binding it in the
+container<00:10:22.140><c> bindings</c><00:10:22.560><c> and</c><00:10:22.800><c> then</c><00:10:22.920><c> we're</c><00:10:23.160><c> going</c>
+
+00:10:23.329 --> 00:10:23.339 align:start position:0%
+container bindings and then we're going
+ 
+
+00:10:23.339 --> 00:10:25.730 align:start position:0%
+container bindings and then we're going
+to<00:10:23.580><c> add</c><00:10:23.880><c> that</c><00:10:24.120><c> as</c><00:10:24.360><c> a</c><00:10:24.540><c> middleware</c><00:10:24.959><c> to</c><00:10:25.500><c> our</c>
+
+00:10:25.730 --> 00:10:25.740 align:start position:0%
+to add that as a middleware to our
+ 
+
+00:10:25.740 --> 00:10:28.250 align:start position:0%
+to add that as a middleware to our
+application<00:10:26.339><c> as</c><00:10:26.940><c> you</c><00:10:27.060><c> can</c><00:10:27.180><c> see</c><00:10:27.360><c> it</c><00:10:27.720><c> looks</c><00:10:28.019><c> for</c>
+
+00:10:28.250 --> 00:10:28.260 align:start position:0%
+application as you can see it looks for
+ 
+
+00:10:28.260 --> 00:10:30.889 align:start position:0%
+application as you can see it looks for
+the<00:10:28.500><c> token</c><00:10:28.920><c> name</c><00:10:29.100><c> and</c><00:10:29.399><c> value</c><00:10:29.700><c> from</c><00:10:30.360><c> the</c><00:10:30.600><c> body</c>
+
+00:10:30.889 --> 00:10:30.899 align:start position:0%
+the token name and value from the body
+ 
+
+00:10:30.899 --> 00:10:33.230 align:start position:0%
+the token name and value from the body
+of<00:10:31.200><c> the</c><00:10:31.380><c> request</c><00:10:31.680><c> and</c><00:10:32.040><c> then</c><00:10:32.220><c> basically</c><00:10:32.640><c> checks</c>
+
+00:10:33.230 --> 00:10:33.240 align:start position:0%
+of the request and then basically checks
+ 
+
+00:10:33.240 --> 00:10:35.210 align:start position:0%
+of the request and then basically checks
+the<00:10:33.360><c> request</c><00:10:33.720><c> method</c><00:10:34.140><c> to</c><00:10:34.440><c> make</c><00:10:34.620><c> sure</c><00:10:34.860><c> that</c>
+
+00:10:35.210 --> 00:10:35.220 align:start position:0%
+the request method to make sure that
+ 
+
+00:10:35.220 --> 00:10:37.310 align:start position:0%
+the request method to make sure that
+it's<00:10:35.399><c> one</c><00:10:35.760><c> of</c><00:10:35.880><c> these</c><00:10:36.240><c> supported</c><00:10:36.720><c> methods</c>
+
+00:10:37.310 --> 00:10:37.320 align:start position:0%
+it's one of these supported methods
+ 
+
+00:10:37.320 --> 00:10:40.009 align:start position:0%
+it's one of these supported methods
+which<00:10:37.500><c> is</c><00:10:37.680><c> post</c><00:10:37.980><c> put</c><00:10:38.459><c> delete</c><00:10:38.820><c> and</c><00:10:39.360><c> patch</c><00:10:39.839><c> and</c>
+
+00:10:40.009 --> 00:10:40.019 align:start position:0%
+which is post put delete and patch and
+ 
+
+00:10:40.019 --> 00:10:43.190 align:start position:0%
+which is post put delete and patch and
+if<00:10:40.260><c> it</c><00:10:40.440><c> is</c><00:10:40.560><c> then</c><00:10:41.100><c> it</c><00:10:41.399><c> validates</c><00:10:42.000><c> the</c><00:10:42.480><c> token</c><00:10:42.839><c> it</c>
+
+00:10:43.190 --> 00:10:43.200 align:start position:0%
+if it is then it validates the token it
+ 
+
+00:10:43.200 --> 00:10:45.110 align:start position:0%
+if it is then it validates the token it
+has<00:10:43.320><c> the</c><00:10:43.560><c> logic</c><00:10:43.920><c> for</c><00:10:44.100><c> what</c><00:10:44.339><c> to</c><00:10:44.519><c> do</c><00:10:44.640><c> if</c><00:10:44.940><c> the</c>
+
+00:10:45.110 --> 00:10:45.120 align:start position:0%
+has the logic for what to do if the
+ 
+
+00:10:45.120 --> 00:10:47.750 align:start position:0%
+has the logic for what to do if the
+persistence<00:10:45.660><c> is</c><00:10:46.019><c> enabled</c><00:10:46.500><c> or</c><00:10:46.860><c> disabled</c><00:10:47.399><c> it</c>
+
+00:10:47.750 --> 00:10:47.760 align:start position:0%
+persistence is enabled or disabled it
+ 
+
+00:10:47.760 --> 00:10:50.150 align:start position:0%
+persistence is enabled or disabled it
+also<00:10:48.000><c> handles</c><00:10:48.420><c> the</c><00:10:48.779><c> token</c><00:10:49.140><c> regeneration</c><00:10:49.800><c> when</c>
+
+00:10:50.150 --> 00:10:50.160 align:start position:0%
+also handles the token regeneration when
+ 
+
+00:10:50.160 --> 00:10:52.370 align:start position:0%
+also handles the token regeneration when
+needed<00:10:50.579><c> and</c><00:10:50.940><c> calls</c><00:10:51.420><c> the</c><00:10:51.540><c> failure</c><00:10:51.959><c> Handler</c>
+
+00:10:52.370 --> 00:10:52.380 align:start position:0%
+needed and calls the failure Handler
+ 
+
+00:10:52.380 --> 00:10:55.130 align:start position:0%
+needed and calls the failure Handler
+method<00:10:52.860><c> if</c><00:10:53.160><c> it</c><00:10:53.279><c> fails</c><00:10:53.760><c> to</c><00:10:53.940><c> verify</c><00:10:54.360><c> if</c><00:10:54.839><c> it's</c><00:10:54.959><c> all</c>
+
+00:10:55.130 --> 00:10:55.140 align:start position:0%
+method if it fails to verify if it's all
+ 
+
+00:10:55.140 --> 00:10:56.990 align:start position:0%
+method if it fails to verify if it's all
+good<00:10:55.320><c> then</c><00:10:55.560><c> it</c><00:10:55.800><c> continues</c><00:10:56.279><c> processing</c><00:10:56.760><c> the</c>
+
+00:10:56.990 --> 00:10:57.000 align:start position:0%
+good then it continues processing the
+ 
+
+00:10:57.000 --> 00:10:59.090 align:start position:0%
+good then it continues processing the
+request<00:10:57.300><c> while</c><00:10:57.600><c> having</c><00:10:57.839><c> the</c><00:10:58.140><c> token</c><00:10:58.500><c> appended</c>
+
+00:10:59.090 --> 00:10:59.100 align:start position:0%
+request while having the token appended
+ 
+
+00:10:59.100 --> 00:11:01.370 align:start position:0%
+request while having the token appended
+to<00:10:59.579><c> that</c><00:10:59.820><c> request</c><00:11:00.180><c> and</c><00:11:00.720><c> that's</c><00:11:00.899><c> pretty</c><00:11:01.140><c> much</c>
+
+00:11:01.370 --> 00:11:01.380 align:start position:0%
+to that request and that's pretty much
+ 
+
+00:11:01.380 --> 00:11:03.410 align:start position:0%
+to that request and that's pretty much
+it<00:11:01.620><c> that's</c><00:11:01.920><c> all</c><00:11:02.160><c> it</c><00:11:02.339><c> does</c><00:11:02.579><c> so</c><00:11:02.940><c> let's</c><00:11:03.120><c> close</c>
+
+00:11:03.410 --> 00:11:03.420 align:start position:0%
+it that's all it does so let's close
+ 
+
+00:11:03.420 --> 00:11:05.569 align:start position:0%
+it that's all it does so let's close
+this<00:11:03.720><c> out</c><00:11:03.959><c> and</c><00:11:04.320><c> now</c><00:11:04.440><c> we</c><00:11:04.620><c> need</c><00:11:05.100><c> to</c><00:11:05.279><c> register</c>
+
+00:11:05.569 --> 00:11:05.579 align:start position:0%
+this out and now we need to register
+ 
+
+00:11:05.579 --> 00:11:08.769 align:start position:0%
+this out and now we need to register
+this<00:11:06.060><c> as</c><00:11:06.480><c> a</c><00:11:06.660><c> middleware</c><00:11:07.079><c> so</c><00:11:07.560><c> let's</c><00:11:07.740><c> open</c><00:11:07.980><c> the</c>
+
+00:11:08.769 --> 00:11:08.779 align:start position:0%
+this as a middleware so let's open the
+ 
+
+00:11:08.779 --> 00:11:11.389 align:start position:0%
+this as a middleware so let's open the
+middleware.php<00:11:09.779><c> and</c><00:11:10.260><c> we'll</c><00:11:10.500><c> add</c><00:11:10.800><c> it</c><00:11:11.040><c> right</c>
+
+00:11:11.389 --> 00:11:11.399 align:start position:0%
+middleware.php and we'll add it right
+ 
+
+00:11:11.399 --> 00:11:15.050 align:start position:0%
+middleware.php and we'll add it right
+here<00:11:11.640><c> so</c><00:11:11.880><c> we'll</c><00:11:12.060><c> do</c><00:11:12.300><c> app</c><00:11:12.660><c> add</c><00:11:13.339><c> csrf</c><00:11:14.339><c> and</c><00:11:14.940><c> this</c>
+
+00:11:15.050 --> 00:11:15.060 align:start position:0%
+here so we'll do app add csrf and this
+ 
+
+00:11:15.060 --> 00:11:17.509 align:start position:0%
+here so we'll do app add csrf and this
+should<00:11:15.300><c> be</c><00:11:15.480><c> good</c><00:11:15.899><c> enough</c><00:11:16.079><c> we</c><00:11:16.500><c> have</c><00:11:16.680><c> added</c><00:11:17.160><c> the</c>
+
+00:11:17.509 --> 00:11:17.519 align:start position:0%
+should be good enough we have added the
+ 
+
+00:11:17.519 --> 00:11:20.389 align:start position:0%
+should be good enough we have added the
+csrf<00:11:18.180><c> protection</c><00:11:18.540><c> to</c><00:11:19.019><c> our</c><00:11:19.200><c> application</c><00:11:19.800><c> now</c>
+
+00:11:20.389 --> 00:11:20.399 align:start position:0%
+csrf protection to our application now
+ 
+
+00:11:20.399 --> 00:11:23.150 align:start position:0%
+csrf protection to our application now
+if<00:11:20.640><c> we</c><00:11:20.760><c> try</c><00:11:21.060><c> to</c><00:11:21.300><c> sign</c><00:11:21.600><c> in</c><00:11:21.959><c> it</c><00:11:22.500><c> should</c><00:11:22.740><c> fill</c>
+
+00:11:23.150 --> 00:11:23.160 align:start position:0%
+if we try to sign in it should fill
+ 
+
+00:11:23.160 --> 00:11:25.250 align:start position:0%
+if we try to sign in it should fill
+because<00:11:23.519><c> we</c><00:11:23.820><c> have</c><00:11:24.000><c> not</c><00:11:24.180><c> added</c><00:11:24.600><c> any</c><00:11:24.779><c> hidden</c>
+
+00:11:25.250 --> 00:11:25.260 align:start position:0%
+because we have not added any hidden
+ 
+
+00:11:25.260 --> 00:11:27.530 align:start position:0%
+because we have not added any hidden
+input<00:11:25.620><c> fields</c><00:11:26.040><c> to</c><00:11:26.279><c> actually</c><00:11:26.459><c> pass</c><00:11:26.880><c> the</c><00:11:27.180><c> token</c>
+
+00:11:27.530 --> 00:11:27.540 align:start position:0%
+input fields to actually pass the token
+ 
+
+00:11:27.540 --> 00:11:29.509 align:start position:0%
+input fields to actually pass the token
+value<00:11:27.720><c> pairs</c><00:11:28.380><c> so</c><00:11:28.620><c> that</c><00:11:28.860><c> this</c><00:11:29.100><c> middleware</c>
+
+00:11:29.509 --> 00:11:29.519 align:start position:0%
+value pairs so that this middleware
+ 
+
+00:11:29.519 --> 00:11:32.090 align:start position:0%
+value pairs so that this middleware
+could<00:11:30.060><c> then</c><00:11:30.300><c> validate</c><00:11:30.899><c> and</c><00:11:31.140><c> verify</c><00:11:31.560><c> the</c><00:11:31.800><c> token</c>
+
+00:11:32.090 --> 00:11:32.100 align:start position:0%
+could then validate and verify the token
+ 
+
+00:11:32.100 --> 00:11:34.550 align:start position:0%
+could then validate and verify the token
+so<00:11:32.339><c> if</c><00:11:32.459><c> we</c><00:11:32.640><c> open</c><00:11:32.820><c> the</c><00:11:33.060><c> login</c><00:11:33.300><c> page</c><00:11:33.720><c> here</c><00:11:33.959><c> and</c><00:11:34.320><c> we</c>
+
+00:11:34.550 --> 00:11:34.560 align:start position:0%
+so if we open the login page here and we
+ 
+
+00:11:34.560 --> 00:11:37.370 align:start position:0%
+so if we open the login page here and we
+try<00:11:34.860><c> to</c><00:11:35.220><c> sign</c><00:11:35.519><c> in</c><00:11:35.760><c> we</c><00:11:36.360><c> see</c><00:11:36.540><c> that</c><00:11:36.779><c> we</c><00:11:37.019><c> get</c><00:11:37.140><c> an</c>
+
+00:11:37.370 --> 00:11:37.380 align:start position:0%
+try to sign in we see that we get an
+ 
+
+00:11:37.380 --> 00:11:40.190 align:start position:0%
+try to sign in we see that we get an
+error<00:11:37.740><c> stating</c><00:11:38.279><c> that</c><00:11:38.640><c> it</c><00:11:38.820><c> failed</c><00:11:39.240><c> CSR</c><00:11:39.839><c> check</c>
+
+00:11:40.190 --> 00:11:40.200 align:start position:0%
+error stating that it failed CSR check
+ 
+
+00:11:40.200 --> 00:11:42.650 align:start position:0%
+error stating that it failed CSR check
+I'm<00:11:40.680><c> not</c><00:11:40.860><c> going</c><00:11:41.040><c> to</c><00:11:41.220><c> add</c><00:11:41.519><c> any</c><00:11:41.820><c> custom</c><00:11:42.060><c> handlers</c>
+
+00:11:42.650 --> 00:11:42.660 align:start position:0%
+I'm not going to add any custom handlers
+ 
+
+00:11:42.660 --> 00:11:44.750 align:start position:0%
+I'm not going to add any custom handlers
+for<00:11:42.899><c> now</c><00:11:43.079><c> we</c><00:11:43.380><c> might</c><00:11:43.560><c> do</c><00:11:43.860><c> that</c><00:11:44.100><c> off</c><00:11:44.519><c> the</c>
+
+00:11:44.750 --> 00:11:44.760 align:start position:0%
+for now we might do that off the
+ 
+
+00:11:44.760 --> 00:11:47.150 align:start position:0%
+for now we might do that off the
+recording<00:11:45.180><c> or</c><00:11:45.540><c> maybe</c><00:11:45.779><c> you</c><00:11:46.079><c> can</c><00:11:46.200><c> try</c><00:11:46.500><c> it</c><00:11:46.680><c> as</c><00:11:46.920><c> an</c>
+
+00:11:47.150 --> 00:11:47.160 align:start position:0%
+recording or maybe you can try it as an
+ 
+
+00:11:47.160 --> 00:11:48.769 align:start position:0%
+recording or maybe you can try it as an
+exercise<00:11:47.339><c> if</c><00:11:47.940><c> you</c><00:11:48.060><c> want</c><00:11:48.300><c> to</c><00:11:48.420><c> the</c>
+
+00:11:48.769 --> 00:11:48.779 align:start position:0%
+exercise if you want to the
+ 
+
+00:11:48.779 --> 00:11:50.569 align:start position:0%
+exercise if you want to the
+documentation<00:11:49.380><c> actually</c><00:11:49.680><c> has</c><00:11:50.040><c> a</c><00:11:50.279><c> pretty</c><00:11:50.339><c> good</c>
+
+00:11:50.569 --> 00:11:50.579 align:start position:0%
+documentation actually has a pretty good
+ 
+
+00:11:50.579 --> 00:11:52.430 align:start position:0%
+documentation actually has a pretty good
+start<00:11:50.760><c> on</c><00:11:51.060><c> how</c><00:11:51.300><c> you</c><00:11:51.480><c> can</c><00:11:51.600><c> do</c><00:11:51.839><c> that</c><00:11:51.959><c> you</c><00:11:52.320><c> can</c>
+
+00:11:52.430 --> 00:11:52.440 align:start position:0%
+start on how you can do that you can
+ 
+
+00:11:52.440 --> 00:11:55.069 align:start position:0%
+start on how you can do that you can
+pass<00:11:52.740><c> this</c><00:11:53.040><c> closure</c><00:11:53.519><c> as</c><00:11:54.000><c> the</c><00:11:54.240><c> failure</c><00:11:54.660><c> Handler</c>
+
+00:11:55.069 --> 00:11:55.079 align:start position:0%
+pass this closure as the failure Handler
+ 
+
+00:11:55.079 --> 00:11:57.470 align:start position:0%
+pass this closure as the failure Handler
+argument<00:11:55.560><c> to</c><00:11:55.860><c> the</c><00:11:56.160><c> Constructor</c><00:11:56.579><c> and</c><00:11:57.060><c> within</c>
+
+00:11:57.470 --> 00:11:57.480 align:start position:0%
+argument to the Constructor and within
+ 
+
+00:11:57.480 --> 00:12:00.470 align:start position:0%
+argument to the Constructor and within
+it<00:11:57.660><c> simply</c><00:11:58.079><c> set</c><00:11:58.380><c> the</c><00:11:58.620><c> CSR</c><00:11:59.100><c> status</c><00:11:59.459><c> as</c><00:12:00.060><c> false</c>
+
+00:12:00.470 --> 00:12:00.480 align:start position:0%
+it simply set the CSR status as false
+ 
+
+00:12:00.480 --> 00:12:02.930 align:start position:0%
+it simply set the CSR status as false
+and<00:12:00.959><c> then</c><00:12:01.140><c> maybe</c><00:12:01.440><c> create</c><00:12:01.920><c> another</c><00:12:02.220><c> middleware</c>
+
+00:12:02.930 --> 00:12:02.940 align:start position:0%
+and then maybe create another middleware
+ 
+
+00:12:02.940 --> 00:12:05.870 align:start position:0%
+and then maybe create another middleware
+that<00:12:03.360><c> checks</c><00:12:03.720><c> if</c><00:12:03.959><c> the</c><00:12:04.079><c> CSR</c><00:12:04.620><c> has</c><00:12:05.160><c> passed</c><00:12:05.700><c> or</c>
+
+00:12:05.870 --> 00:12:05.880 align:start position:0%
+that checks if the CSR has passed or
+ 
+
+00:12:05.880 --> 00:12:08.389 align:start position:0%
+that checks if the CSR has passed or
+failed<00:12:06.240><c> based</c><00:12:06.779><c> on</c><00:12:06.899><c> this</c><00:12:07.260><c> attribute</c><00:12:07.980><c> and</c><00:12:08.279><c> then</c>
+
+00:12:08.389 --> 00:12:08.399 align:start position:0%
+failed based on this attribute and then
+ 
+
+00:12:08.399 --> 00:12:10.670 align:start position:0%
+failed based on this attribute and then
+if<00:12:08.640><c> it</c><00:12:08.820><c> failed</c><00:12:09.240><c> put</c><00:12:09.600><c> your</c><00:12:09.839><c> custom</c><00:12:10.140><c> handling</c>
+
+00:12:10.670 --> 00:12:10.680 align:start position:0%
+if it failed put your custom handling
+ 
+
+00:12:10.680 --> 00:12:12.829 align:start position:0%
+if it failed put your custom handling
+there<00:12:11.100><c> if</c><00:12:11.399><c> it</c><00:12:11.579><c> passed</c><00:12:12.060><c> simply</c><00:12:12.420><c> continue</c>
+
+00:12:12.829 --> 00:12:12.839 align:start position:0%
+there if it passed simply continue
+ 
+
+00:12:12.839 --> 00:12:15.170 align:start position:0%
+there if it passed simply continue
+processing<00:12:13.680><c> the</c><00:12:13.920><c> request</c><00:12:14.279><c> in</c><00:12:14.820><c> case</c><00:12:14.940><c> of</c>
+
+00:12:15.170 --> 00:12:15.180 align:start position:0%
+processing the request in case of
+ 
+
+00:12:15.180 --> 00:12:17.449 align:start position:0%
+processing the request in case of
+failure<00:12:15.600><c> you</c><00:12:15.839><c> can</c><00:12:15.959><c> also</c><00:12:16.260><c> maybe</c><00:12:16.500><c> try</c><00:12:16.920><c> to</c><00:12:17.160><c> throw</c>
+
+00:12:17.449 --> 00:12:17.459 align:start position:0%
+failure you can also maybe try to throw
+ 
+
+00:12:17.459 --> 00:12:19.610 align:start position:0%
+failure you can also maybe try to throw
+a<00:12:17.700><c> validation</c><00:12:18.180><c> exception</c><00:12:18.839><c> which</c><00:12:19.200><c> will</c><00:12:19.380><c> be</c>
+
+00:12:19.610 --> 00:12:19.620 align:start position:0%
+a validation exception which will be
+ 
+
+00:12:19.620 --> 00:12:22.009 align:start position:0%
+a validation exception which will be
+handled<00:12:20.040><c> by</c><00:12:20.519><c> our</c><00:12:20.820><c> validation</c><00:12:21.420><c> exception</c>
+
+00:12:22.009 --> 00:12:22.019 align:start position:0%
+handled by our validation exception
+ 
+
+00:12:22.019 --> 00:12:24.590 align:start position:0%
+handled by our validation exception
+Handler<00:12:22.440><c> middleware</c><00:12:23.040><c> and</c><00:12:23.579><c> that</c><00:12:23.760><c> way</c><00:12:23.940><c> the</c><00:12:24.300><c> user</c>
+
+00:12:24.590 --> 00:12:24.600 align:start position:0%
+Handler middleware and that way the user
+ 
+
+00:12:24.600 --> 00:12:26.569 align:start position:0%
+Handler middleware and that way the user
+is<00:12:24.779><c> redirected</c><00:12:25.440><c> back</c><00:12:25.680><c> to</c><00:12:25.920><c> the</c><00:12:26.040><c> login</c><00:12:26.160><c> page</c>
+
+00:12:26.569 --> 00:12:26.579 align:start position:0%
+is redirected back to the login page
+ 
+
+00:12:26.579 --> 00:12:28.670 align:start position:0%
+is redirected back to the login page
+with<00:12:26.940><c> the</c><00:12:27.180><c> form</c><00:12:27.360><c> being</c><00:12:27.720><c> pre-filled</c><00:12:28.380><c> and</c><00:12:28.500><c> then</c>
+
+00:12:28.670 --> 00:12:28.680 align:start position:0%
+with the form being pre-filled and then
+ 
+
+00:12:28.680 --> 00:12:30.470 align:start position:0%
+with the form being pre-filled and then
+you<00:12:28.800><c> can</c><00:12:28.920><c> show</c><00:12:29.220><c> some</c><00:12:29.519><c> error</c><00:12:29.880><c> message</c><00:12:30.060><c> or</c>
+
+00:12:30.470 --> 00:12:30.480 align:start position:0%
+you can show some error message or
+ 
+
+00:12:30.480 --> 00:12:32.509 align:start position:0%
+you can show some error message or
+something<00:12:30.600><c> like</c><00:12:30.899><c> that</c><00:12:31.079><c> so</c><00:12:31.500><c> give</c><00:12:31.740><c> it</c><00:12:31.920><c> a</c><00:12:32.040><c> try</c><00:12:32.160><c> and</c>
+
+00:12:32.509 --> 00:12:32.519 align:start position:0%
+something like that so give it a try and
+ 
+
+00:12:32.519 --> 00:12:34.069 align:start position:0%
+something like that so give it a try and
+let<00:12:32.700><c> me</c><00:12:32.820><c> know</c><00:12:32.880><c> if</c><00:12:33.240><c> you</c><00:12:33.420><c> have</c><00:12:33.600><c> any</c><00:12:33.779><c> questions</c>
+
+00:12:34.069 --> 00:12:34.079 align:start position:0%
+let me know if you have any questions
+ 
+
+00:12:34.079 --> 00:12:37.069 align:start position:0%
+let me know if you have any questions
+alright<00:12:34.920><c> so</c><00:12:35.160><c> now</c><00:12:35.399><c> we</c><00:12:35.640><c> need</c><00:12:35.760><c> to</c><00:12:36.000><c> add</c><00:12:36.300><c> the</c><00:12:36.660><c> fields</c>
+
+00:12:37.069 --> 00:12:37.079 align:start position:0%
+alright so now we need to add the fields
+ 
+
+00:12:37.079 --> 00:12:38.990 align:start position:0%
+alright so now we need to add the fields
+in<00:12:37.500><c> the</c><00:12:37.620><c> front</c><00:12:37.800><c> end</c><00:12:37.980><c> so</c><00:12:38.279><c> that</c><00:12:38.459><c> we</c><00:12:38.640><c> can</c><00:12:38.820><c> actually</c>
+
+00:12:38.990 --> 00:12:39.000 align:start position:0%
+in the front end so that we can actually
+ 
+
+00:12:39.000 --> 00:12:41.690 align:start position:0%
+in the front end so that we can actually
+submit<00:12:39.600><c> the</c><00:12:39.779><c> form</c><00:12:39.959><c> and</c><00:12:40.380><c> pass</c><00:12:40.680><c> along</c><00:12:40.920><c> the</c><00:12:41.279><c> token</c>
+
+00:12:41.690 --> 00:12:41.700 align:start position:0%
+submit the form and pass along the token
+ 
+
+00:12:41.700 --> 00:12:44.210 align:start position:0%
+submit the form and pass along the token
+name<00:12:41.880><c> value</c><00:12:42.240><c> pairs</c><00:12:42.839><c> if</c><00:12:43.260><c> we</c><00:12:43.380><c> scroll</c><00:12:43.620><c> up</c><00:12:43.800><c> within</c>
+
+00:12:44.210 --> 00:12:44.220 align:start position:0%
+name value pairs if we scroll up within
+ 
+
+00:12:44.220 --> 00:12:46.490 align:start position:0%
+name value pairs if we scroll up within
+this<00:12:44.399><c> documentation</c><00:12:45.060><c> here</c><00:12:45.540><c> we</c><00:12:45.959><c> see</c><00:12:46.139><c> that</c><00:12:46.320><c> we</c>
+
+00:12:46.490 --> 00:12:46.500 align:start position:0%
+this documentation here we see that we
+ 
+
+00:12:46.500 --> 00:12:49.370 align:start position:0%
+this documentation here we see that we
+need<00:12:46.680><c> to</c><00:12:46.860><c> render</c><00:12:47.160><c> these</c><00:12:47.760><c> two</c><00:12:47.959><c> HTML</c><00:12:48.959><c> input</c>
+
+00:12:49.370 --> 00:12:49.380 align:start position:0%
+need to render these two HTML input
+ 
+
+00:12:49.380 --> 00:12:51.889 align:start position:0%
+need to render these two HTML input
+hidden<00:12:49.860><c> Fields</c><00:12:50.279><c> with</c><00:12:50.820><c> the</c><00:12:51.000><c> name</c><00:12:51.240><c> and</c><00:12:51.600><c> value</c>
+
+00:12:51.889 --> 00:12:51.899 align:start position:0%
+hidden Fields with the name and value
+ 
+
+00:12:51.899 --> 00:12:55.009 align:start position:0%
+hidden Fields with the name and value
+being<00:12:52.500><c> set</c><00:12:52.860><c> to</c><00:12:53.100><c> the</c><00:12:53.339><c> name</c><00:12:53.459><c> and</c><00:12:53.700><c> value</c><00:12:53.940><c> keys</c><00:12:54.660><c> of</c>
+
+00:12:55.009 --> 00:12:55.019 align:start position:0%
+being set to the name and value keys of
+ 
+
+00:12:55.019 --> 00:12:57.350 align:start position:0%
+being set to the name and value keys of
+the<00:12:55.200><c> token</c><00:12:55.620><c> and</c><00:12:55.920><c> then</c><00:12:56.100><c> the</c><00:12:56.339><c> actual</c><00:12:56.639><c> name</c><00:12:56.940><c> and</c>
+
+00:12:57.350 --> 00:12:57.360 align:start position:0%
+the token and then the actual name and
+ 
+
+00:12:57.360 --> 00:12:59.569 align:start position:0%
+the token and then the actual name and
+the<00:12:57.540><c> value</c><00:12:57.779><c> of</c><00:12:58.200><c> the</c><00:12:58.440><c> token</c><00:12:58.740><c> now</c><00:12:59.100><c> if</c><00:12:59.279><c> we</c><00:12:59.399><c> keep</c>
+
+00:12:59.569 --> 00:12:59.579 align:start position:0%
+the value of the token now if we keep
+ 
+
+00:12:59.579 --> 00:13:01.910 align:start position:0%
+the value of the token now if we keep
+scrolling<00:13:00.120><c> a</c><00:13:00.300><c> little</c><00:13:00.360><c> bit</c><00:13:00.540><c> more</c><00:13:00.779><c> down</c><00:13:01.139><c> here</c><00:13:01.440><c> we</c>
+
+00:13:01.910 --> 00:13:01.920 align:start position:0%
+scrolling a little bit more down here we
+ 
+
+00:13:01.920 --> 00:13:04.190 align:start position:0%
+scrolling a little bit more down here we
+see<00:13:02.100><c> that</c><00:13:02.339><c> there</c><00:13:02.519><c> is</c><00:13:02.700><c> a</c><00:13:02.880><c> section</c><00:13:03.120><c> on</c><00:13:03.720><c> how</c><00:13:04.019><c> to</c>
+
+00:13:04.190 --> 00:13:04.200 align:start position:0%
+see that there is a section on how to
+ 
+
+00:13:04.200 --> 00:13:06.949 align:start position:0%
+see that there is a section on how to
+access<00:13:04.560><c> is</c><00:13:05.160><c> the</c><00:13:05.399><c> token</c><00:13:05.760><c> pair</c><00:13:06.060><c> within</c><00:13:06.540><c> the</c><00:13:06.660><c> twig</c>
+
+00:13:06.949 --> 00:13:06.959 align:start position:0%
+access is the token pair within the twig
+ 
+
+00:13:06.959 --> 00:13:09.470 align:start position:0%
+access is the token pair within the twig
+templates<00:13:07.500><c> it</c><00:13:08.100><c> is</c><00:13:08.220><c> giving</c><00:13:08.399><c> us</c><00:13:08.700><c> an</c><00:13:08.880><c> option</c><00:13:09.120><c> to</c>
+
+00:13:09.470 --> 00:13:09.480 align:start position:0%
+templates it is giving us an option to
+ 
+
+00:13:09.480 --> 00:13:12.470 align:start position:0%
+templates it is giving us an option to
+create<00:13:09.660><c> a</c><00:13:10.139><c> new</c><00:13:10.260><c> twig</c><00:13:10.680><c> extension</c><00:13:11.339><c> called</c><00:13:11.700><c> csrf</c>
+
+00:13:12.470 --> 00:13:12.480 align:start position:0%
+create a new twig extension called csrf
+ 
+
+00:13:12.480 --> 00:13:15.110 align:start position:0%
+create a new twig extension called csrf
+extension<00:13:13.079><c> and</c><00:13:13.380><c> it</c><00:13:13.500><c> exposes</c><00:13:14.100><c> the</c><00:13:14.399><c> csrf</c>
+
+00:13:15.110 --> 00:13:15.120 align:start position:0%
+extension and it exposes the csrf
+ 
+
+00:13:15.120 --> 00:13:17.810 align:start position:0%
+extension and it exposes the csrf
+variable<00:13:15.540><c> with</c><00:13:16.019><c> the</c><00:13:16.200><c> keys</c><00:13:16.560><c> of</c><00:13:17.040><c> name</c><00:13:17.339><c> and</c><00:13:17.579><c> value</c>
+
+00:13:17.810 --> 00:13:17.820 align:start position:0%
+variable with the keys of name and value
+ 
+
+00:13:17.820 --> 00:13:20.449 align:start position:0%
+variable with the keys of name and value
+and<00:13:18.240><c> then</c><00:13:18.360><c> the</c><00:13:18.600><c> actual</c><00:13:18.959><c> name</c><00:13:19.440><c> and</c><00:13:19.680><c> value</c><00:13:19.980><c> of</c>
+
+00:13:20.449 --> 00:13:20.459 align:start position:0%
+and then the actual name and value of
+ 
+
+00:13:20.459 --> 00:13:23.150 align:start position:0%
+and then the actual name and value of
+the<00:13:20.639><c> csrf</c><00:13:21.300><c> token</c><00:13:21.600><c> and</c><00:13:21.720><c> then</c><00:13:21.839><c> we</c><00:13:22.019><c> can</c><00:13:22.200><c> add</c><00:13:22.560><c> these</c>
+
+00:13:23.150 --> 00:13:23.160 align:start position:0%
+the csrf token and then we can add these
+ 
+
+00:13:23.160 --> 00:13:25.550 align:start position:0%
+the csrf token and then we can add these
+inputs<00:13:23.639><c> this</c><00:13:24.060><c> way</c><00:13:24.240><c> I</c><00:13:24.660><c> prefer</c><00:13:24.959><c> middleware</c>
+
+00:13:25.550 --> 00:13:25.560 align:start position:0%
+inputs this way I prefer middleware
+ 
+
+00:13:25.560 --> 00:13:28.009 align:start position:0%
+inputs this way I prefer middleware
+solution<00:13:26.100><c> instead</c><00:13:26.820><c> of</c><00:13:26.940><c> having</c><00:13:27.300><c> a</c><00:13:27.899><c> custom</c>
+
+00:13:28.009 --> 00:13:28.019 align:start position:0%
+solution instead of having a custom
+ 
+
+00:13:28.019 --> 00:13:30.290 align:start position:0%
+solution instead of having a custom
+extension<00:13:28.920><c> so</c><00:13:29.339><c> instead</c><00:13:29.579><c> of</c><00:13:29.700><c> this</c><00:13:29.880><c> we're</c><00:13:30.060><c> going</c>
+
+00:13:30.290 --> 00:13:30.300 align:start position:0%
+extension so instead of this we're going
+ 
+
+00:13:30.300 --> 00:13:32.569 align:start position:0%
+extension so instead of this we're going
+to<00:13:30.480><c> create</c><00:13:30.839><c> a</c><00:13:31.260><c> new</c><00:13:31.380><c> middleware</c><00:13:31.800><c> so</c><00:13:32.100><c> let's</c><00:13:32.279><c> go</c>
+
+00:13:32.569 --> 00:13:32.579 align:start position:0%
+to create a new middleware so let's go
+ 
+
+00:13:32.579 --> 00:13:35.230 align:start position:0%
+to create a new middleware so let's go
+here<00:13:32.880><c> and</c><00:13:33.300><c> we'll</c><00:13:33.480><c> create</c><00:13:33.779><c> a</c><00:13:34.139><c> new</c><00:13:34.260><c> class</c><00:13:34.560><c> called</c>
+
+00:13:35.230 --> 00:13:35.240 align:start position:0%
+here and we'll create a new class called
+ 
+
+00:13:35.240 --> 00:13:39.050 align:start position:0%
+here and we'll create a new class called
+csrf<00:13:36.240><c> fields</c><00:13:36.899><c> middleware</c>
+
+00:13:39.050 --> 00:13:39.060 align:start position:0%
+csrf fields middleware
+ 
+
+00:13:39.060 --> 00:13:41.509 align:start position:0%
+csrf fields middleware
+this<00:13:39.660><c> needs</c><00:13:40.019><c> to</c><00:13:40.079><c> implement</c><00:13:40.560><c> the</c><00:13:41.160><c> middleware</c>
+
+00:13:41.509 --> 00:13:41.519 align:start position:0%
+this needs to implement the middleware
+ 
+
+00:13:41.519 --> 00:13:44.569 align:start position:0%
+this needs to implement the middleware
+interface<00:13:42.480><c> and</c><00:13:42.959><c> provide</c><00:13:43.380><c> the</c><00:13:43.800><c> process</c><00:13:44.160><c> method</c>
+
+00:13:44.569 --> 00:13:44.579 align:start position:0%
+interface and provide the process method
+ 
+
+00:13:44.579 --> 00:13:47.389 align:start position:0%
+interface and provide the process method
+implementation<00:13:45.240><c> let's</c><00:13:45.899><c> close</c><00:13:46.200><c> that</c><00:13:46.440><c> out</c>
+
+00:13:47.389 --> 00:13:47.399 align:start position:0%
+implementation let's close that out
+ 
+
+00:13:47.399 --> 00:13:49.910 align:start position:0%
+implementation let's close that out
+and<00:13:47.700><c> now</c><00:13:47.880><c> within</c><00:13:48.240><c> here</c><00:13:48.480><c> we</c><00:13:48.899><c> can</c><00:13:49.079><c> simply</c><00:13:49.500><c> pass</c>
+
+00:13:49.910 --> 00:13:49.920 align:start position:0%
+and now within here we can simply pass
+ 
+
+00:13:49.920 --> 00:13:52.250 align:start position:0%
+and now within here we can simply pass
+down<00:13:50.220><c> the</c><00:13:50.519><c> csrf</c><00:13:51.180><c> fields</c><00:13:51.540><c> AS</c><00:13:51.839><c> Global</c>
+
+00:13:52.250 --> 00:13:52.260 align:start position:0%
+down the csrf fields AS Global
+ 
+
+00:13:52.260 --> 00:13:54.710 align:start position:0%
+down the csrf fields AS Global
+parameters<00:13:52.800><c> to</c><00:13:53.100><c> The</c><00:13:53.279><c> Twig</c><00:13:53.579><c> templates</c><00:13:54.360><c> the</c>
+
+00:13:54.710 --> 00:13:54.720 align:start position:0%
+parameters to The Twig templates the
+ 
+
+00:13:54.720 --> 00:13:56.870 align:start position:0%
+parameters to The Twig templates the
+same<00:13:54.899><c> way</c><00:13:55.079><c> that</c><00:13:55.440><c> we</c><00:13:55.740><c> did</c><00:13:55.920><c> within</c><00:13:56.700><c> our</c>
+
+00:13:56.870 --> 00:13:56.880 align:start position:0%
+same way that we did within our
+ 
+
+00:13:56.880 --> 00:13:59.090 align:start position:0%
+same way that we did within our
+validation<00:13:57.540><c> errors</c><00:13:58.139><c> middleware</c><00:13:58.560><c> so</c><00:13:58.800><c> if</c><00:13:58.920><c> we</c>
+
+00:13:59.090 --> 00:13:59.100 align:start position:0%
+validation errors middleware so if we
+ 
+
+00:13:59.100 --> 00:14:01.670 align:start position:0%
+validation errors middleware so if we
+open<00:13:59.220><c> the</c><00:13:59.519><c> validation</c><00:14:00.000><c> errors</c><00:14:00.660><c> middleware</c><00:14:01.200><c> we</c>
+
+00:14:01.670 --> 00:14:01.680 align:start position:0%
+open the validation errors middleware we
+ 
+
+00:14:01.680 --> 00:14:03.710 align:start position:0%
+open the validation errors middleware we
+can<00:14:01.800><c> see</c><00:14:01.980><c> that</c><00:14:02.220><c> we're</c><00:14:02.399><c> passing</c><00:14:02.880><c> the</c><00:14:03.060><c> errors</c><00:14:03.480><c> to</c>
+
+00:14:03.710 --> 00:14:03.720 align:start position:0%
+can see that we're passing the errors to
+ 
+
+00:14:03.720 --> 00:14:06.110 align:start position:0%
+can see that we're passing the errors to
+The<00:14:03.899><c> Twig</c><00:14:04.200><c> template</c><00:14:04.680><c> this</c><00:14:05.160><c> way</c><00:14:05.279><c> so</c><00:14:05.639><c> we</c><00:14:05.760><c> can</c><00:14:05.940><c> do</c>
+
+00:14:06.110 --> 00:14:06.120 align:start position:0%
+The Twig template this way so we can do
+ 
+
+00:14:06.120 --> 00:14:09.050 align:start position:0%
+The Twig template this way so we can do
+the<00:14:06.360><c> same</c><00:14:06.600><c> thing</c><00:14:06.899><c> for</c><00:14:07.560><c> the</c><00:14:07.800><c> csrf</c><00:14:08.519><c> field</c><00:14:08.700><c> so</c>
+
+00:14:09.050 --> 00:14:09.060 align:start position:0%
+the same thing for the csrf field so
+ 
+
+00:14:09.060 --> 00:14:11.269 align:start position:0%
+the same thing for the csrf field so
+we're<00:14:09.180><c> going</c><00:14:09.360><c> to</c><00:14:09.480><c> copy</c><00:14:09.959><c> this</c><00:14:10.200><c> Constructor</c><00:14:10.680><c> and</c>
+
+00:14:11.269 --> 00:14:11.279 align:start position:0%
+we're going to copy this Constructor and
+ 
+
+00:14:11.279 --> 00:14:13.790 align:start position:0%
+we're going to copy this Constructor and
+put<00:14:11.519><c> it</c><00:14:11.639><c> here</c><00:14:11.940><c> we'll</c><00:14:12.839><c> get</c><00:14:13.019><c> rid</c><00:14:13.200><c> of</c><00:14:13.380><c> the</c><00:14:13.560><c> session</c>
+
+00:14:13.790 --> 00:14:13.800 align:start position:0%
+put it here we'll get rid of the session
+ 
+
+00:14:13.800 --> 00:14:16.190 align:start position:0%
+put it here we'll get rid of the session
+interface<00:14:14.399><c> because</c><00:14:14.700><c> we</c><00:14:15.180><c> don't</c><00:14:15.300><c> need</c><00:14:15.540><c> that</c><00:14:15.779><c> and</c>
+
+00:14:16.190 --> 00:14:16.200 align:start position:0%
+interface because we don't need that and
+ 
+
+00:14:16.200 --> 00:14:19.790 align:start position:0%
+interface because we don't need that and
+we'll<00:14:16.500><c> copy</c><00:14:17.160><c> this</c><00:14:17.700><c> part</c><00:14:17.880><c> and</c><00:14:18.360><c> put</c><00:14:18.600><c> it</c><00:14:18.779><c> here</c><00:14:19.139><c> and</c>
+
+00:14:19.790 --> 00:14:19.800 align:start position:0%
+we'll copy this part and put it here and
+ 
+
+00:14:19.800 --> 00:14:22.190 align:start position:0%
+we'll copy this part and put it here and
+we'll<00:14:19.980><c> pass</c><00:14:20.220><c> it</c><00:14:20.399><c> down</c><00:14:20.579><c> as</c><00:14:20.880><c> a</c><00:14:21.060><c> csrf</c><00:14:21.720><c> variable</c>
+
+00:14:22.190 --> 00:14:22.200 align:start position:0%
+we'll pass it down as a csrf variable
+ 
+
+00:14:22.200 --> 00:14:24.530 align:start position:0%
+we'll pass it down as a csrf variable
+which<00:14:22.620><c> will</c><00:14:22.860><c> create</c><00:14:23.160><c> in</c><00:14:23.579><c> few</c><00:14:23.820><c> seconds</c><00:14:24.000><c> now</c>
+
+00:14:24.530 --> 00:14:24.540 align:start position:0%
+which will create in few seconds now
+ 
+
+00:14:24.540 --> 00:14:26.629 align:start position:0%
+which will create in few seconds now
+let's<00:14:24.660><c> go</c><00:14:24.899><c> back</c><00:14:25.019><c> to</c><00:14:25.260><c> the</c><00:14:25.500><c> documentation</c><00:14:26.100><c> and</c>
+
+00:14:26.629 --> 00:14:26.639 align:start position:0%
+let's go back to the documentation and
+ 
+
+00:14:26.639 --> 00:14:29.750 align:start position:0%
+let's go back to the documentation and
+we<00:14:26.820><c> can</c><00:14:26.940><c> copy</c><00:14:27.480><c> this</c><00:14:28.079><c> section</c><00:14:28.380><c> right</c><00:14:28.800><c> here</c><00:14:29.040><c> and</c>
+
+00:14:29.750 --> 00:14:29.760 align:start position:0%
+we can copy this section right here and
+ 
+
+00:14:29.760 --> 00:14:32.449 align:start position:0%
+we can copy this section right here and
+paste<00:14:30.180><c> it</c><00:14:30.300><c> in</c><00:14:31.139><c> here</c><00:14:31.440><c> and</c><00:14:31.980><c> instead</c><00:14:32.339><c> of</c>
+
+00:14:32.449 --> 00:14:32.459 align:start position:0%
+paste it in here and instead of
+ 
+
+00:14:32.459 --> 00:14:35.210 align:start position:0%
+paste it in here and instead of
+returning<00:14:32.940><c> we'll</c><00:14:33.180><c> just</c><00:14:33.360><c> assign</c><00:14:33.779><c> this</c><00:14:34.139><c> to</c><00:14:34.500><c> csrf</c>
+
+00:14:35.210 --> 00:14:35.220 align:start position:0%
+returning we'll just assign this to csrf
+ 
+
+00:14:35.220 --> 00:14:37.670 align:start position:0%
+returning we'll just assign this to csrf
+now<00:14:35.519><c> we</c><00:14:35.760><c> won't</c><00:14:35.880><c> need</c><00:14:36.180><c> this</c><00:14:36.480><c> csrf</c><00:14:37.139><c> as</c><00:14:37.380><c> a</c><00:14:37.560><c> key</c>
+
+00:14:37.670 --> 00:14:37.680 align:start position:0%
+now we won't need this csrf as a key
+ 
+
+00:14:37.680 --> 00:14:39.710 align:start position:0%
+now we won't need this csrf as a key
+here<00:14:37.860><c> because</c><00:14:38.160><c> we</c><00:14:38.459><c> already</c><00:14:38.639><c> have</c><00:14:39.000><c> that</c><00:14:39.300><c> right</c>
+
+00:14:39.710 --> 00:14:39.720 align:start position:0%
+here because we already have that right
+ 
+
+00:14:39.720 --> 00:14:41.509 align:start position:0%
+here because we already have that right
+here<00:14:39.959><c> it's</c><00:14:40.260><c> already</c><00:14:40.440><c> being</c><00:14:40.860><c> passed</c><00:14:41.279><c> that's</c>
+
+00:14:41.509 --> 00:14:41.519 align:start position:0%
+here it's already being passed that's
+ 
+
+00:14:41.519 --> 00:14:44.509 align:start position:0%
+here it's already being passed that's
+the<00:14:41.699><c> csrf</c><00:14:42.300><c> variable</c><00:14:42.839><c> so</c><00:14:43.440><c> we</c><00:14:43.800><c> can</c><00:14:43.920><c> get</c><00:14:44.160><c> rid</c><00:14:44.279><c> of</c>
+
+00:14:44.509 --> 00:14:44.519 align:start position:0%
+the csrf variable so we can get rid of
+ 
+
+00:14:44.519 --> 00:14:47.389 align:start position:0%
+the csrf variable so we can get rid of
+that<00:14:44.760><c> and</c><00:14:45.300><c> simply</c><00:14:45.600><c> keep</c><00:14:45.959><c> keys</c><00:14:46.560><c> and</c><00:14:46.980><c> the</c><00:14:47.160><c> name</c>
+
+00:14:47.389 --> 00:14:47.399 align:start position:0%
+that and simply keep keys and the name
+ 
+
+00:14:47.399 --> 00:14:50.030 align:start position:0%
+that and simply keep keys and the name
+value<00:14:48.120><c> in</c><00:14:48.600><c> fact</c><00:14:48.779><c> we</c><00:14:49.019><c> can</c><00:14:49.199><c> probably</c><00:14:49.440><c> just</c><00:14:49.800><c> take</c>
+
+00:14:50.030 --> 00:14:50.040 align:start position:0%
+value in fact we can probably just take
+ 
+
+00:14:50.040 --> 00:14:52.550 align:start position:0%
+value in fact we can probably just take
+this<00:14:50.399><c> and</c><00:14:50.699><c> put</c><00:14:50.940><c> it</c><00:14:51.120><c> here</c><00:14:51.360><c> instead</c><00:14:51.899><c> of</c><00:14:52.019><c> using</c>
+
+00:14:52.550 --> 00:14:52.560 align:start position:0%
+this and put it here instead of using
+ 
+
+00:14:52.560 --> 00:14:54.829 align:start position:0%
+this and put it here instead of using
+variable<00:14:53.160><c> so</c><00:14:53.579><c> let's</c><00:14:53.760><c> get</c><00:14:53.940><c> rid</c><00:14:54.120><c> of</c><00:14:54.300><c> that</c><00:14:54.480><c> and</c>
+
+00:14:54.829 --> 00:14:54.839 align:start position:0%
+variable so let's get rid of that and
+ 
+
+00:14:54.839 --> 00:14:57.530 align:start position:0%
+variable so let's get rid of that and
+now<00:14:55.079><c> we</c><00:14:55.320><c> need</c><00:14:55.500><c> to</c><00:14:55.740><c> find</c><00:14:55.920><c> a</c><00:14:56.100><c> way</c><00:14:56.279><c> to</c><00:14:56.579><c> access</c><00:14:56.820><c> the</c>
+
+00:14:57.530 --> 00:14:57.540 align:start position:0%
+now we need to find a way to access the
+ 
+
+00:14:57.540 --> 00:15:00.530 align:start position:0%
+now we need to find a way to access the
+CSR<00:14:58.079><c> instance</c><00:14:58.620><c> remember</c><00:14:58.980><c> that</c><00:14:59.399><c> we</c><00:14:59.820><c> added</c><00:15:00.300><c> this</c>
+
+00:15:00.530 --> 00:15:00.540 align:start position:0%
+CSR instance remember that we added this
+ 
+
+00:15:00.540 --> 00:15:03.530 align:start position:0%
+CSR instance remember that we added this
+entry<00:15:01.019><c> to</c><00:15:01.500><c> our</c><00:15:01.800><c> container</c><00:15:02.459><c> bindings</c><00:15:03.000><c> so</c><00:15:03.300><c> we</c>
+
+00:15:03.530 --> 00:15:03.540 align:start position:0%
+entry to our container bindings so we
+ 
+
+00:15:03.540 --> 00:15:05.689 align:start position:0%
+entry to our container bindings so we
+need<00:15:03.660><c> to</c><00:15:03.899><c> get</c><00:15:04.139><c> this</c><00:15:04.380><c> from</c><00:15:04.740><c> the</c><00:15:04.980><c> container</c><00:15:05.459><c> we</c>
+
+00:15:05.689 --> 00:15:05.699 align:start position:0%
+need to get this from the container we
+ 
+
+00:15:05.699 --> 00:15:08.689 align:start position:0%
+need to get this from the container we
+can<00:15:05.880><c> do</c><00:15:06.060><c> that</c><00:15:06.240><c> by</c><00:15:06.779><c> simply</c><00:15:07.260><c> injecting</c><00:15:08.100><c> the</c>
+
+00:15:08.689 --> 00:15:08.699 align:start position:0%
+can do that by simply injecting the
+ 
+
+00:15:08.699 --> 00:15:11.449 align:start position:0%
+can do that by simply injecting the
+container<00:15:09.300><c> interface</c><00:15:10.079><c> as</c><00:15:10.620><c> our</c><00:15:10.920><c> dependency</c>
+
+00:15:11.449 --> 00:15:11.459 align:start position:0%
+container interface as our dependency
+ 
+
+00:15:11.459 --> 00:15:14.629 align:start position:0%
+container interface as our dependency
+and<00:15:12.180><c> then</c><00:15:12.360><c> we</c><00:15:12.899><c> can</c><00:15:13.019><c> do</c><00:15:13.260><c> something</c><00:15:13.500><c> like</c><00:15:13.860><c> csrf</c>
+
+00:15:14.629 --> 00:15:14.639 align:start position:0%
+and then we can do something like csrf
+ 
+
+00:15:14.639 --> 00:15:19.490 align:start position:0%
+and then we can do something like csrf
+equals<00:15:15.180><c> this</c><00:15:16.019><c> container</c><00:15:16.680><c> get</c><00:15:17.720><c> csrf</c><00:15:18.720><c> and</c><00:15:19.320><c> let's</c>
+
+00:15:19.490 --> 00:15:19.500 align:start position:0%
+equals this container get csrf and let's
+ 
+
+00:15:19.500 --> 00:15:22.250 align:start position:0%
+equals this container get csrf and let's
+remove<00:15:19.800><c> this</c><00:15:20.459><c> from</c><00:15:20.760><c> here</c><00:15:21.060><c> and</c><00:15:21.720><c> this</c><00:15:21.899><c> should</c><00:15:22.079><c> be</c>
+
+00:15:22.250 --> 00:15:22.260 align:start position:0%
+remove this from here and this should be
+ 
+
+00:15:22.260 --> 00:15:25.250 align:start position:0%
+remove this from here and this should be
+good<00:15:22.740><c> enough</c><00:15:22.920><c> great</c><00:15:23.639><c> so</c><00:15:24.060><c> I</c><00:15:24.420><c> think</c><00:15:24.600><c> we</c><00:15:25.139><c> just</c>
+
+00:15:25.250 --> 00:15:25.260 align:start position:0%
+good enough great so I think we just
+ 
+
+00:15:25.260 --> 00:15:27.170 align:start position:0%
+good enough great so I think we just
+need<00:15:25.440><c> to</c><00:15:25.560><c> register</c><00:15:25.920><c> this</c><00:15:26.279><c> middleware</c><00:15:26.760><c> and</c>
+
+00:15:27.170 --> 00:15:27.180 align:start position:0%
+need to register this middleware and
+ 
+
+00:15:27.180 --> 00:15:29.629 align:start position:0%
+need to register this middleware and
+then<00:15:27.360><c> add</c><00:15:27.720><c> the</c><00:15:27.959><c> actual</c><00:15:28.320><c> input</c><00:15:28.800><c> Fields</c><00:15:29.339><c> so</c>
+
+00:15:29.629 --> 00:15:29.639 align:start position:0%
+then add the actual input Fields so
+ 
+
+00:15:29.639 --> 00:15:32.810 align:start position:0%
+then add the actual input Fields so
+let's<00:15:29.880><c> open</c><00:15:30.300><c> the</c><00:15:31.220><c> middleware.php</c><00:15:32.220><c> we'll</c>
+
+00:15:32.810 --> 00:15:32.820 align:start position:0%
+let's open the middleware.php we'll
+ 
+
+00:15:32.820 --> 00:15:35.769 align:start position:0%
+let's open the middleware.php we'll
+register<00:15:33.300><c> it</c><00:15:33.660><c> right</c><00:15:34.139><c> here</c><00:15:34.440><c> add</c>
+
+00:15:35.769 --> 00:15:35.779 align:start position:0%
+register it right here add
+ 
+
+00:15:35.779 --> 00:15:40.189 align:start position:0%
+register it right here add
+csrf<00:15:36.779><c> Fields</c><00:15:37.440><c> middleware</c><00:15:38.100><c> class</c><00:15:38.899><c> then</c><00:15:39.899><c> let's</c>
+
+00:15:40.189 --> 00:15:40.199 align:start position:0%
+csrf Fields middleware class then let's
+ 
+
+00:15:40.199 --> 00:15:43.189 align:start position:0%
+csrf Fields middleware class then let's
+open<00:15:40.500><c> the</c><00:15:40.920><c> login</c><00:15:41.160><c> twig</c><00:15:42.000><c> template</c><00:15:42.600><c> and</c><00:15:42.899><c> we</c><00:15:43.079><c> need</c>
+
+00:15:43.189 --> 00:15:43.199 align:start position:0%
+open the login twig template and we need
+ 
+
+00:15:43.199 --> 00:15:46.129 align:start position:0%
+open the login twig template and we need
+to<00:15:43.500><c> add</c><00:15:43.800><c> these</c><00:15:44.100><c> input</c><00:15:44.399><c> fields</c><00:15:44.880><c> in</c><00:15:45.480><c> this</c><00:15:45.899><c> form</c>
+
+00:15:46.129 --> 00:15:46.139 align:start position:0%
+to add these input fields in this form
+ 
+
+00:15:46.139 --> 00:15:48.769 align:start position:0%
+to add these input fields in this form
+we<00:15:46.620><c> can</c><00:15:46.740><c> copy</c><00:15:47.040><c> the</c><00:15:47.160><c> in</c><00:15:47.339><c> input</c><00:15:47.940><c> fields</c><00:15:48.420><c> from</c>
+
+00:15:48.769 --> 00:15:48.779 align:start position:0%
+we can copy the in input fields from
+ 
+
+00:15:48.779 --> 00:15:51.290 align:start position:0%
+we can copy the in input fields from
+here<00:15:49.079><c> because</c><00:15:49.380><c> this</c><00:15:49.740><c> is</c><00:15:49.920><c> going</c><00:15:50.100><c> to</c><00:15:50.339><c> work</c><00:15:50.699><c> the</c>
+
+00:15:51.290 --> 00:15:51.300 align:start position:0%
+here because this is going to work the
+ 
+
+00:15:51.300 --> 00:15:53.689 align:start position:0%
+here because this is going to work the
+same<00:15:51.480><c> way</c><00:15:51.660><c> we</c><00:15:52.199><c> have</c><00:15:52.440><c> access</c><00:15:52.740><c> to</c><00:15:53.100><c> the</c><00:15:53.220><c> CSR</c>
+
+00:15:53.689 --> 00:15:53.699 align:start position:0%
+same way we have access to the CSR
+ 
+
+00:15:53.699 --> 00:15:55.550 align:start position:0%
+same way we have access to the CSR
+variable<00:15:54.180><c> now</c><00:15:54.360><c> because</c><00:15:54.600><c> we're</c><00:15:54.899><c> passing</c><00:15:55.380><c> that</c>
+
+00:15:55.550 --> 00:15:55.560 align:start position:0%
+variable now because we're passing that
+ 
+
+00:15:55.560 --> 00:15:58.250 align:start position:0%
+variable now because we're passing that
+down<00:15:55.860><c> from</c><00:15:56.220><c> our</c><00:15:56.459><c> middleware</c><00:15:56.880><c> so</c><00:15:57.540><c> let's</c><00:15:57.779><c> edit</c>
+
+00:15:58.250 --> 00:15:58.260 align:start position:0%
+down from our middleware so let's edit
+ 
+
+00:15:58.260 --> 00:16:01.129 align:start position:0%
+down from our middleware so let's edit
+right<00:15:58.860><c> here</c><00:15:59.160><c> and</c><00:15:59.760><c> this</c><00:15:59.940><c> should</c><00:16:00.180><c> work</c><00:16:00.660><c> let's</c>
+
+00:16:01.129 --> 00:16:01.139 align:start position:0%
+right here and this should work let's
+ 
+
+00:16:01.139 --> 00:16:03.050 align:start position:0%
+right here and this should work let's
+open<00:16:01.380><c> the</c><00:16:01.620><c> browser</c><00:16:02.040><c> go</c><00:16:02.399><c> back</c><00:16:02.579><c> to</c><00:16:02.760><c> the</c><00:16:02.940><c> login</c>
+
+00:16:03.050 --> 00:16:03.060 align:start position:0%
+open the browser go back to the login
+ 
+
+00:16:03.060 --> 00:16:06.290 align:start position:0%
+open the browser go back to the login
+page<00:16:03.540><c> and</c><00:16:04.019><c> we're</c><00:16:04.260><c> getting</c><00:16:04.620><c> an</c><00:16:05.339><c> exception</c><00:16:05.880><c> here</c>
+
+00:16:06.290 --> 00:16:06.300 align:start position:0%
+page and we're getting an exception here
+ 
+
+00:16:06.300 --> 00:16:08.509 align:start position:0%
+page and we're getting an exception here
+stating<00:16:06.839><c> that</c><00:16:07.139><c> return</c><00:16:07.380><c> value</c><00:16:07.860><c> must</c><00:16:08.339><c> be</c>
+
+00:16:08.509 --> 00:16:08.519 align:start position:0%
+stating that return value must be
+ 
+
+00:16:08.519 --> 00:16:11.449 align:start position:0%
+stating that return value must be
+response<00:16:09.120><c> interface</c><00:16:09.660><c> okay</c><00:16:10.079><c> I</c><00:16:10.380><c> forgot</c><00:16:10.680><c> to</c><00:16:10.860><c> add</c>
+
+00:16:11.449 --> 00:16:11.459 align:start position:0%
+response interface okay I forgot to add
+ 
+
+00:16:11.459 --> 00:16:13.310 align:start position:0%
+response interface okay I forgot to add
+the<00:16:11.699><c> return</c><00:16:11.880><c> here</c><00:16:12.360><c> because</c><00:16:12.600><c> we</c><00:16:12.959><c> have</c><00:16:13.079><c> the</c>
+
+00:16:13.310 --> 00:16:13.320 align:start position:0%
+the return here because we have the
+ 
+
+00:16:13.320 --> 00:16:15.470 align:start position:0%
+the return here because we have the
+process<00:16:13.560><c> method</c><00:16:14.040><c> it</c><00:16:14.220><c> needs</c><00:16:14.519><c> to</c><00:16:14.579><c> return</c><00:16:14.820><c> a</c>
+
+00:16:15.470 --> 00:16:15.480 align:start position:0%
+process method it needs to return a
+ 
+
+00:16:15.480 --> 00:16:17.930 align:start position:0%
+process method it needs to return a
+response<00:16:16.079><c> interface</c><00:16:16.500><c> we</c><00:16:16.920><c> need</c><00:16:17.100><c> to</c><00:16:17.220><c> Simply</c><00:16:17.639><c> do</c>
+
+00:16:17.930 --> 00:16:17.940 align:start position:0%
+response interface we need to Simply do
+ 
+
+00:16:17.940 --> 00:16:21.530 align:start position:0%
+response interface we need to Simply do
+return<00:16:18.300><c> Handler</c><00:16:19.139><c> handle</c><00:16:20.040><c> request</c><00:16:20.760><c> and</c><00:16:21.300><c> this</c>
+
+00:16:21.530 --> 00:16:21.540 align:start position:0%
+return Handler handle request and this
+ 
+
+00:16:21.540 --> 00:16:23.449 align:start position:0%
+return Handler handle request and this
+should<00:16:21.779><c> be</c><00:16:21.899><c> good</c><00:16:22.079><c> enough</c><00:16:22.260><c> let's</c><00:16:22.680><c> refresh</c><00:16:23.160><c> that</c>
+
+00:16:23.449 --> 00:16:23.459 align:start position:0%
+should be good enough let's refresh that
+ 
+
+00:16:23.459 --> 00:16:26.389 align:start position:0%
+should be good enough let's refresh that
+works<00:16:23.880><c> let's</c><00:16:24.180><c> inspect</c><00:16:24.899><c> element</c><00:16:25.199><c> here</c><00:16:25.740><c> and</c><00:16:26.279><c> as</c>
+
+00:16:26.389 --> 00:16:26.399 align:start position:0%
+works let's inspect element here and as
+ 
+
+00:16:26.399 --> 00:16:28.189 align:start position:0%
+works let's inspect element here and as
+you<00:16:26.519><c> can</c><00:16:26.639><c> see</c><00:16:26.760><c> we</c><00:16:27.060><c> have</c><00:16:27.240><c> two</c><00:16:27.420><c> hidden</c><00:16:27.839><c> Fields</c>
+
+00:16:28.189 --> 00:16:28.199 align:start position:0%
+you can see we have two hidden Fields
+ 
+
+00:16:28.199 --> 00:16:31.730 align:start position:0%
+you can see we have two hidden Fields
+csrf<00:16:28.920><c> name</c><00:16:29.160><c> and</c><00:16:29.880><c> this</c><00:16:30.060><c> is</c><00:16:30.240><c> the</c><00:16:30.600><c> key</c><00:16:30.959><c> where</c><00:16:31.380><c> the</c>
+
+00:16:31.730 --> 00:16:31.740 align:start position:0%
+csrf name and this is the key where the
+ 
+
+00:16:31.740 --> 00:16:34.490 align:start position:0%
+csrf name and this is the key where the
+actual<00:16:32.160><c> token</c><00:16:32.940><c> is</c><00:16:33.300><c> stored</c><00:16:33.660><c> in</c><00:16:33.959><c> our</c><00:16:34.139><c> session</c>
+
+00:16:34.490 --> 00:16:34.500 align:start position:0%
+actual token is stored in our session
+ 
+
+00:16:34.500 --> 00:16:37.009 align:start position:0%
+actual token is stored in our session
+and<00:16:34.920><c> then</c><00:16:35.040><c> we</c><00:16:35.220><c> have</c><00:16:35.339><c> the</c><00:16:35.519><c> csrf</c><00:16:36.120><c> value</c><00:16:36.420><c> which</c><00:16:36.899><c> is</c>
+
+00:16:37.009 --> 00:16:37.019 align:start position:0%
+and then we have the csrf value which is
+ 
+
+00:16:37.019 --> 00:16:40.009 align:start position:0%
+and then we have the csrf value which is
+the<00:16:37.320><c> actual</c><00:16:37.620><c> CSR</c><00:16:38.279><c> token</c><00:16:38.940><c> now</c><00:16:39.180><c> when</c><00:16:39.420><c> we</c><00:16:39.600><c> submit</c>
+
+00:16:40.009 --> 00:16:40.019 align:start position:0%
+the actual CSR token now when we submit
+ 
+
+00:16:40.019 --> 00:16:42.769 align:start position:0%
+the actual CSR token now when we submit
+this<00:16:40.320><c> form</c><00:16:40.560><c> these</c><00:16:41.399><c> will</c><00:16:41.579><c> be</c><00:16:41.820><c> passed</c><00:16:42.300><c> as</c><00:16:42.600><c> part</c>
+
+00:16:42.769 --> 00:16:42.779 align:start position:0%
+this form these will be passed as part
+ 
+
+00:16:42.779 --> 00:16:45.650 align:start position:0%
+this form these will be passed as part
+of<00:16:42.959><c> the</c><00:16:43.139><c> request</c><00:16:43.440><c> so</c><00:16:44.100><c> let's</c><00:16:44.339><c> fill</c><00:16:44.699><c> in</c><00:16:44.940><c> the</c><00:16:45.360><c> form</c>
+
+00:16:45.650 --> 00:16:45.660 align:start position:0%
+of the request so let's fill in the form
+ 
+
+00:16:45.660 --> 00:16:48.650 align:start position:0%
+of the request so let's fill in the form
+here<00:16:46.079><c> let's</c><00:16:46.860><c> hit</c><00:16:47.040><c> log</c><00:16:47.279><c> again</c><00:16:47.759><c> we</c><00:16:48.480><c> are</c>
+
+00:16:48.650 --> 00:16:48.660 align:start position:0%
+here let's hit log again we are
+ 
+
+00:16:48.660 --> 00:16:51.110 align:start position:0%
+here let's hit log again we are
+successfully<00:16:49.139><c> logged</c><00:16:49.500><c> in</c><00:16:49.560><c> which</c><00:16:49.920><c> means</c><00:16:50.220><c> csrf</c>
+
+00:16:51.110 --> 00:16:51.120 align:start position:0%
+successfully logged in which means csrf
+ 
+
+00:16:51.120 --> 00:16:53.930 align:start position:0%
+successfully logged in which means csrf
+validation<00:16:51.779><c> passed</c><00:16:52.620><c> if</c><00:16:53.040><c> we</c><00:16:53.160><c> inspect</c><00:16:53.579><c> the</c>
+
+00:16:53.930 --> 00:16:53.940 align:start position:0%
+validation passed if we inspect the
+ 
+
+00:16:53.940 --> 00:16:56.810 align:start position:0%
+validation passed if we inspect the
+login<00:16:54.180><c> request</c><00:16:54.959><c> here</c><00:16:55.259><c> within</c><00:16:55.800><c> the</c><00:16:55.920><c> payload</c><00:16:56.399><c> we</c>
+
+00:16:56.810 --> 00:16:56.820 align:start position:0%
+login request here within the payload we
+ 
+
+00:16:56.820 --> 00:16:59.210 align:start position:0%
+login request here within the payload we
+see<00:16:57.060><c> that</c><00:16:57.240><c> the</c><00:16:57.420><c> csrf</c><00:16:58.019><c> name</c><00:16:58.199><c> and</c><00:16:58.560><c> the</c><00:16:58.680><c> csrf</c>
+
+00:16:59.210 --> 00:16:59.220 align:start position:0%
+see that the csrf name and the csrf
+ 
+
+00:16:59.220 --> 00:17:02.030 align:start position:0%
+see that the csrf name and the csrf
+value<00:16:59.459><c> are</c><00:17:00.060><c> being</c><00:17:00.240><c> passed</c><00:17:00.779><c> now</c><00:17:01.259><c> let's</c><00:17:01.500><c> try</c><00:17:01.740><c> to</c>
+
+00:17:02.030 --> 00:17:02.040 align:start position:0%
+value are being passed now let's try to
+ 
+
+00:17:02.040 --> 00:17:04.730 align:start position:0%
+value are being passed now let's try to
+log<00:17:02.279><c> out</c><00:17:02.579><c> and</c><00:17:03.060><c> this</c><00:17:03.240><c> failed</c><00:17:03.720><c> the</c><00:17:03.899><c> csrf</c><00:17:04.500><c> check</c>
+
+00:17:04.730 --> 00:17:04.740 align:start position:0%
+log out and this failed the csrf check
+ 
+
+00:17:04.740 --> 00:17:07.549 align:start position:0%
+log out and this failed the csrf check
+because<00:17:05.220><c> the</c><00:17:05.760><c> logout</c><00:17:06.179><c> is</c><00:17:06.600><c> also</c><00:17:06.959><c> a</c><00:17:07.319><c> form</c>
+
+00:17:07.549 --> 00:17:07.559 align:start position:0%
+because the logout is also a form
+ 
+
+00:17:07.559 --> 00:17:10.189 align:start position:0%
+because the logout is also a form
+request<00:17:08.280><c> it's</c><00:17:08.640><c> a</c><00:17:08.819><c> post</c><00:17:09.059><c> request</c><00:17:09.540><c> to</c><00:17:10.020><c> the</c>
+
+00:17:10.189 --> 00:17:10.199 align:start position:0%
+request it's a post request to the
+ 
+
+00:17:10.199 --> 00:17:13.189 align:start position:0%
+request it's a post request to the
+logout<00:17:10.620><c> endpoint</c><00:17:11.220><c> so</c><00:17:11.459><c> if</c><00:17:11.699><c> we</c><00:17:11.819><c> open</c><00:17:12.059><c> the</c><00:17:12.780><c> layout</c>
+
+00:17:13.189 --> 00:17:13.199 align:start position:0%
+logout endpoint so if we open the layout
+ 
+
+00:17:13.199 --> 00:17:16.490 align:start position:0%
+logout endpoint so if we open the layout
+twig<00:17:13.860><c> template</c><00:17:14.459><c> we</c><00:17:14.939><c> see</c><00:17:15.120><c> this</c><00:17:15.360><c> logout</c><00:17:15.780><c> form</c><00:17:16.140><c> so</c>
+
+00:17:16.490 --> 00:17:16.500 align:start position:0%
+twig template we see this logout form so
+ 
+
+00:17:16.500 --> 00:17:18.530 align:start position:0%
+twig template we see this logout form so
+we<00:17:16.620><c> need</c><00:17:16.740><c> to</c><00:17:16.860><c> add</c><00:17:17.040><c> the</c><00:17:17.280><c> same</c><00:17:17.400><c> input</c><00:17:17.819><c> fields</c><00:17:18.299><c> in</c>
+
+00:17:18.530 --> 00:17:18.540 align:start position:0%
+we need to add the same input fields in
+ 
+
+00:17:18.540 --> 00:17:21.169 align:start position:0%
+we need to add the same input fields in
+here<00:17:18.720><c> now</c><00:17:19.140><c> we</c><00:17:19.500><c> could</c><00:17:19.620><c> of</c><00:17:19.919><c> course</c><00:17:20.100><c> copy</c><00:17:20.819><c> these</c>
+
+00:17:21.169 --> 00:17:21.179 align:start position:0%
+here now we could of course copy these
+ 
+
+00:17:21.179 --> 00:17:23.870 align:start position:0%
+here now we could of course copy these
+two<00:17:21.360><c> fields</c><00:17:21.839><c> and</c><00:17:22.260><c> paste</c><00:17:22.620><c> it</c><00:17:22.740><c> here</c><00:17:23.040><c> and</c><00:17:23.640><c> this</c>
+
+00:17:23.870 --> 00:17:23.880 align:start position:0%
+two fields and paste it here and this
+ 
+
+00:17:23.880 --> 00:17:26.329 align:start position:0%
+two fields and paste it here and this
+would<00:17:24.059><c> work</c><00:17:24.299><c> but</c><00:17:25.020><c> we</c><00:17:25.439><c> would</c><00:17:25.620><c> be</c><00:17:25.740><c> repeating</c>
+
+00:17:26.329 --> 00:17:26.339 align:start position:0%
+would work but we would be repeating
+ 
+
+00:17:26.339 --> 00:17:29.150 align:start position:0%
+would work but we would be repeating
+these<00:17:26.880><c> two</c><00:17:27.059><c> Fields</c><00:17:27.600><c> a</c><00:17:28.079><c> lot</c><00:17:28.199><c> throughout</c><00:17:28.860><c> our</c>
+
+00:17:29.150 --> 00:17:29.160 align:start position:0%
+these two Fields a lot throughout our
+ 
+
+00:17:29.160 --> 00:17:31.250 align:start position:0%
+these two Fields a lot throughout our
+application<00:17:29.700><c> because</c><00:17:30.240><c> we</c><00:17:30.600><c> also</c><00:17:30.840><c> have</c><00:17:31.020><c> the</c>
+
+00:17:31.250 --> 00:17:31.260 align:start position:0%
+application because we also have the
+ 
+
+00:17:31.260 --> 00:17:33.409 align:start position:0%
+application because we also have the
+register<00:17:31.559><c> forms</c><00:17:32.220><c> which</c><00:17:32.520><c> means</c><00:17:32.820><c> we</c><00:17:33.059><c> need</c><00:17:33.240><c> to</c>
+
+00:17:33.409 --> 00:17:33.419 align:start position:0%
+register forms which means we need to
+ 
+
+00:17:33.419 --> 00:17:35.810 align:start position:0%
+register forms which means we need to
+copy<00:17:33.780><c> and</c><00:17:33.960><c> paste</c><00:17:34.320><c> it</c><00:17:34.440><c> there</c><00:17:34.620><c> as</c><00:17:34.799><c> well</c><00:17:34.980><c> and</c><00:17:35.520><c> I'm</c>
+
+00:17:35.810 --> 00:17:35.820 align:start position:0%
+copy and paste it there as well and I'm
+ 
+
+00:17:35.820 --> 00:17:37.909 align:start position:0%
+copy and paste it there as well and I'm
+sure<00:17:36.059><c> that</c><00:17:36.299><c> we're</c><00:17:36.480><c> going</c><00:17:36.720><c> to</c><00:17:36.840><c> have</c><00:17:37.080><c> more</c><00:17:37.440><c> forms</c>
+
+00:17:37.909 --> 00:17:37.919 align:start position:0%
+sure that we're going to have more forms
+ 
+
+00:17:37.919 --> 00:17:40.370 align:start position:0%
+sure that we're going to have more forms
+down<00:17:38.340><c> the</c><00:17:38.580><c> road</c><00:17:38.700><c> and</c><00:17:39.179><c> I</c><00:17:39.299><c> don't</c><00:17:39.419><c> want</c><00:17:39.660><c> to</c><00:17:39.840><c> kind</c>
+
+00:17:40.370 --> 00:17:40.380 align:start position:0%
+down the road and I don't want to kind
+ 
+
+00:17:40.380 --> 00:17:42.650 align:start position:0%
+down the road and I don't want to kind
+of<00:17:40.500><c> keep</c><00:17:40.799><c> on</c><00:17:40.980><c> repeating</c><00:17:41.580><c> these</c><00:17:42.059><c> two</c><00:17:42.179><c> Fields</c>
+
+00:17:42.650 --> 00:17:42.660 align:start position:0%
+of keep on repeating these two Fields
+ 
+
+00:17:42.660 --> 00:17:44.810 align:start position:0%
+of keep on repeating these two Fields
+every<00:17:43.020><c> single</c><00:17:43.320><c> time</c><00:17:43.500><c> it</c><00:17:43.980><c> would</c><00:17:44.100><c> be</c><00:17:44.280><c> better</c><00:17:44.520><c> if</c>
+
+00:17:44.810 --> 00:17:44.820 align:start position:0%
+every single time it would be better if
+ 
+
+00:17:44.820 --> 00:17:48.230 align:start position:0%
+every single time it would be better if
+we<00:17:44.940><c> had</c><00:17:45.179><c> something</c><00:17:45.539><c> like</c><00:17:46.020><c> csrf</c><00:17:47.220><c> fields</c><00:17:48.000><c> or</c>
+
+00:17:48.230 --> 00:17:48.240 align:start position:0%
+we had something like csrf fields or
+ 
+
+00:17:48.240 --> 00:17:50.270 align:start position:0%
+we had something like csrf fields or
+something<00:17:48.419><c> like</c><00:17:48.720><c> that</c><00:17:48.900><c> and</c><00:17:49.260><c> then</c><00:17:49.440><c> have</c><00:17:49.799><c> this</c>
+
+00:17:50.270 --> 00:17:50.280 align:start position:0%
+something like that and then have this
+ 
+
+00:17:50.280 --> 00:17:53.270 align:start position:0%
+something like that and then have this
+handle<00:17:50.880><c> injecting</c><00:17:51.720><c> the</c><00:17:52.080><c> two</c><00:17:52.440><c> hidden</c><00:17:52.919><c> input</c>
+
+00:17:53.270 --> 00:17:53.280 align:start position:0%
+handle injecting the two hidden input
+ 
+
+00:17:53.280 --> 00:17:55.130 align:start position:0%
+handle injecting the two hidden input
+fields<00:17:53.640><c> we</c><00:17:54.000><c> can</c><00:17:54.179><c> actually</c><00:17:54.360><c> make</c><00:17:54.720><c> this</c><00:17:54.960><c> work</c>
+
+00:17:55.130 --> 00:17:55.140 align:start position:0%
+fields we can actually make this work
+ 
+
+00:17:55.140 --> 00:17:57.230 align:start position:0%
+fields we can actually make this work
+let's<00:17:55.380><c> go</c><00:17:55.679><c> back</c><00:17:55.860><c> to</c><00:17:56.100><c> the</c><00:17:56.280><c> csrf</c><00:17:56.940><c> fields</c>
+
+00:17:57.230 --> 00:17:57.240 align:start position:0%
+let's go back to the csrf fields
+ 
+
+00:17:57.240 --> 00:17:59.510 align:start position:0%
+let's go back to the csrf fields
+middleware<00:17:57.660><c> and</c><00:17:58.200><c> in</c><00:17:58.320><c> addition</c><00:17:58.559><c> to</c><00:17:58.919><c> passing</c>
+
+00:17:59.510 --> 00:17:59.520 align:start position:0%
+middleware and in addition to passing
+ 
+
+00:17:59.520 --> 00:18:02.690 align:start position:0%
+middleware and in addition to passing
+the<00:17:59.880><c> csrf</c><00:18:00.539><c> keys</c><00:18:00.960><c> name</c><00:18:01.200><c> value</c><00:18:01.620><c> we</c><00:18:02.160><c> can</c><00:18:02.340><c> also</c>
+
+00:18:02.690 --> 00:18:02.700 align:start position:0%
+the csrf keys name value we can also
+ 
+
+00:18:02.700 --> 00:18:05.450 align:start position:0%
+the csrf keys name value we can also
+pass<00:18:03.000><c> Fields</c><00:18:03.840><c> here</c><00:18:04.020><c> and</c><00:18:04.440><c> the</c><00:18:04.620><c> fields</c><00:18:04.980><c> can</c><00:18:05.220><c> be</c>
+
+00:18:05.450 --> 00:18:05.460 align:start position:0%
+pass Fields here and the fields can be
+ 
+
+00:18:05.460 --> 00:18:09.049 align:start position:0%
+pass Fields here and the fields can be
+HTML<00:18:06.299><c> we</c><00:18:06.660><c> can</c><00:18:06.840><c> use</c><00:18:07.020><c> the</c><00:18:07.260><c> here</c><00:18:07.500><c> docs</c><00:18:08.039><c> syntax</c><00:18:08.400><c> and</c>
+
+00:18:09.049 --> 00:18:09.059 align:start position:0%
+HTML we can use the here docs syntax and
+ 
+
+00:18:09.059 --> 00:18:13.070 align:start position:0%
+HTML we can use the here docs syntax and
+we<00:18:09.299><c> can</c><00:18:09.419><c> call</c><00:18:09.720><c> this</c><00:18:09.960><c> CSR</c><00:18:10.760><c> fields</c><00:18:11.760><c> and</c><00:18:12.720><c> simply</c>
+
+00:18:13.070 --> 00:18:13.080 align:start position:0%
+we can call this CSR fields and simply
+ 
+
+00:18:13.080 --> 00:18:16.190 align:start position:0%
+we can call this CSR fields and simply
+paste<00:18:13.740><c> in</c><00:18:13.799><c> that</c><00:18:14.100><c> HTML</c><00:18:14.880><c> here</c><00:18:15.240><c> so</c><00:18:15.539><c> let's</c><00:18:15.720><c> copy</c>
+
+00:18:16.190 --> 00:18:16.200 align:start position:0%
+paste in that HTML here so let's copy
+ 
+
+00:18:16.200 --> 00:18:19.549 align:start position:0%
+paste in that HTML here so let's copy
+this<00:18:16.440><c> and</c><00:18:17.039><c> put</c><00:18:17.340><c> it</c><00:18:17.580><c> here</c><00:18:18.000><c> and</c><00:18:18.780><c> we</c><00:18:19.020><c> can</c><00:18:19.200><c> replace</c>
+
+00:18:19.549 --> 00:18:19.559 align:start position:0%
+this and put it here and we can replace
+ 
+
+00:18:19.559 --> 00:18:24.289 align:start position:0%
+this and put it here and we can replace
+the<00:18:20.039><c> name</c><00:18:20.280><c> to</c><00:18:20.940><c> Simply</c><00:18:21.240><c> Be</c><00:18:21.799><c> csrf</c><00:18:22.799><c> name</c><00:18:23.160><c> key</c>
+
+00:18:24.289 --> 00:18:24.299 align:start position:0%
+the name to Simply Be csrf name key
+ 
+
+00:18:24.299 --> 00:18:27.230 align:start position:0%
+the name to Simply Be csrf name key
+and<00:18:24.840><c> the</c><00:18:25.020><c> name</c><00:18:25.140><c> of</c><00:18:25.380><c> the</c><00:18:25.559><c> value</c><00:18:25.740><c> will</c><00:18:26.220><c> be</c><00:18:26.400><c> csrf</c>
+
+00:18:27.230 --> 00:18:27.240 align:start position:0%
+and the name of the value will be csrf
+ 
+
+00:18:27.240 --> 00:18:29.990 align:start position:0%
+and the name of the value will be csrf
+value<00:18:27.720><c> key</c><00:18:28.200><c> and</c><00:18:28.740><c> then</c><00:18:28.919><c> the</c><00:18:29.160><c> value</c><00:18:29.280><c> of</c><00:18:29.640><c> the</c><00:18:29.820><c> name</c>
+
+00:18:29.990 --> 00:18:30.000 align:start position:0%
+value key and then the value of the name
+ 
+
+00:18:30.000 --> 00:18:35.090 align:start position:0%
+value key and then the value of the name
+will<00:18:30.299><c> be</c><00:18:30.480><c> csrf</c><00:18:31.200><c> name</c><00:18:31.520><c> and</c><00:18:32.520><c> csrf</c><00:18:33.299><c> value</c><00:18:33.919><c> now</c><00:18:34.919><c> I</c>
+
+00:18:35.090 --> 00:18:35.100 align:start position:0%
+will be csrf name and csrf value now I
+ 
+
+00:18:35.100 --> 00:18:37.070 align:start position:0%
+will be csrf name and csrf value now I
+know<00:18:35.220><c> that</c><00:18:35.460><c> it</c><00:18:35.640><c> does</c><00:18:35.820><c> not</c><00:18:36.000><c> look</c><00:18:36.299><c> good</c><00:18:36.539><c> to</c><00:18:36.840><c> have</c>
+
+00:18:37.070 --> 00:18:37.080 align:start position:0%
+know that it does not look good to have
+ 
+
+00:18:37.080 --> 00:18:40.310 align:start position:0%
+know that it does not look good to have
+HTML<00:18:37.860><c> within</c><00:18:38.340><c> our</c><00:18:38.520><c> application</c><00:18:39.059><c> layer</c><00:18:39.660><c> but</c><00:18:40.080><c> we</c>
+
+00:18:40.310 --> 00:18:40.320 align:start position:0%
+HTML within our application layer but we
+ 
+
+00:18:40.320 --> 00:18:42.230 align:start position:0%
+HTML within our application layer but we
+could<00:18:40.440><c> extract</c><00:18:40.860><c> this</c><00:18:41.100><c> into</c><00:18:41.400><c> a</c><00:18:41.640><c> helper</c><00:18:42.059><c> class</c>
+
+00:18:42.230 --> 00:18:42.240 align:start position:0%
+could extract this into a helper class
+ 
+
+00:18:42.240 --> 00:18:44.450 align:start position:0%
+could extract this into a helper class
+or<00:18:42.660><c> something</c><00:18:42.840><c> like</c><00:18:43.200><c> that</c><00:18:43.440><c> later</c><00:18:43.740><c> I</c><00:18:44.340><c> just</c>
+
+00:18:44.450 --> 00:18:44.460 align:start position:0%
+or something like that later I just
+ 
+
+00:18:44.460 --> 00:18:47.029 align:start position:0%
+or something like that later I just
+think<00:18:44.640><c> that</c><00:18:45.000><c> the</c><00:18:45.240><c> convenience</c><00:18:45.780><c> here</c><00:18:46.260><c> is</c><00:18:46.740><c> worth</c>
+
+00:18:47.029 --> 00:18:47.039 align:start position:0%
+think that the convenience here is worth
+ 
+
+00:18:47.039 --> 00:18:50.510 align:start position:0%
+think that the convenience here is worth
+it<00:18:47.220><c> maybe</c><00:18:47.760><c> I'll</c><00:18:48.179><c> take</c><00:18:48.419><c> this</c><00:18:48.900><c> and</c><00:18:49.559><c> put</c><00:18:49.980><c> it</c><00:18:50.100><c> into</c>
+
+00:18:50.510 --> 00:18:50.520 align:start position:0%
+it maybe I'll take this and put it into
+ 
+
+00:18:50.520 --> 00:18:53.270 align:start position:0%
+it maybe I'll take this and put it into
+its<00:18:51.000><c> own</c><00:18:51.059><c> variable</c><00:18:51.539><c> somewhere</c><00:18:52.140><c> here</c><00:18:52.380><c> Fields</c>
+
+00:18:53.270 --> 00:18:53.280 align:start position:0%
+its own variable somewhere here Fields
+ 
+
+00:18:53.280 --> 00:18:55.610 align:start position:0%
+its own variable somewhere here Fields
+equals<00:18:53.820><c> this</c><00:18:54.120><c> and</c><00:18:54.600><c> that</c><00:18:54.780><c> way</c><00:18:54.960><c> it</c><00:18:55.080><c> looks</c><00:18:55.380><c> a</c><00:18:55.500><c> bit</c>
+
+00:18:55.610 --> 00:18:55.620 align:start position:0%
+equals this and that way it looks a bit
+ 
+
+00:18:55.620 --> 00:18:57.830 align:start position:0%
+equals this and that way it looks a bit
+cleaner<00:18:56.220><c> and</c><00:18:56.640><c> if</c><00:18:56.820><c> we</c><00:18:56.940><c> wanted</c><00:18:57.120><c> to</c><00:18:57.360><c> we</c><00:18:57.720><c> could</c>
+
+00:18:57.830 --> 00:18:57.840 align:start position:0%
+cleaner and if we wanted to we could
+ 
+
+00:18:57.840 --> 00:19:00.409 align:start position:0%
+cleaner and if we wanted to we could
+extract<00:18:58.260><c> this</c><00:18:58.559><c> somewhere</c><00:18:59.220><c> else</c><00:18:59.400><c> now</c><00:19:00.120><c> let's</c>
+
+00:19:00.409 --> 00:19:00.419 align:start position:0%
+extract this somewhere else now let's
+ 
+
+00:19:00.419 --> 00:19:03.950 align:start position:0%
+extract this somewhere else now let's
+replace<00:19:00.960><c> the</c><00:19:01.860><c> fields</c><00:19:02.460><c> on</c><00:19:02.700><c> the</c><00:19:02.820><c> login</c><00:19:03.000><c> page</c><00:19:03.480><c> as</c>
+
+00:19:03.950 --> 00:19:03.960 align:start position:0%
+replace the fields on the login page as
+ 
+
+00:19:03.960 --> 00:19:06.350 align:start position:0%
+replace the fields on the login page as
+well<00:19:04.140><c> and</c><00:19:04.679><c> let's</c><00:19:04.860><c> also</c><00:19:05.220><c> do</c><00:19:05.460><c> the</c><00:19:05.700><c> same</c><00:19:05.820><c> thing</c><00:19:06.059><c> in</c>
+
+00:19:06.350 --> 00:19:06.360 align:start position:0%
+well and let's also do the same thing in
+ 
+
+00:19:06.360 --> 00:19:09.409 align:start position:0%
+well and let's also do the same thing in
+the<00:19:06.539><c> register</c><00:19:06.840><c> twig</c><00:19:07.500><c> so</c><00:19:08.160><c> let's</c><00:19:08.340><c> add</c><00:19:08.700><c> it</c><00:19:08.880><c> right</c>
+
+00:19:09.409 --> 00:19:09.419 align:start position:0%
+the register twig so let's add it right
+ 
+
+00:19:09.419 --> 00:19:11.330 align:start position:0%
+the register twig so let's add it right
+here<00:19:09.660><c> and</c><00:19:10.140><c> that</c><00:19:10.320><c> should</c><00:19:10.500><c> be</c><00:19:10.740><c> good</c><00:19:11.160><c> enough</c>
+
+00:19:11.330 --> 00:19:11.340 align:start position:0%
+here and that should be good enough
+ 
+
+00:19:11.340 --> 00:19:14.029 align:start position:0%
+here and that should be good enough
+let's<00:19:11.880><c> refresh</c><00:19:12.480><c> the</c><00:19:12.720><c> page</c><00:19:13.020><c> and</c><00:19:13.500><c> here</c><00:19:13.679><c> let's</c>
+
+00:19:14.029 --> 00:19:14.039 align:start position:0%
+let's refresh the page and here let's
+ 
+
+00:19:14.039 --> 00:19:16.430 align:start position:0%
+let's refresh the page and here let's
+click<00:19:14.400><c> on</c><00:19:14.580><c> this</c><00:19:14.760><c> to</c><00:19:15.000><c> log</c><00:19:15.179><c> out</c><00:19:15.419><c> and</c><00:19:15.840><c> we</c><00:19:16.020><c> see</c><00:19:16.200><c> some</c>
+
+00:19:16.430 --> 00:19:16.440 align:start position:0%
+click on this to log out and we see some
+ 
+
+00:19:16.440 --> 00:19:19.070 align:start position:0%
+click on this to log out and we see some
+HTML<00:19:17.100><c> here</c><00:19:17.340><c> the</c><00:19:17.820><c> issue</c><00:19:18.059><c> here</c><00:19:18.299><c> is</c><00:19:18.600><c> that</c><00:19:18.840><c> the</c>
+
+00:19:19.070 --> 00:19:19.080 align:start position:0%
+HTML here the issue here is that the
+ 
+
+00:19:19.080 --> 00:19:21.590 align:start position:0%
+HTML here the issue here is that the
+twig<00:19:19.380><c> by</c><00:19:19.620><c> default</c><00:19:20.100><c> is</c><00:19:20.640><c> escaping</c><00:19:21.299><c> everything</c>
+
+00:19:21.590 --> 00:19:21.600 align:start position:0%
+twig by default is escaping everything
+ 
+
+00:19:21.600 --> 00:19:24.710 align:start position:0%
+twig by default is escaping everything
+and<00:19:22.020><c> is</c><00:19:22.260><c> protecting</c><00:19:22.799><c> us</c><00:19:22.980><c> from</c><00:19:23.340><c> xss</c><00:19:23.880><c> we'll</c><00:19:24.240><c> talk</c>
+
+00:19:24.710 --> 00:19:24.720 align:start position:0%
+and is protecting us from xss we'll talk
+ 
+
+00:19:24.720 --> 00:19:26.750 align:start position:0%
+and is protecting us from xss we'll talk
+about<00:19:24.900><c> the</c><00:19:25.260><c> cross-site</c><00:19:25.679><c> scripting</c><00:19:26.160><c> in</c><00:19:26.640><c> the</c>
+
+00:19:26.750 --> 00:19:26.760 align:start position:0%
+about the cross-site scripting in the
+ 
+
+00:19:26.760 --> 00:19:29.029 align:start position:0%
+about the cross-site scripting in the
+next<00:19:26.880><c> lesson</c><00:19:27.299><c> but</c><00:19:27.720><c> for</c><00:19:27.960><c> this</c><00:19:28.080><c> we</c><00:19:28.380><c> can</c><00:19:28.559><c> disable</c>
+
+00:19:29.029 --> 00:19:29.039 align:start position:0%
+next lesson but for this we can disable
+ 
+
+00:19:29.039 --> 00:19:31.669 align:start position:0%
+next lesson but for this we can disable
+the<00:19:29.340><c> escaping</c><00:19:29.940><c> because</c><00:19:30.240><c> we</c><00:19:30.660><c> know</c><00:19:30.780><c> what</c><00:19:31.020><c> HTML</c>
+
+00:19:31.669 --> 00:19:31.679 align:start position:0%
+the escaping because we know what HTML
+ 
+
+00:19:31.679 --> 00:19:33.890 align:start position:0%
+the escaping because we know what HTML
+we<00:19:32.039><c> are</c><00:19:32.220><c> rendering</c><00:19:32.640><c> and</c><00:19:32.820><c> we</c><00:19:33.000><c> need</c><00:19:33.179><c> this</c><00:19:33.360><c> HTML</c>
+
+00:19:33.890 --> 00:19:33.900 align:start position:0%
+we are rendering and we need this HTML
+ 
+
+00:19:33.900 --> 00:19:36.950 align:start position:0%
+we are rendering and we need this HTML
+to<00:19:34.080><c> be</c><00:19:34.260><c> rendered</c><00:19:34.679><c> as</c><00:19:35.039><c> a</c><00:19:35.160><c> raw</c><00:19:35.400><c> HTML</c><00:19:36.000><c> tweak</c><00:19:36.600><c> has</c><00:19:36.780><c> a</c>
+
+00:19:36.950 --> 00:19:36.960 align:start position:0%
+to be rendered as a raw HTML tweak has a
+ 
+
+00:19:36.960 --> 00:19:40.130 align:start position:0%
+to be rendered as a raw HTML tweak has a
+filter<00:19:37.140><c> that</c><00:19:37.620><c> we</c><00:19:37.860><c> can</c><00:19:37.980><c> apply</c><00:19:38.460><c> called</c><00:19:39.000><c> raw</c><00:19:39.840><c> so</c>
+
+00:19:40.130 --> 00:19:40.140 align:start position:0%
+filter that we can apply called raw so
+ 
+
+00:19:40.140 --> 00:19:42.230 align:start position:0%
+filter that we can apply called raw so
+we<00:19:40.260><c> can</c><00:19:40.380><c> add</c><00:19:40.620><c> row</c><00:19:41.220><c> here</c><00:19:41.340><c> and</c><00:19:41.700><c> do</c><00:19:41.880><c> the</c><00:19:42.059><c> same</c>
+
+00:19:42.230 --> 00:19:42.240 align:start position:0%
+we can add row here and do the same
+ 
+
+00:19:42.240 --> 00:19:44.930 align:start position:0%
+we can add row here and do the same
+thing<00:19:42.480><c> in</c><00:19:42.960><c> our</c><00:19:43.140><c> log</c><00:19:43.380><c> out</c><00:19:43.620><c> and</c><00:19:43.919><c> login</c><00:19:44.220><c> forms</c>
+
+00:19:44.930 --> 00:19:44.940 align:start position:0%
+thing in our log out and login forms
+ 
+
+00:19:44.940 --> 00:19:48.169 align:start position:0%
+thing in our log out and login forms
+let's<00:19:45.539><c> go</c><00:19:45.780><c> here</c><00:19:46.080><c> refresh</c><00:19:46.860><c> the</c><00:19:47.039><c> page</c><00:19:47.340><c> and</c><00:19:48.000><c> we</c>
+
+00:19:48.169 --> 00:19:48.179 align:start position:0%
+let's go here refresh the page and we
+ 
+
+00:19:48.179 --> 00:19:50.750 align:start position:0%
+let's go here refresh the page and we
+see<00:19:48.419><c> that</c><00:19:48.720><c> HTML</c><00:19:49.500><c> is</c><00:19:49.679><c> not</c><00:19:49.860><c> rendered</c><00:19:50.340><c> anymore</c>
+
+00:19:50.750 --> 00:19:50.760 align:start position:0%
+see that HTML is not rendered anymore
+ 
+
+00:19:50.760 --> 00:19:53.210 align:start position:0%
+see that HTML is not rendered anymore
+let's<00:19:51.419><c> click</c><00:19:51.780><c> log</c><00:19:52.020><c> out</c><00:19:52.200><c> we</c><00:19:52.620><c> see</c><00:19:52.799><c> that</c><00:19:53.039><c> the</c>
+
+00:19:53.210 --> 00:19:53.220 align:start position:0%
+let's click log out we see that the
+ 
+
+00:19:53.220 --> 00:19:55.789 align:start position:0%
+let's click log out we see that the
+logout<00:19:53.520><c> Works</c><00:19:54.059><c> let's</c><00:19:54.539><c> try</c><00:19:54.840><c> to</c><00:19:55.020><c> sign</c><00:19:55.260><c> up</c><00:19:55.440><c> let's</c>
+
+00:19:55.789 --> 00:19:55.799 align:start position:0%
+logout Works let's try to sign up let's
+ 
+
+00:19:55.799 --> 00:19:58.909 align:start position:0%
+logout Works let's try to sign up let's
+fill<00:19:56.100><c> in</c><00:19:56.280><c> the</c><00:19:56.520><c> form</c><00:19:56.700><c> here</c><00:19:57.059><c> hit</c><00:19:57.600><c> register</c><00:19:58.140><c> and</c>
+
+00:19:58.909 --> 00:19:58.919 align:start position:0%
+fill in the form here hit register and
+ 
+
+00:19:58.919 --> 00:20:01.549 align:start position:0%
+fill in the form here hit register and
+sure<00:19:59.100><c> enough</c><00:19:59.340><c> that</c><00:19:59.940><c> works</c><00:20:00.360><c> as</c><00:20:00.780><c> well</c><00:20:00.960><c> awesome</c>
+
+00:20:01.549 --> 00:20:01.559 align:start position:0%
+sure enough that works as well awesome
+ 
+
+00:20:01.559 --> 00:20:04.789 align:start position:0%
+sure enough that works as well awesome
+so<00:20:02.160><c> we've</c><00:20:02.460><c> learned</c><00:20:02.820><c> what</c><00:20:03.120><c> csrf</c><00:20:03.840><c> is</c><00:20:04.080><c> and</c><00:20:04.440><c> how</c><00:20:04.679><c> to</c>
+
+00:20:04.789 --> 00:20:04.799 align:start position:0%
+so we've learned what csrf is and how to
+ 
+
+00:20:04.799 --> 00:20:06.770 align:start position:0%
+so we've learned what csrf is and how to
+protect<00:20:05.220><c> it</c><00:20:05.400><c> against</c><00:20:05.760><c> it</c><00:20:06.059><c> and</c><00:20:06.299><c> have</c><00:20:06.539><c> used</c>
+
+00:20:06.770 --> 00:20:06.780 align:start position:0%
+protect it against it and have used
+ 
+
+00:20:06.780 --> 00:20:09.409 align:start position:0%
+protect it against it and have used
+Slim's<00:20:07.500><c> first</c><00:20:07.740><c> party</c><00:20:08.100><c> package</c><00:20:08.640><c> to</c><00:20:09.000><c> implement</c>
+
+00:20:09.409 --> 00:20:09.419 align:start position:0%
+Slim's first party package to implement
+ 
+
+00:20:09.419 --> 00:20:12.289 align:start position:0%
+Slim's first party package to implement
+the<00:20:09.900><c> csrf</c><00:20:10.620><c> protection</c><00:20:11.220><c> in</c><00:20:11.760><c> the</c><00:20:11.880><c> next</c><00:20:12.059><c> video</c>
+
+00:20:12.289 --> 00:20:12.299 align:start position:0%
+the csrf protection in the next video
+ 
+
+00:20:12.299 --> 00:20:14.029 align:start position:0%
+the csrf protection in the next video
+we'll<00:20:12.660><c> talk</c><00:20:12.900><c> about</c><00:20:13.140><c> another</c><00:20:13.559><c> security</c>
+
+00:20:14.029 --> 00:20:14.039 align:start position:0%
+we'll talk about another security
+ 
+
+00:20:14.039 --> 00:20:16.310 align:start position:0%
+we'll talk about another security
+related<00:20:14.760><c> topic</c><00:20:15.360><c> called</c><00:20:15.780><c> cross-site</c>
+
+00:20:16.310 --> 00:20:16.320 align:start position:0%
+related topic called cross-site
+ 
+
+00:20:16.320 --> 00:20:18.710 align:start position:0%
+related topic called cross-site
+scripting<00:20:16.799><c> as</c><00:20:17.100><c> I</c><00:20:17.280><c> mentioned</c><00:20:17.520><c> before</c><00:20:17.820><c> also</c>
+
+00:20:18.710 --> 00:20:18.720 align:start position:0%
+scripting as I mentioned before also
+ 
+
+00:20:18.720 --> 00:20:21.409 align:start position:0%
+scripting as I mentioned before also
+known<00:20:19.020><c> as</c><00:20:19.320><c> xss</c><00:20:19.980><c> so</c><00:20:20.520><c> thank</c><00:20:20.760><c> you</c><00:20:20.880><c> so</c><00:20:21.000><c> much</c><00:20:21.179><c> for</c>
+
+00:20:21.409 --> 00:20:21.419 align:start position:0%
+known as xss so thank you so much for
+ 
+
+00:20:21.419 --> 00:20:23.270 align:start position:0%
+known as xss so thank you so much for
+watching<00:20:21.720><c> pump</c><00:20:22.140><c> the</c><00:20:22.380><c> likes</c><00:20:22.740><c> on</c><00:20:22.860><c> this</c><00:20:23.100><c> video</c>
+
+00:20:23.270 --> 00:20:23.280 align:start position:0%
+watching pump the likes on this video
+ 
+
+00:20:23.280 --> 00:20:24.890 align:start position:0%
+watching pump the likes on this video
+And<00:20:23.640><c> subscribe</c><00:20:23.940><c> to</c><00:20:24.000><c> the</c><00:20:24.120><c> channel</c><00:20:24.179><c> Channel</c><00:20:24.600><c> if</c>
+
+00:20:24.890 --> 00:20:24.900 align:start position:0%
+And subscribe to the channel Channel if
+ 
+
+00:20:24.900 --> 00:20:26.990 align:start position:0%
+And subscribe to the channel Channel if
+you<00:20:25.080><c> haven't</c><00:20:25.200><c> already</c><00:20:25.500><c> done</c><00:20:25.919><c> so</c><00:20:26.100><c> I'll</c><00:20:26.640><c> see</c><00:20:26.880><c> you</c>
+
+00:20:26.990 --> 00:20:27.000 align:start position:0%
+you haven't already done so I'll see you
+ 
+
+00:20:27.000 --> 00:20:29.840 align:start position:0%
+you haven't already done so I'll see you
+in<00:20:27.360><c> the</c><00:20:27.480><c> next</c><00:20:27.600><c> one</c>
+

@@ -1,0 +1,3288 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.440 --> 00:00:07.909 align:start position:0%
+ 
+covariance<00:00:06.319><c> and</c><00:00:06.640><c> contravariance</c><00:00:07.520><c> can</c><00:00:07.680><c> be</c>
+
+00:00:07.909 --> 00:00:07.919 align:start position:0%
+covariance and contravariance can be
+ 
+
+00:00:07.919 --> 00:00:09.990 align:start position:0%
+covariance and contravariance can be
+confusing<00:00:08.639><c> at</c><00:00:08.800><c> first</c><00:00:09.200><c> because</c><00:00:09.519><c> they</c><00:00:09.679><c> can</c><00:00:09.840><c> be</c>
+
+00:00:09.990 --> 00:00:10.000 align:start position:0%
+confusing at first because they can be
+ 
+
+00:00:10.000 --> 00:00:11.749 align:start position:0%
+confusing at first because they can be
+interpreted<00:00:10.719><c> in</c><00:00:10.880><c> different</c><00:00:11.280><c> ways</c><00:00:11.599><c> for</c>
+
+00:00:11.749 --> 00:00:11.759 align:start position:0%
+interpreted in different ways for
+ 
+
+00:00:11.759 --> 00:00:14.070 align:start position:0%
+interpreted in different ways for
+different<00:00:12.160><c> languages</c><00:00:12.799><c> especially</c><00:00:13.440><c> the</c><00:00:13.599><c> ones</c>
+
+00:00:14.070 --> 00:00:14.080 align:start position:0%
+different languages especially the ones
+ 
+
+00:00:14.080 --> 00:00:16.790 align:start position:0%
+different languages especially the ones
+with<00:00:14.400><c> generic</c><00:00:14.960><c> support</c><00:00:15.839><c> in</c><00:00:16.000><c> today's</c><00:00:16.400><c> video</c>
+
+00:00:16.790 --> 00:00:16.800 align:start position:0%
+with generic support in today's video
+ 
+
+00:00:16.800 --> 00:00:18.550 align:start position:0%
+with generic support in today's video
+we'll<00:00:16.960><c> talk</c><00:00:17.199><c> about</c><00:00:17.600><c> covariance</c><00:00:18.400><c> and</c>
+
+00:00:18.550 --> 00:00:18.560 align:start position:0%
+we'll talk about covariance and
+ 
+
+00:00:18.560 --> 00:00:21.109 align:start position:0%
+we'll talk about covariance and
+contravariance<00:00:19.520><c> in</c><00:00:19.680><c> php</c><00:00:20.400><c> and</c><00:00:20.560><c> towards</c><00:00:20.960><c> the</c>
+
+00:00:21.109 --> 00:00:21.119 align:start position:0%
+contravariance in php and towards the
+ 
+
+00:00:21.119 --> 00:00:23.029 align:start position:0%
+contravariance in php and towards the
+end<00:00:21.279><c> of</c><00:00:21.439><c> the</c><00:00:21.520><c> video</c><00:00:21.920><c> we'll</c><00:00:22.160><c> talk</c><00:00:22.400><c> about</c><00:00:22.720><c> one</c><00:00:22.960><c> of</c>
+
+00:00:23.029 --> 00:00:23.039 align:start position:0%
+end of the video we'll talk about one of
+ 
+
+00:00:23.039 --> 00:00:25.349 align:start position:0%
+end of the video we'll talk about one of
+the<00:00:23.199><c> solid</c><00:00:23.600><c> principles</c><00:00:24.320><c> and</c><00:00:24.480><c> how</c><00:00:24.720><c> it</c><00:00:24.880><c> relates</c>
+
+00:00:25.349 --> 00:00:25.359 align:start position:0%
+the solid principles and how it relates
+ 
+
+00:00:25.359 --> 00:00:27.509 align:start position:0%
+the solid principles and how it relates
+to<00:00:25.599><c> today's</c><00:00:26.000><c> main</c><00:00:26.320><c> topic</c><00:00:26.720><c> so</c><00:00:26.960><c> make</c><00:00:27.199><c> sure</c><00:00:27.359><c> to</c>
+
+00:00:27.509 --> 00:00:27.519 align:start position:0%
+to today's main topic so make sure to
+ 
+
+00:00:27.519 --> 00:00:29.830 align:start position:0%
+to today's main topic so make sure to
+stick<00:00:27.760><c> around</c><00:00:28.240><c> and</c><00:00:28.400><c> watch</c><00:00:28.720><c> it</c><00:00:28.960><c> till</c><00:00:29.119><c> the</c><00:00:29.359><c> end</c>
+
+00:00:29.830 --> 00:00:29.840 align:start position:0%
+stick around and watch it till the end
+ 
+
+00:00:29.840 --> 00:00:31.750 align:start position:0%
+stick around and watch it till the end
+when<00:00:30.080><c> you</c><00:00:30.160><c> have</c><00:00:30.400><c> a</c><00:00:30.560><c> class</c><00:00:30.960><c> that</c><00:00:31.199><c> extends</c>
+
+00:00:31.750 --> 00:00:31.760 align:start position:0%
+when you have a class that extends
+ 
+
+00:00:31.760 --> 00:00:34.229 align:start position:0%
+when you have a class that extends
+another<00:00:32.160><c> class</c><00:00:32.640><c> and</c><00:00:32.880><c> overrides</c><00:00:33.520><c> the</c><00:00:33.680><c> method</c>
+
+00:00:34.229 --> 00:00:34.239 align:start position:0%
+another class and overrides the method
+ 
+
+00:00:34.239 --> 00:00:36.549 align:start position:0%
+another class and overrides the method
+certain<00:00:34.719><c> type</c><00:00:35.040><c> checking</c><00:00:35.600><c> needs</c><00:00:35.840><c> to</c><00:00:36.000><c> happen</c><00:00:36.399><c> to</c>
+
+00:00:36.549 --> 00:00:36.559 align:start position:0%
+certain type checking needs to happen to
+ 
+
+00:00:36.559 --> 00:00:39.030 align:start position:0%
+certain type checking needs to happen to
+make<00:00:36.880><c> sure</c><00:00:37.200><c> that</c><00:00:37.440><c> the</c><00:00:37.680><c> overriding</c><00:00:38.320><c> method</c><00:00:38.800><c> is</c>
+
+00:00:39.030 --> 00:00:39.040 align:start position:0%
+make sure that the overriding method is
+ 
+
+00:00:39.040 --> 00:00:41.590 align:start position:0%
+make sure that the overriding method is
+compatible<00:00:39.920><c> with</c><00:00:40.160><c> the</c><00:00:40.320><c> parents</c><00:00:40.879><c> method</c><00:00:41.360><c> for</c>
+
+00:00:41.590 --> 00:00:41.600 align:start position:0%
+compatible with the parents method for
+ 
+
+00:00:41.600 --> 00:00:43.910 align:start position:0%
+compatible with the parents method for
+example<00:00:42.000><c> the</c><00:00:42.160><c> parameter</c><00:00:42.879><c> and</c><00:00:43.040><c> return</c><00:00:43.520><c> types</c>
+
+00:00:43.910 --> 00:00:43.920 align:start position:0%
+example the parameter and return types
+ 
+
+00:00:43.920 --> 00:00:46.389 align:start position:0%
+example the parameter and return types
+of<00:00:44.079><c> the</c><00:00:44.239><c> overridden</c><00:00:44.800><c> method</c><00:00:45.280><c> in</c><00:00:45.520><c> child</c><00:00:45.840><c> class</c>
+
+00:00:46.389 --> 00:00:46.399 align:start position:0%
+of the overridden method in child class
+ 
+
+00:00:46.399 --> 00:00:48.150 align:start position:0%
+of the overridden method in child class
+should<00:00:46.559><c> be</c><00:00:46.719><c> compatible</c><00:00:47.360><c> with</c><00:00:47.520><c> the</c><00:00:47.680><c> parent</c>
+
+00:00:48.150 --> 00:00:48.160 align:start position:0%
+should be compatible with the parent
+ 
+
+00:00:48.160 --> 00:00:49.910 align:start position:0%
+should be compatible with the parent
+classes<00:00:48.719><c> method</c><00:00:49.200><c> some</c><00:00:49.440><c> programming</c>
+
+00:00:49.910 --> 00:00:49.920 align:start position:0%
+classes method some programming
+ 
+
+00:00:49.920 --> 00:00:52.790 align:start position:0%
+classes method some programming
+languages<00:00:50.399><c> require</c><00:00:51.120><c> exact</c><00:00:51.600><c> compatibility</c><00:00:52.559><c> or</c>
+
+00:00:52.790 --> 00:00:52.800 align:start position:0%
+languages require exact compatibility or
+ 
+
+00:00:52.800 --> 00:00:55.510 align:start position:0%
+languages require exact compatibility or
+exact<00:00:53.360><c> type</c><00:00:53.680><c> matching</c><00:00:54.320><c> which</c><00:00:54.559><c> is</c><00:00:54.719><c> referred</c><00:00:55.199><c> to</c>
+
+00:00:55.510 --> 00:00:55.520 align:start position:0%
+exact type matching which is referred to
+ 
+
+00:00:55.520 --> 00:00:57.990 align:start position:0%
+exact type matching which is referred to
+as<00:00:55.760><c> invariants</c><00:00:56.640><c> while</c><00:00:56.960><c> some</c><00:00:57.199><c> languages</c><00:00:57.840><c> let</c>
+
+00:00:57.990 --> 00:00:58.000 align:start position:0%
+as invariants while some languages let
+ 
+
+00:00:58.000 --> 00:01:00.310 align:start position:0%
+as invariants while some languages let
+you<00:00:58.320><c> override</c><00:00:58.800><c> method</c><00:00:59.199><c> to</c><00:00:59.440><c> have</c><00:00:59.600><c> a</c><00:00:59.840><c> better</c>
+
+00:01:00.310 --> 00:01:00.320 align:start position:0%
+you override method to have a better
+ 
+
+00:01:00.320 --> 00:01:02.790 align:start position:0%
+you override method to have a better
+type<00:01:00.800><c> whether</c><00:01:01.199><c> it's</c><00:01:01.359><c> more</c><00:01:01.600><c> specific</c><00:01:02.239><c> or</c><00:01:02.480><c> more</c>
+
+00:01:02.790 --> 00:01:02.800 align:start position:0%
+type whether it's more specific or more
+ 
+
+00:01:02.800 --> 00:01:05.670 align:start position:0%
+type whether it's more specific or more
+general<00:01:03.359><c> type</c><00:01:03.920><c> variance</c><00:01:04.559><c> ensures</c><00:01:05.119><c> the</c><00:01:05.280><c> type</c>
+
+00:01:05.670 --> 00:01:05.680 align:start position:0%
+general type variance ensures the type
+ 
+
+00:01:05.680 --> 00:01:08.550 align:start position:0%
+general type variance ensures the type
+safety<00:01:06.240><c> so</c><00:01:06.479><c> that</c><00:01:06.720><c> compiler</c><00:01:07.360><c> knows</c><00:01:07.840><c> what</c><00:01:08.000><c> to</c><00:01:08.240><c> do</c>
+
+00:01:08.550 --> 00:01:08.560 align:start position:0%
+safety so that compiler knows what to do
+ 
+
+00:01:08.560 --> 00:01:10.789 align:start position:0%
+safety so that compiler knows what to do
+when<00:01:08.799><c> it</c><00:01:08.960><c> encounters</c><00:01:09.680><c> a</c><00:01:09.840><c> child</c><00:01:10.240><c> class</c><00:01:10.560><c> that</c>
+
+00:01:10.789 --> 00:01:10.799 align:start position:0%
+when it encounters a child class that
+ 
+
+00:01:10.799 --> 00:01:12.950 align:start position:0%
+when it encounters a child class that
+overrides<00:01:11.360><c> the</c><00:01:11.520><c> method</c><00:01:12.000><c> and</c><00:01:12.159><c> has</c><00:01:12.400><c> a</c><00:01:12.560><c> different</c>
+
+00:01:12.950 --> 00:01:12.960 align:start position:0%
+overrides the method and has a different
+ 
+
+00:01:12.960 --> 00:01:15.270 align:start position:0%
+overrides the method and has a different
+return<00:01:13.439><c> or</c><00:01:13.600><c> parameter</c><00:01:14.240><c> type</c><00:01:14.640><c> it</c><00:01:14.880><c> needs</c><00:01:15.119><c> to</c>
+
+00:01:15.270 --> 00:01:15.280 align:start position:0%
+return or parameter type it needs to
+ 
+
+00:01:15.280 --> 00:01:17.670 align:start position:0%
+return or parameter type it needs to
+know<00:01:15.680><c> how</c><00:01:15.840><c> it</c><00:01:16.000><c> should</c><00:01:16.240><c> respond</c><00:01:16.960><c> is</c><00:01:17.119><c> it</c><00:01:17.280><c> going</c>
+
+00:01:17.670 --> 00:01:17.680 align:start position:0%
+know how it should respond is it going
+ 
+
+00:01:17.680 --> 00:01:19.510 align:start position:0%
+know how it should respond is it going
+from<00:01:18.000><c> less</c><00:01:18.240><c> specific</c><00:01:18.640><c> to</c><00:01:18.880><c> more</c><00:01:19.040><c> specific</c>
+
+00:01:19.510 --> 00:01:19.520 align:start position:0%
+from less specific to more specific
+ 
+
+00:01:19.520 --> 00:01:22.070 align:start position:0%
+from less specific to more specific
+return<00:01:20.000><c> type</c><00:01:20.400><c> or</c><00:01:20.640><c> is</c><00:01:20.799><c> it</c><00:01:20.880><c> doing</c><00:01:21.200><c> vice</c><00:01:21.600><c> versa</c>
+
+00:01:22.070 --> 00:01:22.080 align:start position:0%
+return type or is it doing vice versa
+ 
+
+00:01:22.080 --> 00:01:24.469 align:start position:0%
+return type or is it doing vice versa
+for<00:01:22.240><c> the</c><00:01:22.320><c> parameter</c><00:01:22.960><c> type</c><00:01:23.280><c> php</c><00:01:23.759><c> for</c><00:01:24.000><c> example</c>
+
+00:01:24.469 --> 00:01:24.479 align:start position:0%
+for the parameter type php for example
+ 
+
+00:01:24.479 --> 00:01:27.190 align:start position:0%
+for the parameter type php for example
+lets<00:01:24.799><c> us</c><00:01:25.119><c> override</c><00:01:25.759><c> methods</c><00:01:26.240><c> to</c><00:01:26.479><c> return</c><00:01:27.040><c> a</c>
+
+00:01:27.190 --> 00:01:27.200 align:start position:0%
+lets us override methods to return a
+ 
+
+00:01:27.200 --> 00:01:29.590 align:start position:0%
+lets us override methods to return a
+more<00:01:27.439><c> specific</c><00:01:28.080><c> type</c><00:01:28.560><c> which</c><00:01:28.880><c> is</c><00:01:29.119><c> called</c>
+
+00:01:29.590 --> 00:01:29.600 align:start position:0%
+more specific type which is called
+ 
+
+00:01:29.600 --> 00:01:32.469 align:start position:0%
+more specific type which is called
+return<00:01:30.079><c> type</c><00:01:30.400><c> covariance</c><00:01:31.360><c> and</c><00:01:31.520><c> it</c><00:01:31.759><c> also</c><00:01:32.159><c> lets</c>
+
+00:01:32.469 --> 00:01:32.479 align:start position:0%
+return type covariance and it also lets
+ 
+
+00:01:32.479 --> 00:01:35.030 align:start position:0%
+return type covariance and it also lets
+us<00:01:32.720><c> accept</c><00:01:33.200><c> a</c><00:01:33.360><c> more</c><00:01:33.680><c> general</c><00:01:34.320><c> or</c><00:01:34.640><c> less</c>
+
+00:01:35.030 --> 00:01:35.040 align:start position:0%
+us accept a more general or less
+ 
+
+00:01:35.040 --> 00:01:37.990 align:start position:0%
+us accept a more general or less
+specific<00:01:35.759><c> parameter</c><00:01:36.479><c> types</c><00:01:37.040><c> which</c><00:01:37.360><c> is</c><00:01:37.520><c> called</c>
+
+00:01:37.990 --> 00:01:38.000 align:start position:0%
+specific parameter types which is called
+ 
+
+00:01:38.000 --> 00:01:40.550 align:start position:0%
+specific parameter types which is called
+parameter<00:01:38.720><c> type</c><00:01:39.119><c> contra</c><00:01:39.600><c> variance</c><00:01:40.320><c> let's</c>
+
+00:01:40.550 --> 00:01:40.560 align:start position:0%
+parameter type contra variance let's
+ 
+
+00:01:40.560 --> 00:01:42.550 align:start position:0%
+parameter type contra variance let's
+look<00:01:40.720><c> at</c><00:01:40.799><c> the</c><00:01:40.960><c> example</c><00:01:41.439><c> that's</c><00:01:41.680><c> provided</c><00:01:42.399><c> in</c>
+
+00:01:42.550 --> 00:01:42.560 align:start position:0%
+look at the example that's provided in
+ 
+
+00:01:42.560 --> 00:01:45.190 align:start position:0%
+look at the example that's provided in
+php<00:01:43.040><c> documentation</c><00:01:43.920><c> i</c><00:01:44.079><c> copied</c><00:01:44.479><c> the</c><00:01:44.640><c> code</c><00:01:45.040><c> from</c>
+
+00:01:45.190 --> 00:01:45.200 align:start position:0%
+php documentation i copied the code from
+ 
+
+00:01:45.200 --> 00:01:49.109 align:start position:0%
+php documentation i copied the code from
+the<00:01:45.360><c> ph</c><00:01:45.680><c> redux</c><00:01:46.320><c> into</c><00:01:46.799><c> my</c><00:01:47.119><c> id</c><00:01:47.759><c> here</c><00:01:48.079><c> in</c><00:01:48.240><c> phpstorm</c>
+
+00:01:49.109 --> 00:01:49.119 align:start position:0%
+the ph redux into my id here in phpstorm
+ 
+
+00:01:49.119 --> 00:01:51.590 align:start position:0%
+the ph redux into my id here in phpstorm
+and<00:01:49.360><c> set</c><00:01:49.600><c> up</c><00:01:49.680><c> the</c><00:01:49.840><c> classes</c><00:01:50.560><c> the</c><00:01:50.720><c> same</c><00:01:51.040><c> way</c><00:01:51.360><c> as</c>
+
+00:01:51.590 --> 00:01:51.600 align:start position:0%
+and set up the classes the same way as
+ 
+
+00:01:51.600 --> 00:01:54.149 align:start position:0%
+and set up the classes the same way as
+it<00:01:51.759><c> set</c><00:01:52.000><c> up</c><00:01:52.320><c> in</c><00:01:52.560><c> the</c><00:01:52.880><c> documentation</c><00:01:53.840><c> the</c><00:01:53.920><c> only</c>
+
+00:01:54.149 --> 00:01:54.159 align:start position:0%
+it set up in the documentation the only
+ 
+
+00:01:54.159 --> 00:01:56.230 align:start position:0%
+it set up in the documentation the only
+difference<00:01:54.560><c> you</c><00:01:54.720><c> might</c><00:01:54.960><c> see</c><00:01:55.360><c> is</c><00:01:55.680><c> the</c><00:01:56.000><c> strict</c>
+
+00:01:56.230 --> 00:01:56.240 align:start position:0%
+difference you might see is the strict
+ 
+
+00:01:56.240 --> 00:01:58.550 align:start position:0%
+difference you might see is the strict
+type<00:01:56.560><c> declaration</c><00:01:57.280><c> here</c><00:01:57.600><c> and</c><00:01:57.759><c> the</c><00:01:57.920><c> namespaces</c>
+
+00:01:58.550 --> 00:01:58.560 align:start position:0%
+type declaration here and the namespaces
+ 
+
+00:01:58.560 --> 00:02:00.469 align:start position:0%
+type declaration here and the namespaces
+that<00:01:58.719><c> are</c><00:01:58.880><c> added</c><00:01:59.119><c> to</c><00:01:59.280><c> the</c><00:01:59.439><c> classes</c><00:02:00.079><c> so</c><00:02:00.240><c> let's</c>
+
+00:02:00.469 --> 00:02:00.479 align:start position:0%
+that are added to the classes so let's
+ 
+
+00:02:00.479 --> 00:02:02.630 align:start position:0%
+that are added to the classes so let's
+do<00:02:00.640><c> a</c><00:02:00.799><c> quick</c><00:02:01.040><c> review</c><00:02:01.520><c> of</c><00:02:01.680><c> these</c><00:02:01.920><c> classes</c><00:02:02.479><c> and</c>
+
+00:02:02.630 --> 00:02:02.640 align:start position:0%
+do a quick review of these classes and
+ 
+
+00:02:02.640 --> 00:02:04.789 align:start position:0%
+do a quick review of these classes and
+then<00:02:02.880><c> we'll</c><00:02:03.119><c> jump</c><00:02:03.439><c> in</c><00:02:03.680><c> straight</c><00:02:04.159><c> and</c><00:02:04.320><c> explain</c>
+
+00:02:04.789 --> 00:02:04.799 align:start position:0%
+then we'll jump in straight and explain
+ 
+
+00:02:04.799 --> 00:02:06.870 align:start position:0%
+then we'll jump in straight and explain
+the<00:02:04.960><c> covariance</c><00:02:05.600><c> and</c><00:02:05.759><c> contravariance</c><00:02:06.640><c> so</c>
+
+00:02:06.870 --> 00:02:06.880 align:start position:0%
+the covariance and contravariance so
+ 
+
+00:02:06.880 --> 00:02:08.949 align:start position:0%
+the covariance and contravariance so
+first<00:02:07.119><c> up</c><00:02:07.280><c> we</c><00:02:07.520><c> have</c><00:02:07.759><c> the</c><00:02:08.000><c> animal</c><00:02:08.399><c> class</c><00:02:08.720><c> here</c>
+
+00:02:08.949 --> 00:02:08.959 align:start position:0%
+first up we have the animal class here
+ 
+
+00:02:08.959 --> 00:02:11.350 align:start position:0%
+first up we have the animal class here
+which<00:02:09.119><c> is</c><00:02:09.280><c> a</c><00:02:09.440><c> base</c><00:02:09.759><c> abstract</c><00:02:10.319><c> class</c><00:02:10.800><c> it</c><00:02:11.120><c> just</c>
+
+00:02:11.350 --> 00:02:11.360 align:start position:0%
+which is a base abstract class it just
+ 
+
+00:02:11.360 --> 00:02:13.270 align:start position:0%
+which is a base abstract class it just
+has<00:02:11.599><c> a</c><00:02:11.680><c> single</c><00:02:12.080><c> abstract</c><00:02:12.560><c> method</c><00:02:12.959><c> called</c>
+
+00:02:13.270 --> 00:02:13.280 align:start position:0%
+has a single abstract method called
+ 
+
+00:02:13.280 --> 00:02:15.430 align:start position:0%
+has a single abstract method called
+speak<00:02:13.840><c> then</c><00:02:14.080><c> we</c><00:02:14.239><c> have</c><00:02:14.480><c> two</c><00:02:14.720><c> classes</c><00:02:15.200><c> that</c>
+
+00:02:15.430 --> 00:02:15.440 align:start position:0%
+speak then we have two classes that
+ 
+
+00:02:15.440 --> 00:02:18.150 align:start position:0%
+speak then we have two classes that
+extend<00:02:16.000><c> the</c><00:02:16.239><c> animal</c><00:02:16.640><c> class</c><00:02:17.120><c> these</c><00:02:17.440><c> are</c><00:02:17.680><c> dog</c>
+
+00:02:18.150 --> 00:02:18.160 align:start position:0%
+extend the animal class these are dog
+ 
+
+00:02:18.160 --> 00:02:20.229 align:start position:0%
+extend the animal class these are dog
+and<00:02:18.319><c> cat</c><00:02:18.640><c> classes</c><00:02:19.200><c> and</c><00:02:19.360><c> they</c><00:02:19.599><c> implement</c><00:02:20.080><c> the</c>
+
+00:02:20.229 --> 00:02:20.239 align:start position:0%
+and cat classes and they implement the
+ 
+
+00:02:20.239 --> 00:02:22.309 align:start position:0%
+and cat classes and they implement the
+method<00:02:20.640><c> speak</c><00:02:21.040><c> their</c><00:02:21.280><c> own</c><00:02:21.520><c> ways</c><00:02:21.840><c> then</c><00:02:22.080><c> on</c><00:02:22.160><c> the</c>
+
+00:02:22.309 --> 00:02:22.319 align:start position:0%
+method speak their own ways then on the
+ 
+
+00:02:22.319 --> 00:02:24.710 align:start position:0%
+method speak their own ways then on the
+right<00:02:22.640><c> side</c><00:02:22.959><c> here</c><00:02:23.200><c> we</c><00:02:23.520><c> have</c><00:02:23.920><c> an</c><00:02:24.239><c> animal</c>
+
+00:02:24.710 --> 00:02:24.720 align:start position:0%
+right side here we have an animal
+ 
+
+00:02:24.720 --> 00:02:27.670 align:start position:0%
+right side here we have an animal
+shelter<00:02:25.280><c> interface</c><00:02:26.160><c> and</c><00:02:26.560><c> two</c><00:02:26.879><c> classes</c><00:02:27.440><c> that</c>
+
+00:02:27.670 --> 00:02:27.680 align:start position:0%
+shelter interface and two classes that
+ 
+
+00:02:27.680 --> 00:02:29.910 align:start position:0%
+shelter interface and two classes that
+implement<00:02:28.239><c> this</c><00:02:28.560><c> interface</c><00:02:29.200><c> the</c><00:02:29.360><c> interface</c>
+
+00:02:29.910 --> 00:02:29.920 align:start position:0%
+implement this interface the interface
+ 
+
+00:02:29.920 --> 00:02:31.990 align:start position:0%
+implement this interface the interface
+has<00:02:30.160><c> a</c><00:02:30.239><c> single</c><00:02:30.560><c> method</c><00:02:30.959><c> called</c><00:02:31.280><c> adopt</c><00:02:31.760><c> that</c>
+
+00:02:31.990 --> 00:02:32.000 align:start position:0%
+has a single method called adopt that
+ 
+
+00:02:32.000 --> 00:02:34.229 align:start position:0%
+has a single method called adopt that
+accepts<00:02:32.480><c> a</c><00:02:32.640><c> single</c><00:02:32.959><c> argument</c><00:02:33.519><c> string</c><00:02:34.000><c> which</c>
+
+00:02:34.229 --> 00:02:34.239 align:start position:0%
+accepts a single argument string which
+ 
+
+00:02:34.239 --> 00:02:36.710 align:start position:0%
+accepts a single argument string which
+is<00:02:34.400><c> the</c><00:02:34.560><c> name</c><00:02:34.959><c> and</c><00:02:35.200><c> it</c><00:02:35.440><c> must</c><00:02:35.840><c> return</c><00:02:36.480><c> an</c>
+
+00:02:36.710 --> 00:02:36.720 align:start position:0%
+is the name and it must return an
+ 
+
+00:02:36.720 --> 00:02:38.949 align:start position:0%
+is the name and it must return an
+instance<00:02:37.120><c> of</c><00:02:37.280><c> an</c><00:02:37.440><c> animal</c><00:02:37.840><c> object</c><00:02:38.400><c> now</c><00:02:38.560><c> the</c><00:02:38.720><c> cat</c>
+
+00:02:38.949 --> 00:02:38.959 align:start position:0%
+instance of an animal object now the cat
+ 
+
+00:02:38.959 --> 00:02:40.869 align:start position:0%
+instance of an animal object now the cat
+shelter<00:02:39.440><c> and</c><00:02:39.599><c> dog</c><00:02:39.920><c> shelter</c><00:02:40.319><c> classes</c>
+
+00:02:40.869 --> 00:02:40.879 align:start position:0%
+shelter and dog shelter classes
+ 
+
+00:02:40.879 --> 00:02:42.949 align:start position:0%
+shelter and dog shelter classes
+implement<00:02:41.360><c> the</c><00:02:41.519><c> animal</c><00:02:41.920><c> shelter</c><00:02:42.480><c> and</c><00:02:42.640><c> they</c>
+
+00:02:42.949 --> 00:02:42.959 align:start position:0%
+implement the animal shelter and they
+ 
+
+00:02:42.959 --> 00:02:44.869 align:start position:0%
+implement the animal shelter and they
+implement<00:02:43.360><c> that</c><00:02:43.599><c> method</c><00:02:44.319><c> and</c><00:02:44.480><c> the</c><00:02:44.640><c> cat</c>
+
+00:02:44.869 --> 00:02:44.879 align:start position:0%
+implement that method and the cat
+ 
+
+00:02:44.879 --> 00:02:47.509 align:start position:0%
+implement that method and the cat
+shelter<00:02:45.280><c> returns</c><00:02:45.760><c> a</c><00:02:45.840><c> new</c><00:02:46.239><c> cat</c><00:02:46.560><c> object</c><00:02:47.120><c> and</c><00:02:47.280><c> dog</c>
+
+00:02:47.509 --> 00:02:47.519 align:start position:0%
+shelter returns a new cat object and dog
+ 
+
+00:02:47.519 --> 00:02:50.070 align:start position:0%
+shelter returns a new cat object and dog
+shelter<00:02:47.920><c> returns</c><00:02:48.480><c> a</c><00:02:48.560><c> new</c><00:02:49.040><c> dog</c><00:02:49.360><c> object</c><00:02:49.840><c> and</c>
+
+00:02:50.070 --> 00:02:50.080 align:start position:0%
+shelter returns a new dog object and
+ 
+
+00:02:50.080 --> 00:02:52.710 align:start position:0%
+shelter returns a new dog object and
+notice<00:02:50.480><c> the</c><00:02:50.720><c> difference</c><00:02:51.440><c> between</c><00:02:52.000><c> the</c><00:02:52.160><c> return</c>
+
+00:02:52.710 --> 00:02:52.720 align:start position:0%
+notice the difference between the return
+ 
+
+00:02:52.720 --> 00:02:54.949 align:start position:0%
+notice the difference between the return
+types<00:02:53.280><c> the</c><00:02:53.440><c> dog</c><00:02:53.840><c> shelter</c><00:02:54.319><c> as</c><00:02:54.400><c> the</c><00:02:54.560><c> example</c>
+
+00:02:54.949 --> 00:02:54.959 align:start position:0%
+types the dog shelter as the example
+ 
+
+00:02:54.959 --> 00:02:57.910 align:start position:0%
+types the dog shelter as the example
+here<00:02:55.280><c> we</c><00:02:55.440><c> have</c><00:02:55.840><c> dog</c><00:02:56.640><c> as</c><00:02:56.800><c> the</c><00:02:56.959><c> return</c><00:02:57.440><c> type</c>
+
+00:02:57.910 --> 00:02:57.920 align:start position:0%
+here we have dog as the return type
+ 
+
+00:02:57.920 --> 00:03:00.550 align:start position:0%
+here we have dog as the return type
+while<00:02:58.159><c> the</c><00:02:58.400><c> interface</c><00:02:59.040><c> method</c><00:02:59.519><c> has</c><00:02:59.840><c> an</c><00:03:00.080><c> animal</c>
+
+00:03:00.550 --> 00:03:00.560 align:start position:0%
+while the interface method has an animal
+ 
+
+00:03:00.560 --> 00:03:02.470 align:start position:0%
+while the interface method has an animal
+as<00:03:00.720><c> the</c><00:03:00.879><c> return</c><00:03:01.360><c> type</c><00:03:01.760><c> if</c><00:03:01.920><c> we</c><00:03:02.000><c> look</c><00:03:02.239><c> at</c><00:03:02.319><c> the</c>
+
+00:03:02.470 --> 00:03:02.480 align:start position:0%
+as the return type if we look at the
+ 
+
+00:03:02.480 --> 00:03:04.550 align:start position:0%
+as the return type if we look at the
+formal<00:03:02.800><c> definition</c><00:03:03.440><c> of</c><00:03:03.519><c> the</c><00:03:03.680><c> covariance</c><00:03:04.400><c> from</c>
+
+00:03:04.550 --> 00:03:04.560 align:start position:0%
+formal definition of the covariance from
+ 
+
+00:03:04.560 --> 00:03:06.790 align:start position:0%
+formal definition of the covariance from
+the<00:03:04.640><c> php</c><00:03:05.040><c> documentation</c><00:03:06.000><c> we</c><00:03:06.239><c> see</c><00:03:06.480><c> that</c>
+
+00:03:06.790 --> 00:03:06.800 align:start position:0%
+the php documentation we see that
+ 
+
+00:03:06.800 --> 00:03:09.430 align:start position:0%
+the php documentation we see that
+covariance<00:03:07.599><c> allows</c><00:03:08.080><c> a</c><00:03:08.239><c> child's</c><00:03:08.720><c> method</c><00:03:09.200><c> to</c>
+
+00:03:09.430 --> 00:03:09.440 align:start position:0%
+covariance allows a child's method to
+ 
+
+00:03:09.440 --> 00:03:11.830 align:start position:0%
+covariance allows a child's method to
+return<00:03:10.000><c> a</c><00:03:10.080><c> more</c><00:03:10.319><c> specific</c><00:03:10.959><c> type</c><00:03:11.440><c> than</c><00:03:11.680><c> the</c>
+
+00:03:11.830 --> 00:03:11.840 align:start position:0%
+return a more specific type than the
+ 
+
+00:03:11.840 --> 00:03:14.229 align:start position:0%
+return a more specific type than the
+return<00:03:12.400><c> of</c><00:03:12.560><c> its</c><00:03:12.800><c> parents</c><00:03:13.280><c> method</c><00:03:13.680><c> and</c><00:03:13.840><c> that</c><00:03:14.080><c> is</c>
+
+00:03:14.229 --> 00:03:14.239 align:start position:0%
+return of its parents method and that is
+ 
+
+00:03:14.239 --> 00:03:16.390 align:start position:0%
+return of its parents method and that is
+exactly<00:03:14.720><c> what's</c><00:03:15.040><c> happening</c><00:03:15.519><c> here</c><00:03:15.920><c> we</c><00:03:16.080><c> have</c><00:03:16.319><c> a</c>
+
+00:03:16.390 --> 00:03:16.400 align:start position:0%
+exactly what's happening here we have a
+ 
+
+00:03:16.400 --> 00:03:18.229 align:start position:0%
+exactly what's happening here we have a
+class<00:03:16.800><c> method</c><00:03:17.200><c> that</c><00:03:17.360><c> returns</c><00:03:17.840><c> a</c><00:03:18.000><c> more</c>
+
+00:03:18.229 --> 00:03:18.239 align:start position:0%
+class method that returns a more
+ 
+
+00:03:18.239 --> 00:03:20.710 align:start position:0%
+class method that returns a more
+specific<00:03:18.720><c> type</c><00:03:19.120><c> rather</c><00:03:19.440><c> than</c><00:03:19.680><c> a</c><00:03:19.760><c> general</c><00:03:20.319><c> type</c>
+
+00:03:20.710 --> 00:03:20.720 align:start position:0%
+specific type rather than a general type
+ 
+
+00:03:20.720 --> 00:03:22.949 align:start position:0%
+specific type rather than a general type
+of<00:03:20.879><c> its</c><00:03:21.120><c> parent</c><00:03:21.760><c> or</c><00:03:22.000><c> in</c><00:03:22.159><c> this</c><00:03:22.400><c> case</c><00:03:22.720><c> it's</c>
+
+00:03:22.949 --> 00:03:22.959 align:start position:0%
+of its parent or in this case it's
+ 
+
+00:03:22.959 --> 00:03:25.270 align:start position:0%
+of its parent or in this case it's
+contract<00:03:23.519><c> or</c><00:03:23.760><c> interface</c><00:03:24.400><c> so</c><00:03:24.640><c> let's</c><00:03:24.799><c> test</c><00:03:25.040><c> this</c>
+
+00:03:25.270 --> 00:03:25.280 align:start position:0%
+contract or interface so let's test this
+ 
+
+00:03:25.280 --> 00:03:27.670 align:start position:0%
+contract or interface so let's test this
+out<00:03:25.519><c> i'm</c><00:03:25.680><c> going</c><00:03:25.840><c> to</c><00:03:25.920><c> open</c><00:03:26.159><c> the</c><00:03:26.319><c> index.php</c><00:03:27.360><c> here</c>
+
+00:03:27.670 --> 00:03:27.680 align:start position:0%
+out i'm going to open the index.php here
+ 
+
+00:03:27.680 --> 00:03:30.390 align:start position:0%
+out i'm going to open the index.php here
+and<00:03:27.840><c> we're</c><00:03:28.159><c> instantiating</c><00:03:29.360><c> a</c><00:03:29.599><c> cad</c><00:03:29.920><c> shelter</c>
+
+00:03:30.390 --> 00:03:30.400 align:start position:0%
+and we're instantiating a cad shelter
+ 
+
+00:03:30.400 --> 00:03:32.390 align:start position:0%
+and we're instantiating a cad shelter
+and<00:03:30.560><c> dog</c><00:03:30.879><c> shelter</c><00:03:31.280><c> objects</c><00:03:31.680><c> here</c><00:03:32.000><c> and</c><00:03:32.080><c> we</c><00:03:32.239><c> are</c>
+
+00:03:32.390 --> 00:03:32.400 align:start position:0%
+and dog shelter objects here and we are
+ 
+
+00:03:32.400 --> 00:03:34.550 align:start position:0%
+and dog shelter objects here and we are
+adopting<00:03:33.040><c> two</c><00:03:33.280><c> animals</c><00:03:34.000><c> and</c><00:03:34.080><c> then</c><00:03:34.239><c> we're</c>
+
+00:03:34.550 --> 00:03:34.560 align:start position:0%
+adopting two animals and then we're
+ 
+
+00:03:34.560 --> 00:03:36.789 align:start position:0%
+adopting two animals and then we're
+calling<00:03:35.040><c> the</c><00:03:35.200><c> speak</c><00:03:35.519><c> method</c><00:03:36.000><c> on</c><00:03:36.159><c> both</c><00:03:36.480><c> of</c><00:03:36.560><c> them</c>
+
+00:03:36.789 --> 00:03:36.799 align:start position:0%
+calling the speak method on both of them
+ 
+
+00:03:36.799 --> 00:03:38.550 align:start position:0%
+calling the speak method on both of them
+so<00:03:36.959><c> let's</c><00:03:37.200><c> see</c><00:03:37.360><c> what</c><00:03:37.519><c> happens</c><00:03:37.920><c> when</c><00:03:38.159><c> we</c><00:03:38.319><c> run</c>
+
+00:03:38.550 --> 00:03:38.560 align:start position:0%
+so let's see what happens when we run
+ 
+
+00:03:38.560 --> 00:03:39.589 align:start position:0%
+so let's see what happens when we run
+this<00:03:38.720><c> code</c>
+
+00:03:39.589 --> 00:03:39.599 align:start position:0%
+this code
+ 
+
+00:03:39.599 --> 00:03:41.430 align:start position:0%
+this code
+as<00:03:39.760><c> you</c><00:03:39.920><c> can</c><00:03:40.000><c> see</c><00:03:40.239><c> the</c><00:03:40.400><c> first</c><00:03:40.640><c> one</c><00:03:40.799><c> is</c><00:03:40.959><c> a</c><00:03:41.120><c> cat</c>
+
+00:03:41.430 --> 00:03:41.440 align:start position:0%
+as you can see the first one is a cat
+ 
+
+00:03:41.440 --> 00:03:43.350 align:start position:0%
+as you can see the first one is a cat
+and<00:03:41.599><c> the</c><00:03:41.680><c> second</c><00:03:42.080><c> one</c><00:03:42.319><c> is</c><00:03:42.480><c> a</c><00:03:42.560><c> dog</c><00:03:42.959><c> because</c><00:03:43.200><c> the</c>
+
+00:03:43.350 --> 00:03:43.360 align:start position:0%
+and the second one is a dog because the
+ 
+
+00:03:43.360 --> 00:03:45.030 align:start position:0%
+and the second one is a dog because the
+adopt<00:03:43.760><c> method</c><00:03:44.159><c> from</c><00:03:44.319><c> the</c><00:03:44.400><c> cat</c><00:03:44.640><c> shelter</c>
+
+00:03:45.030 --> 00:03:45.040 align:start position:0%
+adopt method from the cat shelter
+ 
+
+00:03:45.040 --> 00:03:47.270 align:start position:0%
+adopt method from the cat shelter
+returns<00:03:45.519><c> an</c><00:03:45.680><c> object</c><00:03:46.080><c> of</c><00:03:46.239><c> cat</c><00:03:46.640><c> and</c><00:03:46.720><c> the</c><00:03:46.879><c> adopt</c>
+
+00:03:47.270 --> 00:03:47.280 align:start position:0%
+returns an object of cat and the adopt
+ 
+
+00:03:47.280 --> 00:03:49.670 align:start position:0%
+returns an object of cat and the adopt
+method<00:03:47.680><c> from</c><00:03:47.840><c> the</c><00:03:48.000><c> dog</c><00:03:48.319><c> shelter</c><00:03:48.799><c> returns</c><00:03:49.440><c> an</c>
+
+00:03:49.670 --> 00:03:49.680 align:start position:0%
+method from the dog shelter returns an
+ 
+
+00:03:49.680 --> 00:03:51.750 align:start position:0%
+method from the dog shelter returns an
+object<00:03:50.080><c> of</c><00:03:50.239><c> dog</c><00:03:50.640><c> so</c><00:03:50.799><c> to</c><00:03:50.959><c> go</c><00:03:51.200><c> over</c><00:03:51.360><c> this</c><00:03:51.599><c> one</c>
+
+00:03:51.750 --> 00:03:51.760 align:start position:0%
+object of dog so to go over this one
+ 
+
+00:03:51.760 --> 00:03:54.070 align:start position:0%
+object of dog so to go over this one
+more<00:03:52.000><c> time</c><00:03:52.319><c> what</c><00:03:52.560><c> covariance</c><00:03:53.360><c> allows</c><00:03:53.760><c> us</c><00:03:53.920><c> to</c>
+
+00:03:54.070 --> 00:03:54.080 align:start position:0%
+more time what covariance allows us to
+ 
+
+00:03:54.080 --> 00:03:57.030 align:start position:0%
+more time what covariance allows us to
+do<00:03:54.480><c> is</c><00:03:54.640><c> that</c><00:03:54.879><c> it</c><00:03:55.040><c> lets</c><00:03:55.360><c> us</c><00:03:55.680><c> go</c><00:03:56.000><c> from</c><00:03:56.640><c> less</c>
+
+00:03:57.030 --> 00:03:57.040 align:start position:0%
+do is that it lets us go from less
+ 
+
+00:03:57.040 --> 00:04:00.550 align:start position:0%
+do is that it lets us go from less
+specific<00:03:57.920><c> type</c><00:03:58.480><c> to</c><00:03:58.799><c> a</c><00:03:59.040><c> more</c><00:03:59.360><c> specific</c><00:04:00.000><c> type</c><00:04:00.480><c> in</c>
+
+00:04:00.550 --> 00:04:00.560 align:start position:0%
+specific type to a more specific type in
+ 
+
+00:04:00.560 --> 00:04:03.190 align:start position:0%
+specific type to a more specific type in
+the<00:04:00.799><c> interface</c><00:04:01.519><c> we</c><00:04:01.680><c> are</c><00:04:01.920><c> having</c><00:04:02.400><c> a</c><00:04:02.560><c> general</c>
+
+00:04:03.190 --> 00:04:03.200 align:start position:0%
+the interface we are having a general
+ 
+
+00:04:03.200 --> 00:04:06.229 align:start position:0%
+the interface we are having a general
+type<00:04:03.760><c> a</c><00:04:03.920><c> general</c><00:04:04.480><c> animal</c><00:04:04.959><c> type</c><00:04:05.360><c> as</c><00:04:05.519><c> the</c><00:04:05.680><c> return</c>
+
+00:04:06.229 --> 00:04:06.239 align:start position:0%
+type a general animal type as the return
+ 
+
+00:04:06.239 --> 00:04:08.070 align:start position:0%
+type a general animal type as the return
+type<00:04:06.640><c> for</c><00:04:06.879><c> that</c><00:04:07.120><c> method</c><00:04:07.599><c> when</c><00:04:07.760><c> we're</c>
+
+00:04:08.070 --> 00:04:08.080 align:start position:0%
+type for that method when we're
+ 
+
+00:04:08.080 --> 00:04:10.710 align:start position:0%
+type for that method when we're
+implementing<00:04:08.799><c> this</c><00:04:09.360><c> interface</c><00:04:10.080><c> into</c><00:04:10.560><c> a</c>
+
+00:04:10.710 --> 00:04:10.720 align:start position:0%
+implementing this interface into a
+ 
+
+00:04:10.720 --> 00:04:12.789 align:start position:0%
+implementing this interface into a
+concrete<00:04:11.280><c> class</c><00:04:11.680><c> whether</c><00:04:12.000><c> it's</c><00:04:12.159><c> cat</c><00:04:12.400><c> shelter</c>
+
+00:04:12.789 --> 00:04:12.799 align:start position:0%
+concrete class whether it's cat shelter
+ 
+
+00:04:12.799 --> 00:04:15.270 align:start position:0%
+concrete class whether it's cat shelter
+dog<00:04:13.120><c> shelter</c><00:04:13.439><c> or</c><00:04:13.680><c> any</c><00:04:14.080><c> other</c><00:04:14.480><c> animal</c><00:04:14.959><c> type</c>
+
+00:04:15.270 --> 00:04:15.280 align:start position:0%
+dog shelter or any other animal type
+ 
+
+00:04:15.280 --> 00:04:18.229 align:start position:0%
+dog shelter or any other animal type
+shelter<00:04:15.920><c> the</c><00:04:16.000><c> return</c><00:04:16.479><c> type</c><00:04:16.880><c> of</c><00:04:17.120><c> that</c><00:04:17.600><c> method</c>
+
+00:04:18.229 --> 00:04:18.239 align:start position:0%
+shelter the return type of that method
+ 
+
+00:04:18.239 --> 00:04:21.430 align:start position:0%
+shelter the return type of that method
+can<00:04:18.639><c> be</c><00:04:19.120><c> a</c><00:04:19.359><c> more</c><00:04:19.759><c> specific</c><00:04:20.479><c> type</c><00:04:20.799><c> it</c><00:04:20.959><c> can</c><00:04:21.120><c> be</c><00:04:21.280><c> a</c>
+
+00:04:21.430 --> 00:04:21.440 align:start position:0%
+can be a more specific type it can be a
+ 
+
+00:04:21.440 --> 00:04:23.749 align:start position:0%
+can be a more specific type it can be a
+better<00:04:21.840><c> type</c><00:04:22.240><c> basically</c><00:04:22.880><c> instead</c><00:04:23.199><c> of</c><00:04:23.360><c> being</c><00:04:23.680><c> a</c>
+
+00:04:23.749 --> 00:04:23.759 align:start position:0%
+better type basically instead of being a
+ 
+
+00:04:23.759 --> 00:04:26.710 align:start position:0%
+better type basically instead of being a
+general<00:04:24.320><c> type</c><00:04:24.720><c> this</c><00:04:24.960><c> is</c><00:04:25.120><c> allowed</c><00:04:25.600><c> because</c><00:04:26.240><c> dog</c>
+
+00:04:26.710 --> 00:04:26.720 align:start position:0%
+general type this is allowed because dog
+ 
+
+00:04:26.720 --> 00:04:29.830 align:start position:0%
+general type this is allowed because dog
+is<00:04:26.880><c> still</c><00:04:27.280><c> a</c><00:04:27.440><c> child</c><00:04:28.080><c> of</c><00:04:28.320><c> the</c><00:04:28.560><c> animal</c><00:04:29.120><c> class</c><00:04:29.680><c> and</c>
+
+00:04:29.830 --> 00:04:29.840 align:start position:0%
+is still a child of the animal class and
+ 
+
+00:04:29.840 --> 00:04:32.070 align:start position:0%
+is still a child of the animal class and
+therefore<00:04:30.720><c> this</c><00:04:30.960><c> method</c><00:04:31.280><c> signature</c><00:04:31.919><c> is</c>
+
+00:04:32.070 --> 00:04:32.080 align:start position:0%
+therefore this method signature is
+ 
+
+00:04:32.080 --> 00:04:35.030 align:start position:0%
+therefore this method signature is
+compatible<00:04:33.120><c> with</c><00:04:33.440><c> its</c><00:04:33.759><c> parents</c><00:04:34.479><c> signature</c>
+
+00:04:35.030 --> 00:04:35.040 align:start position:0%
+compatible with its parents signature
+ 
+
+00:04:35.040 --> 00:04:36.790 align:start position:0%
+compatible with its parents signature
+and<00:04:35.199><c> in</c><00:04:35.280><c> this</c><00:04:35.520><c> case</c><00:04:35.840><c> it's</c><00:04:36.080><c> contracts</c><00:04:36.639><c> or</c>
+
+00:04:36.790 --> 00:04:36.800 align:start position:0%
+and in this case it's contracts or
+ 
+
+00:04:36.800 --> 00:04:38.629 align:start position:0%
+and in this case it's contracts or
+interfaces<00:04:37.440><c> signature</c><00:04:38.080><c> all</c><00:04:38.240><c> right</c><00:04:38.400><c> so</c>
+
+00:04:38.629 --> 00:04:38.639 align:start position:0%
+interfaces signature all right so
+ 
+
+00:04:38.639 --> 00:04:40.710 align:start position:0%
+interfaces signature all right so
+covariance<00:04:39.440><c> makes</c><00:04:39.840><c> sense</c><00:04:40.160><c> let's</c><00:04:40.400><c> see</c><00:04:40.560><c> an</c>
+
+00:04:40.710 --> 00:04:40.720 align:start position:0%
+covariance makes sense let's see an
+ 
+
+00:04:40.720 --> 00:04:42.950 align:start position:0%
+covariance makes sense let's see an
+example<00:04:41.280><c> of</c><00:04:41.440><c> contra</c><00:04:41.919><c> variance</c><00:04:42.400><c> now</c><00:04:42.720><c> we're</c>
+
+00:04:42.950 --> 00:04:42.960 align:start position:0%
+example of contra variance now we're
+ 
+
+00:04:42.960 --> 00:04:44.230 align:start position:0%
+example of contra variance now we're
+going<00:04:43.120><c> to</c><00:04:43.199><c> be</c><00:04:43.360><c> sticking</c><00:04:43.680><c> with</c><00:04:43.840><c> the</c><00:04:43.919><c> same</c>
+
+00:04:44.230 --> 00:04:44.240 align:start position:0%
+going to be sticking with the same
+ 
+
+00:04:44.240 --> 00:04:46.390 align:start position:0%
+going to be sticking with the same
+example<00:04:44.800><c> and</c><00:04:44.960><c> this</c><00:04:45.199><c> example</c><00:04:45.600><c> is</c><00:04:45.759><c> available</c><00:04:46.320><c> in</c>
+
+00:04:46.390 --> 00:04:46.400 align:start position:0%
+example and this example is available in
+ 
+
+00:04:46.400 --> 00:04:48.550 align:start position:0%
+example and this example is available in
+the<00:04:46.560><c> php's</c><00:04:47.040><c> documentation</c><00:04:47.919><c> as</c><00:04:48.000><c> well</c><00:04:48.240><c> so</c><00:04:48.479><c> you</c>
+
+00:04:48.550 --> 00:04:48.560 align:start position:0%
+the php's documentation as well so you
+ 
+
+00:04:48.560 --> 00:04:50.629 align:start position:0%
+the php's documentation as well so you
+can<00:04:48.800><c> check</c><00:04:49.040><c> it</c><00:04:49.199><c> out</c><00:04:49.440><c> there</c><00:04:49.680><c> and</c><00:04:49.919><c> copy</c><00:04:50.320><c> and</c><00:04:50.400><c> play</c>
+
+00:04:50.629 --> 00:04:50.639 align:start position:0%
+can check it out there and copy and play
+ 
+
+00:04:50.639 --> 00:04:52.550 align:start position:0%
+can check it out there and copy and play
+around<00:04:50.960><c> with</c><00:04:51.120><c> the</c><00:04:51.280><c> code</c><00:04:51.600><c> yourself</c><00:04:52.240><c> if</c><00:04:52.400><c> you</c>
+
+00:04:52.550 --> 00:04:52.560 align:start position:0%
+around with the code yourself if you
+ 
+
+00:04:52.560 --> 00:04:53.990 align:start position:0%
+around with the code yourself if you
+need<00:04:52.800><c> to</c><00:04:53.040><c> so</c><00:04:53.199><c> we</c><00:04:53.360><c> have</c><00:04:53.600><c> couple</c><00:04:53.919><c> of</c>
+
+00:04:53.990 --> 00:04:54.000 align:start position:0%
+need to so we have couple of
+ 
+
+00:04:54.000 --> 00:04:56.629 align:start position:0%
+need to so we have couple of
+modifications<00:04:54.960><c> here</c><00:04:55.280><c> to</c><00:04:55.440><c> the</c><00:04:55.680><c> animal</c><00:04:56.160><c> and</c><00:04:56.320><c> dog</c>
+
+00:04:56.629 --> 00:04:56.639 align:start position:0%
+modifications here to the animal and dog
+ 
+
+00:04:56.639 --> 00:04:59.030 align:start position:0%
+modifications here to the animal and dog
+classes<00:04:57.120><c> and</c><00:04:57.199><c> we</c><00:04:57.360><c> have</c><00:04:57.600><c> two</c><00:04:57.840><c> new</c><00:04:58.000><c> classes</c><00:04:58.639><c> food</c>
+
+00:04:59.030 --> 00:04:59.040 align:start position:0%
+classes and we have two new classes food
+ 
+
+00:04:59.040 --> 00:05:01.270 align:start position:0%
+classes and we have two new classes food
+and<00:04:59.199><c> animal</c><00:04:59.680><c> food</c><00:05:00.000><c> the</c><00:05:00.160><c> food</c><00:05:00.479><c> class</c><00:05:00.880><c> is</c><00:05:01.039><c> just</c>
+
+00:05:01.270 --> 00:05:01.280 align:start position:0%
+and animal food the food class is just
+ 
+
+00:05:01.280 --> 00:05:03.590 align:start position:0%
+and animal food the food class is just
+an<00:05:01.440><c> empty</c><00:05:01.759><c> class</c><00:05:02.240><c> and</c><00:05:02.320><c> then</c><00:05:02.639><c> animal</c><00:05:03.120><c> food</c>
+
+00:05:03.590 --> 00:05:03.600 align:start position:0%
+an empty class and then animal food
+ 
+
+00:05:03.600 --> 00:05:06.150 align:start position:0%
+an empty class and then animal food
+extends<00:05:04.160><c> the</c><00:05:04.400><c> food</c><00:05:04.720><c> class</c><00:05:05.199><c> so</c><00:05:05.360><c> the</c><00:05:05.520><c> food</c><00:05:05.759><c> class</c>
+
+00:05:06.150 --> 00:05:06.160 align:start position:0%
+extends the food class so the food class
+ 
+
+00:05:06.160 --> 00:05:08.310 align:start position:0%
+extends the food class so the food class
+is<00:05:06.240><c> kind</c><00:05:06.479><c> of</c><00:05:06.639><c> like</c><00:05:06.880><c> a</c><00:05:07.039><c> base</c><00:05:07.440><c> class</c><00:05:07.840><c> it's</c><00:05:08.000><c> not</c><00:05:08.160><c> an</c>
+
+00:05:08.310 --> 00:05:08.320 align:start position:0%
+is kind of like a base class it's not an
+ 
+
+00:05:08.320 --> 00:05:10.469 align:start position:0%
+is kind of like a base class it's not an
+abstract<00:05:08.880><c> class</c><00:05:09.199><c> it's</c><00:05:09.440><c> just</c><00:05:09.680><c> the</c><00:05:09.759><c> base</c><00:05:10.080><c> class</c>
+
+00:05:10.469 --> 00:05:10.479 align:start position:0%
+abstract class it's just the base class
+ 
+
+00:05:10.479 --> 00:05:12.870 align:start position:0%
+abstract class it's just the base class
+that<00:05:10.880><c> animal</c><00:05:11.360><c> food</c><00:05:11.680><c> extends</c><00:05:12.240><c> from</c><00:05:12.639><c> then</c>
+
+00:05:12.870 --> 00:05:12.880 align:start position:0%
+that animal food extends from then
+ 
+
+00:05:12.880 --> 00:05:15.350 align:start position:0%
+that animal food extends from then
+within<00:05:13.199><c> the</c><00:05:13.360><c> animal</c><00:05:13.840><c> class</c><00:05:14.240><c> we</c><00:05:14.560><c> have</c><00:05:14.800><c> a</c><00:05:14.880><c> method</c>
+
+00:05:15.350 --> 00:05:15.360 align:start position:0%
+within the animal class we have a method
+ 
+
+00:05:15.360 --> 00:05:18.550 align:start position:0%
+within the animal class we have a method
+called<00:05:15.840><c> eat</c><00:05:16.320><c> which</c><00:05:16.639><c> accepts</c><00:05:17.199><c> animal</c><00:05:17.680><c> food</c><00:05:18.240><c> as</c>
+
+00:05:18.550 --> 00:05:18.560 align:start position:0%
+called eat which accepts animal food as
+ 
+
+00:05:18.560 --> 00:05:20.950 align:start position:0%
+called eat which accepts animal food as
+its<00:05:18.960><c> argument</c><00:05:19.520><c> within</c><00:05:19.840><c> the</c><00:05:20.000><c> dog</c><00:05:20.400><c> class</c><00:05:20.720><c> which</c>
+
+00:05:20.950 --> 00:05:20.960 align:start position:0%
+its argument within the dog class which
+ 
+
+00:05:20.960 --> 00:05:23.510 align:start position:0%
+its argument within the dog class which
+extends<00:05:21.360><c> the</c><00:05:21.520><c> animal</c><00:05:21.919><c> class</c><00:05:22.400><c> overrides</c><00:05:23.280><c> the</c>
+
+00:05:23.510 --> 00:05:23.520 align:start position:0%
+extends the animal class overrides the
+ 
+
+00:05:23.520 --> 00:05:25.749 align:start position:0%
+extends the animal class overrides the
+eat<00:05:23.759><c> method</c><00:05:24.320><c> and</c><00:05:24.560><c> instead</c><00:05:24.880><c> of</c><00:05:25.039><c> accepting</c><00:05:25.600><c> a</c>
+
+00:05:25.749 --> 00:05:25.759 align:start position:0%
+eat method and instead of accepting a
+ 
+
+00:05:25.759 --> 00:05:29.110 align:start position:0%
+eat method and instead of accepting a
+more<00:05:26.000><c> specific</c><00:05:26.880><c> animal</c><00:05:27.440><c> food</c><00:05:27.840><c> type</c><00:05:28.320><c> it</c><00:05:28.560><c> is</c><00:05:28.720><c> now</c>
+
+00:05:29.110 --> 00:05:29.120 align:start position:0%
+more specific animal food type it is now
+ 
+
+00:05:29.120 --> 00:05:31.590 align:start position:0%
+more specific animal food type it is now
+changing<00:05:29.680><c> that</c><00:05:30.080><c> and</c><00:05:30.240><c> it</c><00:05:30.479><c> accepts</c><00:05:31.039><c> a</c><00:05:31.199><c> more</c>
+
+00:05:31.590 --> 00:05:31.600 align:start position:0%
+changing that and it accepts a more
+ 
+
+00:05:31.600 --> 00:05:34.550 align:start position:0%
+changing that and it accepts a more
+general<00:05:32.320><c> food</c><00:05:32.720><c> type</c><00:05:33.039><c> which</c><00:05:33.280><c> is</c><00:05:33.520><c> less</c><00:05:33.840><c> specific</c>
+
+00:05:34.550 --> 00:05:34.560 align:start position:0%
+general food type which is less specific
+ 
+
+00:05:34.560 --> 00:05:37.270 align:start position:0%
+general food type which is less specific
+so<00:05:34.800><c> it's</c><00:05:35.039><c> going</c><00:05:35.440><c> from</c><00:05:35.919><c> more</c><00:05:36.160><c> specific</c><00:05:36.800><c> to</c><00:05:37.039><c> less</c>
+
+00:05:37.270 --> 00:05:37.280 align:start position:0%
+so it's going from more specific to less
+ 
+
+00:05:37.280 --> 00:05:39.430 align:start position:0%
+so it's going from more specific to less
+specific<00:05:38.000><c> in</c><00:05:38.080><c> the</c><00:05:38.240><c> overridden</c><00:05:38.880><c> method</c><00:05:39.280><c> it's</c>
+
+00:05:39.430 --> 00:05:39.440 align:start position:0%
+specific in the overridden method it's
+ 
+
+00:05:39.440 --> 00:05:42.150 align:start position:0%
+specific in the overridden method it's
+kind<00:05:39.680><c> of</c><00:05:39.840><c> an</c><00:05:40.080><c> inverse</c><00:05:40.639><c> of</c><00:05:40.960><c> covariance</c><00:05:41.840><c> because</c>
+
+00:05:42.150 --> 00:05:42.160 align:start position:0%
+kind of an inverse of covariance because
+ 
+
+00:05:42.160 --> 00:05:44.550 align:start position:0%
+kind of an inverse of covariance because
+in<00:05:42.320><c> covariance</c><00:05:42.960><c> we</c><00:05:43.120><c> were</c><00:05:43.360><c> going</c><00:05:43.759><c> from</c><00:05:44.320><c> less</c>
+
+00:05:44.550 --> 00:05:44.560 align:start position:0%
+in covariance we were going from less
+ 
+
+00:05:44.560 --> 00:05:47.110 align:start position:0%
+in covariance we were going from less
+specific<00:05:45.360><c> to</c><00:05:45.759><c> more</c><00:05:46.000><c> specific</c><00:05:46.639><c> if</c><00:05:46.720><c> we</c><00:05:46.880><c> look</c><00:05:47.039><c> at</c>
+
+00:05:47.110 --> 00:05:47.120 align:start position:0%
+specific to more specific if we look at
+ 
+
+00:05:47.120 --> 00:05:48.310 align:start position:0%
+specific to more specific if we look at
+the<00:05:47.280><c> formal</c><00:05:47.600><c> definition</c><00:05:48.160><c> of</c><00:05:48.240><c> the</c>
+
+00:05:48.310 --> 00:05:48.320 align:start position:0%
+the formal definition of the
+ 
+
+00:05:48.320 --> 00:05:49.830 align:start position:0%
+the formal definition of the
+contravariance<00:05:49.120><c> from</c><00:05:49.280><c> the</c><00:05:49.360><c> php</c>
+
+00:05:49.830 --> 00:05:49.840 align:start position:0%
+contravariance from the php
+ 
+
+00:05:49.840 --> 00:05:52.550 align:start position:0%
+contravariance from the php
+documentation<00:05:50.800><c> we</c><00:05:51.039><c> see</c><00:05:51.280><c> that</c><00:05:51.600><c> contravariance</c>
+
+00:05:52.550 --> 00:05:52.560 align:start position:0%
+documentation we see that contravariance
+ 
+
+00:05:52.560 --> 00:05:55.270 align:start position:0%
+documentation we see that contravariance
+allows<00:05:53.039><c> a</c><00:05:53.199><c> parameter</c><00:05:53.919><c> type</c><00:05:54.479><c> to</c><00:05:54.720><c> be</c><00:05:54.960><c> less</c>
+
+00:05:55.270 --> 00:05:55.280 align:start position:0%
+allows a parameter type to be less
+ 
+
+00:05:55.280 --> 00:05:58.230 align:start position:0%
+allows a parameter type to be less
+specific<00:05:56.000><c> in</c><00:05:56.160><c> a</c><00:05:56.319><c> child</c><00:05:56.800><c> method</c><00:05:57.360><c> than</c><00:05:57.680><c> that</c><00:05:58.000><c> of</c>
+
+00:05:58.230 --> 00:05:58.240 align:start position:0%
+specific in a child method than that of
+ 
+
+00:05:58.240 --> 00:06:00.390 align:start position:0%
+specific in a child method than that of
+its<00:05:58.720><c> parent</c><00:05:59.199><c> and</c><00:05:59.360><c> that</c><00:05:59.600><c> is</c><00:05:59.759><c> exactly</c><00:06:00.160><c> what's</c>
+
+00:06:00.390 --> 00:06:00.400 align:start position:0%
+its parent and that is exactly what's
+ 
+
+00:06:00.400 --> 00:06:02.150 align:start position:0%
+its parent and that is exactly what's
+happening<00:06:00.880><c> here</c><00:06:01.120><c> we</c><00:06:01.280><c> have</c><00:06:01.440><c> a</c><00:06:01.600><c> class</c><00:06:01.840><c> method</c>
+
+00:06:02.150 --> 00:06:02.160 align:start position:0%
+happening here we have a class method
+ 
+
+00:06:02.160 --> 00:06:04.150 align:start position:0%
+happening here we have a class method
+that<00:06:02.400><c> accepts</c><00:06:02.880><c> an</c><00:06:03.039><c> argument</c><00:06:03.600><c> of</c><00:06:03.759><c> a</c><00:06:03.919><c> more</c>
+
+00:06:04.150 --> 00:06:04.160 align:start position:0%
+that accepts an argument of a more
+ 
+
+00:06:04.160 --> 00:06:06.469 align:start position:0%
+that accepts an argument of a more
+specific<00:06:04.720><c> type</c><00:06:05.199><c> and</c><00:06:05.440><c> have</c><00:06:05.600><c> a</c><00:06:05.840><c> child</c><00:06:06.240><c> that</c>
+
+00:06:06.469 --> 00:06:06.479 align:start position:0%
+specific type and have a child that
+ 
+
+00:06:06.479 --> 00:06:08.390 align:start position:0%
+specific type and have a child that
+overrides<00:06:07.039><c> that</c><00:06:07.199><c> method</c><00:06:07.600><c> and</c><00:06:07.759><c> accepts</c><00:06:08.240><c> an</c>
+
+00:06:08.390 --> 00:06:08.400 align:start position:0%
+overrides that method and accepts an
+ 
+
+00:06:08.400 --> 00:06:11.029 align:start position:0%
+overrides that method and accepts an
+argument<00:06:08.880><c> of</c><00:06:09.120><c> a</c><00:06:09.199><c> more</c><00:06:09.600><c> general</c><00:06:10.240><c> or</c><00:06:10.560><c> less</c>
+
+00:06:11.029 --> 00:06:11.039 align:start position:0%
+argument of a more general or less
+ 
+
+00:06:11.039 --> 00:06:13.749 align:start position:0%
+argument of a more general or less
+specific<00:06:11.680><c> type</c><00:06:12.160><c> let's</c><00:06:12.479><c> test</c><00:06:12.720><c> this</c><00:06:12.960><c> one</c><00:06:13.199><c> out</c><00:06:13.520><c> so</c>
+
+00:06:13.749 --> 00:06:13.759 align:start position:0%
+specific type let's test this one out so
+ 
+
+00:06:13.759 --> 00:06:15.909 align:start position:0%
+specific type let's test this one out so
+we'll<00:06:14.000><c> switch</c><00:06:14.319><c> back</c><00:06:14.560><c> to</c><00:06:14.639><c> the</c><00:06:14.800><c> index.php</c><00:06:15.840><c> and</c>
+
+00:06:15.909 --> 00:06:15.919 align:start position:0%
+we'll switch back to the index.php and
+ 
+
+00:06:15.919 --> 00:06:18.070 align:start position:0%
+we'll switch back to the index.php and
+we<00:06:16.080><c> have</c><00:06:16.240><c> a</c><00:06:16.319><c> couple</c><00:06:16.720><c> changes</c><00:06:17.199><c> here</c><00:06:17.440><c> as</c><00:06:17.600><c> well</c><00:06:17.919><c> so</c>
+
+00:06:18.070 --> 00:06:18.080 align:start position:0%
+we have a couple changes here as well so
+ 
+
+00:06:18.080 --> 00:06:19.909 align:start position:0%
+we have a couple changes here as well so
+in<00:06:18.240><c> addition</c><00:06:18.560><c> to</c><00:06:18.720><c> the</c><00:06:18.880><c> speak</c><00:06:19.199><c> which</c><00:06:19.440><c> was</c><00:06:19.680><c> the</c>
+
+00:06:19.909 --> 00:06:19.919 align:start position:0%
+in addition to the speak which was the
+ 
+
+00:06:19.919 --> 00:06:22.309 align:start position:0%
+in addition to the speak which was the
+example<00:06:20.400><c> of</c><00:06:20.639><c> covariance</c><00:06:21.440><c> now</c><00:06:21.600><c> we're</c><00:06:21.840><c> creating</c>
+
+00:06:22.309 --> 00:06:22.319 align:start position:0%
+example of covariance now we're creating
+ 
+
+00:06:22.319 --> 00:06:24.390 align:start position:0%
+example of covariance now we're creating
+an<00:06:22.479><c> object</c><00:06:22.880><c> of</c><00:06:23.120><c> animal</c><00:06:23.520><c> food</c><00:06:23.919><c> and</c><00:06:24.080><c> we're</c>
+
+00:06:24.390 --> 00:06:24.400 align:start position:0%
+an object of animal food and we're
+ 
+
+00:06:24.400 --> 00:06:26.870 align:start position:0%
+an object of animal food and we're
+passing<00:06:24.880><c> that</c><00:06:25.120><c> to</c><00:06:25.280><c> the</c><00:06:25.440><c> eat</c><00:06:25.680><c> method</c><00:06:26.160><c> for</c><00:06:26.479><c> cat</c>
+
+00:06:26.870 --> 00:06:26.880 align:start position:0%
+passing that to the eat method for cat
+ 
+
+00:06:26.880 --> 00:06:29.909 align:start position:0%
+passing that to the eat method for cat
+and<00:06:26.960><c> we're</c><00:06:27.280><c> creating</c><00:06:27.840><c> a</c><00:06:28.000><c> general</c><00:06:28.800><c> food</c><00:06:29.360><c> object</c>
+
+00:06:29.909 --> 00:06:29.919 align:start position:0%
+and we're creating a general food object
+ 
+
+00:06:29.919 --> 00:06:31.990 align:start position:0%
+and we're creating a general food object
+and<00:06:30.080><c> passing</c><00:06:30.560><c> that</c><00:06:30.880><c> to</c><00:06:31.039><c> the</c><00:06:31.120><c> heat</c><00:06:31.360><c> method</c><00:06:31.840><c> on</c>
+
+00:06:31.990 --> 00:06:32.000 align:start position:0%
+and passing that to the heat method on
+ 
+
+00:06:32.000 --> 00:06:33.990 align:start position:0%
+and passing that to the heat method on
+the<00:06:32.160><c> dog</c><00:06:32.639><c> and</c><00:06:32.800><c> this</c><00:06:32.960><c> should</c><00:06:33.199><c> work</c><00:06:33.520><c> so</c><00:06:33.680><c> let's</c>
+
+00:06:33.990 --> 00:06:34.000 align:start position:0%
+the dog and this should work so let's
+ 
+
+00:06:34.000 --> 00:06:36.309 align:start position:0%
+the dog and this should work so let's
+run<00:06:34.479><c> and</c><00:06:34.880><c> test</c><00:06:35.120><c> it</c><00:06:35.280><c> out</c><00:06:35.440><c> to</c><00:06:35.600><c> make</c><00:06:35.759><c> sure</c><00:06:36.000><c> that</c><00:06:36.160><c> it</c>
+
+00:06:36.309 --> 00:06:36.319 align:start position:0%
+run and test it out to make sure that it
+ 
+
+00:06:36.319 --> 00:06:38.790 align:start position:0%
+run and test it out to make sure that it
+works<00:06:36.639><c> we</c><00:06:36.880><c> run</c><00:06:37.039><c> the</c><00:06:37.199><c> code</c><00:06:37.600><c> and</c><00:06:37.840><c> sure</c><00:06:38.080><c> enough</c><00:06:38.560><c> it</c>
+
+00:06:38.790 --> 00:06:38.800 align:start position:0%
+works we run the code and sure enough it
+ 
+
+00:06:38.800 --> 00:06:41.670 align:start position:0%
+works we run the code and sure enough it
+works<00:06:39.360><c> now</c><00:06:39.680><c> if</c><00:06:39.840><c> we</c><00:06:40.000><c> were</c><00:06:40.240><c> to</c><00:06:40.479><c> run</c><00:06:40.800><c> this</c><00:06:41.039><c> exact</c>
+
+00:06:41.670 --> 00:06:41.680 align:start position:0%
+works now if we were to run this exact
+ 
+
+00:06:41.680 --> 00:06:46.150 align:start position:0%
+works now if we were to run this exact
+code<00:06:42.160><c> in</c><00:06:42.400><c> php</c><00:06:43.280><c> versions</c><00:06:43.919><c> prior</c><00:06:44.400><c> to</c><00:06:44.639><c> php</c><00:06:45.120><c> 7.4</c>
+
+00:06:46.150 --> 00:06:46.160 align:start position:0%
+code in php versions prior to php 7.4
+ 
+
+00:06:46.160 --> 00:06:48.070 align:start position:0%
+code in php versions prior to php 7.4
+this<00:06:46.400><c> would</c><00:06:46.720><c> fail</c><00:06:47.199><c> and</c><00:06:47.360><c> i'm</c><00:06:47.520><c> going</c><00:06:47.759><c> to</c><00:06:47.919><c> show</c>
+
+00:06:48.070 --> 00:06:48.080 align:start position:0%
+this would fail and i'm going to show
+ 
+
+00:06:48.080 --> 00:06:49.670 align:start position:0%
+this would fail and i'm going to show
+you<00:06:48.240><c> the</c><00:06:48.400><c> error</c><00:06:48.720><c> message</c><00:06:49.120><c> that</c><00:06:49.360><c> it</c><00:06:49.440><c> would</c>
+
+00:06:49.670 --> 00:06:49.680 align:start position:0%
+you the error message that it would
+ 
+
+00:06:49.680 --> 00:06:52.710 align:start position:0%
+you the error message that it would
+cause<00:06:50.080><c> i</c><00:06:50.160><c> don't</c><00:06:50.319><c> have</c><00:06:50.639><c> php</c><00:06:51.039><c> 7.3</c><00:06:52.000><c> installed</c><00:06:52.560><c> on</c>
+
+00:06:52.710 --> 00:06:52.720 align:start position:0%
+cause i don't have php 7.3 installed on
+ 
+
+00:06:52.720 --> 00:06:55.510 align:start position:0%
+cause i don't have php 7.3 installed on
+this<00:06:52.960><c> machine</c><00:06:53.599><c> but</c><00:06:54.000><c> i'm</c><00:06:54.319><c> simply</c><00:06:54.720><c> going</c><00:06:55.039><c> to</c>
+
+00:06:55.510 --> 00:06:55.520 align:start position:0%
+this machine but i'm simply going to
+ 
+
+00:06:55.520 --> 00:06:58.309 align:start position:0%
+this machine but i'm simply going to
+duplicate<00:06:56.080><c> this</c><00:06:56.400><c> code</c><00:06:56.800><c> over</c><00:06:57.280><c> to</c><00:06:57.520><c> an</c><00:06:57.840><c> online</c>
+
+00:06:58.309 --> 00:06:58.319 align:start position:0%
+duplicate this code over to an online
+ 
+
+00:06:58.319 --> 00:07:02.150 align:start position:0%
+duplicate this code over to an online
+php<00:06:59.120><c> shell</c><00:06:59.520><c> and</c><00:06:59.840><c> run</c><00:07:00.080><c> it</c><00:07:00.319><c> in</c><00:07:00.560><c> php</c><00:07:01.039><c> version</c><00:07:01.360><c> 7.3</c>
+
+00:07:02.150 --> 00:07:02.160 align:start position:0%
+php shell and run it in php version 7.3
+ 
+
+00:07:02.160 --> 00:07:03.909 align:start position:0%
+php shell and run it in php version 7.3
+so<00:07:02.319><c> that</c><00:07:02.479><c> you</c><00:07:02.639><c> can</c><00:07:02.880><c> see</c><00:07:03.039><c> the</c><00:07:03.199><c> error</c><00:07:03.520><c> message</c>
+
+00:07:03.909 --> 00:07:03.919 align:start position:0%
+so that you can see the error message
+ 
+
+00:07:03.919 --> 00:07:06.070 align:start position:0%
+so that you can see the error message
+that<00:07:04.160><c> you</c><00:07:04.319><c> would</c><00:07:04.639><c> throw</c><00:07:05.199><c> if</c><00:07:05.360><c> we</c><00:07:05.520><c> were</c><00:07:05.680><c> to</c><00:07:05.919><c> run</c>
+
+00:07:06.070 --> 00:07:06.080 align:start position:0%
+that you would throw if we were to run
+ 
+
+00:07:06.080 --> 00:07:07.909 align:start position:0%
+that you would throw if we were to run
+this<00:07:06.319><c> code</c><00:07:06.639><c> in</c><00:07:06.800><c> that</c><00:07:07.039><c> version</c><00:07:07.440><c> the</c><00:07:07.599><c> thing</c><00:07:07.840><c> that</c>
+
+00:07:07.909 --> 00:07:07.919 align:start position:0%
+this code in that version the thing that
+ 
+
+00:07:07.919 --> 00:07:11.189 align:start position:0%
+this code in that version the thing that
+we<00:07:08.080><c> need</c><00:07:08.240><c> to</c><00:07:08.479><c> change</c><00:07:08.960><c> is</c><00:07:09.199><c> that</c><00:07:09.440><c> in</c><00:07:09.599><c> php</c><00:07:10.080><c> 7.3</c><00:07:10.960><c> we</c>
+
+00:07:11.189 --> 00:07:11.199 align:start position:0%
+we need to change is that in php 7.3 we
+ 
+
+00:07:11.199 --> 00:07:13.430 align:start position:0%
+we need to change is that in php 7.3 we
+don't<00:07:11.440><c> have</c><00:07:11.840><c> the</c><00:07:12.240><c> typed</c><00:07:12.720><c> properties</c>
+
+00:07:13.430 --> 00:07:13.440 align:start position:0%
+don't have the typed properties
+ 
+
+00:07:13.440 --> 00:07:15.510 align:start position:0%
+don't have the typed properties
+available<00:07:14.080><c> so</c><00:07:14.400><c> this</c><00:07:14.639><c> would</c><00:07:14.880><c> cause</c><00:07:15.120><c> an</c><00:07:15.280><c> error</c>
+
+00:07:15.510 --> 00:07:15.520 align:start position:0%
+available so this would cause an error
+ 
+
+00:07:15.520 --> 00:07:17.189 align:start position:0%
+available so this would cause an error
+so<00:07:15.680><c> i</c><00:07:15.759><c> need</c><00:07:15.919><c> to</c><00:07:16.080><c> get</c><00:07:16.240><c> rid</c><00:07:16.400><c> of</c><00:07:16.560><c> that</c><00:07:17.039><c> and</c>
+
+00:07:17.189 --> 00:07:17.199 align:start position:0%
+so i need to get rid of that and
+ 
+
+00:07:17.199 --> 00:07:19.749 align:start position:0%
+so i need to get rid of that and
+everything<00:07:17.680><c> else</c><00:07:18.080><c> should</c><00:07:18.400><c> work</c><00:07:18.960><c> let's</c><00:07:19.280><c> select</c>
+
+00:07:19.749 --> 00:07:19.759 align:start position:0%
+everything else should work let's select
+ 
+
+00:07:19.759 --> 00:07:23.350 align:start position:0%
+everything else should work let's select
+php<00:07:20.400><c> 7.3</c><00:07:21.759><c> let's</c><00:07:22.000><c> run</c><00:07:22.240><c> it</c><00:07:22.479><c> and</c><00:07:22.720><c> sure</c><00:07:22.960><c> enough</c>
+
+00:07:23.350 --> 00:07:23.360 align:start position:0%
+php 7.3 let's run it and sure enough
+ 
+
+00:07:23.360 --> 00:07:25.029 align:start position:0%
+php 7.3 let's run it and sure enough
+we're<00:07:23.599><c> getting</c><00:07:23.919><c> this</c><00:07:24.240><c> warning</c><00:07:24.639><c> and</c><00:07:24.800><c> let's</c>
+
+00:07:25.029 --> 00:07:25.039 align:start position:0%
+we're getting this warning and let's
+ 
+
+00:07:25.039 --> 00:07:27.110 align:start position:0%
+we're getting this warning and let's
+read<00:07:25.280><c> the</c><00:07:25.440><c> warning</c><00:07:25.759><c> message</c><00:07:26.160><c> here</c><00:07:26.560><c> it</c><00:07:26.720><c> states</c>
+
+00:07:27.110 --> 00:07:27.120 align:start position:0%
+read the warning message here it states
+ 
+
+00:07:27.120 --> 00:07:29.830 align:start position:0%
+read the warning message here it states
+that<00:07:27.440><c> declaration</c><00:07:28.400><c> of</c><00:07:28.800><c> the</c><00:07:28.960><c> eat</c><00:07:29.280><c> method</c><00:07:29.680><c> on</c>
+
+00:07:29.830 --> 00:07:29.840 align:start position:0%
+that declaration of the eat method on
+ 
+
+00:07:29.840 --> 00:07:32.469 align:start position:0%
+that declaration of the eat method on
+the<00:07:30.000><c> dog</c><00:07:30.400><c> class</c><00:07:31.039><c> should</c><00:07:31.199><c> be</c><00:07:31.440><c> compatible</c><00:07:32.240><c> with</c>
+
+00:07:32.469 --> 00:07:32.479 align:start position:0%
+the dog class should be compatible with
+ 
+
+00:07:32.479 --> 00:07:34.950 align:start position:0%
+the dog class should be compatible with
+the<00:07:32.639><c> declaration</c><00:07:33.520><c> of</c><00:07:33.759><c> the</c><00:07:33.919><c> eat</c><00:07:34.160><c> method</c><00:07:34.639><c> on</c><00:07:34.800><c> the</c>
+
+00:07:34.950 --> 00:07:34.960 align:start position:0%
+the declaration of the eat method on the
+ 
+
+00:07:34.960 --> 00:07:37.749 align:start position:0%
+the declaration of the eat method on the
+animal<00:07:35.440><c> class</c><00:07:36.000><c> we're</c><00:07:36.319><c> also</c><00:07:36.720><c> getting</c><00:07:37.120><c> a</c><00:07:37.360><c> fatal</c>
+
+00:07:37.749 --> 00:07:37.759 align:start position:0%
+animal class we're also getting a fatal
+ 
+
+00:07:37.759 --> 00:07:40.309 align:start position:0%
+animal class we're also getting a fatal
+error<00:07:38.240><c> that</c><00:07:38.639><c> declaration</c><00:07:39.520><c> of</c><00:07:39.680><c> the</c><00:07:39.840><c> adopt</c>
+
+00:07:40.309 --> 00:07:40.319 align:start position:0%
+error that declaration of the adopt
+ 
+
+00:07:40.319 --> 00:07:42.790 align:start position:0%
+error that declaration of the adopt
+method<00:07:40.880><c> on</c><00:07:41.039><c> the</c><00:07:41.199><c> cat</c><00:07:41.440><c> shelter</c><00:07:42.000><c> class</c><00:07:42.560><c> should</c>
+
+00:07:42.790 --> 00:07:42.800 align:start position:0%
+method on the cat shelter class should
+ 
+
+00:07:42.800 --> 00:07:45.110 align:start position:0%
+method on the cat shelter class should
+be<00:07:43.120><c> compatible</c><00:07:43.840><c> with</c><00:07:44.080><c> the</c><00:07:44.240><c> declaration</c><00:07:44.960><c> of</c>
+
+00:07:45.110 --> 00:07:45.120 align:start position:0%
+be compatible with the declaration of
+ 
+
+00:07:45.120 --> 00:07:47.270 align:start position:0%
+be compatible with the declaration of
+the<00:07:45.280><c> adopt</c><00:07:45.680><c> method</c><00:07:46.080><c> on</c><00:07:46.240><c> the</c><00:07:46.400><c> animal</c><00:07:46.800><c> shelter</c>
+
+00:07:47.270 --> 00:07:47.280 align:start position:0%
+the adopt method on the animal shelter
+ 
+
+00:07:47.280 --> 00:07:48.869 align:start position:0%
+the adopt method on the animal shelter
+and<00:07:47.440><c> we're</c><00:07:47.680><c> getting</c><00:07:48.000><c> these</c><00:07:48.160><c> errors</c><00:07:48.560><c> because</c>
+
+00:07:48.869 --> 00:07:48.879 align:start position:0%
+and we're getting these errors because
+ 
+
+00:07:48.879 --> 00:07:51.670 align:start position:0%
+and we're getting these errors because
+this<00:07:49.120><c> was</c><00:07:49.280><c> not</c><00:07:49.520><c> supported</c><00:07:50.240><c> in</c><00:07:50.400><c> php</c><00:07:51.039><c> prior</c><00:07:51.520><c> to</c>
+
+00:07:51.670 --> 00:07:51.680 align:start position:0%
+this was not supported in php prior to
+ 
+
+00:07:51.680 --> 00:07:54.629 align:start position:0%
+this was not supported in php prior to
+7.4<00:07:52.720><c> the</c><00:07:52.879><c> support</c><00:07:53.440><c> for</c><00:07:53.680><c> the</c><00:07:53.840><c> control</c><00:07:54.160><c> variant</c>
+
+00:07:54.629 --> 00:07:54.639 align:start position:0%
+7.4 the support for the control variant
+ 
+
+00:07:54.639 --> 00:07:56.950 align:start position:0%
+7.4 the support for the control variant
+parameter<00:07:55.280><c> types</c><00:07:55.599><c> and</c><00:07:55.759><c> covariant</c><00:07:56.560><c> return</c>
+
+00:07:56.950 --> 00:07:56.960 align:start position:0%
+parameter types and covariant return
+ 
+
+00:07:56.960 --> 00:08:00.309 align:start position:0%
+parameter types and covariant return
+types<00:07:57.360><c> were</c><00:07:57.599><c> added</c><00:07:58.000><c> in</c><00:07:58.160><c> php</c><00:07:58.639><c> 7.4</c><00:07:59.680><c> so</c><00:07:59.840><c> if</c><00:07:59.919><c> we</c><00:08:00.080><c> run</c>
+
+00:08:00.309 --> 00:08:00.319 align:start position:0%
+types were added in php 7.4 so if we run
+ 
+
+00:08:00.319 --> 00:08:03.749 align:start position:0%
+types were added in php 7.4 so if we run
+the<00:08:00.479><c> same</c><00:08:00.720><c> code</c><00:08:01.120><c> in</c><00:08:01.360><c> php</c><00:08:01.919><c> 7.4</c>
+
+00:08:03.749 --> 00:08:03.759 align:start position:0%
+the same code in php 7.4
+ 
+
+00:08:03.759 --> 00:08:05.909 align:start position:0%
+the same code in php 7.4
+we<00:08:03.919><c> see</c><00:08:04.160><c> that</c><00:08:04.560><c> it</c><00:08:04.720><c> works</c><00:08:05.199><c> without</c><00:08:05.599><c> any</c>
+
+00:08:05.909 --> 00:08:05.919 align:start position:0%
+we see that it works without any
+ 
+
+00:08:05.919 --> 00:08:08.070 align:start position:0%
+we see that it works without any
+problems<00:08:06.479><c> alright</c><00:08:06.800><c> so</c><00:08:07.039><c> we've</c><00:08:07.280><c> established</c>
+
+00:08:08.070 --> 00:08:08.080 align:start position:0%
+problems alright so we've established
+ 
+
+00:08:08.080 --> 00:08:10.790 align:start position:0%
+problems alright so we've established
+that<00:08:08.400><c> covariant</c><00:08:09.120><c> return</c><00:08:09.599><c> type</c><00:08:10.000><c> means</c><00:08:10.479><c> going</c>
+
+00:08:10.790 --> 00:08:10.800 align:start position:0%
+that covariant return type means going
+ 
+
+00:08:10.800 --> 00:08:13.189 align:start position:0%
+that covariant return type means going
+from<00:08:11.120><c> less</c><00:08:11.360><c> specific</c><00:08:11.919><c> to</c><00:08:12.319><c> more</c><00:08:12.479><c> specific</c>
+
+00:08:13.189 --> 00:08:13.199 align:start position:0%
+from less specific to more specific
+ 
+
+00:08:13.199 --> 00:08:16.070 align:start position:0%
+from less specific to more specific
+while<00:08:13.520><c> contravariant</c><00:08:14.400><c> parameter</c><00:08:15.039><c> type</c><00:08:15.440><c> means</c>
+
+00:08:16.070 --> 00:08:16.080 align:start position:0%
+while contravariant parameter type means
+ 
+
+00:08:16.080 --> 00:08:18.550 align:start position:0%
+while contravariant parameter type means
+going<00:08:16.560><c> from</c><00:08:17.039><c> more</c><00:08:17.280><c> specific</c><00:08:17.919><c> to</c><00:08:18.240><c> less</c>
+
+00:08:18.550 --> 00:08:18.560 align:start position:0%
+going from more specific to less
+ 
+
+00:08:18.560 --> 00:08:20.629 align:start position:0%
+going from more specific to less
+specific<00:08:19.199><c> now</c><00:08:19.360><c> you</c><00:08:19.520><c> might</c><00:08:19.680><c> be</c><00:08:19.919><c> asking</c><00:08:20.400><c> what</c>
+
+00:08:20.629 --> 00:08:20.639 align:start position:0%
+specific now you might be asking what
+ 
+
+00:08:20.639 --> 00:08:23.430 align:start position:0%
+specific now you might be asking what
+about<00:08:21.120><c> covariant</c><00:08:21.919><c> parameter</c><00:08:22.560><c> types</c><00:08:23.039><c> can</c><00:08:23.280><c> we</c>
+
+00:08:23.430 --> 00:08:23.440 align:start position:0%
+about covariant parameter types can we
+ 
+
+00:08:23.440 --> 00:08:25.830 align:start position:0%
+about covariant parameter types can we
+go<00:08:23.680><c> from</c><00:08:24.000><c> less</c><00:08:24.240><c> specific</c><00:08:24.800><c> to</c><00:08:25.039><c> more</c><00:08:25.280><c> specific</c>
+
+00:08:25.830 --> 00:08:25.840 align:start position:0%
+go from less specific to more specific
+ 
+
+00:08:25.840 --> 00:08:28.070 align:start position:0%
+go from less specific to more specific
+when<00:08:26.080><c> it</c><00:08:26.240><c> comes</c><00:08:26.560><c> to</c><00:08:26.720><c> parameter</c><00:08:27.360><c> types</c><00:08:27.840><c> and</c><00:08:27.919><c> let</c>
+
+00:08:28.070 --> 00:08:28.080 align:start position:0%
+when it comes to parameter types and let
+ 
+
+00:08:28.080 --> 00:08:29.749 align:start position:0%
+when it comes to parameter types and let
+me<00:08:28.240><c> show</c><00:08:28.400><c> you</c><00:08:28.560><c> what</c><00:08:28.720><c> i</c><00:08:28.879><c> mean</c><00:08:29.120><c> here</c><00:08:29.360><c> so</c><00:08:29.520><c> if</c><00:08:29.680><c> you</c>
+
+00:08:29.749 --> 00:08:29.759 align:start position:0%
+me show you what i mean here so if you
+ 
+
+00:08:29.759 --> 00:08:31.909 align:start position:0%
+me show you what i mean here so if you
+go<00:08:29.919><c> back</c><00:08:30.160><c> to</c><00:08:30.240><c> the</c><00:08:30.400><c> animal</c><00:08:30.800><c> class</c><00:08:31.120><c> here</c><00:08:31.520><c> we</c><00:08:31.680><c> have</c>
+
+00:08:31.909 --> 00:08:31.919 align:start position:0%
+go back to the animal class here we have
+ 
+
+00:08:31.919 --> 00:08:34.469 align:start position:0%
+go back to the animal class here we have
+a<00:08:32.080><c> more</c><00:08:32.320><c> specific</c><00:08:32.959><c> parameter</c><00:08:33.599><c> type</c><00:08:34.000><c> and</c><00:08:34.240><c> we're</c>
+
+00:08:34.469 --> 00:08:34.479 align:start position:0%
+a more specific parameter type and we're
+ 
+
+00:08:34.479 --> 00:08:36.469 align:start position:0%
+a more specific parameter type and we're
+going<00:08:35.200><c> less</c><00:08:35.440><c> specific</c><00:08:36.080><c> when</c><00:08:36.240><c> we're</c>
+
+00:08:36.469 --> 00:08:36.479 align:start position:0%
+going less specific when we're
+ 
+
+00:08:36.479 --> 00:08:38.870 align:start position:0%
+going less specific when we're
+overriding<00:08:37.039><c> that</c><00:08:37.279><c> method</c><00:08:37.680><c> can</c><00:08:37.919><c> we</c><00:08:38.159><c> do</c><00:08:38.640><c> the</c>
+
+00:08:38.870 --> 00:08:38.880 align:start position:0%
+overriding that method can we do the
+ 
+
+00:08:38.880 --> 00:08:40.469 align:start position:0%
+overriding that method can we do the
+inverse<00:08:39.360><c> of</c><00:08:39.519><c> that</c><00:08:39.760><c> because</c><00:08:40.080><c> this</c><00:08:40.320><c> is</c>
+
+00:08:40.469 --> 00:08:40.479 align:start position:0%
+inverse of that because this is
+ 
+
+00:08:40.479 --> 00:08:42.630 align:start position:0%
+inverse of that because this is
+contravariance<00:08:41.279><c> right</c><00:08:41.519><c> we're</c><00:08:41.760><c> going</c><00:08:42.159><c> from</c>
+
+00:08:42.630 --> 00:08:42.640 align:start position:0%
+contravariance right we're going from
+ 
+
+00:08:42.640 --> 00:08:44.470 align:start position:0%
+contravariance right we're going from
+more<00:08:42.880><c> specific</c><00:08:43.360><c> to</c><00:08:43.519><c> less</c><00:08:43.760><c> specific</c><00:08:44.320><c> in</c>
+
+00:08:44.470 --> 00:08:44.480 align:start position:0%
+more specific to less specific in
+ 
+
+00:08:44.480 --> 00:08:47.110 align:start position:0%
+more specific to less specific in
+parameter<00:08:45.040><c> types</c><00:08:45.519><c> can</c><00:08:45.760><c> we</c><00:08:45.920><c> do</c><00:08:46.240><c> covariant</c>
+
+00:08:47.110 --> 00:08:47.120 align:start position:0%
+parameter types can we do covariant
+ 
+
+00:08:47.120 --> 00:08:49.750 align:start position:0%
+parameter types can we do covariant
+parameter<00:08:47.760><c> types</c><00:08:48.240><c> in</c><00:08:48.399><c> php</c><00:08:49.040><c> would</c><00:08:49.279><c> we</c><00:08:49.440><c> be</c><00:08:49.600><c> able</c>
+
+00:08:49.750 --> 00:08:49.760 align:start position:0%
+parameter types in php would we be able
+ 
+
+00:08:49.760 --> 00:08:53.030 align:start position:0%
+parameter types in php would we be able
+to<00:08:50.000><c> change</c><00:08:50.399><c> this</c><00:08:50.640><c> to</c><00:08:50.959><c> food</c><00:08:51.519><c> and</c><00:08:51.839><c> change</c><00:08:52.720><c> these</c>
+
+00:08:53.030 --> 00:08:53.040 align:start position:0%
+to change this to food and change these
+ 
+
+00:08:53.040 --> 00:08:55.190 align:start position:0%
+to change this to food and change these
+to<00:08:53.360><c> animal</c><00:08:53.760><c> food</c><00:08:54.160><c> and</c><00:08:54.240><c> the</c><00:08:54.399><c> answer</c><00:08:54.800><c> is</c><00:08:54.959><c> no</c>
+
+00:08:55.190 --> 00:08:55.200 align:start position:0%
+to animal food and the answer is no
+ 
+
+00:08:55.200 --> 00:08:57.269 align:start position:0%
+to animal food and the answer is no
+co-variant<00:08:56.000><c> parameter</c><00:08:56.560><c> types</c><00:08:56.959><c> are</c><00:08:57.120><c> not</c>
+
+00:08:57.269 --> 00:08:57.279 align:start position:0%
+co-variant parameter types are not
+ 
+
+00:08:57.279 --> 00:08:59.750 align:start position:0%
+co-variant parameter types are not
+supported<00:08:57.839><c> in</c><00:08:58.000><c> php</c><00:08:58.480><c> and</c><00:08:58.640><c> as</c><00:08:58.800><c> you</c><00:08:58.880><c> can</c><00:08:59.040><c> see</c><00:08:59.279><c> php</c>
+
+00:08:59.750 --> 00:08:59.760 align:start position:0%
+supported in php and as you can see php
+ 
+
+00:08:59.760 --> 00:09:02.310 align:start position:0%
+supported in php and as you can see php
+storm<00:09:00.160><c> id</c><00:09:00.720><c> underlines</c><00:09:01.360><c> this</c><00:09:01.680><c> stating</c><00:09:02.080><c> that</c>
+
+00:09:02.310 --> 00:09:02.320 align:start position:0%
+storm id underlines this stating that
+ 
+
+00:09:02.320 --> 00:09:04.470 align:start position:0%
+storm id underlines this stating that
+declaration<00:09:02.959><c> must</c><00:09:03.200><c> be</c><00:09:03.360><c> compatible</c><00:09:04.080><c> with</c><00:09:04.240><c> the</c>
+
+00:09:04.470 --> 00:09:04.480 align:start position:0%
+declaration must be compatible with the
+ 
+
+00:09:04.480 --> 00:09:07.030 align:start position:0%
+declaration must be compatible with the
+animal<00:09:04.880><c> class</c><00:09:05.440><c> if</c><00:09:05.600><c> we</c><00:09:05.839><c> run</c><00:09:06.000><c> the</c><00:09:06.240><c> code</c><00:09:06.720><c> we're</c>
+
+00:09:07.030 --> 00:09:07.040 align:start position:0%
+animal class if we run the code we're
+ 
+
+00:09:07.040 --> 00:09:09.030 align:start position:0%
+animal class if we run the code we're
+going<00:09:07.279><c> to</c><00:09:07.440><c> get</c><00:09:07.680><c> that</c><00:09:08.000><c> fatal</c><00:09:08.399><c> error</c><00:09:08.720><c> and</c><00:09:08.800><c> this</c>
+
+00:09:09.030 --> 00:09:09.040 align:start position:0%
+going to get that fatal error and this
+ 
+
+00:09:09.040 --> 00:09:10.790 align:start position:0%
+going to get that fatal error and this
+kind<00:09:09.200><c> of</c><00:09:09.360><c> makes</c><00:09:09.600><c> sense</c><00:09:09.920><c> because</c><00:09:10.240><c> having</c><00:09:10.560><c> this</c>
+
+00:09:10.790 --> 00:09:10.800 align:start position:0%
+kind of makes sense because having this
+ 
+
+00:09:10.800 --> 00:09:12.710 align:start position:0%
+kind of makes sense because having this
+type<00:09:11.120><c> of</c><00:09:11.279><c> support</c><00:09:11.839><c> could</c><00:09:12.080><c> introduce</c>
+
+00:09:12.710 --> 00:09:12.720 align:start position:0%
+type of support could introduce
+ 
+
+00:09:12.720 --> 00:09:15.590 align:start position:0%
+type of support could introduce
+potential<00:09:13.279><c> bugs</c><00:09:13.680><c> or</c><00:09:13.839><c> confusion</c><00:09:14.800><c> in</c><00:09:14.880><c> the</c><00:09:15.120><c> code</c>
+
+00:09:15.590 --> 00:09:15.600 align:start position:0%
+potential bugs or confusion in the code
+ 
+
+00:09:15.600 --> 00:09:19.110 align:start position:0%
+potential bugs or confusion in the code
+also<00:09:16.240><c> contravariant</c><00:09:17.360><c> return</c><00:09:17.839><c> types</c><00:09:18.399><c> are</c><00:09:18.720><c> not</c>
+
+00:09:19.110 --> 00:09:19.120 align:start position:0%
+also contravariant return types are not
+ 
+
+00:09:19.120 --> 00:09:21.509 align:start position:0%
+also contravariant return types are not
+supported<00:09:19.920><c> as</c><00:09:20.080><c> well</c><00:09:20.480><c> so</c><00:09:20.720><c> if</c><00:09:20.880><c> we</c><00:09:21.040><c> go</c><00:09:21.200><c> back</c><00:09:21.440><c> to</c>
+
+00:09:21.509 --> 00:09:21.519 align:start position:0%
+supported as well so if we go back to
+ 
+
+00:09:21.519 --> 00:09:23.910 align:start position:0%
+supported as well so if we go back to
+the<00:09:21.760><c> covariant</c><00:09:22.560><c> example</c><00:09:23.200><c> where</c><00:09:23.360><c> we</c><00:09:23.519><c> have</c><00:09:23.760><c> the</c>
+
+00:09:23.910 --> 00:09:23.920 align:start position:0%
+the covariant example where we have the
+ 
+
+00:09:23.920 --> 00:09:26.070 align:start position:0%
+the covariant example where we have the
+animal<00:09:24.320><c> shelter</c><00:09:24.880><c> cat</c><00:09:25.200><c> shelter</c><00:09:25.680><c> and</c><00:09:25.839><c> dog</c>
+
+00:09:26.070 --> 00:09:26.080 align:start position:0%
+animal shelter cat shelter and dog
+ 
+
+00:09:26.080 --> 00:09:27.990 align:start position:0%
+animal shelter cat shelter and dog
+shelter<00:09:26.560><c> here</c><00:09:26.800><c> that</c><00:09:27.040><c> implement</c><00:09:27.440><c> the</c><00:09:27.600><c> adopt</c>
+
+00:09:27.990 --> 00:09:28.000 align:start position:0%
+shelter here that implement the adopt
+ 
+
+00:09:28.000 --> 00:09:30.790 align:start position:0%
+shelter here that implement the adopt
+method<00:09:28.560><c> and</c><00:09:28.800><c> change</c><00:09:29.200><c> the</c><00:09:29.440><c> type</c><00:09:30.000><c> to</c><00:09:30.399><c> a</c><00:09:30.560><c> more</c>
+
+00:09:30.790 --> 00:09:30.800 align:start position:0%
+method and change the type to a more
+ 
+
+00:09:30.800 --> 00:09:32.949 align:start position:0%
+method and change the type to a more
+specific<00:09:31.360><c> type</c><00:09:31.760><c> we</c><00:09:31.920><c> cannot</c><00:09:32.480><c> have</c><00:09:32.800><c> a</c>
+
+00:09:32.949 --> 00:09:32.959 align:start position:0%
+specific type we cannot have a
+ 
+
+00:09:32.959 --> 00:09:35.910 align:start position:0%
+specific type we cannot have a
+contravariant<00:09:34.080><c> return</c><00:09:34.560><c> types</c><00:09:35.040><c> in</c><00:09:35.200><c> this</c><00:09:35.440><c> case</c>
+
+00:09:35.910 --> 00:09:35.920 align:start position:0%
+contravariant return types in this case
+ 
+
+00:09:35.920 --> 00:09:38.310 align:start position:0%
+contravariant return types in this case
+we<00:09:36.080><c> cannot</c><00:09:36.480><c> go</c><00:09:36.800><c> from</c><00:09:37.120><c> a</c><00:09:37.200><c> more</c><00:09:37.440><c> specific</c><00:09:38.080><c> to</c>
+
+00:09:38.310 --> 00:09:38.320 align:start position:0%
+we cannot go from a more specific to
+ 
+
+00:09:38.320 --> 00:09:40.870 align:start position:0%
+we cannot go from a more specific to
+less<00:09:38.560><c> specific</c><00:09:39.279><c> in</c><00:09:39.440><c> return</c><00:09:39.920><c> types</c><00:09:40.480><c> if</c><00:09:40.560><c> we</c><00:09:40.720><c> were</c>
+
+00:09:40.870 --> 00:09:40.880 align:start position:0%
+less specific in return types if we were
+ 
+
+00:09:40.880 --> 00:09:42.870 align:start position:0%
+less specific in return types if we were
+to<00:09:41.040><c> swap</c><00:09:41.360><c> them</c><00:09:41.600><c> out</c><00:09:41.839><c> and</c><00:09:42.000><c> instead</c><00:09:42.399><c> of</c><00:09:42.480><c> having</c>
+
+00:09:42.870 --> 00:09:42.880 align:start position:0%
+to swap them out and instead of having
+ 
+
+00:09:42.880 --> 00:09:44.870 align:start position:0%
+to swap them out and instead of having
+animal<00:09:43.279><c> here</c><00:09:43.440><c> we</c><00:09:43.680><c> had</c><00:09:43.839><c> something</c><00:09:44.240><c> like</c><00:09:44.640><c> more</c>
+
+00:09:44.870 --> 00:09:44.880 align:start position:0%
+animal here we had something like more
+ 
+
+00:09:44.880 --> 00:09:47.670 align:start position:0%
+animal here we had something like more
+specific<00:09:45.680><c> cat</c><00:09:46.160><c> we</c><00:09:46.320><c> could</c><00:09:46.480><c> not</c><00:09:46.800><c> go</c><00:09:47.120><c> from</c><00:09:47.440><c> more</c>
+
+00:09:47.670 --> 00:09:47.680 align:start position:0%
+specific cat we could not go from more
+ 
+
+00:09:47.680 --> 00:09:49.990 align:start position:0%
+specific cat we could not go from more
+specific<00:09:48.160><c> to</c><00:09:48.399><c> less</c><00:09:48.640><c> specific</c><00:09:49.360><c> in</c><00:09:49.519><c> a</c><00:09:49.600><c> child</c>
+
+00:09:49.990 --> 00:09:50.000 align:start position:0%
+specific to less specific in a child
+ 
+
+00:09:50.000 --> 00:09:52.310 align:start position:0%
+specific to less specific in a child
+class<00:09:50.399><c> so</c><00:09:50.560><c> we</c><00:09:50.640><c> could</c><00:09:50.800><c> not</c><00:09:51.040><c> go</c><00:09:51.279><c> from</c><00:09:51.600><c> cat</c><00:09:52.080><c> to</c>
+
+00:09:52.310 --> 00:09:52.320 align:start position:0%
+class so we could not go from cat to
+ 
+
+00:09:52.320 --> 00:09:54.389 align:start position:0%
+class so we could not go from cat to
+animal<00:09:52.880><c> and</c><00:09:53.040><c> as</c><00:09:53.200><c> you</c><00:09:53.279><c> can</c><00:09:53.440><c> see</c><00:09:53.760><c> it</c><00:09:54.000><c> also</c>
+
+00:09:54.389 --> 00:09:54.399 align:start position:0%
+animal and as you can see it also
+ 
+
+00:09:54.399 --> 00:09:55.990 align:start position:0%
+animal and as you can see it also
+underlines<00:09:54.959><c> here</c><00:09:55.279><c> and</c><00:09:55.360><c> if</c><00:09:55.519><c> we</c><00:09:55.600><c> were</c><00:09:55.760><c> to</c><00:09:55.839><c> run</c>
+
+00:09:55.990 --> 00:09:56.000 align:start position:0%
+underlines here and if we were to run
+ 
+
+00:09:56.000 --> 00:09:57.670 align:start position:0%
+underlines here and if we were to run
+the<00:09:56.160><c> code</c><00:09:56.399><c> we</c><00:09:56.480><c> would</c><00:09:56.640><c> get</c><00:09:56.800><c> the</c><00:09:56.959><c> similar</c><00:09:57.360><c> error</c>
+
+00:09:57.670 --> 00:09:57.680 align:start position:0%
+the code we would get the similar error
+ 
+
+00:09:57.680 --> 00:10:00.310 align:start position:0%
+the code we would get the similar error
+that<00:09:57.839><c> we</c><00:09:58.080><c> got</c><00:09:58.480><c> in</c><00:09:58.640><c> here</c><00:09:59.040><c> so</c><00:09:59.200><c> to</c><00:09:59.440><c> sum</c><00:09:59.680><c> it</c><00:09:59.839><c> all</c><00:10:00.000><c> up</c>
+
+00:10:00.310 --> 00:10:00.320 align:start position:0%
+that we got in here so to sum it all up
+ 
+
+00:10:00.320 --> 00:10:02.710 align:start position:0%
+that we got in here so to sum it all up
+basically<00:10:00.959><c> going</c><00:10:01.360><c> from</c><00:10:01.680><c> less</c><00:10:01.920><c> specific</c><00:10:02.480><c> to</c>
+
+00:10:02.710 --> 00:10:02.720 align:start position:0%
+basically going from less specific to
+ 
+
+00:10:02.720 --> 00:10:05.430 align:start position:0%
+basically going from less specific to
+more<00:10:02.959><c> specific</c><00:10:03.680><c> is</c><00:10:03.920><c> covariance</c><00:10:04.800><c> and</c><00:10:05.120><c> vice</c>
+
+00:10:05.430 --> 00:10:05.440 align:start position:0%
+more specific is covariance and vice
+ 
+
+00:10:05.440 --> 00:10:07.670 align:start position:0%
+more specific is covariance and vice
+versa<00:10:05.920><c> going</c><00:10:06.160><c> from</c><00:10:06.399><c> more</c><00:10:06.640><c> specific</c><00:10:07.120><c> to</c><00:10:07.360><c> less</c>
+
+00:10:07.670 --> 00:10:07.680 align:start position:0%
+versa going from more specific to less
+ 
+
+00:10:07.680 --> 00:10:10.470 align:start position:0%
+versa going from more specific to less
+specific<00:10:08.240><c> is</c><00:10:08.399><c> contra</c><00:10:08.800><c> variance</c><00:10:09.519><c> in</c><00:10:09.680><c> php</c>
+
+00:10:10.470 --> 00:10:10.480 align:start position:0%
+specific is contra variance in php
+ 
+
+00:10:10.480 --> 00:10:13.670 align:start position:0%
+specific is contra variance in php
+covariant<00:10:11.279><c> return</c><00:10:11.760><c> types</c><00:10:12.399><c> and</c><00:10:12.720><c> contravariant</c>
+
+00:10:13.670 --> 00:10:13.680 align:start position:0%
+covariant return types and contravariant
+ 
+
+00:10:13.680 --> 00:10:15.990 align:start position:0%
+covariant return types and contravariant
+parameter<00:10:14.240><c> types</c><00:10:14.720><c> are</c><00:10:14.959><c> supported</c><00:10:15.680><c> now</c><00:10:15.839><c> there</c>
+
+00:10:15.990 --> 00:10:16.000 align:start position:0%
+parameter types are supported now there
+ 
+
+00:10:16.000 --> 00:10:17.430 align:start position:0%
+parameter types are supported now there
+are<00:10:16.160><c> a</c><00:10:16.240><c> couple</c><00:10:16.480><c> of</c><00:10:16.640><c> things</c><00:10:16.880><c> that</c><00:10:17.040><c> i</c><00:10:17.120><c> want</c><00:10:17.279><c> to</c>
+
+00:10:17.430 --> 00:10:17.440 align:start position:0%
+are a couple of things that i want to
+ 
+
+00:10:17.440 --> 00:10:20.310 align:start position:0%
+are a couple of things that i want to
+mention<00:10:18.000><c> before</c><00:10:18.399><c> we</c><00:10:18.560><c> move</c><00:10:18.880><c> on</c><00:10:19.200><c> to</c><00:10:19.839><c> one</c><00:10:20.079><c> of</c><00:10:20.160><c> the</c>
+
+00:10:20.310 --> 00:10:20.320 align:start position:0%
+mention before we move on to one of the
+ 
+
+00:10:20.320 --> 00:10:22.550 align:start position:0%
+mention before we move on to one of the
+solid<00:10:20.720><c> principles</c><00:10:21.360><c> class</c><00:10:21.760><c> constructors</c>
+
+00:10:22.550 --> 00:10:22.560 align:start position:0%
+solid principles class constructors
+ 
+
+00:10:22.560 --> 00:10:24.630 align:start position:0%
+solid principles class constructors
+don't<00:10:22.880><c> follow</c><00:10:23.360><c> the</c><00:10:23.519><c> same</c><00:10:23.839><c> rules</c><00:10:24.240><c> you</c><00:10:24.399><c> can</c>
+
+00:10:24.630 --> 00:10:24.640 align:start position:0%
+don't follow the same rules you can
+ 
+
+00:10:24.640 --> 00:10:26.630 align:start position:0%
+don't follow the same rules you can
+override<00:10:25.120><c> the</c><00:10:25.279><c> class</c><00:10:25.600><c> constructor</c><00:10:26.240><c> and</c><00:10:26.399><c> have</c>
+
+00:10:26.630 --> 00:10:26.640 align:start position:0%
+override the class constructor and have
+ 
+
+00:10:26.640 --> 00:10:28.790 align:start position:0%
+override the class constructor and have
+completely<00:10:27.120><c> different</c><00:10:27.519><c> types</c><00:10:28.000><c> for</c><00:10:28.160><c> example</c>
+
+00:10:28.790 --> 00:10:28.800 align:start position:0%
+completely different types for example
+ 
+
+00:10:28.800 --> 00:10:30.949 align:start position:0%
+completely different types for example
+in<00:10:28.959><c> the</c><00:10:29.120><c> animal</c><00:10:29.519><c> food</c><00:10:29.839><c> here</c><00:10:30.079><c> if</c><00:10:30.160><c> we</c><00:10:30.399><c> had</c><00:10:30.720><c> some</c>
+
+00:10:30.949 --> 00:10:30.959 align:start position:0%
+in the animal food here if we had some
+ 
+
+00:10:30.959 --> 00:10:33.030 align:start position:0%
+in the animal food here if we had some
+kind<00:10:31.200><c> of</c><00:10:31.279><c> constructor</c><00:10:31.920><c> here</c><00:10:32.399><c> that</c><00:10:32.640><c> may</c><00:10:32.800><c> be</c>
+
+00:10:33.030 --> 00:10:33.040 align:start position:0%
+kind of constructor here that may be
+ 
+
+00:10:33.040 --> 00:10:36.550 align:start position:0%
+kind of constructor here that may be
+accepted<00:10:33.920><c> class</c><00:10:34.399><c> a</c><00:10:34.959><c> in</c><00:10:35.200><c> animal</c><00:10:35.760><c> food</c><00:10:36.079><c> when</c><00:10:36.320><c> we</c>
+
+00:10:36.550 --> 00:10:36.560 align:start position:0%
+accepted class a in animal food when we
+ 
+
+00:10:36.560 --> 00:10:39.030 align:start position:0%
+accepted class a in animal food when we
+override<00:10:37.279><c> the</c><00:10:37.440><c> constructor</c><00:10:38.240><c> we</c><00:10:38.399><c> could</c><00:10:38.640><c> accept</c>
+
+00:10:39.030 --> 00:10:39.040 align:start position:0%
+override the constructor we could accept
+ 
+
+00:10:39.040 --> 00:10:41.269 align:start position:0%
+override the constructor we could accept
+completely<00:10:39.440><c> different</c><00:10:39.839><c> parameters</c><00:10:40.480><c> here</c><00:10:40.959><c> and</c>
+
+00:10:41.269 --> 00:10:41.279 align:start position:0%
+completely different parameters here and
+ 
+
+00:10:41.279 --> 00:10:43.030 align:start position:0%
+completely different parameters here and
+this<00:10:41.519><c> would</c><00:10:41.760><c> work</c><00:10:42.000><c> as</c><00:10:42.160><c> you</c><00:10:42.240><c> can</c><00:10:42.399><c> see</c><00:10:42.560><c> this</c><00:10:42.800><c> does</c>
+
+00:10:43.030 --> 00:10:43.040 align:start position:0%
+this would work as you can see this does
+ 
+
+00:10:43.040 --> 00:10:45.590 align:start position:0%
+this would work as you can see this does
+not<00:10:43.279><c> follow</c><00:10:43.680><c> the</c><00:10:43.920><c> contravariant</c><00:10:44.880><c> parameter</c>
+
+00:10:45.590 --> 00:10:45.600 align:start position:0%
+not follow the contravariant parameter
+ 
+
+00:10:45.600 --> 00:10:48.310 align:start position:0%
+not follow the contravariant parameter
+type<00:10:46.000><c> rules</c><00:10:46.560><c> this</c><00:10:46.800><c> works</c><00:10:47.200><c> in</c><00:10:47.360><c> php</c><00:10:48.000><c> we</c><00:10:48.160><c> just</c>
+
+00:10:48.310 --> 00:10:48.320 align:start position:0%
+type rules this works in php we just
+ 
+
+00:10:48.320 --> 00:10:50.150 align:start position:0%
+type rules this works in php we just
+have<00:10:48.480><c> to</c><00:10:48.640><c> make</c><00:10:48.880><c> sure</c><00:10:49.200><c> that</c><00:10:49.360><c> if</c><00:10:49.519><c> you're</c><00:10:49.760><c> calling</c>
+
+00:10:50.150 --> 00:10:50.160 align:start position:0%
+have to make sure that if you're calling
+ 
+
+00:10:50.160 --> 00:10:51.990 align:start position:0%
+have to make sure that if you're calling
+parent<00:10:50.560><c> construct</c><00:10:51.120><c> you're</c><00:10:51.360><c> passing</c><00:10:51.839><c> the</c>
+
+00:10:51.990 --> 00:10:52.000 align:start position:0%
+parent construct you're passing the
+ 
+
+00:10:52.000 --> 00:10:53.910 align:start position:0%
+parent construct you're passing the
+proper<00:10:52.640><c> argument</c><00:10:53.200><c> in</c><00:10:53.279><c> here</c><00:10:53.519><c> so</c><00:10:53.680><c> you</c><00:10:53.760><c> would</c>
+
+00:10:53.910 --> 00:10:53.920 align:start position:0%
+proper argument in here so you would
+ 
+
+00:10:53.920 --> 00:10:56.150 align:start position:0%
+proper argument in here so you would
+need<00:10:54.079><c> to</c><00:10:54.160><c> do</c><00:10:54.320><c> something</c><00:10:54.720><c> like</c><00:10:55.040><c> new</c><00:10:55.360><c> a</c><00:10:55.760><c> or</c>
+
+00:10:56.150 --> 00:10:56.160 align:start position:0%
+need to do something like new a or
+ 
+
+00:10:56.160 --> 00:10:59.350 align:start position:0%
+need to do something like new a or
+accept<00:10:56.720><c> the</c><00:10:57.040><c> a</c><00:10:57.440><c> object</c><00:10:58.000><c> in</c><00:10:58.240><c> the</c><00:10:58.720><c> constructor</c>
+
+00:10:59.350 --> 00:10:59.360 align:start position:0%
+accept the a object in the constructor
+ 
+
+00:10:59.360 --> 00:11:01.350 align:start position:0%
+accept the a object in the constructor
+of<00:10:59.440><c> the</c><00:10:59.600><c> child</c><00:11:00.000><c> class</c><00:11:00.320><c> as</c><00:11:00.399><c> well</c><00:11:00.720><c> another</c><00:11:01.120><c> thing</c>
+
+00:11:01.350 --> 00:11:01.360 align:start position:0%
+of the child class as well another thing
+ 
+
+00:11:01.360 --> 00:11:03.829 align:start position:0%
+of the child class as well another thing
+to<00:11:01.519><c> know</c><00:11:02.000><c> is</c><00:11:02.320><c> about</c><00:11:02.720><c> the</c><00:11:03.200><c> new</c><00:11:03.440><c> things</c><00:11:03.680><c> that</c>
+
+00:11:03.829 --> 00:11:03.839 align:start position:0%
+to know is about the new things that
+ 
+
+00:11:03.839 --> 00:11:07.190 align:start position:0%
+to know is about the new things that
+were<00:11:04.000><c> introduced</c><00:11:04.560><c> in</c><00:11:04.640><c> php</c><00:11:05.200><c> 8.0</c><00:11:06.079><c> and</c><00:11:06.240><c> 8.1</c><00:11:07.040><c> and</c>
+
+00:11:07.190 --> 00:11:07.200 align:start position:0%
+were introduced in php 8.0 and 8.1 and
+ 
+
+00:11:07.200 --> 00:11:09.910 align:start position:0%
+were introduced in php 8.0 and 8.1 and
+those<00:11:07.519><c> are</c><00:11:07.760><c> union</c><00:11:08.399><c> and</c><00:11:08.640><c> intersection</c><00:11:09.360><c> types</c>
+
+00:11:09.910 --> 00:11:09.920 align:start position:0%
+those are union and intersection types
+ 
+
+00:11:09.920 --> 00:11:11.990 align:start position:0%
+those are union and intersection types
+if<00:11:10.079><c> you're</c><00:11:10.320><c> using</c><00:11:10.640><c> union</c><00:11:11.120><c> types</c><00:11:11.519><c> in</c><00:11:11.680><c> base</c>
+
+00:11:11.990 --> 00:11:12.000 align:start position:0%
+if you're using union types in base
+ 
+
+00:11:12.000 --> 00:11:14.069 align:start position:0%
+if you're using union types in base
+class<00:11:12.399><c> when</c><00:11:12.560><c> you</c><00:11:12.720><c> remove</c><00:11:13.200><c> a</c><00:11:13.360><c> type</c><00:11:13.839><c> while</c>
+
+00:11:14.069 --> 00:11:14.079 align:start position:0%
+class when you remove a type while
+ 
+
+00:11:14.079 --> 00:11:16.310 align:start position:0%
+class when you remove a type while
+overwriting<00:11:14.800><c> that</c><00:11:14.959><c> method</c><00:11:15.360><c> in</c><00:11:15.519><c> a</c><00:11:15.600><c> child</c><00:11:15.920><c> class</c>
+
+00:11:16.310 --> 00:11:16.320 align:start position:0%
+overwriting that method in a child class
+ 
+
+00:11:16.320 --> 00:11:18.630 align:start position:0%
+overwriting that method in a child class
+it<00:11:16.480><c> means</c><00:11:16.800><c> it's</c><00:11:17.040><c> covariant</c><00:11:17.839><c> because</c><00:11:18.320><c> it</c><00:11:18.480><c> is</c>
+
+00:11:18.630 --> 00:11:18.640 align:start position:0%
+it means it's covariant because it is
+ 
+
+00:11:18.640 --> 00:11:20.550 align:start position:0%
+it means it's covariant because it is
+going<00:11:18.959><c> from</c><00:11:19.279><c> less</c><00:11:19.519><c> specific</c><00:11:20.079><c> to</c><00:11:20.320><c> more</c>
+
+00:11:20.550 --> 00:11:20.560 align:start position:0%
+going from less specific to more
+ 
+
+00:11:20.560 --> 00:11:23.030 align:start position:0%
+going from less specific to more
+specific<00:11:21.360><c> same</c><00:11:21.600><c> applies</c><00:11:22.079><c> to</c><00:11:22.320><c> intersections</c>
+
+00:11:23.030 --> 00:11:23.040 align:start position:0%
+specific same applies to intersections
+ 
+
+00:11:23.040 --> 00:11:24.949 align:start position:0%
+specific same applies to intersections
+but<00:11:23.279><c> instead</c><00:11:23.600><c> of</c><00:11:23.760><c> removing</c><00:11:24.240><c> a</c><00:11:24.399><c> type</c><00:11:24.720><c> it</c>
+
+00:11:24.949 --> 00:11:24.959 align:start position:0%
+but instead of removing a type it
+ 
+
+00:11:24.959 --> 00:11:27.509 align:start position:0%
+but instead of removing a type it
+applies<00:11:25.519><c> when</c><00:11:25.760><c> a</c><00:11:25.920><c> type</c><00:11:26.320><c> is</c><00:11:26.560><c> added</c><00:11:27.040><c> because</c><00:11:27.360><c> it</c>
+
+00:11:27.509 --> 00:11:27.519 align:start position:0%
+applies when a type is added because it
+ 
+
+00:11:27.519 --> 00:11:29.269 align:start position:0%
+applies when a type is added because it
+is<00:11:27.600><c> going</c><00:11:27.920><c> from</c><00:11:28.160><c> less</c><00:11:28.399><c> specific</c><00:11:28.880><c> to</c><00:11:29.040><c> more</c>
+
+00:11:29.269 --> 00:11:29.279 align:start position:0%
+is going from less specific to more
+ 
+
+00:11:29.279 --> 00:11:31.750 align:start position:0%
+is going from less specific to more
+specific<00:11:29.920><c> when</c><00:11:30.240><c> additional</c><00:11:30.800><c> types</c><00:11:31.200><c> are</c><00:11:31.360><c> added</c>
+
+00:11:31.750 --> 00:11:31.760 align:start position:0%
+specific when additional types are added
+ 
+
+00:11:31.760 --> 00:11:33.670 align:start position:0%
+specific when additional types are added
+in<00:11:31.920><c> overwritten</c><00:11:32.480><c> method</c><00:11:32.800><c> returns</c><00:11:33.440><c> since</c>
+
+00:11:33.670 --> 00:11:33.680 align:start position:0%
+in overwritten method returns since
+ 
+
+00:11:33.680 --> 00:11:35.910 align:start position:0%
+in overwritten method returns since
+you're<00:11:34.000><c> narrowing</c><00:11:34.560><c> down</c><00:11:34.880><c> the</c><00:11:35.040><c> type</c><00:11:35.600><c> contra</c>
+
+00:11:35.910 --> 00:11:35.920 align:start position:0%
+you're narrowing down the type contra
+ 
+
+00:11:35.920 --> 00:11:37.910 align:start position:0%
+you're narrowing down the type contra
+variance<00:11:36.399><c> would</c><00:11:36.560><c> be</c><00:11:36.720><c> the</c><00:11:36.959><c> opposite</c><00:11:37.519><c> where</c><00:11:37.760><c> it</c>
+
+00:11:37.910 --> 00:11:37.920 align:start position:0%
+variance would be the opposite where it
+ 
+
+00:11:37.920 --> 00:11:40.150 align:start position:0%
+variance would be the opposite where it
+goes<00:11:38.240><c> from</c><00:11:38.480><c> more</c><00:11:38.720><c> specific</c><00:11:39.120><c> to</c><00:11:39.279><c> less</c><00:11:39.519><c> specific</c>
+
+00:11:40.150 --> 00:11:40.160 align:start position:0%
+goes from more specific to less specific
+ 
+
+00:11:40.160 --> 00:11:42.150 align:start position:0%
+goes from more specific to less specific
+so<00:11:40.320><c> adding</c><00:11:40.720><c> an</c><00:11:40.800><c> union</c><00:11:41.200><c> type</c><00:11:41.519><c> in</c><00:11:41.680><c> overridden</c>
+
+00:11:42.150 --> 00:11:42.160 align:start position:0%
+so adding an union type in overridden
+ 
+
+00:11:42.160 --> 00:11:44.150 align:start position:0%
+so adding an union type in overridden
+method<00:11:42.480><c> parameter</c><00:11:43.120><c> would</c><00:11:43.279><c> be</c><00:11:43.440><c> one</c><00:11:43.680><c> example</c>
+
+00:11:44.150 --> 00:11:44.160 align:start position:0%
+method parameter would be one example
+ 
+
+00:11:44.160 --> 00:11:45.990 align:start position:0%
+method parameter would be one example
+removing<00:11:44.640><c> intersection</c><00:11:45.360><c> type</c><00:11:45.600><c> from</c><00:11:45.839><c> an</c>
+
+00:11:45.990 --> 00:11:46.000 align:start position:0%
+removing intersection type from an
+ 
+
+00:11:46.000 --> 00:11:47.910 align:start position:0%
+removing intersection type from an
+overridden<00:11:46.560><c> methods</c><00:11:46.959><c> parameter</c><00:11:47.600><c> would</c><00:11:47.760><c> be</c>
+
+00:11:47.910 --> 00:11:47.920 align:start position:0%
+overridden methods parameter would be
+ 
+
+00:11:47.920 --> 00:11:49.509 align:start position:0%
+overridden methods parameter would be
+another<00:11:48.320><c> one</c><00:11:48.560><c> last</c><00:11:48.800><c> thing</c><00:11:48.959><c> i</c><00:11:49.120><c> want</c><00:11:49.279><c> to</c><00:11:49.360><c> talk</c>
+
+00:11:49.509 --> 00:11:49.519 align:start position:0%
+another one last thing i want to talk
+ 
+
+00:11:49.519 --> 00:11:51.670 align:start position:0%
+another one last thing i want to talk
+about<00:11:49.839><c> before</c><00:11:50.160><c> we</c><00:11:50.240><c> wrap</c><00:11:50.560><c> up</c><00:11:50.639><c> this</c><00:11:50.880><c> video</c><00:11:51.440><c> is</c>
+
+00:11:51.670 --> 00:11:51.680 align:start position:0%
+about before we wrap up this video is
+ 
+
+00:11:51.680 --> 00:11:53.910 align:start position:0%
+about before we wrap up this video is
+lisk<00:11:52.000><c> of</c><00:11:52.160><c> substitution</c><00:11:52.959><c> principle</c><00:11:53.519><c> which</c><00:11:53.760><c> is</c>
+
+00:11:53.910 --> 00:11:53.920 align:start position:0%
+lisk of substitution principle which is
+ 
+
+00:11:53.920 --> 00:11:56.550 align:start position:0%
+lisk of substitution principle which is
+one<00:11:54.160><c> of</c><00:11:54.320><c> the</c><00:11:54.560><c> solid</c><00:11:55.040><c> principles</c><00:11:55.600><c> the</c><00:11:55.839><c> letter</c><00:11:56.240><c> l</c>
+
+00:11:56.550 --> 00:11:56.560 align:start position:0%
+one of the solid principles the letter l
+ 
+
+00:11:56.560 --> 00:11:58.870 align:start position:0%
+one of the solid principles the letter l
+to<00:11:56.720><c> be</c><00:11:56.959><c> more</c><00:11:57.120><c> specific</c><00:11:57.760><c> and</c><00:11:57.920><c> no</c><00:11:58.160><c> pun</c><00:11:58.399><c> intended</c>
+
+00:11:58.870 --> 00:11:58.880 align:start position:0%
+to be more specific and no pun intended
+ 
+
+00:11:58.880 --> 00:12:01.190 align:start position:0%
+to be more specific and no pun intended
+here<00:11:59.200><c> lisco</c><00:11:59.600><c> substitution</c><00:12:00.320><c> principle</c><00:12:00.800><c> states</c>
+
+00:12:01.190 --> 00:12:01.200 align:start position:0%
+here lisco substitution principle states
+ 
+
+00:12:01.200 --> 00:12:03.829 align:start position:0%
+here lisco substitution principle states
+that<00:12:01.519><c> an</c><00:12:01.680><c> object</c><00:12:02.240><c> and</c><00:12:02.399><c> a</c><00:12:02.480><c> sub-object</c><00:12:03.440><c> so</c><00:12:03.680><c> a</c>
+
+00:12:03.829 --> 00:12:03.839 align:start position:0%
+that an object and a sub-object so a
+ 
+
+00:12:03.839 --> 00:12:05.829 align:start position:0%
+that an object and a sub-object so a
+class<00:12:04.320><c> and</c><00:12:04.480><c> a</c><00:12:04.560><c> sub-class</c><00:12:05.360><c> must</c><00:12:05.600><c> be</c>
+
+00:12:05.829 --> 00:12:05.839 align:start position:0%
+class and a sub-class must be
+ 
+
+00:12:05.839 --> 00:12:07.910 align:start position:0%
+class and a sub-class must be
+interchangeable<00:12:06.800><c> without</c><00:12:07.279><c> breaking</c><00:12:07.760><c> the</c>
+
+00:12:07.910 --> 00:12:07.920 align:start position:0%
+interchangeable without breaking the
+ 
+
+00:12:07.920 --> 00:12:10.949 align:start position:0%
+interchangeable without breaking the
+code<00:12:08.399><c> when</c><00:12:08.639><c> lsp</c><00:12:09.360><c> is</c><00:12:09.519><c> applied</c><00:12:10.160><c> properly</c><00:12:10.800><c> it</c>
+
+00:12:10.949 --> 00:12:10.959 align:start position:0%
+code when lsp is applied properly it
+ 
+
+00:12:10.959 --> 00:12:12.949 align:start position:0%
+code when lsp is applied properly it
+gives<00:12:11.279><c> us</c><00:12:11.440><c> protection</c><00:12:12.079><c> against</c><00:12:12.560><c> using</c>
+
+00:12:12.949 --> 00:12:12.959 align:start position:0%
+gives us protection against using
+ 
+
+00:12:12.959 --> 00:12:15.430 align:start position:0%
+gives us protection against using
+inheritance<00:12:13.760><c> the</c><00:12:14.000><c> wrong</c><00:12:14.240><c> way</c><00:12:14.639><c> because</c><00:12:15.040><c> if</c><00:12:15.200><c> we</c>
+
+00:12:15.430 --> 00:12:15.440 align:start position:0%
+inheritance the wrong way because if we
+ 
+
+00:12:15.440 --> 00:12:17.670 align:start position:0%
+inheritance the wrong way because if we
+extend<00:12:15.839><c> the</c><00:12:16.000><c> class</c><00:12:16.480><c> and</c><00:12:16.639><c> then</c><00:12:16.880><c> start</c><00:12:17.200><c> changing</c>
+
+00:12:17.670 --> 00:12:17.680 align:start position:0%
+extend the class and then start changing
+ 
+
+00:12:17.680 --> 00:12:19.750 align:start position:0%
+extend the class and then start changing
+things<00:12:18.000><c> around</c><00:12:18.480><c> in</c><00:12:18.560><c> the</c><00:12:18.720><c> child</c><00:12:19.120><c> class</c><00:12:19.519><c> like</c>
+
+00:12:19.750 --> 00:12:19.760 align:start position:0%
+things around in the child class like
+ 
+
+00:12:19.760 --> 00:12:21.990 align:start position:0%
+things around in the child class like
+override<00:12:20.320><c> methods</c><00:12:20.800><c> and</c><00:12:20.959><c> so</c><00:12:21.120><c> on</c><00:12:21.440><c> and</c><00:12:21.680><c> change</c>
+
+00:12:21.990 --> 00:12:22.000 align:start position:0%
+override methods and so on and change
+ 
+
+00:12:22.000 --> 00:12:24.150 align:start position:0%
+override methods and so on and change
+the<00:12:22.240><c> types</c><00:12:22.720><c> here</c><00:12:22.959><c> and</c><00:12:23.120><c> there</c><00:12:23.440><c> and</c><00:12:23.680><c> add</c><00:12:23.920><c> more</c>
+
+00:12:24.150 --> 00:12:24.160 align:start position:0%
+the types here and there and add more
+ 
+
+00:12:24.160 --> 00:12:26.470 align:start position:0%
+the types here and there and add more
+methods<00:12:24.720><c> and</c><00:12:25.120><c> kind</c><00:12:25.279><c> of</c><00:12:25.440><c> like</c><00:12:25.680><c> diverge</c><00:12:26.320><c> from</c>
+
+00:12:26.470 --> 00:12:26.480 align:start position:0%
+methods and kind of like diverge from
+ 
+
+00:12:26.480 --> 00:12:28.870 align:start position:0%
+methods and kind of like diverge from
+the<00:12:26.720><c> actual</c><00:12:27.360><c> inheritance</c><00:12:28.240><c> which</c><00:12:28.480><c> would</c><00:12:28.720><c> end</c>
+
+00:12:28.870 --> 00:12:28.880 align:start position:0%
+the actual inheritance which would end
+ 
+
+00:12:28.880 --> 00:12:31.269 align:start position:0%
+the actual inheritance which would end
+up<00:12:29.040><c> breaking</c><00:12:29.440><c> the</c><00:12:29.600><c> liskov's</c><00:12:30.240><c> principle</c><00:12:30.959><c> then</c>
+
+00:12:31.269 --> 00:12:31.279 align:start position:0%
+up breaking the liskov's principle then
+ 
+
+00:12:31.279 --> 00:12:33.590 align:start position:0%
+up breaking the liskov's principle then
+we<00:12:31.440><c> are</c><00:12:31.760><c> using</c><00:12:32.160><c> the</c><00:12:32.320><c> inheritance</c><00:12:33.040><c> in</c><00:12:33.200><c> a</c><00:12:33.279><c> wrong</c>
+
+00:12:33.590 --> 00:12:33.600 align:start position:0%
+we are using the inheritance in a wrong
+ 
+
+00:12:33.600 --> 00:12:36.069 align:start position:0%
+we are using the inheritance in a wrong
+way<00:12:34.000><c> and</c><00:12:34.240><c> probably</c><00:12:34.959><c> it</c><00:12:35.120><c> would</c><00:12:35.279><c> be</c><00:12:35.519><c> better</c><00:12:35.839><c> to</c>
+
+00:12:36.069 --> 00:12:36.079 align:start position:0%
+way and probably it would be better to
+ 
+
+00:12:36.079 --> 00:12:37.829 align:start position:0%
+way and probably it would be better to
+use<00:12:36.320><c> a</c><00:12:36.399><c> different</c><00:12:36.800><c> strategy</c><00:12:37.440><c> like</c>
+
+00:12:37.829 --> 00:12:37.839 align:start position:0%
+use a different strategy like
+ 
+
+00:12:37.839 --> 00:12:39.990 align:start position:0%
+use a different strategy like
+composition<00:12:38.639><c> instead</c><00:12:38.880><c> of</c><00:12:39.040><c> inheritance</c><00:12:39.839><c> let's</c>
+
+00:12:39.990 --> 00:12:40.000 align:start position:0%
+composition instead of inheritance let's
+ 
+
+00:12:40.000 --> 00:12:41.829 align:start position:0%
+composition instead of inheritance let's
+look<00:12:40.240><c> at</c><00:12:40.320><c> the</c><00:12:40.399><c> contravariant</c><00:12:41.200><c> example</c><00:12:41.680><c> one</c>
+
+00:12:41.829 --> 00:12:41.839 align:start position:0%
+look at the contravariant example one
+ 
+
+00:12:41.839 --> 00:12:43.750 align:start position:0%
+look at the contravariant example one
+more<00:12:42.079><c> time</c><00:12:42.399><c> so</c><00:12:42.639><c> we're</c><00:12:42.880><c> going</c><00:12:43.120><c> to</c><00:12:43.279><c> switch</c><00:12:43.600><c> to</c>
+
+00:12:43.750 --> 00:12:43.760 align:start position:0%
+more time so we're going to switch to
+ 
+
+00:12:43.760 --> 00:12:46.310 align:start position:0%
+more time so we're going to switch to
+the<00:12:43.920><c> animal</c><00:12:44.320><c> class</c><00:12:44.720><c> here</c><00:12:45.200><c> and</c><00:12:45.519><c> the</c><00:12:45.680><c> dog</c><00:12:45.920><c> class</c>
+
+00:12:46.310 --> 00:12:46.320 align:start position:0%
+the animal class here and the dog class
+ 
+
+00:12:46.320 --> 00:12:48.470 align:start position:0%
+the animal class here and the dog class
+so<00:12:46.399><c> i'm</c><00:12:46.560><c> going</c><00:12:46.720><c> to</c><00:12:46.880><c> open</c><00:12:47.120><c> the</c><00:12:47.279><c> dog</c><00:12:47.839><c> in</c><00:12:48.000><c> this</c>
+
+00:12:48.470 --> 00:12:48.480 align:start position:0%
+so i'm going to open the dog in this
+ 
+
+00:12:48.480 --> 00:12:50.870 align:start position:0%
+so i'm going to open the dog in this
+section<00:12:48.880><c> here</c><00:12:49.120><c> so</c><00:12:49.360><c> that</c><00:12:49.760><c> it's</c><00:12:49.920><c> easier</c><00:12:50.320><c> to</c><00:12:50.480><c> see</c>
+
+00:12:50.870 --> 00:12:50.880 align:start position:0%
+section here so that it's easier to see
+ 
+
+00:12:50.880 --> 00:12:53.110 align:start position:0%
+section here so that it's easier to see
+so<00:12:51.120><c> again</c><00:12:51.519><c> we</c><00:12:51.680><c> have</c><00:12:52.000><c> a</c><00:12:52.079><c> contravariant</c>
+
+00:12:53.110 --> 00:12:53.120 align:start position:0%
+so again we have a contravariant
+ 
+
+00:12:53.120 --> 00:12:55.509 align:start position:0%
+so again we have a contravariant
+parameter<00:12:53.680><c> type</c><00:12:54.000><c> here</c><00:12:54.320><c> we're</c><00:12:54.639><c> going</c><00:12:55.040><c> from</c>
+
+00:12:55.509 --> 00:12:55.519 align:start position:0%
+parameter type here we're going from
+ 
+
+00:12:55.519 --> 00:12:58.150 align:start position:0%
+parameter type here we're going from
+more<00:12:55.760><c> specific</c><00:12:56.399><c> to</c><00:12:56.800><c> less</c><00:12:57.040><c> specific</c><00:12:57.760><c> now</c><00:12:57.920><c> the</c>
+
+00:12:58.150 --> 00:12:58.160 align:start position:0%
+more specific to less specific now the
+ 
+
+00:12:58.160 --> 00:13:00.870 align:start position:0%
+more specific to less specific now the
+question<00:12:58.639><c> is</c><00:12:59.040><c> is</c><00:12:59.279><c> this</c><00:12:59.600><c> type</c><00:13:00.079><c> safe</c><00:13:00.560><c> and</c><00:13:00.639><c> the</c>
+
+00:13:00.870 --> 00:13:00.880 align:start position:0%
+question is is this type safe and the
+ 
+
+00:13:00.880 --> 00:13:03.430 align:start position:0%
+question is is this type safe and the
+answer<00:13:01.279><c> which</c><00:13:01.519><c> we've</c><00:13:01.760><c> already</c><00:13:02.240><c> tested</c><00:13:02.800><c> is</c><00:13:03.040><c> yes</c>
+
+00:13:03.430 --> 00:13:03.440 align:start position:0%
+answer which we've already tested is yes
+ 
+
+00:13:03.440 --> 00:13:05.829 align:start position:0%
+answer which we've already tested is yes
+because<00:13:03.839><c> it</c><00:13:04.079><c> works</c><00:13:04.480><c> the</c><00:13:04.639><c> parameter</c><00:13:05.279><c> type</c><00:13:05.600><c> is</c>
+
+00:13:05.829 --> 00:13:05.839 align:start position:0%
+because it works the parameter type is
+ 
+
+00:13:05.839 --> 00:13:08.150 align:start position:0%
+because it works the parameter type is
+contravariant<00:13:06.800><c> and</c><00:13:06.880><c> therefore</c><00:13:07.519><c> it's</c><00:13:07.839><c> safe</c>
+
+00:13:08.150 --> 00:13:08.160 align:start position:0%
+contravariant and therefore it's safe
+ 
+
+00:13:08.160 --> 00:13:10.870 align:start position:0%
+contravariant and therefore it's safe
+now<00:13:08.480><c> where</c><00:13:08.639><c> does</c><00:13:08.959><c> lsp</c><00:13:09.519><c> play</c><00:13:09.760><c> a</c><00:13:09.920><c> role</c><00:13:10.240><c> here</c><00:13:10.720><c> if</c>
+
+00:13:10.870 --> 00:13:10.880 align:start position:0%
+now where does lsp play a role here if
+ 
+
+00:13:10.880 --> 00:13:13.670 align:start position:0%
+now where does lsp play a role here if
+we<00:13:11.120><c> open</c><00:13:11.360><c> the</c><00:13:11.720><c> index.php</c><00:13:12.800><c> here</c><00:13:13.120><c> where</c><00:13:13.360><c> we</c><00:13:13.519><c> are</c>
+
+00:13:13.670 --> 00:13:13.680 align:start position:0%
+we open the index.php here where we are
+ 
+
+00:13:13.680 --> 00:13:15.670 align:start position:0%
+we open the index.php here where we are
+using<00:13:14.000><c> the</c><00:13:14.160><c> food</c><00:13:14.480><c> objects</c><00:13:14.880><c> and</c><00:13:14.959><c> if</c><00:13:15.120><c> we</c><00:13:15.279><c> look</c><00:13:15.519><c> at</c>
+
+00:13:15.670 --> 00:13:15.680 align:start position:0%
+using the food objects and if we look at
+ 
+
+00:13:15.680 --> 00:13:17.750 align:start position:0%
+using the food objects and if we look at
+this<00:13:15.920><c> section</c><00:13:16.320><c> where</c><00:13:16.560><c> we</c><00:13:16.720><c> are</c><00:13:16.959><c> creating</c><00:13:17.360><c> a</c><00:13:17.440><c> new</c>
+
+00:13:17.750 --> 00:13:17.760 align:start position:0%
+this section where we are creating a new
+ 
+
+00:13:17.760 --> 00:13:20.150 align:start position:0%
+this section where we are creating a new
+food<00:13:18.000><c> object</c><00:13:18.399><c> and</c><00:13:18.560><c> we</c><00:13:18.800><c> pass</c><00:13:19.120><c> it</c><00:13:19.360><c> to</c><00:13:19.600><c> the</c><00:13:19.839><c> eat</c>
+
+00:13:20.150 --> 00:13:20.160 align:start position:0%
+food object and we pass it to the eat
+ 
+
+00:13:20.160 --> 00:13:23.110 align:start position:0%
+food object and we pass it to the eat
+method<00:13:20.560><c> on</c><00:13:20.720><c> the</c><00:13:20.959><c> dog</c><00:13:21.360><c> object</c><00:13:21.920><c> we</c><00:13:22.079><c> are</c><00:13:22.320><c> able</c><00:13:22.639><c> to</c>
+
+00:13:23.110 --> 00:13:23.120 align:start position:0%
+method on the dog object we are able to
+ 
+
+00:13:23.120 --> 00:13:25.990 align:start position:0%
+method on the dog object we are able to
+swap<00:13:23.600><c> this</c><00:13:23.920><c> out</c><00:13:24.240><c> and</c><00:13:24.399><c> substitute</c><00:13:25.120><c> it</c><00:13:25.279><c> with</c><00:13:25.600><c> any</c>
+
+00:13:25.990 --> 00:13:26.000 align:start position:0%
+swap this out and substitute it with any
+ 
+
+00:13:26.000 --> 00:13:29.350 align:start position:0%
+swap this out and substitute it with any
+other<00:13:26.399><c> instance</c><00:13:27.200><c> of</c><00:13:27.680><c> food</c><00:13:28.079><c> class</c><00:13:28.720><c> which</c><00:13:29.040><c> means</c>
+
+00:13:29.350 --> 00:13:29.360 align:start position:0%
+other instance of food class which means
+ 
+
+00:13:29.360 --> 00:13:32.069 align:start position:0%
+other instance of food class which means
+that<00:13:29.680><c> we</c><00:13:29.839><c> could</c><00:13:30.160><c> simply</c><00:13:30.880><c> take</c><00:13:31.120><c> this</c><00:13:31.360><c> out</c><00:13:31.839><c> and</c>
+
+00:13:32.069 --> 00:13:32.079 align:start position:0%
+that we could simply take this out and
+ 
+
+00:13:32.079 --> 00:13:34.949 align:start position:0%
+that we could simply take this out and
+pass<00:13:32.720><c> cat</c><00:13:33.040><c> food</c><00:13:33.519><c> and</c><00:13:33.680><c> this</c><00:13:33.920><c> would</c><00:13:34.160><c> still</c><00:13:34.480><c> work</c>
+
+00:13:34.949 --> 00:13:34.959 align:start position:0%
+pass cat food and this would still work
+ 
+
+00:13:34.959 --> 00:13:37.509 align:start position:0%
+pass cat food and this would still work
+if<00:13:35.120><c> we</c><00:13:35.360><c> run</c><00:13:35.519><c> the</c><00:13:35.680><c> code</c><00:13:36.240><c> everything</c><00:13:36.880><c> works</c><00:13:37.279><c> as</c>
+
+00:13:37.509 --> 00:13:37.519 align:start position:0%
+if we run the code everything works as
+ 
+
+00:13:37.519 --> 00:13:39.990 align:start position:0%
+if we run the code everything works as
+expected<00:13:38.160><c> on</c><00:13:38.240><c> the</c><00:13:38.399><c> other</c><00:13:38.639><c> hand</c><00:13:39.040><c> if</c><00:13:39.360><c> php</c>
+
+00:13:39.990 --> 00:13:40.000 align:start position:0%
+expected on the other hand if php
+ 
+
+00:13:40.000 --> 00:13:42.470 align:start position:0%
+expected on the other hand if php
+supported<00:13:40.639><c> covariant</c><00:13:41.440><c> parameter</c><00:13:42.079><c> types</c>
+
+00:13:42.470 --> 00:13:42.480 align:start position:0%
+supported covariant parameter types
+ 
+
+00:13:42.480 --> 00:13:44.550 align:start position:0%
+supported covariant parameter types
+where<00:13:42.639><c> we</c><00:13:42.800><c> went</c><00:13:43.120><c> from</c><00:13:43.519><c> less</c><00:13:43.760><c> specific</c><00:13:44.160><c> to</c><00:13:44.399><c> more</c>
+
+00:13:44.550 --> 00:13:44.560 align:start position:0%
+where we went from less specific to more
+ 
+
+00:13:44.560 --> 00:13:46.710 align:start position:0%
+where we went from less specific to more
+specific<00:13:45.279><c> in</c><00:13:45.440><c> which</c><00:13:45.680><c> case</c><00:13:46.000><c> we</c><00:13:46.160><c> would</c><00:13:46.480><c> have</c>
+
+00:13:46.710 --> 00:13:46.720 align:start position:0%
+specific in which case we would have
+ 
+
+00:13:46.720 --> 00:13:49.110 align:start position:0%
+specific in which case we would have
+this<00:13:47.120><c> animal</c><00:13:47.600><c> food</c><00:13:48.079><c> and</c><00:13:48.240><c> we</c><00:13:48.399><c> would</c><00:13:48.639><c> have</c><00:13:49.040><c> on</c>
+
+00:13:49.110 --> 00:13:49.120 align:start position:0%
+this animal food and we would have on
+ 
+
+00:13:49.120 --> 00:13:52.150 align:start position:0%
+this animal food and we would have on
+the<00:13:49.279><c> animal</c><00:13:49.839><c> class</c><00:13:50.480><c> as</c><00:13:50.720><c> the</c><00:13:50.959><c> food</c><00:13:51.519><c> we're</c><00:13:51.839><c> going</c>
+
+00:13:52.150 --> 00:13:52.160 align:start position:0%
+the animal class as the food we're going
+ 
+
+00:13:52.160 --> 00:13:54.069 align:start position:0%
+the animal class as the food we're going
+from<00:13:52.399><c> less</c><00:13:52.639><c> specific</c><00:13:53.120><c> to</c><00:13:53.279><c> more</c><00:13:53.519><c> specific</c>
+
+00:13:54.069 --> 00:13:54.079 align:start position:0%
+from less specific to more specific
+ 
+
+00:13:54.079 --> 00:13:56.550 align:start position:0%
+from less specific to more specific
+which<00:13:54.320><c> is</c><00:13:54.560><c> covariant</c><00:13:55.440><c> parameter</c><00:13:56.000><c> types</c><00:13:56.399><c> and</c>
+
+00:13:56.550 --> 00:13:56.560 align:start position:0%
+which is covariant parameter types and
+ 
+
+00:13:56.560 --> 00:13:57.910 align:start position:0%
+which is covariant parameter types and
+as<00:13:56.720><c> i</c><00:13:56.800><c> mentioned</c><00:13:57.199><c> before</c><00:13:57.440><c> this</c><00:13:57.680><c> is</c><00:13:57.760><c> not</c>
+
+00:13:57.910 --> 00:13:57.920 align:start position:0%
+as i mentioned before this is not
+ 
+
+00:13:57.920 --> 00:14:00.389 align:start position:0%
+as i mentioned before this is not
+supported<00:13:58.480><c> in</c><00:13:58.639><c> php</c><00:13:59.279><c> and</c><00:13:59.440><c> it</c><00:13:59.600><c> throws</c><00:13:59.839><c> an</c><00:14:00.079><c> error</c>
+
+00:14:00.389 --> 00:14:00.399 align:start position:0%
+supported in php and it throws an error
+ 
+
+00:14:00.399 --> 00:14:03.189 align:start position:0%
+supported in php and it throws an error
+but<00:14:00.639><c> if</c><00:14:00.880><c> it</c><00:14:01.120><c> were</c><00:14:01.440><c> supported</c><00:14:02.000><c> in</c><00:14:02.160><c> php</c><00:14:02.959><c> this</c>
+
+00:14:03.189 --> 00:14:03.199 align:start position:0%
+but if it were supported in php this
+ 
+
+00:14:03.199 --> 00:14:05.910 align:start position:0%
+but if it were supported in php this
+would<00:14:03.519><c> kind</c><00:14:03.760><c> of</c><00:14:04.000><c> break</c><00:14:04.480><c> the</c><00:14:04.720><c> lsp</c><00:14:05.519><c> because</c><00:14:05.760><c> we</c>
+
+00:14:05.910 --> 00:14:05.920 align:start position:0%
+would kind of break the lsp because we
+ 
+
+00:14:05.920 --> 00:14:08.150 align:start position:0%
+would kind of break the lsp because we
+are<00:14:06.000><c> no</c><00:14:06.240><c> longer</c><00:14:06.720><c> able</c><00:14:07.040><c> to</c><00:14:07.279><c> substitute</c><00:14:08.000><c> the</c>
+
+00:14:08.150 --> 00:14:08.160 align:start position:0%
+are no longer able to substitute the
+ 
+
+00:14:08.160 --> 00:14:10.550 align:start position:0%
+are no longer able to substitute the
+food<00:14:08.480><c> object</c><00:14:08.959><c> right</c><00:14:09.120><c> now</c><00:14:09.360><c> we</c><00:14:09.519><c> are</c><00:14:09.760><c> passing</c><00:14:10.320><c> the</c>
+
+00:14:10.550 --> 00:14:10.560 align:start position:0%
+food object right now we are passing the
+ 
+
+00:14:10.560 --> 00:14:12.389 align:start position:0%
+food object right now we are passing the
+animal<00:14:10.959><c> food</c><00:14:11.279><c> which</c><00:14:11.519><c> in</c><00:14:11.680><c> this</c><00:14:11.839><c> case</c><00:14:12.079><c> would</c>
+
+00:14:12.389 --> 00:14:12.399 align:start position:0%
+animal food which in this case would
+ 
+
+00:14:12.399 --> 00:14:14.629 align:start position:0%
+animal food which in this case would
+pass<00:14:12.800><c> and</c><00:14:12.880><c> work</c><00:14:13.279><c> correctly</c><00:14:13.920><c> but</c><00:14:14.160><c> if</c><00:14:14.240><c> we</c><00:14:14.399><c> were</c>
+
+00:14:14.629 --> 00:14:14.639 align:start position:0%
+pass and work correctly but if we were
+ 
+
+00:14:14.639 --> 00:14:17.509 align:start position:0%
+pass and work correctly but if we were
+to<00:14:14.800><c> substitute</c><00:14:15.440><c> this</c><00:14:15.680><c> and</c><00:14:15.920><c> pass</c><00:14:16.480><c> any</c><00:14:16.959><c> other</c>
+
+00:14:17.509 --> 00:14:17.519 align:start position:0%
+to substitute this and pass any other
+ 
+
+00:14:17.519 --> 00:14:20.069 align:start position:0%
+to substitute this and pass any other
+food<00:14:17.839><c> object</c><00:14:18.240><c> that</c><00:14:18.480><c> extends</c><00:14:19.040><c> the</c><00:14:19.279><c> food</c><00:14:19.680><c> class</c>
+
+00:14:20.069 --> 00:14:20.079 align:start position:0%
+food object that extends the food class
+ 
+
+00:14:20.079 --> 00:14:22.310 align:start position:0%
+food object that extends the food class
+or<00:14:20.320><c> past</c><00:14:20.720><c> the</c><00:14:20.880><c> food</c><00:14:21.199><c> itself</c><00:14:21.680><c> this</c><00:14:21.920><c> would</c><00:14:22.160><c> no</c>
+
+00:14:22.310 --> 00:14:22.320 align:start position:0%
+or past the food itself this would no
+ 
+
+00:14:22.320 --> 00:14:24.710 align:start position:0%
+or past the food itself this would no
+longer<00:14:22.720><c> work</c><00:14:23.199><c> because</c><00:14:23.440><c> the</c><00:14:23.600><c> expected</c><00:14:24.240><c> type</c>
+
+00:14:24.710 --> 00:14:24.720 align:start position:0%
+longer work because the expected type
+ 
+
+00:14:24.720 --> 00:14:27.590 align:start position:0%
+longer work because the expected type
+has<00:14:24.959><c> been</c><00:14:25.279><c> narrowed</c><00:14:25.920><c> down</c><00:14:26.399><c> from</c><00:14:26.639><c> the</c><00:14:26.959><c> general</c>
+
+00:14:27.590 --> 00:14:27.600 align:start position:0%
+has been narrowed down from the general
+ 
+
+00:14:27.600 --> 00:14:31.030 align:start position:0%
+has been narrowed down from the general
+food<00:14:28.000><c> type</c><00:14:28.480><c> to</c><00:14:28.800><c> a</c><00:14:28.959><c> specific</c><00:14:29.760><c> animal</c><00:14:30.320><c> food</c><00:14:30.800><c> and</c>
+
+00:14:31.030 --> 00:14:31.040 align:start position:0%
+food type to a specific animal food and
+ 
+
+00:14:31.040 --> 00:14:33.269 align:start position:0%
+food type to a specific animal food and
+this<00:14:31.279><c> would</c><00:14:31.519><c> break</c><00:14:31.920><c> and</c><00:14:32.079><c> therefore</c><00:14:32.800><c> because</c>
+
+00:14:33.269 --> 00:14:33.279 align:start position:0%
+this would break and therefore because
+ 
+
+00:14:33.279 --> 00:14:35.509 align:start position:0%
+this would break and therefore because
+this<00:14:33.519><c> breaks</c><00:14:34.000><c> it</c><00:14:34.160><c> breaks</c><00:14:34.639><c> the</c><00:14:35.040><c> lisk</c><00:14:35.360><c> of</c>
+
+00:14:35.509 --> 00:14:35.519 align:start position:0%
+this breaks it breaks the lisk of
+ 
+
+00:14:35.519 --> 00:14:38.150 align:start position:0%
+this breaks it breaks the lisk of
+substitution<00:14:36.480><c> principle</c><00:14:37.279><c> now</c><00:14:37.519><c> in</c><00:14:37.600><c> the</c><00:14:37.760><c> case</c>
+
+00:14:38.150 --> 00:14:38.160 align:start position:0%
+substitution principle now in the case
+ 
+
+00:14:38.160 --> 00:14:40.629 align:start position:0%
+substitution principle now in the case
+of<00:14:38.320><c> contravariant</c><00:14:39.360><c> parameter</c><00:14:40.000><c> types</c><00:14:40.320><c> if</c><00:14:40.480><c> we</c>
+
+00:14:40.629 --> 00:14:40.639 align:start position:0%
+of contravariant parameter types if we
+ 
+
+00:14:40.639 --> 00:14:42.550 align:start position:0%
+of contravariant parameter types if we
+change<00:14:40.880><c> this</c><00:14:41.120><c> back</c><00:14:41.360><c> to</c><00:14:41.600><c> animal</c><00:14:42.000><c> food</c><00:14:42.399><c> and</c>
+
+00:14:42.550 --> 00:14:42.560 align:start position:0%
+change this back to animal food and
+ 
+
+00:14:42.560 --> 00:14:45.670 align:start position:0%
+change this back to animal food and
+change<00:14:42.959><c> this</c><00:14:43.199><c> to</c><00:14:43.519><c> food</c><00:14:44.160><c> our</c><00:14:44.639><c> parent</c><00:14:45.120><c> class</c><00:14:45.519><c> or</c>
+
+00:14:45.670 --> 00:14:45.680 align:start position:0%
+change this to food our parent class or
+ 
+
+00:14:45.680 --> 00:14:48.069 align:start position:0%
+change this to food our parent class or
+the<00:14:45.839><c> base</c><00:14:46.160><c> class</c><00:14:46.560><c> states</c><00:14:47.040><c> that</c><00:14:47.440><c> we</c><00:14:47.680><c> need</c><00:14:47.839><c> to</c>
+
+00:14:48.069 --> 00:14:48.079 align:start position:0%
+the base class states that we need to
+ 
+
+00:14:48.079 --> 00:14:50.790 align:start position:0%
+the base class states that we need to
+accept<00:14:48.720><c> an</c><00:14:48.880><c> animal</c><00:14:49.360><c> food</c><00:14:49.680><c> class</c><00:14:50.240><c> but</c><00:14:50.480><c> our</c>
+
+00:14:50.790 --> 00:14:50.800 align:start position:0%
+accept an animal food class but our
+ 
+
+00:14:50.800 --> 00:14:53.030 align:start position:0%
+accept an animal food class but our
+child<00:14:51.120><c> class</c><00:14:51.680><c> overrides</c><00:14:52.240><c> that</c><00:14:52.480><c> and</c><00:14:52.639><c> says</c><00:14:52.880><c> that</c>
+
+00:14:53.030 --> 00:14:53.040 align:start position:0%
+child class overrides that and says that
+ 
+
+00:14:53.040 --> 00:14:55.750 align:start position:0%
+child class overrides that and says that
+we<00:14:53.199><c> need</c><00:14:53.519><c> something</c><00:14:54.079><c> less</c><00:14:54.320><c> specific</c><00:14:55.040><c> or</c><00:14:55.440><c> more</c>
+
+00:14:55.750 --> 00:14:55.760 align:start position:0%
+we need something less specific or more
+ 
+
+00:14:55.760 --> 00:14:58.629 align:start position:0%
+we need something less specific or more
+general<00:14:56.480><c> food</c><00:14:56.959><c> object</c><00:14:57.519><c> this</c><00:14:57.760><c> does</c><00:14:58.000><c> not</c><00:14:58.320><c> break</c>
+
+00:14:58.629 --> 00:14:58.639 align:start position:0%
+general food object this does not break
+ 
+
+00:14:58.639 --> 00:15:02.230 align:start position:0%
+general food object this does not break
+the<00:14:58.959><c> lsp</c><00:14:59.760><c> because</c><00:15:00.320><c> we</c><00:15:00.480><c> are</c><00:15:00.720><c> kind</c><00:15:01.040><c> of</c><00:15:01.519><c> extending</c>
+
+00:15:02.230 --> 00:15:02.240 align:start position:0%
+the lsp because we are kind of extending
+ 
+
+00:15:02.240 --> 00:15:04.870 align:start position:0%
+the lsp because we are kind of extending
+the<00:15:02.480><c> functionality</c><00:15:03.360><c> we</c><00:15:03.519><c> are</c><00:15:03.839><c> widening</c><00:15:04.480><c> the</c>
+
+00:15:04.870 --> 00:15:04.880 align:start position:0%
+the functionality we are widening the
+ 
+
+00:15:04.880 --> 00:15:07.670 align:start position:0%
+the functionality we are widening the
+type<00:15:05.199><c> support</c><00:15:05.680><c> here</c><00:15:06.079><c> we</c><00:15:06.240><c> are</c><00:15:06.480><c> not</c><00:15:07.040><c> narrowing</c>
+
+00:15:07.670 --> 00:15:07.680 align:start position:0%
+type support here we are not narrowing
+ 
+
+00:15:07.680 --> 00:15:09.990 align:start position:0%
+type support here we are not narrowing
+it<00:15:07.839><c> down</c><00:15:08.240><c> we</c><00:15:08.320><c> are</c><00:15:08.480><c> not</c><00:15:09.040><c> being</c><00:15:09.680><c> more</c>
+
+00:15:09.990 --> 00:15:10.000 align:start position:0%
+it down we are not being more
+ 
+
+00:15:10.000 --> 00:15:13.269 align:start position:0%
+it down we are not being more
+restrictive<00:15:10.880><c> or</c><00:15:11.360><c> more</c><00:15:12.000><c> specific</c><00:15:12.880><c> in</c><00:15:13.040><c> the</c>
+
+00:15:13.269 --> 00:15:13.279 align:start position:0%
+restrictive or more specific in the
+ 
+
+00:15:13.279 --> 00:15:16.069 align:start position:0%
+restrictive or more specific in the
+parameter<00:15:14.000><c> types</c><00:15:14.480><c> that's</c><00:15:14.720><c> why</c><00:15:14.959><c> lsp</c><00:15:15.680><c> is</c><00:15:15.760><c> not</c>
+
+00:15:16.069 --> 00:15:16.079 align:start position:0%
+parameter types that's why lsp is not
+ 
+
+00:15:16.079 --> 00:15:18.870 align:start position:0%
+parameter types that's why lsp is not
+broken<00:15:16.639><c> when</c><00:15:16.880><c> we're</c><00:15:17.360><c> having</c><00:15:17.920><c> contravariant</c>
+
+00:15:18.870 --> 00:15:18.880 align:start position:0%
+broken when we're having contravariant
+ 
+
+00:15:18.880 --> 00:15:21.189 align:start position:0%
+broken when we're having contravariant
+parameter<00:15:19.519><c> types</c><00:15:20.000><c> now</c><00:15:20.240><c> there</c><00:15:20.399><c> are</c><00:15:20.560><c> of</c><00:15:20.800><c> course</c>
+
+00:15:21.189 --> 00:15:21.199 align:start position:0%
+parameter types now there are of course
+ 
+
+00:15:21.199 --> 00:15:23.509 align:start position:0%
+parameter types now there are of course
+more<00:15:21.519><c> things</c><00:15:21.760><c> to</c><00:15:21.920><c> know</c><00:15:22.160><c> about</c><00:15:22.560><c> lsp</c><00:15:23.199><c> and</c><00:15:23.360><c> i'm</c>
+
+00:15:23.509 --> 00:15:23.519 align:start position:0%
+more things to know about lsp and i'm
+ 
+
+00:15:23.519 --> 00:15:25.990 align:start position:0%
+more things to know about lsp and i'm
+not<00:15:23.680><c> going</c><00:15:23.920><c> to</c><00:15:24.079><c> cover</c><00:15:24.320><c> the</c><00:15:24.560><c> lsp</c><00:15:25.120><c> in</c><00:15:25.279><c> more</c><00:15:25.600><c> depth</c>
+
+00:15:25.990 --> 00:15:26.000 align:start position:0%
+not going to cover the lsp in more depth
+ 
+
+00:15:26.000 --> 00:15:28.150 align:start position:0%
+not going to cover the lsp in more depth
+in<00:15:26.160><c> this</c><00:15:26.320><c> video</c><00:15:26.720><c> i</c><00:15:26.800><c> just</c><00:15:26.959><c> wanted</c><00:15:27.279><c> to</c><00:15:27.519><c> briefly</c>
+
+00:15:28.150 --> 00:15:28.160 align:start position:0%
+in this video i just wanted to briefly
+ 
+
+00:15:28.160 --> 00:15:30.870 align:start position:0%
+in this video i just wanted to briefly
+cover<00:15:28.560><c> it</c><00:15:28.880><c> in</c><00:15:29.199><c> this</c><00:15:29.440><c> lesson</c><00:15:29.920><c> because</c><00:15:30.399><c> it</c><00:15:30.560><c> kind</c>
+
+00:15:30.870 --> 00:15:30.880 align:start position:0%
+cover it in this lesson because it kind
+ 
+
+00:15:30.880 --> 00:15:32.710 align:start position:0%
+cover it in this lesson because it kind
+of<00:15:31.040><c> relates</c><00:15:31.600><c> to</c><00:15:31.759><c> covariance</c><00:15:32.560><c> and</c>
+
+00:15:32.710 --> 00:15:32.720 align:start position:0%
+of relates to covariance and
+ 
+
+00:15:32.720 --> 00:15:34.710 align:start position:0%
+of relates to covariance and
+contravariance<00:15:33.519><c> and</c><00:15:33.759><c> type</c><00:15:34.000><c> safety</c><00:15:34.560><c> in</c>
+
+00:15:34.710 --> 00:15:34.720 align:start position:0%
+contravariance and type safety in
+ 
+
+00:15:34.720 --> 00:15:37.189 align:start position:0%
+contravariance and type safety in
+general<00:15:35.279><c> i</c><00:15:35.519><c> might</c><00:15:35.759><c> make</c><00:15:36.079><c> a</c><00:15:36.160><c> separate</c><00:15:36.639><c> series</c>
+
+00:15:37.189 --> 00:15:37.199 align:start position:0%
+general i might make a separate series
+ 
+
+00:15:37.199 --> 00:15:39.749 align:start position:0%
+general i might make a separate series
+about<00:15:37.519><c> solid</c><00:15:37.920><c> principles</c><00:15:38.639><c> and</c><00:15:38.800><c> go</c><00:15:39.040><c> over</c><00:15:39.440><c> each</c>
+
+00:15:39.749 --> 00:15:39.759 align:start position:0%
+about solid principles and go over each
+ 
+
+00:15:39.759 --> 00:15:42.069 align:start position:0%
+about solid principles and go over each
+solid<00:15:40.240><c> principle</c><00:15:40.880><c> separately</c><00:15:41.440><c> in</c><00:15:41.600><c> a</c><00:15:41.680><c> separate</c>
+
+00:15:42.069 --> 00:15:42.079 align:start position:0%
+solid principle separately in a separate
+ 
+
+00:15:42.079 --> 00:15:44.069 align:start position:0%
+solid principle separately in a separate
+video<00:15:42.480><c> in</c><00:15:42.720><c> more</c><00:15:43.040><c> depth</c><00:15:43.440><c> and</c><00:15:43.600><c> if</c><00:15:43.759><c> you</c><00:15:43.839><c> would</c>
+
+00:15:44.069 --> 00:15:44.079 align:start position:0%
+video in more depth and if you would
+ 
+
+00:15:44.079 --> 00:15:46.069 align:start position:0%
+video in more depth and if you would
+like<00:15:44.320><c> that</c><00:15:44.639><c> please</c><00:15:44.880><c> drop</c><00:15:45.199><c> a</c><00:15:45.279><c> comment</c><00:15:45.600><c> below</c>
+
+00:15:46.069 --> 00:15:46.079 align:start position:0%
+like that please drop a comment below
+ 
+
+00:15:46.079 --> 00:15:48.790 align:start position:0%
+like that please drop a comment below
+and<00:15:46.320><c> i</c><00:15:46.399><c> might</c><00:15:46.639><c> make</c><00:15:46.959><c> time</c><00:15:47.519><c> to</c><00:15:48.000><c> make</c><00:15:48.320><c> separate</c>
+
+00:15:48.790 --> 00:15:48.800 align:start position:0%
+and i might make time to make separate
+ 
+
+00:15:48.800 --> 00:15:51.509 align:start position:0%
+and i might make time to make separate
+series<00:15:49.360><c> on</c><00:15:49.600><c> those</c><00:15:50.000><c> topics</c><00:15:50.639><c> so</c><00:15:50.800><c> i</c><00:15:50.959><c> know</c><00:15:51.120><c> this</c><00:15:51.360><c> is</c>
+
+00:15:51.509 --> 00:15:51.519 align:start position:0%
+series on those topics so i know this is
+ 
+
+00:15:51.519 --> 00:15:53.509 align:start position:0%
+series on those topics so i know this is
+a<00:15:51.600><c> lot</c><00:15:51.759><c> of</c><00:15:51.839><c> information</c><00:15:52.560><c> and</c><00:15:52.800><c> don't</c><00:15:53.040><c> worry</c><00:15:53.360><c> if</c>
+
+00:15:53.509 --> 00:15:53.519 align:start position:0%
+a lot of information and don't worry if
+ 
+
+00:15:53.519 --> 00:15:55.350 align:start position:0%
+a lot of information and don't worry if
+it<00:15:53.600><c> doesn't</c><00:15:53.920><c> click</c><00:15:54.240><c> or</c><00:15:54.399><c> make</c><00:15:54.720><c> sense</c><00:15:55.040><c> on</c><00:15:55.199><c> the</c>
+
+00:15:55.350 --> 00:15:55.360 align:start position:0%
+it doesn't click or make sense on the
+ 
+
+00:15:55.360 --> 00:15:57.430 align:start position:0%
+it doesn't click or make sense on the
+first<00:15:55.680><c> try</c><00:15:56.160><c> watch</c><00:15:56.480><c> it</c><00:15:56.639><c> again</c><00:15:56.959><c> and</c><00:15:57.199><c> don't</c>
+
+00:15:57.430 --> 00:15:57.440 align:start position:0%
+first try watch it again and don't
+ 
+
+00:15:57.440 --> 00:15:59.990 align:start position:0%
+first try watch it again and don't
+hesitate<00:15:58.000><c> to</c><00:15:58.160><c> ask</c><00:15:58.480><c> me</c><00:15:58.720><c> any</c><00:15:59.040><c> questions</c><00:15:59.519><c> below</c>
+
+00:15:59.990 --> 00:16:00.000 align:start position:0%
+hesitate to ask me any questions below
+ 
+
+00:16:00.000 --> 00:16:01.749 align:start position:0%
+hesitate to ask me any questions below
+i'll<00:16:00.160><c> be</c><00:16:00.320><c> happy</c><00:16:00.639><c> to</c><00:16:00.800><c> answer</c><00:16:01.199><c> them</c><00:16:01.440><c> thanks</c><00:16:01.680><c> a</c>
+
+00:16:01.749 --> 00:16:01.759 align:start position:0%
+i'll be happy to answer them thanks a
+ 
+
+00:16:01.759 --> 00:16:03.910 align:start position:0%
+i'll be happy to answer them thanks a
+lot<00:16:02.000><c> for</c><00:16:02.160><c> watching</c><00:16:02.639><c> and</c><00:16:02.880><c> for</c><00:16:03.120><c> all</c><00:16:03.199><c> the</c><00:16:03.360><c> support</c>
+
+00:16:03.910 --> 00:16:03.920 align:start position:0%
+lot for watching and for all the support
+ 
+
+00:16:03.920 --> 00:16:05.749 align:start position:0%
+lot for watching and for all the support
+hope<00:16:04.160><c> you</c><00:16:04.320><c> enjoyed</c><00:16:04.720><c> this</c><00:16:04.880><c> video</c><00:16:05.360><c> please</c><00:16:05.600><c> hit</c>
+
+00:16:05.749 --> 00:16:05.759 align:start position:0%
+hope you enjoyed this video please hit
+ 
+
+00:16:05.759 --> 00:16:07.829 align:start position:0%
+hope you enjoyed this video please hit
+the<00:16:05.920><c> like</c><00:16:06.160><c> button</c><00:16:06.560><c> if</c><00:16:06.720><c> you</c><00:16:06.880><c> did</c><00:16:07.120><c> and</c><00:16:07.279><c> subscribe</c>
+
+00:16:07.829 --> 00:16:07.839 align:start position:0%
+the like button if you did and subscribe
+ 
+
+00:16:07.839 --> 00:16:09.829 align:start position:0%
+the like button if you did and subscribe
+if<00:16:08.000><c> you</c><00:16:08.079><c> haven't</c><00:16:08.399><c> already</c><00:16:08.880><c> done</c><00:16:09.120><c> so</c><00:16:09.440><c> make</c><00:16:09.600><c> sure</c>
+
+00:16:09.829 --> 00:16:09.839 align:start position:0%
+if you haven't already done so make sure
+ 
+
+00:16:09.839 --> 00:16:11.910 align:start position:0%
+if you haven't already done so make sure
+to<00:16:10.000><c> hit</c><00:16:10.160><c> the</c><00:16:10.320><c> notification</c><00:16:10.959><c> bell</c><00:16:11.279><c> icon</c><00:16:11.680><c> so</c>
+
+00:16:11.910 --> 00:16:11.920 align:start position:0%
+to hit the notification bell icon so
+ 
+
+00:16:11.920 --> 00:16:13.749 align:start position:0%
+to hit the notification bell icon so
+that<00:16:12.160><c> you</c><00:16:12.320><c> don't</c><00:16:12.560><c> miss</c><00:16:12.800><c> any</c><00:16:13.040><c> of</c><00:16:13.199><c> my</c><00:16:13.360><c> future</c>
+
+00:16:13.749 --> 00:16:13.759 align:start position:0%
+that you don't miss any of my future
+ 
+
+00:16:13.759 --> 00:16:15.590 align:start position:0%
+that you don't miss any of my future
+videos<00:16:14.320><c> thanks</c><00:16:14.639><c> again</c><00:16:14.959><c> and</c><00:16:15.120><c> i'll</c><00:16:15.279><c> see</c><00:16:15.440><c> you</c>
+
+00:16:15.590 --> 00:16:15.600 align:start position:0%
+videos thanks again and i'll see you
+ 
+
+00:16:15.600 --> 00:16:18.079 align:start position:0%
+videos thanks again and i'll see you
+next<00:16:15.839><c> time</c>
+

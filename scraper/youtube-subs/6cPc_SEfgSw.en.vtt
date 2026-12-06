@@ -1,0 +1,1368 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.359 --> 00:00:07.230 align:start position:0%
+ 
+let's<00:00:05.600><c> talk</c><00:00:05.799><c> about</c><00:00:06.000><c> the</c><00:00:06.319><c> return</c><00:00:06.640><c> declare</c><00:00:07.040><c> and</c>
+
+00:00:07.230 --> 00:00:07.240 align:start position:0%
+let's talk about the return declare and
+ 
+
+00:00:07.240 --> 00:00:09.150 align:start position:0%
+let's talk about the return declare and
+go<00:00:07.480><c> to</c><00:00:07.680><c> statements</c><00:00:08.240><c> the</c><00:00:08.480><c> return</c><00:00:08.719><c> statement</c>
+
+00:00:09.150 --> 00:00:09.160 align:start position:0%
+go to statements the return statement
+ 
+
+00:00:09.160 --> 00:00:11.150 align:start position:0%
+go to statements the return statement
+can<00:00:09.280><c> be</c><00:00:09.440><c> used</c><00:00:09.679><c> to</c><00:00:10.040><c> return</c><00:00:10.240><c> the</c><00:00:10.440><c> control</c><00:00:10.840><c> of</c><00:00:10.960><c> the</c>
+
+00:00:11.150 --> 00:00:11.160 align:start position:0%
+can be used to return the control of the
+ 
+
+00:00:11.160 --> 00:00:12.629 align:start position:0%
+can be used to return the control of the
+program<00:00:11.559><c> execution</c><00:00:12.200><c> back</c><00:00:12.320><c> to</c><00:00:12.480><c> the</c>
+
+00:00:12.629 --> 00:00:12.639 align:start position:0%
+program execution back to the
+ 
+
+00:00:12.639 --> 00:00:14.430 align:start position:0%
+program execution back to the
+environment<00:00:13.080><c> it</c><00:00:13.240><c> was</c><00:00:13.400><c> called</c><00:00:13.719><c> from</c><00:00:14.040><c> when</c><00:00:14.160><c> a</c>
+
+00:00:14.430 --> 00:00:14.440 align:start position:0%
+environment it was called from when a
+ 
+
+00:00:14.440 --> 00:00:15.990 align:start position:0%
+environment it was called from when a
+return<00:00:14.639><c> statement</c><00:00:15.040><c> is</c><00:00:15.200><c> used</c><00:00:15.480><c> within</c><00:00:15.719><c> a</c>
+
+00:00:15.990 --> 00:00:16.000 align:start position:0%
+return statement is used within a
+ 
+
+00:00:16.000 --> 00:00:17.910 align:start position:0%
+return statement is used within a
+function<00:00:16.320><c> it</c><00:00:16.440><c> will</c><00:00:16.680><c> stop</c><00:00:16.960><c> the</c><00:00:17.119><c> execution</c><00:00:17.680><c> of</c>
+
+00:00:17.910 --> 00:00:17.920 align:start position:0%
+function it will stop the execution of
+ 
+
+00:00:17.920 --> 00:00:19.710 align:start position:0%
+function it will stop the execution of
+that<00:00:18.160><c> function</c><00:00:18.480><c> and</c><00:00:18.640><c> will</c><00:00:19.039><c> return</c><00:00:19.240><c> the</c><00:00:19.439><c> given</c>
+
+00:00:19.710 --> 00:00:19.720 align:start position:0%
+that function and will return the given
+ 
+
+00:00:19.720 --> 00:00:21.390 align:start position:0%
+that function and will return the given
+argument<00:00:20.199><c> so</c><00:00:20.359><c> for</c><00:00:20.519><c> example</c><00:00:20.840><c> if</c><00:00:20.920><c> we</c><00:00:21.080><c> had</c><00:00:21.240><c> a</c>
+
+00:00:21.390 --> 00:00:21.400 align:start position:0%
+argument so for example if we had a
+ 
+
+00:00:21.400 --> 00:00:23.390 align:start position:0%
+argument so for example if we had a
+function<00:00:21.800><c> called</c><00:00:22.119><c> sum</c><00:00:22.680><c> we</c><00:00:22.800><c> can</c><00:00:22.960><c> add</c><00:00:23.119><c> the</c>
+
+00:00:23.390 --> 00:00:23.400 align:start position:0%
+function called sum we can add the
+ 
+
+00:00:23.400 --> 00:00:25.029 align:start position:0%
+function called sum we can add the
+return<00:00:23.640><c> statement</c><00:00:24.199><c> here</c><00:00:24.519><c> and</c><00:00:24.640><c> the</c><00:00:24.880><c> return</c>
+
+00:00:25.029 --> 00:00:25.039 align:start position:0%
+return statement here and the return
+ 
+
+00:00:25.039 --> 00:00:26.990 align:start position:0%
+return statement here and the return
+statement<00:00:25.480><c> just</c><00:00:25.640><c> ends</c><00:00:25.960><c> the</c><00:00:26.119><c> execution</c><00:00:26.640><c> of</c><00:00:26.840><c> the</c>
+
+00:00:26.990 --> 00:00:27.000 align:start position:0%
+statement just ends the execution of the
+ 
+
+00:00:27.000 --> 00:00:28.910 align:start position:0%
+statement just ends the execution of the
+function<00:00:27.439><c> and</c><00:00:27.760><c> Returns</c><00:00:28.039><c> the</c><00:00:28.240><c> value</c><00:00:28.560><c> of</c><00:00:28.720><c> the</c>
+
+00:00:28.910 --> 00:00:28.920 align:start position:0%
+function and Returns the value of the
+ 
+
+00:00:28.920 --> 00:00:30.470 align:start position:0%
+function and Returns the value of the
+expression<00:00:29.359><c> that</c><00:00:29.519><c> it's</c><00:00:29.679><c> given</c><00:00:30.000><c> to</c><00:00:30.240><c> you</c><00:00:30.320><c> could</c>
+
+00:00:30.470 --> 00:00:30.480 align:start position:0%
+expression that it's given to you could
+ 
+
+00:00:30.480 --> 00:00:32.069 align:start position:0%
+expression that it's given to you could
+give<00:00:30.720><c> complex</c><00:00:31.119><c> Expressions</c><00:00:31.679><c> here</c><00:00:31.880><c> or</c><00:00:32.000><c> you</c>
+
+00:00:32.069 --> 00:00:32.079 align:start position:0%
+give complex Expressions here or you
+ 
+
+00:00:32.079 --> 00:00:33.790 align:start position:0%
+give complex Expressions here or you
+could<00:00:32.239><c> give</c><00:00:32.360><c> a</c><00:00:32.520><c> simple</c><00:00:32.880><c> expression</c><00:00:33.440><c> that</c><00:00:33.600><c> is</c>
+
+00:00:33.790 --> 00:00:33.800 align:start position:0%
+could give a simple expression that is
+ 
+
+00:00:33.800 --> 00:00:35.389 align:start position:0%
+could give a simple expression that is
+just<00:00:33.920><c> a</c><00:00:34.120><c> variable</c><00:00:34.559><c> so</c><00:00:34.719><c> you</c><00:00:34.840><c> could</c><00:00:35.040><c> put</c><00:00:35.239><c> this</c>
+
+00:00:35.389 --> 00:00:35.399 align:start position:0%
+just a variable so you could put this
+ 
+
+00:00:35.399 --> 00:00:37.510 align:start position:0%
+just a variable so you could put this
+into<00:00:35.640><c> a</c><00:00:35.800><c> variable</c><00:00:36.200><c> called</c><00:00:36.520><c> Z</c><00:00:36.920><c> and</c><00:00:37.040><c> just</c><00:00:37.360><c> return</c>
+
+00:00:37.510 --> 00:00:37.520 align:start position:0%
+into a variable called Z and just return
+ 
+
+00:00:37.520 --> 00:00:39.389 align:start position:0%
+into a variable called Z and just return
+it<00:00:37.719><c> that</c><00:00:37.879><c> way</c><00:00:38.239><c> now</c><00:00:38.399><c> as</c><00:00:38.520><c> mentioned</c><00:00:38.879><c> the</c><00:00:39.160><c> return</c>
+
+00:00:39.389 --> 00:00:39.399 align:start position:0%
+it that way now as mentioned the return
+ 
+
+00:00:39.399 --> 00:00:41.229 align:start position:0%
+it that way now as mentioned the return
+here<00:00:39.559><c> will</c><00:00:39.760><c> not</c><00:00:40.000><c> stop</c><00:00:40.280><c> the</c><00:00:40.440><c> execution</c><00:00:40.920><c> of</c><00:00:41.079><c> the</c>
+
+00:00:41.229 --> 00:00:41.239 align:start position:0%
+here will not stop the execution of the
+ 
+
+00:00:41.239 --> 00:00:43.110 align:start position:0%
+here will not stop the execution of the
+script<00:00:41.600><c> it</c><00:00:41.719><c> will</c><00:00:41.920><c> just</c><00:00:42.120><c> stop</c><00:00:42.440><c> the</c><00:00:42.600><c> execution</c>
+
+00:00:43.110 --> 00:00:43.120 align:start position:0%
+script it will just stop the execution
+ 
+
+00:00:43.120 --> 00:00:44.830 align:start position:0%
+script it will just stop the execution
+of<00:00:43.280><c> the</c><00:00:43.440><c> function</c><00:00:43.960><c> and</c><00:00:44.079><c> it</c><00:00:44.160><c> will</c><00:00:44.399><c> pass</c><00:00:44.640><c> the</c>
+
+00:00:44.830 --> 00:00:44.840 align:start position:0%
+of the function and it will pass the
+ 
+
+00:00:44.840 --> 00:00:46.790 align:start position:0%
+of the function and it will pass the
+control<00:00:45.320><c> back</c><00:00:45.520><c> to</c><00:00:45.680><c> where</c><00:00:45.840><c> it</c><00:00:46.000><c> was</c><00:00:46.160><c> called</c><00:00:46.480><c> from</c>
+
+00:00:46.790 --> 00:00:46.800 align:start position:0%
+control back to where it was called from
+ 
+
+00:00:46.800 --> 00:00:48.470 align:start position:0%
+control back to where it was called from
+so<00:00:46.920><c> for</c><00:00:47.079><c> example</c><00:00:47.360><c> if</c><00:00:47.440><c> we</c><00:00:47.559><c> call</c><00:00:47.800><c> a</c><00:00:47.960><c> function</c><00:00:48.280><c> and</c>
+
+00:00:48.470 --> 00:00:48.480 align:start position:0%
+so for example if we call a function and
+ 
+
+00:00:48.480 --> 00:00:51.150 align:start position:0%
+so for example if we call a function and
+assign<00:00:48.800><c> it</c><00:00:48.960><c> to</c><00:00:49.120><c> a</c><00:00:49.280><c> variable</c><00:00:49.800><c> something</c><00:00:50.239><c> like</c><00:00:50.559><c> X</c>
+
+00:00:51.150 --> 00:00:51.160 align:start position:0%
+assign it to a variable something like X
+ 
+
+00:00:51.160 --> 00:00:55.270 align:start position:0%
+assign it to a variable something like X
+=<00:00:51.600><c> to</c><00:00:51.879><c> sum</c><00:00:52.440><c> 5</c><00:00:52.719><c> and</c><00:00:52.960><c> 10</c><00:00:53.680><c> and</c><00:00:53.840><c> then</c><00:00:54.120><c> Echo</c><00:00:54.600><c> X</c><00:00:55.199><c> and</c>
+
+00:00:55.270 --> 00:00:55.280 align:start position:0%
+= to sum 5 and 10 and then Echo X and
+ 
+
+00:00:55.280 --> 00:00:57.590 align:start position:0%
+= to sum 5 and 10 and then Echo X and
+then<00:00:55.480><c> right</c><00:00:55.640><c> after</c><00:00:56.039><c> we</c><00:00:56.160><c> could</c><00:00:56.359><c> do</c><00:00:56.680><c> Echo</c><00:00:57.199><c> break</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+then right after we could do Echo break
+ 
+
+00:00:57.600 --> 00:01:00.709 align:start position:0%
+then right after we could do Echo break
+line<00:00:58.160><c> and</c><00:00:58.399><c> Echo</c><00:00:58.879><c> hello</c><00:00:59.399><c> world</c><00:01:00.039><c> we</c><00:01:00.160><c> refresh</c><00:01:00.519><c> the</c>
+
+00:01:00.709 --> 00:01:00.719 align:start position:0%
+line and Echo hello world we refresh the
+ 
+
+00:01:00.719 --> 00:01:02.709 align:start position:0%
+line and Echo hello world we refresh the
+page<00:01:01.120><c> we're</c><00:01:01.320><c> going</c><00:01:01.519><c> to</c><00:01:01.640><c> get</c><00:01:01.879><c> 15</c><00:01:02.239><c> and</c><00:01:02.440><c> hello</c>
+
+00:01:02.709 --> 00:01:02.719 align:start position:0%
+page we're going to get 15 and hello
+ 
+
+00:01:02.719 --> 00:01:04.549 align:start position:0%
+page we're going to get 15 and hello
+world<00:01:03.000><c> so</c><00:01:03.120><c> as</c><00:01:03.239><c> you</c><00:01:03.320><c> can</c><00:01:03.440><c> see</c><00:01:03.640><c> the</c><00:01:03.960><c> return</c><00:01:04.239><c> used</c>
+
+00:01:04.549 --> 00:01:04.559 align:start position:0%
+world so as you can see the return used
+ 
+
+00:01:04.559 --> 00:01:06.510 align:start position:0%
+world so as you can see the return used
+within<00:01:04.879><c> this</c><00:01:05.080><c> function</c><00:01:05.479><c> does</c><00:01:05.680><c> not</c><00:01:05.960><c> end</c><00:01:06.320><c> the</c>
+
+00:01:06.510 --> 00:01:06.520 align:start position:0%
+within this function does not end the
+ 
+
+00:01:06.520 --> 00:01:08.630 align:start position:0%
+within this function does not end the
+execution<00:01:07.240><c> of</c><00:01:07.400><c> the</c><00:01:07.560><c> script</c><00:01:07.960><c> it</c><00:01:08.080><c> just</c><00:01:08.200><c> ends</c><00:01:08.520><c> the</c>
+
+00:01:08.630 --> 00:01:08.640 align:start position:0%
+execution of the script it just ends the
+ 
+
+00:01:08.640 --> 00:01:10.670 align:start position:0%
+execution of the script it just ends the
+execution<00:01:09.080><c> of</c><00:01:09.280><c> that</c><00:01:09.479><c> function</c><00:01:09.840><c> and</c><00:01:10.240><c> Returns</c>
+
+00:01:10.670 --> 00:01:10.680 align:start position:0%
+execution of that function and Returns
+ 
+
+00:01:10.680 --> 00:01:12.310 align:start position:0%
+execution of that function and Returns
+the<00:01:10.960><c> value</c><00:01:11.280><c> of</c><00:01:11.400><c> the</c><00:01:11.560><c> expression</c><00:01:12.000><c> that</c><00:01:12.119><c> it's</c>
+
+00:01:12.310 --> 00:01:12.320 align:start position:0%
+the value of the expression that it's
+ 
+
+00:01:12.320 --> 00:01:13.910 align:start position:0%
+the value of the expression that it's
+given<00:01:12.560><c> to</c><00:01:12.880><c> and</c><00:01:12.960><c> then</c><00:01:13.080><c> it</c><00:01:13.240><c> continues</c><00:01:13.720><c> the</c>
+
+00:01:13.910 --> 00:01:13.920 align:start position:0%
+given to and then it continues the
+ 
+
+00:01:13.920 --> 00:01:15.710 align:start position:0%
+given to and then it continues the
+execution<00:01:14.360><c> of</c><00:01:14.520><c> the</c><00:01:14.640><c> script</c><00:01:15.240><c> however</c><00:01:15.439><c> if</c><00:01:15.560><c> you</c>
+
+00:01:15.710 --> 00:01:15.720 align:start position:0%
+execution of the script however if you
+ 
+
+00:01:15.720 --> 00:01:17.670 align:start position:0%
+execution of the script however if you
+use<00:01:16.040><c> the</c><00:01:16.360><c> return</c><00:01:16.600><c> statement</c><00:01:17.000><c> in</c><00:01:17.119><c> a</c><00:01:17.280><c> global</c>
+
+00:01:17.670 --> 00:01:17.680 align:start position:0%
+use the return statement in a global
+ 
+
+00:01:17.680 --> 00:01:20.270 align:start position:0%
+use the return statement in a global
+scope<00:01:18.080><c> meaning</c><00:01:18.479><c> outside</c><00:01:19.000><c> of</c><00:01:19.200><c> the</c><00:01:19.560><c> function</c><00:01:20.159><c> it</c>
+
+00:01:20.270 --> 00:01:20.280 align:start position:0%
+scope meaning outside of the function it
+ 
+
+00:01:20.280 --> 00:01:22.630 align:start position:0%
+scope meaning outside of the function it
+will<00:01:20.479><c> just</c><00:01:20.680><c> stop</c><00:01:21.079><c> execution</c><00:01:21.759><c> of</c><00:01:22.000><c> the</c><00:01:22.200><c> current</c>
+
+00:01:22.630 --> 00:01:22.640 align:start position:0%
+will just stop execution of the current
+ 
+
+00:01:22.640 --> 00:01:24.749 align:start position:0%
+will just stop execution of the current
+script<00:01:23.079><c> so</c><00:01:23.200><c> if</c><00:01:23.320><c> you</c><00:01:23.520><c> put</c><00:01:23.640><c> the</c><00:01:24.000><c> return</c><00:01:24.520><c> right</c>
+
+00:01:24.749 --> 00:01:24.759 align:start position:0%
+script so if you put the return right
+ 
+
+00:01:24.759 --> 00:01:27.350 align:start position:0%
+script so if you put the return right
+here<00:01:25.159><c> notice</c><00:01:25.640><c> that</c><00:01:25.960><c> this</c><00:01:26.119><c> will</c><00:01:26.360><c> no</c><00:01:26.560><c> longer</c><00:01:26.920><c> run</c>
+
+00:01:27.350 --> 00:01:27.360 align:start position:0%
+here notice that this will no longer run
+ 
+
+00:01:27.360 --> 00:01:29.350 align:start position:0%
+here notice that this will no longer run
+and<00:01:27.479><c> the</c><00:01:27.640><c> script</c><00:01:28.000><c> execution</c><00:01:28.520><c> will</c><00:01:28.759><c> end</c><00:01:29.159><c> right</c>
+
+00:01:29.350 --> 00:01:29.360 align:start position:0%
+and the script execution will end right
+ 
+
+00:01:29.360 --> 00:01:31.429 align:start position:0%
+and the script execution will end right
+here<00:01:29.520><c> so</c><00:01:29.720><c> we're</c><00:01:30.000><c> still</c><00:01:30.159><c> going</c><00:01:30.360><c> to</c><00:01:30.520><c> get</c><00:01:30.720><c> the</c><00:01:30.920><c> 15</c>
+
+00:01:31.429 --> 00:01:31.439 align:start position:0%
+here so we're still going to get the 15
+ 
+
+00:01:31.439 --> 00:01:33.109 align:start position:0%
+here so we're still going to get the 15
+but<00:01:31.560><c> the</c><00:01:31.680><c> hello</c><00:01:32.000><c> world</c><00:01:32.280><c> will</c><00:01:32.479><c> no</c><00:01:32.640><c> longer</c><00:01:32.960><c> be</c>
+
+00:01:33.109 --> 00:01:33.119 align:start position:0%
+but the hello world will no longer be
+ 
+
+00:01:33.119 --> 00:01:34.830 align:start position:0%
+but the hello world will no longer be
+printed<00:01:33.600><c> notice</c><00:01:33.960><c> here</c><00:01:34.119><c> that</c><00:01:34.280><c> I</c><00:01:34.399><c> did</c><00:01:34.560><c> not</c>
+
+00:01:34.830 --> 00:01:34.840 align:start position:0%
+printed notice here that I did not
+ 
+
+00:01:34.840 --> 00:01:36.429 align:start position:0%
+printed notice here that I did not
+specify<00:01:35.320><c> the</c><00:01:35.520><c> expression</c><00:01:35.920><c> here</c><00:01:36.159><c> that's</c>
+
+00:01:36.429 --> 00:01:36.439 align:start position:0%
+specify the expression here that's
+ 
+
+00:01:36.439 --> 00:01:38.270 align:start position:0%
+specify the expression here that's
+because<00:01:36.759><c> the</c><00:01:36.920><c> expression</c><00:01:37.360><c> here</c><00:01:37.560><c> is</c><00:01:37.880><c> optional</c>
+
+00:01:38.270 --> 00:01:38.280 align:start position:0%
+because the expression here is optional
+ 
+
+00:01:38.280 --> 00:01:39.830 align:start position:0%
+because the expression here is optional
+and<00:01:38.399><c> if</c><00:01:38.520><c> you</c><00:01:38.640><c> don't</c><00:01:38.880><c> specify</c><00:01:39.360><c> anything</c><00:01:39.680><c> then</c>
+
+00:01:39.830 --> 00:01:39.840 align:start position:0%
+and if you don't specify anything then
+ 
+
+00:01:39.840 --> 00:01:41.789 align:start position:0%
+and if you don't specify anything then
+the<00:01:39.960><c> null</c><00:01:40.280><c> value</c><00:01:40.600><c> will</c><00:01:40.720><c> be</c><00:01:41.040><c> returned</c><00:01:41.600><c> let's</c>
+
+00:01:41.789 --> 00:01:41.799 align:start position:0%
+the null value will be returned let's
+ 
+
+00:01:41.799 --> 00:01:43.510 align:start position:0%
+the null value will be returned let's
+move<00:01:42.000><c> on</c><00:01:42.159><c> to</c><00:01:42.320><c> the</c><00:01:42.439><c> declare</c><00:01:42.880><c> statement</c><00:01:43.360><c> you've</c>
+
+00:01:43.510 --> 00:01:43.520 align:start position:0%
+move on to the declare statement you've
+ 
+
+00:01:43.520 --> 00:01:45.109 align:start position:0%
+move on to the declare statement you've
+seen<00:01:43.680><c> me</c><00:01:43.799><c> use</c><00:01:43.960><c> the</c><00:01:44.079><c> declare</c><00:01:44.479><c> statement</c><00:01:44.840><c> in</c><00:01:45.000><c> one</c>
+
+00:01:45.109 --> 00:01:45.119 align:start position:0%
+seen me use the declare statement in one
+ 
+
+00:01:45.119 --> 00:01:46.870 align:start position:0%
+seen me use the declare statement in one
+of<00:01:45.240><c> the</c><00:01:45.399><c> previous</c><00:01:45.719><c> videos</c><00:01:46.119><c> where</c><00:01:46.280><c> I</c><00:01:46.399><c> turned</c><00:01:46.680><c> on</c>
+
+00:01:46.870 --> 00:01:46.880 align:start position:0%
+of the previous videos where I turned on
+ 
+
+00:01:46.880 --> 00:01:48.590 align:start position:0%
+of the previous videos where I turned on
+the<00:01:47.040><c> strict</c><00:01:47.360><c> mode</c><00:01:47.840><c> there</c><00:01:47.960><c> are</c><00:01:48.119><c> currently</c>
+
+00:01:48.590 --> 00:01:48.600 align:start position:0%
+the strict mode there are currently
+ 
+
+00:01:48.600 --> 00:01:50.469 align:start position:0%
+the strict mode there are currently
+three<00:01:48.880><c> directives</c><00:01:49.479><c> The</c><00:01:49.640><c> Tick</c><00:01:50.000><c> directive</c>
+
+00:01:50.469 --> 00:01:50.479 align:start position:0%
+three directives The Tick directive
+ 
+
+00:01:50.479 --> 00:01:52.389 align:start position:0%
+three directives The Tick directive
+encoding<00:01:51.079><c> directive</c><00:01:51.560><c> and</c><00:01:51.719><c> strict</c><00:01:52.040><c> types</c>
+
+00:01:52.389 --> 00:01:52.399 align:start position:0%
+encoding directive and strict types
+ 
+
+00:01:52.399 --> 00:01:54.429 align:start position:0%
+encoding directive and strict types
+directive<00:01:52.920><c> The</c><00:01:53.079><c> Tick</c><00:01:53.360><c> directive</c><00:01:53.880><c> is</c><00:01:54.079><c> just</c><00:01:54.200><c> an</c>
+
+00:01:54.429 --> 00:01:54.439 align:start position:0%
+directive The Tick directive is just an
+ 
+
+00:01:54.439 --> 00:01:56.789 align:start position:0%
+directive The Tick directive is just an
+event<00:01:54.759><c> that</c><00:01:54.960><c> occures</c><00:01:55.439><c> for</c><00:01:55.799><c> tickle</c><00:01:56.240><c> low-level</c>
+
+00:01:56.789 --> 00:01:56.799 align:start position:0%
+event that occures for tickle low-level
+ 
+
+00:01:56.799 --> 00:01:58.950 align:start position:0%
+event that occures for tickle low-level
+statements<00:01:57.240><c> in</c><00:01:57.479><c> PHP</c><00:01:58.000><c> that</c><00:01:58.079><c> are</c><00:01:58.320><c> executed</c><00:01:58.840><c> by</c>
+
+00:01:58.950 --> 00:01:58.960 align:start position:0%
+statements in PHP that are executed by
+ 
+
+00:01:58.960 --> 00:02:00.749 align:start position:0%
+statements in PHP that are executed by
+the<00:01:59.119><c> parser</c><00:01:59.600><c> what</c><00:01:59.719><c> that</c><00:02:00.039><c> means</c><00:02:00.280><c> is</c><00:02:00.399><c> that</c><00:02:00.560><c> when</c>
+
+00:02:00.749 --> 00:02:00.759 align:start position:0%
+the parser what that means is that when
+ 
+
+00:02:00.759 --> 00:02:03.109 align:start position:0%
+the parser what that means is that when
+PHP<00:02:01.280><c> script</c><00:02:01.640><c> is</c><00:02:01.880><c> executing</c><00:02:02.439><c> it</c><00:02:02.640><c> executes</c>
+
+00:02:03.109 --> 00:02:03.119 align:start position:0%
+PHP script is executing it executes
+ 
+
+00:02:03.119 --> 00:02:04.789 align:start position:0%
+PHP script is executing it executes
+bunch<00:02:03.360><c> of</c><00:02:03.520><c> statements</c><00:02:04.079><c> right</c><00:02:04.320><c> and</c><00:02:04.439><c> most</c><00:02:04.600><c> of</c>
+
+00:02:04.789 --> 00:02:04.799 align:start position:0%
+bunch of statements right and most of
+ 
+
+00:02:04.799 --> 00:02:06.789 align:start position:0%
+bunch of statements right and most of
+these<00:02:05.000><c> statements</c><00:02:05.520><c> cause</c><00:02:06.000><c> something</c><00:02:06.479><c> called</c>
+
+00:02:06.789 --> 00:02:06.799 align:start position:0%
+these statements cause something called
+ 
+
+00:02:06.799 --> 00:02:08.790 align:start position:0%
+these statements cause something called
+a<00:02:07.000><c> tick</c><00:02:07.439><c> which</c><00:02:07.520><c> is</c><00:02:07.680><c> kind</c><00:02:07.799><c> of</c><00:02:08.039><c> like</c><00:02:08.160><c> an</c><00:02:08.360><c> event</c>
+
+00:02:08.790 --> 00:02:08.800 align:start position:0%
+a tick which is kind of like an event
+ 
+
+00:02:08.800 --> 00:02:10.790 align:start position:0%
+a tick which is kind of like an event
+but<00:02:09.000><c> not</c><00:02:09.160><c> all</c><00:02:09.440><c> statements</c><00:02:09.840><c> are</c><00:02:10.119><c> pickable</c><00:02:10.599><c> for</c>
+
+00:02:10.790 --> 00:02:10.800 align:start position:0%
+but not all statements are pickable for
+ 
+
+00:02:10.800 --> 00:02:13.070 align:start position:0%
+but not all statements are pickable for
+example<00:02:11.160><c> if</c><00:02:11.280><c> we</c><00:02:11.440><c> have</c><00:02:11.640><c> something</c><00:02:12.040><c> like</c><00:02:12.280><c> X</c><00:02:12.560><c> =</c><00:02:12.879><c> to</c>
+
+00:02:13.070 --> 00:02:13.080 align:start position:0%
+example if we have something like X = to
+ 
+
+00:02:13.080 --> 00:02:18.390 align:start position:0%
+example if we have something like X = to
+3<00:02:13.680><c> y</c><00:02:13.879><c> =</c><00:02:14.319><c> to</c><00:02:14.760><c> 5</c><00:02:15.280><c> and</c><00:02:15.400><c> then</c><00:02:15.560><c> zal</c><00:02:16.280><c> to</c><00:02:16.640><c> x</c><00:02:16.959><c> *</c><00:02:17.640><c> y</c><00:02:18.080><c> each</c><00:02:18.239><c> of</c>
+
+00:02:18.390 --> 00:02:18.400 align:start position:0%
+3 y = to 5 and then zal to x * y each of
+ 
+
+00:02:18.400 --> 00:02:20.470 align:start position:0%
+3 y = to 5 and then zal to x * y each of
+these<00:02:18.599><c> statements</c><00:02:19.080><c> here</c><00:02:19.319><c> cause</c><00:02:19.720><c> a</c><00:02:20.000><c> tick</c><00:02:20.360><c> you</c>
+
+00:02:20.470 --> 00:02:20.480 align:start position:0%
+these statements here cause a tick you
+ 
+
+00:02:20.480 --> 00:02:22.550 align:start position:0%
+these statements here cause a tick you
+could<00:02:20.720><c> register</c><00:02:21.160><c> a</c><00:02:21.360><c> custom</c><00:02:21.840><c> function</c><00:02:22.280><c> to</c>
+
+00:02:22.550 --> 00:02:22.560 align:start position:0%
+could register a custom function to
+ 
+
+00:02:22.560 --> 00:02:24.670 align:start position:0%
+could register a custom function to
+execute<00:02:23.000><c> on</c><00:02:23.200><c> each</c><00:02:23.400><c> tick</c><00:02:23.680><c> so</c><00:02:23.920><c> for</c><00:02:24.120><c> example</c><00:02:24.560><c> we</c>
+
+00:02:24.670 --> 00:02:24.680 align:start position:0%
+execute on each tick so for example we
+ 
+
+00:02:24.680 --> 00:02:28.150 align:start position:0%
+execute on each tick so for example we
+can<00:02:24.879><c> do</c><00:02:25.120><c> that</c><00:02:25.480><c> by</c><00:02:25.720><c> doing</c><00:02:26.319><c> function</c><00:02:27.080><c> on</c><00:02:27.440><c> tick</c>
+
+00:02:28.150 --> 00:02:28.160 align:start position:0%
+can do that by doing function on tick
+ 
+
+00:02:28.160 --> 00:02:30.470 align:start position:0%
+can do that by doing function on tick
+and<00:02:28.360><c> here</c><00:02:28.560><c> we</c><00:02:28.680><c> can</c><00:02:28.840><c> just</c><00:02:29.080><c> Echo</c><00:02:29.440><c> out</c><00:02:29.920><c> tick</c><00:02:30.319><c> with</c>
+
+00:02:30.470 --> 00:02:30.480 align:start position:0%
+and here we can just Echo out tick with
+ 
+
+00:02:30.480 --> 00:02:32.949 align:start position:0%
+and here we can just Echo out tick with
+the<00:02:30.800><c> breake</c><00:02:31.160><c> line</c><00:02:31.680><c> and</c><00:02:31.840><c> then</c><00:02:32.040><c> we</c><00:02:32.160><c> can</c><00:02:32.480><c> call</c><00:02:32.760><c> the</c>
+
+00:02:32.949 --> 00:02:32.959 align:start position:0%
+the breake line and then we can call the
+ 
+
+00:02:32.959 --> 00:02:35.830 align:start position:0%
+the breake line and then we can call the
+register<00:02:33.680><c> tick</c><00:02:34.040><c> function</c><00:02:34.560><c> and</c><00:02:34.760><c> set</c><00:02:35.040><c> on</c><00:02:35.360><c> tick</c>
+
+00:02:35.830 --> 00:02:35.840 align:start position:0%
+register tick function and set on tick
+ 
+
+00:02:35.840 --> 00:02:37.869 align:start position:0%
+register tick function and set on tick
+here<00:02:36.239><c> now</c><00:02:36.400><c> we're</c><00:02:36.599><c> ready</c><00:02:36.840><c> to</c><00:02:37.000><c> use</c><00:02:37.239><c> the</c><00:02:37.400><c> declare</c>
+
+00:02:37.869 --> 00:02:37.879 align:start position:0%
+here now we're ready to use the declare
+ 
+
+00:02:37.879 --> 00:02:39.430 align:start position:0%
+here now we're ready to use the declare
+statement<00:02:38.239><c> and</c><00:02:38.360><c> the</c><00:02:38.519><c> syntax</c><00:02:38.879><c> of</c><00:02:39.040><c> declare</c>
+
+00:02:39.430 --> 00:02:39.440 align:start position:0%
+statement and the syntax of declare
+ 
+
+00:02:39.440 --> 00:02:41.229 align:start position:0%
+statement and the syntax of declare
+statement<00:02:39.840><c> is</c><00:02:40.040><c> just</c><00:02:40.319><c> declare</c><00:02:40.879><c> and</c><00:02:40.959><c> then</c><00:02:41.080><c> we</c>
+
+00:02:41.229 --> 00:02:41.239 align:start position:0%
+statement is just declare and then we
+ 
+
+00:02:41.239 --> 00:02:43.190 align:start position:0%
+statement is just declare and then we
+put<00:02:41.360><c> the</c><00:02:41.560><c> directive</c><00:02:42.000><c> in</c><00:02:42.200><c> here</c><00:02:42.519><c> and</c><00:02:42.720><c> that</c><00:02:42.879><c> is</c>
+
+00:02:43.190 --> 00:02:43.200 align:start position:0%
+put the directive in here and that is
+ 
+
+00:02:43.200 --> 00:02:45.630 align:start position:0%
+put the directive in here and that is
+tix<00:02:43.720><c> equal</c><00:02:44.200><c> sign</c><00:02:44.680><c> and</c><00:02:44.800><c> the</c><00:02:44.959><c> number</c><00:02:45.360><c> and</c><00:02:45.480><c> this</c>
+
+00:02:45.630 --> 00:02:45.640 align:start position:0%
+tix equal sign and the number and this
+ 
+
+00:02:45.640 --> 00:02:47.869 align:start position:0%
+tix equal sign and the number and this
+number<00:02:46.000><c> here</c><00:02:46.159><c> tells</c><00:02:46.480><c> PHP</c><00:02:47.080><c> how</c><00:02:47.200><c> many</c><00:02:47.400><c> tickal</c>
+
+00:02:47.869 --> 00:02:47.879 align:start position:0%
+number here tells PHP how many tickal
+ 
+
+00:02:47.879 --> 00:02:49.550 align:start position:0%
+number here tells PHP how many tickal
+statements<00:02:48.319><c> should</c><00:02:48.640><c> pass</c><00:02:49.040><c> before</c><00:02:49.360><c> it</c>
+
+00:02:49.550 --> 00:02:49.560 align:start position:0%
+statements should pass before it
+ 
+
+00:02:49.560 --> 00:02:51.750 align:start position:0%
+statements should pass before it
+actually<00:02:50.000><c> triggers</c><00:02:50.480><c> that</c><00:02:50.720><c> tick</c><00:02:50.959><c> or</c><00:02:51.120><c> an</c><00:02:51.319><c> event</c>
+
+00:02:51.750 --> 00:02:51.760 align:start position:0%
+actually triggers that tick or an event
+ 
+
+00:02:51.760 --> 00:02:53.670 align:start position:0%
+actually triggers that tick or an event
+and<00:02:51.920><c> before</c><00:02:52.239><c> that</c><00:02:52.400><c> register</c><00:02:52.879><c> function</c><00:02:53.239><c> runs</c>
+
+00:02:53.670 --> 00:02:53.680 align:start position:0%
+and before that register function runs
+ 
+
+00:02:53.680 --> 00:02:55.270 align:start position:0%
+and before that register function runs
+so<00:02:53.800><c> in</c><00:02:54.000><c> this</c><00:02:54.159><c> case</c><00:02:54.319><c> we</c><00:02:54.440><c> want</c><00:02:54.560><c> to</c><00:02:54.720><c> make</c><00:02:54.879><c> a</c><00:02:55.040><c> tick</c>
+
+00:02:55.270 --> 00:02:55.280 align:start position:0%
+so in this case we want to make a tick
+ 
+
+00:02:55.280 --> 00:02:57.309 align:start position:0%
+so in this case we want to make a tick
+on<00:02:55.480><c> every</c><00:02:55.720><c> tickal</c><00:02:56.200><c> statement</c><00:02:56.760><c> so</c><00:02:56.920><c> let</c><00:02:57.040><c> me</c><00:02:57.120><c> show</c>
+
+00:02:57.309 --> 00:02:57.319 align:start position:0%
+on every tickal statement so let me show
+ 
+
+00:02:57.319 --> 00:02:59.390 align:start position:0%
+on every tickal statement so let me show
+you<00:02:57.440><c> an</c><00:02:57.640><c> example</c><00:02:58.080><c> let</c><00:02:58.200><c> me</c><00:02:58.400><c> delete</c><00:02:58.840><c> this</c><00:02:59.080><c> from</c>
+
+00:02:59.390 --> 00:02:59.400 align:start position:0%
+you an example let me delete this from
+ 
+
+00:02:59.400 --> 00:03:01.430 align:start position:0%
+you an example let me delete this from
+here<00:02:59.920><c> and</c><00:03:00.080><c> let's</c><00:03:00.319><c> create</c><00:03:00.599><c> a</c><00:03:00.760><c> variable</c><00:03:01.159><c> I</c>
+
+00:03:01.430 --> 00:03:01.440 align:start position:0%
+here and let's create a variable I
+ 
+
+00:03:01.440 --> 00:03:04.470 align:start position:0%
+here and let's create a variable I
+equals<00:03:01.760><c> to</c><00:03:02.000><c> Z</c><00:03:02.680><c> length</c><00:03:03.080><c> equal</c><00:03:03.480><c> to</c><00:03:03.720><c> 10</c><00:03:04.200><c> and</c><00:03:04.280><c> let's</c>
+
+00:03:04.470 --> 00:03:04.480 align:start position:0%
+equals to Z length equal to 10 and let's
+ 
+
+00:03:04.480 --> 00:03:06.990 align:start position:0%
+equals to Z length equal to 10 and let's
+do<00:03:04.599><c> a</c><00:03:04.720><c> simple</c><00:03:05.040><c> Loop</c><00:03:05.400><c> here</c><00:03:05.720><c> while</c><00:03:06.040><c> I</c><00:03:06.440><c> is</c><00:03:06.720><c> less</c>
+
+00:03:06.990 --> 00:03:07.000 align:start position:0%
+do a simple Loop here while I is less
+ 
+
+00:03:07.000 --> 00:03:10.509 align:start position:0%
+do a simple Loop here while I is less
+than<00:03:07.239><c> length</c><00:03:07.799><c> Echo</c><00:03:08.599><c> i++</c><00:03:09.599><c> with</c><00:03:09.760><c> a</c><00:03:09.879><c> brake</c><00:03:10.200><c> line</c>
+
+00:03:10.509 --> 00:03:10.519 align:start position:0%
+than length Echo i++ with a brake line
+ 
+
+00:03:10.519 --> 00:03:12.149 align:start position:0%
+than length Echo i++ with a brake line
+we<00:03:10.680><c> refresh</c><00:03:11.080><c> the</c><00:03:11.280><c> page</c><00:03:11.640><c> and</c><00:03:11.720><c> we're</c><00:03:11.879><c> getting</c><00:03:12.080><c> a</c>
+
+00:03:12.149 --> 00:03:12.159 align:start position:0%
+we refresh the page and we're getting a
+ 
+
+00:03:12.159 --> 00:03:13.990 align:start position:0%
+we refresh the page and we're getting a
+bunch<00:03:12.360><c> of</c><00:03:12.519><c> ticks</c><00:03:12.840><c> printed</c><00:03:13.200><c> on</c><00:03:13.319><c> the</c><00:03:13.440><c> screen</c><00:03:13.879><c> we</c>
+
+00:03:13.990 --> 00:03:14.000 align:start position:0%
+bunch of ticks printed on the screen we
+ 
+
+00:03:14.000 --> 00:03:15.990 align:start position:0%
+bunch of ticks printed on the screen we
+set<00:03:14.239><c> this</c><00:03:14.360><c> to</c><00:03:14.560><c> something</c><00:03:15.000><c> like</c><00:03:15.239><c> three</c><00:03:15.720><c> and</c><00:03:15.879><c> we</c>
+
+00:03:15.990 --> 00:03:16.000 align:start position:0%
+set this to something like three and we
+ 
+
+00:03:16.000 --> 00:03:18.070 align:start position:0%
+set this to something like three and we
+refresh<00:03:16.400><c> the</c><00:03:16.560><c> page</c><00:03:17.080><c> now</c><00:03:17.239><c> we're</c><00:03:17.400><c> seeing</c><00:03:17.760><c> less</c>
+
+00:03:18.070 --> 00:03:18.080 align:start position:0%
+refresh the page now we're seeing less
+ 
+
+00:03:18.080 --> 00:03:19.470 align:start position:0%
+refresh the page now we're seeing less
+ticks<00:03:18.480><c> so</c><00:03:18.640><c> as</c><00:03:18.720><c> you</c><00:03:18.799><c> can</c><00:03:18.920><c> see</c><00:03:19.120><c> there</c><00:03:19.200><c> is</c><00:03:19.319><c> a</c>
+
+00:03:19.470 --> 00:03:19.480 align:start position:0%
+ticks so as you can see there is a
+ 
+
+00:03:19.480 --> 00:03:20.830 align:start position:0%
+ticks so as you can see there is a
+pattern<00:03:19.840><c> here</c><00:03:20.080><c> after</c><00:03:20.360><c> every</c><00:03:20.599><c> three</c>
+
+00:03:20.830 --> 00:03:20.840 align:start position:0%
+pattern here after every three
+ 
+
+00:03:20.840 --> 00:03:22.509 align:start position:0%
+pattern here after every three
+statements<00:03:21.239><c> it</c><00:03:21.360><c> will</c><00:03:21.519><c> trigger</c><00:03:21.840><c> The</c><00:03:22.000><c> Tick</c><00:03:22.360><c> the</c>
+
+00:03:22.509 --> 00:03:22.519 align:start position:0%
+statements it will trigger The Tick the
+ 
+
+00:03:22.519 --> 00:03:24.550 align:start position:0%
+statements it will trigger The Tick the
+encoding<00:03:23.080><c> directive</c><00:03:23.599><c> can</c><00:03:23.879><c> be</c><00:03:24.040><c> used</c><00:03:24.319><c> to</c>
+
+00:03:24.550 --> 00:03:24.560 align:start position:0%
+encoding directive can be used to
+ 
+
+00:03:24.560 --> 00:03:26.589 align:start position:0%
+encoding directive can be used to
+specify<00:03:25.000><c> the</c><00:03:25.159><c> encoding</c><00:03:25.640><c> per</c><00:03:25.959><c> script</c><00:03:26.360><c> but</c><00:03:26.519><c> you</c>
+
+00:03:26.589 --> 00:03:26.599 align:start position:0%
+specify the encoding per script but you
+ 
+
+00:03:26.599 --> 00:03:28.470 align:start position:0%
+specify the encoding per script but you
+should<00:03:26.840><c> not</c><00:03:27.080><c> use</c><00:03:27.400><c> this</c><00:03:27.560><c> and</c><00:03:27.799><c> probably</c><00:03:28.159><c> won't</c>
+
+00:03:28.470 --> 00:03:28.480 align:start position:0%
+should not use this and probably won't
+ 
+
+00:03:28.480 --> 00:03:30.110 align:start position:0%
+should not use this and probably won't
+ever<00:03:28.680><c> need</c><00:03:28.879><c> it</c><00:03:29.120><c> you</c><00:03:29.200><c> won't</c><00:03:29.400><c> need</c><00:03:29.599><c> the</c><00:03:29.799><c> TX</c>
+
+00:03:30.110 --> 00:03:30.120 align:start position:0%
+ever need it you won't need the TX
+ 
+
+00:03:30.120 --> 00:03:31.949 align:start position:0%
+ever need it you won't need the TX
+directive<00:03:30.560><c> either</c><00:03:30.840><c> it</c><00:03:31.000><c> does</c><00:03:31.200><c> not</c><00:03:31.519><c> have</c><00:03:31.680><c> many</c>
+
+00:03:31.949 --> 00:03:31.959 align:start position:0%
+directive either it does not have many
+ 
+
+00:03:31.959 --> 00:03:34.149 align:start position:0%
+directive either it does not have many
+use<00:03:32.319><c> cases</c><00:03:32.799><c> one</c><00:03:33.000><c> that</c><00:03:33.120><c> I</c><00:03:33.239><c> can</c><00:03:33.439><c> think</c><00:03:33.640><c> of</c><00:03:33.879><c> is</c><00:03:34.000><c> to</c>
+
+00:03:34.149 --> 00:03:34.159 align:start position:0%
+use cases one that I can think of is to
+ 
+
+00:03:34.159 --> 00:03:35.910 align:start position:0%
+use cases one that I can think of is to
+do<00:03:34.360><c> some</c><00:03:34.560><c> sort</c><00:03:34.760><c> of</c><00:03:35.000><c> benchmarking</c><00:03:35.640><c> or</c>
+
+00:03:35.910 --> 00:03:35.920 align:start position:0%
+do some sort of benchmarking or
+ 
+
+00:03:35.920 --> 00:03:38.070 align:start position:0%
+do some sort of benchmarking or
+profiling<00:03:36.480><c> to</c><00:03:36.640><c> see</c><00:03:36.879><c> how</c><00:03:37.120><c> efficient</c><00:03:37.519><c> your</c><00:03:37.799><c> code</c>
+
+00:03:38.070 --> 00:03:38.080 align:start position:0%
+profiling to see how efficient your code
+ 
+
+00:03:38.080 --> 00:03:39.949 align:start position:0%
+profiling to see how efficient your code
+runs<00:03:38.519><c> so</c><00:03:38.680><c> I</c><00:03:38.760><c> would</c><00:03:38.959><c> not</c><00:03:39.159><c> worry</c><00:03:39.480><c> about</c><00:03:39.799><c> these</c>
+
+00:03:39.949 --> 00:03:39.959 align:start position:0%
+runs so I would not worry about these
+ 
+
+00:03:39.959 --> 00:03:41.789 align:start position:0%
+runs so I would not worry about these
+two<00:03:40.200><c> directives</c><00:03:40.720><c> you</c><00:03:40.959><c> probably</c><00:03:41.280><c> won't</c><00:03:41.560><c> use</c>
+
+00:03:41.789 --> 00:03:41.799 align:start position:0%
+two directives you probably won't use
+ 
+
+00:03:41.799 --> 00:03:43.949 align:start position:0%
+two directives you probably won't use
+them<00:03:42.120><c> the</c><00:03:42.239><c> third</c><00:03:42.519><c> directive</c><00:03:43.239><c> which</c><00:03:43.360><c> is</c><00:03:43.560><c> strict</c>
+
+00:03:43.949 --> 00:03:43.959 align:start position:0%
+them the third directive which is strict
+ 
+
+00:03:43.959 --> 00:03:45.910 align:start position:0%
+them the third directive which is strict
+types<00:03:44.280><c> is</c><00:03:44.439><c> what</c><00:03:44.599><c> you</c><00:03:44.760><c> might</c><00:03:45.000><c> want</c><00:03:45.159><c> to</c><00:03:45.360><c> use</c><00:03:45.760><c> if</c>
+
+00:03:45.910 --> 00:03:45.920 align:start position:0%
+types is what you might want to use if
+ 
+
+00:03:45.920 --> 00:03:47.869 align:start position:0%
+types is what you might want to use if
+you<00:03:46.040><c> want</c><00:03:46.200><c> to</c><00:03:46.400><c> have</c><00:03:46.599><c> strict</c><00:03:46.959><c> type</c><00:03:47.200><c> checking</c><00:03:47.680><c> we</c>
+
+00:03:47.869 --> 00:03:47.879 align:start position:0%
+you want to have strict type checking we
+ 
+
+00:03:47.879 --> 00:03:49.350 align:start position:0%
+you want to have strict type checking we
+discussed<00:03:48.319><c> this</c><00:03:48.480><c> in</c><00:03:48.599><c> one</c><00:03:48.720><c> of</c><00:03:48.840><c> the</c><00:03:49.000><c> previous</c>
+
+00:03:49.350 --> 00:03:49.360 align:start position:0%
+discussed this in one of the previous
+ 
+
+00:03:49.360 --> 00:03:51.149 align:start position:0%
+discussed this in one of the previous
+videos<00:03:49.680><c> where</c><00:03:49.840><c> we</c><00:03:49.959><c> talked</c><00:03:50.239><c> about</c><00:03:50.599><c> type</c><00:03:50.840><c> system</c>
+
+00:03:51.149 --> 00:03:51.159 align:start position:0%
+videos where we talked about type system
+ 
+
+00:03:51.159 --> 00:03:53.229 align:start position:0%
+videos where we talked about type system
+and<00:03:51.400><c> casting</c><00:03:52.000><c> but</c><00:03:52.159><c> here</c><00:03:52.280><c> is</c><00:03:52.439><c> an</c><00:03:52.640><c> example</c><00:03:53.120><c> let</c>
+
+00:03:53.229 --> 00:03:53.239 align:start position:0%
+and casting but here is an example let
+ 
+
+00:03:53.239 --> 00:03:56.229 align:start position:0%
+and casting but here is an example let
+me<00:03:53.360><c> delete</c><00:03:53.799><c> this</c><00:03:54.239><c> and</c><00:03:54.400><c> let's</c><00:03:54.680><c> declare</c><00:03:55.560><c> strict</c>
+
+00:03:56.229 --> 00:03:56.239 align:start position:0%
+me delete this and let's declare strict
+ 
+
+00:03:56.239 --> 00:03:59.110 align:start position:0%
+me delete this and let's declare strict
+types<00:03:57.159><c> equals</c><00:03:57.680><c> 1</c><00:03:58.159><c> and</c><00:03:58.280><c> let's</c><00:03:58.480><c> just</c><00:03:58.640><c> create</c><00:03:58.920><c> a</c>
+
+00:03:59.110 --> 00:03:59.120 align:start position:0%
+types equals 1 and let's just create a
+ 
+
+00:03:59.120 --> 00:04:01.149 align:start position:0%
+types equals 1 and let's just create a
+function<00:03:59.480><c> called</c><00:04:00.000><c> sum</c><00:04:00.319><c> they</c><00:04:00.519><c> just</c><00:04:00.840><c> Returns</c>
+
+00:04:01.149 --> 00:04:01.159 align:start position:0%
+function called sum they just Returns
+ 
+
+00:04:01.159 --> 00:04:03.589 align:start position:0%
+function called sum they just Returns
+the<00:04:01.280><c> sum</c><00:04:01.560><c> of</c><00:04:01.720><c> two</c><00:04:01.879><c> variables</c><00:04:02.640><c> if</c><00:04:02.720><c> we</c><00:04:02.879><c> do</c><00:04:03.120><c> Echo</c>
+
+00:04:03.589 --> 00:04:03.599 align:start position:0%
+the sum of two variables if we do Echo
+ 
+
+00:04:03.599 --> 00:04:06.670 align:start position:0%
+the sum of two variables if we do Echo
+sum<00:04:04.079><c> 5</c><00:04:04.360><c> and</c><00:04:04.599><c> 10</c><00:04:05.120><c> this</c><00:04:05.280><c> will</c><00:04:05.680><c> return</c><00:04:06.040><c> 15</c><00:04:06.480><c> and</c>
+
+00:04:06.670 --> 00:04:06.680 align:start position:0%
+sum 5 and 10 this will return 15 and
+ 
+
+00:04:06.680 --> 00:04:08.390 align:start position:0%
+sum 5 and 10 this will return 15 and
+everything<00:04:07.079><c> works</c><00:04:07.400><c> as</c><00:04:07.640><c> expected</c><00:04:08.159><c> if</c><00:04:08.280><c> we</c>
+
+00:04:08.390 --> 00:04:08.400 align:start position:0%
+everything works as expected if we
+ 
+
+00:04:08.400 --> 00:04:10.670 align:start position:0%
+everything works as expected if we
+change<00:04:08.760><c> one</c><00:04:08.920><c> of</c><00:04:09.079><c> them</c><00:04:09.239><c> to</c><00:04:09.439><c> a</c><00:04:09.599><c> string</c><00:04:09.959><c> data</c><00:04:10.319><c> type</c>
+
+00:04:10.670 --> 00:04:10.680 align:start position:0%
+change one of them to a string data type
+ 
+
+00:04:10.680 --> 00:04:12.589 align:start position:0%
+change one of them to a string data type
+now<00:04:10.840><c> we're</c><00:04:11.079><c> going</c><00:04:11.280><c> to</c><00:04:11.439><c> get</c><00:04:11.640><c> an</c><00:04:11.840><c> error</c><00:04:12.280><c> because</c>
+
+00:04:12.589 --> 00:04:12.599 align:start position:0%
+now we're going to get an error because
+ 
+
+00:04:12.599 --> 00:04:14.429 align:start position:0%
+now we're going to get an error because
+we<00:04:12.760><c> have</c><00:04:12.920><c> the</c><00:04:13.079><c> strict</c><00:04:13.439><c> type</c><00:04:13.720><c> checking</c><00:04:14.280><c> and</c>
+
+00:04:14.429 --> 00:04:14.439 align:start position:0%
+we have the strict type checking and
+ 
+
+00:04:14.439 --> 00:04:16.749 align:start position:0%
+we have the strict type checking and
+we're<00:04:14.720><c> expecting</c><00:04:15.280><c> the</c><00:04:15.760><c> type</c><00:04:16.040><c> of</c><00:04:16.199><c> the</c><00:04:16.359><c> variable</c>
+
+00:04:16.749 --> 00:04:16.759 align:start position:0%
+we're expecting the type of the variable
+ 
+
+00:04:16.759 --> 00:04:18.949 align:start position:0%
+we're expecting the type of the variable
+X<00:04:17.040><c> to</c><00:04:17.160><c> be</c><00:04:17.320><c> integer</c><00:04:17.799><c> but</c><00:04:17.959><c> we're</c><00:04:18.239><c> passing</c><00:04:18.560><c> in</c>
+
+00:04:18.949 --> 00:04:18.959 align:start position:0%
+X to be integer but we're passing in
+ 
+
+00:04:18.959 --> 00:04:20.509 align:start position:0%
+X to be integer but we're passing in
+string<00:04:19.560><c> one</c><00:04:19.720><c> thing</c><00:04:19.840><c> to</c><00:04:19.959><c> note</c><00:04:20.199><c> about</c><00:04:20.400><c> the</c>
+
+00:04:20.509 --> 00:04:20.519 align:start position:0%
+string one thing to note about the
+ 
+
+00:04:20.519 --> 00:04:22.390 align:start position:0%
+string one thing to note about the
+declare<00:04:20.959><c> statement</c><00:04:21.400><c> is</c><00:04:21.600><c> that</c><00:04:21.759><c> it</c><00:04:21.840><c> will</c><00:04:22.079><c> apply</c>
+
+00:04:22.390 --> 00:04:22.400 align:start position:0%
+declare statement is that it will apply
+ 
+
+00:04:22.400 --> 00:04:24.230 align:start position:0%
+declare statement is that it will apply
+to<00:04:22.639><c> everything</c><00:04:23.199><c> right</c><00:04:23.360><c> below</c><00:04:23.680><c> it</c><00:04:23.960><c> if</c><00:04:24.080><c> you</c>
+
+00:04:24.230 --> 00:04:24.240 align:start position:0%
+to everything right below it if you
+ 
+
+00:04:24.240 --> 00:04:26.390 align:start position:0%
+to everything right below it if you
+include<00:04:24.600><c> the</c><00:04:24.800><c> script</c><00:04:25.120><c> file</c><00:04:25.360><c> to</c><00:04:25.560><c> another</c><00:04:26.000><c> file</c>
+
+00:04:26.390 --> 00:04:26.400 align:start position:0%
+include the script file to another file
+ 
+
+00:04:26.400 --> 00:04:28.150 align:start position:0%
+include the script file to another file
+then<00:04:26.560><c> the</c><00:04:26.680><c> declare</c><00:04:27.120><c> won't</c><00:04:27.400><c> apply</c><00:04:27.759><c> to</c><00:04:27.960><c> that</c>
+
+00:04:28.150 --> 00:04:28.160 align:start position:0%
+then the declare won't apply to that
+ 
+
+00:04:28.160 --> 00:04:30.070 align:start position:0%
+then the declare won't apply to that
+other<00:04:28.400><c> file</c><00:04:28.680><c> you</c><00:04:28.759><c> would</c><00:04:28.960><c> need</c><00:04:29.080><c> to</c><00:04:29.240><c> declare</c>
+
+00:04:30.070 --> 00:04:30.080 align:start position:0%
+other file you would need to declare
+ 
+
+00:04:30.080 --> 00:04:31.590 align:start position:0%
+other file you would need to declare
+there<00:04:30.320><c> as</c><00:04:30.440><c> well</c><00:04:30.800><c> when</c><00:04:30.919><c> you</c><00:04:31.080><c> declare</c><00:04:31.440><c> the</c>
+
+00:04:31.590 --> 00:04:31.600 align:start position:0%
+there as well when you declare the
+ 
+
+00:04:31.600 --> 00:04:33.909 align:start position:0%
+there as well when you declare the
+strict<00:04:31.960><c> types</c><00:04:32.280><c> in</c><00:04:32.400><c> a</c><00:04:32.639><c> file</c><00:04:33.080><c> and</c><00:04:33.240><c> if</c><00:04:33.360><c> you</c><00:04:33.520><c> call</c>
+
+00:04:33.909 --> 00:04:33.919 align:start position:0%
+strict types in a file and if you call
+ 
+
+00:04:33.919 --> 00:04:35.830 align:start position:0%
+strict types in a file and if you call
+this<00:04:34.120><c> function</c><00:04:34.560><c> from</c><00:04:34.880><c> another</c><00:04:35.320><c> file</c><00:04:35.639><c> that</c>
+
+00:04:35.830 --> 00:04:35.840 align:start position:0%
+this function from another file that
+ 
+
+00:04:35.840 --> 00:04:37.990 align:start position:0%
+this function from another file that
+does<00:04:36.039><c> not</c><00:04:36.360><c> use</c><00:04:36.639><c> the</c><00:04:36.800><c> strict</c><00:04:37.160><c> types</c><00:04:37.520><c> then</c><00:04:37.759><c> even</c>
+
+00:04:37.990 --> 00:04:38.000 align:start position:0%
+does not use the strict types then even
+ 
+
+00:04:38.000 --> 00:04:40.469 align:start position:0%
+does not use the strict types then even
+if<00:04:38.120><c> you</c><00:04:38.400><c> pass</c><00:04:38.759><c> the</c><00:04:38.919><c> wrong</c><00:04:39.240><c> type</c><00:04:39.680><c> PHP</c><00:04:40.120><c> will</c><00:04:40.280><c> try</c>
+
+00:04:40.469 --> 00:04:40.479 align:start position:0%
+if you pass the wrong type PHP will try
+ 
+
+00:04:40.479 --> 00:04:42.590 align:start position:0%
+if you pass the wrong type PHP will try
+to<00:04:40.639><c> do</c><00:04:40.880><c> the</c><00:04:41.080><c> type</c><00:04:41.360><c> conversion</c><00:04:41.880><c> for</c><00:04:42.080><c> you</c><00:04:42.400><c> so</c>
+
+00:04:42.590 --> 00:04:42.600 align:start position:0%
+to do the type conversion for you so
+ 
+
+00:04:42.600 --> 00:04:44.110 align:start position:0%
+to do the type conversion for you so
+it's<00:04:42.759><c> important</c><00:04:43.120><c> to</c><00:04:43.280><c> know</c><00:04:43.560><c> that</c><00:04:43.720><c> if</c><00:04:43.840><c> you</c><00:04:43.960><c> want</c>
+
+00:04:44.110 --> 00:04:44.120 align:start position:0%
+it's important to know that if you want
+ 
+
+00:04:44.120 --> 00:04:45.990 align:start position:0%
+it's important to know that if you want
+to<00:04:44.280><c> have</c><00:04:44.400><c> the</c><00:04:44.560><c> strict</c><00:04:44.880><c> types</c><00:04:45.160><c> enabled</c><00:04:45.680><c> for</c><00:04:45.800><c> the</c>
+
+00:04:45.990 --> 00:04:46.000 align:start position:0%
+to have the strict types enabled for the
+ 
+
+00:04:46.000 --> 00:04:48.070 align:start position:0%
+to have the strict types enabled for the
+file<00:04:46.400><c> that</c><00:04:46.639><c> calls</c><00:04:47.080><c> this</c><00:04:47.360><c> function</c><00:04:47.800><c> you</c><00:04:47.919><c> need</c>
+
+00:04:48.070 --> 00:04:48.080 align:start position:0%
+file that calls this function you need
+ 
+
+00:04:48.080 --> 00:04:50.230 align:start position:0%
+file that calls this function you need
+to<00:04:48.240><c> declare</c><00:04:48.639><c> the</c><00:04:48.840><c> strict</c><00:04:49.160><c> types</c><00:04:49.479><c> one</c><00:04:49.800><c> in</c><00:04:50.000><c> that</c>
+
+00:04:50.230 --> 00:04:50.240 align:start position:0%
+to declare the strict types one in that
+ 
+
+00:04:50.240 --> 00:04:51.870 align:start position:0%
+to declare the strict types one in that
+file<00:04:50.520><c> as</c><00:04:50.639><c> well</c><00:04:50.919><c> I'm</c><00:04:51.039><c> just</c><00:04:51.160><c> going</c><00:04:51.360><c> to</c><00:04:51.560><c> quickly</c>
+
+00:04:51.870 --> 00:04:51.880 align:start position:0%
+file as well I'm just going to quickly
+ 
+
+00:04:51.880 --> 00:04:54.150 align:start position:0%
+file as well I'm just going to quickly
+show<00:04:52.120><c> you</c><00:04:52.520><c> how</c><00:04:52.680><c> I</c><00:04:52.759><c> can</c><00:04:52.960><c> include</c><00:04:53.360><c> one</c><00:04:53.680><c> file</c><00:04:53.919><c> into</c>
+
+00:04:54.150 --> 00:04:54.160 align:start position:0%
+show you how I can include one file into
+ 
+
+00:04:54.160 --> 00:04:55.870 align:start position:0%
+show you how I can include one file into
+another<00:04:54.560><c> and</c><00:04:54.680><c> it's</c><00:04:54.840><c> kind</c><00:04:54.960><c> of</c><00:04:55.080><c> a</c><00:04:55.240><c> setup</c><00:04:55.560><c> for</c><00:04:55.720><c> the</c>
+
+00:04:55.870 --> 00:04:55.880 align:start position:0%
+another and it's kind of a setup for the
+ 
+
+00:04:55.880 --> 00:04:57.150 align:start position:0%
+another and it's kind of a setup for the
+next<00:04:56.120><c> video</c><00:04:56.440><c> where</c><00:04:56.520><c> we're</c><00:04:56.680><c> going</c><00:04:56.840><c> to</c><00:04:57.000><c> talk</c>
+
+00:04:57.150 --> 00:04:57.160 align:start position:0%
+next video where we're going to talk
+ 
+
+00:04:57.160 --> 00:04:59.150 align:start position:0%
+next video where we're going to talk
+about<00:04:57.400><c> how</c><00:04:57.520><c> to</c><00:04:57.680><c> include</c><00:04:58.039><c> PHP</c><00:04:58.479><c> files</c><00:04:58.919><c> so</c><00:04:59.039><c> I'm</c>
+
+00:04:59.150 --> 00:04:59.160 align:start position:0%
+about how to include PHP files so I'm
+ 
+
+00:04:59.160 --> 00:05:01.230 align:start position:0%
+about how to include PHP files so I'm
+going<00:04:59.280><c> to</c><00:04:59.400><c> create</c><00:04:59.720><c> create</c><00:05:00.120><c> another</c><00:05:00.479><c> file</c><00:05:00.840><c> here</c>
+
+00:05:01.230 --> 00:05:01.240 align:start position:0%
+going to create create another file here
+ 
+
+00:05:01.240 --> 00:05:03.550 align:start position:0%
+going to create create another file here
+called<00:05:01.680><c> food.</c><00:05:02.280><c> PHP</c><00:05:02.919><c> and</c><00:05:03.000><c> I'm</c><00:05:03.160><c> going</c><00:05:03.320><c> to</c>
+
+00:05:03.550 --> 00:05:03.560 align:start position:0%
+called food. PHP and I'm going to
+ 
+
+00:05:03.560 --> 00:05:06.990 align:start position:0%
+called food. PHP and I'm going to
+require<00:05:04.800><c> index.php</c><00:05:05.800><c> and</c><00:05:05.919><c> I'm</c><00:05:06.080><c> going</c><00:05:06.280><c> to</c><00:05:06.600><c> call</c>
+
+00:05:06.990 --> 00:05:07.000 align:start position:0%
+require index.php and I'm going to call
+ 
+
+00:05:07.000 --> 00:05:10.550 align:start position:0%
+require index.php and I'm going to call
+some<00:05:07.680><c> 5</c><00:05:08.120><c> and</c><00:05:08.400><c> 10</c><00:05:08.960><c> and</c><00:05:09.160><c> let's</c><00:05:09.639><c> delete</c><00:05:10.000><c> this</c><00:05:10.199><c> from</c>
+
+00:05:10.550 --> 00:05:10.560 align:start position:0%
+some 5 and 10 and let's delete this from
+ 
+
+00:05:10.560 --> 00:05:12.590 align:start position:0%
+some 5 and 10 and let's delete this from
+here<00:05:10.960><c> let's</c><00:05:11.199><c> refresh</c><00:05:11.600><c> the</c><00:05:11.800><c> page</c><00:05:12.240><c> and</c><00:05:12.360><c> we</c><00:05:12.440><c> need</c>
+
+00:05:12.590 --> 00:05:12.600 align:start position:0%
+here let's refresh the page and we need
+ 
+
+00:05:12.600 --> 00:05:16.510 align:start position:0%
+here let's refresh the page and we need
+to<00:05:12.800><c> go</c><00:05:13.080><c> to</c><00:05:13.360><c> the</c><00:05:13.759><c> food.</c><00:05:14.600><c> PHP</c><00:05:15.240><c> and</c><00:05:15.360><c> we</c><00:05:15.520><c> get</c><00:05:15.880><c> 15</c><00:05:16.320><c> so</c>
+
+00:05:16.510 --> 00:05:16.520 align:start position:0%
+to go to the food. PHP and we get 15 so
+ 
+
+00:05:16.520 --> 00:05:18.150 align:start position:0%
+to go to the food. PHP and we get 15 so
+everything<00:05:16.800><c> is</c><00:05:16.960><c> working</c><00:05:17.280><c> as</c><00:05:17.479><c> expected</c><00:05:17.919><c> now</c><00:05:18.080><c> if</c>
+
+00:05:18.150 --> 00:05:18.160 align:start position:0%
+everything is working as expected now if
+ 
+
+00:05:18.160 --> 00:05:20.309 align:start position:0%
+everything is working as expected now if
+I<00:05:18.319><c> change</c><00:05:18.680><c> this</c><00:05:18.800><c> to</c><00:05:19.039><c> string</c><00:05:19.680><c> let</c><00:05:19.800><c> me</c><00:05:19.960><c> close</c>
+
+00:05:20.309 --> 00:05:20.319 align:start position:0%
+I change this to string let me close
+ 
+
+00:05:20.319 --> 00:05:22.510 align:start position:0%
+I change this to string let me close
+that<00:05:20.479><c> out</c><00:05:20.960><c> and</c><00:05:21.120><c> zoom</c><00:05:21.400><c> in</c><00:05:21.520><c> a</c><00:05:21.680><c> bit</c><00:05:21.880><c> if</c><00:05:22.000><c> I</c><00:05:22.160><c> change</c>
+
+00:05:22.510 --> 00:05:22.520 align:start position:0%
+that out and zoom in a bit if I change
+ 
+
+00:05:22.520 --> 00:05:24.749 align:start position:0%
+that out and zoom in a bit if I change
+this<00:05:22.680><c> to</c><00:05:22.880><c> string</c><00:05:23.440><c> and</c><00:05:23.560><c> I</c><00:05:23.759><c> refresh</c><00:05:24.160><c> the</c><00:05:24.360><c> page</c>
+
+00:05:24.749 --> 00:05:24.759 align:start position:0%
+this to string and I refresh the page
+ 
+
+00:05:24.759 --> 00:05:26.710 align:start position:0%
+this to string and I refresh the page
+we're<00:05:24.960><c> no</c><00:05:25.160><c> longer</c><00:05:25.520><c> getting</c><00:05:25.840><c> that</c><00:05:26.080><c> error</c><00:05:26.560><c> that</c>
+
+00:05:26.710 --> 00:05:26.720 align:start position:0%
+we're no longer getting that error that
+ 
+
+00:05:26.720 --> 00:05:28.990 align:start position:0%
+we're no longer getting that error that
+means<00:05:27.160><c> that</c><00:05:27.479><c> this</c><00:05:27.680><c> strict</c><00:05:28.080><c> type</c><00:05:28.360><c> declaration</c>
+
+00:05:28.990 --> 00:05:29.000 align:start position:0%
+means that this strict type declaration
+ 
+
+00:05:29.000 --> 00:05:31.550 align:start position:0%
+means that this strict type declaration
+only<00:05:29.280><c> applies</c><00:05:29.919><c> to</c><00:05:30.120><c> this</c><00:05:30.319><c> file</c><00:05:30.639><c> so</c><00:05:30.800><c> if</c><00:05:30.919><c> you</c><00:05:31.120><c> use</c>
+
+00:05:31.550 --> 00:05:31.560 align:start position:0%
+only applies to this file so if you use
+ 
+
+00:05:31.560 --> 00:05:33.469 align:start position:0%
+only applies to this file so if you use
+this<00:05:31.880><c> function</c><00:05:32.360><c> within</c><00:05:32.680><c> this</c><00:05:32.880><c> file</c><00:05:33.280><c> then</c><00:05:33.400><c> you</c>
+
+00:05:33.469 --> 00:05:33.479 align:start position:0%
+this function within this file then you
+ 
+
+00:05:33.479 --> 00:05:35.390 align:start position:0%
+this function within this file then you
+will<00:05:33.759><c> apply</c><00:05:34.120><c> the</c><00:05:34.319><c> strict</c><00:05:34.680><c> types</c><00:05:35.000><c> but</c><00:05:35.160><c> if</c><00:05:35.240><c> you</c>
+
+00:05:35.390 --> 00:05:35.400 align:start position:0%
+will apply the strict types but if you
+ 
+
+00:05:35.400 --> 00:05:37.469 align:start position:0%
+will apply the strict types but if you
+use<00:05:35.680><c> this</c><00:05:35.880><c> function</c><00:05:36.280><c> outside</c><00:05:36.720><c> of</c><00:05:36.919><c> this</c><00:05:37.120><c> file</c>
+
+00:05:37.469 --> 00:05:37.479 align:start position:0%
+use this function outside of this file
+ 
+
+00:05:37.479 --> 00:05:38.909 align:start position:0%
+use this function outside of this file
+then<00:05:37.600><c> the</c><00:05:37.759><c> strict</c><00:05:38.039><c> type</c><00:05:38.240><c> checking</c><00:05:38.600><c> is</c><00:05:38.720><c> not</c>
+
+00:05:38.909 --> 00:05:38.919 align:start position:0%
+then the strict type checking is not
+ 
+
+00:05:38.919 --> 00:05:41.590 align:start position:0%
+then the strict type checking is not
+being<00:05:39.160><c> checked</c><00:05:39.600><c> unless</c><00:05:40.240><c> you</c><00:05:40.440><c> do</c><00:05:40.919><c> declare</c>
+
+00:05:41.590 --> 00:05:41.600 align:start position:0%
+being checked unless you do declare
+ 
+
+00:05:41.600 --> 00:05:44.390 align:start position:0%
+being checked unless you do declare
+strict<00:05:42.080><c> types</c><00:05:42.639><c> equals</c><00:05:43.120><c> 1</c><00:05:43.560><c> and</c><00:05:43.759><c> now</c><00:05:44.080><c> this</c><00:05:44.199><c> will</c>
+
+00:05:44.390 --> 00:05:44.400 align:start position:0%
+strict types equals 1 and now this will
+ 
+
+00:05:44.400 --> 00:05:46.110 align:start position:0%
+strict types equals 1 and now this will
+cause<00:05:44.600><c> an</c><00:05:44.759><c> error</c><00:05:45.120><c> so</c><00:05:45.319><c> with</c><00:05:45.440><c> that</c><00:05:45.680><c> being</c><00:05:45.880><c> said</c>
+
+00:05:46.110 --> 00:05:46.120 align:start position:0%
+cause an error so with that being said
+ 
+
+00:05:46.120 --> 00:05:48.150 align:start position:0%
+cause an error so with that being said
+let's<00:05:46.319><c> move</c><00:05:46.479><c> on</c><00:05:46.639><c> to</c><00:05:46.759><c> the</c><00:05:46.880><c> goto</c><00:05:47.280><c> statements</c><00:05:47.960><c> and</c>
+
+00:05:48.150 --> 00:05:48.160 align:start position:0%
+let's move on to the goto statements and
+ 
+
+00:05:48.160 --> 00:05:49.510 align:start position:0%
+let's move on to the goto statements and
+that's<00:05:48.319><c> all</c><00:05:48.440><c> you</c><00:05:48.560><c> needed</c><00:05:48.840><c> to</c><00:05:48.960><c> know</c><00:05:49.160><c> about</c><00:05:49.360><c> the</c>
+
+00:05:49.510 --> 00:05:49.520 align:start position:0%
+that's all you needed to know about the
+ 
+
+00:05:49.520 --> 00:05:51.270 align:start position:0%
+that's all you needed to know about the
+go-to<00:05:49.880><c> statements</c><00:05:50.560><c> this</c><00:05:50.639><c> is</c><00:05:50.759><c> it</c><00:05:50.919><c> for</c><00:05:51.080><c> this</c>
+
+00:05:51.270 --> 00:05:51.280 align:start position:0%
+go-to statements this is it for this
+ 
+
+00:05:51.280 --> 00:05:52.950 align:start position:0%
+go-to statements this is it for this
+episode<00:05:51.720><c> I</c><00:05:51.840><c> hope</c><00:05:52.000><c> you</c><00:05:52.199><c> enjoyed</c><00:05:52.560><c> it</c><00:05:52.759><c> if</c><00:05:52.840><c> you</c>
+
+00:05:52.950 --> 00:05:52.960 align:start position:0%
+episode I hope you enjoyed it if you
+ 
+
+00:05:52.960 --> 00:05:54.670 align:start position:0%
+episode I hope you enjoyed it if you
+like<00:05:53.160><c> my</c><00:05:53.319><c> tutorials</c><00:05:53.880><c> please</c><00:05:54.120><c> give</c><00:05:54.280><c> this</c><00:05:54.440><c> video</c>
+
+00:05:54.670 --> 00:05:54.680 align:start position:0%
+like my tutorials please give this video
+ 
+
+00:05:54.680 --> 00:05:56.469 align:start position:0%
+like my tutorials please give this video
+a<00:05:54.840><c> thumbs</c><00:05:55.120><c> up</c><00:05:55.280><c> share</c><00:05:55.520><c> and</c><00:05:55.720><c> subscribe</c><00:05:56.240><c> and</c><00:05:56.319><c> I'll</c>
+
+00:05:56.469 --> 00:05:56.479 align:start position:0%
+a thumbs up share and subscribe and I'll
+ 
+
+00:05:56.479 --> 00:05:59.240 align:start position:0%
+a thumbs up share and subscribe and I'll
+see<00:05:56.600><c> you</c><00:05:56.680><c> on</c><00:05:56.759><c> the</c><00:05:56.880><c> next</c><00:05:57.039><c> one</c>
+

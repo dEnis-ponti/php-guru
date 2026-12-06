@@ -1,0 +1,624 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.440 --> 00:00:07.590 align:start position:0%
+ 
+so<00:00:05.680><c> far</c><00:00:05.920><c> you</c><00:00:06.080><c> have</c><00:00:06.319><c> learned</c><00:00:06.640><c> very</c><00:00:06.960><c> basics</c><00:00:07.440><c> of</c>
+
+00:00:07.590 --> 00:00:07.600 align:start position:0%
+so far you have learned very basics of
+ 
+
+00:00:07.600 --> 00:00:10.230 align:start position:0%
+so far you have learned very basics of
+php<00:00:08.160><c> like</c><00:00:08.400><c> how</c><00:00:08.559><c> to</c><00:00:08.720><c> get</c><00:00:08.960><c> php</c><00:00:09.519><c> up</c><00:00:09.679><c> and</c><00:00:09.760><c> running</c>
+
+00:00:10.230 --> 00:00:10.240 align:start position:0%
+php like how to get php up and running
+ 
+
+00:00:10.240 --> 00:00:12.470 align:start position:0%
+php like how to get php up and running
+syntax<00:00:10.880><c> variables</c><00:00:11.360><c> and</c><00:00:11.519><c> constants</c><00:00:12.160><c> data</c>
+
+00:00:12.470 --> 00:00:12.480 align:start position:0%
+syntax variables and constants data
+ 
+
+00:00:12.480 --> 00:00:13.589 align:start position:0%
+syntax variables and constants data
+types<00:00:12.799><c> and</c><00:00:12.960><c> casting</c>
+
+00:00:13.589 --> 00:00:13.599 align:start position:0%
+types and casting
+ 
+
+00:00:13.599 --> 00:00:16.550 align:start position:0%
+types and casting
+how<00:00:13.759><c> to</c><00:00:14.000><c> use</c><00:00:14.240><c> php</c><00:00:14.799><c> within</c><00:00:15.040><c> html</c><00:00:15.839><c> and</c><00:00:15.920><c> so</c><00:00:16.080><c> on</c><00:00:16.400><c> it</c>
+
+00:00:16.550 --> 00:00:16.560 align:start position:0%
+how to use php within html and so on it
+ 
+
+00:00:16.560 --> 00:00:18.630 align:start position:0%
+how to use php within html and so on it
+is<00:00:16.720><c> time</c><00:00:16.960><c> to</c><00:00:17.119><c> move</c><00:00:17.359><c> on</c><00:00:17.520><c> to</c><00:00:17.760><c> expressions</c><00:00:18.400><c> though</c>
+
+00:00:18.630 --> 00:00:18.640 align:start position:0%
+is time to move on to expressions though
+ 
+
+00:00:18.640 --> 00:00:20.470 align:start position:0%
+is time to move on to expressions though
+you<00:00:18.720><c> have</c><00:00:18.880><c> already</c><00:00:19.279><c> seen</c><00:00:19.600><c> some</c><00:00:19.920><c> expressions</c>
+
+00:00:20.470 --> 00:00:20.480 align:start position:0%
+you have already seen some expressions
+ 
+
+00:00:20.480 --> 00:00:21.910 align:start position:0%
+you have already seen some expressions
+in<00:00:20.640><c> the</c><00:00:20.720><c> previous</c><00:00:21.039><c> videos</c><00:00:21.439><c> like</c><00:00:21.600><c> when</c><00:00:21.760><c> we</c>
+
+00:00:21.910 --> 00:00:21.920 align:start position:0%
+in the previous videos like when we
+ 
+
+00:00:21.920 --> 00:00:23.670 align:start position:0%
+in the previous videos like when we
+assigned<00:00:22.320><c> variables</c><00:00:22.880><c> or</c><00:00:23.039><c> constants</c><00:00:23.519><c> to</c>
+
+00:00:23.670 --> 00:00:23.680 align:start position:0%
+assigned variables or constants to
+ 
+
+00:00:23.680 --> 00:00:24.310 align:start position:0%
+assigned variables or constants to
+values
+
+00:00:24.310 --> 00:00:24.320 align:start position:0%
+values
+ 
+
+00:00:24.320 --> 00:00:26.390 align:start position:0%
+values
+to<00:00:24.480><c> simply</c><00:00:24.880><c> explain</c><00:00:25.279><c> what</c><00:00:25.519><c> an</c><00:00:25.680><c> expression</c><00:00:26.240><c> is</c>
+
+00:00:26.390 --> 00:00:26.400 align:start position:0%
+to simply explain what an expression is
+ 
+
+00:00:26.400 --> 00:00:28.150 align:start position:0%
+to simply explain what an expression is
+it's<00:00:26.560><c> pretty</c><00:00:26.800><c> much</c><00:00:27.119><c> anything</c><00:00:27.599><c> that</c><00:00:27.760><c> has</c><00:00:28.000><c> a</c>
+
+00:00:28.150 --> 00:00:28.160 align:start position:0%
+it's pretty much anything that has a
+ 
+
+00:00:28.160 --> 00:00:30.470 align:start position:0%
+it's pretty much anything that has a
+value<00:00:28.640><c> or</c><00:00:28.800><c> that</c><00:00:29.039><c> evaluates</c><00:00:29.679><c> to</c><00:00:29.840><c> a</c><00:00:30.000><c> value</c>
+
+00:00:30.470 --> 00:00:30.480 align:start position:0%
+value or that evaluates to a value
+ 
+
+00:00:30.480 --> 00:00:32.709 align:start position:0%
+value or that evaluates to a value
+php<00:00:30.960><c> is</c><00:00:31.119><c> an</c><00:00:31.320><c> expression-oriented</c><00:00:32.320><c> language</c>
+
+00:00:32.709 --> 00:00:32.719 align:start position:0%
+php is an expression-oriented language
+ 
+
+00:00:32.719 --> 00:00:34.790 align:start position:0%
+php is an expression-oriented language
+where<00:00:32.960><c> almost</c><00:00:33.440><c> everything</c><00:00:33.920><c> is</c><00:00:34.079><c> an</c><00:00:34.239><c> expression</c>
+
+00:00:34.790 --> 00:00:34.800 align:start position:0%
+where almost everything is an expression
+ 
+
+00:00:34.800 --> 00:00:36.870 align:start position:0%
+where almost everything is an expression
+the<00:00:34.960><c> simplest</c><00:00:35.440><c> expressions</c><00:00:36.079><c> are</c><00:00:36.320><c> constants</c>
+
+00:00:36.870 --> 00:00:36.880 align:start position:0%
+the simplest expressions are constants
+ 
+
+00:00:36.880 --> 00:00:39.270 align:start position:0%
+the simplest expressions are constants
+variables<00:00:37.520><c> and</c><00:00:37.680><c> literal</c><00:00:38.160><c> values</c><00:00:38.719><c> for</c><00:00:38.960><c> example</c>
+
+00:00:39.270 --> 00:00:39.280 align:start position:0%
+variables and literal values for example
+ 
+
+00:00:39.280 --> 00:00:41.350 align:start position:0%
+variables and literal values for example
+when<00:00:39.440><c> you</c><00:00:39.600><c> assign</c><00:00:40.000><c> a</c><00:00:40.079><c> value</c><00:00:40.480><c> to</c><00:00:40.640><c> a</c><00:00:40.800><c> variable</c>
+
+00:00:41.350 --> 00:00:41.360 align:start position:0%
+when you assign a value to a variable
+ 
+
+00:00:41.360 --> 00:00:43.750 align:start position:0%
+when you assign a value to a variable
+something<00:00:41.760><c> like</c><00:00:42.000><c> x</c><00:00:42.239><c> equals</c><00:00:42.559><c> to</c><00:00:42.719><c> 5</c><00:00:43.200><c> 5</c><00:00:43.520><c> is</c><00:00:43.600><c> a</c>
+
+00:00:43.750 --> 00:00:43.760 align:start position:0%
+something like x equals to 5 5 is a
+ 
+
+00:00:43.760 --> 00:00:45.990 align:start position:0%
+something like x equals to 5 5 is a
+literal<00:00:44.160><c> value</c><00:00:44.719><c> here</c><00:00:44.960><c> that</c><00:00:45.200><c> evaluates</c><00:00:45.840><c> to</c>
+
+00:00:45.990 --> 00:00:46.000 align:start position:0%
+literal value here that evaluates to
+ 
+
+00:00:46.000 --> 00:00:47.990 align:start position:0%
+literal value here that evaluates to
+itself<00:00:46.399><c> and</c><00:00:46.480><c> therefore</c><00:00:47.039><c> it's</c><00:00:47.200><c> an</c><00:00:47.360><c> expression</c>
+
+00:00:47.990 --> 00:00:48.000 align:start position:0%
+itself and therefore it's an expression
+ 
+
+00:00:48.000 --> 00:00:50.709 align:start position:0%
+itself and therefore it's an expression
+if<00:00:48.160><c> you</c><00:00:48.320><c> assign</c><00:00:48.719><c> variable</c><00:00:49.200><c> x</c><00:00:49.520><c> to</c><00:00:49.680><c> a</c><00:00:49.760><c> variable</c><00:00:50.239><c> y</c>
+
+00:00:50.709 --> 00:00:50.719 align:start position:0%
+if you assign variable x to a variable y
+ 
+
+00:00:50.719 --> 00:00:53.510 align:start position:0%
+if you assign variable x to a variable y
+in<00:00:50.879><c> this</c><00:00:51.120><c> case</c><00:00:51.440><c> variable</c><00:00:51.920><c> x</c><00:00:52.160><c> evaluates</c><00:00:52.879><c> to</c><00:00:53.120><c> 5</c>
+
+00:00:53.510 --> 00:00:53.520 align:start position:0%
+in this case variable x evaluates to 5
+ 
+
+00:00:53.520 --> 00:00:55.350 align:start position:0%
+in this case variable x evaluates to 5
+and<00:00:53.680><c> therefore</c><00:00:54.160><c> this</c><00:00:54.399><c> is</c><00:00:54.480><c> an</c><00:00:54.640><c> expression</c><00:00:55.120><c> so</c>
+
+00:00:55.350 --> 00:00:55.360 align:start position:0%
+and therefore this is an expression so
+ 
+
+00:00:55.360 --> 00:00:56.950 align:start position:0%
+and therefore this is an expression so
+as<00:00:55.520><c> you</c><00:00:55.600><c> can</c><00:00:55.760><c> see</c><00:00:55.920><c> pretty</c><00:00:56.160><c> much</c><00:00:56.399><c> anything</c>
+
+00:00:56.950 --> 00:00:56.960 align:start position:0%
+as you can see pretty much anything
+ 
+
+00:00:56.960 --> 00:00:58.950 align:start position:0%
+as you can see pretty much anything
+after<00:00:57.360><c> the</c><00:00:57.600><c> assignment</c><00:00:58.160><c> operator</c><00:00:58.800><c> is</c>
+
+00:00:58.950 --> 00:00:58.960 align:start position:0%
+after the assignment operator is
+ 
+
+00:00:58.960 --> 00:01:00.630 align:start position:0%
+after the assignment operator is
+considered<00:00:59.520><c> an</c><00:00:59.760><c> expression</c><00:01:00.239><c> because</c><00:01:00.480><c> it</c>
+
+00:01:00.630 --> 00:01:00.640 align:start position:0%
+considered an expression because it
+ 
+
+00:01:00.640 --> 00:01:02.790 align:start position:0%
+considered an expression because it
+evaluates<00:01:01.280><c> to</c><00:01:01.440><c> some</c><00:01:01.680><c> kind</c><00:01:01.920><c> of</c><00:01:02.079><c> value</c><00:01:02.480><c> and</c><00:01:02.559><c> that</c>
+
+00:01:02.790 --> 00:01:02.800 align:start position:0%
+evaluates to some kind of value and that
+ 
+
+00:01:02.800 --> 00:01:04.789 align:start position:0%
+evaluates to some kind of value and that
+value<00:01:03.199><c> can</c><00:01:03.359><c> be</c><00:01:03.520><c> of</c><00:01:03.760><c> any</c><00:01:03.920><c> data</c><00:01:04.239><c> type</c><00:01:04.559><c> it</c><00:01:04.640><c> could</c>
+
+00:01:04.789 --> 00:01:04.799 align:start position:0%
+value can be of any data type it could
+ 
+
+00:01:04.799 --> 00:01:07.190 align:start position:0%
+value can be of any data type it could
+be<00:01:04.960><c> booleans</c><00:01:05.519><c> integers</c><00:01:06.080><c> floats</c><00:01:06.560><c> arrays</c>
+
+00:01:07.190 --> 00:01:07.200 align:start position:0%
+be booleans integers floats arrays
+ 
+
+00:01:07.200 --> 00:01:09.350 align:start position:0%
+be booleans integers floats arrays
+objects<00:01:07.760><c> and</c><00:01:07.920><c> so</c><00:01:08.080><c> on</c><00:01:08.320><c> another</c><00:01:08.720><c> example</c><00:01:09.200><c> of</c>
+
+00:01:09.350 --> 00:01:09.360 align:start position:0%
+objects and so on another example of
+ 
+
+00:01:09.360 --> 00:01:11.109 align:start position:0%
+objects and so on another example of
+expression<00:01:09.840><c> is</c><00:01:10.000><c> when</c><00:01:10.159><c> you're</c><00:01:10.400><c> comparing</c><00:01:10.960><c> one</c>
+
+00:01:11.109 --> 00:01:11.119 align:start position:0%
+expression is when you're comparing one
+ 
+
+00:01:11.119 --> 00:01:13.350 align:start position:0%
+expression is when you're comparing one
+variable<00:01:11.600><c> to</c><00:01:11.760><c> another</c><00:01:12.240><c> so</c><00:01:12.400><c> for</c><00:01:12.640><c> example</c><00:01:13.040><c> if</c><00:01:13.200><c> we</c>
+
+00:01:13.350 --> 00:01:13.360 align:start position:0%
+variable to another so for example if we
+ 
+
+00:01:13.360 --> 00:01:13.670 align:start position:0%
+variable to another so for example if we
+set
+
+00:01:13.670 --> 00:01:13.680 align:start position:0%
+set
+ 
+
+00:01:13.680 --> 00:01:17.270 align:start position:0%
+set
+z<00:01:13.920><c> equals</c><00:01:14.320><c> to</c><00:01:14.799><c> x</c><00:01:15.280><c> equals</c><00:01:16.080><c> y</c><00:01:16.560><c> this</c><00:01:16.799><c> right</c><00:01:17.040><c> here</c>
+
+00:01:17.270 --> 00:01:17.280 align:start position:0%
+z equals to x equals y this right here
+ 
+
+00:01:17.280 --> 00:01:19.350 align:start position:0%
+z equals to x equals y this right here
+is<00:01:17.439><c> an</c><00:01:17.600><c> expression</c><00:01:18.080><c> because</c><00:01:18.400><c> this</c><00:01:18.640><c> evaluates</c>
+
+00:01:19.350 --> 00:01:19.360 align:start position:0%
+is an expression because this evaluates
+ 
+
+00:01:19.360 --> 00:01:20.550 align:start position:0%
+is an expression because this evaluates
+to<00:01:19.520><c> a</c><00:01:19.600><c> boolean</c><00:01:20.080><c> value</c>
+
+00:01:20.550 --> 00:01:20.560 align:start position:0%
+to a boolean value
+ 
+
+00:01:20.560 --> 00:01:21.990 align:start position:0%
+to a boolean value
+functions<00:01:21.040><c> are</c><00:01:21.200><c> also</c><00:01:21.439><c> considered</c>
+
+00:01:21.990 --> 00:01:22.000 align:start position:0%
+functions are also considered
+ 
+
+00:01:22.000 --> 00:01:23.429 align:start position:0%
+functions are also considered
+expressions<00:01:22.560><c> because</c><00:01:22.799><c> typically</c><00:01:23.200><c> they</c>
+
+00:01:23.429 --> 00:01:23.439 align:start position:0%
+expressions because typically they
+ 
+
+00:01:23.439 --> 00:01:25.350 align:start position:0%
+expressions because typically they
+return<00:01:23.840><c> a</c><00:01:24.000><c> value</c><00:01:24.400><c> so</c><00:01:24.560><c> if</c><00:01:24.720><c> you</c><00:01:24.880><c> had</c>
+
+00:01:25.350 --> 00:01:25.360 align:start position:0%
+return a value so if you had
+ 
+
+00:01:25.360 --> 00:01:28.149 align:start position:0%
+return a value so if you had
+some<00:01:25.920><c> x</c><00:01:26.240><c> comma</c><00:01:26.640><c> y</c><00:01:27.119><c> this</c><00:01:27.280><c> would</c><00:01:27.439><c> be</c><00:01:27.600><c> considered</c>
+
+00:01:28.149 --> 00:01:28.159 align:start position:0%
+some x comma y this would be considered
+ 
+
+00:01:28.159 --> 00:01:29.990 align:start position:0%
+some x comma y this would be considered
+an<00:01:28.320><c> expression</c><00:01:28.880><c> because</c><00:01:29.200><c> it</c><00:01:29.280><c> would</c><00:01:29.439><c> return</c><00:01:29.840><c> a</c>
+
+00:01:29.990 --> 00:01:30.000 align:start position:0%
+an expression because it would return a
+ 
+
+00:01:30.000 --> 00:01:32.149 align:start position:0%
+an expression because it would return a
+value<00:01:30.400><c> and</c><00:01:30.479><c> assign</c><00:01:30.880><c> it</c><00:01:30.960><c> to</c><00:01:31.200><c> the</c><00:01:31.360><c> variable</c><00:01:31.840><c> z</c>
+
+00:01:32.149 --> 00:01:32.159 align:start position:0%
+value and assign it to the variable z
+ 
+
+00:01:32.159 --> 00:01:33.910 align:start position:0%
+value and assign it to the variable z
+you<00:01:32.320><c> could</c><00:01:32.560><c> also</c><00:01:32.720><c> have</c><00:01:32.960><c> expressions</c><00:01:33.600><c> within</c>
+
+00:01:33.910 --> 00:01:33.920 align:start position:0%
+you could also have expressions within
+ 
+
+00:01:33.920 --> 00:01:35.670 align:start position:0%
+you could also have expressions within
+the<00:01:34.079><c> control</c><00:01:34.560><c> structure</c><00:01:35.119><c> such</c><00:01:35.439><c> as</c>
+
+00:01:35.670 --> 00:01:35.680 align:start position:0%
+the control structure such as
+ 
+
+00:01:35.680 --> 00:01:37.670 align:start position:0%
+the control structure such as
+conditionals<00:01:36.320><c> and</c><00:01:36.560><c> loops</c><00:01:36.880><c> for</c><00:01:37.040><c> example</c>
+
+00:01:37.670 --> 00:01:37.680 align:start position:0%
+conditionals and loops for example
+ 
+
+00:01:37.680 --> 00:01:40.870 align:start position:0%
+conditionals and loops for example
+something<00:01:38.159><c> like</c><00:01:38.479><c> if</c><00:01:38.880><c> x</c><00:01:39.360><c> is</c><00:01:39.520><c> less</c><00:01:39.840><c> than</c><00:01:40.320><c> 5</c>
+
+00:01:40.870 --> 00:01:40.880 align:start position:0%
+something like if x is less than 5
+ 
+
+00:01:40.880 --> 00:01:43.109 align:start position:0%
+something like if x is less than 5
+echo<00:01:41.520><c> hello</c><00:01:42.000><c> and</c><00:01:42.079><c> this</c><00:01:42.320><c> right</c><00:01:42.560><c> here</c><00:01:42.880><c> is</c><00:01:42.960><c> an</c>
+
+00:01:43.109 --> 00:01:43.119 align:start position:0%
+echo hello and this right here is an
+ 
+
+00:01:43.119 --> 00:01:45.030 align:start position:0%
+echo hello and this right here is an
+expression<00:01:43.680><c> because</c><00:01:44.000><c> it</c><00:01:44.159><c> evaluates</c><00:01:44.799><c> to</c><00:01:44.960><c> a</c>
+
+00:01:45.030 --> 00:01:45.040 align:start position:0%
+expression because it evaluates to a
+ 
+
+00:01:45.040 --> 00:01:46.630 align:start position:0%
+expression because it evaluates to a
+boolean<00:01:45.439><c> value</c><00:01:45.840><c> and</c><00:01:45.920><c> don't</c><00:01:46.079><c> worry</c><00:01:46.320><c> about</c><00:01:46.479><c> the</c>
+
+00:01:46.630 --> 00:01:46.640 align:start position:0%
+boolean value and don't worry about the
+ 
+
+00:01:46.640 --> 00:01:48.310 align:start position:0%
+boolean value and don't worry about the
+loops<00:01:46.960><c> or</c><00:01:47.040><c> control</c><00:01:47.439><c> structures</c><00:01:47.920><c> here</c><00:01:48.159><c> you</c>
+
+00:01:48.310 --> 00:01:48.320 align:start position:0%
+loops or control structures here you
+ 
+
+00:01:48.320 --> 00:01:50.230 align:start position:0%
+loops or control structures here you
+will<00:01:48.479><c> learn</c><00:01:48.799><c> those</c><00:01:49.040><c> in</c><00:01:49.119><c> the</c><00:01:49.280><c> upcoming</c><00:01:49.680><c> videos</c>
+
+00:01:50.230 --> 00:01:50.240 align:start position:0%
+will learn those in the upcoming videos
+ 
+
+00:01:50.240 --> 00:01:51.670 align:start position:0%
+will learn those in the upcoming videos
+in<00:01:50.320><c> the</c><00:01:50.479><c> upcoming</c><00:01:50.880><c> videos</c><00:01:51.280><c> you</c><00:01:51.360><c> will</c><00:01:51.520><c> be</c>
+
+00:01:51.670 --> 00:01:51.680 align:start position:0%
+in the upcoming videos you will be
+ 
+
+00:01:51.680 --> 00:01:53.429 align:start position:0%
+in the upcoming videos you will be
+learning<00:01:52.000><c> about</c><00:01:52.399><c> operators</c><00:01:53.040><c> loops</c>
+
+00:01:53.429 --> 00:01:53.439 align:start position:0%
+learning about operators loops
+ 
+
+00:01:53.439 --> 00:01:55.830 align:start position:0%
+learning about operators loops
+conditionals<00:01:54.079><c> functions</c><00:01:54.560><c> and</c><00:01:54.720><c> so</c><00:01:54.960><c> on</c><00:01:55.119><c> to</c><00:01:55.439><c> form</c>
+
+00:01:55.830 --> 00:01:55.840 align:start position:0%
+conditionals functions and so on to form
+ 
+
+00:01:55.840 --> 00:01:58.149 align:start position:0%
+conditionals functions and so on to form
+and<00:01:56.000><c> use</c><00:01:56.320><c> simple</c><00:01:56.719><c> and</c><00:01:56.799><c> complex</c><00:01:57.439><c> expressions</c>
+
+00:01:58.149 --> 00:01:58.159 align:start position:0%
+and use simple and complex expressions
+ 
+
+00:01:58.159 --> 00:01:59.670 align:start position:0%
+and use simple and complex expressions
+you<00:01:58.240><c> will</c><00:01:58.479><c> learn</c><00:01:58.719><c> how</c><00:01:58.880><c> you</c><00:01:59.040><c> can</c><00:01:59.200><c> put</c><00:01:59.439><c> these</c>
+
+00:01:59.670 --> 00:01:59.680 align:start position:0%
+you will learn how you can put these
+ 
+
+00:01:59.680 --> 00:02:01.350 align:start position:0%
+you will learn how you can put these
+building<00:02:00.079><c> blocks</c><00:02:00.399><c> together</c><00:02:00.799><c> to</c><00:02:01.040><c> create</c>
+
+00:02:01.350 --> 00:02:01.360 align:start position:0%
+building blocks together to create
+ 
+
+00:02:01.360 --> 00:02:03.350 align:start position:0%
+building blocks together to create
+useful<00:02:01.840><c> scripts</c><00:02:02.240><c> or</c><00:02:02.399><c> blocks</c><00:02:02.799><c> of</c><00:02:02.960><c> code</c>
+
+00:02:03.350 --> 00:02:03.360 align:start position:0%
+useful scripts or blocks of code
+ 
+
+00:02:03.360 --> 00:02:04.870 align:start position:0%
+useful scripts or blocks of code
+in<00:02:03.439><c> the</c><00:02:03.600><c> next</c><00:02:03.840><c> video</c><00:02:04.159><c> we'll</c><00:02:04.320><c> talk</c><00:02:04.560><c> about</c>
+
+00:02:04.870 --> 00:02:04.880 align:start position:0%
+in the next video we'll talk about
+ 
+
+00:02:04.880 --> 00:02:06.789 align:start position:0%
+in the next video we'll talk about
+operators<00:02:05.600><c> and</c><00:02:05.759><c> you</c><00:02:05.840><c> have</c><00:02:06.000><c> already</c><00:02:06.399><c> seen</c><00:02:06.560><c> some</c>
+
+00:02:06.789 --> 00:02:06.799 align:start position:0%
+operators and you have already seen some
+ 
+
+00:02:06.799 --> 00:02:08.389 align:start position:0%
+operators and you have already seen some
+operators<00:02:07.360><c> in</c><00:02:07.439><c> the</c><00:02:07.520><c> previous</c><00:02:07.920><c> videos</c><00:02:08.239><c> and</c>
+
+00:02:08.389 --> 00:02:08.399 align:start position:0%
+operators in the previous videos and
+ 
+
+00:02:08.399 --> 00:02:10.309 align:start position:0%
+operators in the previous videos and
+even<00:02:08.640><c> in</c><00:02:08.800><c> this</c><00:02:09.039><c> one</c><00:02:09.200><c> for</c><00:02:09.360><c> example</c><00:02:09.840><c> this</c><00:02:10.080><c> right</c>
+
+00:02:10.309 --> 00:02:10.319 align:start position:0%
+even in this one for example this right
+ 
+
+00:02:10.319 --> 00:02:11.830 align:start position:0%
+even in this one for example this right
+here<00:02:10.560><c> is</c><00:02:10.640><c> an</c><00:02:10.800><c> assignment</c><00:02:11.280><c> operator</c>
+
+00:02:11.830 --> 00:02:11.840 align:start position:0%
+here is an assignment operator
+ 
+
+00:02:11.840 --> 00:02:13.910 align:start position:0%
+here is an assignment operator
+this<00:02:12.080><c> right</c><00:02:12.319><c> here</c><00:02:12.560><c> is</c><00:02:12.720><c> also</c><00:02:13.040><c> an</c><00:02:13.200><c> operator</c><00:02:13.760><c> and</c>
+
+00:02:13.910 --> 00:02:13.920 align:start position:0%
+this right here is also an operator and
+ 
+
+00:02:13.920 --> 00:02:15.990 align:start position:0%
+this right here is also an operator and
+we'll<00:02:14.160><c> go</c><00:02:14.400><c> over</c><00:02:14.800><c> all</c><00:02:14.959><c> these</c><00:02:15.280><c> operators</c><00:02:15.920><c> in</c>
+
+00:02:15.990 --> 00:02:16.000 align:start position:0%
+we'll go over all these operators in
+ 
+
+00:02:16.000 --> 00:02:17.830 align:start position:0%
+we'll go over all these operators in
+more<00:02:16.239><c> detail</c><00:02:16.800><c> in</c><00:02:16.879><c> the</c><00:02:17.040><c> next</c><00:02:17.360><c> video</c>
+
+00:02:17.830 --> 00:02:17.840 align:start position:0%
+more detail in the next video
+ 
+
+00:02:17.840 --> 00:02:19.830 align:start position:0%
+more detail in the next video
+operators<00:02:18.400><c> have</c><00:02:18.560><c> something</c><00:02:19.040><c> called</c><00:02:19.360><c> order</c><00:02:19.680><c> of</c>
+
+00:02:19.830 --> 00:02:19.840 align:start position:0%
+operators have something called order of
+ 
+
+00:02:19.840 --> 00:02:21.990 align:start position:0%
+operators have something called order of
+evaluation<00:02:20.560><c> or</c><00:02:20.800><c> precedence</c><00:02:21.360><c> which</c><00:02:21.599><c> is</c><00:02:21.680><c> very</c>
+
+00:02:21.990 --> 00:02:22.000 align:start position:0%
+evaluation or precedence which is very
+ 
+
+00:02:22.000 --> 00:02:23.670 align:start position:0%
+evaluation or precedence which is very
+important<00:02:22.400><c> to</c><00:02:22.560><c> know</c><00:02:22.879><c> especially</c><00:02:23.360><c> if</c><00:02:23.520><c> you're</c>
+
+00:02:23.670 --> 00:02:23.680 align:start position:0%
+important to know especially if you're
+ 
+
+00:02:23.680 --> 00:02:25.430 align:start position:0%
+important to know especially if you're
+dealing<00:02:24.000><c> with</c><00:02:24.160><c> more</c><00:02:24.319><c> than</c><00:02:24.480><c> one</c><00:02:24.720><c> operator</c><00:02:25.280><c> in</c>
+
+00:02:25.430 --> 00:02:25.440 align:start position:0%
+dealing with more than one operator in
+ 
+
+00:02:25.440 --> 00:02:27.270 align:start position:0%
+dealing with more than one operator in
+an<00:02:25.599><c> expression</c><00:02:26.160><c> because</c><00:02:26.400><c> it</c><00:02:26.560><c> can</c><00:02:26.720><c> be</c><00:02:26.879><c> tricky</c>
+
+00:02:27.270 --> 00:02:27.280 align:start position:0%
+an expression because it can be tricky
+ 
+
+00:02:27.280 --> 00:02:29.510 align:start position:0%
+an expression because it can be tricky
+and<00:02:27.440><c> result</c><00:02:27.920><c> in</c><00:02:28.080><c> some</c><00:02:28.319><c> unexpected</c><00:02:28.959><c> values</c>
+
+00:02:29.510 --> 00:02:29.520 align:start position:0%
+and result in some unexpected values
+ 
+
+00:02:29.520 --> 00:02:31.350 align:start position:0%
+and result in some unexpected values
+so<00:02:29.760><c> in</c><00:02:29.840><c> the</c><00:02:29.920><c> next</c><00:02:30.160><c> two</c><00:02:30.400><c> videos</c><00:02:30.800><c> you</c><00:02:30.879><c> will</c><00:02:31.120><c> learn</c>
+
+00:02:31.350 --> 00:02:31.360 align:start position:0%
+so in the next two videos you will learn
+ 
+
+00:02:31.360 --> 00:02:33.030 align:start position:0%
+so in the next two videos you will learn
+all<00:02:31.519><c> you</c><00:02:31.680><c> need</c><00:02:31.840><c> to</c><00:02:31.920><c> know</c><00:02:32.160><c> about</c><00:02:32.480><c> operators</c>
+
+00:02:33.030 --> 00:02:33.040 align:start position:0%
+all you need to know about operators
+ 
+
+00:02:33.040 --> 00:02:34.710 align:start position:0%
+all you need to know about operators
+their<00:02:33.280><c> precedence</c><00:02:33.840><c> and</c><00:02:34.000><c> how</c><00:02:34.160><c> to</c><00:02:34.319><c> work</c><00:02:34.560><c> with</c>
+
+00:02:34.710 --> 00:02:34.720 align:start position:0%
+their precedence and how to work with
+ 
+
+00:02:34.720 --> 00:02:36.470 align:start position:0%
+their precedence and how to work with
+them<00:02:34.959><c> so</c><00:02:35.200><c> stay</c><00:02:35.519><c> tuned</c><00:02:35.840><c> and</c><00:02:36.000><c> i'll</c><00:02:36.160><c> see</c><00:02:36.319><c> you</c><00:02:36.400><c> on</c>
+
+00:02:36.470 --> 00:02:36.480 align:start position:0%
+them so stay tuned and i'll see you on
+ 
+
+00:02:36.480 --> 00:02:39.120 align:start position:0%
+them so stay tuned and i'll see you on
+the<00:02:36.560><c> next</c><00:02:36.879><c> video</c>
+

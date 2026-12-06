@@ -1,0 +1,2360 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.750 --> 00:00:05.349 align:start position:0%
+ 
+[Music]
+
+00:00:05.349 --> 00:00:05.359 align:start position:0%
+ 
+ 
+
+00:00:05.359 --> 00:00:07.349 align:start position:0%
+ 
+in<00:00:05.440><c> the</c><00:00:05.600><c> last</c><00:00:05.920><c> lesson</c><00:00:06.319><c> we</c><00:00:06.480><c> talked</c><00:00:06.720><c> about</c><00:00:07.120><c> the</c>
+
+00:00:07.349 --> 00:00:07.359 align:start position:0%
+in the last lesson we talked about the
+ 
+
+00:00:07.359 --> 00:00:09.830 align:start position:0%
+in the last lesson we talked about the
+active<00:00:07.680><c> record</c><00:00:08.000><c> pattern</c><00:00:08.480><c> and</c><00:00:08.800><c> covered</c><00:00:09.200><c> basics</c>
+
+00:00:09.830 --> 00:00:09.840 align:start position:0%
+active record pattern and covered basics
+ 
+
+00:00:09.840 --> 00:00:11.990 align:start position:0%
+active record pattern and covered basics
+of<00:00:10.000><c> the</c><00:00:10.240><c> laravel</c><00:00:10.719><c> eloquent</c><00:00:11.280><c> in</c><00:00:11.360><c> this</c><00:00:11.599><c> lesson</c>
+
+00:00:11.990 --> 00:00:12.000 align:start position:0%
+of the laravel eloquent in this lesson
+ 
+
+00:00:12.000 --> 00:00:14.070 align:start position:0%
+of the laravel eloquent in this lesson
+we're<00:00:12.240><c> going</c><00:00:12.480><c> to</c><00:00:12.639><c> do</c><00:00:12.880><c> a</c><00:00:12.960><c> bit</c><00:00:13.120><c> of</c><00:00:13.280><c> refactoring</c>
+
+00:00:14.070 --> 00:00:14.080 align:start position:0%
+we're going to do a bit of refactoring
+ 
+
+00:00:14.080 --> 00:00:16.230 align:start position:0%
+we're going to do a bit of refactoring
+and<00:00:14.320><c> also</c><00:00:14.639><c> learn</c><00:00:14.960><c> how</c><00:00:15.120><c> we</c><00:00:15.280><c> can</c><00:00:15.519><c> hook</c><00:00:15.759><c> into</c><00:00:16.080><c> some</c>
+
+00:00:16.230 --> 00:00:16.240 align:start position:0%
+and also learn how we can hook into some
+ 
+
+00:00:16.240 --> 00:00:18.150 align:start position:0%
+and also learn how we can hook into some
+of<00:00:16.400><c> the</c><00:00:16.560><c> events</c><00:00:16.960><c> that</c><00:00:17.199><c> get</c><00:00:17.440><c> triggered</c><00:00:17.920><c> by</c>
+
+00:00:18.150 --> 00:00:18.160 align:start position:0%
+of the events that get triggered by
+ 
+
+00:00:18.160 --> 00:00:19.910 align:start position:0%
+of the events that get triggered by
+eloquent<00:00:18.800><c> if</c><00:00:18.960><c> you've</c><00:00:19.119><c> been</c><00:00:19.359><c> following</c><00:00:19.760><c> this</c>
+
+00:00:19.910 --> 00:00:19.920 align:start position:0%
+eloquent if you've been following this
+ 
+
+00:00:19.920 --> 00:00:21.349 align:start position:0%
+eloquent if you've been following this
+series<00:00:20.320><c> then</c><00:00:20.560><c> you</c><00:00:20.640><c> should</c><00:00:20.880><c> already</c><00:00:21.199><c> be</c>
+
+00:00:21.349 --> 00:00:21.359 align:start position:0%
+series then you should already be
+ 
+
+00:00:21.359 --> 00:00:23.509 align:start position:0%
+series then you should already be
+familiar<00:00:21.920><c> with</c><00:00:22.160><c> our</c><00:00:22.400><c> mini</c><00:00:22.720><c> project</c><00:00:23.279><c> that</c>
+
+00:00:23.509 --> 00:00:23.519 align:start position:0%
+familiar with our mini project that
+ 
+
+00:00:23.519 --> 00:00:25.509 align:start position:0%
+familiar with our mini project that
+we've<00:00:23.760><c> been</c><00:00:24.000><c> tinkering</c><00:00:24.560><c> with</c><00:00:24.880><c> throughout</c><00:00:25.359><c> the</c>
+
+00:00:25.509 --> 00:00:25.519 align:start position:0%
+we've been tinkering with throughout the
+ 
+
+00:00:25.519 --> 00:00:27.910 align:start position:0%
+we've been tinkering with throughout the
+series<00:00:26.160><c> if</c><00:00:26.320><c> not</c><00:00:26.640><c> don't</c><00:00:26.800><c> worry</c><00:00:27.119><c> about</c><00:00:27.519><c> it</c><00:00:27.680><c> we're</c>
+
+00:00:27.910 --> 00:00:27.920 align:start position:0%
+series if not don't worry about it we're
+ 
+
+00:00:27.920 --> 00:00:30.070 align:start position:0%
+series if not don't worry about it we're
+going<00:00:28.160><c> to</c><00:00:28.320><c> do</c><00:00:28.560><c> a</c><00:00:28.640><c> quick</c><00:00:28.880><c> review</c><00:00:29.439><c> we</c><00:00:29.599><c> have</c><00:00:29.840><c> the</c>
+
+00:00:30.070 --> 00:00:30.080 align:start position:0%
+going to do a quick review we have the
+ 
+
+00:00:30.080 --> 00:00:32.389 align:start position:0%
+going to do a quick review we have the
+entry<00:00:30.480><c> point</c><00:00:30.800><c> to</c><00:00:30.960><c> our</c><00:00:31.119><c> application</c><00:00:32.000><c> within</c>
+
+00:00:32.389 --> 00:00:32.399 align:start position:0%
+entry point to our application within
+ 
+
+00:00:32.399 --> 00:00:35.830 align:start position:0%
+entry point to our application within
+the<00:00:32.719><c> public</c><00:00:33.320><c> index.php</c><00:00:34.399><c> so</c><00:00:34.559><c> all</c><00:00:34.800><c> requests</c><00:00:35.600><c> go</c>
+
+00:00:35.830 --> 00:00:35.840 align:start position:0%
+the public index.php so all requests go
+ 
+
+00:00:35.840 --> 00:00:38.470 align:start position:0%
+the public index.php so all requests go
+through<00:00:36.160><c> this</c><00:00:36.480><c> public</c><00:00:37.000><c> index.php</c><00:00:38.079><c> this</c><00:00:38.320><c> is</c>
+
+00:00:38.470 --> 00:00:38.480 align:start position:0%
+through this public index.php this is
+ 
+
+00:00:38.480 --> 00:00:41.030 align:start position:0%
+through this public index.php this is
+where<00:00:38.879><c> we</c><00:00:39.280><c> instantiate</c><00:00:40.000><c> our</c><00:00:40.239><c> router</c><00:00:40.800><c> that's</c>
+
+00:00:41.030 --> 00:00:41.040 align:start position:0%
+where we instantiate our router that's
+ 
+
+00:00:41.040 --> 00:00:43.030 align:start position:0%
+where we instantiate our router that's
+where<00:00:41.280><c> we're</c><00:00:41.520><c> registering</c><00:00:42.079><c> the</c><00:00:42.239><c> routes</c><00:00:42.719><c> we're</c>
+
+00:00:43.030 --> 00:00:43.040 align:start position:0%
+where we're registering the routes we're
+ 
+
+00:00:43.040 --> 00:00:45.190 align:start position:0%
+where we're registering the routes we're
+instantiating<00:00:43.920><c> our</c><00:00:44.239><c> app</c><00:00:44.559><c> we're</c><00:00:44.800><c> calling</c><00:00:45.120><c> the</c>
+
+00:00:45.190 --> 00:00:45.200 align:start position:0%
+instantiating our app we're calling the
+ 
+
+00:00:45.200 --> 00:00:47.590 align:start position:0%
+instantiating our app we're calling the
+boot<00:00:45.440><c> method</c><00:00:45.920><c> and</c><00:00:46.079><c> then</c><00:00:46.320><c> run</c><00:00:46.719><c> we</c><00:00:46.960><c> are</c><00:00:47.120><c> using</c><00:00:47.440><c> a</c>
+
+00:00:47.590 --> 00:00:47.600 align:start position:0%
+boot method and then run we are using a
+ 
+
+00:00:47.600 --> 00:00:49.590 align:start position:0%
+boot method and then run we are using a
+custom<00:00:48.079><c> container</c><00:00:48.800><c> and</c><00:00:49.039><c> router</c>
+
+00:00:49.590 --> 00:00:49.600 align:start position:0%
+custom container and router
+ 
+
+00:00:49.600 --> 00:00:52.150 align:start position:0%
+custom container and router
+implementations<00:00:50.480><c> that</c><00:00:50.800><c> we</c><00:00:51.039><c> also</c><00:00:51.520><c> implemented</c>
+
+00:00:52.150 --> 00:00:52.160 align:start position:0%
+implementations that we also implemented
+ 
+
+00:00:52.160 --> 00:00:54.389 align:start position:0%
+implementations that we also implemented
+within<00:00:52.480><c> this</c><00:00:52.800><c> series</c><00:00:53.360><c> within</c><00:00:53.680><c> the</c><00:00:53.840><c> app</c><00:00:54.079><c> class</c>
+
+00:00:54.389 --> 00:00:54.399 align:start position:0%
+within this series within the app class
+ 
+
+00:00:54.399 --> 00:00:57.189 align:start position:0%
+within this series within the app class
+we<00:00:54.640><c> see</c><00:00:54.800><c> that</c><00:00:55.039><c> we</c><00:00:55.280><c> have</c><00:00:55.600><c> a</c><00:00:55.760><c> static</c><00:00:56.239><c> db</c><00:00:56.719><c> property</c>
+
+00:00:57.189 --> 00:00:57.199 align:start position:0%
+we see that we have a static db property
+ 
+
+00:00:57.199 --> 00:00:59.750 align:start position:0%
+we see that we have a static db property
+here<00:00:57.600><c> along</c><00:00:58.000><c> with</c><00:00:58.239><c> the</c><00:00:58.399><c> staticdb</c><00:00:59.120><c> method</c><00:00:59.520><c> that</c>
+
+00:00:59.750 --> 00:00:59.760 align:start position:0%
+here along with the staticdb method that
+ 
+
+00:00:59.760 --> 00:01:02.549 align:start position:0%
+here along with the staticdb method that
+returns<00:01:00.320><c> the</c><00:01:00.559><c> db</c><00:01:00.960><c> instance</c><00:01:01.760><c> and</c><00:01:01.920><c> if</c><00:01:02.000><c> we</c><00:01:02.239><c> scroll</c>
+
+00:01:02.549 --> 00:01:02.559 align:start position:0%
+returns the db instance and if we scroll
+ 
+
+00:01:02.559 --> 00:01:05.189 align:start position:0%
+returns the db instance and if we scroll
+down<00:01:02.960><c> where</c><00:01:03.280><c> we're</c><00:01:03.840><c> booting</c><00:01:04.239><c> the</c><00:01:04.400><c> application</c>
+
+00:01:05.189 --> 00:01:05.199 align:start position:0%
+down where we're booting the application
+ 
+
+00:01:05.199 --> 00:01:07.910 align:start position:0%
+down where we're booting the application
+we<00:01:05.439><c> see</c><00:01:05.760><c> that</c><00:01:06.240><c> this</c><00:01:06.479><c> is</c><00:01:06.640><c> where</c><00:01:06.880><c> we're</c><00:01:07.200><c> creating</c>
+
+00:01:07.910 --> 00:01:07.920 align:start position:0%
+we see that this is where we're creating
+ 
+
+00:01:07.920 --> 00:01:10.950 align:start position:0%
+we see that this is where we're creating
+that<00:01:08.240><c> db</c><00:01:08.640><c> instance</c><00:01:09.360><c> the</c><00:01:09.520><c> db</c><00:01:09.920><c> class</c><00:01:10.240><c> itself</c><00:01:10.799><c> is</c>
+
+00:01:10.950 --> 00:01:10.960 align:start position:0%
+that db instance the db class itself is
+ 
+
+00:01:10.960 --> 00:01:13.590 align:start position:0%
+that db instance the db class itself is
+nothing<00:01:11.360><c> more</c><00:01:11.680><c> than</c><00:01:11.920><c> just</c><00:01:12.159><c> a</c><00:01:12.320><c> wrapper</c><00:01:12.960><c> around</c>
+
+00:01:13.590 --> 00:01:13.600 align:start position:0%
+nothing more than just a wrapper around
+ 
+
+00:01:13.600 --> 00:01:16.310 align:start position:0%
+nothing more than just a wrapper around
+the<00:01:13.760><c> doctrine</c><00:01:14.320><c> dbal</c><00:01:15.280><c> and</c><00:01:15.520><c> before</c><00:01:16.080><c> we</c>
+
+00:01:16.310 --> 00:01:16.320 align:start position:0%
+the doctrine dbal and before we
+ 
+
+00:01:16.320 --> 00:01:19.109 align:start position:0%
+the doctrine dbal and before we
+refactored<00:01:17.040><c> it</c><00:01:17.200><c> to</c><00:01:17.360><c> use</c><00:01:17.680><c> doctrine</c><00:01:18.080><c> dbal</c><00:01:18.880><c> it</c>
+
+00:01:19.109 --> 00:01:19.119 align:start position:0%
+refactored it to use doctrine dbal it
+ 
+
+00:01:19.119 --> 00:01:22.149 align:start position:0%
+refactored it to use doctrine dbal it
+was<00:01:19.439><c> just</c><00:01:19.759><c> a</c><00:01:19.920><c> wrapper</c><00:01:20.479><c> around</c><00:01:21.040><c> pdo</c><00:01:21.680><c> so</c><00:01:21.920><c> our</c>
+
+00:01:22.149 --> 00:01:22.159 align:start position:0%
+was just a wrapper around pdo so our
+ 
+
+00:01:22.159 --> 00:01:24.630 align:start position:0%
+was just a wrapper around pdo so our
+goal<00:01:22.479><c> basically</c><00:01:23.040><c> is</c><00:01:23.200><c> to</c><00:01:23.360><c> refactor</c><00:01:24.080><c> this</c><00:01:24.400><c> so</c>
+
+00:01:24.630 --> 00:01:24.640 align:start position:0%
+goal basically is to refactor this so
+ 
+
+00:01:24.640 --> 00:01:27.030 align:start position:0%
+goal basically is to refactor this so
+that<00:01:24.880><c> instead</c><00:01:25.200><c> of</c><00:01:25.360><c> doctrine</c><00:01:25.759><c> dbal</c><00:01:26.479><c> we</c><00:01:26.720><c> use</c>
+
+00:01:27.030 --> 00:01:27.040 align:start position:0%
+that instead of doctrine dbal we use
+ 
+
+00:01:27.040 --> 00:01:29.910 align:start position:0%
+that instead of doctrine dbal we use
+eloquent<00:01:27.759><c> as</c><00:01:27.920><c> a</c><00:01:28.080><c> bonus</c><00:01:28.640><c> we'll</c><00:01:28.880><c> also</c><00:01:29.280><c> refactor</c>
+
+00:01:29.910 --> 00:01:29.920 align:start position:0%
+eloquent as a bonus we'll also refactor
+ 
+
+00:01:29.920 --> 00:01:32.550 align:start position:0%
+eloquent as a bonus we'll also refactor
+to<00:01:30.159><c> use</c><00:01:30.479><c> the</c><00:01:30.720><c> laravel's</c><00:01:31.280><c> container</c><00:01:32.079><c> instead</c>
+
+00:01:32.550 --> 00:01:32.560 align:start position:0%
+to use the laravel's container instead
+ 
+
+00:01:32.560 --> 00:01:34.789 align:start position:0%
+to use the laravel's container instead
+of<00:01:32.720><c> using</c><00:01:33.119><c> our</c><00:01:33.439><c> own</c><00:01:33.759><c> custom</c><00:01:34.240><c> container</c>
+
+00:01:34.789 --> 00:01:34.799 align:start position:0%
+of using our own custom container
+ 
+
+00:01:34.799 --> 00:01:37.429 align:start position:0%
+of using our own custom container
+implementation<00:01:35.759><c> because</c><00:01:36.240><c> why</c><00:01:36.479><c> not</c><00:01:36.880><c> laravel's</c>
+
+00:01:37.429 --> 00:01:37.439 align:start position:0%
+implementation because why not laravel's
+ 
+
+00:01:37.439 --> 00:01:39.910 align:start position:0%
+implementation because why not laravel's
+container<00:01:38.079><c> has</c><00:01:38.400><c> more</c><00:01:38.720><c> and</c><00:01:38.960><c> better</c><00:01:39.280><c> features</c>
+
+00:01:39.910 --> 00:01:39.920 align:start position:0%
+container has more and better features
+ 
+
+00:01:39.920 --> 00:01:42.230 align:start position:0%
+container has more and better features
+now<00:01:40.240><c> note</c><00:01:40.560><c> that</c><00:01:40.880><c> this</c><00:01:41.040><c> refactor</c><00:01:41.680><c> is</c><00:01:41.840><c> actually</c>
+
+00:01:42.230 --> 00:01:42.240 align:start position:0%
+now note that this refactor is actually
+ 
+
+00:01:42.240 --> 00:01:44.310 align:start position:0%
+now note that this refactor is actually
+going<00:01:42.479><c> to</c><00:01:42.640><c> be</c><00:01:42.799><c> pretty</c><00:01:43.200><c> simple</c><00:01:43.759><c> because</c><00:01:44.079><c> we</c>
+
+00:01:44.310 --> 00:01:44.320 align:start position:0%
+going to be pretty simple because we
+ 
+
+00:01:44.320 --> 00:01:46.550 align:start position:0%
+going to be pretty simple because we
+already<00:01:44.799><c> did</c><00:01:45.040><c> the</c><00:01:45.200><c> eloquent</c><00:01:45.759><c> setup</c><00:01:46.320><c> in</c><00:01:46.399><c> the</c>
+
+00:01:46.550 --> 00:01:46.560 align:start position:0%
+already did the eloquent setup in the
+ 
+
+00:01:46.560 --> 00:01:49.350 align:start position:0%
+already did the eloquent setup in the
+last<00:01:46.960><c> lesson</c><00:01:47.439><c> so</c><00:01:47.680><c> we</c><00:01:47.840><c> need</c><00:01:48.000><c> to</c><00:01:48.320><c> basically</c><00:01:49.040><c> copy</c>
+
+00:01:49.350 --> 00:01:49.360 align:start position:0%
+last lesson so we need to basically copy
+ 
+
+00:01:49.360 --> 00:01:52.069 align:start position:0%
+last lesson so we need to basically copy
+all<00:01:49.520><c> of</c><00:01:49.680><c> this</c><00:01:50.159><c> and</c><00:01:50.479><c> paste</c><00:01:50.880><c> it</c><00:01:51.280><c> somewhere</c>
+
+00:01:52.069 --> 00:01:52.079 align:start position:0%
+all of this and paste it somewhere
+ 
+
+00:01:52.079 --> 00:01:55.190 align:start position:0%
+all of this and paste it somewhere
+within<00:01:52.560><c> our</c><00:01:52.960><c> app.php</c><00:01:54.320><c> now</c><00:01:54.479><c> i'm</c><00:01:54.640><c> going</c><00:01:54.880><c> to</c><00:01:55.040><c> get</c>
+
+00:01:55.190 --> 00:01:55.200 align:start position:0%
+within our app.php now i'm going to get
+ 
+
+00:01:55.200 --> 00:01:57.510 align:start position:0%
+within our app.php now i'm going to get
+rid<00:01:55.360><c> of</c><00:01:55.600><c> this</c><00:01:55.840><c> section</c><00:01:56.240><c> from</c><00:01:56.479><c> here</c><00:01:56.960><c> and</c><00:01:57.200><c> maybe</c>
+
+00:01:57.510 --> 00:01:57.520 align:start position:0%
+rid of this section from here and maybe
+ 
+
+00:01:57.520 --> 00:02:00.149 align:start position:0%
+rid of this section from here and maybe
+we<00:01:57.680><c> can</c><00:01:57.840><c> call</c><00:01:58.079><c> some</c><00:01:58.320><c> kind</c><00:01:58.640><c> of</c><00:01:59.119><c> method</c><00:01:59.680><c> called</c>
+
+00:02:00.149 --> 00:02:00.159 align:start position:0%
+we can call some kind of method called
+ 
+
+00:02:00.159 --> 00:02:03.109 align:start position:0%
+we can call some kind of method called
+initdb<00:02:01.200><c> let's</c><00:02:01.520><c> also</c><00:02:01.920><c> get</c><00:02:02.079><c> rid</c><00:02:02.320><c> of</c><00:02:02.479><c> this</c><00:02:02.719><c> static</c>
+
+00:02:03.109 --> 00:02:03.119 align:start position:0%
+initdb let's also get rid of this static
+ 
+
+00:02:03.119 --> 00:02:05.350 align:start position:0%
+initdb let's also get rid of this static
+method<00:02:03.520><c> here</c><00:02:03.840><c> and</c><00:02:04.159><c> we'll</c><00:02:04.399><c> drop</c><00:02:04.799><c> the</c><00:02:04.960><c> static</c>
+
+00:02:05.350 --> 00:02:05.360 align:start position:0%
+method here and we'll drop the static
+ 
+
+00:02:05.360 --> 00:02:07.830 align:start position:0%
+method here and we'll drop the static
+property<00:02:06.079><c> now</c><00:02:06.320><c> we'll</c><00:02:06.560><c> create</c><00:02:07.040><c> a</c><00:02:07.200><c> new</c><00:02:07.439><c> method</c>
+
+00:02:07.830 --> 00:02:07.840 align:start position:0%
+property now we'll create a new method
+ 
+
+00:02:07.840 --> 00:02:10.790 align:start position:0%
+property now we'll create a new method
+here<00:02:08.239><c> called</c><00:02:08.720><c> init</c><00:02:09.360><c> db</c><00:02:09.920><c> which</c><00:02:10.160><c> will</c><00:02:10.399><c> accept</c>
+
+00:02:10.790 --> 00:02:10.800 align:start position:0%
+here called init db which will accept
+ 
+
+00:02:10.800 --> 00:02:13.350 align:start position:0%
+here called init db which will accept
+the<00:02:11.039><c> config</c><00:02:11.760><c> as</c><00:02:11.920><c> an</c><00:02:12.080><c> argument</c><00:02:12.959><c> and</c><00:02:13.120><c> we'll</c>
+
+00:02:13.350 --> 00:02:13.360 align:start position:0%
+the config as an argument and we'll
+ 
+
+00:02:13.360 --> 00:02:16.070 align:start position:0%
+the config as an argument and we'll
+paste<00:02:13.680><c> this</c><00:02:14.000><c> code</c><00:02:14.319><c> in</c><00:02:14.480><c> here</c><00:02:14.879><c> now</c><00:02:15.120><c> i'm</c><00:02:15.360><c> going</c><00:02:15.599><c> to</c>
+
+00:02:16.070 --> 00:02:16.080 align:start position:0%
+paste this code in here now i'm going to
+ 
+
+00:02:16.080 --> 00:02:18.710 align:start position:0%
+paste this code in here now i'm going to
+take<00:02:16.400><c> this</c><00:02:16.640><c> out</c><00:02:16.959><c> since</c><00:02:17.360><c> this</c><00:02:17.599><c> will</c><00:02:17.760><c> be</c><00:02:18.239><c> taken</c>
+
+00:02:18.710 --> 00:02:18.720 align:start position:0%
+take this out since this will be taken
+ 
+
+00:02:18.720 --> 00:02:21.430 align:start position:0%
+take this out since this will be taken
+from<00:02:19.040><c> the</c><00:02:19.360><c> argument</c><00:02:20.080><c> we'll</c><00:02:20.640><c> replace</c><00:02:21.200><c> this</c>
+
+00:02:21.430 --> 00:02:21.440 align:start position:0%
+from the argument we'll replace this
+ 
+
+00:02:21.440 --> 00:02:23.350 align:start position:0%
+from the argument we'll replace this
+with<00:02:21.680><c> config</c><00:02:22.239><c> we</c><00:02:22.400><c> need</c><00:02:22.560><c> to</c><00:02:22.800><c> import</c><00:02:23.280><c> the</c>
+
+00:02:23.350 --> 00:02:23.360 align:start position:0%
+with config we need to import the
+ 
+
+00:02:23.360 --> 00:02:25.910 align:start position:0%
+with config we need to import the
+capsule<00:02:23.840><c> manager</c><00:02:24.319><c> so</c><00:02:24.480><c> let's</c><00:02:25.040><c> import</c><00:02:25.599><c> the</c>
+
+00:02:25.910 --> 00:02:25.920 align:start position:0%
+capsule manager so let's import the
+ 
+
+00:02:25.920 --> 00:02:29.030 align:start position:0%
+capsule manager so let's import the
+manager<00:02:26.560><c> and</c><00:02:26.720><c> then</c><00:02:27.120><c> we'll</c><00:02:27.440><c> simply</c><00:02:28.160><c> alias</c><00:02:28.720><c> this</c>
+
+00:02:29.030 --> 00:02:29.040 align:start position:0%
+manager and then we'll simply alias this
+ 
+
+00:02:29.040 --> 00:02:31.030 align:start position:0%
+manager and then we'll simply alias this
+to<00:02:29.280><c> capsule</c><00:02:29.840><c> let's</c><00:02:30.080><c> also</c><00:02:30.560><c> import</c><00:02:30.879><c> the</c>
+
+00:02:31.030 --> 00:02:31.040 align:start position:0%
+to capsule let's also import the
+ 
+
+00:02:31.040 --> 00:02:33.190 align:start position:0%
+to capsule let's also import the
+dispatcher<00:02:31.760><c> and</c><00:02:31.920><c> for</c><00:02:32.080><c> the</c><00:02:32.239><c> container</c><00:02:32.959><c> we're</c>
+
+00:02:33.190 --> 00:02:33.200 align:start position:0%
+dispatcher and for the container we're
+ 
+
+00:02:33.200 --> 00:02:35.750 align:start position:0%
+dispatcher and for the container we're
+not<00:02:33.440><c> going</c><00:02:33.680><c> to</c><00:02:33.920><c> pass</c><00:02:34.319><c> anything</c><00:02:34.800><c> in</c><00:02:35.040><c> just</c><00:02:35.360><c> yet</c>
+
+00:02:35.750 --> 00:02:35.760 align:start position:0%
+not going to pass anything in just yet
+ 
+
+00:02:35.760 --> 00:02:37.670 align:start position:0%
+not going to pass anything in just yet
+because<00:02:36.080><c> if</c><00:02:36.239><c> we</c><00:02:36.400><c> open</c><00:02:36.640><c> the</c><00:02:36.800><c> dispatcher</c><00:02:37.360><c> we</c><00:02:37.519><c> see</c>
+
+00:02:37.670 --> 00:02:37.680 align:start position:0%
+because if we open the dispatcher we see
+ 
+
+00:02:37.680 --> 00:02:39.910 align:start position:0%
+because if we open the dispatcher we see
+that<00:02:37.840><c> it</c><00:02:38.000><c> expects</c><00:02:38.480><c> a</c><00:02:38.640><c> container</c><00:02:39.200><c> contract</c>
+
+00:02:39.910 --> 00:02:39.920 align:start position:0%
+that it expects a container contract
+ 
+
+00:02:39.920 --> 00:02:42.229 align:start position:0%
+that it expects a container contract
+instance<00:02:40.480><c> and</c><00:02:40.640><c> if</c><00:02:40.800><c> it's</c><00:02:40.959><c> not</c><00:02:41.280><c> given</c><00:02:41.760><c> it</c><00:02:41.920><c> simply</c>
+
+00:02:42.229 --> 00:02:42.239 align:start position:0%
+instance and if it's not given it simply
+ 
+
+00:02:42.239 --> 00:02:44.470 align:start position:0%
+instance and if it's not given it simply
+instantiates<00:02:43.040><c> a</c><00:02:43.120><c> new</c><00:02:43.280><c> container</c><00:02:44.000><c> once</c><00:02:44.239><c> we're</c>
+
+00:02:44.470 --> 00:02:44.480 align:start position:0%
+instantiates a new container once we're
+ 
+
+00:02:44.480 --> 00:02:46.790 align:start position:0%
+instantiates a new container once we're
+going<00:02:44.640><c> to</c><00:02:44.800><c> refactor</c><00:02:45.760><c> to</c><00:02:46.000><c> use</c><00:02:46.319><c> laravel's</c>
+
+00:02:46.790 --> 00:02:46.800 align:start position:0%
+going to refactor to use laravel's
+ 
+
+00:02:46.800 --> 00:02:48.790 align:start position:0%
+going to refactor to use laravel's
+container<00:02:47.440><c> we'll</c><00:02:47.760><c> pass</c><00:02:48.080><c> that</c><00:02:48.319><c> larval's</c>
+
+00:02:48.790 --> 00:02:48.800 align:start position:0%
+container we'll pass that larval's
+ 
+
+00:02:48.800 --> 00:02:51.110 align:start position:0%
+container we'll pass that larval's
+container<00:02:49.440><c> instance</c><00:02:50.000><c> within</c><00:02:50.400><c> it</c><00:02:50.560><c> for</c><00:02:50.800><c> now</c><00:02:50.959><c> we</c>
+
+00:02:51.110 --> 00:02:51.120 align:start position:0%
+container instance within it for now we
+ 
+
+00:02:51.120 --> 00:02:52.790 align:start position:0%
+container instance within it for now we
+can<00:02:51.280><c> just</c><00:02:51.519><c> leave</c><00:02:51.680><c> it</c><00:02:51.840><c> empty</c><00:02:52.319><c> all</c><00:02:52.480><c> right</c><00:02:52.640><c> the</c>
+
+00:02:52.790 --> 00:02:52.800 align:start position:0%
+can just leave it empty all right the
+ 
+
+00:02:52.800 --> 00:02:54.949 align:start position:0%
+can just leave it empty all right the
+other<00:02:52.959><c> thing</c><00:02:53.200><c> that</c><00:02:53.519><c> we</c><00:02:53.680><c> need</c><00:02:53.840><c> to</c><00:02:54.000><c> do</c><00:02:54.319><c> is</c><00:02:54.560><c> we</c><00:02:54.720><c> can</c>
+
+00:02:54.949 --> 00:02:54.959 align:start position:0%
+other thing that we need to do is we can
+ 
+
+00:02:54.959 --> 00:02:57.509 align:start position:0%
+other thing that we need to do is we can
+actually<00:02:55.280><c> get</c><00:02:55.440><c> rid</c><00:02:55.680><c> of</c><00:02:55.800><c> this.env</c><00:02:56.879><c> part</c><00:02:57.280><c> we</c>
+
+00:02:57.509 --> 00:02:57.519 align:start position:0%
+actually get rid of this.env part we
+ 
+
+00:02:57.519 --> 00:02:59.589 align:start position:0%
+actually get rid of this.env part we
+don't<00:02:57.680><c> really</c><00:02:57.920><c> need</c><00:02:58.159><c> it</c><00:02:58.400><c> and</c><00:02:58.560><c> then</c><00:02:58.879><c> within</c><00:02:59.360><c> the</c>
+
+00:02:59.589 --> 00:02:59.599 align:start position:0%
+don't really need it and then within the
+ 
+
+00:02:59.599 --> 00:03:02.390 align:start position:0%
+don't really need it and then within the
+initdb<00:03:00.640><c> method</c><00:03:01.040><c> call</c><00:03:01.280><c> we</c><00:03:01.440><c> need</c><00:03:01.599><c> to</c><00:03:01.840><c> pass</c><00:03:02.239><c> in</c>
+
+00:03:02.390 --> 00:03:02.400 align:start position:0%
+initdb method call we need to pass in
+ 
+
+00:03:02.400 --> 00:03:05.030 align:start position:0%
+initdb method call we need to pass in
+the<00:03:02.640><c> config</c><00:03:03.440><c> now</c><00:03:03.599><c> we</c><00:03:03.760><c> do</c><00:03:03.920><c> need</c><00:03:04.080><c> to</c><00:03:04.239><c> adjust</c><00:03:04.720><c> our</c>
+
+00:03:05.030 --> 00:03:05.040 align:start position:0%
+the config now we do need to adjust our
+ 
+
+00:03:05.040 --> 00:03:07.270 align:start position:0%
+the config now we do need to adjust our
+config<00:03:05.599><c> db</c><00:03:06.000><c> section</c><00:03:06.400><c> so</c><00:03:06.640><c> if</c><00:03:06.720><c> we</c><00:03:06.879><c> open</c><00:03:07.120><c> the</c>
+
+00:03:07.270 --> 00:03:07.280 align:start position:0%
+config db section so if we open the
+ 
+
+00:03:07.280 --> 00:03:09.990 align:start position:0%
+config db section so if we open the
+config<00:03:07.760><c> here</c><00:03:08.239><c> and</c><00:03:08.480><c> we</c><00:03:08.720><c> paste</c><00:03:09.120><c> in</c><00:03:09.360><c> whatever</c><00:03:09.760><c> i</c>
+
+00:03:09.990 --> 00:03:10.000 align:start position:0%
+config here and we paste in whatever i
+ 
+
+00:03:10.000 --> 00:03:12.070 align:start position:0%
+config here and we paste in whatever i
+copied<00:03:10.480><c> before</c><00:03:10.959><c> the</c><00:03:11.200><c> params</c><00:03:11.760><c> from</c><00:03:11.920><c> the</c>
+
+00:03:12.070 --> 00:03:12.080 align:start position:0%
+copied before the params from the
+ 
+
+00:03:12.080 --> 00:03:14.390 align:start position:0%
+copied before the params from the
+eloquent<00:03:12.640><c> section</c><00:03:13.120><c> we</c><00:03:13.280><c> do</c><00:03:13.519><c> need</c><00:03:13.680><c> to</c><00:03:13.920><c> adjust</c>
+
+00:03:14.390 --> 00:03:14.400 align:start position:0%
+eloquent section we do need to adjust
+ 
+
+00:03:14.400 --> 00:03:16.869 align:start position:0%
+eloquent section we do need to adjust
+this<00:03:14.640><c> to</c><00:03:14.879><c> match</c><00:03:15.280><c> this</c><00:03:15.599><c> so</c><00:03:15.760><c> we're</c><00:03:16.000><c> going</c><00:03:16.319><c> to</c>
+
+00:03:16.869 --> 00:03:16.879 align:start position:0%
+this to match this so we're going to
+ 
+
+00:03:16.879 --> 00:03:19.830 align:start position:0%
+this to match this so we're going to
+take<00:03:17.120><c> this</c><00:03:17.680><c> and</c><00:03:17.920><c> put</c><00:03:18.159><c> it</c><00:03:18.319><c> here</c><00:03:18.800><c> we'll</c><00:03:19.040><c> replace</c>
+
+00:03:19.830 --> 00:03:19.840 align:start position:0%
+take this and put it here we'll replace
+ 
+
+00:03:19.840 --> 00:03:22.229 align:start position:0%
+take this and put it here we'll replace
+the<00:03:20.080><c> driver</c><00:03:20.800><c> and</c><00:03:21.040><c> then</c><00:03:21.280><c> we</c><00:03:21.440><c> need</c><00:03:21.599><c> to</c><00:03:21.760><c> replace</c>
+
+00:03:22.229 --> 00:03:22.239 align:start position:0%
+the driver and then we need to replace
+ 
+
+00:03:22.239 --> 00:03:25.589 align:start position:0%
+the driver and then we need to replace
+the<00:03:22.400><c> db</c><00:03:22.720><c> name</c><00:03:23.200><c> with</c><00:03:23.440><c> database</c><00:03:24.239><c> and</c><00:03:24.560><c> user</c><00:03:25.280><c> with</c>
+
+00:03:25.589 --> 00:03:25.599 align:start position:0%
+the db name with database and user with
+ 
+
+00:03:25.599 --> 00:03:28.470 align:start position:0%
+the db name with database and user with
+username<00:03:26.400><c> everything</c><00:03:26.879><c> else</c><00:03:27.440><c> is</c><00:03:27.760><c> the</c><00:03:27.920><c> same</c><00:03:28.319><c> so</c>
+
+00:03:28.470 --> 00:03:28.480 align:start position:0%
+username everything else is the same so
+ 
+
+00:03:28.480 --> 00:03:30.550 align:start position:0%
+username everything else is the same so
+we<00:03:28.640><c> can</c><00:03:28.799><c> get</c><00:03:28.959><c> rid</c><00:03:29.120><c> of</c><00:03:29.280><c> that</c><00:03:29.599><c> and</c><00:03:29.840><c> we</c><00:03:30.000><c> should</c><00:03:30.239><c> be</c>
+
+00:03:30.550 --> 00:03:30.560 align:start position:0%
+we can get rid of that and we should be
+ 
+
+00:03:30.560 --> 00:03:32.470 align:start position:0%
+we can get rid of that and we should be
+good<00:03:30.720><c> to</c><00:03:30.879><c> go</c><00:03:31.280><c> now</c><00:03:31.440><c> we're</c><00:03:31.680><c> pretty</c><00:03:32.000><c> much</c><00:03:32.239><c> done</c>
+
+00:03:32.470 --> 00:03:32.480 align:start position:0%
+good to go now we're pretty much done
+ 
+
+00:03:32.480 --> 00:03:33.990 align:start position:0%
+good to go now we're pretty much done
+there<00:03:32.640><c> are</c><00:03:32.720><c> a</c><00:03:32.720><c> couple</c><00:03:33.120><c> more</c><00:03:33.440><c> things</c><00:03:33.680><c> that</c><00:03:33.840><c> we</c>
+
+00:03:33.990 --> 00:03:34.000 align:start position:0%
+there are a couple more things that we
+ 
+
+00:03:34.000 --> 00:03:36.630 align:start position:0%
+there are a couple more things that we
+need<00:03:34.159><c> to</c><00:03:34.319><c> do</c><00:03:34.799><c> as</c><00:03:34.959><c> you</c><00:03:35.120><c> might</c><00:03:35.360><c> remember</c><00:03:36.000><c> we</c><00:03:36.159><c> also</c>
+
+00:03:36.630 --> 00:03:36.640 align:start position:0%
+need to do as you might remember we also
+ 
+
+00:03:36.640 --> 00:03:40.309 align:start position:0%
+need to do as you might remember we also
+have<00:03:37.120><c> a</c><00:03:37.360><c> base</c><00:03:37.760><c> model</c><00:03:38.239><c> class</c><00:03:38.720><c> that</c><00:03:39.120><c> uses</c><00:03:39.680><c> the</c><00:03:39.840><c> db</c>
+
+00:03:40.309 --> 00:03:40.319 align:start position:0%
+have a base model class that uses the db
+ 
+
+00:03:40.319 --> 00:03:42.550 align:start position:0%
+have a base model class that uses the db
+instance<00:03:40.799><c> to</c><00:03:41.040><c> set</c><00:03:41.280><c> the</c><00:03:41.440><c> db</c><00:03:41.760><c> property</c><00:03:42.239><c> and</c><00:03:42.319><c> then</c>
+
+00:03:42.550 --> 00:03:42.560 align:start position:0%
+instance to set the db property and then
+ 
+
+00:03:42.560 --> 00:03:44.869 align:start position:0%
+instance to set the db property and then
+this<00:03:42.720><c> db</c><00:03:43.040><c> property</c><00:03:43.519><c> was</c><00:03:43.840><c> used</c><00:03:44.239><c> within</c><00:03:44.640><c> the</c>
+
+00:03:44.869 --> 00:03:44.879 align:start position:0%
+this db property was used within the
+ 
+
+00:03:44.879 --> 00:03:47.589 align:start position:0%
+this db property was used within the
+models<00:03:45.440><c> that</c><00:03:45.840><c> were</c><00:03:46.159><c> extending</c><00:03:46.959><c> this</c><00:03:47.280><c> base</c>
+
+00:03:47.589 --> 00:03:47.599 align:start position:0%
+models that were extending this base
+ 
+
+00:03:47.599 --> 00:03:50.070 align:start position:0%
+models that were extending this base
+model<00:03:48.000><c> now</c><00:03:48.239><c> we</c><00:03:48.480><c> no</c><00:03:48.640><c> longer</c><00:03:49.120><c> need</c><00:03:49.440><c> this</c><00:03:49.760><c> base</c>
+
+00:03:50.070 --> 00:03:50.080 align:start position:0%
+model now we no longer need this base
+ 
+
+00:03:50.080 --> 00:03:52.470 align:start position:0%
+model now we no longer need this base
+model<00:03:50.560><c> because</c><00:03:51.040><c> we</c><00:03:51.200><c> are</c><00:03:51.360><c> no</c><00:03:51.519><c> longer</c><00:03:51.920><c> using</c><00:03:52.319><c> the</c>
+
+00:03:52.470 --> 00:03:52.480 align:start position:0%
+model because we are no longer using the
+ 
+
+00:03:52.480 --> 00:03:55.030 align:start position:0%
+model because we are no longer using the
+pdo<00:03:53.040><c> directly</c><00:03:53.599><c> and</c><00:03:53.840><c> we</c><00:03:54.000><c> no</c><00:03:54.159><c> longer</c><00:03:54.640><c> have</c>
+
+00:03:55.030 --> 00:03:55.040 align:start position:0%
+pdo directly and we no longer have
+ 
+
+00:03:55.040 --> 00:03:57.509 align:start position:0%
+pdo directly and we no longer have
+access<00:03:55.519><c> to</c><00:03:55.680><c> this</c><00:03:55.920><c> db</c><00:03:56.239><c> connection</c><00:03:56.959><c> instead</c><00:03:57.360><c> we</c>
+
+00:03:57.509 --> 00:03:57.519 align:start position:0%
+access to this db connection instead we
+ 
+
+00:03:57.519 --> 00:03:59.350 align:start position:0%
+access to this db connection instead we
+are<00:03:57.680><c> going</c><00:03:57.840><c> to</c><00:03:58.000><c> be</c><00:03:58.159><c> using</c><00:03:58.560><c> eloquence</c><00:03:59.040><c> so</c><00:03:59.200><c> we</c>
+
+00:03:59.350 --> 00:03:59.360 align:start position:0%
+are going to be using eloquence so we
+ 
+
+00:03:59.360 --> 00:04:01.110 align:start position:0%
+are going to be using eloquence so we
+don't<00:03:59.519><c> really</c><00:03:59.840><c> need</c><00:04:00.080><c> this</c><00:04:00.319><c> base</c><00:04:00.560><c> model</c><00:04:00.959><c> so</c>
+
+00:04:01.110 --> 00:04:01.120 align:start position:0%
+don't really need this base model so
+ 
+
+00:04:01.120 --> 00:04:02.789 align:start position:0%
+don't really need this base model so
+what<00:04:01.280><c> i'm</c><00:04:01.439><c> going</c><00:04:01.680><c> to</c><00:04:01.840><c> do</c><00:04:02.159><c> is</c><00:04:02.319><c> that</c><00:04:02.560><c> i'm</c>
+
+00:04:02.789 --> 00:04:02.799 align:start position:0%
+what i'm going to do is that i'm
+ 
+
+00:04:02.799 --> 00:04:05.350 align:start position:0%
+what i'm going to do is that i'm
+actually<00:04:03.120><c> going</c><00:04:03.360><c> to</c><00:04:03.599><c> delete</c><00:04:04.239><c> this</c><00:04:04.560><c> base</c><00:04:04.879><c> model</c>
+
+00:04:05.350 --> 00:04:05.360 align:start position:0%
+actually going to delete this base model
+ 
+
+00:04:05.360 --> 00:04:07.350 align:start position:0%
+actually going to delete this base model
+and<00:04:05.519><c> then</c><00:04:05.840><c> i'm</c><00:04:06.080><c> actually</c><00:04:06.400><c> going</c><00:04:06.640><c> to</c><00:04:06.799><c> delete</c>
+
+00:04:07.350 --> 00:04:07.360 align:start position:0%
+and then i'm actually going to delete
+ 
+
+00:04:07.360 --> 00:04:09.830 align:start position:0%
+and then i'm actually going to delete
+this<00:04:07.760><c> db</c><00:04:08.239><c> class</c><00:04:08.640><c> as</c><00:04:08.799><c> well</c><00:04:09.200><c> because</c><00:04:09.439><c> we're</c><00:04:09.680><c> no</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+this db class as well because we're no
+ 
+
+00:04:09.840 --> 00:04:12.390 align:start position:0%
+this db class as well because we're no
+longer<00:04:10.239><c> using</c><00:04:10.720><c> this</c><00:04:10.959><c> db</c><00:04:11.360><c> class</c><00:04:11.840><c> so</c><00:04:12.000><c> let's</c><00:04:12.239><c> get</c>
+
+00:04:12.390 --> 00:04:12.400 align:start position:0%
+longer using this db class so let's get
+ 
+
+00:04:12.400 --> 00:04:13.910 align:start position:0%
+longer using this db class so let's get
+rid<00:04:12.640><c> of</c><00:04:12.720><c> that</c><00:04:12.959><c> and</c><00:04:13.120><c> the</c><00:04:13.200><c> last</c><00:04:13.439><c> thing</c><00:04:13.599><c> that</c><00:04:13.760><c> we</c>
+
+00:04:13.910 --> 00:04:13.920 align:start position:0%
+rid of that and the last thing that we
+ 
+
+00:04:13.920 --> 00:04:15.509 align:start position:0%
+rid of that and the last thing that we
+need<00:04:14.080><c> to</c><00:04:14.239><c> change</c><00:04:14.640><c> is</c><00:04:14.799><c> that</c><00:04:14.959><c> within</c><00:04:15.280><c> the</c>
+
+00:04:15.509 --> 00:04:15.519 align:start position:0%
+need to change is that within the
+ 
+
+00:04:15.519 --> 00:04:18.229 align:start position:0%
+need to change is that within the
+invoice<00:04:16.000><c> controller</c><00:04:16.720><c> we</c><00:04:16.880><c> are</c><00:04:17.040><c> using</c><00:04:17.600><c> the</c><00:04:17.840><c> old</c>
+
+00:04:18.229 --> 00:04:18.239 align:start position:0%
+invoice controller we are using the old
+ 
+
+00:04:18.239 --> 00:04:20.629 align:start position:0%
+invoice controller we are using the old
+invoice<00:04:18.720><c> model</c><00:04:19.280><c> where</c><00:04:19.600><c> we</c><00:04:19.840><c> had</c><00:04:20.160><c> the</c><00:04:20.400><c> all</c>
+
+00:04:20.629 --> 00:04:20.639 align:start position:0%
+invoice model where we had the all
+ 
+
+00:04:20.639 --> 00:04:22.870 align:start position:0%
+invoice model where we had the all
+method<00:04:21.120><c> which</c><00:04:21.359><c> was</c><00:04:21.600><c> returning</c><00:04:22.240><c> all</c><00:04:22.479><c> paid</c>
+
+00:04:22.870 --> 00:04:22.880 align:start position:0%
+method which was returning all paid
+ 
+
+00:04:22.880 --> 00:04:25.030 align:start position:0%
+method which was returning all paid
+invoices<00:04:23.520><c> now</c><00:04:23.759><c> this</c><00:04:24.000><c> of</c><00:04:24.160><c> course</c><00:04:24.479><c> is</c><00:04:24.639><c> not</c><00:04:24.880><c> going</c>
+
+00:04:25.030 --> 00:04:25.040 align:start position:0%
+invoices now this of course is not going
+ 
+
+00:04:25.040 --> 00:04:27.430 align:start position:0%
+invoices now this of course is not going
+to<00:04:25.280><c> work</c><00:04:25.600><c> because</c><00:04:26.000><c> we</c><00:04:26.160><c> got</c><00:04:26.400><c> rid</c><00:04:26.639><c> of</c><00:04:26.800><c> the</c><00:04:27.040><c> old</c>
+
+00:04:27.430 --> 00:04:27.440 align:start position:0%
+to work because we got rid of the old
+ 
+
+00:04:27.440 --> 00:04:29.749 align:start position:0%
+to work because we got rid of the old
+invoice<00:04:27.840><c> model</c><00:04:28.320><c> and</c><00:04:28.479><c> instead</c><00:04:28.960><c> now</c><00:04:29.199><c> we</c><00:04:29.440><c> have</c>
+
+00:04:29.749 --> 00:04:29.759 align:start position:0%
+invoice model and instead now we have
+ 
+
+00:04:29.759 --> 00:04:31.830 align:start position:0%
+invoice model and instead now we have
+eloquent<00:04:30.320><c> invoice</c><00:04:30.720><c> model</c><00:04:31.120><c> from</c><00:04:31.360><c> the</c><00:04:31.520><c> last</c>
+
+00:04:31.830 --> 00:04:31.840 align:start position:0%
+eloquent invoice model from the last
+ 
+
+00:04:31.840 --> 00:04:33.909 align:start position:0%
+eloquent invoice model from the last
+lesson<00:04:32.400><c> so</c><00:04:32.560><c> there</c><00:04:32.720><c> are</c><00:04:32.800><c> a</c><00:04:32.880><c> couple</c><00:04:33.199><c> of</c><00:04:33.360><c> ways</c><00:04:33.759><c> we</c>
+
+00:04:33.909 --> 00:04:33.919 align:start position:0%
+lesson so there are a couple of ways we
+ 
+
+00:04:33.919 --> 00:04:36.390 align:start position:0%
+lesson so there are a couple of ways we
+can<00:04:34.160><c> fix</c><00:04:34.400><c> this</c><00:04:34.800><c> one</c><00:04:35.040><c> way</c><00:04:35.280><c> is</c><00:04:35.440><c> to</c><00:04:35.600><c> use</c><00:04:35.840><c> the</c><00:04:36.080><c> base</c>
+
+00:04:36.390 --> 00:04:36.400 align:start position:0%
+can fix this one way is to use the base
+ 
+
+00:04:36.400 --> 00:04:38.550 align:start position:0%
+can fix this one way is to use the base
+query<00:04:36.800><c> builder</c><00:04:37.199><c> from</c><00:04:37.360><c> the</c><00:04:37.520><c> capsules</c><00:04:38.000><c> manager</c>
+
+00:04:38.550 --> 00:04:38.560 align:start position:0%
+query builder from the capsules manager
+ 
+
+00:04:38.560 --> 00:04:40.629 align:start position:0%
+query builder from the capsules manager
+and<00:04:38.800><c> build</c><00:04:39.120><c> our</c><00:04:39.360><c> query</c><00:04:39.840><c> and</c><00:04:40.160><c> fetch</c><00:04:40.479><c> the</c>
+
+00:04:40.629 --> 00:04:40.639 align:start position:0%
+and build our query and fetch the
+ 
+
+00:04:40.639 --> 00:04:43.110 align:start position:0%
+and build our query and fetch the
+invoices<00:04:41.280><c> based</c><00:04:41.600><c> on</c><00:04:41.680><c> the</c><00:04:41.840><c> status</c><00:04:42.479><c> and</c><00:04:42.720><c> another</c>
+
+00:04:43.110 --> 00:04:43.120 align:start position:0%
+invoices based on the status and another
+ 
+
+00:04:43.120 --> 00:04:45.909 align:start position:0%
+invoices based on the status and another
+way<00:04:43.440><c> is</c><00:04:43.600><c> to</c><00:04:43.759><c> use</c><00:04:44.080><c> the</c><00:04:44.320><c> eloquent</c><00:04:44.960><c> invoice</c><00:04:45.440><c> model</c>
+
+00:04:45.909 --> 00:04:45.919 align:start position:0%
+way is to use the eloquent invoice model
+ 
+
+00:04:45.919 --> 00:04:48.070 align:start position:0%
+way is to use the eloquent invoice model
+and<00:04:46.160><c> build</c><00:04:46.400><c> the</c><00:04:46.560><c> query</c><00:04:47.040><c> on</c><00:04:47.199><c> it</c><00:04:47.360><c> so</c><00:04:47.600><c> we'll</c><00:04:47.840><c> call</c>
+
+00:04:48.070 --> 00:04:48.080 align:start position:0%
+and build the query on it so we'll call
+ 
+
+00:04:48.080 --> 00:04:49.990 align:start position:0%
+and build the query on it so we'll call
+the<00:04:48.240><c> query</c><00:04:48.560><c> method</c><00:04:49.040><c> statically</c><00:04:49.680><c> on</c><00:04:49.759><c> the</c>
+
+00:04:49.990 --> 00:04:50.000 align:start position:0%
+the query method statically on the
+ 
+
+00:04:50.000 --> 00:04:53.189 align:start position:0%
+the query method statically on the
+invoice<00:04:50.400><c> model</c><00:04:50.880><c> then</c><00:04:51.199><c> we'll</c><00:04:51.440><c> do</c><00:04:51.840><c> where</c><00:04:52.479><c> status</c>
+
+00:04:53.189 --> 00:04:53.199 align:start position:0%
+invoice model then we'll do where status
+ 
+
+00:04:53.199 --> 00:04:56.310 align:start position:0%
+invoice model then we'll do where status
+is<00:04:53.520><c> equals</c><00:04:54.000><c> to</c><00:04:54.320><c> invoice</c><00:04:54.880><c> status</c><00:04:55.440><c> paid</c><00:04:55.919><c> then</c><00:04:56.160><c> we</c>
+
+00:04:56.310 --> 00:04:56.320 align:start position:0%
+is equals to invoice status paid then we
+ 
+
+00:04:56.320 --> 00:04:58.390 align:start position:0%
+is equals to invoice status paid then we
+need<00:04:56.479><c> to</c><00:04:56.639><c> fetch</c><00:04:56.880><c> the</c><00:04:57.040><c> results</c><00:04:57.600><c> so</c><00:04:57.759><c> we'll</c><00:04:58.080><c> call</c>
+
+00:04:58.390 --> 00:04:58.400 align:start position:0%
+need to fetch the results so we'll call
+ 
+
+00:04:58.400 --> 00:05:00.870 align:start position:0%
+need to fetch the results so we'll call
+get<00:04:58.960><c> and</c><00:04:59.280><c> we're</c><00:04:59.520><c> going</c><00:04:59.759><c> to</c><00:05:00.000><c> cast</c><00:05:00.400><c> everything</c>
+
+00:05:00.870 --> 00:05:00.880 align:start position:0%
+get and we're going to cast everything
+ 
+
+00:05:00.880 --> 00:05:02.870 align:start position:0%
+get and we're going to cast everything
+to<00:05:01.120><c> array</c><00:05:01.520><c> the</c><00:05:01.680><c> reason</c><00:05:02.000><c> we're</c><00:05:02.240><c> going</c><00:05:02.479><c> to</c><00:05:02.639><c> do</c>
+
+00:05:02.870 --> 00:05:02.880 align:start position:0%
+to array the reason we're going to do
+ 
+
+00:05:02.880 --> 00:05:05.029 align:start position:0%
+to array the reason we're going to do
+that<00:05:03.199><c> is</c><00:05:03.360><c> because</c><00:05:03.840><c> i</c><00:05:03.919><c> don't</c><00:05:04.080><c> want</c><00:05:04.320><c> to</c><00:05:04.479><c> modify</c>
+
+00:05:05.029 --> 00:05:05.039 align:start position:0%
+that is because i don't want to modify
+ 
+
+00:05:05.039 --> 00:05:07.990 align:start position:0%
+that is because i don't want to modify
+the<00:05:05.280><c> invoices</c><00:05:06.000><c> index</c><00:05:06.560><c> view</c><00:05:07.039><c> which</c><00:05:07.440><c> uses</c>
+
+00:05:07.990 --> 00:05:08.000 align:start position:0%
+the invoices index view which uses
+ 
+
+00:05:08.000 --> 00:05:10.790 align:start position:0%
+the invoices index view which uses
+arrays<00:05:08.560><c> to</c><00:05:08.800><c> access</c><00:05:09.360><c> the</c><00:05:09.520><c> data</c><00:05:09.919><c> so</c><00:05:10.160><c> if</c><00:05:10.240><c> we</c><00:05:10.479><c> open</c>
+
+00:05:10.790 --> 00:05:10.800 align:start position:0%
+arrays to access the data so if we open
+ 
+
+00:05:10.800 --> 00:05:12.710 align:start position:0%
+arrays to access the data so if we open
+that<00:05:11.039><c> view</c><00:05:11.440><c> we</c><00:05:11.600><c> see</c><00:05:11.759><c> that</c><00:05:11.919><c> it</c><00:05:12.160><c> expects</c>
+
+00:05:12.710 --> 00:05:12.720 align:start position:0%
+that view we see that it expects
+ 
+
+00:05:12.720 --> 00:05:15.189 align:start position:0%
+that view we see that it expects
+invoices<00:05:13.360><c> to</c><00:05:13.520><c> be</c><00:05:13.680><c> erased</c><00:05:14.320><c> now</c><00:05:14.560><c> of</c><00:05:14.720><c> course</c><00:05:15.039><c> we</c>
+
+00:05:15.189 --> 00:05:15.199 align:start position:0%
+invoices to be erased now of course we
+ 
+
+00:05:15.199 --> 00:05:17.270 align:start position:0%
+invoices to be erased now of course we
+could<00:05:15.440><c> replace</c><00:05:15.840><c> this</c><00:05:16.160><c> to</c><00:05:16.320><c> expect</c><00:05:16.800><c> object</c>
+
+00:05:17.270 --> 00:05:17.280 align:start position:0%
+could replace this to expect object
+ 
+
+00:05:17.280 --> 00:05:19.430 align:start position:0%
+could replace this to expect object
+instead<00:05:17.840><c> but</c><00:05:18.080><c> i</c><00:05:18.160><c> don't</c><00:05:18.320><c> want</c><00:05:18.479><c> to</c><00:05:18.639><c> do</c><00:05:18.800><c> that</c><00:05:19.120><c> here</c>
+
+00:05:19.430 --> 00:05:19.440 align:start position:0%
+instead but i don't want to do that here
+ 
+
+00:05:19.440 --> 00:05:21.270 align:start position:0%
+instead but i don't want to do that here
+so<00:05:19.600><c> that's</c><00:05:19.840><c> why</c><00:05:20.000><c> we're</c><00:05:20.240><c> doing</c><00:05:20.560><c> two</c><00:05:20.800><c> array</c>
+
+00:05:21.270 --> 00:05:21.280 align:start position:0%
+so that's why we're doing two array
+ 
+
+00:05:21.280 --> 00:05:23.110 align:start position:0%
+so that's why we're doing two array
+right<00:05:21.520><c> here</c><00:05:21.840><c> so</c><00:05:22.080><c> this</c><00:05:22.320><c> should</c><00:05:22.479><c> be</c><00:05:22.639><c> good</c><00:05:22.800><c> enough</c>
+
+00:05:23.110 --> 00:05:23.120 align:start position:0%
+right here so this should be good enough
+ 
+
+00:05:23.120 --> 00:05:25.110 align:start position:0%
+right here so this should be good enough
+we<00:05:23.199><c> can</c><00:05:23.440><c> actually</c><00:05:23.840><c> test</c><00:05:24.160><c> this</c><00:05:24.479><c> let's</c><00:05:24.720><c> open</c><00:05:24.960><c> the</c>
+
+00:05:25.110 --> 00:05:25.120 align:start position:0%
+we can actually test this let's open the
+ 
+
+00:05:25.120 --> 00:05:27.990 align:start position:0%
+we can actually test this let's open the
+browser<00:05:25.680><c> and</c><00:05:25.919><c> visit</c><00:05:26.320><c> that</c><00:05:26.639><c> url</c><00:05:27.440><c> and</c><00:05:27.680><c> sure</c>
+
+00:05:27.990 --> 00:05:28.000 align:start position:0%
+browser and visit that url and sure
+ 
+
+00:05:28.000 --> 00:05:30.790 align:start position:0%
+browser and visit that url and sure
+enough<00:05:28.479><c> we</c><00:05:28.720><c> see</c><00:05:29.120><c> only</c><00:05:29.520><c> the</c><00:05:29.680><c> paid</c><00:05:30.080><c> invoices</c>
+
+00:05:30.790 --> 00:05:30.800 align:start position:0%
+enough we see only the paid invoices
+ 
+
+00:05:30.800 --> 00:05:32.870 align:start position:0%
+enough we see only the paid invoices
+displayed<00:05:31.360><c> on</c><00:05:31.440><c> the</c><00:05:31.600><c> screen</c><00:05:32.080><c> this</c><00:05:32.320><c> was</c><00:05:32.560><c> pretty</c>
+
+00:05:32.870 --> 00:05:32.880 align:start position:0%
+displayed on the screen this was pretty
+ 
+
+00:05:32.880 --> 00:05:35.430 align:start position:0%
+displayed on the screen this was pretty
+easy<00:05:33.199><c> right</c><00:05:33.520><c> we</c><00:05:33.680><c> are</c><00:05:33.840><c> now</c><00:05:34.160><c> using</c><00:05:34.720><c> eloquent</c>
+
+00:05:35.430 --> 00:05:35.440 align:start position:0%
+easy right we are now using eloquent
+ 
+
+00:05:35.440 --> 00:05:38.629 align:start position:0%
+easy right we are now using eloquent
+instead<00:05:35.840><c> of</c><00:05:36.080><c> doctrine</c><00:05:36.720><c> or</c><00:05:36.960><c> pdo</c><00:05:37.520><c> directly</c><00:05:38.400><c> now</c>
+
+00:05:38.629 --> 00:05:38.639 align:start position:0%
+instead of doctrine or pdo directly now
+ 
+
+00:05:38.639 --> 00:05:40.550 align:start position:0%
+instead of doctrine or pdo directly now
+of<00:05:38.800><c> course</c><00:05:39.039><c> we</c><00:05:39.199><c> could</c><00:05:39.440><c> move</c><00:05:39.600><c> this</c><00:05:39.840><c> query</c><00:05:40.240><c> into</c>
+
+00:05:40.550 --> 00:05:40.560 align:start position:0%
+of course we could move this query into
+ 
+
+00:05:40.560 --> 00:05:43.029 align:start position:0%
+of course we could move this query into
+a<00:05:40.639><c> service</c><00:05:41.039><c> class</c><00:05:41.440><c> or</c><00:05:41.680><c> into</c><00:05:42.000><c> a</c><00:05:42.080><c> repository</c><00:05:42.880><c> to</c>
+
+00:05:43.029 --> 00:05:43.039 align:start position:0%
+a service class or into a repository to
+ 
+
+00:05:43.039 --> 00:05:45.670 align:start position:0%
+a service class or into a repository to
+keep<00:05:43.280><c> our</c><00:05:43.600><c> controllers</c><00:05:44.320><c> thin</c><00:05:45.039><c> but</c><00:05:45.280><c> that's</c><00:05:45.520><c> out</c>
+
+00:05:45.670 --> 00:05:45.680 align:start position:0%
+keep our controllers thin but that's out
+ 
+
+00:05:45.680 --> 00:05:47.830 align:start position:0%
+keep our controllers thin but that's out
+of<00:05:45.759><c> the</c><00:05:45.919><c> scope</c><00:05:46.400><c> of</c><00:05:46.479><c> this</c><00:05:46.720><c> lesson</c><00:05:47.360><c> now</c><00:05:47.600><c> let's</c>
+
+00:05:47.830 --> 00:05:47.840 align:start position:0%
+of the scope of this lesson now let's
+ 
+
+00:05:47.840 --> 00:05:50.310 align:start position:0%
+of the scope of this lesson now let's
+see<00:05:48.080><c> how</c><00:05:48.240><c> we</c><00:05:48.400><c> can</c><00:05:48.639><c> use</c><00:05:48.880><c> laravel's</c><00:05:49.520><c> container</c>
+
+00:05:50.310 --> 00:05:50.320 align:start position:0%
+see how we can use laravel's container
+ 
+
+00:05:50.320 --> 00:05:53.790 align:start position:0%
+see how we can use laravel's container
+instead<00:05:50.800><c> of</c><00:05:51.039><c> our</c><00:05:51.360><c> custom</c><00:05:51.840><c> one</c><00:05:52.160><c> so</c><00:05:52.400><c> if</c><00:05:52.479><c> we</c><00:05:52.720><c> go</c><00:05:52.960><c> to</c>
+
+00:05:53.790 --> 00:05:53.800 align:start position:0%
+instead of our custom one so if we go to
+ 
+
+00:05:53.800 --> 00:05:56.629 align:start position:0%
+instead of our custom one so if we go to
+index.php<00:05:55.120><c> we</c><00:05:55.280><c> are</c><00:05:55.440><c> instantiating</c><00:05:56.319><c> our</c>
+
+00:05:56.629 --> 00:05:56.639 align:start position:0%
+index.php we are instantiating our
+ 
+
+00:05:56.639 --> 00:05:58.950 align:start position:0%
+index.php we are instantiating our
+custom<00:05:57.120><c> container</c><00:05:57.680><c> here</c><00:05:58.080><c> what</c><00:05:58.240><c> if</c><00:05:58.400><c> instead</c><00:05:58.800><c> of</c>
+
+00:05:58.950 --> 00:05:58.960 align:start position:0%
+custom container here what if instead of
+ 
+
+00:05:58.960 --> 00:06:01.510 align:start position:0%
+custom container here what if instead of
+custom<00:05:59.360><c> container</c><00:05:59.919><c> we</c><00:06:00.080><c> were</c><00:06:00.240><c> to</c><00:06:00.400><c> instantiate</c>
+
+00:06:01.510 --> 00:06:01.520 align:start position:0%
+custom container we were to instantiate
+ 
+
+00:06:01.520 --> 00:06:03.350 align:start position:0%
+custom container we were to instantiate
+laravel's<00:06:02.080><c> container</c><00:06:02.720><c> let's</c><00:06:02.880><c> see</c><00:06:03.039><c> if</c><00:06:03.199><c> that</c>
+
+00:06:03.350 --> 00:06:03.360 align:start position:0%
+laravel's container let's see if that
+ 
+
+00:06:03.360 --> 00:06:05.430 align:start position:0%
+laravel's container let's see if that
+would<00:06:03.520><c> work</c><00:06:04.160><c> so</c><00:06:04.319><c> we'll</c><00:06:04.560><c> replace</c><00:06:05.039><c> it</c><00:06:05.199><c> with</c>
+
+00:06:05.430 --> 00:06:05.440 align:start position:0%
+would work so we'll replace it with
+ 
+
+00:06:05.440 --> 00:06:08.150 align:start position:0%
+would work so we'll replace it with
+illuminate<00:06:06.080><c> container</c><00:06:07.199><c> let's</c><00:06:07.440><c> get</c><00:06:07.600><c> rid</c><00:06:07.840><c> of</c>
+
+00:06:08.150 --> 00:06:08.160 align:start position:0%
+illuminate container let's get rid of
+ 
+
+00:06:08.160 --> 00:06:10.790 align:start position:0%
+illuminate container let's get rid of
+our<00:06:08.400><c> custom</c><00:06:08.880><c> container</c><00:06:09.440><c> import</c><00:06:10.000><c> let's</c><00:06:10.400><c> import</c>
+
+00:06:10.790 --> 00:06:10.800 align:start position:0%
+our custom container import let's import
+ 
+
+00:06:10.800 --> 00:06:13.749 align:start position:0%
+our custom container import let's import
+this<00:06:11.360><c> and</c><00:06:11.600><c> we</c><00:06:11.759><c> need</c><00:06:11.919><c> to</c><00:06:12.240><c> fix</c><00:06:12.560><c> our</c><00:06:12.880><c> router</c><00:06:13.280><c> class</c>
+
+00:06:13.749 --> 00:06:13.759 align:start position:0%
+this and we need to fix our router class
+ 
+
+00:06:13.759 --> 00:06:15.830 align:start position:0%
+this and we need to fix our router class
+and<00:06:13.919><c> the</c><00:06:14.080><c> app</c><00:06:14.319><c> class</c><00:06:14.720><c> because</c><00:06:15.039><c> these</c><00:06:15.280><c> classes</c>
+
+00:06:15.830 --> 00:06:15.840 align:start position:0%
+and the app class because these classes
+ 
+
+00:06:15.840 --> 00:06:18.550 align:start position:0%
+and the app class because these classes
+expect<00:06:16.479><c> our</c><00:06:16.800><c> custom</c><00:06:17.280><c> container</c><00:06:17.840><c> here</c><00:06:18.160><c> instead</c>
+
+00:06:18.550 --> 00:06:18.560 align:start position:0%
+expect our custom container here instead
+ 
+
+00:06:18.560 --> 00:06:21.029 align:start position:0%
+expect our custom container here instead
+of<00:06:18.720><c> larval's</c><00:06:19.280><c> container</c><00:06:20.000><c> so</c><00:06:20.240><c> we'll</c><00:06:20.479><c> replace</c>
+
+00:06:21.029 --> 00:06:21.039 align:start position:0%
+of larval's container so we'll replace
+ 
+
+00:06:21.039 --> 00:06:23.830 align:start position:0%
+of larval's container so we'll replace
+this<00:06:21.280><c> container</c><00:06:22.080><c> with</c><00:06:22.560><c> laravel's</c><00:06:23.120><c> container</c>
+
+00:06:23.830 --> 00:06:23.840 align:start position:0%
+this container with laravel's container
+ 
+
+00:06:23.840 --> 00:06:27.189 align:start position:0%
+this container with laravel's container
+and<00:06:24.160><c> let's</c><00:06:24.400><c> open</c><00:06:24.800><c> the</c><00:06:25.240><c> app.php</c><00:06:26.479><c> and</c><00:06:26.720><c> within</c>
+
+00:06:27.189 --> 00:06:27.199 align:start position:0%
+and let's open the app.php and within
+ 
+
+00:06:27.199 --> 00:06:29.270 align:start position:0%
+and let's open the app.php and within
+here<00:06:27.680><c> we</c><00:06:27.919><c> also</c><00:06:28.160><c> need</c><00:06:28.319><c> to</c><00:06:28.479><c> replace</c><00:06:29.039><c> this</c>
+
+00:06:29.270 --> 00:06:29.280 align:start position:0%
+here we also need to replace this
+ 
+
+00:06:29.280 --> 00:06:32.629 align:start position:0%
+here we also need to replace this
+container<00:06:30.240><c> with</c><00:06:30.800><c> laravel's</c><00:06:31.360><c> container</c><00:06:32.319><c> let's</c>
+
+00:06:32.629 --> 00:06:32.639 align:start position:0%
+container with laravel's container let's
+ 
+
+00:06:32.639 --> 00:06:34.790 align:start position:0%
+container with laravel's container let's
+actually<00:06:33.120><c> delete</c><00:06:33.600><c> the</c><00:06:33.759><c> custom</c><00:06:34.240><c> container</c>
+
+00:06:34.790 --> 00:06:34.800 align:start position:0%
+actually delete the custom container
+ 
+
+00:06:34.800 --> 00:06:37.029 align:start position:0%
+actually delete the custom container
+class<00:06:35.120><c> from</c><00:06:35.360><c> here</c><00:06:35.759><c> we're</c><00:06:36.000><c> going</c><00:06:36.240><c> to</c><00:06:36.560><c> import</c>
+
+00:06:37.029 --> 00:06:37.039 align:start position:0%
+class from here we're going to import
+ 
+
+00:06:37.039 --> 00:06:39.990 align:start position:0%
+class from here we're going to import
+this<00:06:37.600><c> and</c><00:06:37.919><c> let's</c><00:06:38.240><c> import</c><00:06:38.800><c> within</c><00:06:39.199><c> the</c><00:06:39.360><c> router</c>
+
+00:06:39.990 --> 00:06:40.000 align:start position:0%
+this and let's import within the router
+ 
+
+00:06:40.000 --> 00:06:41.909 align:start position:0%
+this and let's import within the router
+as<00:06:40.160><c> well</c><00:06:40.560><c> the</c><00:06:40.720><c> other</c><00:06:40.960><c> thing</c><00:06:41.199><c> that</c><00:06:41.440><c> we</c><00:06:41.600><c> need</c><00:06:41.759><c> to</c>
+
+00:06:41.909 --> 00:06:41.919 align:start position:0%
+as well the other thing that we need to
+ 
+
+00:06:41.919 --> 00:06:44.230 align:start position:0%
+as well the other thing that we need to
+adjust<00:06:42.479><c> is</c><00:06:42.639><c> that</c><00:06:42.880><c> within</c><00:06:43.199><c> the</c><00:06:43.440><c> app</c><00:06:43.680><c> class</c><00:06:44.080><c> if</c>
+
+00:06:44.230 --> 00:06:44.240 align:start position:0%
+adjust is that within the app class if
+ 
+
+00:06:44.240 --> 00:06:46.710 align:start position:0%
+adjust is that within the app class if
+we<00:06:44.319><c> scroll</c><00:06:44.720><c> down</c><00:06:45.199><c> we</c><00:06:45.520><c> are</c><00:06:45.759><c> calling</c><00:06:46.160><c> this</c><00:06:46.479><c> set</c>
+
+00:06:46.710 --> 00:06:46.720 align:start position:0%
+we scroll down we are calling this set
+ 
+
+00:06:46.720 --> 00:06:49.510 align:start position:0%
+we scroll down we are calling this set
+method<00:06:47.199><c> that</c><00:06:47.440><c> existed</c><00:06:48.160><c> on</c><00:06:48.720><c> our</c><00:06:49.039><c> custom</c>
+
+00:06:49.510 --> 00:06:49.520 align:start position:0%
+method that existed on our custom
+ 
+
+00:06:49.520 --> 00:06:51.990 align:start position:0%
+method that existed on our custom
+container<00:06:50.240><c> but</c><00:06:50.479><c> on</c><00:06:50.639><c> laravel</c><00:06:51.360><c> it's</c><00:06:51.599><c> called</c>
+
+00:06:51.990 --> 00:06:52.000 align:start position:0%
+container but on laravel it's called
+ 
+
+00:06:52.000 --> 00:06:54.230 align:start position:0%
+container but on laravel it's called
+bind<00:06:52.479><c> we</c><00:06:52.639><c> could</c><00:06:52.880><c> actually</c><00:06:53.280><c> pass</c><00:06:54.000><c> this</c>
+
+00:06:54.230 --> 00:06:54.240 align:start position:0%
+bind we could actually pass this
+ 
+
+00:06:54.240 --> 00:06:56.710 align:start position:0%
+bind we could actually pass this
+container<00:06:55.120><c> now</c><00:06:55.440><c> because</c><00:06:55.680><c> the</c><00:06:55.919><c> container</c><00:06:56.560><c> is</c>
+
+00:06:56.710 --> 00:06:56.720 align:start position:0%
+container now because the container is
+ 
+
+00:06:56.720 --> 00:06:58.230 align:start position:0%
+container now because the container is
+eloquent<00:06:57.280><c> container</c><00:06:57.759><c> we</c><00:06:57.919><c> don't</c><00:06:58.080><c> need</c>
+
+00:06:58.230 --> 00:06:58.240 align:start position:0%
+eloquent container we don't need
+ 
+
+00:06:58.240 --> 00:07:00.790 align:start position:0%
+eloquent container we don't need
+dispatcher<00:06:58.880><c> to</c><00:06:59.039><c> create</c><00:06:59.440><c> a</c><00:06:59.520><c> new</c><00:06:59.759><c> container</c><00:07:00.560><c> so</c>
+
+00:07:00.790 --> 00:07:00.800 align:start position:0%
+dispatcher to create a new container so
+ 
+
+00:07:00.800 --> 00:07:02.790 align:start position:0%
+dispatcher to create a new container so
+let's<00:07:01.039><c> test</c><00:07:01.280><c> this</c><00:07:01.599><c> out</c><00:07:01.759><c> now</c><00:07:02.000><c> this</c><00:07:02.240><c> technically</c>
+
+00:07:02.790 --> 00:07:02.800 align:start position:0%
+let's test this out now this technically
+ 
+
+00:07:02.800 --> 00:07:04.870 align:start position:0%
+let's test this out now this technically
+should<00:07:03.039><c> work</c><00:07:03.520><c> let's</c><00:07:03.759><c> open</c><00:07:04.000><c> the</c><00:07:04.160><c> browser</c>
+
+00:07:04.870 --> 00:07:04.880 align:start position:0%
+should work let's open the browser
+ 
+
+00:07:04.880 --> 00:07:07.189 align:start position:0%
+should work let's open the browser
+refresh<00:07:05.360><c> the</c><00:07:05.520><c> page</c><00:07:06.000><c> and</c><00:07:06.240><c> everything</c><00:07:06.720><c> is</c><00:07:06.960><c> still</c>
+
+00:07:07.189 --> 00:07:07.199 align:start position:0%
+refresh the page and everything is still
+ 
+
+00:07:07.199 --> 00:07:09.430 align:start position:0%
+refresh the page and everything is still
+working<00:07:07.759><c> now</c><00:07:08.000><c> this</c><00:07:08.240><c> already</c><00:07:08.720><c> means</c><00:07:09.039><c> that</c><00:07:09.199><c> the</c>
+
+00:07:09.430 --> 00:07:09.440 align:start position:0%
+working now this already means that the
+ 
+
+00:07:09.440 --> 00:07:11.430 align:start position:0%
+working now this already means that the
+container<00:07:10.080><c> is</c><00:07:10.240><c> working</c><00:07:10.639><c> properly</c><00:07:11.199><c> because</c>
+
+00:07:11.430 --> 00:07:11.440 align:start position:0%
+container is working properly because
+ 
+
+00:07:11.440 --> 00:07:13.749 align:start position:0%
+container is working properly because
+within<00:07:11.840><c> our</c><00:07:12.080><c> router</c><00:07:12.800><c> we're</c><00:07:13.280><c> using</c><00:07:13.599><c> the</c>
+
+00:07:13.749 --> 00:07:13.759 align:start position:0%
+within our router we're using the
+ 
+
+00:07:13.759 --> 00:07:16.309 align:start position:0%
+within our router we're using the
+container<00:07:14.639><c> to</c><00:07:14.800><c> resolve</c><00:07:15.360><c> the</c><00:07:15.520><c> class</c><00:07:16.080><c> right</c>
+
+00:07:16.309 --> 00:07:16.319 align:start position:0%
+container to resolve the class right
+ 
+
+00:07:16.319 --> 00:07:18.790 align:start position:0%
+container to resolve the class right
+here<00:07:16.639><c> but</c><00:07:16.960><c> let's</c><00:07:17.199><c> do</c><00:07:17.360><c> one</c><00:07:17.599><c> more</c><00:07:17.840><c> test</c><00:07:18.240><c> so</c><00:07:18.560><c> that</c>
+
+00:07:18.790 --> 00:07:18.800 align:start position:0%
+here but let's do one more test so that
+ 
+
+00:07:18.800 --> 00:07:21.749 align:start position:0%
+here but let's do one more test so that
+we<00:07:18.960><c> can</c><00:07:19.280><c> test</c><00:07:19.919><c> that</c><00:07:20.240><c> binding</c><00:07:20.880><c> is</c><00:07:21.039><c> working</c><00:07:21.599><c> so</c>
+
+00:07:21.749 --> 00:07:21.759 align:start position:0%
+we can test that binding is working so
+ 
+
+00:07:21.759 --> 00:07:24.230 align:start position:0%
+we can test that binding is working so
+we're<00:07:22.000><c> going</c><00:07:22.240><c> to</c><00:07:22.479><c> inject</c><00:07:22.960><c> mailer</c><00:07:23.360><c> interface</c>
+
+00:07:24.230 --> 00:07:24.240 align:start position:0%
+we're going to inject mailer interface
+ 
+
+00:07:24.240 --> 00:07:26.469 align:start position:0%
+we're going to inject mailer interface
+in<00:07:24.639><c> invoice</c><00:07:25.120><c> controller</c><00:07:25.680><c> so</c><00:07:25.840><c> that</c><00:07:26.080><c> we</c><00:07:26.240><c> can</c>
+
+00:07:26.469 --> 00:07:26.479 align:start position:0%
+in invoice controller so that we can
+ 
+
+00:07:26.479 --> 00:07:28.550 align:start position:0%
+in invoice controller so that we can
+test<00:07:26.800><c> this</c><00:07:27.199><c> we're</c><00:07:27.440><c> going</c><00:07:27.680><c> to</c><00:07:28.080><c> inject</c><00:07:28.479><c> the</c>
+
+00:07:28.550 --> 00:07:28.560 align:start position:0%
+test this we're going to inject the
+ 
+
+00:07:28.560 --> 00:07:31.350 align:start position:0%
+test this we're going to inject the
+mailer<00:07:28.960><c> interface</c><00:07:29.520><c> here</c><00:07:29.840><c> and</c><00:07:30.080><c> let's</c><00:07:30.400><c> var</c><00:07:30.720><c> dump</c>
+
+00:07:31.350 --> 00:07:31.360 align:start position:0%
+mailer interface here and let's var dump
+ 
+
+00:07:31.360 --> 00:07:34.309 align:start position:0%
+mailer interface here and let's var dump
+mailer<00:07:32.000><c> let's</c><00:07:32.319><c> open</c><00:07:32.880><c> the</c><00:07:33.039><c> browser</c><00:07:33.840><c> refresh</c>
+
+00:07:34.309 --> 00:07:34.319 align:start position:0%
+mailer let's open the browser refresh
+ 
+
+00:07:34.319 --> 00:07:36.710 align:start position:0%
+mailer let's open the browser refresh
+the<00:07:34.479><c> page</c><00:07:35.199><c> and</c><00:07:35.360><c> sure</c><00:07:35.680><c> enough</c><00:07:36.160><c> it</c><00:07:36.400><c> is</c><00:07:36.479><c> an</c>
+
+00:07:36.710 --> 00:07:36.720 align:start position:0%
+the page and sure enough it is an
+ 
+
+00:07:36.720 --> 00:07:39.029 align:start position:0%
+the page and sure enough it is an
+instance<00:07:37.199><c> of</c><00:07:37.360><c> custom</c><00:07:37.919><c> mailer</c><00:07:38.560><c> so</c><00:07:38.720><c> we</c><00:07:38.880><c> have</c>
+
+00:07:39.029 --> 00:07:39.039 align:start position:0%
+instance of custom mailer so we have
+ 
+
+00:07:39.039 --> 00:07:41.029 align:start position:0%
+instance of custom mailer so we have
+successfully<00:07:39.759><c> replaced</c><00:07:40.319><c> our</c><00:07:40.560><c> custom</c>
+
+00:07:41.029 --> 00:07:41.039 align:start position:0%
+successfully replaced our custom
+ 
+
+00:07:41.039 --> 00:07:43.510 align:start position:0%
+successfully replaced our custom
+container<00:07:41.759><c> with</c><00:07:42.000><c> larable's</c><00:07:42.560><c> container</c><00:07:43.280><c> now</c>
+
+00:07:43.510 --> 00:07:43.520 align:start position:0%
+container with larable's container now
+ 
+
+00:07:43.520 --> 00:07:45.670 align:start position:0%
+container with larable's container now
+let's<00:07:43.840><c> talk</c><00:07:44.080><c> a</c><00:07:44.160><c> little</c><00:07:44.400><c> bit</c><00:07:44.639><c> about</c><00:07:44.960><c> events</c><00:07:45.520><c> if</c>
+
+00:07:45.670 --> 00:07:45.680 align:start position:0%
+let's talk a little bit about events if
+ 
+
+00:07:45.680 --> 00:07:47.830 align:start position:0%
+let's talk a little bit about events if
+you<00:07:45.840><c> remember</c><00:07:46.319><c> from</c><00:07:46.479><c> the</c><00:07:46.639><c> doctrine</c><00:07:47.280><c> orm</c>
+
+00:07:47.830 --> 00:07:47.840 align:start position:0%
+you remember from the doctrine orm
+ 
+
+00:07:47.840 --> 00:07:49.990 align:start position:0%
+you remember from the doctrine orm
+lesson<00:07:48.240><c> we</c><00:07:48.400><c> were</c><00:07:48.639><c> hooking</c><00:07:49.120><c> into</c><00:07:49.440><c> one</c><00:07:49.680><c> of</c><00:07:49.840><c> its</c>
+
+00:07:49.990 --> 00:07:50.000 align:start position:0%
+lesson we were hooking into one of its
+ 
+
+00:07:50.000 --> 00:07:52.550 align:start position:0%
+lesson we were hooking into one of its
+lifecycle<00:07:50.639><c> events</c><00:07:51.039><c> to</c><00:07:51.280><c> set</c><00:07:51.520><c> the</c><00:07:51.759><c> created</c><00:07:52.319><c> at</c>
+
+00:07:52.550 --> 00:07:52.560 align:start position:0%
+lifecycle events to set the created at
+ 
+
+00:07:52.560 --> 00:07:55.350 align:start position:0%
+lifecycle events to set the created at
+date<00:07:52.960><c> prior</c><00:07:53.440><c> to</c><00:07:53.599><c> the</c><00:07:53.759><c> persist</c><00:07:54.319><c> operation</c><00:07:55.120><c> now</c>
+
+00:07:55.350 --> 00:07:55.360 align:start position:0%
+date prior to the persist operation now
+ 
+
+00:07:55.360 --> 00:07:57.589 align:start position:0%
+date prior to the persist operation now
+with<00:07:55.680><c> eloquent</c><00:07:56.319><c> we</c><00:07:56.479><c> don't</c><00:07:56.720><c> really</c><00:07:57.120><c> need</c><00:07:57.360><c> to</c>
+
+00:07:57.589 --> 00:07:57.599 align:start position:0%
+with eloquent we don't really need to
+ 
+
+00:07:57.599 --> 00:08:00.150 align:start position:0%
+with eloquent we don't really need to
+set<00:07:57.840><c> the</c><00:07:58.080><c> created</c><00:07:58.639><c> at</c><00:07:58.879><c> date</c><00:07:59.280><c> explicitly</c>
+
+00:08:00.150 --> 00:08:00.160 align:start position:0%
+set the created at date explicitly
+ 
+
+00:08:00.160 --> 00:08:02.309 align:start position:0%
+set the created at date explicitly
+because<00:08:00.479><c> if</c><00:08:00.639><c> it's</c><00:08:00.800><c> a</c><00:08:00.879><c> timestamp</c><00:08:01.680><c> eloquent</c>
+
+00:08:02.309 --> 00:08:02.319 align:start position:0%
+because if it's a timestamp eloquent
+ 
+
+00:08:02.319 --> 00:08:04.550 align:start position:0%
+because if it's a timestamp eloquent
+automatically<00:08:02.960><c> handles</c><00:08:03.440><c> that</c><00:08:03.759><c> for</c><00:08:04.000><c> us</c><00:08:04.319><c> the</c>
+
+00:08:04.550 --> 00:08:04.560 align:start position:0%
+automatically handles that for us the
+ 
+
+00:08:04.560 --> 00:08:06.790 align:start position:0%
+automatically handles that for us the
+invoice<00:08:04.960><c> model</c><00:08:05.360><c> also</c><00:08:05.680><c> has</c><00:08:06.000><c> another</c><00:08:06.479><c> date</c>
+
+00:08:06.790 --> 00:08:06.800 align:start position:0%
+invoice model also has another date
+ 
+
+00:08:06.800 --> 00:08:09.189 align:start position:0%
+invoice model also has another date
+column<00:08:07.360><c> called</c><00:08:07.840><c> due</c><00:08:08.080><c> date</c><00:08:08.479><c> and</c><00:08:08.720><c> in</c><00:08:08.879><c> our</c>
+
+00:08:09.189 --> 00:08:09.199 align:start position:0%
+column called due date and in our
+ 
+
+00:08:09.199 --> 00:08:11.189 align:start position:0%
+column called due date and in our
+example<00:08:09.759><c> from</c><00:08:09.919><c> the</c><00:08:10.080><c> last</c><00:08:10.400><c> lesson</c><00:08:10.800><c> we</c><00:08:10.960><c> were</c>
+
+00:08:11.189 --> 00:08:11.199 align:start position:0%
+example from the last lesson we were
+ 
+
+00:08:11.199 --> 00:08:13.670 align:start position:0%
+example from the last lesson we were
+setting<00:08:11.599><c> that</c><00:08:11.840><c> to</c><00:08:12.080><c> 10</c><00:08:12.319><c> days</c><00:08:12.720><c> in</c><00:08:12.879><c> future</c>
+
+00:08:13.670 --> 00:08:13.680 align:start position:0%
+setting that to 10 days in future
+ 
+
+00:08:13.680 --> 00:08:15.990 align:start position:0%
+setting that to 10 days in future
+manually<00:08:14.400><c> why</c><00:08:14.560><c> don't</c><00:08:14.720><c> we</c><00:08:14.879><c> hook</c><00:08:15.199><c> into</c><00:08:15.680><c> some</c>
+
+00:08:15.990 --> 00:08:16.000 align:start position:0%
+manually why don't we hook into some
+ 
+
+00:08:16.000 --> 00:08:18.230 align:start position:0%
+manually why don't we hook into some
+event<00:08:16.400><c> that</c><00:08:16.720><c> eloquent</c><00:08:17.280><c> triggers</c><00:08:17.759><c> and</c><00:08:18.000><c> have</c>
+
+00:08:18.230 --> 00:08:18.240 align:start position:0%
+event that eloquent triggers and have
+ 
+
+00:08:18.240 --> 00:08:20.950 align:start position:0%
+event that eloquent triggers and have
+the<00:08:18.479><c> due</c><00:08:18.720><c> date</c><00:08:19.039><c> automatically</c><00:08:19.759><c> be</c><00:08:20.000><c> set</c><00:08:20.400><c> to</c><00:08:20.720><c> 10</c>
+
+00:08:20.950 --> 00:08:20.960 align:start position:0%
+the due date automatically be set to 10
+ 
+
+00:08:20.960 --> 00:08:23.430 align:start position:0%
+the due date automatically be set to 10
+days<00:08:21.360><c> in</c><00:08:21.520><c> future</c><00:08:22.080><c> if</c><00:08:22.240><c> it's</c><00:08:22.400><c> not</c><00:08:22.720><c> explicitly</c>
+
+00:08:23.430 --> 00:08:23.440 align:start position:0%
+days in future if it's not explicitly
+ 
+
+00:08:23.440 --> 00:08:25.749 align:start position:0%
+days in future if it's not explicitly
+set<00:08:23.840><c> let's</c><00:08:24.080><c> open</c><00:08:24.319><c> the</c><00:08:24.479><c> documentation</c><00:08:25.360><c> scroll</c>
+
+00:08:25.749 --> 00:08:25.759 align:start position:0%
+set let's open the documentation scroll
+ 
+
+00:08:25.759 --> 00:08:27.990 align:start position:0%
+set let's open the documentation scroll
+down<00:08:26.000><c> a</c><00:08:26.000><c> little</c><00:08:26.240><c> bit</c><00:08:26.560><c> and</c><00:08:26.800><c> click</c><00:08:27.199><c> on</c><00:08:27.440><c> events</c>
+
+00:08:27.990 --> 00:08:28.000 align:start position:0%
+down a little bit and click on events
+ 
+
+00:08:28.000 --> 00:08:30.309 align:start position:0%
+down a little bit and click on events
+and<00:08:28.160><c> see</c><00:08:28.400><c> what</c><00:08:28.639><c> events</c><00:08:28.960><c> we</c><00:08:29.120><c> can</c><00:08:29.360><c> hook</c><00:08:29.680><c> into</c><00:08:30.160><c> as</c>
+
+00:08:30.309 --> 00:08:30.319 align:start position:0%
+and see what events we can hook into as
+ 
+
+00:08:30.319 --> 00:08:32.230 align:start position:0%
+and see what events we can hook into as
+you<00:08:30.400><c> can</c><00:08:30.560><c> see</c><00:08:30.879><c> these</c><00:08:31.199><c> are</c><00:08:31.280><c> the</c><00:08:31.440><c> events</c><00:08:31.840><c> that</c><00:08:32.080><c> we</c>
+
+00:08:32.230 --> 00:08:32.240 align:start position:0%
+you can see these are the events that we
+ 
+
+00:08:32.240 --> 00:08:34.389 align:start position:0%
+you can see these are the events that we
+could<00:08:32.399><c> hook</c><00:08:32.719><c> into</c><00:08:33.120><c> we</c><00:08:33.360><c> have</c><00:08:33.680><c> retrieved</c>
+
+00:08:34.389 --> 00:08:34.399 align:start position:0%
+could hook into we have retrieved
+ 
+
+00:08:34.399 --> 00:08:37.990 align:start position:0%
+could hook into we have retrieved
+creating<00:08:35.120><c> created</c><00:08:36.000><c> updating</c><00:08:36.719><c> updated</c><00:08:37.360><c> saving</c>
+
+00:08:37.990 --> 00:08:38.000 align:start position:0%
+creating created updating updated saving
+ 
+
+00:08:38.000 --> 00:08:40.709 align:start position:0%
+creating created updating updated saving
+saved<00:08:38.479><c> deleting</c><00:08:39.039><c> deleted</c><00:08:39.680><c> and</c><00:08:40.000><c> so</c><00:08:40.159><c> on</c><00:08:40.479><c> the</c>
+
+00:08:40.709 --> 00:08:40.719 align:start position:0%
+saved deleting deleted and so on the
+ 
+
+00:08:40.719 --> 00:08:42.790 align:start position:0%
+saved deleting deleted and so on the
+event<00:08:41.039><c> we</c><00:08:41.200><c> want</c><00:08:41.440><c> to</c><00:08:41.599><c> hook</c><00:08:41.919><c> into</c><00:08:42.399><c> is</c><00:08:42.560><c> the</c>
+
+00:08:42.790 --> 00:08:42.800 align:start position:0%
+event we want to hook into is the
+ 
+
+00:08:42.800 --> 00:08:44.710 align:start position:0%
+event we want to hook into is the
+creating<00:08:43.360><c> event</c><00:08:43.760><c> because</c><00:08:44.240><c> that</c><00:08:44.399><c> gets</c>
+
+00:08:44.710 --> 00:08:44.720 align:start position:0%
+creating event because that gets
+ 
+
+00:08:44.720 --> 00:08:47.590 align:start position:0%
+creating event because that gets
+triggered<00:08:45.279><c> before</c><00:08:45.920><c> model</c><00:08:46.399><c> is</c><00:08:46.560><c> created</c><00:08:47.360><c> there</c>
+
+00:08:47.590 --> 00:08:47.600 align:start position:0%
+triggered before model is created there
+ 
+
+00:08:47.600 --> 00:08:49.750 align:start position:0%
+triggered before model is created there
+are<00:08:47.680><c> a</c><00:08:47.760><c> few</c><00:08:48.080><c> ways</c><00:08:48.399><c> we</c><00:08:48.560><c> can</c><00:08:48.880><c> listen</c><00:08:49.360><c> on</c><00:08:49.519><c> these</c>
+
+00:08:49.750 --> 00:08:49.760 align:start position:0%
+are a few ways we can listen on these
+ 
+
+00:08:49.760 --> 00:08:52.630 align:start position:0%
+are a few ways we can listen on these
+events<00:08:50.399><c> one</c><00:08:50.640><c> way</c><00:08:51.040><c> is</c><00:08:51.200><c> to</c><00:08:51.360><c> define</c><00:08:52.080><c> closure</c>
+
+00:08:52.630 --> 00:08:52.640 align:start position:0%
+events one way is to define closure
+ 
+
+00:08:52.640 --> 00:08:55.509 align:start position:0%
+events one way is to define closure
+based<00:08:53.200><c> listeners</c><00:08:53.920><c> within</c><00:08:54.320><c> the</c><00:08:54.480><c> model</c><00:08:54.880><c> itself</c>
+
+00:08:55.509 --> 00:08:55.519 align:start position:0%
+based listeners within the model itself
+ 
+
+00:08:55.519 --> 00:08:57.190 align:start position:0%
+based listeners within the model itself
+and<00:08:55.680><c> that's</c><00:08:55.920><c> what</c><00:08:56.080><c> we're</c><00:08:56.399><c> going</c><00:08:56.640><c> to</c><00:08:56.800><c> do</c><00:08:57.120><c> in</c>
+
+00:08:57.190 --> 00:08:57.200 align:start position:0%
+and that's what we're going to do in
+ 
+
+00:08:57.200 --> 00:08:59.590 align:start position:0%
+and that's what we're going to do in
+this<00:08:57.440><c> lesson</c><00:08:58.000><c> so</c><00:08:58.240><c> let's</c><00:08:58.560><c> open</c><00:08:58.880><c> the</c><00:08:59.120><c> invoice</c>
+
+00:08:59.590 --> 00:08:59.600 align:start position:0%
+this lesson so let's open the invoice
+ 
+
+00:08:59.600 --> 00:09:02.150 align:start position:0%
+this lesson so let's open the invoice
+model<00:09:00.000><c> class</c><00:09:00.560><c> and</c><00:09:00.720><c> we're</c><00:09:01.040><c> going</c><00:09:01.200><c> to</c><00:09:01.440><c> override</c>
+
+00:09:02.150 --> 00:09:02.160 align:start position:0%
+model class and we're going to override
+ 
+
+00:09:02.160 --> 00:09:04.949 align:start position:0%
+model class and we're going to override
+the<00:09:02.320><c> booted</c><00:09:02.959><c> method</c><00:09:03.600><c> and</c><00:09:03.839><c> within</c><00:09:04.320><c> here</c><00:09:04.560><c> we</c><00:09:04.720><c> can</c>
+
+00:09:04.949 --> 00:09:04.959 align:start position:0%
+the booted method and within here we can
+ 
+
+00:09:04.959 --> 00:09:07.590 align:start position:0%
+the booted method and within here we can
+call<00:09:05.279><c> the</c><00:09:05.519><c> event</c><00:09:05.839><c> specific</c><00:09:06.480><c> method</c><00:09:07.040><c> to</c><00:09:07.279><c> hook</c>
+
+00:09:07.590 --> 00:09:07.600 align:start position:0%
+call the event specific method to hook
+ 
+
+00:09:07.600 --> 00:09:10.790 align:start position:0%
+call the event specific method to hook
+into<00:09:08.160><c> statically</c><00:09:09.040><c> so</c><00:09:09.200><c> we</c><00:09:09.360><c> can</c><00:09:09.600><c> do</c><00:09:09.839><c> static</c>
+
+00:09:10.790 --> 00:09:10.800 align:start position:0%
+into statically so we can do static
+ 
+
+00:09:10.800 --> 00:09:13.430 align:start position:0%
+into statically so we can do static
+creating<00:09:11.600><c> we'll</c><00:09:11.920><c> pass</c><00:09:12.160><c> the</c><00:09:12.399><c> closure</c><00:09:12.880><c> here</c><00:09:13.279><c> and</c>
+
+00:09:13.430 --> 00:09:13.440 align:start position:0%
+creating we'll pass the closure here and
+ 
+
+00:09:13.440 --> 00:09:15.910 align:start position:0%
+creating we'll pass the closure here and
+the<00:09:13.600><c> closure</c><00:09:14.160><c> receives</c><00:09:14.720><c> the</c><00:09:14.959><c> model</c><00:09:15.440><c> instance</c>
+
+00:09:15.910 --> 00:09:15.920 align:start position:0%
+the closure receives the model instance
+ 
+
+00:09:15.920 --> 00:09:18.949 align:start position:0%
+the closure receives the model instance
+as<00:09:16.160><c> an</c><00:09:16.320><c> argument</c><00:09:16.800><c> so</c><00:09:16.959><c> it</c><00:09:17.120><c> receives</c><00:09:18.000><c> invoice</c><00:09:18.800><c> as</c>
+
+00:09:18.949 --> 00:09:18.959 align:start position:0%
+as an argument so it receives invoice as
+ 
+
+00:09:18.959 --> 00:09:21.670 align:start position:0%
+as an argument so it receives invoice as
+an<00:09:19.200><c> argument</c><00:09:20.000><c> and</c><00:09:20.240><c> within</c><00:09:20.560><c> disclosure</c><00:09:21.360><c> we</c><00:09:21.519><c> can</c>
+
+00:09:21.670 --> 00:09:21.680 align:start position:0%
+an argument and within disclosure we can
+ 
+
+00:09:21.680 --> 00:09:23.990 align:start position:0%
+an argument and within disclosure we can
+do<00:09:21.920><c> whatever</c><00:09:22.320><c> we</c><00:09:22.480><c> want</c><00:09:22.640><c> to</c><00:09:22.800><c> do</c><00:09:23.120><c> right</c><00:09:23.440><c> before</c>
+
+00:09:23.990 --> 00:09:24.000 align:start position:0%
+do whatever we want to do right before
+ 
+
+00:09:24.000 --> 00:09:26.790 align:start position:0%
+do whatever we want to do right before
+the<00:09:24.240><c> invoice</c><00:09:24.640><c> model</c><00:09:25.120><c> is</c><00:09:25.279><c> created</c><00:09:26.240><c> so</c><00:09:26.399><c> we</c><00:09:26.640><c> want</c>
+
+00:09:26.790 --> 00:09:26.800 align:start position:0%
+the invoice model is created so we want
+ 
+
+00:09:26.800 --> 00:09:29.829 align:start position:0%
+the invoice model is created so we want
+to<00:09:27.040><c> set</c><00:09:27.680><c> 10</c><00:09:28.000><c> days</c><00:09:28.399><c> in</c><00:09:28.560><c> future</c><00:09:29.200><c> now</c><00:09:29.440><c> there</c><00:09:29.680><c> is</c>
+
+00:09:29.829 --> 00:09:29.839 align:start position:0%
+to set 10 days in future now there is
+ 
+
+00:09:29.839 --> 00:09:32.389 align:start position:0%
+to set 10 days in future now there is
+one<00:09:30.160><c> problem</c><00:09:30.640><c> here</c><00:09:30.880><c> because</c><00:09:31.680><c> with</c><00:09:31.920><c> this</c><00:09:32.240><c> we</c>
+
+00:09:32.389 --> 00:09:32.399 align:start position:0%
+one problem here because with this we
+ 
+
+00:09:32.399 --> 00:09:35.590 align:start position:0%
+one problem here because with this we
+are<00:09:32.640><c> saying</c><00:09:32.959><c> to</c><00:09:33.279><c> always</c><00:09:33.920><c> set</c><00:09:34.160><c> the</c><00:09:34.399><c> due</c><00:09:34.640><c> date</c><00:09:35.279><c> to</c>
+
+00:09:35.590 --> 00:09:35.600 align:start position:0%
+are saying to always set the due date to
+ 
+
+00:09:35.600 --> 00:09:38.230 align:start position:0%
+are saying to always set the due date to
+10<00:09:35.920><c> days</c><00:09:36.320><c> in</c><00:09:36.560><c> future</c><00:09:37.120><c> but</c><00:09:37.360><c> what</c><00:09:37.600><c> if</c><00:09:37.760><c> we</c><00:09:37.920><c> wanted</c>
+
+00:09:38.230 --> 00:09:38.240 align:start position:0%
+10 days in future but what if we wanted
+ 
+
+00:09:38.240 --> 00:09:39.990 align:start position:0%
+10 days in future but what if we wanted
+to<00:09:38.480><c> customize</c><00:09:39.120><c> this</c><00:09:39.360><c> and</c><00:09:39.600><c> set</c><00:09:39.760><c> it</c><00:09:39.920><c> to</c>
+
+00:09:39.990 --> 00:09:40.000 align:start position:0%
+to customize this and set it to
+ 
+
+00:09:40.000 --> 00:09:41.990 align:start position:0%
+to customize this and set it to
+something<00:09:40.399><c> else</c><00:09:40.880><c> this</c><00:09:41.120><c> would</c><00:09:41.279><c> essentially</c>
+
+00:09:41.990 --> 00:09:42.000 align:start position:0%
+something else this would essentially
+ 
+
+00:09:42.000 --> 00:09:44.310 align:start position:0%
+something else this would essentially
+always<00:09:42.480><c> overwrite</c><00:09:43.040><c> that</c><00:09:43.440><c> so</c><00:09:43.600><c> what</c><00:09:43.760><c> we</c><00:09:43.920><c> want</c><00:09:44.160><c> to</c>
+
+00:09:44.310 --> 00:09:44.320 align:start position:0%
+always overwrite that so what we want to
+ 
+
+00:09:44.320 --> 00:09:47.590 align:start position:0%
+always overwrite that so what we want to
+do<00:09:44.560><c> instead</c><00:09:45.200><c> is</c><00:09:45.360><c> that</c><00:09:45.680><c> we</c><00:09:45.839><c> want</c><00:09:46.160><c> to</c><00:09:46.640><c> only</c><00:09:47.200><c> set</c>
+
+00:09:47.590 --> 00:09:47.600 align:start position:0%
+do instead is that we want to only set
+ 
+
+00:09:47.600 --> 00:09:50.070 align:start position:0%
+do instead is that we want to only set
+the<00:09:47.760><c> due</c><00:09:48.000><c> date</c><00:09:48.320><c> to</c><00:09:48.560><c> 10</c><00:09:48.720><c> days</c><00:09:49.040><c> in</c><00:09:49.200><c> future</c><00:09:49.680><c> if</c><00:09:49.920><c> it</c>
+
+00:09:50.070 --> 00:09:50.080 align:start position:0%
+the due date to 10 days in future if it
+ 
+
+00:09:50.080 --> 00:09:52.949 align:start position:0%
+the due date to 10 days in future if it
+hasn't<00:09:50.640><c> been</c><00:09:50.959><c> explicitly</c><00:09:52.000><c> set</c><00:09:52.399><c> so</c><00:09:52.560><c> it's</c><00:09:52.720><c> kind</c>
+
+00:09:52.949 --> 00:09:52.959 align:start position:0%
+hasn't been explicitly set so it's kind
+ 
+
+00:09:52.959 --> 00:09:55.269 align:start position:0%
+hasn't been explicitly set so it's kind
+of<00:09:53.040><c> like</c><00:09:53.279><c> a</c><00:09:53.440><c> default</c><00:09:54.000><c> value</c><00:09:54.560><c> the</c><00:09:54.720><c> way</c><00:09:54.959><c> we</c><00:09:55.120><c> can</c>
+
+00:09:55.269 --> 00:09:55.279 align:start position:0%
+of like a default value the way we can
+ 
+
+00:09:55.279 --> 00:09:57.750 align:start position:0%
+of like a default value the way we can
+do<00:09:55.519><c> that</c><00:09:55.839><c> is</c><00:09:56.000><c> by</c><00:09:56.320><c> checking</c><00:09:56.800><c> the</c><00:09:57.120><c> dirty</c><00:09:57.519><c> or</c>
+
+00:09:57.750 --> 00:09:57.760 align:start position:0%
+do that is by checking the dirty or
+ 
+
+00:09:57.760 --> 00:10:00.630 align:start position:0%
+do that is by checking the dirty or
+clean<00:09:58.240><c> state</c><00:09:58.720><c> of</c><00:09:58.959><c> the</c><00:09:59.200><c> due</c><00:09:59.440><c> date</c><00:09:59.839><c> property</c><00:10:00.480><c> so</c>
+
+00:10:00.630 --> 00:10:00.640 align:start position:0%
+clean state of the due date property so
+ 
+
+00:10:00.640 --> 00:10:03.269 align:start position:0%
+clean state of the due date property so
+we<00:10:00.800><c> can</c><00:10:00.959><c> do</c><00:10:01.200><c> something</c><00:10:01.600><c> like</c><00:10:01.920><c> if</c><00:10:02.160><c> due</c><00:10:02.399><c> date</c><00:10:02.959><c> is</c>
+
+00:10:03.269 --> 00:10:03.279 align:start position:0%
+we can do something like if due date is
+ 
+
+00:10:03.279 --> 00:10:06.630 align:start position:0%
+we can do something like if due date is
+clean<00:10:04.079><c> then</c><00:10:04.800><c> set</c><00:10:05.040><c> the</c><00:10:05.200><c> due</c><00:10:05.360><c> date</c><00:10:06.079><c> and</c><00:10:06.240><c> this</c><00:10:06.480><c> is</c>
+
+00:10:06.630 --> 00:10:06.640 align:start position:0%
+clean then set the due date and this is
+ 
+
+00:10:06.640 --> 00:10:08.550 align:start position:0%
+clean then set the due date and this is
+it<00:10:06.800><c> this</c><00:10:07.040><c> should</c><00:10:07.279><c> actually</c><00:10:07.680><c> work</c><00:10:08.079><c> let's</c><00:10:08.320><c> test</c>
+
+00:10:08.550 --> 00:10:08.560 align:start position:0%
+it this should actually work let's test
+ 
+
+00:10:08.560 --> 00:10:10.790 align:start position:0%
+it this should actually work let's test
+this<00:10:08.880><c> out</c><00:10:09.120><c> to</c><00:10:09.360><c> make</c><00:10:09.519><c> sure</c><00:10:09.760><c> that</c><00:10:10.000><c> it</c><00:10:10.160><c> works</c><00:10:10.640><c> so</c>
+
+00:10:10.790 --> 00:10:10.800 align:start position:0%
+this out to make sure that it works so
+ 
+
+00:10:10.800 --> 00:10:12.710 align:start position:0%
+this out to make sure that it works so
+let's<00:10:10.959><c> go</c><00:10:11.120><c> to</c><00:10:11.279><c> the</c><00:10:11.360><c> controller</c><00:10:12.000><c> and</c><00:10:12.240><c> create</c><00:10:12.640><c> a</c>
+
+00:10:12.710 --> 00:10:12.720 align:start position:0%
+let's go to the controller and create a
+ 
+
+00:10:12.720 --> 00:10:15.590 align:start position:0%
+let's go to the controller and create a
+new<00:10:12.959><c> method</c><00:10:13.360><c> here</c><00:10:13.760><c> called</c><00:10:14.480><c> create</c><00:10:15.200><c> and</c><00:10:15.360><c> we'll</c>
+
+00:10:15.590 --> 00:10:15.600 align:start position:0%
+new method here called create and we'll
+ 
+
+00:10:15.600 --> 00:10:18.790 align:start position:0%
+new method here called create and we'll
+set<00:10:15.839><c> a</c><00:10:16.000><c> get</c><00:10:16.320><c> route</c><00:10:16.720><c> for</c><00:10:16.880><c> this</c><00:10:17.360><c> to</c><00:10:17.519><c> be</c><00:10:17.839><c> invoices</c>
+
+00:10:18.790 --> 00:10:18.800 align:start position:0%
+set a get route for this to be invoices
+ 
+
+00:10:18.800 --> 00:10:21.190 align:start position:0%
+set a get route for this to be invoices
+new<00:10:19.360><c> and</c><00:10:19.600><c> we're</c><00:10:19.839><c> just</c><00:10:20.079><c> going</c><00:10:20.320><c> to</c><00:10:20.560><c> hard</c><00:10:20.880><c> code</c>
+
+00:10:21.190 --> 00:10:21.200 align:start position:0%
+new and we're just going to hard code
+ 
+
+00:10:21.200 --> 00:10:23.590 align:start position:0%
+new and we're just going to hard code
+the<00:10:21.440><c> values</c><00:10:21.920><c> here</c><00:10:22.320><c> instead</c><00:10:22.640><c> of</c><00:10:22.800><c> taking</c><00:10:23.360><c> the</c>
+
+00:10:23.590 --> 00:10:23.600 align:start position:0%
+the values here instead of taking the
+ 
+
+00:10:23.600 --> 00:10:25.350 align:start position:0%
+the values here instead of taking the
+input<00:10:24.000><c> from</c><00:10:24.240><c> the</c><00:10:24.399><c> user</c><00:10:24.880><c> just</c><00:10:25.120><c> for</c><00:10:25.279><c> the</c>
+
+00:10:25.350 --> 00:10:25.360 align:start position:0%
+input from the user just for the
+ 
+
+00:10:25.360 --> 00:10:27.350 align:start position:0%
+input from the user just for the
+demonstration<00:10:26.240><c> purposes</c><00:10:26.720><c> that's</c><00:10:26.959><c> why</c><00:10:27.200><c> i'm</c>
+
+00:10:27.350 --> 00:10:27.360 align:start position:0%
+demonstration purposes that's why i'm
+ 
+
+00:10:27.360 --> 00:10:29.269 align:start position:0%
+demonstration purposes that's why i'm
+using<00:10:27.760><c> the</c><00:10:28.000><c> get</c><00:10:28.240><c> request</c><00:10:28.720><c> instead</c><00:10:29.040><c> of</c><00:10:29.120><c> the</c>
+
+00:10:29.269 --> 00:10:29.279 align:start position:0%
+using the get request instead of the
+ 
+
+00:10:29.279 --> 00:10:31.190 align:start position:0%
+using the get request instead of the
+post<00:10:29.600><c> request</c><00:10:30.079><c> in</c><00:10:30.160><c> a</c><00:10:30.240><c> real</c><00:10:30.480><c> application</c><00:10:31.040><c> you</c>
+
+00:10:31.190 --> 00:10:31.200 align:start position:0%
+post request in a real application you
+ 
+
+00:10:31.200 --> 00:10:32.870 align:start position:0%
+post request in a real application you
+would<00:10:31.360><c> do</c><00:10:31.519><c> a</c><00:10:31.600><c> post</c><00:10:31.920><c> request</c><00:10:32.480><c> and</c><00:10:32.560><c> you</c><00:10:32.720><c> would</c>
+
+00:10:32.870 --> 00:10:32.880 align:start position:0%
+would do a post request and you would
+ 
+
+00:10:32.880 --> 00:10:35.030 align:start position:0%
+would do a post request and you would
+take<00:10:33.200><c> the</c><00:10:33.440><c> information</c><00:10:34.079><c> from</c><00:10:34.240><c> the</c><00:10:34.399><c> user</c><00:10:34.800><c> from</c>
+
+00:10:35.030 --> 00:10:35.040 align:start position:0%
+take the information from the user from
+ 
+
+00:10:35.040 --> 00:10:37.110 align:start position:0%
+take the information from the user from
+some<00:10:35.200><c> kind</c><00:10:35.440><c> of</c><00:10:35.600><c> form</c><00:10:36.160><c> so</c><00:10:36.399><c> we're</c><00:10:36.720><c> going</c><00:10:36.959><c> to</c>
+
+00:10:37.110 --> 00:10:37.120 align:start position:0%
+some kind of form so we're going to
+ 
+
+00:10:37.120 --> 00:10:39.590 align:start position:0%
+some kind of form so we're going to
+create<00:10:37.519><c> a</c><00:10:37.600><c> new</c><00:10:37.839><c> invoice</c><00:10:38.320><c> here</c><00:10:38.800><c> and</c><00:10:39.040><c> we'll</c><00:10:39.360><c> set</c>
+
+00:10:39.590 --> 00:10:39.600 align:start position:0%
+create a new invoice here and we'll set
+ 
+
+00:10:39.600 --> 00:10:42.790 align:start position:0%
+create a new invoice here and we'll set
+the<00:10:39.839><c> invoice</c><00:10:40.399><c> number</c><00:10:41.040><c> to</c><00:10:41.279><c> something</c><00:10:41.680><c> like</c><00:10:42.079><c> 5</c>
+
+00:10:42.790 --> 00:10:42.800 align:start position:0%
+the invoice number to something like 5
+ 
+
+00:10:42.800 --> 00:10:47.269 align:start position:0%
+the invoice number to something like 5
+invoice<00:10:43.839><c> amount</c><00:10:44.800><c> 20</c><00:10:45.360><c> invoice</c><00:10:46.000><c> status</c><00:10:47.040><c> to</c>
+
+00:10:47.269 --> 00:10:47.279 align:start position:0%
+invoice amount 20 invoice status to
+ 
+
+00:10:47.279 --> 00:10:49.509 align:start position:0%
+invoice amount 20 invoice status to
+pending<00:10:47.760><c> let's</c><00:10:48.079><c> call</c><00:10:48.320><c> the</c><00:10:48.480><c> save</c><00:10:48.800><c> method</c><00:10:49.360><c> and</c>
+
+00:10:49.509 --> 00:10:49.519 align:start position:0%
+pending let's call the save method and
+ 
+
+00:10:49.519 --> 00:10:52.389 align:start position:0%
+pending let's call the save method and
+let's<00:10:49.839><c> call</c><00:10:50.079><c> out</c><00:10:50.240><c> the</c><00:10:50.480><c> invoice</c><00:10:50.959><c> id</c><00:10:51.440><c> as</c><00:10:51.680><c> well</c><00:10:52.160><c> as</c>
+
+00:10:52.389 --> 00:10:52.399 align:start position:0%
+let's call out the invoice id as well as
+ 
+
+00:10:52.399 --> 00:10:54.389 align:start position:0%
+let's call out the invoice id as well as
+the<00:10:52.560><c> due</c><00:10:52.720><c> date</c><00:10:53.040><c> let's</c><00:10:53.279><c> open</c><00:10:53.519><c> the</c><00:10:53.680><c> browser</c>
+
+00:10:54.389 --> 00:10:54.399 align:start position:0%
+the due date let's open the browser
+ 
+
+00:10:54.399 --> 00:10:58.069 align:start position:0%
+the due date let's open the browser
+visit<00:10:54.959><c> invoices</c><00:10:56.000><c> new</c><00:10:56.640><c> and</c><00:10:56.959><c> sure</c><00:10:57.279><c> enough</c><00:10:57.920><c> the</c>
+
+00:10:58.069 --> 00:10:58.079 align:start position:0%
+visit invoices new and sure enough the
+ 
+
+00:10:58.079 --> 00:11:01.110 align:start position:0%
+visit invoices new and sure enough the
+due<00:10:58.320><c> date</c><00:10:58.720><c> was</c><00:10:58.959><c> automatically</c><00:10:59.680><c> set</c><00:11:00.320><c> 10</c><00:11:00.560><c> days</c>
+
+00:11:01.110 --> 00:11:01.120 align:start position:0%
+due date was automatically set 10 days
+ 
+
+00:11:01.120 --> 00:11:03.430 align:start position:0%
+due date was automatically set 10 days
+in<00:11:01.279><c> the</c><00:11:01.440><c> future</c><00:11:02.079><c> now</c><00:11:02.320><c> let's</c><00:11:02.640><c> test</c><00:11:02.959><c> the</c><00:11:03.200><c> other</c>
+
+00:11:03.430 --> 00:11:03.440 align:start position:0%
+in the future now let's test the other
+ 
+
+00:11:03.440 --> 00:11:05.829 align:start position:0%
+in the future now let's test the other
+case<00:11:03.839><c> where</c><00:11:04.000><c> we</c><00:11:04.240><c> explicitly</c><00:11:05.120><c> set</c><00:11:05.360><c> the</c><00:11:05.519><c> due</c>
+
+00:11:05.829 --> 00:11:05.839 align:start position:0%
+case where we explicitly set the due
+ 
+
+00:11:05.839 --> 00:11:08.389 align:start position:0%
+case where we explicitly set the due
+date<00:11:06.320><c> to</c><00:11:06.560><c> something</c><00:11:06.959><c> else</c><00:11:07.279><c> let's</c><00:11:07.519><c> set</c><00:11:07.760><c> it</c><00:11:07.920><c> to</c>
+
+00:11:08.389 --> 00:11:08.399 align:start position:0%
+date to something else let's set it to
+ 
+
+00:11:08.399 --> 00:11:10.710 align:start position:0%
+date to something else let's set it to
+tomorrow<00:11:09.040><c> instead</c><00:11:09.760><c> let's</c><00:11:10.079><c> go</c><00:11:10.240><c> back</c><00:11:10.399><c> to</c><00:11:10.560><c> the</c>
+
+00:11:10.710 --> 00:11:10.720 align:start position:0%
+tomorrow instead let's go back to the
+ 
+
+00:11:10.720 --> 00:11:13.110 align:start position:0%
+tomorrow instead let's go back to the
+browser<00:11:11.600><c> refresh</c><00:11:12.079><c> the</c><00:11:12.240><c> page</c>
+
+00:11:13.110 --> 00:11:13.120 align:start position:0%
+browser refresh the page
+ 
+
+00:11:13.120 --> 00:11:15.670 align:start position:0%
+browser refresh the page
+and<00:11:13.279><c> sure</c><00:11:13.519><c> enough</c><00:11:14.079><c> the</c><00:11:14.240><c> due</c><00:11:14.480><c> date</c><00:11:14.880><c> now</c><00:11:15.120><c> is</c><00:11:15.360><c> set</c>
+
+00:11:15.670 --> 00:11:15.680 align:start position:0%
+and sure enough the due date now is set
+ 
+
+00:11:15.680 --> 00:11:18.630 align:start position:0%
+and sure enough the due date now is set
+to<00:11:16.000><c> april</c><00:11:16.480><c> 30th</c><00:11:17.120><c> which</c><00:11:17.440><c> is</c><00:11:17.600><c> tomorrow</c><00:11:18.240><c> instead</c>
+
+00:11:18.630 --> 00:11:18.640 align:start position:0%
+to april 30th which is tomorrow instead
+ 
+
+00:11:18.640 --> 00:11:21.509 align:start position:0%
+to april 30th which is tomorrow instead
+of<00:11:18.880><c> adding</c><00:11:19.440><c> 10</c><00:11:19.760><c> days</c><00:11:20.240><c> to</c><00:11:20.399><c> the</c><00:11:20.480><c> current</c><00:11:20.959><c> date</c>
+
+00:11:21.509 --> 00:11:21.519 align:start position:0%
+of adding 10 days to the current date
+ 
+
+00:11:21.519 --> 00:11:23.190 align:start position:0%
+of adding 10 days to the current date
+all<00:11:21.680><c> right</c><00:11:21.920><c> so</c><00:11:22.079><c> i</c><00:11:22.160><c> think</c><00:11:22.399><c> this</c><00:11:22.560><c> is</c><00:11:22.720><c> it</c><00:11:22.880><c> for</c><00:11:23.040><c> this</c>
+
+00:11:23.190 --> 00:11:23.200 align:start position:0%
+all right so i think this is it for this
+ 
+
+00:11:23.200 --> 00:11:24.949 align:start position:0%
+all right so i think this is it for this
+video<00:11:23.519><c> i</c><00:11:23.600><c> just</c><00:11:23.760><c> wanted</c><00:11:24.079><c> to</c><00:11:24.320><c> make</c><00:11:24.560><c> a</c><00:11:24.640><c> quick</c>
+
+00:11:24.949 --> 00:11:24.959 align:start position:0%
+video i just wanted to make a quick
+ 
+
+00:11:24.959 --> 00:11:27.910 align:start position:0%
+video i just wanted to make a quick
+refactor<00:11:25.760><c> video</c><00:11:26.320><c> and</c><00:11:26.560><c> replace</c><00:11:27.040><c> the</c><00:11:27.279><c> doctrine</c>
+
+00:11:27.910 --> 00:11:27.920 align:start position:0%
+refactor video and replace the doctrine
+ 
+
+00:11:27.920 --> 00:11:30.550 align:start position:0%
+refactor video and replace the doctrine
+with<00:11:28.240><c> eloquent</c><00:11:28.880><c> as</c><00:11:29.120><c> an</c><00:11:29.279><c> example</c><00:11:29.839><c> this</c><00:11:30.079><c> way</c><00:11:30.320><c> you</c>
+
+00:11:30.550 --> 00:11:30.560 align:start position:0%
+with eloquent as an example this way you
+ 
+
+00:11:30.560 --> 00:11:32.790 align:start position:0%
+with eloquent as an example this way you
+know<00:11:30.800><c> a</c><00:11:30.880><c> little</c><00:11:31.040><c> bit</c><00:11:31.200><c> of</c><00:11:31.440><c> both</c><00:11:31.839><c> doctrine</c><00:11:32.560><c> and</c>
+
+00:11:32.790 --> 00:11:32.800 align:start position:0%
+know a little bit of both doctrine and
+ 
+
+00:11:32.800 --> 00:11:34.470 align:start position:0%
+know a little bit of both doctrine and
+eloquent<00:11:33.440><c> and</c><00:11:33.519><c> you</c><00:11:33.760><c> also</c><00:11:34.079><c> know</c><00:11:34.320><c> the</c>
+
+00:11:34.470 --> 00:11:34.480 align:start position:0%
+eloquent and you also know the
+ 
+
+00:11:34.480 --> 00:11:36.470 align:start position:0%
+eloquent and you also know the
+difference<00:11:35.040><c> between</c><00:11:35.360><c> the</c><00:11:35.519><c> data</c><00:11:35.839><c> mapper</c><00:11:36.320><c> and</c>
+
+00:11:36.470 --> 00:11:36.480 align:start position:0%
+difference between the data mapper and
+ 
+
+00:11:36.480 --> 00:11:38.630 align:start position:0%
+difference between the data mapper and
+active<00:11:36.880><c> record</c><00:11:37.279><c> and</c><00:11:37.360><c> you've</c><00:11:37.600><c> seen</c><00:11:37.920><c> both</c><00:11:38.399><c> in</c>
+
+00:11:38.630 --> 00:11:38.640 align:start position:0%
+active record and you've seen both in
+ 
+
+00:11:38.640 --> 00:11:40.550 align:start position:0%
+active record and you've seen both in
+action<00:11:39.040><c> so</c><00:11:39.279><c> thank</c><00:11:39.440><c> you</c><00:11:39.600><c> so</c><00:11:39.760><c> much</c><00:11:40.000><c> for</c><00:11:40.160><c> watching</c>
+
+00:11:40.550 --> 00:11:40.560 align:start position:0%
+action so thank you so much for watching
+ 
+
+00:11:40.560 --> 00:11:42.630 align:start position:0%
+action so thank you so much for watching
+this<00:11:40.800><c> video</c><00:11:41.200><c> if</c><00:11:41.360><c> you</c><00:11:41.519><c> enjoyed</c><00:11:42.000><c> it</c><00:11:42.160><c> please</c><00:11:42.480><c> hit</c>
+
+00:11:42.630 --> 00:11:42.640 align:start position:0%
+this video if you enjoyed it please hit
+ 
+
+00:11:42.640 --> 00:11:44.389 align:start position:0%
+this video if you enjoyed it please hit
+the<00:11:42.800><c> like</c><00:11:43.040><c> button</c><00:11:43.440><c> and</c><00:11:43.600><c> subscribe</c><00:11:44.079><c> to</c><00:11:44.240><c> the</c>
+
+00:11:44.389 --> 00:11:44.399 align:start position:0%
+the like button and subscribe to the
+ 
+
+00:11:44.399 --> 00:11:46.470 align:start position:0%
+the like button and subscribe to the
+channel<00:11:44.800><c> if</c><00:11:44.959><c> you</c><00:11:45.040><c> haven't</c><00:11:45.440><c> already</c><00:11:45.920><c> done</c><00:11:46.160><c> so</c>
+
+00:11:46.470 --> 00:11:46.480 align:start position:0%
+channel if you haven't already done so
+ 
+
+00:11:46.480 --> 00:11:48.069 align:start position:0%
+channel if you haven't already done so
+it<00:11:46.640><c> really</c><00:11:46.959><c> helps</c><00:11:47.279><c> the</c><00:11:47.360><c> algorithm</c><00:11:47.920><c> to</c>
+
+00:11:48.069 --> 00:11:48.079 align:start position:0%
+it really helps the algorithm to
+ 
+
+00:11:48.079 --> 00:11:50.069 align:start position:0%
+it really helps the algorithm to
+recommend<00:11:48.560><c> my</c><00:11:48.720><c> videos</c><00:11:49.040><c> to</c><00:11:49.200><c> more</c><00:11:49.440><c> developers</c>
+
+00:11:50.069 --> 00:11:50.079 align:start position:0%
+recommend my videos to more developers
+ 
+
+00:11:50.079 --> 00:11:52.470 align:start position:0%
+recommend my videos to more developers
+and<00:11:50.240><c> it</c><00:11:50.399><c> helps</c><00:11:50.639><c> the</c><00:11:50.880><c> channel</c><00:11:51.279><c> grow</c><00:11:51.760><c> in</c><00:11:51.920><c> general</c>
+
+00:11:52.470 --> 00:11:52.480 align:start position:0%
+and it helps the channel grow in general
+ 
+
+00:11:52.480 --> 00:11:54.629 align:start position:0%
+and it helps the channel grow in general
+thanks<00:11:52.800><c> again</c><00:11:53.200><c> and</c><00:11:53.440><c> as</c><00:11:53.600><c> always</c><00:11:54.160><c> i'll</c><00:11:54.320><c> see</c><00:11:54.480><c> you</c>
+
+00:11:54.629 --> 00:11:54.639 align:start position:0%
+thanks again and as always i'll see you
+ 
+
+00:11:54.639 --> 00:11:57.839 align:start position:0%
+thanks again and as always i'll see you
+next<00:11:54.880><c> time</c>
+

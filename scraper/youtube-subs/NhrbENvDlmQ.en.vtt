@@ -1,0 +1,3768 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.299 --> 00:00:04.550 align:start position:0%
+ 
+foreign
+
+00:00:04.550 --> 00:00:04.560 align:start position:0%
+ 
+ 
+
+00:00:04.560 --> 00:00:05.950 align:start position:0%
+ 
+[Music]
+
+00:00:05.950 --> 00:00:05.960 align:start position:0%
+[Music]
+ 
+
+00:00:05.960 --> 00:00:08.390 align:start position:0%
+[Music]
+we<00:00:06.960><c> got</c><00:00:07.140><c> the</c><00:00:07.319><c> basic</c><00:00:07.740><c> session</c><00:00:07.980><c> based</c>
+
+00:00:08.390 --> 00:00:08.400 align:start position:0%
+we got the basic session based
+ 
+
+00:00:08.400 --> 00:00:10.310 align:start position:0%
+we got the basic session based
+authentication<00:00:08.880><c> working</c><00:00:09.300><c> and</c><00:00:09.840><c> talked</c><00:00:10.200><c> a</c>
+
+00:00:10.310 --> 00:00:10.320 align:start position:0%
+authentication working and talked a
+ 
+
+00:00:10.320 --> 00:00:12.049 align:start position:0%
+authentication working and talked a
+little<00:00:10.440><c> bit</c><00:00:10.620><c> about</c><00:00:10.800><c> the</c><00:00:11.219><c> security</c><00:00:11.400><c> related</c>
+
+00:00:12.049 --> 00:00:12.059 align:start position:0%
+little bit about the security related
+ 
+
+00:00:12.059 --> 00:00:14.330 align:start position:0%
+little bit about the security related
+topics<00:00:12.540><c> like</c><00:00:12.840><c> session</c><00:00:13.200><c> fixation</c><00:00:13.799><c> and</c>
+
+00:00:14.330 --> 00:00:14.340 align:start position:0%
+topics like session fixation and
+ 
+
+00:00:14.340 --> 00:00:16.790 align:start position:0%
+topics like session fixation and
+hijacking<00:00:15.000><c> in</c><00:00:15.599><c> today's</c><00:00:15.719><c> video</c><00:00:16.080><c> we're</c><00:00:16.500><c> going</c>
+
+00:00:16.790 --> 00:00:16.800 align:start position:0%
+hijacking in today's video we're going
+ 
+
+00:00:16.800 --> 00:00:19.010 align:start position:0%
+hijacking in today's video we're going
+to<00:00:16.920><c> get</c><00:00:17.279><c> the</c><00:00:17.520><c> currently</c><00:00:17.940><c> logged</c><00:00:18.420><c> in</c><00:00:18.480><c> user</c>
+
+00:00:19.010 --> 00:00:19.020 align:start position:0%
+to get the currently logged in user
+ 
+
+00:00:19.020 --> 00:00:21.349 align:start position:0%
+to get the currently logged in user
+entity<00:00:19.500><c> and</c><00:00:19.920><c> then</c><00:00:20.100><c> persisted</c><00:00:20.699><c> throughout</c><00:00:21.180><c> the</c>
+
+00:00:21.349 --> 00:00:21.359 align:start position:0%
+entity and then persisted throughout the
+ 
+
+00:00:21.359 --> 00:00:24.109 align:start position:0%
+entity and then persisted throughout the
+request<00:00:21.720><c> so</c><00:00:22.140><c> that</c><00:00:22.439><c> we're</c><00:00:22.680><c> able</c><00:00:23.039><c> to</c><00:00:23.160><c> access</c><00:00:23.580><c> the</c>
+
+00:00:24.109 --> 00:00:24.119 align:start position:0%
+request so that we're able to access the
+ 
+
+00:00:24.119 --> 00:00:26.390 align:start position:0%
+request so that we're able to access the
+currently<00:00:24.420><c> logged</c><00:00:24.840><c> in</c><00:00:24.900><c> user</c><00:00:25.320><c> object</c><00:00:25.680><c> anywhere</c>
+
+00:00:26.390 --> 00:00:26.400 align:start position:0%
+currently logged in user object anywhere
+ 
+
+00:00:26.400 --> 00:00:29.390 align:start position:0%
+currently logged in user object anywhere
+else<00:00:26.699><c> within</c><00:00:27.420><c> our</c><00:00:27.539><c> code</c><00:00:27.840><c> so</c><00:00:28.439><c> far</c><00:00:28.680><c> all</c><00:00:28.980><c> we</c><00:00:29.160><c> got</c>
+
+00:00:29.390 --> 00:00:29.400 align:start position:0%
+else within our code so far all we got
+ 
+
+00:00:29.400 --> 00:00:32.450 align:start position:0%
+else within our code so far all we got
+is<00:00:29.760><c> the</c><00:00:30.000><c> user</c><00:00:30.420><c> ID</c><00:00:30.599><c> stored</c><00:00:31.320><c> in</c><00:00:31.439><c> the</c><00:00:31.619><c> session</c><00:00:31.800><c> one</c>
+
+00:00:32.450 --> 00:00:32.460 align:start position:0%
+is the user ID stored in the session one
+ 
+
+00:00:32.460 --> 00:00:34.729 align:start position:0%
+is the user ID stored in the session one
+way<00:00:32.640><c> of</c><00:00:33.000><c> course</c><00:00:33.120><c> is</c><00:00:33.540><c> to</c><00:00:33.840><c> take</c><00:00:34.020><c> the</c><00:00:34.260><c> user</c><00:00:34.620><c> ID</c>
+
+00:00:34.729 --> 00:00:34.739 align:start position:0%
+way of course is to take the user ID
+ 
+
+00:00:34.739 --> 00:00:36.950 align:start position:0%
+way of course is to take the user ID
+from<00:00:35.219><c> the</c><00:00:35.399><c> session</c><00:00:35.579><c> and</c><00:00:36.059><c> then</c><00:00:36.239><c> run</c><00:00:36.480><c> the</c><00:00:36.660><c> query</c>
+
+00:00:36.950 --> 00:00:36.960 align:start position:0%
+from the session and then run the query
+ 
+
+00:00:36.960 --> 00:00:39.530 align:start position:0%
+from the session and then run the query
+to<00:00:37.380><c> find</c><00:00:37.620><c> the</c><00:00:37.980><c> user</c><00:00:38.399><c> based</c><00:00:38.760><c> on</c><00:00:38.880><c> the</c><00:00:39.059><c> user</c><00:00:39.360><c> ID</c>
+
+00:00:39.530 --> 00:00:39.540 align:start position:0%
+to find the user based on the user ID
+ 
+
+00:00:39.540 --> 00:00:42.350 align:start position:0%
+to find the user based on the user ID
+every<00:00:40.200><c> time</c><00:00:40.559><c> we</c><00:00:40.980><c> need</c><00:00:41.160><c> it</c><00:00:41.340><c> but</c><00:00:41.640><c> that</c><00:00:41.879><c> is</c><00:00:42.000><c> not</c><00:00:42.180><c> a</c>
+
+00:00:42.350 --> 00:00:42.360 align:start position:0%
+every time we need it but that is not a
+ 
+
+00:00:42.360 --> 00:00:44.090 align:start position:0%
+every time we need it but that is not a
+great<00:00:42.480><c> solution</c><00:00:42.899><c> because</c><00:00:43.320><c> we</c><00:00:43.680><c> don't</c><00:00:43.800><c> want</c><00:00:43.920><c> to</c>
+
+00:00:44.090 --> 00:00:44.100 align:start position:0%
+great solution because we don't want to
+ 
+
+00:00:44.100 --> 00:00:46.069 align:start position:0%
+great solution because we don't want to
+run<00:00:44.280><c> queries</c><00:00:44.820><c> every</c><00:00:45.120><c> time</c><00:00:45.360><c> we</c><00:00:45.660><c> need</c><00:00:45.840><c> the</c>
+
+00:00:46.069 --> 00:00:46.079 align:start position:0%
+run queries every time we need the
+ 
+
+00:00:46.079 --> 00:00:48.170 align:start position:0%
+run queries every time we need the
+authenticated<00:00:46.620><c> user</c><00:00:47.160><c> entity</c><00:00:47.520><c> throughout</c><00:00:48.000><c> the</c>
+
+00:00:48.170 --> 00:00:48.180 align:start position:0%
+authenticated user entity throughout the
+ 
+
+00:00:48.180 --> 00:00:50.330 align:start position:0%
+authenticated user entity throughout the
+request<00:00:48.539><c> so</c><00:00:49.079><c> instead</c><00:00:49.379><c> what</c><00:00:49.620><c> we</c><00:00:49.800><c> can</c><00:00:49.920><c> do</c><00:00:50.100><c> is</c>
+
+00:00:50.330 --> 00:00:50.340 align:start position:0%
+request so instead what we can do is
+ 
+
+00:00:50.340 --> 00:00:52.430 align:start position:0%
+request so instead what we can do is
+that<00:00:50.579><c> we</c><00:00:50.879><c> can</c><00:00:51.059><c> create</c><00:00:51.360><c> a</c><00:00:51.719><c> middleware</c><00:00:52.079><c> that</c>
+
+00:00:52.430 --> 00:00:52.440 align:start position:0%
+that we can create a middleware that
+ 
+
+00:00:52.440 --> 00:00:54.889 align:start position:0%
+that we can create a middleware that
+will<00:00:52.680><c> handle</c><00:00:53.100><c> the</c><00:00:53.399><c> user</c><00:00:53.820><c> authentication</c><00:00:54.480><c> by</c>
+
+00:00:54.889 --> 00:00:54.899 align:start position:0%
+will handle the user authentication by
+ 
+
+00:00:54.899 --> 00:00:57.709 align:start position:0%
+will handle the user authentication by
+looking<00:00:55.140><c> up</c><00:00:55.500><c> the</c><00:00:55.860><c> user</c><00:00:56.399><c> using</c><00:00:56.879><c> the</c><00:00:57.120><c> ID</c><00:00:57.239><c> from</c>
+
+00:00:57.709 --> 00:00:57.719 align:start position:0%
+looking up the user using the ID from
+ 
+
+00:00:57.719 --> 00:00:59.750 align:start position:0%
+looking up the user using the ID from
+the<00:00:57.899><c> session</c><00:00:58.079><c> and</c><00:00:58.559><c> then</c><00:00:58.739><c> attach</c><00:00:59.100><c> that</c><00:00:59.340><c> user</c>
+
+00:00:59.750 --> 00:00:59.760 align:start position:0%
+the session and then attach that user
+ 
+
+00:00:59.760 --> 00:01:02.029 align:start position:0%
+the session and then attach that user
+entity<00:01:00.059><c> to</c><00:01:00.360><c> the</c><00:01:00.539><c> request</c><00:01:00.899><c> to</c><00:01:01.440><c> be</c><00:01:01.559><c> able</c><00:01:01.739><c> to</c>
+
+00:01:02.029 --> 00:01:02.039 align:start position:0%
+entity to the request to be able to
+ 
+
+00:01:02.039 --> 00:01:05.030 align:start position:0%
+entity to the request to be able to
+access<00:01:02.399><c> via</c><00:01:03.059><c> controller</c><00:01:03.660><c> methods</c><00:01:04.320><c> so</c><00:01:04.920><c> let's</c>
+
+00:01:05.030 --> 00:01:05.040 align:start position:0%
+access via controller methods so let's
+ 
+
+00:01:05.040 --> 00:01:07.850 align:start position:0%
+access via controller methods so let's
+go<00:01:05.220><c> in</c><00:01:05.400><c> here</c><00:01:06.060><c> and</c><00:01:06.479><c> simply</c><00:01:06.780><c> create</c><00:01:07.200><c> a</c><00:01:07.680><c> new</c>
+
+00:01:07.850 --> 00:01:07.860 align:start position:0%
+go in here and simply create a new
+ 
+
+00:01:07.860 --> 00:01:09.710 align:start position:0%
+go in here and simply create a new
+middleware<00:01:08.400><c> and</c><00:01:08.820><c> we'll</c><00:01:09.000><c> call</c><00:01:09.299><c> this</c>
+
+00:01:09.710 --> 00:01:09.720 align:start position:0%
+middleware and we'll call this
+ 
+
+00:01:09.720 --> 00:01:12.590 align:start position:0%
+middleware and we'll call this
+authenticate<00:01:10.680><c> middleware</c><00:01:11.400><c> it</c><00:01:11.939><c> needs</c><00:01:12.240><c> to</c><00:01:12.420><c> of</c>
+
+00:01:12.590 --> 00:01:12.600 align:start position:0%
+authenticate middleware it needs to of
+ 
+
+00:01:12.600 --> 00:01:14.390 align:start position:0%
+authenticate middleware it needs to of
+course<00:01:12.780><c> implement</c><00:01:13.380><c> the</c><00:01:13.860><c> middleware</c>
+
+00:01:14.390 --> 00:01:14.400 align:start position:0%
+course implement the middleware
+ 
+
+00:01:14.400 --> 00:01:16.609 align:start position:0%
+course implement the middleware
+interface<00:01:15.240><c> and</c><00:01:15.600><c> it</c><00:01:15.720><c> also</c><00:01:15.960><c> needs</c><00:01:16.200><c> to</c><00:01:16.320><c> provide</c>
+
+00:01:16.609 --> 00:01:16.619 align:start position:0%
+interface and it also needs to provide
+ 
+
+00:01:16.619 --> 00:01:19.190 align:start position:0%
+interface and it also needs to provide
+the<00:01:16.979><c> process</c><00:01:17.280><c> method</c><00:01:17.700><c> implementation</c><00:01:18.360><c> now</c><00:01:18.960><c> I</c>
+
+00:01:19.190 --> 00:01:19.200 align:start position:0%
+the process method implementation now I
+ 
+
+00:01:19.200 --> 00:01:20.749 align:start position:0%
+the process method implementation now I
+know<00:01:19.380><c> that</c><00:01:19.619><c> the</c><00:01:19.740><c> authenticate</c><00:01:20.280><c> middleware</c>
+
+00:01:20.749 --> 00:01:20.759 align:start position:0%
+know that the authenticate middleware
+ 
+
+00:01:20.759 --> 00:01:23.570 align:start position:0%
+know that the authenticate middleware
+may<00:01:21.299><c> seem</c><00:01:21.600><c> similar</c><00:01:22.080><c> to</c><00:01:22.439><c> auth</c><00:01:22.799><c> middleware</c><00:01:23.220><c> that</c>
+
+00:01:23.570 --> 00:01:23.580 align:start position:0%
+may seem similar to auth middleware that
+ 
+
+00:01:23.580 --> 00:01:25.670 align:start position:0%
+may seem similar to auth middleware that
+we<00:01:23.759><c> have</c><00:01:23.939><c> right</c><00:01:24.240><c> here</c><00:01:24.479><c> in</c><00:01:24.780><c> terms</c><00:01:25.020><c> of</c><00:01:25.200><c> naming</c>
+
+00:01:25.670 --> 00:01:25.680 align:start position:0%
+we have right here in terms of naming
+ 
+
+00:01:25.680 --> 00:01:28.130 align:start position:0%
+we have right here in terms of naming
+but<00:01:26.220><c> the</c><00:01:26.520><c> auth</c><00:01:26.759><c> middleware</c><00:01:27.180><c> basically</c><00:01:27.840><c> just</c>
+
+00:01:28.130 --> 00:01:28.140 align:start position:0%
+but the auth middleware basically just
+ 
+
+00:01:28.140 --> 00:01:30.710 align:start position:0%
+but the auth middleware basically just
+checks<00:01:28.680><c> if</c><00:01:29.040><c> the</c><00:01:29.280><c> user</c><00:01:29.700><c> is</c><00:01:29.880><c> logged</c><00:01:30.240><c> in</c><00:01:30.299><c> or</c><00:01:30.600><c> not</c>
+
+00:01:30.710 --> 00:01:30.720 align:start position:0%
+checks if the user is logged in or not
+ 
+
+00:01:30.720 --> 00:01:32.510 align:start position:0%
+checks if the user is logged in or not
+and<00:01:30.960><c> if</c><00:01:31.140><c> the</c><00:01:31.320><c> user</c><00:01:31.619><c> is</c><00:01:31.740><c> not</c><00:01:31.860><c> logged</c><00:01:32.220><c> in</c><00:01:32.280><c> it's</c>
+
+00:01:32.510 --> 00:01:32.520 align:start position:0%
+and if the user is not logged in it's
+ 
+
+00:01:32.520 --> 00:01:35.510 align:start position:0%
+and if the user is not logged in it's
+simply<00:01:32.820><c> redirects</c><00:01:33.600><c> to</c><00:01:33.840><c> the</c><00:01:34.140><c> login</c><00:01:34.320><c> page</c><00:01:34.799><c> the</c>
+
+00:01:35.510 --> 00:01:35.520 align:start position:0%
+simply redirects to the login page the
+ 
+
+00:01:35.520 --> 00:01:37.249 align:start position:0%
+simply redirects to the login page the
+authenticate<00:01:36.119><c> middleware</c><00:01:36.540><c> on</c><00:01:37.020><c> the</c><00:01:37.140><c> other</c>
+
+00:01:37.249 --> 00:01:37.259 align:start position:0%
+authenticate middleware on the other
+ 
+
+00:01:37.259 --> 00:01:40.010 align:start position:0%
+authenticate middleware on the other
+hand<00:01:37.439><c> should</c><00:01:38.100><c> simply</c><00:01:38.520><c> authenticate</c><00:01:39.360><c> the</c><00:01:39.540><c> user</c>
+
+00:01:40.010 --> 00:01:40.020 align:start position:0%
+hand should simply authenticate the user
+ 
+
+00:01:40.020 --> 00:01:42.289 align:start position:0%
+hand should simply authenticate the user
+from<00:01:40.439><c> the</c><00:01:40.740><c> session</c><00:01:40.979><c> based</c><00:01:41.579><c> on</c><00:01:41.700><c> the</c><00:01:41.880><c> user</c><00:01:42.180><c> ID</c>
+
+00:01:42.289 --> 00:01:42.299 align:start position:0%
+from the session based on the user ID
+ 
+
+00:01:42.299 --> 00:01:44.330 align:start position:0%
+from the session based on the user ID
+that's<00:01:42.780><c> saved</c><00:01:43.140><c> in</c><00:01:43.259><c> the</c><00:01:43.439><c> session</c><00:01:43.680><c> which</c>
+
+00:01:44.330 --> 00:01:44.340 align:start position:0%
+that's saved in the session which
+ 
+
+00:01:44.340 --> 00:01:46.670 align:start position:0%
+that's saved in the session which
+basically<00:01:44.700><c> means</c><00:01:45.119><c> to</c><00:01:45.420><c> find</c><00:01:45.659><c> the</c><00:01:45.900><c> user</c><00:01:46.200><c> by</c><00:01:46.439><c> that</c>
+
+00:01:46.670 --> 00:01:46.680 align:start position:0%
+basically means to find the user by that
+ 
+
+00:01:46.680 --> 00:01:48.710 align:start position:0%
+basically means to find the user by that
+user<00:01:47.100><c> ID</c><00:01:47.280><c> and</c><00:01:47.700><c> then</c><00:01:47.820><c> make</c><00:01:48.060><c> it</c><00:01:48.299><c> accessible</c>
+
+00:01:48.710 --> 00:01:48.720 align:start position:0%
+user ID and then make it accessible
+ 
+
+00:01:48.720 --> 00:01:51.050 align:start position:0%
+user ID and then make it accessible
+throughout<00:01:49.380><c> the</c><00:01:49.619><c> request</c><00:01:49.979><c> so</c><00:01:50.579><c> this</c><00:01:50.759><c> means</c>
+
+00:01:51.050 --> 00:01:51.060 align:start position:0%
+throughout the request so this means
+ 
+
+00:01:51.060 --> 00:01:52.969 align:start position:0%
+throughout the request so this means
+that<00:01:51.240><c> we</c><00:01:51.479><c> need</c><00:01:51.659><c> access</c><00:01:52.020><c> to</c><00:01:52.439><c> the</c><00:01:52.619><c> entity</c>
+
+00:01:52.969 --> 00:01:52.979 align:start position:0%
+that we need access to the entity
+ 
+
+00:01:52.979 --> 00:01:55.910 align:start position:0%
+that we need access to the entity
+manager<00:01:53.579><c> so</c><00:01:53.880><c> let's</c><00:01:54.119><c> inject</c><00:01:54.780><c> entity</c><00:01:55.439><c> manager</c>
+
+00:01:55.910 --> 00:01:55.920 align:start position:0%
+manager so let's inject entity manager
+ 
+
+00:01:55.920 --> 00:01:57.770 align:start position:0%
+manager so let's inject entity manager
+in<00:01:56.100><c> the</c><00:01:56.280><c> Constructor</c><00:01:56.640><c> and</c><00:01:57.299><c> within</c><00:01:57.659><c> the</c>
+
+00:01:57.770 --> 00:01:57.780 align:start position:0%
+in the Constructor and within the
+ 
+
+00:01:57.780 --> 00:01:59.929 align:start position:0%
+in the Constructor and within the
+process<00:01:58.079><c> method</c><00:01:58.500><c> we</c><00:01:58.740><c> can</c><00:01:58.860><c> use</c><00:01:59.159><c> the</c><00:01:59.579><c> default</c>
+
+00:01:59.929 --> 00:01:59.939 align:start position:0%
+process method we can use the default
+ 
+
+00:01:59.939 --> 00:02:02.810 align:start position:0%
+process method we can use the default
+entity<00:02:00.360><c> repository</c><00:02:01.020><c> to</c><00:02:01.439><c> find</c><00:02:01.619><c> the</c><00:02:01.920><c> user</c><00:02:02.340><c> by</c>
+
+00:02:02.810 --> 00:02:02.820 align:start position:0%
+entity repository to find the user by
+ 
+
+00:02:02.820 --> 00:02:05.330 align:start position:0%
+entity repository to find the user by
+the<00:02:03.060><c> user</c><00:02:03.420><c> ID</c><00:02:03.540><c> before</c><00:02:04.140><c> that</c><00:02:04.439><c> we</c><00:02:04.799><c> want</c><00:02:04.979><c> to</c><00:02:05.040><c> check</c>
+
+00:02:05.330 --> 00:02:05.340 align:start position:0%
+the user ID before that we want to check
+ 
+
+00:02:05.340 --> 00:02:07.850 align:start position:0%
+the user ID before that we want to check
+to<00:02:05.880><c> make</c><00:02:06.060><c> sure</c><00:02:06.299><c> that</c><00:02:06.719><c> the</c><00:02:06.899><c> user</c><00:02:07.259><c> is</c><00:02:07.619><c> actually</c>
+
+00:02:07.850 --> 00:02:07.860 align:start position:0%
+to make sure that the user is actually
+ 
+
+00:02:07.860 --> 00:02:09.650 align:start position:0%
+to make sure that the user is actually
+logged<00:02:08.280><c> in</c><00:02:08.399><c> so</c><00:02:08.580><c> we</c><00:02:08.759><c> can</c><00:02:08.880><c> check</c><00:02:09.119><c> the</c><00:02:09.420><c> session</c>
+
+00:02:09.650 --> 00:02:09.660 align:start position:0%
+logged in so we can check the session
+ 
+
+00:02:09.660 --> 00:02:12.470 align:start position:0%
+logged in so we can check the session
+here<00:02:10.080><c> like</c><00:02:10.619><c> this</c><00:02:10.860><c> and</c><00:02:11.340><c> then</c><00:02:11.459><c> we</c><00:02:11.700><c> can</c><00:02:11.819><c> create</c><00:02:12.180><c> a</c>
+
+00:02:12.470 --> 00:02:12.480 align:start position:0%
+here like this and then we can create a
+ 
+
+00:02:12.480 --> 00:02:14.690 align:start position:0%
+here like this and then we can create a
+user<00:02:12.780><c> variable</c><00:02:13.140><c> and</c><00:02:13.620><c> find</c><00:02:13.860><c> the</c><00:02:14.099><c> user</c><00:02:14.459><c> entity</c>
+
+00:02:14.690 --> 00:02:14.700 align:start position:0%
+user variable and find the user entity
+ 
+
+00:02:14.700 --> 00:02:17.390 align:start position:0%
+user variable and find the user entity
+using<00:02:15.360><c> the</c><00:02:15.720><c> entity</c><00:02:16.020><c> manager</c><00:02:16.560><c> this</c><00:02:16.800><c> way</c><00:02:16.980><c> we'll</c>
+
+00:02:17.390 --> 00:02:17.400 align:start position:0%
+using the entity manager this way we'll
+ 
+
+00:02:17.400 --> 00:02:20.030 align:start position:0%
+using the entity manager this way we'll
+get<00:02:17.640><c> the</c><00:02:17.940><c> default</c><00:02:18.420><c> user</c><00:02:18.959><c> entity</c><00:02:19.319><c> repository</c>
+
+00:02:20.030 --> 00:02:20.040 align:start position:0%
+get the default user entity repository
+ 
+
+00:02:20.040 --> 00:02:23.089 align:start position:0%
+get the default user entity repository
+and<00:02:20.580><c> call</c><00:02:20.819><c> the</c><00:02:21.060><c> method</c><00:02:21.480><c> find</c><00:02:21.900><c> now</c><00:02:22.620><c> that</c><00:02:22.800><c> we</c>
+
+00:02:23.089 --> 00:02:23.099 align:start position:0%
+and call the method find now that we
+ 
+
+00:02:23.099 --> 00:02:25.490 align:start position:0%
+and call the method find now that we
+have<00:02:23.280><c> the</c><00:02:23.640><c> user</c><00:02:24.060><c> entity</c><00:02:24.420><c> what</c><00:02:24.720><c> we</c><00:02:24.900><c> can</c><00:02:25.020><c> do</c><00:02:25.200><c> is</c>
+
+00:02:25.490 --> 00:02:25.500 align:start position:0%
+have the user entity what we can do is
+ 
+
+00:02:25.500 --> 00:02:28.130 align:start position:0%
+have the user entity what we can do is
+that<00:02:25.739><c> we</c><00:02:26.040><c> can</c><00:02:26.220><c> add</c><00:02:26.580><c> this</c><00:02:26.819><c> user</c><00:02:27.239><c> to</c><00:02:27.540><c> the</c><00:02:27.780><c> request</c>
+
+00:02:28.130 --> 00:02:28.140 align:start position:0%
+that we can add this user to the request
+ 
+
+00:02:28.140 --> 00:02:31.729 align:start position:0%
+that we can add this user to the request
+by<00:02:28.680><c> using</c><00:02:29.099><c> with</c><00:02:29.700><c> attribute</c><00:02:30.480><c> method</c><00:02:31.020><c> so</c><00:02:31.379><c> we</c><00:02:31.560><c> can</c>
+
+00:02:31.729 --> 00:02:31.739 align:start position:0%
+by using with attribute method so we can
+ 
+
+00:02:31.739 --> 00:02:34.130 align:start position:0%
+by using with attribute method so we can
+call<00:02:32.040><c> with</c><00:02:32.580><c> attribute</c><00:02:33.180><c> on</c><00:02:33.540><c> the</c><00:02:33.720><c> request</c>
+
+00:02:34.130 --> 00:02:34.140 align:start position:0%
+call with attribute on the request
+ 
+
+00:02:34.140 --> 00:02:38.270 align:start position:0%
+call with attribute on the request
+object<00:02:34.920><c> and</c><00:02:35.580><c> simply</c><00:02:35.879><c> add</c><00:02:36.420><c> user</c><00:02:37.200><c> to</c><00:02:37.680><c> it</c><00:02:37.860><c> now</c>
+
+00:02:38.270 --> 00:02:38.280 align:start position:0%
+object and simply add user to it now
+ 
+
+00:02:38.280 --> 00:02:40.130 align:start position:0%
+object and simply add user to it now
+note<00:02:38.580><c> that</c><00:02:38.819><c> the</c><00:02:39.120><c> request</c><00:02:39.420><c> and</c><00:02:39.599><c> response</c>
+
+00:02:40.130 --> 00:02:40.140 align:start position:0%
+note that the request and response
+ 
+
+00:02:40.140 --> 00:02:42.350 align:start position:0%
+note that the request and response
+objects<00:02:40.620><c> are</c><00:02:40.860><c> value</c><00:02:41.099><c> objects</c><00:02:41.760><c> which</c><00:02:42.000><c> means</c>
+
+00:02:42.350 --> 00:02:42.360 align:start position:0%
+objects are value objects which means
+ 
+
+00:02:42.360 --> 00:02:44.570 align:start position:0%
+objects are value objects which means
+that<00:02:42.720><c> this</c><00:02:43.080><c> method</c><00:02:43.440><c> right</c><00:02:43.620><c> here</c><00:02:43.920><c> does</c><00:02:44.400><c> not</c>
+
+00:02:44.570 --> 00:02:44.580 align:start position:0%
+that this method right here does not
+ 
+
+00:02:44.580 --> 00:02:47.150 align:start position:0%
+that this method right here does not
+modify<00:02:45.300><c> the</c><00:02:45.660><c> request</c><00:02:45.959><c> object</c><00:02:46.440><c> it</c><00:02:46.800><c> simply</c>
+
+00:02:47.150 --> 00:02:47.160 align:start position:0%
+modify the request object it simply
+ 
+
+00:02:47.160 --> 00:02:49.790 align:start position:0%
+modify the request object it simply
+creates<00:02:47.819><c> a</c><00:02:48.239><c> new</c><00:02:48.360><c> request</c><00:02:48.780><c> object</c><00:02:49.140><c> so</c><00:02:49.379><c> for</c><00:02:49.620><c> this</c>
+
+00:02:49.790 --> 00:02:49.800 align:start position:0%
+creates a new request object so for this
+ 
+
+00:02:49.800 --> 00:02:51.890 align:start position:0%
+creates a new request object so for this
+to<00:02:49.980><c> work</c><00:02:50.099><c> we</c><00:02:50.400><c> need</c><00:02:50.580><c> to</c><00:02:50.700><c> assign</c><00:02:51.120><c> this</c><00:02:51.360><c> to</c><00:02:51.720><c> a</c>
+
+00:02:51.890 --> 00:02:51.900 align:start position:0%
+to work we need to assign this to a
+ 
+
+00:02:51.900 --> 00:02:54.229 align:start position:0%
+to work we need to assign this to a
+request<00:02:52.260><c> variable</c><00:02:52.980><c> and</c><00:02:53.400><c> then</c><00:02:53.580><c> finally</c><00:02:53.940><c> we</c>
+
+00:02:54.229 --> 00:02:54.239 align:start position:0%
+request variable and then finally we
+ 
+
+00:02:54.239 --> 00:02:56.390 align:start position:0%
+request variable and then finally we
+need<00:02:54.420><c> to</c><00:02:54.720><c> continue</c><00:02:55.019><c> processing</c><00:02:55.920><c> the</c><00:02:56.099><c> request</c>
+
+00:02:56.390 --> 00:02:56.400 align:start position:0%
+need to continue processing the request
+ 
+
+00:02:56.400 --> 00:02:59.449 align:start position:0%
+need to continue processing the request
+so<00:02:56.700><c> we</c><00:02:56.940><c> can</c><00:02:57.060><c> do</c><00:02:57.239><c> return</c><00:02:57.560><c> Handler</c><00:02:58.560><c> handle</c>
+
+00:02:59.449 --> 00:02:59.459 align:start position:0%
+so we can do return Handler handle
+ 
+
+00:02:59.459 --> 00:03:02.030 align:start position:0%
+so we can do return Handler handle
+request<00:03:00.180><c> now</c><00:03:00.720><c> we</c><00:03:01.019><c> need</c><00:03:01.140><c> to</c><00:03:01.319><c> register</c><00:03:01.739><c> this</c>
+
+00:03:02.030 --> 00:03:02.040 align:start position:0%
+request now we need to register this
+ 
+
+00:03:02.040 --> 00:03:04.369 align:start position:0%
+request now we need to register this
+middleware<00:03:02.459><c> so</c><00:03:02.819><c> let's</c><00:03:03.000><c> open</c><00:03:03.360><c> the</c><00:03:03.959><c> middleware</c>
+
+00:03:04.369 --> 00:03:04.379 align:start position:0%
+middleware so let's open the middleware
+ 
+
+00:03:04.379 --> 00:03:07.550 align:start position:0%
+middleware so let's open the middleware
+config<00:03:05.040><c> file</c><00:03:05.280><c> will</c><00:03:06.000><c> register</c><00:03:06.420><c> it</c><00:03:06.780><c> right</c><00:03:07.260><c> here</c>
+
+00:03:07.550 --> 00:03:07.560 align:start position:0%
+config file will register it right here
+ 
+
+00:03:07.560 --> 00:03:10.790 align:start position:0%
+config file will register it right here
+and<00:03:08.160><c> now</c><00:03:08.400><c> to</c><00:03:08.700><c> test</c><00:03:08.940><c> this</c><00:03:09.180><c> out</c><00:03:09.420><c> if</c><00:03:09.720><c> it</c><00:03:09.900><c> works</c><00:03:10.319><c> we</c>
+
+00:03:10.790 --> 00:03:10.800 align:start position:0%
+and now to test this out if it works we
+ 
+
+00:03:10.800 --> 00:03:13.309 align:start position:0%
+and now to test this out if it works we
+can<00:03:11.040><c> dump</c><00:03:11.340><c> the</c><00:03:11.580><c> user</c><00:03:11.940><c> ID</c><00:03:12.120><c> from</c><00:03:12.780><c> the</c><00:03:13.080><c> home</c>
+
+00:03:13.309 --> 00:03:13.319 align:start position:0%
+can dump the user ID from the home
+ 
+
+00:03:13.319 --> 00:03:16.130 align:start position:0%
+can dump the user ID from the home
+controller<00:03:13.980><c> by</c><00:03:14.400><c> accessing</c><00:03:14.940><c> the</c><00:03:15.360><c> user</c><00:03:15.720><c> entity</c>
+
+00:03:16.130 --> 00:03:16.140 align:start position:0%
+controller by accessing the user entity
+ 
+
+00:03:16.140 --> 00:03:19.009 align:start position:0%
+controller by accessing the user entity
+so<00:03:16.560><c> let's</c><00:03:16.800><c> open</c><00:03:17.040><c> the</c><00:03:17.760><c> home</c><00:03:17.940><c> controller</c><00:03:18.540><c> and</c>
+
+00:03:19.009 --> 00:03:19.019 align:start position:0%
+so let's open the home controller and
+ 
+
+00:03:19.019 --> 00:03:21.530 align:start position:0%
+so let's open the home controller and
+then<00:03:19.140><c> since</c><00:03:19.620><c> we</c><00:03:19.920><c> added</c><00:03:20.340><c> the</c><00:03:20.760><c> user</c><00:03:21.120><c> to</c><00:03:21.360><c> the</c>
+
+00:03:21.530 --> 00:03:21.540 align:start position:0%
+then since we added the user to the
+ 
+
+00:03:21.540 --> 00:03:23.750 align:start position:0%
+then since we added the user to the
+request<00:03:21.900><c> within</c><00:03:22.440><c> the</c><00:03:22.620><c> middleware</c><00:03:22.980><c> then</c><00:03:23.519><c> this</c>
+
+00:03:23.750 --> 00:03:23.760 align:start position:0%
+request within the middleware then this
+ 
+
+00:03:23.760 --> 00:03:26.030 align:start position:0%
+request within the middleware then this
+request<00:03:24.120><c> should</c><00:03:24.540><c> be</c><00:03:24.720><c> able</c><00:03:24.959><c> to</c><00:03:25.140><c> get</c><00:03:25.620><c> the</c>
+
+00:03:26.030 --> 00:03:26.040 align:start position:0%
+request should be able to get the
+ 
+
+00:03:26.040 --> 00:03:27.949 align:start position:0%
+request should be able to get the
+attributes<00:03:26.580><c> that</c><00:03:26.819><c> were</c><00:03:27.000><c> injected</c><00:03:27.480><c> into</c><00:03:27.720><c> the</c>
+
+00:03:27.949 --> 00:03:27.959 align:start position:0%
+attributes that were injected into the
+ 
+
+00:03:27.959 --> 00:03:31.070 align:start position:0%
+attributes that were injected into the
+request<00:03:28.319><c> object</c><00:03:29.040><c> so</c><00:03:29.400><c> we</c><00:03:29.580><c> can</c><00:03:29.700><c> do</c><00:03:29.940><c> user</c><00:03:30.540><c> equals</c>
+
+00:03:31.070 --> 00:03:31.080 align:start position:0%
+request object so we can do user equals
+ 
+
+00:03:31.080 --> 00:03:34.550 align:start position:0%
+request object so we can do user equals
+request<00:03:31.620><c> get</c><00:03:32.400><c> attribute</c><00:03:33.060><c> user</c><00:03:33.720><c> and</c><00:03:34.200><c> then</c><00:03:34.319><c> we</c>
+
+00:03:34.550 --> 00:03:34.560 align:start position:0%
+request get attribute user and then we
+ 
+
+00:03:34.560 --> 00:03:37.850 align:start position:0%
+request get attribute user and then we
+can<00:03:34.739><c> simply</c><00:03:35.040><c> do</c><00:03:35.340><c> VAR</c><00:03:35.760><c> dump</c><00:03:36.200><c> user</c><00:03:37.200><c> get</c><00:03:37.560><c> ID</c>
+
+00:03:37.850 --> 00:03:37.860 align:start position:0%
+can simply do VAR dump user get ID
+ 
+
+00:03:37.860 --> 00:03:40.430 align:start position:0%
+can simply do VAR dump user get ID
+because<00:03:38.459><c> the</c><00:03:38.879><c> user</c><00:03:39.239><c> is</c><00:03:39.480><c> the</c><00:03:39.720><c> user</c><00:03:40.080><c> entity</c>
+
+00:03:40.430 --> 00:03:40.440 align:start position:0%
+because the user is the user entity
+ 
+
+00:03:40.440 --> 00:03:43.309 align:start position:0%
+because the user is the user entity
+object<00:03:40.980><c> now</c><00:03:41.519><c> this</c><00:03:41.760><c> may</c><00:03:41.940><c> also</c><00:03:42.180><c> return</c><00:03:42.420><c> null</c><00:03:42.959><c> if</c>
+
+00:03:43.309 --> 00:03:43.319 align:start position:0%
+object now this may also return null if
+ 
+
+00:03:43.319 --> 00:03:46.309 align:start position:0%
+object now this may also return null if
+the<00:03:43.500><c> user</c><00:03:43.860><c> was</c><00:03:44.159><c> not</c><00:03:44.400><c> set</c><00:03:44.640><c> we</c><00:03:45.060><c> could</c><00:03:45.180><c> use</c><00:03:45.540><c> a</c><00:03:45.959><c> null</c>
+
+00:03:46.309 --> 00:03:46.319 align:start position:0%
+the user was not set we could use a null
+ 
+
+00:03:46.319 --> 00:03:49.130 align:start position:0%
+the user was not set we could use a null
+safe<00:03:46.560><c> operator</c><00:03:47.099><c> for</c><00:03:47.640><c> this</c><00:03:47.819><c> case</c><00:03:48.060><c> so</c><00:03:48.840><c> let's</c>
+
+00:03:49.130 --> 00:03:49.140 align:start position:0%
+safe operator for this case so let's
+ 
+
+00:03:49.140 --> 00:03:52.009 align:start position:0%
+safe operator for this case so let's
+open<00:03:49.500><c> the</c><00:03:49.739><c> browser</c><00:03:50.220><c> sign</c><00:03:50.760><c> in</c><00:03:51.000><c> with</c><00:03:51.420><c> my</c><00:03:51.659><c> user</c>
+
+00:03:52.009 --> 00:03:52.019 align:start position:0%
+open the browser sign in with my user
+ 
+
+00:03:52.019 --> 00:03:54.710 align:start position:0%
+open the browser sign in with my user
+and<00:03:52.620><c> sure</c><00:03:52.799><c> enough</c><00:03:52.980><c> we</c><00:03:53.640><c> see</c><00:03:53.819><c> that</c><00:03:54.120><c> the</c><00:03:54.299><c> user</c><00:03:54.599><c> ID</c>
+
+00:03:54.710 --> 00:03:54.720 align:start position:0%
+and sure enough we see that the user ID
+ 
+
+00:03:54.720 --> 00:03:57.410 align:start position:0%
+and sure enough we see that the user ID
+is<00:03:55.260><c> printed</c><00:03:55.680><c> right</c><00:03:56.099><c> here</c><00:03:56.340><c> let's</c><00:03:56.700><c> instead</c><00:03:57.239><c> of</c>
+
+00:03:57.410 --> 00:03:57.420 align:start position:0%
+is printed right here let's instead of
+ 
+
+00:03:57.420 --> 00:04:00.589 align:start position:0%
+is printed right here let's instead of
+printing<00:03:57.959><c> the</c><00:03:58.200><c> ID</c><00:03:58.379><c> print</c><00:03:58.860><c> get</c><00:03:59.280><c> name</c><00:03:59.640><c> refresh</c>
+
+00:04:00.589 --> 00:04:00.599 align:start position:0%
+printing the ID print get name refresh
+ 
+
+00:04:00.599 --> 00:04:02.869 align:start position:0%
+printing the ID print get name refresh
+the<00:04:00.780><c> page</c><00:04:01.019><c> and</c><00:04:01.560><c> sure</c><00:04:01.739><c> enough</c><00:04:01.920><c> we're</c><00:04:02.580><c> getting</c>
+
+00:04:02.869 --> 00:04:02.879 align:start position:0%
+the page and sure enough we're getting
+ 
+
+00:04:02.879 --> 00:04:06.589 align:start position:0%
+the page and sure enough we're getting
+the<00:04:03.540><c> username</c><00:04:04.080><c> also</c><00:04:04.860><c> notice</c><00:04:05.099><c> the</c><00:04:05.220><c> this</c><00:04:06.000><c> user</c>
+
+00:04:06.589 --> 00:04:06.599 align:start position:0%
+the username also notice the this user
+ 
+
+00:04:06.599 --> 00:04:09.770 align:start position:0%
+the username also notice the this user
+icon<00:04:07.080><c> right</c><00:04:07.620><c> here</c><00:04:07.920><c> if</c><00:04:08.280><c> we</c><00:04:08.400><c> click</c><00:04:08.760><c> it</c><00:04:08.879><c> it</c><00:04:09.360><c> shows</c>
+
+00:04:09.770 --> 00:04:09.780 align:start position:0%
+icon right here if we click it it shows
+ 
+
+00:04:09.780 --> 00:04:12.229 align:start position:0%
+icon right here if we click it it shows
+the<00:04:10.080><c> logout</c><00:04:10.439><c> action</c><00:04:10.799><c> currently</c><00:04:11.640><c> it</c><00:04:11.819><c> does</c><00:04:12.060><c> not</c>
+
+00:04:12.229 --> 00:04:12.239 align:start position:0%
+the logout action currently it does not
+ 
+
+00:04:12.239 --> 00:04:14.270 align:start position:0%
+the logout action currently it does not
+work<00:04:12.540><c> and</c><00:04:13.019><c> we're</c><00:04:13.260><c> going</c><00:04:13.500><c> to</c><00:04:13.620><c> make</c><00:04:13.860><c> this</c><00:04:14.099><c> work</c>
+
+00:04:14.270 --> 00:04:14.280 align:start position:0%
+work and we're going to make this work
+ 
+
+00:04:14.280 --> 00:04:16.849 align:start position:0%
+work and we're going to make this work
+by<00:04:14.640><c> the</c><00:04:14.819><c> end</c><00:04:15.000><c> of</c><00:04:15.180><c> this</c><00:04:15.420><c> video</c><00:04:15.599><c> I</c><00:04:15.959><c> added</c><00:04:16.320><c> this</c><00:04:16.500><c> UI</c>
+
+00:04:16.849 --> 00:04:16.859 align:start position:0%
+by the end of this video I added this UI
+ 
+
+00:04:16.859 --> 00:04:18.830 align:start position:0%
+by the end of this video I added this UI
+behind<00:04:17.340><c> the</c><00:04:17.519><c> scenes</c><00:04:17.820><c> so</c><00:04:18.000><c> I</c><00:04:18.180><c> just</c><00:04:18.299><c> wanted</c><00:04:18.479><c> to</c>
+
+00:04:18.830 --> 00:04:18.840 align:start position:0%
+behind the scenes so I just wanted to
+ 
+
+00:04:18.840 --> 00:04:21.530 align:start position:0%
+behind the scenes so I just wanted to
+let<00:04:19.199><c> you</c><00:04:19.380><c> know</c><00:04:19.500><c> alright</c><00:04:20.040><c> so</c><00:04:20.220><c> let's</c><00:04:20.579><c> go</c><00:04:20.880><c> back</c><00:04:21.180><c> to</c>
+
+00:04:21.530 --> 00:04:21.540 align:start position:0%
+let you know alright so let's go back to
+ 
+
+00:04:21.540 --> 00:04:24.290 align:start position:0%
+let you know alright so let's go back to
+the<00:04:21.780><c> authenticate</c><00:04:22.560><c> middleware</c><00:04:23.340><c> and</c><00:04:23.940><c> improve</c>
+
+00:04:24.290 --> 00:04:24.300 align:start position:0%
+the authenticate middleware and improve
+ 
+
+00:04:24.300 --> 00:04:26.210 align:start position:0%
+the authenticate middleware and improve
+it<00:04:24.419><c> a</c><00:04:24.660><c> little</c><00:04:24.780><c> bit</c><00:04:24.960><c> because</c><00:04:25.259><c> I</c><00:04:25.620><c> don't</c><00:04:25.740><c> like</c><00:04:25.860><c> the</c>
+
+00:04:26.210 --> 00:04:26.220 align:start position:0%
+it a little bit because I don't like the
+ 
+
+00:04:26.220 --> 00:04:28.610 align:start position:0%
+it a little bit because I don't like the
+way<00:04:26.460><c> this</c><00:04:26.940><c> looks</c><00:04:27.300><c> currently</c><00:04:27.840><c> it</c><00:04:28.259><c> looks</c><00:04:28.560><c> a</c>
+
+00:04:28.610 --> 00:04:28.620 align:start position:0%
+way this looks currently it looks a
+ 
+
+00:04:28.620 --> 00:04:30.770 align:start position:0%
+way this looks currently it looks a
+little<00:04:28.740><c> bit</c><00:04:28.919><c> dirty</c><00:04:29.400><c> we</c><00:04:29.880><c> are</c><00:04:30.060><c> accessing</c><00:04:30.479><c> The</c>
+
+00:04:30.770 --> 00:04:30.780 align:start position:0%
+little bit dirty we are accessing The
+ 
+
+00:04:30.780 --> 00:04:32.749 align:start position:0%
+little bit dirty we are accessing The
+Entity<00:04:31.139><c> manager</c><00:04:31.740><c> directly</c><00:04:32.340><c> in</c><00:04:32.580><c> our</c>
+
+00:04:32.749 --> 00:04:32.759 align:start position:0%
+Entity manager directly in our
+ 
+
+00:04:32.759 --> 00:04:35.450 align:start position:0%
+Entity manager directly in our
+middleware<00:04:33.240><c> we're</c><00:04:33.960><c> depending</c><00:04:34.620><c> on</c><00:04:34.919><c> the</c><00:04:35.100><c> user</c>
+
+00:04:35.450 --> 00:04:35.460 align:start position:0%
+middleware we're depending on the user
+ 
+
+00:04:35.460 --> 00:04:37.790 align:start position:0%
+middleware we're depending on the user
+entity<00:04:35.880><c> and</c><00:04:36.419><c> so</c><00:04:36.540><c> on</c><00:04:36.720><c> instead</c><00:04:37.199><c> of</c><00:04:37.320><c> using</c><00:04:37.620><c> the</c>
+
+00:04:37.790 --> 00:04:37.800 align:start position:0%
+entity and so on instead of using the
+ 
+
+00:04:37.800 --> 00:04:39.770 align:start position:0%
+entity and so on instead of using the
+entity<00:04:38.100><c> manager</c><00:04:38.580><c> directly</c><00:04:39.060><c> why</c><00:04:39.419><c> don't</c><00:04:39.600><c> we</c>
+
+00:04:39.770 --> 00:04:39.780 align:start position:0%
+entity manager directly why don't we
+ 
+
+00:04:39.780 --> 00:04:42.050 align:start position:0%
+entity manager directly why don't we
+abstract<00:04:40.259><c> this</c><00:04:40.620><c> part</c><00:04:40.860><c> away</c><00:04:41.100><c> and</c><00:04:41.580><c> use</c><00:04:41.759><c> some</c>
+
+00:04:42.050 --> 00:04:42.060 align:start position:0%
+abstract this part away and use some
+ 
+
+00:04:42.060 --> 00:04:45.469 align:start position:0%
+abstract this part away and use some
+sort<00:04:42.300><c> of</c><00:04:42.479><c> auth</c><00:04:43.080><c> interface</c><00:04:43.800><c> class</c><00:04:44.280><c> so</c><00:04:45.060><c> we</c><00:04:45.360><c> can</c>
+
+00:04:45.469 --> 00:04:45.479 align:start position:0%
+sort of auth interface class so we can
+ 
+
+00:04:45.479 --> 00:04:47.210 align:start position:0%
+sort of auth interface class so we can
+replace<00:04:45.780><c> the</c><00:04:46.199><c> entity</c><00:04:46.440><c> manager</c><00:04:46.979><c> with</c>
+
+00:04:47.210 --> 00:04:47.220 align:start position:0%
+replace the entity manager with
+ 
+
+00:04:47.220 --> 00:04:50.390 align:start position:0%
+replace the entity manager with
+something<00:04:47.460><c> like</c><00:04:47.880><c> auth</c><00:04:48.419><c> interface</c><00:04:49.199><c> and</c><00:04:49.979><c> within</c>
+
+00:04:50.390 --> 00:04:50.400 align:start position:0%
+something like auth interface and within
+ 
+
+00:04:50.400 --> 00:04:53.150 align:start position:0%
+something like auth interface and within
+here<00:04:50.639><c> why</c><00:04:51.060><c> don't</c><00:04:51.300><c> we</c><00:04:51.479><c> call</c><00:04:51.660><c> some</c><00:04:52.139><c> user</c><00:04:52.740><c> method</c>
+
+00:04:53.150 --> 00:04:53.160 align:start position:0%
+here why don't we call some user method
+ 
+
+00:04:53.160 --> 00:04:55.670 align:start position:0%
+here why don't we call some user method
+that<00:04:53.580><c> gets</c><00:04:53.940><c> the</c><00:04:54.120><c> authenticated</c><00:04:54.660><c> user</c><00:04:55.259><c> from</c>
+
+00:04:55.670 --> 00:04:55.680 align:start position:0%
+that gets the authenticated user from
+ 
+
+00:04:55.680 --> 00:04:57.950 align:start position:0%
+that gets the authenticated user from
+whatever<00:04:55.979><c> the</c><00:04:56.400><c> class</c><00:04:56.580><c> implements</c><00:04:57.360><c> that</c><00:04:57.540><c> auth</c>
+
+00:04:57.950 --> 00:04:57.960 align:start position:0%
+whatever the class implements that auth
+ 
+
+00:04:57.960 --> 00:04:59.870 align:start position:0%
+whatever the class implements that auth
+interface<00:04:58.560><c> in</c><00:04:59.040><c> fact</c><00:04:59.220><c> we</c><00:04:59.520><c> can</c><00:04:59.699><c> actually</c>
+
+00:04:59.870 --> 00:04:59.880 align:start position:0%
+interface in fact we can actually
+ 
+
+00:04:59.880 --> 00:05:02.870 align:start position:0%
+interface in fact we can actually
+improve<00:05:00.479><c> this</c><00:05:00.720><c> further</c><00:05:01.139><c> and</c><00:05:01.620><c> take</c><00:05:01.860><c> this</c><00:05:02.220><c> and</c>
+
+00:05:02.870 --> 00:05:02.880 align:start position:0%
+improve this further and take this and
+ 
+
+00:05:02.880 --> 00:05:05.749 align:start position:0%
+improve this further and take this and
+pass<00:05:03.060><c> this</c><00:05:03.360><c> directly</c><00:05:03.900><c> here</c><00:05:04.259><c> and</c><00:05:04.919><c> get</c><00:05:05.160><c> rid</c><00:05:05.580><c> of</c>
+
+00:05:05.749 --> 00:05:05.759 align:start position:0%
+pass this directly here and get rid of
+ 
+
+00:05:05.759 --> 00:05:07.790 align:start position:0%
+pass this directly here and get rid of
+this<00:05:06.000><c> and</c><00:05:06.419><c> we</c><00:05:06.660><c> don't</c><00:05:06.780><c> even</c><00:05:06.960><c> need</c><00:05:07.259><c> to</c><00:05:07.380><c> check</c><00:05:07.560><c> for</c>
+
+00:05:07.790 --> 00:05:07.800 align:start position:0%
+this and we don't even need to check for
+ 
+
+00:05:07.800 --> 00:05:09.770 align:start position:0%
+this and we don't even need to check for
+the<00:05:07.979><c> session</c><00:05:08.220><c> because</c><00:05:08.639><c> we'll</c><00:05:09.120><c> have</c><00:05:09.360><c> that</c>
+
+00:05:09.770 --> 00:05:09.780 align:start position:0%
+the session because we'll have that
+ 
+
+00:05:09.780 --> 00:05:13.129 align:start position:0%
+the session because we'll have that
+logic<00:05:10.259><c> within</c><00:05:10.919><c> the</c><00:05:11.460><c> user</c><00:05:11.880><c> method</c><00:05:12.540><c> that</c><00:05:12.780><c> gets</c>
+
+00:05:13.129 --> 00:05:13.139 align:start position:0%
+logic within the user method that gets
+ 
+
+00:05:13.139 --> 00:05:15.170 align:start position:0%
+logic within the user method that gets
+the<00:05:13.380><c> authenticated</c><00:05:13.979><c> user</c><00:05:14.400><c> so</c><00:05:14.520><c> we</c><00:05:14.699><c> can</c><00:05:14.820><c> get</c><00:05:15.000><c> rid</c>
+
+00:05:15.170 --> 00:05:15.180 align:start position:0%
+the authenticated user so we can get rid
+ 
+
+00:05:15.180 --> 00:05:17.689 align:start position:0%
+the authenticated user so we can get rid
+of<00:05:15.360><c> that</c><00:05:15.540><c> and</c><00:05:15.960><c> we</c><00:05:16.139><c> can</c><00:05:16.320><c> actually</c><00:05:16.620><c> simply</c><00:05:17.400><c> move</c>
+
+00:05:17.689 --> 00:05:17.699 align:start position:0%
+of that and we can actually simply move
+ 
+
+00:05:17.699 --> 00:05:20.270 align:start position:0%
+of that and we can actually simply move
+this<00:05:18.060><c> right</c><00:05:18.540><c> here</c><00:05:18.780><c> and</c><00:05:19.139><c> get</c><00:05:19.259><c> rid</c><00:05:19.440><c> of</c><00:05:19.560><c> this</c><00:05:19.800><c> as</c>
+
+00:05:20.270 --> 00:05:20.280 align:start position:0%
+this right here and get rid of this as
+ 
+
+00:05:20.280 --> 00:05:22.850 align:start position:0%
+this right here and get rid of this as
+well<00:05:20.400><c> now</c><00:05:20.940><c> it</c><00:05:21.240><c> looks</c><00:05:21.540><c> a</c><00:05:21.660><c> lot</c><00:05:21.780><c> simpler</c><00:05:22.199><c> so</c><00:05:22.680><c> let's</c>
+
+00:05:22.850 --> 00:05:22.860 align:start position:0%
+well now it looks a lot simpler so let's
+ 
+
+00:05:22.860 --> 00:05:25.249 align:start position:0%
+well now it looks a lot simpler so let's
+create<00:05:23.160><c> this</c><00:05:23.580><c> auth</c><00:05:24.000><c> interface</c><00:05:24.539><c> I'm</c><00:05:24.840><c> going</c><00:05:25.080><c> to</c>
+
+00:05:25.249 --> 00:05:25.259 align:start position:0%
+create this auth interface I'm going to
+ 
+
+00:05:25.259 --> 00:05:28.010 align:start position:0%
+create this auth interface I'm going to
+create<00:05:25.680><c> a</c><00:05:26.100><c> new</c><00:05:26.220><c> namespace</c><00:05:26.820><c> a</c><00:05:27.180><c> new</c><00:05:27.479><c> directory</c>
+
+00:05:28.010 --> 00:05:28.020 align:start position:0%
+create a new namespace a new directory
+ 
+
+00:05:28.020 --> 00:05:30.170 align:start position:0%
+create a new namespace a new directory
+called<00:05:28.340><c> contracts</c><00:05:29.340><c> and</c><00:05:29.699><c> that's</c><00:05:29.820><c> where</c><00:05:30.000><c> I'm</c>
+
+00:05:30.170 --> 00:05:30.180 align:start position:0%
+called contracts and that's where I'm
+ 
+
+00:05:30.180 --> 00:05:32.390 align:start position:0%
+called contracts and that's where I'm
+going<00:05:30.360><c> to</c><00:05:30.479><c> store</c><00:05:30.780><c> all</c><00:05:31.259><c> the</c><00:05:31.440><c> interfaces</c><00:05:32.160><c> or</c>
+
+00:05:32.390 --> 00:05:32.400 align:start position:0%
+going to store all the interfaces or
+ 
+
+00:05:32.400 --> 00:05:34.850 align:start position:0%
+going to store all the interfaces or
+contracts<00:05:32.940><c> for</c><00:05:33.180><c> our</c><00:05:33.419><c> application</c><00:05:34.020><c> we</c><00:05:34.680><c> know</c>
+
+00:05:34.850 --> 00:05:34.860 align:start position:0%
+contracts for our application we know
+ 
+
+00:05:34.860 --> 00:05:37.249 align:start position:0%
+contracts for our application we know
+that<00:05:35.220><c> this</c><00:05:35.580><c> needs</c><00:05:35.880><c> to</c><00:05:36.000><c> have</c><00:05:36.419><c> at</c><00:05:36.780><c> least</c><00:05:36.900><c> one</c>
+
+00:05:37.249 --> 00:05:37.259 align:start position:0%
+that this needs to have at least one
+ 
+
+00:05:37.259 --> 00:05:40.430 align:start position:0%
+that this needs to have at least one
+function<00:05:37.680><c> called</c><00:05:38.280><c> user</c><00:05:39.060><c> and</c><00:05:39.660><c> this</c><00:05:39.900><c> user</c>
+
+00:05:40.430 --> 00:05:40.440 align:start position:0%
+function called user and this user
+ 
+
+00:05:40.440 --> 00:05:43.189 align:start position:0%
+function called user and this user
+function<00:05:40.979><c> is</c><00:05:41.340><c> to</c><00:05:41.580><c> return</c><00:05:41.759><c> end</c><00:05:42.479><c> user</c><00:05:42.840><c> entity</c>
+
+00:05:43.189 --> 00:05:43.199 align:start position:0%
+function is to return end user entity
+ 
+
+00:05:43.199 --> 00:05:45.170 align:start position:0%
+function is to return end user entity
+but<00:05:43.620><c> the</c><00:05:43.740><c> thing</c><00:05:43.919><c> is</c><00:05:44.039><c> I</c><00:05:44.280><c> don't</c><00:05:44.340><c> want</c><00:05:44.520><c> to</c><00:05:44.639><c> type</c><00:05:44.880><c> in</c>
+
+00:05:45.170 --> 00:05:45.180 align:start position:0%
+but the thing is I don't want to type in
+ 
+
+00:05:45.180 --> 00:05:47.870 align:start position:0%
+but the thing is I don't want to type in
+this<00:05:45.539><c> to</c><00:05:45.960><c> a</c><00:05:46.320><c> user</c><00:05:46.680><c> entity</c><00:05:46.979><c> because</c><00:05:47.280><c> then</c><00:05:47.580><c> we</c>
+
+00:05:47.870 --> 00:05:47.880 align:start position:0%
+this to a user entity because then we
+ 
+
+00:05:47.880 --> 00:05:50.570 align:start position:0%
+this to a user entity because then we
+are<00:05:48.060><c> kind</c><00:05:48.240><c> of</c><00:05:48.360><c> tied</c><00:05:48.840><c> into</c><00:05:49.320><c> the</c><00:05:49.860><c> user</c><00:05:50.220><c> entity</c>
+
+00:05:50.570 --> 00:05:50.580 align:start position:0%
+are kind of tied into the user entity
+ 
+
+00:05:50.580 --> 00:05:52.310 align:start position:0%
+are kind of tied into the user entity
+specifically<00:05:51.180><c> that's</c><00:05:51.419><c> like</c><00:05:51.660><c> being</c><00:05:52.020><c> too</c>
+
+00:05:52.310 --> 00:05:52.320 align:start position:0%
+specifically that's like being too
+ 
+
+00:05:52.320 --> 00:05:54.590 align:start position:0%
+specifically that's like being too
+specific<00:05:52.740><c> and</c><00:05:53.280><c> then</c><00:05:53.400><c> we're</c><00:05:53.639><c> going</c><00:05:53.880><c> to</c><00:05:54.120><c> have</c><00:05:54.360><c> to</c>
+
+00:05:54.590 --> 00:05:54.600 align:start position:0%
+specific and then we're going to have to
+ 
+
+00:05:54.600 --> 00:05:56.870 align:start position:0%
+specific and then we're going to have to
+access<00:05:54.840><c> the</c><00:05:55.259><c> entity</c><00:05:55.500><c> manager</c><00:05:56.039><c> and</c><00:05:56.400><c> the</c><00:05:56.580><c> user</c>
+
+00:05:56.870 --> 00:05:56.880 align:start position:0%
+access the entity manager and the user
+ 
+
+00:05:56.880 --> 00:05:58.310 align:start position:0%
+access the entity manager and the user
+entity<00:05:57.180><c> within</c><00:05:57.600><c> whatever</c><00:05:57.780><c> the</c><00:05:58.139><c> class</c>
+
+00:05:58.310 --> 00:05:58.320 align:start position:0%
+entity within whatever the class
+ 
+
+00:05:58.320 --> 00:06:01.430 align:start position:0%
+entity within whatever the class
+implements<00:05:59.220><c> this</c><00:05:59.520><c> of</c><00:05:59.820><c> interface</c><00:06:00.600><c> so</c><00:06:01.139><c> instead</c>
+
+00:06:01.430 --> 00:06:01.440 align:start position:0%
+implements this of interface so instead
+ 
+
+00:06:01.440 --> 00:06:03.590 align:start position:0%
+implements this of interface so instead
+I<00:06:01.620><c> want</c><00:06:01.740><c> to</c><00:06:01.860><c> use</c><00:06:02.039><c> another</c><00:06:02.340><c> interface</c><00:06:03.120><c> that</c>
+
+00:06:03.590 --> 00:06:03.600 align:start position:0%
+I want to use another interface that
+ 
+
+00:06:03.600 --> 00:06:06.710 align:start position:0%
+I want to use another interface that
+marks<00:06:04.080><c> or</c><00:06:04.320><c> makes</c><00:06:04.560><c> user</c><00:06:05.240><c> authenticatable</c><00:06:06.240><c> now</c>
+
+00:06:06.710 --> 00:06:06.720 align:start position:0%
+marks or makes user authenticatable now
+ 
+
+00:06:06.720 --> 00:06:08.570 align:start position:0%
+marks or makes user authenticatable now
+we<00:06:06.900><c> could</c><00:06:07.020><c> use</c><00:06:07.199><c> authenticatorable</c><00:06:08.100><c> interface</c>
+
+00:06:08.570 --> 00:06:08.580 align:start position:0%
+we could use authenticatorable interface
+ 
+
+00:06:08.580 --> 00:06:10.670 align:start position:0%
+we could use authenticatorable interface
+or<00:06:08.820><c> we</c><00:06:09.000><c> could</c><00:06:09.120><c> keep</c><00:06:09.360><c> it</c><00:06:09.539><c> simple</c><00:06:09.780><c> and</c><00:06:10.259><c> call</c><00:06:10.500><c> it</c>
+
+00:06:10.670 --> 00:06:10.680 align:start position:0%
+or we could keep it simple and call it
+ 
+
+00:06:10.680 --> 00:06:12.469 align:start position:0%
+or we could keep it simple and call it
+user<00:06:11.280><c> interface</c><00:06:11.759><c> because</c><00:06:12.000><c> in</c><00:06:12.300><c> our</c>
+
+00:06:12.469 --> 00:06:12.479 align:start position:0%
+user interface because in our
+ 
+
+00:06:12.479 --> 00:06:14.270 align:start position:0%
+user interface because in our
+application<00:06:12.960><c> we're</c><00:06:13.500><c> only</c><00:06:13.740><c> going</c><00:06:13.979><c> to</c><00:06:14.100><c> be</c>
+
+00:06:14.270 --> 00:06:14.280 align:start position:0%
+application we're only going to be
+ 
+
+00:06:14.280 --> 00:06:16.370 align:start position:0%
+application we're only going to be
+authenticating<00:06:14.880><c> users</c><00:06:15.660><c> and</c><00:06:15.900><c> nothing</c><00:06:16.080><c> else</c>
+
+00:06:16.370 --> 00:06:16.380 align:start position:0%
+authenticating users and nothing else
+ 
+
+00:06:16.380 --> 00:06:18.170 align:start position:0%
+authenticating users and nothing else
+now<00:06:16.860><c> we</c><00:06:17.039><c> need</c><00:06:17.160><c> to</c><00:06:17.280><c> make</c><00:06:17.460><c> this</c><00:06:17.759><c> nullable</c>
+
+00:06:18.170 --> 00:06:18.180 align:start position:0%
+now we need to make this nullable
+ 
+
+00:06:18.180 --> 00:06:20.210 align:start position:0%
+now we need to make this nullable
+because<00:06:18.479><c> user</c><00:06:19.020><c> may</c><00:06:19.199><c> not</c><00:06:19.380><c> be</c><00:06:19.620><c> authenticated</c>
+
+00:06:20.210 --> 00:06:20.220 align:start position:0%
+because user may not be authenticated
+ 
+
+00:06:20.220 --> 00:06:23.150 align:start position:0%
+because user may not be authenticated
+and<00:06:20.580><c> therefore</c><00:06:20.940><c> it</c><00:06:21.300><c> can</c><00:06:21.479><c> return</c><00:06:21.720><c> no</c><00:06:22.500><c> so</c><00:06:22.979><c> let's</c>
+
+00:06:23.150 --> 00:06:23.160 align:start position:0%
+and therefore it can return no so let's
+ 
+
+00:06:23.160 --> 00:06:25.610 align:start position:0%
+and therefore it can return no so let's
+create<00:06:23.520><c> the</c><00:06:23.940><c> user</c><00:06:24.360><c> interface</c><00:06:24.840><c> within</c><00:06:25.440><c> the</c>
+
+00:06:25.610 --> 00:06:25.620 align:start position:0%
+create the user interface within the
+ 
+
+00:06:25.620 --> 00:06:28.370 align:start position:0%
+create the user interface within the
+contracts<00:06:26.160><c> namespace</c><00:06:26.759><c> as</c><00:06:27.300><c> well</c><00:06:27.479><c> and</c><00:06:28.080><c> this</c><00:06:28.259><c> is</c>
+
+00:06:28.370 --> 00:06:28.380 align:start position:0%
+contracts namespace as well and this is
+ 
+
+00:06:28.380 --> 00:06:31.189 align:start position:0%
+contracts namespace as well and this is
+the<00:06:28.620><c> interface</c><00:06:29.100><c> that</c><00:06:29.580><c> the</c><00:06:29.819><c> user</c><00:06:30.360><c> entity</c><00:06:30.780><c> is</c>
+
+00:06:31.189 --> 00:06:31.199 align:start position:0%
+the interface that the user entity is
+ 
+
+00:06:31.199 --> 00:06:32.809 align:start position:0%
+the interface that the user entity is
+going<00:06:31.380><c> to</c><00:06:31.620><c> implement</c><00:06:31.979><c> because</c><00:06:32.340><c> we</c><00:06:32.639><c> are</c>
+
+00:06:32.809 --> 00:06:32.819 align:start position:0%
+going to implement because we are
+ 
+
+00:06:32.819 --> 00:06:35.749 align:start position:0%
+going to implement because we are
+authenticating<00:06:33.419><c> users</c><00:06:34.259><c> so</c><00:06:34.740><c> let's</c><00:06:34.979><c> open</c><00:06:35.280><c> the</c>
+
+00:06:35.749 --> 00:06:35.759 align:start position:0%
+authenticating users so let's open the
+ 
+
+00:06:35.759 --> 00:06:38.029 align:start position:0%
+authenticating users so let's open the
+user<00:06:36.240><c> entity</c><00:06:36.539><c> here</c><00:06:36.840><c> and</c><00:06:37.319><c> we're</c><00:06:37.560><c> going</c><00:06:37.800><c> to</c>
+
+00:06:38.029 --> 00:06:38.039 align:start position:0%
+user entity here and we're going to
+ 
+
+00:06:38.039 --> 00:06:41.330 align:start position:0%
+user entity here and we're going to
+implement<00:06:38.819><c> the</c><00:06:39.479><c> user</c><00:06:39.840><c> interface</c><00:06:40.500><c> and</c><00:06:41.100><c> a</c>
+
+00:06:41.330 --> 00:06:41.340 align:start position:0%
+implement the user interface and a
+ 
+
+00:06:41.340 --> 00:06:43.010 align:start position:0%
+implement the user interface and a
+couple<00:06:41.520><c> of</c><00:06:41.699><c> methods</c><00:06:42.240><c> that</c><00:06:42.360><c> we</c><00:06:42.600><c> can</c><00:06:42.720><c> Define</c>
+
+00:06:43.010 --> 00:06:43.020 align:start position:0%
+couple of methods that we can Define
+ 
+
+00:06:43.020 --> 00:06:46.070 align:start position:0%
+couple of methods that we can Define
+within<00:06:43.680><c> the</c><00:06:43.860><c> user</c><00:06:44.160><c> interface</c><00:06:44.639><c> is</c><00:06:45.300><c> the</c><00:06:45.539><c> get</c><00:06:45.780><c> ID</c>
+
+00:06:46.070 --> 00:06:46.080 align:start position:0%
+within the user interface is the get ID
+ 
+
+00:06:46.080 --> 00:06:48.409 align:start position:0%
+within the user interface is the get ID
+and<00:06:46.680><c> get</c><00:06:46.919><c> password</c><00:06:47.160><c> because</c><00:06:47.639><c> those</c><00:06:47.940><c> are</c><00:06:48.180><c> the</c>
+
+00:06:48.409 --> 00:06:48.419 align:start position:0%
+and get password because those are the
+ 
+
+00:06:48.419 --> 00:06:50.390 align:start position:0%
+and get password because those are the
+methods<00:06:48.900><c> that</c><00:06:49.080><c> we're</c><00:06:49.259><c> going</c><00:06:49.500><c> to</c><00:06:49.680><c> need</c><00:06:49.919><c> for</c><00:06:50.220><c> now</c>
+
+00:06:50.390 --> 00:06:50.400 align:start position:0%
+methods that we're going to need for now
+ 
+
+00:06:50.400 --> 00:06:53.809 align:start position:0%
+methods that we're going to need for now
+so<00:06:50.759><c> we'll</c><00:06:50.940><c> do</c><00:06:51.120><c> public</c><00:06:51.419><c> function</c><00:06:52.020><c> get</c><00:06:52.680><c> ID</c><00:06:53.100><c> and</c>
+
+00:06:53.809 --> 00:06:53.819 align:start position:0%
+so we'll do public function get ID and
+ 
+
+00:06:53.819 --> 00:06:57.170 align:start position:0%
+so we'll do public function get ID and
+public<00:06:54.060><c> function</c><00:06:54.720><c> get</c><00:06:55.680><c> password</c><00:06:56.100><c> and</c><00:06:57.000><c> this</c>
+
+00:06:57.170 --> 00:06:57.180 align:start position:0%
+public function get password and this
+ 
+
+00:06:57.180 --> 00:06:59.749 align:start position:0%
+public function get password and this
+returns<00:06:57.780><c> string</c><00:06:58.440><c> these</c><00:06:58.919><c> methods</c><00:06:59.340><c> are</c><00:06:59.520><c> already</c>
+
+00:06:59.749 --> 00:06:59.759 align:start position:0%
+returns string these methods are already
+ 
+
+00:06:59.759 --> 00:07:02.570 align:start position:0%
+returns string these methods are already
+implemented<00:07:00.479><c> within</c><00:07:00.960><c> the</c><00:07:01.139><c> user</c><00:07:01.500><c> entity</c><00:07:01.979><c> so</c><00:07:02.460><c> we</c>
+
+00:07:02.570 --> 00:07:02.580 align:start position:0%
+implemented within the user entity so we
+ 
+
+00:07:02.580 --> 00:07:04.010 align:start position:0%
+implemented within the user entity so we
+don't<00:07:02.759><c> have</c><00:07:02.880><c> to</c><00:07:03.060><c> do</c><00:07:03.240><c> anything</c><00:07:03.479><c> in</c><00:07:03.840><c> here</c>
+
+00:07:04.010 --> 00:07:04.020 align:start position:0%
+don't have to do anything in here
+ 
+
+00:07:04.020 --> 00:07:05.870 align:start position:0%
+don't have to do anything in here
+because<00:07:04.259><c> we</c><00:07:04.560><c> already</c><00:07:04.680><c> have</c><00:07:04.919><c> the</c><00:07:05.039><c> the</c><00:07:05.460><c> get</c><00:07:05.580><c> ID</c>
+
+00:07:05.870 --> 00:07:05.880 align:start position:0%
+because we already have the the get ID
+ 
+
+00:07:05.880 --> 00:07:08.210 align:start position:0%
+because we already have the the get ID
+and<00:07:06.360><c> we</c><00:07:06.600><c> already</c><00:07:06.720><c> have</c><00:07:07.259><c> the</c><00:07:07.680><c> get</c><00:07:07.860><c> password</c>
+
+00:07:08.210 --> 00:07:08.220 align:start position:0%
+and we already have the get password
+ 
+
+00:07:08.220 --> 00:07:11.029 align:start position:0%
+and we already have the get password
+alright<00:07:08.880><c> so</c><00:07:09.120><c> let's</c><00:07:09.419><c> close</c><00:07:09.780><c> this</c><00:07:10.139><c> out</c><00:07:10.319><c> and</c>
+
+00:07:11.029 --> 00:07:11.039 align:start position:0%
+alright so let's close this out and
+ 
+
+00:07:11.039 --> 00:07:13.490 align:start position:0%
+alright so let's close this out and
+let's<00:07:11.280><c> get</c><00:07:11.580><c> rid</c><00:07:11.699><c> of</c><00:07:11.880><c> this</c><00:07:12.120><c> as</c><00:07:12.360><c> well</c><00:07:12.479><c> and</c><00:07:13.080><c> now</c><00:07:13.259><c> we</c>
+
+00:07:13.490 --> 00:07:13.500 align:start position:0%
+let's get rid of this as well and now we
+ 
+
+00:07:13.500 --> 00:07:15.409 align:start position:0%
+let's get rid of this as well and now we
+need<00:07:13.620><c> to</c><00:07:13.860><c> create</c><00:07:13.979><c> a</c><00:07:14.280><c> class</c><00:07:14.460><c> that</c><00:07:14.759><c> implements</c>
+
+00:07:15.409 --> 00:07:15.419 align:start position:0%
+need to create a class that implements
+ 
+
+00:07:15.419 --> 00:07:18.110 align:start position:0%
+need to create a class that implements
+the<00:07:15.780><c> auth</c><00:07:16.080><c> interface</c><00:07:16.800><c> we</c><00:07:17.220><c> can</c><00:07:17.400><c> create</c><00:07:17.639><c> maybe</c>
+
+00:07:18.110 --> 00:07:18.120 align:start position:0%
+the auth interface we can create maybe
+ 
+
+00:07:18.120 --> 00:07:21.830 align:start position:0%
+the auth interface we can create maybe
+an<00:07:18.840><c> auth</c><00:07:19.199><c> class</c><00:07:19.440><c> within</c><00:07:20.280><c> the</c><00:07:20.639><c> app</c><00:07:20.940><c> directory</c>
+
+00:07:21.830 --> 00:07:21.840 align:start position:0%
+an auth class within the app directory
+ 
+
+00:07:21.840 --> 00:07:24.790 align:start position:0%
+an auth class within the app directory
+so<00:07:22.380><c> we</c><00:07:22.560><c> can</c><00:07:22.680><c> put</c><00:07:22.919><c> it</c><00:07:23.099><c> right</c><00:07:23.400><c> here</c><00:07:23.699><c> called</c>
+
+00:07:24.790 --> 00:07:24.800 align:start position:0%
+so we can put it right here called
+ 
+
+00:07:24.800 --> 00:07:27.850 align:start position:0%
+so we can put it right here called
+auth.php<00:07:25.800><c> and</c><00:07:26.340><c> this</c><00:07:26.520><c> is</c><00:07:26.639><c> going</c><00:07:26.880><c> to</c><00:07:27.120><c> implement</c>
+
+00:07:27.850 --> 00:07:27.860 align:start position:0%
+auth.php and this is going to implement
+ 
+
+00:07:27.860 --> 00:07:31.129 align:start position:0%
+auth.php and this is going to implement
+the<00:07:28.860><c> auth</c><00:07:29.099><c> interface</c><00:07:29.699><c> and</c><00:07:30.360><c> let's</c><00:07:30.479><c> provide</c><00:07:30.960><c> the</c>
+
+00:07:31.129 --> 00:07:31.139 align:start position:0%
+the auth interface and let's provide the
+ 
+
+00:07:31.139 --> 00:07:33.890 align:start position:0%
+the auth interface and let's provide the
+implementation<00:07:31.740><c> for</c><00:07:32.460><c> the</c><00:07:32.699><c> user</c><00:07:33.060><c> method</c><00:07:33.419><c> let's</c>
+
+00:07:33.890 --> 00:07:33.900 align:start position:0%
+implementation for the user method let's
+ 
+
+00:07:33.900 --> 00:07:35.990 align:start position:0%
+implementation for the user method let's
+also<00:07:34.199><c> create</c><00:07:34.500><c> the</c><00:07:34.860><c> Constructor</c><00:07:35.280><c> and</c><00:07:35.819><c> we'll</c>
+
+00:07:35.990 --> 00:07:36.000 align:start position:0%
+also create the Constructor and we'll
+ 
+
+00:07:36.000 --> 00:07:38.089 align:start position:0%
+also create the Constructor and we'll
+inject<00:07:36.360><c> The</c><00:07:36.660><c> Entity</c><00:07:36.900><c> manager</c><00:07:37.440><c> here</c><00:07:37.620><c> for</c><00:07:37.919><c> now</c>
+
+00:07:38.089 --> 00:07:38.099 align:start position:0%
+inject The Entity manager here for now
+ 
+
+00:07:38.099 --> 00:07:40.249 align:start position:0%
+inject The Entity manager here for now
+because<00:07:38.580><c> we</c><00:07:39.060><c> need</c><00:07:39.180><c> to</c><00:07:39.300><c> look</c><00:07:39.479><c> up</c><00:07:39.720><c> the</c><00:07:39.960><c> user</c>
+
+00:07:40.249 --> 00:07:40.259 align:start position:0%
+because we need to look up the user
+ 
+
+00:07:40.259 --> 00:07:42.110 align:start position:0%
+because we need to look up the user
+based<00:07:40.680><c> on</c><00:07:40.800><c> the</c><00:07:40.919><c> ID</c><00:07:41.039><c> the</c><00:07:41.340><c> same</c><00:07:41.520><c> way</c><00:07:41.639><c> we</c><00:07:41.880><c> did</c><00:07:42.000><c> it</c>
+
+00:07:42.110 --> 00:07:42.120 align:start position:0%
+based on the ID the same way we did it
+ 
+
+00:07:42.120 --> 00:07:43.850 align:start position:0%
+based on the ID the same way we did it
+in<00:07:42.300><c> the</c><00:07:42.419><c> middleware</c><00:07:42.720><c> but</c><00:07:43.139><c> we're</c><00:07:43.440><c> kind</c><00:07:43.740><c> of</c>
+
+00:07:43.850 --> 00:07:43.860 align:start position:0%
+in the middleware but we're kind of
+ 
+
+00:07:43.860 --> 00:07:46.189 align:start position:0%
+in the middleware but we're kind of
+doing<00:07:44.160><c> that</c><00:07:44.460><c> within</c><00:07:44.940><c> the</c><00:07:45.060><c> auth</c><00:07:45.300><c> class</c><00:07:45.539><c> so</c>
+
+00:07:46.189 --> 00:07:46.199 align:start position:0%
+doing that within the auth class so
+ 
+
+00:07:46.199 --> 00:07:49.010 align:start position:0%
+doing that within the auth class so
+let's<00:07:46.380><c> do</c><00:07:46.620><c> private</c><00:07:47.180><c> read-only</c><00:07:48.180><c> entity</c>
+
+00:07:49.010 --> 00:07:49.020 align:start position:0%
+let's do private read-only entity
+ 
+
+00:07:49.020 --> 00:07:51.770 align:start position:0%
+let's do private read-only entity
+manager<00:07:49.680><c> entity</c><00:07:50.280><c> manager</c><00:07:50.880><c> and</c><00:07:51.180><c> we</c><00:07:51.360><c> also</c><00:07:51.599><c> want</c>
+
+00:07:51.770 --> 00:07:51.780 align:start position:0%
+manager entity manager and we also want
+ 
+
+00:07:51.780 --> 00:07:53.629 align:start position:0%
+manager entity manager and we also want
+to<00:07:51.900><c> keep</c><00:07:52.139><c> track</c><00:07:52.380><c> of</c><00:07:52.620><c> the</c><00:07:52.860><c> user</c><00:07:53.220><c> instance</c>
+
+00:07:53.629 --> 00:07:53.639 align:start position:0%
+to keep track of the user instance
+ 
+
+00:07:53.639 --> 00:07:55.550 align:start position:0%
+to keep track of the user instance
+within<00:07:54.180><c> this</c><00:07:54.419><c> class</c><00:07:54.599><c> so</c><00:07:54.960><c> that</c><00:07:55.139><c> means</c><00:07:55.380><c> we</c>
+
+00:07:55.550 --> 00:07:55.560 align:start position:0%
+within this class so that means we
+ 
+
+00:07:55.560 --> 00:07:58.189 align:start position:0%
+within this class so that means we
+should<00:07:55.740><c> create</c><00:07:56.039><c> the</c><00:07:56.520><c> user</c><00:07:56.819><c> property</c><00:07:57.300><c> here</c><00:07:57.539><c> and</c>
+
+00:07:58.189 --> 00:07:58.199 align:start position:0%
+should create the user property here and
+ 
+
+00:07:58.199 --> 00:08:01.070 align:start position:0%
+should create the user property here and
+type<00:07:58.380><c> in</c><00:07:58.680><c> this</c><00:07:58.919><c> to</c><00:07:59.220><c> user</c><00:07:59.699><c> interface</c><00:08:00.479><c> we</c><00:08:00.900><c> can</c>
+
+00:08:01.070 --> 00:08:01.080 align:start position:0%
+type in this to user interface we can
+ 
+
+00:08:01.080 --> 00:08:03.469 align:start position:0%
+type in this to user interface we can
+make<00:08:01.259><c> this</c><00:08:01.500><c> nullable</c><00:08:01.979><c> and</c><00:08:02.400><c> set</c><00:08:02.580><c> it</c><00:08:02.819><c> to</c><00:08:02.940><c> null</c><00:08:03.180><c> by</c>
+
+00:08:03.469 --> 00:08:03.479 align:start position:0%
+make this nullable and set it to null by
+ 
+
+00:08:03.479 --> 00:08:06.409 align:start position:0%
+make this nullable and set it to null by
+default<00:08:03.900><c> now</c><00:08:04.440><c> to</c><00:08:04.560><c> implement</c><00:08:04.979><c> user</c><00:08:05.639><c> method</c><00:08:06.000><c> we</c>
+
+00:08:06.409 --> 00:08:06.419 align:start position:0%
+default now to implement user method we
+ 
+
+00:08:06.419 --> 00:08:08.210 align:start position:0%
+default now to implement user method we
+first<00:08:06.660><c> need</c><00:08:06.840><c> to</c><00:08:07.020><c> check</c><00:08:07.199><c> if</c><00:08:07.500><c> the</c><00:08:07.680><c> user</c><00:08:08.039><c> is</c>
+
+00:08:08.210 --> 00:08:08.220 align:start position:0%
+first need to check if the user is
+ 
+
+00:08:08.220 --> 00:08:10.490 align:start position:0%
+first need to check if the user is
+already<00:08:08.460><c> set</c><00:08:08.880><c> which</c><00:08:09.360><c> means</c><00:08:09.660><c> that</c><00:08:09.960><c> if</c><00:08:10.319><c> this</c>
+
+00:08:10.490 --> 00:08:10.500 align:start position:0%
+already set which means that if this
+ 
+
+00:08:10.500 --> 00:08:12.529 align:start position:0%
+already set which means that if this
+user<00:08:10.860><c> property</c><00:08:11.280><c> is</c><00:08:11.400><c> already</c><00:08:11.699><c> set</c><00:08:12.000><c> that</c><00:08:12.360><c> means</c>
+
+00:08:12.529 --> 00:08:12.539 align:start position:0%
+user property is already set that means
+ 
+
+00:08:12.539 --> 00:08:14.089 align:start position:0%
+user property is already set that means
+that<00:08:12.720><c> the</c><00:08:12.840><c> user</c><00:08:13.080><c> has</c><00:08:13.259><c> been</c><00:08:13.440><c> authenticated</c>
+
+00:08:14.089 --> 00:08:14.099 align:start position:0%
+that the user has been authenticated
+ 
+
+00:08:14.099 --> 00:08:16.129 align:start position:0%
+that the user has been authenticated
+previously<00:08:14.699><c> so</c><00:08:14.940><c> we</c><00:08:15.120><c> can</c><00:08:15.240><c> just</c><00:08:15.360><c> return</c><00:08:15.660><c> that</c>
+
+00:08:16.129 --> 00:08:16.139 align:start position:0%
+previously so we can just return that
+ 
+
+00:08:16.139 --> 00:08:18.409 align:start position:0%
+previously so we can just return that
+otherwise<00:08:16.919><c> if</c><00:08:17.220><c> the</c><00:08:17.400><c> user</c><00:08:17.699><c> property</c><00:08:18.060><c> is</c><00:08:18.240><c> not</c>
+
+00:08:18.409 --> 00:08:18.419 align:start position:0%
+otherwise if the user property is not
+ 
+
+00:08:18.419 --> 00:08:20.990 align:start position:0%
+otherwise if the user property is not
+set<00:08:18.599><c> then</c><00:08:18.840><c> we</c><00:08:19.139><c> can</c><00:08:19.319><c> extract</c><00:08:19.860><c> the</c><00:08:20.039><c> user</c><00:08:20.460><c> ID</c><00:08:20.580><c> from</c>
+
+00:08:20.990 --> 00:08:21.000 align:start position:0%
+set then we can extract the user ID from
+ 
+
+00:08:21.000 --> 00:08:23.570 align:start position:0%
+set then we can extract the user ID from
+the<00:08:21.240><c> session</c><00:08:21.419><c> and</c><00:08:22.080><c> then</c><00:08:22.259><c> try</c><00:08:22.680><c> to</c><00:08:22.860><c> authenticate</c>
+
+00:08:23.570 --> 00:08:23.580 align:start position:0%
+the session and then try to authenticate
+ 
+
+00:08:23.580 --> 00:08:26.570 align:start position:0%
+the session and then try to authenticate
+the<00:08:23.819><c> user</c><00:08:24.120><c> using</c><00:08:24.660><c> that</c><00:08:24.840><c> user</c><00:08:25.319><c> ID</c><00:08:25.500><c> now</c><00:08:26.099><c> at</c><00:08:26.460><c> this</c>
+
+00:08:26.570 --> 00:08:26.580 align:start position:0%
+the user using that user ID now at this
+ 
+
+00:08:26.580 --> 00:08:29.029 align:start position:0%
+the user using that user ID now at this
+point<00:08:26.819><c> we</c><00:08:27.240><c> know</c><00:08:27.419><c> that</c><00:08:27.720><c> we</c><00:08:28.020><c> have</c><00:08:28.199><c> the</c><00:08:28.500><c> user</c><00:08:28.860><c> ID</c>
+
+00:08:29.029 --> 00:08:29.039 align:start position:0%
+point we know that we have the user ID
+ 
+
+00:08:29.039 --> 00:08:31.550 align:start position:0%
+point we know that we have the user ID
+in<00:08:29.520><c> the</c><00:08:29.699><c> session</c><00:08:29.879><c> so</c><00:08:30.479><c> that</c><00:08:30.720><c> means</c><00:08:30.960><c> that</c><00:08:31.199><c> we</c><00:08:31.440><c> can</c>
+
+00:08:31.550 --> 00:08:31.560 align:start position:0%
+in the session so that means that we can
+ 
+
+00:08:31.560 --> 00:08:34.310 align:start position:0%
+in the session so that means that we can
+look<00:08:31.740><c> up</c><00:08:31.919><c> the</c><00:08:32.159><c> user</c><00:08:32.520><c> using</c><00:08:33.240><c> the</c><00:08:33.479><c> entitymanager</c>
+
+00:08:34.310 --> 00:08:34.320 align:start position:0%
+look up the user using the entitymanager
+ 
+
+00:08:34.320 --> 00:08:36.469 align:start position:0%
+look up the user using the entitymanager
+and<00:08:34.560><c> the</c><00:08:34.740><c> default</c><00:08:35.099><c> user</c><00:08:35.520><c> entity</c><00:08:35.820><c> repository</c>
+
+00:08:36.469 --> 00:08:36.479 align:start position:0%
+and the default user entity repository
+ 
+
+00:08:36.479 --> 00:08:38.990 align:start position:0%
+and the default user entity repository
+the<00:08:36.959><c> same</c><00:08:37.080><c> way</c><00:08:37.200><c> we</c><00:08:37.500><c> did</c><00:08:37.620><c> it</c><00:08:37.860><c> before</c><00:08:38.099><c> so</c><00:08:38.700><c> we</c><00:08:38.880><c> can</c>
+
+00:08:38.990 --> 00:08:39.000 align:start position:0%
+the same way we did it before so we can
+ 
+
+00:08:39.000 --> 00:08:42.110 align:start position:0%
+the same way we did it before so we can
+do<00:08:39.180><c> user</c><00:08:39.719><c> equals</c><00:08:40.500><c> this</c><00:08:40.680><c> entity</c><00:08:41.099><c> manager</c><00:08:41.700><c> get</c>
+
+00:08:42.110 --> 00:08:42.120 align:start position:0%
+do user equals this entity manager get
+ 
+
+00:08:42.120 --> 00:08:44.990 align:start position:0%
+do user equals this entity manager get
+repository<00:08:42.899><c> user</c><00:08:43.860><c> and</c><00:08:44.279><c> then</c><00:08:44.399><c> simply</c><00:08:44.760><c> call</c>
+
+00:08:44.990 --> 00:08:45.000 align:start position:0%
+repository user and then simply call
+ 
+
+00:08:45.000 --> 00:08:48.290 align:start position:0%
+repository user and then simply call
+find<00:08:45.360><c> and</c><00:08:46.140><c> pass</c><00:08:46.320><c> the</c><00:08:46.560><c> user</c><00:08:46.920><c> ID</c><00:08:47.100><c> to</c><00:08:47.640><c> it</c><00:08:47.820><c> now</c><00:08:48.120><c> we</c>
+
+00:08:48.290 --> 00:08:48.300 align:start position:0%
+find and pass the user ID to it now we
+ 
+
+00:08:48.300 --> 00:08:50.030 align:start position:0%
+find and pass the user ID to it now we
+also<00:08:48.600><c> need</c><00:08:48.720><c> to</c><00:08:48.839><c> add</c><00:08:49.080><c> an</c><00:08:49.320><c> additional</c><00:08:49.740><c> check</c>
+
+00:08:50.030 --> 00:08:50.040 align:start position:0%
+also need to add an additional check
+ 
+
+00:08:50.040 --> 00:08:53.090 align:start position:0%
+also need to add an additional check
+here<00:08:50.339><c> if</c><00:08:50.760><c> the</c><00:08:51.000><c> user</c><00:08:51.360><c> for</c><00:08:51.600><c> some</c><00:08:52.019><c> reason</c><00:08:52.260><c> is</c><00:08:52.860><c> not</c>
+
+00:08:53.090 --> 00:08:53.100 align:start position:0%
+here if the user for some reason is not
+ 
+
+00:08:53.100 --> 00:08:55.790 align:start position:0%
+here if the user for some reason is not
+found<00:08:53.339><c> by</c><00:08:53.820><c> the</c><00:08:54.000><c> given</c><00:08:54.300><c> user</c><00:08:54.660><c> ID</c><00:08:54.779><c> maybe</c><00:08:55.320><c> it</c><00:08:55.620><c> was</c>
+
+00:08:55.790 --> 00:08:55.800 align:start position:0%
+found by the given user ID maybe it was
+ 
+
+00:08:55.800 --> 00:08:58.070 align:start position:0%
+found by the given user ID maybe it was
+deleted<00:08:56.339><c> or</c><00:08:56.640><c> deactivated</c><00:08:57.300><c> or</c><00:08:57.660><c> something</c><00:08:57.779><c> like</c>
+
+00:08:58.070 --> 00:08:58.080 align:start position:0%
+deleted or deactivated or something like
+ 
+
+00:08:58.080 --> 00:09:00.710 align:start position:0%
+deleted or deactivated or something like
+that<00:08:58.200><c> in</c><00:08:58.620><c> that</c><00:08:58.740><c> case</c><00:08:58.920><c> we</c><00:08:59.220><c> can</c><00:08:59.399><c> return</c><00:08:59.700><c> no</c><00:09:00.180><c> so</c><00:09:00.540><c> we</c>
+
+00:09:00.710 --> 00:09:00.720 align:start position:0%
+that in that case we can return no so we
+ 
+
+00:09:00.720 --> 00:09:03.290 align:start position:0%
+that in that case we can return no so we
+can<00:09:00.839><c> check</c><00:09:01.019><c> if</c><00:09:01.380><c> not</c><00:09:01.560><c> user</c><00:09:02.100><c> return</c><00:09:02.700><c> no</c>
+
+00:09:03.290 --> 00:09:03.300 align:start position:0%
+can check if not user return no
+ 
+
+00:09:03.300 --> 00:09:05.630 align:start position:0%
+can check if not user return no
+otherwise<00:09:04.080><c> we</c><00:09:04.380><c> know</c><00:09:04.500><c> that</c><00:09:04.620><c> the</c><00:09:04.740><c> user</c><00:09:04.920><c> was</c>
+
+00:09:05.630 --> 00:09:05.640 align:start position:0%
+otherwise we know that the user was
+ 
+
+00:09:05.640 --> 00:09:08.269 align:start position:0%
+otherwise we know that the user was
+found<00:09:05.820><c> so</c><00:09:06.120><c> we</c><00:09:06.360><c> can</c><00:09:06.480><c> set</c><00:09:06.779><c> the</c><00:09:06.959><c> user</c><00:09:07.380><c> to</c><00:09:07.680><c> the</c><00:09:07.920><c> user</c>
+
+00:09:08.269 --> 00:09:08.279 align:start position:0%
+found so we can set the user to the user
+ 
+
+00:09:08.279 --> 00:09:10.430 align:start position:0%
+found so we can set the user to the user
+property<00:09:08.820><c> and</c><00:09:09.240><c> then</c><00:09:09.420><c> return</c><00:09:09.660><c> the</c><00:09:10.260><c> current</c>
+
+00:09:10.430 --> 00:09:10.440 align:start position:0%
+property and then return the current
+ 
+
+00:09:10.440 --> 00:09:12.889 align:start position:0%
+property and then return the current
+user<00:09:10.980><c> object</c><00:09:11.339><c> all</c><00:09:11.880><c> right</c><00:09:12.060><c> so</c><00:09:12.240><c> now</c><00:09:12.420><c> we</c><00:09:12.660><c> need</c><00:09:12.779><c> to</c>
+
+00:09:12.889 --> 00:09:12.899 align:start position:0%
+user object all right so now we need to
+ 
+
+00:09:12.899 --> 00:09:15.350 align:start position:0%
+user object all right so now we need to
+make<00:09:13.140><c> sure</c><00:09:13.380><c> to</c><00:09:13.860><c> bind</c><00:09:14.220><c> the</c><00:09:14.519><c> auth</c><00:09:14.820><c> interface</c>
+
+00:09:15.350 --> 00:09:15.360 align:start position:0%
+make sure to bind the auth interface
+ 
+
+00:09:15.360 --> 00:09:18.290 align:start position:0%
+make sure to bind the auth interface
+within<00:09:16.019><c> our</c><00:09:16.380><c> container</c><00:09:17.100><c> because</c><00:09:17.580><c> we</c><00:09:18.060><c> want</c><00:09:18.180><c> to</c>
+
+00:09:18.290 --> 00:09:18.300 align:start position:0%
+within our container because we want to
+ 
+
+00:09:18.300 --> 00:09:20.509 align:start position:0%
+within our container because we want to
+be<00:09:18.480><c> able</c><00:09:18.660><c> to</c><00:09:18.839><c> inject</c><00:09:19.500><c> auth</c><00:09:19.980><c> interface</c>
+
+00:09:20.509 --> 00:09:20.519 align:start position:0%
+be able to inject auth interface
+ 
+
+00:09:20.519 --> 00:09:23.030 align:start position:0%
+be able to inject auth interface
+somewhere<00:09:21.180><c> else</c><00:09:21.480><c> in</c><00:09:22.019><c> the</c><00:09:22.200><c> code</c><00:09:22.380><c> if</c><00:09:22.740><c> we</c><00:09:22.860><c> wanted</c>
+
+00:09:23.030 --> 00:09:23.040 align:start position:0%
+somewhere else in the code if we wanted
+ 
+
+00:09:23.040 --> 00:09:25.310 align:start position:0%
+somewhere else in the code if we wanted
+to<00:09:23.279><c> and</c><00:09:23.519><c> then</c><00:09:23.700><c> access</c><00:09:24.060><c> the</c><00:09:24.600><c> user</c><00:09:25.019><c> method</c>
+
+00:09:25.310 --> 00:09:25.320 align:start position:0%
+to and then access the user method
+ 
+
+00:09:25.320 --> 00:09:28.070 align:start position:0%
+to and then access the user method
+because<00:09:25.500><c> otherwise</c><00:09:26.100><c> in</c><00:09:26.580><c> our</c><00:09:26.760><c> middleware</c><00:09:27.360><c> this</c>
+
+00:09:28.070 --> 00:09:28.080 align:start position:0%
+because otherwise in our middleware this
+ 
+
+00:09:28.080 --> 00:09:29.570 align:start position:0%
+because otherwise in our middleware this
+is<00:09:28.260><c> not</c><00:09:28.380><c> going</c><00:09:28.560><c> to</c><00:09:28.740><c> work</c><00:09:28.920><c> because</c><00:09:29.220><c> our</c>
+
+00:09:29.570 --> 00:09:29.580 align:start position:0%
+is not going to work because our
+ 
+
+00:09:29.580 --> 00:09:31.610 align:start position:0%
+is not going to work because our
+container<00:09:30.060><c> does</c><00:09:30.360><c> not</c><00:09:30.540><c> know</c><00:09:30.839><c> the</c><00:09:31.320><c> default</c>
+
+00:09:31.610 --> 00:09:31.620 align:start position:0%
+container does not know the default
+ 
+
+00:09:31.620 --> 00:09:34.310 align:start position:0%
+container does not know the default
+implementation<00:09:32.339><c> of</c><00:09:32.820><c> the</c><00:09:33.060><c> auth</c><00:09:33.360><c> interface</c><00:09:33.899><c> so</c>
+
+00:09:34.310 --> 00:09:34.320 align:start position:0%
+implementation of the auth interface so
+ 
+
+00:09:34.320 --> 00:09:37.490 align:start position:0%
+implementation of the auth interface so
+let's<00:09:34.500><c> open</c><00:09:34.820><c> container</c><00:09:35.820><c> bindings</c><00:09:36.360><c> and</c><00:09:37.140><c> add</c>
+
+00:09:37.490 --> 00:09:37.500 align:start position:0%
+let's open container bindings and add
+ 
+
+00:09:37.500 --> 00:09:40.790 align:start position:0%
+let's open container bindings and add
+auth<00:09:38.160><c> interface</c><00:09:38.760><c> in</c><00:09:39.300><c> here</c><00:09:39.540><c> and</c><00:09:40.200><c> we'll</c><00:09:40.440><c> inject</c>
+
+00:09:40.790 --> 00:09:40.800 align:start position:0%
+auth interface in here and we'll inject
+ 
+
+00:09:40.800 --> 00:09:44.389 align:start position:0%
+auth interface in here and we'll inject
+the<00:09:41.220><c> container</c><00:09:41.820><c> interface</c><00:09:42.420><c> in</c><00:09:43.200><c> here</c>
+
+00:09:44.389 --> 00:09:44.399 align:start position:0%
+the container interface in here
+ 
+
+00:09:44.399 --> 00:09:46.670 align:start position:0%
+the container interface in here
+and<00:09:45.000><c> we'll</c><00:09:45.180><c> get</c><00:09:45.420><c> the</c><00:09:45.600><c> oauth</c><00:09:45.959><c> class</c><00:09:46.140><c> from</c><00:09:46.500><c> the</c>
+
+00:09:46.670 --> 00:09:46.680 align:start position:0%
+and we'll get the oauth class from the
+ 
+
+00:09:46.680 --> 00:09:48.590 align:start position:0%
+and we'll get the oauth class from the
+container<00:09:47.100><c> all</c><00:09:47.519><c> right</c><00:09:47.700><c> so</c><00:09:47.880><c> let's</c><00:09:48.060><c> go</c><00:09:48.240><c> back</c><00:09:48.420><c> to</c>
+
+00:09:48.590 --> 00:09:48.600 align:start position:0%
+container all right so let's go back to
+ 
+
+00:09:48.600 --> 00:09:50.389 align:start position:0%
+container all right so let's go back to
+the<00:09:48.720><c> authenticate</c><00:09:49.260><c> middleware</c><00:09:49.740><c> let's</c><00:09:50.220><c> get</c>
+
+00:09:50.389 --> 00:09:50.399 align:start position:0%
+the authenticate middleware let's get
+ 
+
+00:09:50.399 --> 00:09:52.670 align:start position:0%
+the authenticate middleware let's get
+rid<00:09:50.580><c> of</c><00:09:50.760><c> this</c><00:09:51.000><c> and</c><00:09:51.480><c> this</c><00:09:51.779><c> looks</c><00:09:52.080><c> good</c><00:09:52.260><c> I</c><00:09:52.560><c> think</c>
+
+00:09:52.670 --> 00:09:52.680 align:start position:0%
+rid of this and this looks good I think
+ 
+
+00:09:52.680 --> 00:09:54.889 align:start position:0%
+rid of this and this looks good I think
+this<00:09:52.920><c> is</c><00:09:53.040><c> going</c><00:09:53.220><c> to</c><00:09:53.399><c> work</c><00:09:53.580><c> it</c><00:09:54.120><c> should</c><00:09:54.300><c> work</c><00:09:54.540><c> the</c>
+
+00:09:54.889 --> 00:09:54.899 align:start position:0%
+this is going to work it should work the
+ 
+
+00:09:54.899 --> 00:09:56.870 align:start position:0%
+this is going to work it should work the
+same<00:09:55.080><c> way</c><00:09:55.260><c> as</c><00:09:55.560><c> it</c><00:09:55.740><c> did</c><00:09:55.920><c> before</c><00:09:56.160><c> so</c><00:09:56.459><c> let's</c><00:09:56.700><c> open</c>
+
+00:09:56.870 --> 00:09:56.880 align:start position:0%
+same way as it did before so let's open
+ 
+
+00:09:56.880 --> 00:09:59.509 align:start position:0%
+same way as it did before so let's open
+the<00:09:57.180><c> browser</c><00:09:57.600><c> let's</c><00:09:58.080><c> refresh</c><00:09:58.560><c> the</c><00:09:58.740><c> page</c><00:09:59.040><c> and</c>
+
+00:09:59.509 --> 00:09:59.519 align:start position:0%
+the browser let's refresh the page and
+ 
+
+00:09:59.519 --> 00:10:01.430 align:start position:0%
+the browser let's refresh the page and
+as<00:09:59.700><c> you</c><00:09:59.820><c> can</c><00:09:59.940><c> see</c><00:10:00.120><c> we</c><00:10:00.540><c> get</c><00:10:00.720><c> the</c><00:10:00.959><c> username</c>
+
+00:10:01.430 --> 00:10:01.440 align:start position:0%
+as you can see we get the username
+ 
+
+00:10:01.440 --> 00:10:03.590 align:start position:0%
+as you can see we get the username
+printed<00:10:01.980><c> on</c><00:10:02.160><c> the</c><00:10:02.279><c> screen</c><00:10:02.459><c> on</c><00:10:02.940><c> the</c><00:10:03.120><c> home</c><00:10:03.300><c> page</c>
+
+00:10:03.590 --> 00:10:03.600 align:start position:0%
+printed on the screen on the home page
+ 
+
+00:10:03.600 --> 00:10:05.810 align:start position:0%
+printed on the screen on the home page
+all<00:10:04.019><c> right</c><00:10:04.200><c> so</c><00:10:04.380><c> this</c><00:10:04.680><c> is</c><00:10:04.800><c> great</c><00:10:05.040><c> we've</c><00:10:05.459><c> started</c>
+
+00:10:05.810 --> 00:10:05.820 align:start position:0%
+all right so this is great we've started
+ 
+
+00:10:05.820 --> 00:10:08.329 align:start position:0%
+all right so this is great we've started
+creating<00:10:06.240><c> and</c><00:10:06.600><c> using</c><00:10:07.080><c> the</c><00:10:07.320><c> interfaces</c><00:10:08.040><c> that</c>
+
+00:10:08.329 --> 00:10:08.339 align:start position:0%
+creating and using the interfaces that
+ 
+
+00:10:08.339 --> 00:10:11.090 align:start position:0%
+creating and using the interfaces that
+we<00:10:08.519><c> covered</c><00:10:09.000><c> earlier</c><00:10:09.600><c> in</c><00:10:10.080><c> this</c><00:10:10.260><c> series</c><00:10:10.500><c> let's</c>
+
+00:10:11.090 --> 00:10:11.100 align:start position:0%
+we covered earlier in this series let's
+ 
+
+00:10:11.100 --> 00:10:12.829 align:start position:0%
+we covered earlier in this series let's
+see<00:10:11.339><c> what</c><00:10:11.459><c> else</c><00:10:11.640><c> we</c><00:10:11.880><c> can</c><00:10:12.000><c> clean</c><00:10:12.240><c> up</c><00:10:12.480><c> and</c>
+
+00:10:12.829 --> 00:10:12.839 align:start position:0%
+see what else we can clean up and
+ 
+
+00:10:12.839 --> 00:10:15.350 align:start position:0%
+see what else we can clean up and
+improve<00:10:13.320><c> in</c><00:10:13.740><c> our</c><00:10:13.920><c> code</c><00:10:14.220><c> since</c><00:10:14.760><c> we</c><00:10:14.940><c> are</c><00:10:15.060><c> using</c>
+
+00:10:15.350 --> 00:10:15.360 align:start position:0%
+improve in our code since we are using
+ 
+
+00:10:15.360 --> 00:10:17.750 align:start position:0%
+improve in our code since we are using
+the<00:10:15.540><c> oauth</c><00:10:15.899><c> class</c><00:10:16.080><c> now</c><00:10:16.380><c> I</c><00:10:16.800><c> think</c><00:10:16.920><c> we</c><00:10:17.160><c> can</c><00:10:17.339><c> also</c>
+
+00:10:17.750 --> 00:10:17.760 align:start position:0%
+the oauth class now I think we can also
+ 
+
+00:10:17.760 --> 00:10:20.210 align:start position:0%
+the oauth class now I think we can also
+extract<00:10:18.240><c> the</c><00:10:18.720><c> login</c><00:10:18.899><c> card</c><00:10:19.380><c> from</c><00:10:19.800><c> the</c><00:10:19.980><c> auth</c>
+
+00:10:20.210 --> 00:10:20.220 align:start position:0%
+extract the login card from the auth
+ 
+
+00:10:20.220 --> 00:10:22.250 align:start position:0%
+extract the login card from the auth
+controller<00:10:20.760><c> so</c><00:10:21.060><c> we</c><00:10:21.240><c> could</c><00:10:21.360><c> extract</c><00:10:21.839><c> some</c><00:10:22.140><c> of</c>
+
+00:10:22.250 --> 00:10:22.260 align:start position:0%
+controller so we could extract some of
+ 
+
+00:10:22.260 --> 00:10:24.949 align:start position:0%
+controller so we could extract some of
+these<00:10:22.620><c> parts</c><00:10:22.800><c> from</c><00:10:23.519><c> here</c><00:10:23.820><c> into</c><00:10:24.300><c> the</c><00:10:24.660><c> auth</c>
+
+00:10:24.949 --> 00:10:24.959 align:start position:0%
+these parts from here into the auth
+ 
+
+00:10:24.959 --> 00:10:27.769 align:start position:0%
+these parts from here into the auth
+class<00:10:25.440><c> for</c><00:10:26.100><c> example</c><00:10:26.399><c> this</c><00:10:27.060><c> part</c><00:10:27.240><c> right</c><00:10:27.540><c> here</c>
+
+00:10:27.769 --> 00:10:27.779 align:start position:0%
+class for example this part right here
+ 
+
+00:10:27.779 --> 00:10:30.110 align:start position:0%
+class for example this part right here
+doesn't<00:10:28.320><c> need</c><00:10:28.560><c> to</c><00:10:28.740><c> be</c><00:10:28.920><c> in</c><00:10:29.160><c> the</c><00:10:29.339><c> controller</c><00:10:29.820><c> we</c>
+
+00:10:30.110 --> 00:10:30.120 align:start position:0%
+doesn't need to be in the controller we
+ 
+
+00:10:30.120 --> 00:10:32.210 align:start position:0%
+doesn't need to be in the controller we
+can<00:10:30.300><c> extract</c><00:10:30.660><c> this</c><00:10:31.019><c> within</c><00:10:31.620><c> the</c><00:10:31.740><c> auth</c><00:10:31.980><c> class</c>
+
+00:10:32.210 --> 00:10:32.220 align:start position:0%
+can extract this within the auth class
+ 
+
+00:10:32.220 --> 00:10:34.850 align:start position:0%
+can extract this within the auth class
+we<00:10:32.820><c> can</c><00:10:33.000><c> maybe</c><00:10:33.240><c> instead</c><00:10:33.899><c> of</c><00:10:34.019><c> doing</c><00:10:34.380><c> all</c><00:10:34.740><c> of</c>
+
+00:10:34.850 --> 00:10:34.860 align:start position:0%
+we can maybe instead of doing all of
+ 
+
+00:10:34.860 --> 00:10:36.949 align:start position:0%
+we can maybe instead of doing all of
+this<00:10:35.100><c> let</c><00:10:35.519><c> me</c><00:10:35.640><c> take</c><00:10:35.880><c> that</c><00:10:36.060><c> out</c><00:10:36.300><c> we</c><00:10:36.779><c> could</c>
+
+00:10:36.949 --> 00:10:36.959 align:start position:0%
+this let me take that out we could
+ 
+
+00:10:36.959 --> 00:10:39.170 align:start position:0%
+this let me take that out we could
+inject<00:10:37.320><c> the</c><00:10:37.680><c> oauth</c><00:10:38.040><c> interface</c><00:10:38.640><c> in</c><00:10:39.060><c> the</c>
+
+00:10:39.170 --> 00:10:39.180 align:start position:0%
+inject the oauth interface in the
+ 
+
+00:10:39.180 --> 00:10:41.389 align:start position:0%
+inject the oauth interface in the
+Constructor<00:10:39.660><c> and</c><00:10:40.080><c> then</c><00:10:40.260><c> call</c><00:10:40.620><c> some</c><00:10:40.980><c> method</c>
+
+00:10:41.389 --> 00:10:41.399 align:start position:0%
+Constructor and then call some method
+ 
+
+00:10:41.399 --> 00:10:44.090 align:start position:0%
+Constructor and then call some method
+like<00:10:41.760><c> attempt</c><00:10:42.480><c> login</c><00:10:43.200><c> and</c><00:10:43.800><c> pass</c><00:10:43.920><c> the</c>
+
+00:10:44.090 --> 00:10:44.100 align:start position:0%
+like attempt login and pass the
+ 
+
+00:10:44.100 --> 00:10:46.310 align:start position:0%
+like attempt login and pass the
+credential<00:10:44.339><c> shows</c><00:10:45.060><c> as</c><00:10:45.240><c> an</c><00:10:45.360><c> argument</c><00:10:45.660><c> so</c><00:10:46.140><c> let's</c>
+
+00:10:46.310 --> 00:10:46.320 align:start position:0%
+credential shows as an argument so let's
+ 
+
+00:10:46.320 --> 00:10:49.009 align:start position:0%
+credential shows as an argument so let's
+inject<00:10:46.740><c> the</c><00:10:47.100><c> oauth</c><00:10:47.519><c> interface</c><00:10:48.180><c> in</c><00:10:48.839><c> our</c>
+
+00:10:49.009 --> 00:10:49.019 align:start position:0%
+inject the oauth interface in our
+ 
+
+00:10:49.019 --> 00:10:52.250 align:start position:0%
+inject the oauth interface in our
+Constructor<00:10:49.560><c> here</c><00:10:50.040><c> private</c><00:10:50.700><c> read-only</c><00:10:51.420><c> auth</c>
+
+00:10:52.250 --> 00:10:52.260 align:start position:0%
+Constructor here private read-only auth
+ 
+
+00:10:52.260 --> 00:10:55.130 align:start position:0%
+Constructor here private read-only auth
+interface<00:10:52.860><c> and</c><00:10:53.519><c> let's</c><00:10:53.760><c> create</c><00:10:54.120><c> the</c><00:10:54.779><c> attempt</c>
+
+00:10:55.130 --> 00:10:55.140 align:start position:0%
+interface and let's create the attempt
+ 
+
+00:10:55.140 --> 00:10:57.889 align:start position:0%
+interface and let's create the attempt
+login<00:10:55.500><c> method</c><00:10:56.279><c> we're</c><00:10:56.700><c> going</c><00:10:56.940><c> to</c><00:10:57.060><c> add</c><00:10:57.360><c> that</c><00:10:57.600><c> to</c>
+
+00:10:57.889 --> 00:10:57.899 align:start position:0%
+login method we're going to add that to
+ 
+
+00:10:57.899 --> 00:11:00.530 align:start position:0%
+login method we're going to add that to
+the<00:10:58.079><c> interface</c><00:10:58.560><c> and</c><00:10:59.160><c> we'll</c><00:10:59.399><c> use</c><00:10:59.760><c> the</c><00:11:00.120><c> array</c>
+
+00:11:00.530 --> 00:11:00.540 align:start position:0%
+the interface and we'll use the array
+ 
+
+00:11:00.540 --> 00:11:03.530 align:start position:0%
+the interface and we'll use the array
+for<00:11:00.779><c> now</c><00:11:00.959><c> and</c><00:11:01.740><c> this</c><00:11:01.920><c> will</c><00:11:02.100><c> return</c><00:11:02.540><c> Boolean</c>
+
+00:11:03.530 --> 00:11:03.540 align:start position:0%
+for now and this will return Boolean
+ 
+
+00:11:03.540 --> 00:11:05.650 align:start position:0%
+for now and this will return Boolean
+let's<00:11:04.019><c> add</c><00:11:04.380><c> this</c><00:11:04.620><c> method</c><00:11:04.980><c> to</c><00:11:05.339><c> our</c>
+
+00:11:05.650 --> 00:11:05.660 align:start position:0%
+let's add this method to our
+ 
+
+00:11:05.660 --> 00:11:08.509 align:start position:0%
+let's add this method to our
+implementation<00:11:06.660><c> here</c><00:11:07.680><c> and</c><00:11:08.100><c> we're</c><00:11:08.220><c> going</c><00:11:08.399><c> to</c>
+
+00:11:08.509 --> 00:11:08.519 align:start position:0%
+implementation here and we're going to
+ 
+
+00:11:08.519 --> 00:11:10.730 align:start position:0%
+implementation here and we're going to
+paste<00:11:08.940><c> in</c><00:11:09.000><c> the</c><00:11:09.240><c> code</c><00:11:09.420><c> that</c><00:11:09.779><c> I</c><00:11:09.959><c> copied</c><00:11:10.320><c> before</c>
+
+00:11:10.730 --> 00:11:10.740 align:start position:0%
+paste in the code that I copied before
+ 
+
+00:11:10.740 --> 00:11:13.069 align:start position:0%
+paste in the code that I copied before
+in<00:11:11.459><c> here</c><00:11:11.640><c> instead</c><00:11:12.060><c> of</c><00:11:12.180><c> throwing</c><00:11:12.720><c> the</c>
+
+00:11:13.069 --> 00:11:13.079 align:start position:0%
+in here instead of throwing the
+ 
+
+00:11:13.079 --> 00:11:15.410 align:start position:0%
+in here instead of throwing the
+validation<00:11:13.620><c> exception</c><00:11:14.339><c> we</c><00:11:14.880><c> can</c><00:11:15.060><c> simply</c>
+
+00:11:15.410 --> 00:11:15.420 align:start position:0%
+validation exception we can simply
+ 
+
+00:11:15.420 --> 00:11:18.230 align:start position:0%
+validation exception we can simply
+return<00:11:15.860><c> false</c><00:11:16.860><c> and</c><00:11:17.339><c> then</c><00:11:17.459><c> return</c><00:11:17.700><c> true</c>
+
+00:11:18.230 --> 00:11:18.240 align:start position:0%
+return false and then return true
+ 
+
+00:11:18.240 --> 00:11:21.050 align:start position:0%
+return false and then return true
+otherwise<00:11:19.079><c> right</c><00:11:19.500><c> here</c><00:11:19.680><c> and</c><00:11:20.040><c> we</c><00:11:20.220><c> can</c><00:11:20.339><c> also</c><00:11:20.700><c> set</c>
+
+00:11:21.050 --> 00:11:21.060 align:start position:0%
+otherwise right here and we can also set
+ 
+
+00:11:21.060 --> 00:11:23.930 align:start position:0%
+otherwise right here and we can also set
+the<00:11:21.240><c> user</c><00:11:21.600><c> object</c><00:11:21.959><c> to</c><00:11:22.500><c> user</c><00:11:22.980><c> this</c><00:11:23.279><c> way</c><00:11:23.459><c> now</c><00:11:23.820><c> if</c>
+
+00:11:23.930 --> 00:11:23.940 align:start position:0%
+the user object to user this way now if
+ 
+
+00:11:23.940 --> 00:11:26.389 align:start position:0%
+the user object to user this way now if
+we<00:11:24.120><c> go</c><00:11:24.300><c> back</c><00:11:24.480><c> to</c><00:11:24.839><c> auth</c><00:11:25.260><c> controller</c><00:11:25.860><c> we</c><00:11:26.279><c> can</c>
+
+00:11:26.389 --> 00:11:26.399 align:start position:0%
+we go back to auth controller we can
+ 
+
+00:11:26.399 --> 00:11:28.670 align:start position:0%
+we go back to auth controller we can
+check<00:11:26.640><c> here</c><00:11:26.940><c> if</c><00:11:27.240><c> the</c><00:11:27.420><c> attempt</c><00:11:27.720><c> login</c><00:11:28.079><c> was</c>
+
+00:11:28.670 --> 00:11:28.680 align:start position:0%
+check here if the attempt login was
+ 
+
+00:11:28.680 --> 00:11:30.949 align:start position:0%
+check here if the attempt login was
+successful<00:11:29.220><c> and</c><00:11:29.640><c> if</c><00:11:29.880><c> it</c><00:11:30.060><c> wasn't</c><00:11:30.240><c> successful</c>
+
+00:11:30.949 --> 00:11:30.959 align:start position:0%
+successful and if it wasn't successful
+ 
+
+00:11:30.959 --> 00:11:32.569 align:start position:0%
+successful and if it wasn't successful
+then<00:11:31.260><c> we</c><00:11:31.560><c> can</c><00:11:31.680><c> throw</c><00:11:31.860><c> the</c><00:11:32.160><c> validation</c>
+
+00:11:32.569 --> 00:11:32.579 align:start position:0%
+then we can throw the validation
+ 
+
+00:11:32.579 --> 00:11:35.210 align:start position:0%
+then we can throw the validation
+exception<00:11:33.180><c> within</c><00:11:33.720><c> here</c><00:11:33.959><c> that</c><00:11:34.380><c> way</c><00:11:34.620><c> we</c><00:11:35.040><c> are</c>
+
+00:11:35.210 --> 00:11:35.220 align:start position:0%
+exception within here that way we are
+ 
+
+00:11:35.220 --> 00:11:37.250 align:start position:0%
+exception within here that way we are
+not<00:11:35.339><c> using</c><00:11:35.760><c> validation</c><00:11:36.240><c> exception</c><00:11:36.839><c> within</c>
+
+00:11:37.250 --> 00:11:37.260 align:start position:0%
+not using validation exception within
+ 
+
+00:11:37.260 --> 00:11:39.470 align:start position:0%
+not using validation exception within
+our<00:11:37.440><c> auth</c><00:11:37.860><c> class</c><00:11:38.100><c> I</c><00:11:38.519><c> want</c><00:11:38.640><c> the</c><00:11:38.880><c> attempt</c><00:11:39.240><c> login</c>
+
+00:11:39.470 --> 00:11:39.480 align:start position:0%
+our auth class I want the attempt login
+ 
+
+00:11:39.480 --> 00:11:41.630 align:start position:0%
+our auth class I want the attempt login
+method<00:11:40.019><c> to</c><00:11:40.320><c> return</c><00:11:40.440><c> Boolean</c><00:11:41.160><c> instead</c><00:11:41.519><c> of</c>
+
+00:11:41.630 --> 00:11:41.640 align:start position:0%
+method to return Boolean instead of
+ 
+
+00:11:41.640 --> 00:11:43.490 align:start position:0%
+method to return Boolean instead of
+throwing<00:11:42.000><c> exceptions</c><00:11:42.480><c> alright</c><00:11:43.140><c> let's</c><00:11:43.260><c> go</c>
+
+00:11:43.490 --> 00:11:43.500 align:start position:0%
+throwing exceptions alright let's go
+ 
+
+00:11:43.500 --> 00:11:46.130 align:start position:0%
+throwing exceptions alright let's go
+back<00:11:43.680><c> to</c><00:11:43.980><c> the</c><00:11:44.220><c> auth</c><00:11:44.579><c> class</c><00:11:45.060><c> in</c><00:11:45.300><c> here</c><00:11:45.540><c> within</c>
+
+00:11:46.130 --> 00:11:46.140 align:start position:0%
+back to the auth class in here within
+ 
+
+00:11:46.140 --> 00:11:48.530 align:start position:0%
+back to the auth class in here within
+the<00:11:46.320><c> attempt</c><00:11:46.680><c> login</c><00:11:46.860><c> method</c><00:11:47.459><c> and</c><00:11:47.880><c> I</c><00:11:48.060><c> think</c><00:11:48.240><c> we</c>
+
+00:11:48.530 --> 00:11:48.540 align:start position:0%
+the attempt login method and I think we
+ 
+
+00:11:48.540 --> 00:11:50.569 align:start position:0%
+the attempt login method and I think we
+can<00:11:48.720><c> do</c><00:11:49.079><c> something</c><00:11:49.320><c> better</c><00:11:49.740><c> here</c><00:11:50.040><c> I</c><00:11:50.279><c> think</c><00:11:50.399><c> we</c>
+
+00:11:50.569 --> 00:11:50.579 align:start position:0%
+can do something better here I think we
+ 
+
+00:11:50.579 --> 00:11:52.670 align:start position:0%
+can do something better here I think we
+can<00:11:50.760><c> extract</c><00:11:51.180><c> this</c><00:11:51.720><c> part</c><00:11:51.899><c> into</c><00:11:52.200><c> its</c><00:11:52.620><c> own</c>
+
+00:11:52.670 --> 00:11:52.680 align:start position:0%
+can extract this part into its own
+ 
+
+00:11:52.680 --> 00:11:55.430 align:start position:0%
+can extract this part into its own
+method<00:11:53.160><c> that</c><00:11:53.640><c> way</c><00:11:53.820><c> we</c><00:11:54.240><c> may</c><00:11:54.420><c> reuse</c><00:11:54.839><c> that</c><00:11:55.079><c> method</c>
+
+00:11:55.430 --> 00:11:55.440 align:start position:0%
+method that way we may reuse that method
+ 
+
+00:11:55.440 --> 00:11:57.590 align:start position:0%
+method that way we may reuse that method
+somewhere<00:11:55.800><c> else</c><00:11:55.920><c> if</c><00:11:56.220><c> we</c><00:11:56.339><c> wanted</c><00:11:56.579><c> to</c><00:11:56.940><c> check</c><00:11:57.360><c> and</c>
+
+00:11:57.590 --> 00:11:57.600 align:start position:0%
+somewhere else if we wanted to check and
+ 
+
+00:11:57.600 --> 00:11:59.990 align:start position:0%
+somewhere else if we wanted to check and
+verify<00:11:58.079><c> if</c><00:11:58.380><c> user</c><00:11:58.740><c> has</c><00:11:58.920><c> entered</c><00:11:59.339><c> the</c><00:11:59.700><c> correct</c>
+
+00:11:59.990 --> 00:12:00.000 align:start position:0%
+verify if user has entered the correct
+ 
+
+00:12:00.000 --> 00:12:02.389 align:start position:0%
+verify if user has entered the correct
+password<00:12:00.240><c> so</c><00:12:00.839><c> instead</c><00:12:01.260><c> of</c><00:12:01.320><c> this</c><00:12:01.620><c> maybe</c><00:12:01.980><c> we</c><00:12:02.220><c> can</c>
+
+00:12:02.389 --> 00:12:02.399 align:start position:0%
+password so instead of this maybe we can
+ 
+
+00:12:02.399 --> 00:12:05.690 align:start position:0%
+password so instead of this maybe we can
+do<00:12:02.579><c> something</c><00:12:02.880><c> like</c><00:12:03.300><c> this</c><00:12:04.260><c> check</c><00:12:04.700><c> credentials</c>
+
+00:12:05.690 --> 00:12:05.700 align:start position:0%
+do something like this check credentials
+ 
+
+00:12:05.700 --> 00:12:08.329 align:start position:0%
+do something like this check credentials
+and<00:12:06.180><c> we</c><00:12:06.360><c> could</c><00:12:06.540><c> pass</c><00:12:06.839><c> the</c><00:12:07.079><c> user</c><00:12:07.380><c> entity</c><00:12:07.620><c> here</c>
+
+00:12:08.329 --> 00:12:08.339 align:start position:0%
+and we could pass the user entity here
+ 
+
+00:12:08.339 --> 00:12:11.030 align:start position:0%
+and we could pass the user entity here
+and<00:12:08.820><c> the</c><00:12:09.060><c> credentials</c><00:12:09.839><c> and</c><00:12:10.440><c> then</c><00:12:10.560><c> have</c><00:12:10.800><c> the</c>
+
+00:12:11.030 --> 00:12:11.040 align:start position:0%
+and the credentials and then have the
+ 
+
+00:12:11.040 --> 00:12:12.949 align:start position:0%
+and the credentials and then have the
+check<00:12:11.220><c> credentials</c><00:12:12.000><c> be</c><00:12:12.120><c> responsible</c><00:12:12.600><c> for</c>
+
+00:12:12.949 --> 00:12:12.959 align:start position:0%
+check credentials be responsible for
+ 
+
+00:12:12.959 --> 00:12:14.990 align:start position:0%
+check credentials be responsible for
+checking<00:12:13.440><c> and</c><00:12:13.800><c> verifying</c><00:12:14.339><c> the</c><00:12:14.399><c> user</c><00:12:14.760><c> password</c>
+
+00:12:14.990 --> 00:12:15.000 align:start position:0%
+checking and verifying the user password
+ 
+
+00:12:15.000 --> 00:12:17.449 align:start position:0%
+checking and verifying the user password
+so<00:12:15.480><c> let's</c><00:12:15.660><c> create</c><00:12:15.899><c> this</c><00:12:16.320><c> method</c><00:12:16.620><c> we'll</c><00:12:17.160><c> make</c>
+
+00:12:17.449 --> 00:12:17.459 align:start position:0%
+so let's create this method we'll make
+ 
+
+00:12:17.459 --> 00:12:19.670 align:start position:0%
+so let's create this method we'll make
+this<00:12:17.820><c> public</c><00:12:18.240><c> and</c><00:12:18.660><c> we</c><00:12:18.839><c> have</c><00:12:18.959><c> to</c><00:12:19.079><c> add</c><00:12:19.320><c> this</c><00:12:19.500><c> to</c>
+
+00:12:19.670 --> 00:12:19.680 align:start position:0%
+this public and we have to add this to
+ 
+
+00:12:19.680 --> 00:12:21.530 align:start position:0%
+this public and we have to add this to
+the<00:12:19.800><c> interface</c><00:12:20.220><c> as</c><00:12:20.459><c> well</c><00:12:20.640><c> and</c><00:12:21.120><c> let's</c><00:12:21.300><c> return</c>
+
+00:12:21.530 --> 00:12:21.540 align:start position:0%
+the interface as well and let's return
+ 
+
+00:12:21.540 --> 00:12:24.470 align:start position:0%
+the interface as well and let's return
+the<00:12:22.019><c> password</c><00:12:22.140><c> verify</c><00:12:23.040><c> check</c><00:12:23.339><c> and</c><00:12:24.060><c> this</c><00:12:24.300><c> is</c>
+
+00:12:24.470 --> 00:12:24.480 align:start position:0%
+the password verify check and this is
+ 
+
+00:12:24.480 --> 00:12:27.650 align:start position:0%
+the password verify check and this is
+going<00:12:24.660><c> to</c><00:12:24.899><c> be</c><00:12:25.260><c> user</c><00:12:25.860><c> interface</c><00:12:26.700><c> and</c><00:12:27.300><c> this</c><00:12:27.480><c> will</c>
+
+00:12:27.650 --> 00:12:27.660 align:start position:0%
+going to be user interface and this will
+ 
+
+00:12:27.660 --> 00:12:29.990 align:start position:0%
+going to be user interface and this will
+be<00:12:27.839><c> credentials</c><00:12:28.680><c> and</c><00:12:29.100><c> I</c><00:12:29.279><c> actually</c><00:12:29.399><c> want</c><00:12:29.820><c> to</c>
+
+00:12:29.990 --> 00:12:30.000 align:start position:0%
+be credentials and I actually want to
+ 
+
+00:12:30.000 --> 00:12:32.389 align:start position:0%
+be credentials and I actually want to
+change<00:12:30.600><c> this</c><00:12:31.019><c> data</c><00:12:31.440><c> from</c><00:12:31.740><c> data</c><00:12:32.220><c> to</c>
+
+00:12:32.389 --> 00:12:32.399 align:start position:0%
+change this data from data to
+ 
+
+00:12:32.399 --> 00:12:34.730 align:start position:0%
+change this data from data to
+credentials<00:12:33.180><c> so</c><00:12:33.420><c> let's</c><00:12:33.600><c> do</c><00:12:33.839><c> that</c><00:12:34.079><c> and</c><00:12:34.500><c> this</c>
+
+00:12:34.730 --> 00:12:34.740 align:start position:0%
+credentials so let's do that and this
+ 
+
+00:12:34.740 --> 00:12:37.370 align:start position:0%
+credentials so let's do that and this
+looks<00:12:35.040><c> good</c><00:12:35.160><c> enough</c><00:12:35.399><c> let's</c><00:12:36.120><c> take</c><00:12:36.480><c> this</c><00:12:36.839><c> and</c>
+
+00:12:37.370 --> 00:12:37.380 align:start position:0%
+looks good enough let's take this and
+ 
+
+00:12:37.380 --> 00:12:40.250 align:start position:0%
+looks good enough let's take this and
+add<00:12:37.740><c> it</c><00:12:37.920><c> to</c><00:12:38.220><c> the</c><00:12:38.399><c> interface</c><00:12:38.880><c> so</c><00:12:39.540><c> we</c><00:12:39.779><c> have</c><00:12:40.019><c> it</c>
+
+00:12:40.250 --> 00:12:40.260 align:start position:0%
+add it to the interface so we have it
+ 
+
+00:12:40.260 --> 00:12:42.769 align:start position:0%
+add it to the interface so we have it
+here<00:12:40.740><c> as</c><00:12:40.980><c> well</c><00:12:41.220><c> and</c><00:12:41.760><c> I</c><00:12:41.940><c> think</c><00:12:42.120><c> that's</c><00:12:42.480><c> good</c>
+
+00:12:42.769 --> 00:12:42.779 align:start position:0%
+here as well and I think that's good
+ 
+
+00:12:42.779 --> 00:12:45.050 align:start position:0%
+here as well and I think that's good
+enough<00:12:42.959><c> now</c><00:12:43.380><c> before</c><00:12:43.620><c> we</c><00:12:43.920><c> test</c><00:12:44.100><c> this</c><00:12:44.399><c> out</c><00:12:44.579><c> I</c>
+
+00:12:45.050 --> 00:12:45.060 align:start position:0%
+enough now before we test this out I
+ 
+
+00:12:45.060 --> 00:12:46.910 align:start position:0%
+enough now before we test this out I
+want<00:12:45.240><c> to</c><00:12:45.420><c> also</c><00:12:45.839><c> implement</c><00:12:46.320><c> the</c><00:12:46.560><c> logar</c>
+
+00:12:46.910 --> 00:12:46.920 align:start position:0%
+want to also implement the logar
+ 
+
+00:12:46.920 --> 00:12:49.129 align:start position:0%
+want to also implement the logar
+functionality<00:12:47.639><c> so</c><00:12:47.940><c> that</c><00:12:48.240><c> we</c><00:12:48.540><c> can</c><00:12:48.660><c> test</c><00:12:48.899><c> out</c>
+
+00:12:49.129 --> 00:12:49.139 align:start position:0%
+functionality so that we can test out
+ 
+
+00:12:49.139 --> 00:12:51.170 align:start position:0%
+functionality so that we can test out
+both<00:12:49.440><c> of</c><00:12:49.560><c> the</c><00:12:49.740><c> things</c><00:12:49.920><c> at</c><00:12:50.220><c> the</c><00:12:50.399><c> same</c><00:12:50.519><c> time</c><00:12:50.760><c> so</c>
+
+00:12:51.170 --> 00:12:51.180 align:start position:0%
+both of the things at the same time so
+ 
+
+00:12:51.180 --> 00:12:53.750 align:start position:0%
+both of the things at the same time so
+let's<00:12:51.360><c> go</c><00:12:51.600><c> to</c><00:12:51.720><c> the</c><00:12:52.019><c> auth</c><00:12:52.320><c> controller</c><00:12:52.920><c> here</c><00:12:53.220><c> and</c>
+
+00:12:53.750 --> 00:12:53.760 align:start position:0%
+let's go to the auth controller here and
+ 
+
+00:12:53.760 --> 00:12:56.449 align:start position:0%
+let's go to the auth controller here and
+we<00:12:54.000><c> need</c><00:12:54.180><c> to</c><00:12:54.300><c> fill</c><00:12:54.660><c> in</c><00:12:54.899><c> this</c><00:12:55.500><c> part</c><00:12:55.680><c> right</c><00:12:56.220><c> here</c>
+
+00:12:56.449 --> 00:12:56.459 align:start position:0%
+we need to fill in this part right here
+ 
+
+00:12:56.459 --> 00:12:58.310 align:start position:0%
+we need to fill in this part right here
+the<00:12:56.940><c> logout</c><00:12:57.240><c> functionality</c><00:12:57.899><c> is</c><00:12:58.079><c> actually</c>
+
+00:12:58.310 --> 00:12:58.320 align:start position:0%
+the logout functionality is actually
+ 
+
+00:12:58.320 --> 00:13:00.290 align:start position:0%
+the logout functionality is actually
+pretty<00:12:58.800><c> simple</c><00:12:59.040><c> to</c><00:12:59.399><c> implement</c><00:12:59.760><c> because</c><00:13:00.060><c> we</c>
+
+00:13:00.290 --> 00:13:00.300 align:start position:0%
+pretty simple to implement because we
+ 
+
+00:13:00.300 --> 00:13:02.329 align:start position:0%
+pretty simple to implement because we
+just<00:13:00.480><c> have</c><00:13:00.660><c> to</c><00:13:00.899><c> unset</c><00:13:01.380><c> the</c><00:13:01.620><c> user</c><00:13:01.920><c> from</c><00:13:02.100><c> the</c>
+
+00:13:02.329 --> 00:13:02.339 align:start position:0%
+just have to unset the user from the
+ 
+
+00:13:02.339 --> 00:13:04.670 align:start position:0%
+just have to unset the user from the
+session<00:13:02.519><c> and</c><00:13:02.940><c> then</c><00:13:03.120><c> set</c><00:13:03.360><c> the</c><00:13:03.600><c> user</c><00:13:03.959><c> object</c><00:13:04.320><c> to</c>
+
+00:13:04.670 --> 00:13:04.680 align:start position:0%
+session and then set the user object to
+ 
+
+00:13:04.680 --> 00:13:07.310 align:start position:0%
+session and then set the user object to
+null<00:13:05.040><c> within</c><00:13:05.639><c> the</c><00:13:05.820><c> auth</c><00:13:06.060><c> class</c><00:13:06.540><c> so</c><00:13:07.019><c> we</c><00:13:07.139><c> could</c>
+
+00:13:07.310 --> 00:13:07.320 align:start position:0%
+null within the auth class so we could
+ 
+
+00:13:07.320 --> 00:13:10.009 align:start position:0%
+null within the auth class so we could
+call<00:13:07.560><c> some</c><00:13:08.160><c> sort</c><00:13:08.339><c> of</c><00:13:08.459><c> logout</c><00:13:09.000><c> method</c><00:13:09.540><c> on</c><00:13:09.839><c> the</c>
+
+00:13:10.009 --> 00:13:10.019 align:start position:0%
+call some sort of logout method on the
+ 
+
+00:13:10.019 --> 00:13:12.650 align:start position:0%
+call some sort of logout method on the
+oauth<00:13:10.440><c> class</c><00:13:10.920><c> and</c><00:13:11.399><c> implement</c><00:13:11.820><c> this</c><00:13:12.120><c> within</c>
+
+00:13:12.650 --> 00:13:12.660 align:start position:0%
+oauth class and implement this within
+ 
+
+00:13:12.660 --> 00:13:14.750 align:start position:0%
+oauth class and implement this within
+the<00:13:12.839><c> auth</c><00:13:13.079><c> class</c><00:13:13.260><c> so</c><00:13:13.560><c> let's</c><00:13:13.800><c> add</c><00:13:14.040><c> that</c><00:13:14.279><c> to</c><00:13:14.579><c> the</c>
+
+00:13:14.750 --> 00:13:14.760 align:start position:0%
+the auth class so let's add that to the
+ 
+
+00:13:14.760 --> 00:13:16.790 align:start position:0%
+the auth class so let's add that to the
+interface<00:13:15.180><c> this</c><00:13:15.720><c> is</c><00:13:15.899><c> not</c><00:13:16.079><c> going</c><00:13:16.320><c> to</c><00:13:16.500><c> return</c>
+
+00:13:16.790 --> 00:13:16.800 align:start position:0%
+interface this is not going to return
+ 
+
+00:13:16.800 --> 00:13:19.430 align:start position:0%
+interface this is not going to return
+anything<00:13:17.399><c> and</c><00:13:18.120><c> then</c><00:13:18.300><c> let's</c><00:13:18.600><c> Implement</c><00:13:19.139><c> that</c>
+
+00:13:19.430 --> 00:13:19.440 align:start position:0%
+anything and then let's Implement that
+ 
+
+00:13:19.440 --> 00:13:21.350 align:start position:0%
+anything and then let's Implement that
+in<00:13:19.860><c> our</c><00:13:20.040><c> auth</c><00:13:20.399><c> class</c>
+
+00:13:21.350 --> 00:13:21.360 align:start position:0%
+in our auth class
+ 
+
+00:13:21.360 --> 00:13:24.050 align:start position:0%
+in our auth class
+and<00:13:21.839><c> we're</c><00:13:22.019><c> simply</c><00:13:22.380><c> going</c><00:13:22.560><c> to</c><00:13:22.740><c> unset</c><00:13:23.399><c> the</c>
+
+00:13:24.050 --> 00:13:24.060 align:start position:0%
+and we're simply going to unset the
+ 
+
+00:13:24.060 --> 00:13:27.350 align:start position:0%
+and we're simply going to unset the
+session<00:13:24.440><c> user</c><00:13:25.440><c> and</c><00:13:25.920><c> we're</c><00:13:26.100><c> also</c><00:13:26.519><c> going</c><00:13:26.760><c> to</c><00:13:27.060><c> set</c>
+
+00:13:27.350 --> 00:13:27.360 align:start position:0%
+session user and we're also going to set
+ 
+
+00:13:27.360 --> 00:13:30.110 align:start position:0%
+session user and we're also going to set
+the<00:13:27.660><c> user</c><00:13:28.019><c> to</c><00:13:28.500><c> null</c><00:13:28.860><c> and</c><00:13:29.399><c> that</c><00:13:29.579><c> should</c><00:13:29.760><c> be</c><00:13:29.880><c> good</c>
+
+00:13:30.110 --> 00:13:30.120 align:start position:0%
+the user to null and that should be good
+ 
+
+00:13:30.120 --> 00:13:32.449 align:start position:0%
+the user to null and that should be good
+enough<00:13:30.300><c> let's</c><00:13:30.959><c> test</c><00:13:31.320><c> this</c><00:13:31.560><c> out</c><00:13:31.740><c> now</c><00:13:32.040><c> so</c><00:13:32.279><c> let's</c>
+
+00:13:32.449 --> 00:13:32.459 align:start position:0%
+enough let's test this out now so let's
+ 
+
+00:13:32.459 --> 00:13:34.970 align:start position:0%
+enough let's test this out now so let's
+go<00:13:32.760><c> to</c><00:13:33.060><c> the</c><00:13:33.420><c> home</c><00:13:33.720><c> page</c><00:13:34.019><c> let's</c><00:13:34.440><c> refresh</c>
+
+00:13:34.970 --> 00:13:34.980 align:start position:0%
+go to the home page let's refresh
+ 
+
+00:13:34.980 --> 00:13:37.490 align:start position:0%
+go to the home page let's refresh
+everything<00:13:35.339><c> is</c><00:13:35.700><c> working</c><00:13:36.000><c> let's</c><00:13:36.720><c> try</c><00:13:37.019><c> to</c><00:13:37.200><c> log</c>
+
+00:13:37.490 --> 00:13:37.500 align:start position:0%
+everything is working let's try to log
+ 
+
+00:13:37.500 --> 00:13:39.530 align:start position:0%
+everything is working let's try to log
+out<00:13:37.740><c> and</c><00:13:38.100><c> as</c><00:13:38.279><c> you</c><00:13:38.459><c> can</c><00:13:38.579><c> see</c><00:13:38.700><c> that</c><00:13:39.060><c> is</c><00:13:39.240><c> working</c>
+
+00:13:39.530 --> 00:13:39.540 align:start position:0%
+out and as you can see that is working
+ 
+
+00:13:39.540 --> 00:13:42.110 align:start position:0%
+out and as you can see that is working
+as<00:13:39.959><c> well</c><00:13:40.079><c> because</c><00:13:40.320><c> the</c><00:13:40.740><c> logout</c><00:13:41.160><c> action</c><00:13:41.700><c> just</c>
+
+00:13:42.110 --> 00:13:42.120 align:start position:0%
+as well because the logout action just
+ 
+
+00:13:42.120 --> 00:13:44.269 align:start position:0%
+as well because the logout action just
+makes<00:13:42.360><c> a</c><00:13:42.660><c> post</c><00:13:42.959><c> request</c><00:13:43.380><c> to</c><00:13:43.680><c> the</c><00:13:43.860><c> logout</c>
+
+00:13:44.269 --> 00:13:44.279 align:start position:0%
+makes a post request to the logout
+ 
+
+00:13:44.279 --> 00:13:46.910 align:start position:0%
+makes a post request to the logout
+endpoint<00:13:44.940><c> which</c><00:13:45.420><c> connects</c><00:13:46.019><c> to</c><00:13:46.079><c> the</c><00:13:46.500><c> logout</c>
+
+00:13:46.910 --> 00:13:46.920 align:start position:0%
+endpoint which connects to the logout
+ 
+
+00:13:46.920 --> 00:13:49.370 align:start position:0%
+endpoint which connects to the logout
+method<00:13:47.519><c> in</c><00:13:47.880><c> the</c><00:13:48.120><c> auth</c><00:13:48.360><c> controller</c><00:13:48.959><c> and</c><00:13:49.260><c> then</c>
+
+00:13:49.370 --> 00:13:49.380 align:start position:0%
+method in the auth controller and then
+ 
+
+00:13:49.380 --> 00:13:51.170 align:start position:0%
+method in the auth controller and then
+we're<00:13:49.560><c> calling</c><00:13:49.920><c> the</c><00:13:50.040><c> log</c><00:13:50.220><c> out</c><00:13:50.399><c> on</c><00:13:50.700><c> the</c><00:13:50.880><c> auth</c>
+
+00:13:51.170 --> 00:13:51.180 align:start position:0%
+we're calling the log out on the auth
+ 
+
+00:13:51.180 --> 00:13:53.930 align:start position:0%
+we're calling the log out on the auth
+class<00:13:51.660><c> which</c><00:13:52.139><c> unsets</c><00:13:52.680><c> the</c><00:13:52.920><c> session</c><00:13:53.220><c> and</c>
+
+00:13:53.930 --> 00:13:53.940 align:start position:0%
+class which unsets the session and
+ 
+
+00:13:53.940 --> 00:13:56.389 align:start position:0%
+class which unsets the session and
+clears<00:13:54.480><c> out</c><00:13:54.660><c> the</c><00:13:54.899><c> user</c><00:13:55.260><c> properly</c><00:13:55.740><c> let's</c><00:13:56.100><c> look</c>
+
+00:13:56.389 --> 00:13:56.399 align:start position:0%
+clears out the user properly let's look
+ 
+
+00:13:56.399 --> 00:13:58.790 align:start position:0%
+clears out the user properly let's look
+back<00:13:56.639><c> in</c><00:13:56.880><c> to</c><00:13:57.120><c> make</c><00:13:57.360><c> sure</c><00:13:57.540><c> that</c><00:13:57.959><c> the</c><00:13:58.260><c> login</c><00:13:58.380><c> part</c>
+
+00:13:58.790 --> 00:13:58.800 align:start position:0%
+back in to make sure that the login part
+ 
+
+00:13:58.800 --> 00:14:01.190 align:start position:0%
+back in to make sure that the login part
+still<00:13:59.220><c> works</c><00:13:59.639><c> and</c><00:14:00.000><c> sure</c><00:14:00.240><c> enough</c><00:14:00.420><c> that</c><00:14:00.899><c> works</c>
+
+00:14:01.190 --> 00:14:01.200 align:start position:0%
+still works and sure enough that works
+ 
+
+00:14:01.200 --> 00:14:02.750 align:start position:0%
+still works and sure enough that works
+as<00:14:01.320><c> well</c><00:14:01.500><c> alright</c><00:14:01.920><c> I</c><00:14:02.040><c> think</c><00:14:02.220><c> we</c><00:14:02.399><c> can</c><00:14:02.519><c> do</c>
+
+00:14:02.750 --> 00:14:02.760 align:start position:0%
+as well alright I think we can do
+ 
+
+00:14:02.760 --> 00:14:04.370 align:start position:0%
+as well alright I think we can do
+something<00:14:03.000><c> better</c><00:14:03.360><c> let's</c><00:14:03.660><c> see</c><00:14:03.899><c> what</c><00:14:04.019><c> else</c><00:14:04.200><c> we</c>
+
+00:14:04.370 --> 00:14:04.380 align:start position:0%
+something better let's see what else we
+ 
+
+00:14:04.380 --> 00:14:06.410 align:start position:0%
+something better let's see what else we
+can<00:14:04.560><c> improve</c><00:14:04.920><c> here</c><00:14:05.100><c> I</c><00:14:05.639><c> kind</c><00:14:05.700><c> of</c><00:14:05.880><c> don't</c><00:14:06.120><c> like</c>
+
+00:14:06.410 --> 00:14:06.420 align:start position:0%
+can improve here I kind of don't like
+ 
+
+00:14:06.420 --> 00:14:08.750 align:start position:0%
+can improve here I kind of don't like
+accessing<00:14:07.380><c> The</c><00:14:07.560><c> Entity</c><00:14:07.860><c> manager</c><00:14:08.399><c> and</c><00:14:08.579><c> the</c>
+
+00:14:08.750 --> 00:14:08.760 align:start position:0%
+accessing The Entity manager and the
+ 
+
+00:14:08.760 --> 00:14:11.150 align:start position:0%
+accessing The Entity manager and the
+user<00:14:09.120><c> entity</c><00:14:09.600><c> this</c><00:14:10.139><c> way</c><00:14:10.320><c> within</c><00:14:10.740><c> the</c><00:14:10.920><c> auth</c>
+
+00:14:11.150 --> 00:14:11.160 align:start position:0%
+user entity this way within the auth
+ 
+
+00:14:11.160 --> 00:14:13.310 align:start position:0%
+user entity this way within the auth
+class<00:14:11.579><c> for</c><00:14:12.120><c> the</c><00:14:12.240><c> same</c><00:14:12.360><c> reason</c><00:14:12.540><c> I</c><00:14:12.959><c> didn't</c><00:14:13.079><c> want</c>
+
+00:14:13.310 --> 00:14:13.320 align:start position:0%
+class for the same reason I didn't want
+ 
+
+00:14:13.320 --> 00:14:15.769 align:start position:0%
+class for the same reason I didn't want
+to<00:14:13.440><c> depend</c><00:14:13.860><c> on</c><00:14:14.220><c> the</c><00:14:14.399><c> user</c><00:14:14.700><c> entity</c><00:14:15.000><c> within</c><00:14:15.600><c> the</c>
+
+00:14:15.769 --> 00:14:15.779 align:start position:0%
+to depend on the user entity within the
+ 
+
+00:14:15.779 --> 00:14:17.990 align:start position:0%
+to depend on the user entity within the
+auth<00:14:16.079><c> interface</c><00:14:16.800><c> and</c><00:14:17.100><c> that's</c><00:14:17.220><c> why</c><00:14:17.459><c> we</c><00:14:17.639><c> created</c>
+
+00:14:17.990 --> 00:14:18.000 align:start position:0%
+auth interface and that's why we created
+ 
+
+00:14:18.000 --> 00:14:19.910 align:start position:0%
+auth interface and that's why we created
+the<00:14:18.300><c> user</c><00:14:18.660><c> interface</c><00:14:19.079><c> otherwise</c><00:14:19.560><c> I</c><00:14:19.800><c> could</c>
+
+00:14:19.910 --> 00:14:19.920 align:start position:0%
+the user interface otherwise I could
+ 
+
+00:14:19.920 --> 00:14:22.190 align:start position:0%
+the user interface otherwise I could
+have<00:14:20.100><c> just</c><00:14:20.279><c> returned</c><00:14:20.820><c> the</c><00:14:21.000><c> user</c><00:14:21.300><c> entity</c><00:14:21.899><c> here</c>
+
+00:14:22.190 --> 00:14:22.200 align:start position:0%
+have just returned the user entity here
+ 
+
+00:14:22.200 --> 00:14:24.050 align:start position:0%
+have just returned the user entity here
+I<00:14:22.500><c> don't</c><00:14:22.620><c> want</c><00:14:22.800><c> our</c><00:14:23.040><c> oauth</c><00:14:23.399><c> class</c><00:14:23.579><c> to</c><00:14:23.880><c> know</c>
+
+00:14:24.050 --> 00:14:24.060 align:start position:0%
+I don't want our oauth class to know
+ 
+
+00:14:24.060 --> 00:14:25.850 align:start position:0%
+I don't want our oauth class to know
+anything<00:14:24.420><c> about</c><00:14:24.839><c> the</c><00:14:25.079><c> database</c><00:14:25.500><c> or</c><00:14:25.740><c> the</c>
+
+00:14:25.850 --> 00:14:25.860 align:start position:0%
+anything about the database or the
+ 
+
+00:14:25.860 --> 00:14:27.949 align:start position:0%
+anything about the database or the
+entity<00:14:26.160><c> manager</c><00:14:26.579><c> or</c><00:14:26.760><c> entities</c><00:14:27.120><c> I</c><00:14:27.600><c> want</c><00:14:27.779><c> this</c>
+
+00:14:27.949 --> 00:14:27.959 align:start position:0%
+entity manager or entities I want this
+ 
+
+00:14:27.959 --> 00:14:30.949 align:start position:0%
+entity manager or entities I want this
+to<00:14:28.139><c> work</c><00:14:28.320><c> regardless</c><00:14:28.980><c> of</c><00:14:29.339><c> the</c><00:14:29.519><c> orm</c><00:14:30.000><c> so</c><00:14:30.540><c> instead</c>
+
+00:14:30.949 --> 00:14:30.959 align:start position:0%
+to work regardless of the orm so instead
+ 
+
+00:14:30.959 --> 00:14:33.230 align:start position:0%
+to work regardless of the orm so instead
+of<00:14:31.139><c> injecting</c><00:14:31.800><c> the</c><00:14:31.980><c> entitymanager</c><00:14:32.760><c> why</c><00:14:33.060><c> don't</c>
+
+00:14:33.230 --> 00:14:33.240 align:start position:0%
+of injecting the entitymanager why don't
+ 
+
+00:14:33.240 --> 00:14:34.970 align:start position:0%
+of injecting the entitymanager why don't
+we<00:14:33.360><c> inject</c><00:14:33.600><c> some</c><00:14:33.959><c> sort</c><00:14:34.079><c> of</c><00:14:34.200><c> class</c><00:14:34.500><c> that</c>
+
+00:14:34.970 --> 00:14:34.980 align:start position:0%
+we inject some sort of class that
+ 
+
+00:14:34.980 --> 00:14:37.850 align:start position:0%
+we inject some sort of class that
+provides<00:14:35.519><c> the</c><00:14:35.820><c> user</c><00:14:36.240><c> related</c><00:14:36.660><c> methods</c><00:14:37.500><c> What</c>
+
+00:14:37.850 --> 00:14:37.860 align:start position:0%
+provides the user related methods What
+ 
+
+00:14:37.860 --> 00:14:40.250 align:start position:0%
+provides the user related methods What
+If<00:14:38.040><c> instead</c><00:14:38.399><c> of</c><00:14:38.519><c> find</c><00:14:38.820><c> method</c><00:14:39.360><c> here</c><00:14:39.600><c> we</c><00:14:40.019><c> call</c>
+
+00:14:40.250 --> 00:14:40.260 align:start position:0%
+If instead of find method here we call
+ 
+
+00:14:40.260 --> 00:14:43.670 align:start position:0%
+If instead of find method here we call
+something<00:14:40.680><c> like</c><00:14:41.160><c> this</c><00:14:41.820><c> user</c><00:14:42.600><c> provider</c><00:14:43.199><c> and</c>
+
+00:14:43.670 --> 00:14:43.680 align:start position:0%
+something like this user provider and
+ 
+
+00:14:43.680 --> 00:14:46.610 align:start position:0%
+something like this user provider and
+then<00:14:43.860><c> get</c><00:14:44.100><c> by</c><00:14:44.339><c> ID</c><00:14:44.639><c> or</c><00:14:45.060><c> find</c><00:14:45.360><c> by</c><00:14:45.660><c> ID</c><00:14:45.899><c> and</c><00:14:46.440><c> then</c>
+
+00:14:46.610 --> 00:14:46.620 align:start position:0%
+then get by ID or find by ID and then
+ 
+
+00:14:46.620 --> 00:14:49.250 align:start position:0%
+then get by ID or find by ID and then
+within<00:14:47.100><c> the</c><00:14:47.339><c> attempt</c><00:14:47.699><c> login</c><00:14:48.060><c> method</c><00:14:48.720><c> instead</c>
+
+00:14:49.250 --> 00:14:49.260 align:start position:0%
+within the attempt login method instead
+ 
+
+00:14:49.260 --> 00:14:51.710 align:start position:0%
+within the attempt login method instead
+of<00:14:49.380><c> doing</c><00:14:49.620><c> this</c><00:14:50.040><c> we</c><00:14:50.579><c> could</c><00:14:50.699><c> do</c><00:14:50.940><c> something</c><00:14:51.240><c> like</c>
+
+00:14:51.710 --> 00:14:51.720 align:start position:0%
+of doing this we could do something like
+ 
+
+00:14:51.720 --> 00:14:55.970 align:start position:0%
+of doing this we could do something like
+this<00:14:52.620><c> user</c><00:14:53.279><c> provider</c><00:14:53.880><c> get</c><00:14:54.480><c> by</c><00:14:54.980><c> credentials</c>
+
+00:14:55.970 --> 00:14:55.980 align:start position:0%
+this user provider get by credentials
+ 
+
+00:14:55.980 --> 00:14:59.030 align:start position:0%
+this user provider get by credentials
+and<00:14:56.579><c> we</c><00:14:56.760><c> could</c><00:14:56.940><c> simply</c><00:14:57.300><c> pass</c><00:14:57.779><c> the</c><00:14:58.380><c> credentials</c>
+
+00:14:59.030 --> 00:14:59.040 align:start position:0%
+and we could simply pass the credentials
+ 
+
+00:14:59.040 --> 00:15:00.889 align:start position:0%
+and we could simply pass the credentials
+down<00:14:59.279><c> directly</c>
+
+00:15:00.889 --> 00:15:00.899 align:start position:0%
+down directly
+ 
+
+00:15:00.899 --> 00:15:03.050 align:start position:0%
+down directly
+so<00:15:01.440><c> let's</c><00:15:01.620><c> change</c><00:15:01.860><c> the</c><00:15:02.040><c> entity</c><00:15:02.339><c> manager</c><00:15:02.820><c> to</c>
+
+00:15:03.050 --> 00:15:03.060 align:start position:0%
+so let's change the entity manager to
+ 
+
+00:15:03.060 --> 00:15:05.990 align:start position:0%
+so let's change the entity manager to
+user<00:15:03.600><c> provider</c><00:15:04.380><c> and</c><00:15:04.800><c> we'll</c><00:15:05.040><c> type</c><00:15:05.279><c> in</c><00:15:05.519><c> this</c><00:15:05.760><c> to</c>
+
+00:15:05.990 --> 00:15:06.000 align:start position:0%
+user provider and we'll type in this to
+ 
+
+00:15:06.000 --> 00:15:07.970 align:start position:0%
+user provider and we'll type in this to
+a<00:15:06.240><c> new</c><00:15:06.420><c> class</c><00:15:06.660><c> that</c><00:15:07.079><c> we're</c><00:15:07.260><c> going</c><00:15:07.500><c> to</c><00:15:07.740><c> create</c>
+
+00:15:07.970 --> 00:15:07.980 align:start position:0%
+a new class that we're going to create
+ 
+
+00:15:07.980 --> 00:15:11.090 align:start position:0%
+a new class that we're going to create
+so<00:15:08.399><c> we</c><00:15:08.639><c> can</c><00:15:08.820><c> inject</c><00:15:09.240><c> maybe</c><00:15:09.600><c> user</c><00:15:10.440><c> provider</c>
+
+00:15:11.090 --> 00:15:11.100 align:start position:0%
+so we can inject maybe user provider
+ 
+
+00:15:11.100 --> 00:15:14.150 align:start position:0%
+so we can inject maybe user provider
+service<00:15:11.519><c> interface</c><00:15:12.480><c> and</c><00:15:13.139><c> let's</c><00:15:13.320><c> create</c><00:15:13.680><c> this</c>
+
+00:15:14.150 --> 00:15:14.160 align:start position:0%
+service interface and let's create this
+ 
+
+00:15:14.160 --> 00:15:16.970 align:start position:0%
+service interface and let's create this
+class<00:15:14.399><c> within</c><00:15:15.060><c> the</c><00:15:15.420><c> contracts</c><00:15:16.019><c> and</c><00:15:16.620><c> we</c><00:15:16.800><c> know</c>
+
+00:15:16.970 --> 00:15:16.980 align:start position:0%
+class within the contracts and we know
+ 
+
+00:15:16.980 --> 00:15:19.310 align:start position:0%
+class within the contracts and we know
+that<00:15:17.339><c> this</c><00:15:17.699><c> has</c><00:15:17.880><c> to</c><00:15:18.060><c> have</c><00:15:18.360><c> two</c><00:15:18.660><c> methods</c><00:15:19.139><c> so</c>
+
+00:15:19.310 --> 00:15:19.320 align:start position:0%
+that this has to have two methods so
+ 
+
+00:15:19.320 --> 00:15:21.410 align:start position:0%
+that this has to have two methods so
+let's<00:15:19.500><c> create</c><00:15:19.740><c> these</c><00:15:20.160><c> methods</c><00:15:20.639><c> first</c><00:15:20.820><c> is</c><00:15:21.120><c> get</c>
+
+00:15:21.410 --> 00:15:21.420 align:start position:0%
+let's create these methods first is get
+ 
+
+00:15:21.420 --> 00:15:24.350 align:start position:0%
+let's create these methods first is get
+by<00:15:21.660><c> ID</c><00:15:21.959><c> and</c><00:15:22.620><c> this</c><00:15:22.740><c> is</c><00:15:22.920><c> going</c><00:15:23.100><c> to</c><00:15:23.339><c> return</c><00:15:23.699><c> the</c>
+
+00:15:24.350 --> 00:15:24.360 align:start position:0%
+by ID and this is going to return the
+ 
+
+00:15:24.360 --> 00:15:26.810 align:start position:0%
+by ID and this is going to return the
+user<00:15:24.720><c> interface</c><00:15:25.260><c> let's</c><00:15:25.800><c> change</c><00:15:26.160><c> this</c><00:15:26.459><c> from</c>
+
+00:15:26.810 --> 00:15:26.820 align:start position:0%
+user interface let's change this from
+ 
+
+00:15:26.820 --> 00:15:29.870 align:start position:0%
+user interface let's change this from
+mixed<00:15:27.300><c> to</c><00:15:27.600><c> integer</c><00:15:28.260><c> and</c><00:15:28.740><c> then</c><00:15:28.920><c> we</c><00:15:29.220><c> also</c><00:15:29.519><c> have</c>
+
+00:15:29.870 --> 00:15:29.880 align:start position:0%
+mixed to integer and then we also have
+ 
+
+00:15:29.880 --> 00:15:32.810 align:start position:0%
+mixed to integer and then we also have
+the<00:15:30.240><c> get</c><00:15:30.480><c> by</c><00:15:30.720><c> credentials</c><00:15:31.560><c> and</c><00:15:32.399><c> this</c><00:15:32.579><c> will</c>
+
+00:15:32.810 --> 00:15:32.820 align:start position:0%
+the get by credentials and this will
+ 
+
+00:15:32.820 --> 00:15:35.030 align:start position:0%
+the get by credentials and this will
+also<00:15:33.060><c> return</c><00:15:33.300><c> the</c><00:15:33.839><c> user</c><00:15:34.139><c> interface</c><00:15:34.560><c> now</c><00:15:34.740><c> these</c>
+
+00:15:35.030 --> 00:15:35.040 align:start position:0%
+also return the user interface now these
+ 
+
+00:15:35.040 --> 00:15:36.650 align:start position:0%
+also return the user interface now these
+have<00:15:35.160><c> to</c><00:15:35.279><c> be</c><00:15:35.399><c> nullable</c><00:15:35.760><c> because</c><00:15:36.000><c> user</c><00:15:36.480><c> might</c>
+
+00:15:36.650 --> 00:15:36.660 align:start position:0%
+have to be nullable because user might
+ 
+
+00:15:36.660 --> 00:15:39.170 align:start position:0%
+have to be nullable because user might
+not<00:15:36.839><c> be</c><00:15:37.019><c> found</c><00:15:37.199><c> now</c><00:15:37.920><c> let's</c><00:15:38.160><c> create</c><00:15:38.399><c> the</c><00:15:38.820><c> user</c>
+
+00:15:39.170 --> 00:15:39.180 align:start position:0%
+not be found now let's create the user
+ 
+
+00:15:39.180 --> 00:15:41.449 align:start position:0%
+not be found now let's create the user
+provider<00:15:39.779><c> service</c><00:15:40.079><c> class</c><00:15:40.440><c> that</c><00:15:40.800><c> implements</c>
+
+00:15:41.449 --> 00:15:41.459 align:start position:0%
+provider service class that implements
+ 
+
+00:15:41.459 --> 00:15:44.030 align:start position:0%
+provider service class that implements
+this<00:15:42.000><c> interface</c><00:15:42.480><c> first</c><00:15:42.959><c> we</c><00:15:43.260><c> need</c><00:15:43.440><c> to</c><00:15:43.680><c> bind</c>
+
+00:15:44.030 --> 00:15:44.040 align:start position:0%
+this interface first we need to bind
+ 
+
+00:15:44.040 --> 00:15:46.610 align:start position:0%
+this interface first we need to bind
+this<00:15:44.339><c> in</c><00:15:44.639><c> our</c><00:15:44.880><c> container</c><00:15:45.540><c> so</c><00:15:45.839><c> let's</c><00:15:46.019><c> go</c><00:15:46.320><c> to</c>
+
+00:15:46.610 --> 00:15:46.620 align:start position:0%
+this in our container so let's go to
+ 
+
+00:15:46.620 --> 00:15:50.329 align:start position:0%
+this in our container so let's go to
+container<00:15:47.579><c> bindings</c><00:15:48.120><c> and</c><00:15:49.019><c> simply</c><00:15:49.440><c> duplicate</c>
+
+00:15:50.329 --> 00:15:50.339 align:start position:0%
+container bindings and simply duplicate
+ 
+
+00:15:50.339 --> 00:15:52.730 align:start position:0%
+container bindings and simply duplicate
+this<00:15:50.639><c> line</c><00:15:50.880><c> here</c><00:15:51.240><c> and</c><00:15:51.660><c> we'll</c><00:15:51.899><c> replace</c><00:15:52.199><c> auth</c>
+
+00:15:52.730 --> 00:15:52.740 align:start position:0%
+this line here and we'll replace auth
+ 
+
+00:15:52.740 --> 00:15:54.829 align:start position:0%
+this line here and we'll replace auth
+interface<00:15:53.220><c> with</c><00:15:53.579><c> the</c><00:15:53.820><c> user</c><00:15:54.180><c> provider</c><00:15:54.600><c> service</c>
+
+00:15:54.829 --> 00:15:54.839 align:start position:0%
+interface with the user provider service
+ 
+
+00:15:54.839 --> 00:15:57.470 align:start position:0%
+interface with the user provider service
+interface<00:15:55.500><c> let's</c><00:15:55.980><c> import</c><00:15:56.339><c> that</c><00:15:56.820><c> and</c><00:15:57.180><c> this</c><00:15:57.360><c> is</c>
+
+00:15:57.470 --> 00:15:57.480 align:start position:0%
+interface let's import that and this is
+ 
+
+00:15:57.480 --> 00:16:00.410 align:start position:0%
+interface let's import that and this is
+going<00:15:57.660><c> to</c><00:15:57.899><c> get</c><00:15:58.199><c> some</c><00:15:58.500><c> sort</c><00:15:58.740><c> of</c><00:15:58.920><c> user</c><00:15:59.519><c> provider</c>
+
+00:16:00.410 --> 00:16:00.420 align:start position:0%
+going to get some sort of user provider
+ 
+
+00:16:00.420 --> 00:16:03.050 align:start position:0%
+going to get some sort of user provider
+server<00:16:00.839><c> service</c><00:16:01.260><c> now</c><00:16:02.100><c> I'm</c><00:16:02.220><c> going</c><00:16:02.459><c> to</c><00:16:02.699><c> create</c>
+
+00:16:03.050 --> 00:16:03.060 align:start position:0%
+server service now I'm going to create
+ 
+
+00:16:03.060 --> 00:16:05.509 align:start position:0%
+server service now I'm going to create
+this<00:16:03.420><c> class</c><00:16:03.600><c> within</c><00:16:04.199><c> the</c><00:16:04.440><c> services</c><00:16:04.680><c> directory</c>
+
+00:16:05.509 --> 00:16:05.519 align:start position:0%
+this class within the services directory
+ 
+
+00:16:05.519 --> 00:16:07.129 align:start position:0%
+this class within the services directory
+and<00:16:05.880><c> I</c><00:16:06.000><c> want</c><00:16:06.120><c> you</c><00:16:06.240><c> to</c><00:16:06.420><c> note</c><00:16:06.600><c> that</c><00:16:06.839><c> you</c><00:16:07.019><c> don't</c>
+
+00:16:07.129 --> 00:16:07.139 align:start position:0%
+and I want you to note that you don't
+ 
+
+00:16:07.139 --> 00:16:08.870 align:start position:0%
+and I want you to note that you don't
+have<00:16:07.260><c> to</c><00:16:07.380><c> follow</c><00:16:07.560><c> the</c><00:16:07.920><c> same</c><00:16:08.100><c> structure</c><00:16:08.519><c> if</c><00:16:08.760><c> you</c>
+
+00:16:08.870 --> 00:16:08.880 align:start position:0%
+have to follow the same structure if you
+ 
+
+00:16:08.880 --> 00:16:10.790 align:start position:0%
+have to follow the same structure if you
+want<00:16:09.060><c> to</c><00:16:09.180><c> create</c><00:16:09.300><c> an</c><00:16:09.600><c> auth</c><00:16:09.779><c> directory</c><00:16:10.320><c> and</c><00:16:10.560><c> put</c>
+
+00:16:10.790 --> 00:16:10.800 align:start position:0%
+want to create an auth directory and put
+ 
+
+00:16:10.800 --> 00:16:12.769 align:start position:0%
+want to create an auth directory and put
+all<00:16:11.040><c> the</c><00:16:11.220><c> auth</c><00:16:11.459><c> related</c><00:16:11.820><c> classes</c><00:16:12.360><c> within</c>
+
+00:16:12.769 --> 00:16:12.779 align:start position:0%
+all the auth related classes within
+ 
+
+00:16:12.779 --> 00:16:15.230 align:start position:0%
+all the auth related classes within
+there<00:16:12.959><c> feel</c><00:16:13.440><c> free</c><00:16:13.620><c> to</c><00:16:13.860><c> do</c><00:16:14.040><c> so</c><00:16:14.160><c> it</c><00:16:14.579><c> is</c><00:16:14.699><c> up</c><00:16:14.880><c> to</c><00:16:15.060><c> you</c>
+
+00:16:15.230 --> 00:16:15.240 align:start position:0%
+there feel free to do so it is up to you
+ 
+
+00:16:15.240 --> 00:16:18.050 align:start position:0%
+there feel free to do so it is up to you
+and<00:16:15.600><c> mostly</c><00:16:16.019><c> down</c><00:16:16.380><c> to</c><00:16:16.620><c> preference</c><00:16:17.160><c> and</c><00:16:17.699><c> now</c><00:16:17.880><c> we</c>
+
+00:16:18.050 --> 00:16:18.060 align:start position:0%
+and mostly down to preference and now we
+ 
+
+00:16:18.060 --> 00:16:19.730 align:start position:0%
+and mostly down to preference and now we
+need<00:16:18.180><c> to</c><00:16:18.300><c> provide</c><00:16:18.600><c> the</c><00:16:18.779><c> implementations</c><00:16:19.320><c> for</c>
+
+00:16:19.730 --> 00:16:19.740 align:start position:0%
+need to provide the implementations for
+ 
+
+00:16:19.740 --> 00:16:21.769 align:start position:0%
+need to provide the implementations for
+this<00:16:19.920><c> and</c><00:16:20.100><c> for</c><00:16:20.339><c> this</c><00:16:20.519><c> we</c><00:16:20.760><c> will</c><00:16:21.000><c> need</c><00:16:21.300><c> the</c>
+
+00:16:21.769 --> 00:16:21.779 align:start position:0%
+this and for this we will need the
+ 
+
+00:16:21.779 --> 00:16:23.389 align:start position:0%
+this and for this we will need the
+entity<00:16:22.079><c> manager</c><00:16:22.560><c> because</c><00:16:22.680><c> this</c><00:16:23.040><c> user</c>
+
+00:16:23.389 --> 00:16:23.399 align:start position:0%
+entity manager because this user
+ 
+
+00:16:23.399 --> 00:16:25.610 align:start position:0%
+entity manager because this user
+provider<00:16:23.820><c> service</c><00:16:24.060><c> can</c><00:16:24.600><c> have</c><00:16:24.779><c> access</c><00:16:25.079><c> to</c><00:16:25.500><c> the</c>
+
+00:16:25.610 --> 00:16:25.620 align:start position:0%
+provider service can have access to the
+ 
+
+00:16:25.620 --> 00:16:27.470 align:start position:0%
+provider service can have access to the
+entity<00:16:25.920><c> manager</c><00:16:26.399><c> if</c><00:16:26.639><c> we</c><00:16:26.760><c> wanted</c><00:16:26.940><c> to</c><00:16:27.240><c> have</c>
+
+00:16:27.470 --> 00:16:27.480 align:start position:0%
+entity manager if we wanted to have
+ 
+
+00:16:27.480 --> 00:16:30.110 align:start position:0%
+entity manager if we wanted to have
+another<00:16:27.899><c> service</c><00:16:28.620><c> that</c><00:16:29.100><c> provides</c><00:16:29.579><c> the</c><00:16:29.760><c> user</c>
+
+00:16:30.110 --> 00:16:30.120 align:start position:0%
+another service that provides the user
+ 
+
+00:16:30.120 --> 00:16:31.610 align:start position:0%
+another service that provides the user
+that<00:16:30.420><c> doesn't</c><00:16:30.600><c> have</c><00:16:30.839><c> access</c><00:16:31.019><c> to</c><00:16:31.260><c> the</c><00:16:31.440><c> entity</c>
+
+00:16:31.610 --> 00:16:31.620 align:start position:0%
+that doesn't have access to the entity
+ 
+
+00:16:31.620 --> 00:16:33.230 align:start position:0%
+that doesn't have access to the entity
+manager<00:16:32.040><c> maybe</c><00:16:32.220><c> provides</c><00:16:32.639><c> user</c><00:16:33.060><c> from</c>
+
+00:16:33.230 --> 00:16:33.240 align:start position:0%
+manager maybe provides user from
+ 
+
+00:16:33.240 --> 00:16:34.790 align:start position:0%
+manager maybe provides user from
+something<00:16:33.480><c> else</c><00:16:33.779><c> like</c><00:16:34.019><c> a</c><00:16:34.260><c> memory</c><00:16:34.560><c> or</c>
+
+00:16:34.790 --> 00:16:34.800 align:start position:0%
+something else like a memory or
+ 
+
+00:16:34.800 --> 00:16:37.009 align:start position:0%
+something else like a memory or
+something<00:16:34.980><c> for</c><00:16:35.399><c> unit</c><00:16:35.639><c> tests</c><00:16:36.180><c> we</c><00:16:36.540><c> could</c><00:16:36.720><c> simply</c>
+
+00:16:37.009 --> 00:16:37.019 align:start position:0%
+something for unit tests we could simply
+ 
+
+00:16:37.019 --> 00:16:39.290 align:start position:0%
+something for unit tests we could simply
+create<00:16:37.320><c> user</c><00:16:37.860><c> Provider</c><00:16:38.339><c> from</c><00:16:38.579><c> memory</c><00:16:39.060><c> service</c>
+
+00:16:39.290 --> 00:16:39.300 align:start position:0%
+create user Provider from memory service
+ 
+
+00:16:39.300 --> 00:16:41.389 align:start position:0%
+create user Provider from memory service
+and<00:16:39.779><c> implement</c><00:16:40.139><c> the</c><00:16:40.320><c> same</c><00:16:40.500><c> interface</c><00:16:41.040><c> and</c>
+
+00:16:41.389 --> 00:16:41.399 align:start position:0%
+and implement the same interface and
+ 
+
+00:16:41.399 --> 00:16:43.550 align:start position:0%
+and implement the same interface and
+Define<00:16:41.639><c> these</c><00:16:42.300><c> methods</c><00:16:42.660><c> so</c><00:16:43.079><c> let's</c><00:16:43.259><c> add</c>
+
+00:16:43.550 --> 00:16:43.560 align:start position:0%
+Define these methods so let's add
+ 
+
+00:16:43.560 --> 00:16:47.090 align:start position:0%
+Define these methods so let's add
+private<00:16:44.100><c> read-only</c><00:16:44.899><c> entity</c><00:16:45.899><c> manager</c>
+
+00:16:47.090 --> 00:16:47.100 align:start position:0%
+private read-only entity manager
+ 
+
+00:16:47.100 --> 00:16:49.730 align:start position:0%
+private read-only entity manager
+and<00:16:47.759><c> we're</c><00:16:47.880><c> going</c><00:16:48.180><c> to</c><00:16:48.480><c> Simply</c><00:16:48.779><c> do</c><00:16:48.959><c> return</c><00:16:49.320><c> this</c>
+
+00:16:49.730 --> 00:16:49.740 align:start position:0%
+and we're going to Simply do return this
+ 
+
+00:16:49.740 --> 00:16:52.730 align:start position:0%
+and we're going to Simply do return this
+entity<00:16:50.220><c> manager</c><00:16:50.759><c> get</c><00:16:51.300><c> repository</c><00:16:52.079><c> and</c><00:16:52.620><c> then</c>
+
+00:16:52.730 --> 00:16:52.740 align:start position:0%
+entity manager get repository and then
+ 
+
+00:16:52.740 --> 00:16:54.769 align:start position:0%
+entity manager get repository and then
+call<00:16:52.980><c> the</c><00:16:53.160><c> find</c><00:16:53.339><c> method</c><00:16:53.820><c> on</c><00:16:53.940><c> it</c><00:16:54.120><c> or</c><00:16:54.420><c> we</c><00:16:54.600><c> could</c>
+
+00:16:54.769 --> 00:16:54.779 align:start position:0%
+call the find method on it or we could
+ 
+
+00:16:54.779 --> 00:16:57.470 align:start position:0%
+call the find method on it or we could
+also<00:16:55.139><c> call</c><00:16:55.380><c> find</c><00:16:55.740><c> method</c><00:16:56.279><c> directly</c><00:16:56.880><c> on</c><00:16:57.300><c> the</c>
+
+00:16:57.470 --> 00:16:57.480 align:start position:0%
+also call find method directly on the
+ 
+
+00:16:57.480 --> 00:17:00.110 align:start position:0%
+also call find method directly on the
+entitymanager<00:16:58.380><c> but</c><00:16:58.620><c> this</c><00:16:58.920><c> one</c><00:16:59.100><c> requires</c><00:16:59.820><c> the</c>
+
+00:17:00.110 --> 00:17:00.120 align:start position:0%
+entitymanager but this one requires the
+ 
+
+00:17:00.120 --> 00:17:01.670 align:start position:0%
+entitymanager but this one requires the
+class<00:17:00.300><c> name</c><00:17:00.540><c> to</c><00:17:00.779><c> be</c><00:17:00.899><c> passed</c><00:17:01.199><c> as</c><00:17:01.259><c> the</c><00:17:01.500><c> first</c>
+
+00:17:01.670 --> 00:17:01.680 align:start position:0%
+class name to be passed as the first
+ 
+
+00:17:01.680 --> 00:17:04.130 align:start position:0%
+class name to be passed as the first
+argument<00:17:02.040><c> so</c><00:17:02.279><c> we'll</c><00:17:02.519><c> do</c><00:17:02.759><c> user</c><00:17:03.300><c> entity</c><00:17:03.720><c> and</c>
+
+00:17:04.130 --> 00:17:04.140 align:start position:0%
+argument so we'll do user entity and
+ 
+
+00:17:04.140 --> 00:17:06.710 align:start position:0%
+argument so we'll do user entity and
+then<00:17:04.260><c> the</c><00:17:04.439><c> second</c><00:17:04.620><c> argument</c><00:17:05.040><c> is</c><00:17:05.579><c> the</c><00:17:06.059><c> user</c><00:17:06.540><c> ID</c>
+
+00:17:06.710 --> 00:17:06.720 align:start position:0%
+then the second argument is the user ID
+ 
+
+00:17:06.720 --> 00:17:09.590 align:start position:0%
+then the second argument is the user ID
+then<00:17:07.380><c> for</c><00:17:07.620><c> the</c><00:17:07.799><c> get</c><00:17:07.980><c> by</c><00:17:08.280><c> credentials</c><00:17:09.059><c> we</c><00:17:09.419><c> need</c>
+
+00:17:09.590 --> 00:17:09.600 align:start position:0%
+then for the get by credentials we need
+ 
+
+00:17:09.600 --> 00:17:12.289 align:start position:0%
+then for the get by credentials we need
+to<00:17:09.839><c> return</c><00:17:10.140><c> this</c><00:17:10.860><c> entity</c><00:17:11.220><c> manager</c><00:17:11.819><c> get</c>
+
+00:17:12.289 --> 00:17:12.299 align:start position:0%
+to return this entity manager get
+ 
+
+00:17:12.299 --> 00:17:16.010 align:start position:0%
+to return this entity manager get
+repository<00:17:13.100><c> user</c><00:17:14.100><c> entity</c><00:17:14.699><c> and</c><00:17:15.240><c> then</c><00:17:15.360><c> find</c><00:17:15.660><c> one</c>
+
+00:17:16.010 --> 00:17:16.020 align:start position:0%
+repository user entity and then find one
+ 
+
+00:17:16.020 --> 00:17:20.270 align:start position:0%
+repository user entity and then find one
+by<00:17:16.319><c> and</c><00:17:16.799><c> pass</c><00:17:17.100><c> the</c><00:17:17.520><c> email</c><00:17:18.000><c> criteria</c><00:17:18.839><c> here</c><00:17:19.380><c> now</c>
+
+00:17:20.270 --> 00:17:20.280 align:start position:0%
+by and pass the email criteria here now
+ 
+
+00:17:20.280 --> 00:17:22.010 align:start position:0%
+by and pass the email criteria here now
+one<00:17:20.579><c> other</c><00:17:20.760><c> Improvement</c><00:17:21.299><c> that</c><00:17:21.600><c> we</c><00:17:21.720><c> could</c><00:17:21.839><c> have</c>
+
+00:17:22.010 --> 00:17:22.020 align:start position:0%
+one other Improvement that we could have
+ 
+
+00:17:22.020 --> 00:17:24.470 align:start position:0%
+one other Improvement that we could have
+done<00:17:22.199><c> here</c><00:17:22.500><c> is</c><00:17:22.799><c> instead</c><00:17:23.220><c> of</c><00:17:23.280><c> using</c><00:17:23.760><c> this</c><00:17:24.120><c> array</c>
+
+00:17:24.470 --> 00:17:24.480 align:start position:0%
+done here is instead of using this array
+ 
+
+00:17:24.480 --> 00:17:27.169 align:start position:0%
+done here is instead of using this array
+and<00:17:24.839><c> accessing</c><00:17:25.319><c> the</c><00:17:25.559><c> magical</c><00:17:25.919><c> key</c><00:17:26.280><c> email</c><00:17:26.640><c> we</c>
+
+00:17:27.169 --> 00:17:27.179 align:start position:0%
+and accessing the magical key email we
+ 
+
+00:17:27.179 --> 00:17:30.409 align:start position:0%
+and accessing the magical key email we
+could<00:17:27.360><c> use</c><00:17:27.600><c> dtos</c><00:17:28.439><c> or</c><00:17:28.799><c> value</c><00:17:29.040><c> objects</c><00:17:29.760><c> for</c><00:17:30.299><c> now</c>
+
+00:17:30.409 --> 00:17:30.419 align:start position:0%
+could use dtos or value objects for now
+ 
+
+00:17:30.419 --> 00:17:32.390 align:start position:0%
+could use dtos or value objects for now
+though<00:17:30.720><c> I</c><00:17:30.960><c> want</c><00:17:31.080><c> to</c><00:17:31.200><c> stick</c><00:17:31.380><c> with</c><00:17:31.679><c> arrays</c><00:17:32.160><c> to</c>
+
+00:17:32.390 --> 00:17:32.400 align:start position:0%
+though I want to stick with arrays to
+ 
+
+00:17:32.400 --> 00:17:34.310 align:start position:0%
+though I want to stick with arrays to
+keep<00:17:32.640><c> things</c><00:17:32.880><c> simple</c><00:17:33.179><c> but</c><00:17:33.660><c> later</c><00:17:33.840><c> we</c><00:17:34.200><c> might</c>
+
+00:17:34.310 --> 00:17:34.320 align:start position:0%
+keep things simple but later we might
+ 
+
+00:17:34.320 --> 00:17:37.070 align:start position:0%
+keep things simple but later we might
+use<00:17:34.559><c> dtos</c><00:17:35.100><c> or</c><00:17:35.340><c> value</c><00:17:35.520><c> objects</c><00:17:36.120><c> depending</c><00:17:36.720><c> on</c>
+
+00:17:37.070 --> 00:17:37.080 align:start position:0%
+use dtos or value objects depending on
+ 
+
+00:17:37.080 --> 00:17:39.409 align:start position:0%
+use dtos or value objects depending on
+the<00:17:37.260><c> use</c><00:17:37.440><c> case</c><00:17:37.679><c> alright</c><00:17:38.340><c> so</c><00:17:38.640><c> let's</c><00:17:38.880><c> test</c><00:17:39.120><c> this</c>
+
+00:17:39.409 --> 00:17:39.419 align:start position:0%
+the use case alright so let's test this
+ 
+
+00:17:39.419 --> 00:17:41.390 align:start position:0%
+the use case alright so let's test this
+out<00:17:39.600><c> to</c><00:17:39.960><c> see</c><00:17:40.200><c> if</c><00:17:40.620><c> everything</c><00:17:40.860><c> is</c><00:17:41.160><c> working</c>
+
+00:17:41.390 --> 00:17:41.400 align:start position:0%
+out to see if everything is working
+ 
+
+00:17:41.400 --> 00:17:43.789 align:start position:0%
+out to see if everything is working
+let's<00:17:41.820><c> refresh</c><00:17:42.299><c> the</c><00:17:42.480><c> page</c><00:17:42.720><c> here</c><00:17:42.960><c> and</c><00:17:43.559><c> we're</c>
+
+00:17:43.789 --> 00:17:43.799 align:start position:0%
+let's refresh the page here and we're
+ 
+
+00:17:43.799 --> 00:17:46.850 align:start position:0%
+let's refresh the page here and we're
+getting<00:17:44.160><c> an</c><00:17:44.760><c> error</c><00:17:45.240><c> stating</c><00:17:45.660><c> that</c><00:17:46.080><c> no</c><00:17:46.500><c> entry</c>
+
+00:17:46.850 --> 00:17:46.860 align:start position:0%
+getting an error stating that no entry
+ 
+
+00:17:46.860 --> 00:17:49.610 align:start position:0%
+getting an error stating that no entry
+class<00:17:47.039><c> was</c><00:17:47.700><c> found</c><00:17:48.000><c> for</c><00:17:48.419><c> the</c><00:17:48.660><c> user</c><00:17:49.020><c> provider</c>
+
+00:17:49.610 --> 00:17:49.620 align:start position:0%
+class was found for the user provider
+ 
+
+00:17:49.620 --> 00:17:52.970 align:start position:0%
+class was found for the user provider
+service<00:17:50.220><c> did</c><00:17:51.059><c> I</c><00:17:51.179><c> forget</c><00:17:51.360><c> to</c><00:17:51.900><c> bind</c><00:17:52.260><c> this</c><00:17:52.559><c> in</c><00:17:52.799><c> the</c>
+
+00:17:52.970 --> 00:17:52.980 align:start position:0%
+service did I forget to bind this in the
+ 
+
+00:17:52.980 --> 00:17:56.450 align:start position:0%
+service did I forget to bind this in the
+container<00:17:53.460><c> let</c><00:17:54.299><c> me</c><00:17:54.480><c> open</c><00:17:54.780><c> the</c><00:17:55.380><c> code</c><00:17:55.620><c> go</c><00:17:56.280><c> to</c>
+
+00:17:56.450 --> 00:17:56.460 align:start position:0%
+container let me open the code go to
+ 
+
+00:17:56.460 --> 00:17:59.150 align:start position:0%
+container let me open the code go to
+container<00:17:57.120><c> bindings</c><00:17:57.660><c> and</c><00:17:58.260><c> no</c><00:17:58.440><c> we</c><00:17:58.679><c> bind</c><00:17:58.980><c> it</c>
+
+00:17:59.150 --> 00:17:59.160 align:start position:0%
+container bindings and no we bind it
+ 
+
+00:17:59.160 --> 00:18:02.450 align:start position:0%
+container bindings and no we bind it
+correctly<00:17:59.700><c> here</c><00:18:00.059><c> unless</c><00:18:00.840><c> the</c><00:18:01.320><c> user</c><00:18:01.860><c> provider</c>
+
+00:18:02.450 --> 00:18:02.460 align:start position:0%
+correctly here unless the user provider
+ 
+
+00:18:02.460 --> 00:18:04.610 align:start position:0%
+correctly here unless the user provider
+service<00:18:02.760><c> was</c><00:18:03.179><c> created</c><00:18:03.660><c> under</c><00:18:04.020><c> a</c><00:18:04.440><c> different</c>
+
+00:18:04.610 --> 00:18:04.620 align:start position:0%
+service was created under a different
+ 
+
+00:18:04.620 --> 00:18:06.890 align:start position:0%
+service was created under a different
+directory<00:18:05.460><c> for</c><00:18:05.820><c> some</c><00:18:06.000><c> reason</c><00:18:06.179><c> let's</c><00:18:06.660><c> open</c>
+
+00:18:06.890 --> 00:18:06.900 align:start position:0%
+directory for some reason let's open
+ 
+
+00:18:06.900 --> 00:18:09.710 align:start position:0%
+directory for some reason let's open
+this<00:18:07.320><c> Services</c><00:18:08.100><c> yeah</c><00:18:08.940><c> it</c><00:18:09.179><c> doesn't</c><00:18:09.360><c> have</c>
+
+00:18:09.710 --> 00:18:09.720 align:start position:0%
+this Services yeah it doesn't have
+ 
+
+00:18:09.720 --> 00:18:11.510 align:start position:0%
+this Services yeah it doesn't have
+services<00:18:10.200><c> in</c><00:18:10.620><c> there</c><00:18:10.740><c> so</c><00:18:10.980><c> where</c><00:18:11.160><c> was</c><00:18:11.340><c> it</c>
+
+00:18:11.510 --> 00:18:11.520 align:start position:0%
+services in there so where was it
+ 
+
+00:18:11.520 --> 00:18:14.390 align:start position:0%
+services in there so where was it
+created<00:18:11.820><c> was</c><00:18:12.179><c> created</c><00:18:12.600><c> under</c><00:18:12.960><c> configs</c><00:18:13.919><c> so</c>
+
+00:18:14.390 --> 00:18:14.400 align:start position:0%
+created was created under configs so
+ 
+
+00:18:14.400 --> 00:18:17.090 align:start position:0%
+created was created under configs so
+container<00:18:15.120><c> yeah</c><00:18:15.480><c> so</c><00:18:15.840><c> it</c><00:18:16.020><c> created</c><00:18:16.380><c> it</c><00:18:16.559><c> here</c><00:18:16.799><c> I</c>
+
+00:18:17.090 --> 00:18:17.100 align:start position:0%
+container yeah so it created it here I
+ 
+
+00:18:17.100 --> 00:18:19.610 align:start position:0%
+container yeah so it created it here I
+probably<00:18:17.340><c> messed</c><00:18:17.880><c> up</c><00:18:17.940><c> the</c><00:18:18.299><c> creation</c><00:18:18.720><c> in</c><00:18:19.380><c> the</c>
+
+00:18:19.610 --> 00:18:19.620 align:start position:0%
+probably messed up the creation in the
+ 
+
+00:18:19.620 --> 00:18:21.590 align:start position:0%
+probably messed up the creation in the
+dialog<00:18:20.160><c> that</c><00:18:20.460><c> popped</c><00:18:20.820><c> up</c><00:18:20.880><c> here</c><00:18:21.179><c> probably</c>
+
+00:18:21.590 --> 00:18:21.600 align:start position:0%
+dialog that popped up here probably
+ 
+
+00:18:21.600 --> 00:18:23.810 align:start position:0%
+dialog that popped up here probably
+selected<00:18:22.200><c> the</c><00:18:22.440><c> wrong</c><00:18:22.679><c> uh</c><00:18:22.980><c> directory</c><00:18:23.640><c> or</c>
+
+00:18:23.810 --> 00:18:23.820 align:start position:0%
+selected the wrong uh directory or
+ 
+
+00:18:23.820 --> 00:18:25.970 align:start position:0%
+selected the wrong uh directory or
+something<00:18:24.000><c> so</c><00:18:24.660><c> let's</c><00:18:24.780><c> move</c><00:18:25.020><c> this</c><00:18:25.260><c> here</c><00:18:25.500><c> let's</c>
+
+00:18:25.970 --> 00:18:25.980 align:start position:0%
+something so let's move this here let's
+ 
+
+00:18:25.980 --> 00:18:28.430 align:start position:0%
+something so let's move this here let's
+delete<00:18:26.280><c> this</c><00:18:26.700><c> directory</c><00:18:27.179><c> and</c><00:18:27.660><c> I</c><00:18:27.900><c> think</c><00:18:28.080><c> that</c>
+
+00:18:28.430 --> 00:18:28.440 align:start position:0%
+delete this directory and I think that
+ 
+
+00:18:28.440 --> 00:18:30.230 align:start position:0%
+delete this directory and I think that
+should<00:18:28.679><c> fix</c><00:18:28.919><c> it</c><00:18:29.160><c> let's</c><00:18:29.400><c> refresh</c><00:18:29.820><c> the</c><00:18:30.000><c> page</c>
+
+00:18:30.230 --> 00:18:30.240 align:start position:0%
+should fix it let's refresh the page
+ 
+
+00:18:30.240 --> 00:18:32.870 align:start position:0%
+should fix it let's refresh the page
+yeah<00:18:30.660><c> and</c><00:18:31.140><c> now</c><00:18:31.500><c> we're</c><00:18:31.679><c> good</c><00:18:31.860><c> let's</c><00:18:32.280><c> log</c><00:18:32.580><c> out</c>
+
+00:18:32.870 --> 00:18:32.880 align:start position:0%
+yeah and now we're good let's log out
+ 
+
+00:18:32.880 --> 00:18:36.409 align:start position:0%
+yeah and now we're good let's log out
+that<00:18:33.720><c> works</c><00:18:34.200><c> let's</c><00:18:34.620><c> log</c><00:18:34.919><c> back</c><00:18:35.280><c> in</c><00:18:35.520><c> and</c><00:18:36.240><c> that</c>
+
+00:18:36.409 --> 00:18:36.419 align:start position:0%
+that works let's log back in and that
+ 
+
+00:18:36.419 --> 00:18:38.390 align:start position:0%
+that works let's log back in and that
+works<00:18:36.780><c> as</c><00:18:36.900><c> well</c><00:18:37.080><c> alright</c><00:18:37.620><c> so</c><00:18:37.860><c> I</c><00:18:37.980><c> think</c><00:18:38.100><c> we've</c>
+
+00:18:38.390 --> 00:18:38.400 align:start position:0%
+works as well alright so I think we've
+ 
+
+00:18:38.400 --> 00:18:40.310 align:start position:0%
+works as well alright so I think we've
+done<00:18:38.580><c> some</c><00:18:38.820><c> good</c><00:18:39.000><c> refactoring</c><00:18:39.720><c> here</c><00:18:40.020><c> but</c>
+
+00:18:40.310 --> 00:18:40.320 align:start position:0%
+done some good refactoring here but
+ 
+
+00:18:40.320 --> 00:18:42.529 align:start position:0%
+done some good refactoring here but
+we're<00:18:40.559><c> not</c><00:18:40.799><c> done</c><00:18:41.100><c> yet</c><00:18:41.400><c> we'll</c><00:18:41.880><c> do</c><00:18:42.120><c> some</c><00:18:42.299><c> more</c>
+
+00:18:42.529 --> 00:18:42.539 align:start position:0%
+we're not done yet we'll do some more
+ 
+
+00:18:42.539 --> 00:18:44.510 align:start position:0%
+we're not done yet we'll do some more
+refactoring<00:18:43.200><c> in</c><00:18:43.500><c> the</c><00:18:43.679><c> next</c><00:18:43.799><c> lesson</c><00:18:44.220><c> I</c><00:18:44.460><c> don't</c>
+
+00:18:44.510 --> 00:18:44.520 align:start position:0%
+refactoring in the next lesson I don't
+ 
+
+00:18:44.520 --> 00:18:46.490 align:start position:0%
+refactoring in the next lesson I don't
+like<00:18:44.700><c> accessing</c><00:18:45.299><c> the</c><00:18:45.600><c> sessions</c><00:18:45.960><c> this</c><00:18:46.380><c> way</c>
+
+00:18:46.490 --> 00:18:46.500 align:start position:0%
+like accessing the sessions this way
+ 
+
+00:18:46.500 --> 00:18:49.130 align:start position:0%
+like accessing the sessions this way
+within<00:18:46.860><c> our</c><00:18:46.980><c> our</c><00:18:47.640><c> OS</c><00:18:48.299><c> class</c><00:18:48.480><c> I</c><00:18:48.840><c> don't</c><00:18:48.960><c> like</c>
+
+00:18:49.130 --> 00:18:49.140 align:start position:0%
+within our our OS class I don't like
+ 
+
+00:18:49.140 --> 00:18:51.529 align:start position:0%
+within our our OS class I don't like
+accessing<00:18:49.919><c> the</c><00:18:50.100><c> sessions</c><00:18:50.400><c> directly</c><00:18:51.059><c> using</c>
+
+00:18:51.529 --> 00:18:51.539 align:start position:0%
+accessing the sessions directly using
+ 
+
+00:18:51.539 --> 00:18:53.450 align:start position:0%
+accessing the sessions directly using
+the<00:18:51.720><c> session</c><00:18:51.900><c> super</c><00:18:52.440><c> Global</c><00:18:52.919><c> it</c><00:18:53.220><c> would</c><00:18:53.340><c> be</c>
+
+00:18:53.450 --> 00:18:53.460 align:start position:0%
+the session super Global it would be
+ 
+
+00:18:53.460 --> 00:18:55.010 align:start position:0%
+the session super Global it would be
+better<00:18:53.640><c> if</c><00:18:53.880><c> we</c><00:18:54.000><c> had</c><00:18:54.179><c> some</c><00:18:54.480><c> sort</c><00:18:54.660><c> of</c><00:18:54.780><c> simple</c>
+
+00:18:55.010 --> 00:18:55.020 align:start position:0%
+better if we had some sort of simple
+ 
+
+00:18:55.020 --> 00:18:57.409 align:start position:0%
+better if we had some sort of simple
+obstruction<00:18:55.500><c> around</c><00:18:56.160><c> the</c><00:18:56.460><c> sessions</c><00:18:56.880><c> so</c><00:18:57.240><c> that</c>
+
+00:18:57.409 --> 00:18:57.419 align:start position:0%
+obstruction around the sessions so that
+ 
+
+00:18:57.419 --> 00:18:59.090 align:start position:0%
+obstruction around the sessions so that
+we<00:18:57.600><c> could</c><00:18:57.720><c> inject</c><00:18:58.020><c> the</c><00:18:58.260><c> session</c><00:18:58.500><c> provider</c>
+
+00:18:59.090 --> 00:18:59.100 align:start position:0%
+we could inject the session provider
+ 
+
+00:18:59.100 --> 00:19:01.130 align:start position:0%
+we could inject the session provider
+within<00:18:59.520><c> the</c><00:18:59.640><c> Constructor</c><00:19:00.000><c> anywhere</c><00:19:00.720><c> we</c><00:19:00.960><c> need</c>
+
+00:19:01.130 --> 00:19:01.140 align:start position:0%
+within the Constructor anywhere we need
+ 
+
+00:19:01.140 --> 00:19:03.049 align:start position:0%
+within the Constructor anywhere we need
+the<00:19:01.320><c> sessions</c><00:19:01.620><c> so</c><00:19:02.220><c> thank</c><00:19:02.460><c> you</c><00:19:02.580><c> so</c><00:19:02.700><c> much</c><00:19:02.820><c> for</c>
+
+00:19:03.049 --> 00:19:03.059 align:start position:0%
+the sessions so thank you so much for
+ 
+
+00:19:03.059 --> 00:19:04.730 align:start position:0%
+the sessions so thank you so much for
+watching<00:19:03.360><c> if</c><00:19:03.539><c> you</c><00:19:03.720><c> like</c><00:19:03.900><c> my</c><00:19:04.140><c> content</c><00:19:04.440><c> please</c>
+
+00:19:04.730 --> 00:19:04.740 align:start position:0%
+watching if you like my content please
+ 
+
+00:19:04.740 --> 00:19:06.470 align:start position:0%
+watching if you like my content please
+hit<00:19:04.919><c> the</c><00:19:05.100><c> like</c><00:19:05.280><c> button</c><00:19:05.580><c> and</c><00:19:05.820><c> subscribe</c><00:19:06.179><c> to</c><00:19:06.299><c> the</c>
+
+00:19:06.470 --> 00:19:06.480 align:start position:0%
+hit the like button and subscribe to the
+ 
+
+00:19:06.480 --> 00:19:08.150 align:start position:0%
+hit the like button and subscribe to the
+channel<00:19:06.600><c> if</c><00:19:06.960><c> you</c><00:19:07.080><c> haven't</c><00:19:07.260><c> already</c><00:19:07.559><c> done</c><00:19:07.980><c> so</c>
+
+00:19:08.150 --> 00:19:08.160 align:start position:0%
+channel if you haven't already done so
+ 
+
+00:19:08.160 --> 00:19:11.480 align:start position:0%
+channel if you haven't already done so
+I'll<00:19:08.580><c> see</c><00:19:08.820><c> you</c><00:19:08.940><c> in</c><00:19:09.059><c> the</c><00:19:09.179><c> next</c><00:19:09.299><c> one</c>
+

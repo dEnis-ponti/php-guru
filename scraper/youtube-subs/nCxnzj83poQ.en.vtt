@@ -1,0 +1,4216 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.359 --> 00:00:07.190 align:start position:0%
+ 
+magic<00:00:05.759><c> methods</c><00:00:06.160><c> are</c><00:00:06.319><c> special</c><00:00:06.640><c> methods</c><00:00:07.040><c> that</c>
+
+00:00:07.190 --> 00:00:07.200 align:start position:0%
+magic methods are special methods that
+ 
+
+00:00:07.200 --> 00:00:09.509 align:start position:0%
+magic methods are special methods that
+override<00:00:07.759><c> php's</c><00:00:08.320><c> default</c><00:00:08.639><c> behavior</c><00:00:09.280><c> when</c>
+
+00:00:09.509 --> 00:00:09.519 align:start position:0%
+override php's default behavior when
+ 
+
+00:00:09.519 --> 00:00:11.589 align:start position:0%
+override php's default behavior when
+certain<00:00:09.920><c> event</c><00:00:10.240><c> or</c><00:00:10.480><c> action</c><00:00:10.800><c> is</c><00:00:10.960><c> performed</c><00:00:11.440><c> on</c>
+
+00:00:11.589 --> 00:00:11.599 align:start position:0%
+certain event or action is performed on
+ 
+
+00:00:11.599 --> 00:00:11.830 align:start position:0%
+certain event or action is performed on
+an
+
+00:00:11.830 --> 00:00:11.840 align:start position:0%
+an
+ 
+
+00:00:11.840 --> 00:00:14.390 align:start position:0%
+an
+object<00:00:12.240><c> there</c><00:00:12.559><c> are</c><00:00:12.719><c> about</c><00:00:13.120><c> 17</c><00:00:13.679><c> magic</c><00:00:14.000><c> methods</c>
+
+00:00:14.390 --> 00:00:14.400 align:start position:0%
+object there are about 17 magic methods
+ 
+
+00:00:14.400 --> 00:00:16.470 align:start position:0%
+object there are about 17 magic methods
+available<00:00:14.880><c> currently</c><00:00:15.280><c> in</c><00:00:15.360><c> php</c><00:00:16.000><c> and</c><00:00:16.080><c> they</c><00:00:16.320><c> all</c>
+
+00:00:16.470 --> 00:00:16.480 align:start position:0%
+available currently in php and they all
+ 
+
+00:00:16.480 --> 00:00:18.310 align:start position:0%
+available currently in php and they all
+begin<00:00:16.880><c> with</c><00:00:17.039><c> double</c><00:00:17.440><c> underscores</c><00:00:18.000><c> and</c><00:00:18.080><c> you've</c>
+
+00:00:18.310 --> 00:00:18.320 align:start position:0%
+begin with double underscores and you've
+ 
+
+00:00:18.320 --> 00:00:19.670 align:start position:0%
+begin with double underscores and you've
+already<00:00:18.720><c> seen</c><00:00:18.960><c> couple</c><00:00:19.279><c> of</c><00:00:19.359><c> them</c>
+
+00:00:19.670 --> 00:00:19.680 align:start position:0%
+already seen couple of them
+ 
+
+00:00:19.680 --> 00:00:21.349 align:start position:0%
+already seen couple of them
+in<00:00:19.840><c> this</c><00:00:20.080><c> course</c><00:00:20.480><c> like</c><00:00:20.720><c> construct</c><00:00:21.279><c> and</c>
+
+00:00:21.349 --> 00:00:21.359 align:start position:0%
+in this course like construct and
+ 
+
+00:00:21.359 --> 00:00:23.189 align:start position:0%
+in this course like construct and
+destruct<00:00:21.920><c> and</c><00:00:22.080><c> we're</c><00:00:22.240><c> not</c><00:00:22.480><c> going</c><00:00:22.720><c> to</c><00:00:22.880><c> cover</c>
+
+00:00:23.189 --> 00:00:23.199 align:start position:0%
+destruct and we're not going to cover
+ 
+
+00:00:23.199 --> 00:00:24.870 align:start position:0%
+destruct and we're not going to cover
+the<00:00:23.359><c> constructor</c><00:00:23.920><c> and</c><00:00:24.000><c> destructor</c><00:00:24.640><c> in</c><00:00:24.720><c> this</c>
+
+00:00:24.870 --> 00:00:24.880 align:start position:0%
+the constructor and destructor in this
+ 
+
+00:00:24.880 --> 00:00:26.310 align:start position:0%
+the constructor and destructor in this
+lesson<00:00:25.199><c> but</c><00:00:25.359><c> i</c><00:00:25.439><c> will</c><00:00:25.599><c> leave</c><00:00:25.760><c> the</c><00:00:25.920><c> link</c><00:00:26.160><c> in</c><00:00:26.240><c> the</c>
+
+00:00:26.310 --> 00:00:26.320 align:start position:0%
+lesson but i will leave the link in the
+ 
+
+00:00:26.320 --> 00:00:27.830 align:start position:0%
+lesson but i will leave the link in the
+description<00:00:26.800><c> for</c><00:00:26.960><c> that</c><00:00:27.119><c> lesson</c><00:00:27.519><c> if</c><00:00:27.599><c> you</c><00:00:27.680><c> want</c>
+
+00:00:27.830 --> 00:00:27.840 align:start position:0%
+description for that lesson if you want
+ 
+
+00:00:27.840 --> 00:00:29.429 align:start position:0%
+description for that lesson if you want
+to<00:00:28.000><c> check</c><00:00:28.240><c> it</c><00:00:28.320><c> out</c><00:00:28.480><c> or</c><00:00:28.640><c> you</c><00:00:28.720><c> could</c><00:00:28.880><c> find</c><00:00:29.199><c> it</c><00:00:29.359><c> in</c>
+
+00:00:29.429 --> 00:00:29.439 align:start position:0%
+to check it out or you could find it in
+ 
+
+00:00:29.439 --> 00:00:31.750 align:start position:0%
+to check it out or you could find it in
+this<00:00:29.679><c> playlist</c><00:00:30.160><c> php</c><00:00:30.720><c> reserves</c><00:00:31.119><c> any</c><00:00:31.359><c> methods</c>
+
+00:00:31.750 --> 00:00:31.760 align:start position:0%
+this playlist php reserves any methods
+ 
+
+00:00:31.760 --> 00:00:33.910 align:start position:0%
+this playlist php reserves any methods
+defined<00:00:32.239><c> with</c><00:00:32.399><c> double</c><00:00:32.800><c> underscores</c><00:00:33.520><c> so</c><00:00:33.680><c> it</c><00:00:33.840><c> is</c>
+
+00:00:33.910 --> 00:00:33.920 align:start position:0%
+defined with double underscores so it is
+ 
+
+00:00:33.920 --> 00:00:35.750 align:start position:0%
+defined with double underscores so it is
+not<00:00:34.160><c> recommended</c><00:00:34.719><c> to</c><00:00:34.880><c> define</c><00:00:35.280><c> your</c><00:00:35.520><c> own</c>
+
+00:00:35.750 --> 00:00:35.760 align:start position:0%
+not recommended to define your own
+ 
+
+00:00:35.760 --> 00:00:37.510 align:start position:0%
+not recommended to define your own
+methods<00:00:36.079><c> by</c><00:00:36.320><c> prefixing</c><00:00:36.800><c> them</c><00:00:36.960><c> with</c><00:00:37.120><c> double</c>
+
+00:00:37.510 --> 00:00:37.520 align:start position:0%
+methods by prefixing them with double
+ 
+
+00:00:37.520 --> 00:00:39.350 align:start position:0%
+methods by prefixing them with double
+underscores<00:00:38.079><c> unless</c><00:00:38.399><c> you</c><00:00:38.559><c> want</c><00:00:38.719><c> to</c><00:00:38.879><c> override</c>
+
+00:00:39.350 --> 00:00:39.360 align:start position:0%
+underscores unless you want to override
+ 
+
+00:00:39.360 --> 00:00:41.590 align:start position:0%
+underscores unless you want to override
+php's<00:00:40.000><c> magic</c><00:00:40.399><c> method</c><00:00:40.800><c> we'll</c><00:00:40.960><c> cover</c><00:00:41.280><c> most</c><00:00:41.520><c> of</c>
+
+00:00:41.590 --> 00:00:41.600 align:start position:0%
+php's magic method we'll cover most of
+ 
+
+00:00:41.600 --> 00:00:43.350 align:start position:0%
+php's magic method we'll cover most of
+the<00:00:41.760><c> magic</c><00:00:42.079><c> methods</c><00:00:42.480><c> in</c><00:00:42.640><c> this</c><00:00:42.800><c> lesson</c><00:00:43.200><c> but</c>
+
+00:00:43.350 --> 00:00:43.360 align:start position:0%
+the magic methods in this lesson but
+ 
+
+00:00:43.360 --> 00:00:44.950 align:start position:0%
+the magic methods in this lesson but
+we're<00:00:43.600><c> not</c><00:00:43.840><c> going</c><00:00:44.000><c> to</c><00:00:44.160><c> cover</c><00:00:44.480><c> all</c><00:00:44.640><c> of</c><00:00:44.719><c> them</c>
+
+00:00:44.950 --> 00:00:44.960 align:start position:0%
+we're not going to cover all of them
+ 
+
+00:00:44.960 --> 00:00:46.630 align:start position:0%
+we're not going to cover all of them
+because<00:00:45.280><c> some</c><00:00:45.440><c> of</c><00:00:45.600><c> them</c><00:00:45.760><c> require</c><00:00:46.320><c> certain</c>
+
+00:00:46.630 --> 00:00:46.640 align:start position:0%
+because some of them require certain
+ 
+
+00:00:46.640 --> 00:00:48.470 align:start position:0%
+because some of them require certain
+topics<00:00:47.039><c> that</c><00:00:47.200><c> we</c><00:00:47.360><c> haven't</c><00:00:47.680><c> covered</c><00:00:48.079><c> yet</c>
+
+00:00:48.470 --> 00:00:48.480 align:start position:0%
+topics that we haven't covered yet
+ 
+
+00:00:48.480 --> 00:00:50.310 align:start position:0%
+topics that we haven't covered yet
+so<00:00:48.640><c> let's</c><00:00:48.879><c> start</c><00:00:49.200><c> with</c><00:00:49.360><c> the</c><00:00:49.520><c> get</c><00:00:49.840><c> and</c><00:00:50.079><c> set</c>
+
+00:00:50.310 --> 00:00:50.320 align:start position:0%
+so let's start with the get and set
+ 
+
+00:00:50.320 --> 00:00:51.910 align:start position:0%
+so let's start with the get and set
+magic<00:00:50.719><c> methods</c><00:00:51.120><c> and</c><00:00:51.280><c> these</c><00:00:51.520><c> are</c><00:00:51.680><c> also</c>
+
+00:00:51.910 --> 00:00:51.920 align:start position:0%
+magic methods and these are also
+ 
+
+00:00:51.920 --> 00:00:53.990 align:start position:0%
+magic methods and these are also
+sometimes<00:00:52.480><c> called</c><00:00:52.800><c> magic</c><00:00:53.199><c> getter</c><00:00:53.520><c> and</c><00:00:53.680><c> setter</c>
+
+00:00:53.990 --> 00:00:54.000 align:start position:0%
+sometimes called magic getter and setter
+ 
+
+00:00:54.000 --> 00:00:56.069 align:start position:0%
+sometimes called magic getter and setter
+methods<00:00:54.480><c> the</c><00:00:54.559><c> magic</c><00:00:54.960><c> get</c><00:00:55.199><c> method</c><00:00:55.520><c> gets</c><00:00:55.840><c> called</c>
+
+00:00:56.069 --> 00:00:56.079 align:start position:0%
+methods the magic get method gets called
+ 
+
+00:00:56.079 --> 00:00:57.590 align:start position:0%
+methods the magic get method gets called
+whenever<00:00:56.480><c> you</c><00:00:56.640><c> try</c><00:00:56.879><c> to</c><00:00:57.039><c> access</c><00:00:57.520><c> a</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+whenever you try to access a
+ 
+
+00:00:57.600 --> 00:00:59.830 align:start position:0%
+whenever you try to access a
+non-existing<00:00:58.320><c> or</c><00:00:58.480><c> inaccessible</c><00:00:59.199><c> property</c><00:00:59.680><c> on</c>
+
+00:00:59.830 --> 00:00:59.840 align:start position:0%
+non-existing or inaccessible property on
+ 
+
+00:00:59.840 --> 00:01:00.470 align:start position:0%
+non-existing or inaccessible property on
+an<00:01:00.000><c> object</c>
+
+00:01:00.470 --> 00:01:00.480 align:start position:0%
+an object
+ 
+
+00:01:00.480 --> 00:01:02.310 align:start position:0%
+an object
+and<00:01:00.640><c> the</c><00:01:00.800><c> magic</c><00:01:01.199><c> setter</c><00:01:01.520><c> method</c><00:01:01.840><c> gets</c><00:01:02.079><c> called</c>
+
+00:01:02.310 --> 00:01:02.320 align:start position:0%
+and the magic setter method gets called
+ 
+
+00:01:02.320 --> 00:01:04.469 align:start position:0%
+and the magic setter method gets called
+whenever<00:01:02.719><c> you</c><00:01:02.800><c> try</c><00:01:03.039><c> to</c><00:01:03.199><c> assign</c><00:01:03.600><c> a</c><00:01:03.680><c> value</c><00:01:04.080><c> to</c><00:01:04.320><c> an</c>
+
+00:01:04.469 --> 00:01:04.479 align:start position:0%
+whenever you try to assign a value to an
+ 
+
+00:01:04.479 --> 00:01:06.630 align:start position:0%
+whenever you try to assign a value to an
+undefined<00:01:05.040><c> or</c><00:01:05.199><c> inaccessible</c><00:01:05.920><c> property</c><00:01:06.479><c> so</c>
+
+00:01:06.630 --> 00:01:06.640 align:start position:0%
+undefined or inaccessible property so
+ 
+
+00:01:06.640 --> 00:01:08.230 align:start position:0%
+undefined or inaccessible property so
+for<00:01:06.799><c> example</c><00:01:07.200><c> if</c><00:01:07.280><c> we</c><00:01:07.439><c> try</c><00:01:07.760><c> to</c>
+
+00:01:08.230 --> 00:01:08.240 align:start position:0%
+for example if we try to
+ 
+
+00:01:08.240 --> 00:01:10.469 align:start position:0%
+for example if we try to
+access<00:01:08.720><c> a</c><00:01:08.799><c> property</c><00:01:09.280><c> that</c><00:01:09.439><c> does</c><00:01:09.680><c> not</c><00:01:09.840><c> exist</c><00:01:10.320><c> on</c>
+
+00:01:10.469 --> 00:01:10.479 align:start position:0%
+access a property that does not exist on
+ 
+
+00:01:10.479 --> 00:01:12.950 align:start position:0%
+access a property that does not exist on
+an<00:01:10.640><c> invoice</c><00:01:11.200><c> object</c><00:01:11.600><c> and</c><00:01:11.760><c> we</c><00:01:11.920><c> run</c><00:01:12.159><c> the</c><00:01:12.320><c> code</c><00:01:12.799><c> we</c>
+
+00:01:12.950 --> 00:01:12.960 align:start position:0%
+an invoice object and we run the code we
+ 
+
+00:01:12.960 --> 00:01:15.030 align:start position:0%
+an invoice object and we run the code we
+get<00:01:13.200><c> this</c><00:01:13.439><c> undefined</c><00:01:13.920><c> property</c><00:01:14.400><c> warning</c><00:01:14.880><c> we</c>
+
+00:01:15.030 --> 00:01:15.040 align:start position:0%
+get this undefined property warning we
+ 
+
+00:01:15.040 --> 00:01:17.429 align:start position:0%
+get this undefined property warning we
+can<00:01:15.280><c> hook</c><00:01:15.520><c> into</c><00:01:15.840><c> this</c><00:01:16.080><c> event</c><00:01:16.400><c> by</c><00:01:16.720><c> defining</c><00:01:17.280><c> the</c>
+
+00:01:17.429 --> 00:01:17.439 align:start position:0%
+can hook into this event by defining the
+ 
+
+00:01:17.439 --> 00:01:18.149 align:start position:0%
+can hook into this event by defining the
+magic
+
+00:01:18.149 --> 00:01:18.159 align:start position:0%
+magic
+ 
+
+00:01:18.159 --> 00:01:20.070 align:start position:0%
+magic
+get<00:01:18.400><c> method</c><00:01:18.880><c> and</c><00:01:19.040><c> if</c><00:01:19.119><c> we</c><00:01:19.360><c> type</c><00:01:19.600><c> in</c><00:01:19.759><c> double</c>
+
+00:01:20.070 --> 00:01:20.080 align:start position:0%
+get method and if we type in double
+ 
+
+00:01:20.080 --> 00:01:23.109 align:start position:0%
+get method and if we type in double
+underscore<00:01:20.720><c> in</c><00:01:21.040><c> phpstorm</c><00:01:22.000><c> ide</c><00:01:22.560><c> it</c><00:01:22.640><c> will</c><00:01:22.880><c> give</c>
+
+00:01:23.109 --> 00:01:23.119 align:start position:0%
+underscore in phpstorm ide it will give
+ 
+
+00:01:23.119 --> 00:01:25.190 align:start position:0%
+underscore in phpstorm ide it will give
+us<00:01:23.280><c> all</c><00:01:23.439><c> the</c><00:01:23.520><c> available</c><00:01:24.080><c> magic</c><00:01:24.479><c> methods</c><00:01:25.040><c> and</c>
+
+00:01:25.190 --> 00:01:25.200 align:start position:0%
+us all the available magic methods and
+ 
+
+00:01:25.200 --> 00:01:26.070 align:start position:0%
+us all the available magic methods and
+we'll<00:01:25.520><c> pick</c><00:01:25.759><c> the</c>
+
+00:01:26.070 --> 00:01:26.080 align:start position:0%
+we'll pick the
+ 
+
+00:01:26.080 --> 00:01:28.390 align:start position:0%
+we'll pick the
+magic<00:01:26.560><c> get</c><00:01:26.880><c> for</c><00:01:27.119><c> this</c><00:01:27.360><c> example</c><00:01:27.920><c> and</c><00:01:28.080><c> he</c><00:01:28.159><c> gets</c>
+
+00:01:28.390 --> 00:01:28.400 align:start position:0%
+magic get for this example and he gets
+ 
+
+00:01:28.400 --> 00:01:29.910 align:start position:0%
+magic get for this example and he gets
+the<00:01:28.560><c> name</c><00:01:28.720><c> of</c><00:01:28.880><c> the</c><00:01:28.960><c> property</c><00:01:29.360><c> that</c><00:01:29.520><c> is</c><00:01:29.680><c> being</c>
+
+00:01:29.910 --> 00:01:29.920 align:start position:0%
+the name of the property that is being
+ 
+
+00:01:29.920 --> 00:01:31.990 align:start position:0%
+the name of the property that is being
+accessed<00:01:30.400><c> as</c><00:01:30.560><c> the</c><00:01:30.799><c> argument</c><00:01:31.360><c> and</c><00:01:31.520><c> then</c><00:01:31.680><c> we</c><00:01:31.840><c> can</c>
+
+00:01:31.990 --> 00:01:32.000 align:start position:0%
+accessed as the argument and then we can
+ 
+
+00:01:32.000 --> 00:01:33.830 align:start position:0%
+accessed as the argument and then we can
+simply<00:01:32.400><c> var</c><00:01:32.640><c> dump</c><00:01:32.960><c> here</c>
+
+00:01:33.830 --> 00:01:33.840 align:start position:0%
+simply var dump here
+ 
+
+00:01:33.840 --> 00:01:35.990 align:start position:0%
+simply var dump here
+name<00:01:34.159><c> and</c><00:01:34.320><c> if</c><00:01:34.479><c> we</c><00:01:34.560><c> run</c><00:01:34.799><c> the</c><00:01:34.960><c> code</c><00:01:35.280><c> again</c><00:01:35.680><c> we</c><00:01:35.840><c> see</c>
+
+00:01:35.990 --> 00:01:36.000 align:start position:0%
+name and if we run the code again we see
+ 
+
+00:01:36.000 --> 00:01:37.590 align:start position:0%
+name and if we run the code again we see
+that<00:01:36.240><c> instead</c><00:01:36.560><c> of</c><00:01:36.640><c> the</c><00:01:36.720><c> warning</c><00:01:37.119><c> the</c><00:01:37.280><c> name</c><00:01:37.520><c> of</c>
+
+00:01:37.590 --> 00:01:37.600 align:start position:0%
+that instead of the warning the name of
+ 
+
+00:01:37.600 --> 00:01:39.270 align:start position:0%
+that instead of the warning the name of
+the<00:01:37.759><c> property</c><00:01:38.240><c> gets</c><00:01:38.479><c> printed</c><00:01:38.880><c> the</c><00:01:39.040><c> same</c>
+
+00:01:39.270 --> 00:01:39.280 align:start position:0%
+the property gets printed the same
+ 
+
+00:01:39.280 --> 00:01:41.670 align:start position:0%
+the property gets printed the same
+applies<00:01:39.680><c> when</c><00:01:39.920><c> assigning</c><00:01:40.560><c> the</c><00:01:40.720><c> value</c><00:01:41.280><c> to</c>
+
+00:01:41.670 --> 00:01:41.680 align:start position:0%
+applies when assigning the value to
+ 
+
+00:01:41.680 --> 00:01:43.670 align:start position:0%
+applies when assigning the value to
+a<00:01:42.000><c> property</c><00:01:42.479><c> that</c><00:01:42.640><c> doesn't</c><00:01:42.960><c> exist</c><00:01:43.360><c> or</c><00:01:43.520><c> is</c>
+
+00:01:43.670 --> 00:01:43.680 align:start position:0%
+a property that doesn't exist or is
+ 
+
+00:01:43.680 --> 00:01:45.749 align:start position:0%
+a property that doesn't exist or is
+inaccessible<00:01:44.399><c> so</c><00:01:44.560><c> for</c><00:01:44.720><c> example</c><00:01:45.119><c> if</c><00:01:45.200><c> we</c><00:01:45.360><c> try</c><00:01:45.680><c> to</c>
+
+00:01:45.749 --> 00:01:45.759 align:start position:0%
+inaccessible so for example if we try to
+ 
+
+00:01:45.759 --> 00:01:46.870 align:start position:0%
+inaccessible so for example if we try to
+do<00:01:45.920><c> something</c><00:01:46.399><c> like</c>
+
+00:01:46.870 --> 00:01:46.880 align:start position:0%
+do something like
+ 
+
+00:01:46.880 --> 00:01:49.510 align:start position:0%
+do something like
+invoice<00:01:47.439><c> amount</c><00:01:47.840><c> is</c><00:01:48.000><c> close</c><00:01:48.240><c> to</c><00:01:48.479><c> 15</c><00:01:49.200><c> and</c><00:01:49.280><c> then</c>
+
+00:01:49.510 --> 00:01:49.520 align:start position:0%
+invoice amount is close to 15 and then
+ 
+
+00:01:49.520 --> 00:01:49.910 align:start position:0%
+invoice amount is close to 15 and then
+we
+
+00:01:49.910 --> 00:01:49.920 align:start position:0%
+we
+ 
+
+00:01:49.920 --> 00:01:52.469 align:start position:0%
+we
+echo<00:01:50.320><c> this</c><00:01:50.640><c> out</c><00:01:50.960><c> we</c><00:01:51.200><c> run</c><00:01:51.360><c> the</c><00:01:51.600><c> code</c><00:01:52.079><c> and</c><00:01:52.240><c> this</c>
+
+00:01:52.469 --> 00:01:52.479 align:start position:0%
+echo this out we run the code and this
+ 
+
+00:01:52.479 --> 00:01:54.630 align:start position:0%
+echo this out we run the code and this
+works<00:01:52.799><c> just</c><00:01:53.119><c> fine</c><00:01:53.520><c> right</c><00:01:53.759><c> because</c><00:01:54.079><c> we're</c><00:01:54.320><c> able</c>
+
+00:01:54.630 --> 00:01:54.640 align:start position:0%
+works just fine right because we're able
+ 
+
+00:01:54.640 --> 00:01:56.069 align:start position:0%
+works just fine right because we're able
+to<00:01:54.880><c> set</c><00:01:55.119><c> the</c><00:01:55.360><c> properties</c>
+
+00:01:56.069 --> 00:01:56.079 align:start position:0%
+to set the properties
+ 
+
+00:01:56.079 --> 00:01:58.469 align:start position:0%
+to set the properties
+on<00:01:56.320><c> an</c><00:01:56.560><c> object</c><00:01:57.119><c> like</c><00:01:57.360><c> this</c><00:01:57.759><c> we're</c><00:01:58.000><c> kind</c><00:01:58.240><c> of</c>
+
+00:01:58.469 --> 00:01:58.479 align:start position:0%
+on an object like this we're kind of
+ 
+
+00:01:58.479 --> 00:02:00.630 align:start position:0%
+on an object like this we're kind of
+dynamically<00:01:59.200><c> creating</c><00:01:59.680><c> these</c><00:01:59.920><c> properties</c>
+
+00:02:00.630 --> 00:02:00.640 align:start position:0%
+dynamically creating these properties
+ 
+
+00:02:00.640 --> 00:02:02.950 align:start position:0%
+dynamically creating these properties
+however<00:02:01.040><c> we</c><00:02:01.200><c> could</c><00:02:01.439><c> hook</c><00:02:01.759><c> into</c><00:02:02.079><c> this</c><00:02:02.399><c> as</c><00:02:02.640><c> well</c>
+
+00:02:02.950 --> 00:02:02.960 align:start position:0%
+however we could hook into this as well
+ 
+
+00:02:02.960 --> 00:02:04.870 align:start position:0%
+however we could hook into this as well
+and<00:02:03.119><c> we</c><00:02:03.280><c> could</c><00:02:03.520><c> do</c><00:02:03.759><c> some</c><00:02:04.000><c> custom</c><00:02:04.479><c> logic</c>
+
+00:02:04.870 --> 00:02:04.880 align:start position:0%
+and we could do some custom logic
+ 
+
+00:02:04.880 --> 00:02:07.109 align:start position:0%
+and we could do some custom logic
+whenever<00:02:05.439><c> a</c><00:02:05.600><c> property</c><00:02:06.079><c> that</c><00:02:06.320><c> doesn't</c><00:02:06.719><c> exist</c>
+
+00:02:07.109 --> 00:02:07.119 align:start position:0%
+whenever a property that doesn't exist
+ 
+
+00:02:07.119 --> 00:02:09.270 align:start position:0%
+whenever a property that doesn't exist
+gets<00:02:07.360><c> assigned</c><00:02:07.840><c> to</c><00:02:08.080><c> some</c><00:02:08.319><c> sort</c><00:02:08.560><c> of</c><00:02:08.640><c> value</c><00:02:09.119><c> so</c>
+
+00:02:09.270 --> 00:02:09.280 align:start position:0%
+gets assigned to some sort of value so
+ 
+
+00:02:09.280 --> 00:02:11.190 align:start position:0%
+gets assigned to some sort of value so
+if<00:02:09.440><c> we</c><00:02:09.599><c> go</c><00:02:09.840><c> in</c><00:02:10.000><c> here</c><00:02:10.239><c> we</c><00:02:10.399><c> could</c><00:02:10.560><c> define</c>
+
+00:02:11.190 --> 00:02:11.200 align:start position:0%
+if we go in here we could define
+ 
+
+00:02:11.200 --> 00:02:13.190 align:start position:0%
+if we go in here we could define
+a<00:02:11.360><c> magic</c><00:02:11.760><c> set</c><00:02:12.080><c> method</c><00:02:12.640><c> and</c><00:02:12.800><c> the</c><00:02:12.959><c> first</c>
+
+00:02:13.190 --> 00:02:13.200 align:start position:0%
+a magic set method and the first
+ 
+
+00:02:13.200 --> 00:02:14.790 align:start position:0%
+a magic set method and the first
+argument<00:02:13.599><c> that</c><00:02:13.760><c> he</c><00:02:13.840><c> gets</c><00:02:14.160><c> is</c><00:02:14.319><c> again</c><00:02:14.640><c> the</c>
+
+00:02:14.790 --> 00:02:14.800 align:start position:0%
+argument that he gets is again the
+ 
+
+00:02:14.800 --> 00:02:16.470 align:start position:0%
+argument that he gets is again the
+property<00:02:15.360><c> name</c><00:02:15.680><c> and</c><00:02:15.840><c> then</c><00:02:16.000><c> the</c><00:02:16.080><c> second</c>
+
+00:02:16.470 --> 00:02:16.480 align:start position:0%
+property name and then the second
+ 
+
+00:02:16.480 --> 00:02:18.390 align:start position:0%
+property name and then the second
+argument<00:02:16.959><c> is</c><00:02:17.120><c> the</c><00:02:17.280><c> value</c><00:02:17.680><c> that</c><00:02:17.840><c> we're</c><00:02:18.160><c> trying</c>
+
+00:02:18.390 --> 00:02:18.400 align:start position:0%
+argument is the value that we're trying
+ 
+
+00:02:18.400 --> 00:02:18.949 align:start position:0%
+argument is the value that we're trying
+to<00:02:18.640><c> set</c>
+
+00:02:18.949 --> 00:02:18.959 align:start position:0%
+to set
+ 
+
+00:02:18.959 --> 00:02:21.350 align:start position:0%
+to set
+and<00:02:19.120><c> let's</c><00:02:19.360><c> var</c><00:02:19.680><c> dump</c><00:02:20.080><c> the</c><00:02:20.239><c> name</c><00:02:20.640><c> and</c><00:02:20.879><c> value</c>
+
+00:02:21.350 --> 00:02:21.360 align:start position:0%
+and let's var dump the name and value
+ 
+
+00:02:21.360 --> 00:02:23.190 align:start position:0%
+and let's var dump the name and value
+here<00:02:21.760><c> and</c><00:02:21.840><c> let's</c><00:02:22.080><c> run</c><00:02:22.319><c> the</c><00:02:22.480><c> code</c><00:02:22.879><c> and</c><00:02:22.959><c> as</c><00:02:23.120><c> you</c>
+
+00:02:23.190 --> 00:02:23.200 align:start position:0%
+here and let's run the code and as you
+ 
+
+00:02:23.200 --> 00:02:24.949 align:start position:0%
+here and let's run the code and as you
+can<00:02:23.360><c> see</c><00:02:23.520><c> it's</c><00:02:23.760><c> printing</c><00:02:24.160><c> the</c><00:02:24.400><c> amount</c>
+
+00:02:24.949 --> 00:02:24.959 align:start position:0%
+can see it's printing the amount
+ 
+
+00:02:24.959 --> 00:02:27.270 align:start position:0%
+can see it's printing the amount
+and<00:02:25.280><c> the</c><00:02:25.440><c> value</c><00:02:26.080><c> and</c><00:02:26.319><c> it's</c><00:02:26.480><c> printing</c><00:02:26.879><c> amount</c>
+
+00:02:27.270 --> 00:02:27.280 align:start position:0%
+and the value and it's printing amount
+ 
+
+00:02:27.280 --> 00:02:28.710 align:start position:0%
+and the value and it's printing amount
+here<00:02:27.520><c> because</c><00:02:27.760><c> we</c><00:02:27.920><c> also</c><00:02:28.160><c> have</c><00:02:28.319><c> the</c><00:02:28.400><c> magic</c>
+
+00:02:28.710 --> 00:02:28.720 align:start position:0%
+here because we also have the magic
+ 
+
+00:02:28.720 --> 00:02:30.309 align:start position:0%
+here because we also have the magic
+getter<00:02:29.040><c> method</c><00:02:29.360><c> now</c><00:02:29.520><c> what</c><00:02:29.680><c> happens</c><00:02:30.000><c> if</c><00:02:30.160><c> we</c>
+
+00:02:30.309 --> 00:02:30.319 align:start position:0%
+getter method now what happens if we
+ 
+
+00:02:30.319 --> 00:02:31.910 align:start position:0%
+getter method now what happens if we
+actually<00:02:30.800><c> have</c><00:02:31.120><c> a</c><00:02:31.280><c> public</c>
+
+00:02:31.910 --> 00:02:31.920 align:start position:0%
+actually have a public
+ 
+
+00:02:31.920 --> 00:02:34.150 align:start position:0%
+actually have a public
+amount<00:02:32.319><c> properly</c><00:02:32.800><c> available</c><00:02:33.440><c> if</c><00:02:33.599><c> we</c><00:02:33.760><c> run</c><00:02:34.000><c> the</c>
+
+00:02:34.150 --> 00:02:34.160 align:start position:0%
+amount properly available if we run the
+ 
+
+00:02:34.160 --> 00:02:36.309 align:start position:0%
+amount properly available if we run the
+code<00:02:34.720><c> now</c><00:02:35.040><c> none</c><00:02:35.200><c> of</c><00:02:35.360><c> this</c><00:02:35.519><c> gets</c><00:02:35.840><c> printed</c>
+
+00:02:36.309 --> 00:02:36.319 align:start position:0%
+code now none of this gets printed
+ 
+
+00:02:36.319 --> 00:02:38.309 align:start position:0%
+code now none of this gets printed
+because<00:02:36.560><c> the</c><00:02:36.720><c> property</c><00:02:37.280><c> exists</c><00:02:37.760><c> however</c><00:02:38.239><c> if</c>
+
+00:02:38.309 --> 00:02:38.319 align:start position:0%
+because the property exists however if
+ 
+
+00:02:38.319 --> 00:02:40.470 align:start position:0%
+because the property exists however if
+we<00:02:38.560><c> change</c><00:02:38.879><c> this</c><00:02:39.120><c> to</c><00:02:39.280><c> something</c><00:02:39.680><c> like</c><00:02:39.920><c> private</c>
+
+00:02:40.470 --> 00:02:40.480 align:start position:0%
+we change this to something like private
+ 
+
+00:02:40.480 --> 00:02:40.790 align:start position:0%
+we change this to something like private
+or
+
+00:02:40.790 --> 00:02:40.800 align:start position:0%
+or
+ 
+
+00:02:40.800 --> 00:02:42.710 align:start position:0%
+or
+protected<00:02:41.360><c> which</c><00:02:41.519><c> makes</c><00:02:41.840><c> it</c><00:02:42.000><c> not</c><00:02:42.239><c> publicly</c>
+
+00:02:42.710 --> 00:02:42.720 align:start position:0%
+protected which makes it not publicly
+ 
+
+00:02:42.720 --> 00:02:44.630 align:start position:0%
+protected which makes it not publicly
+accessible<00:02:43.280><c> if</c><00:02:43.440><c> we</c><00:02:43.599><c> run</c><00:02:43.760><c> the</c><00:02:43.920><c> code</c><00:02:44.160><c> again</c>
+
+00:02:44.630 --> 00:02:44.640 align:start position:0%
+accessible if we run the code again
+ 
+
+00:02:44.640 --> 00:02:46.790 align:start position:0%
+accessible if we run the code again
+we're<00:02:44.879><c> back</c><00:02:45.120><c> to</c><00:02:45.599><c> triggering</c><00:02:46.160><c> the</c><00:02:46.400><c> magic</c>
+
+00:02:46.790 --> 00:02:46.800 align:start position:0%
+we're back to triggering the magic
+ 
+
+00:02:46.800 --> 00:02:48.790 align:start position:0%
+we're back to triggering the magic
+getter<00:02:47.200><c> and</c><00:02:47.360><c> setter</c><00:02:47.680><c> methods</c><00:02:48.160><c> one</c><00:02:48.319><c> of</c><00:02:48.400><c> the</c><00:02:48.560><c> use</c>
+
+00:02:48.790 --> 00:02:48.800 align:start position:0%
+getter and setter methods one of the use
+ 
+
+00:02:48.800 --> 00:02:49.990 align:start position:0%
+getter and setter methods one of the use
+cases<00:02:49.200><c> is</c><00:02:49.280><c> to</c><00:02:49.519><c> kind</c><00:02:49.760><c> of</c>
+
+00:02:49.990 --> 00:02:50.000 align:start position:0%
+cases is to kind of
+ 
+
+00:02:50.000 --> 00:02:52.309 align:start position:0%
+cases is to kind of
+provide<00:02:50.480><c> the</c><00:02:50.640><c> read-only</c><00:02:51.280><c> access</c><00:02:51.760><c> to</c><00:02:52.000><c> private</c>
+
+00:02:52.309 --> 00:02:52.319 align:start position:0%
+provide the read-only access to private
+ 
+
+00:02:52.319 --> 00:02:54.309 align:start position:0%
+provide the read-only access to private
+and<00:02:52.480><c> protected</c><00:02:53.040><c> properties</c><00:02:53.519><c> so</c><00:02:53.680><c> for</c><00:02:53.920><c> example</c>
+
+00:02:54.309 --> 00:02:54.319 align:start position:0%
+and protected properties so for example
+ 
+
+00:02:54.319 --> 00:02:56.229 align:start position:0%
+and protected properties so for example
+in<00:02:54.480><c> here</c><00:02:54.720><c> you</c><00:02:54.800><c> could</c><00:02:54.959><c> do</c><00:02:55.120><c> something</c><00:02:55.519><c> like</c><00:02:55.840><c> if</c>
+
+00:02:56.229 --> 00:02:56.239 align:start position:0%
+in here you could do something like if
+ 
+
+00:02:56.239 --> 00:02:59.670 align:start position:0%
+in here you could do something like if
+property<00:02:56.800><c> exists</c><00:02:57.680><c> on</c><00:02:57.840><c> the</c><00:02:58.000><c> current</c><00:02:58.560><c> object</c>
+
+00:02:59.670 --> 00:02:59.680 align:start position:0%
+property exists on the current object
+ 
+
+00:02:59.680 --> 00:03:02.710 align:start position:0%
+property exists on the current object
+simply<00:03:00.159><c> return</c><00:03:01.040><c> this</c><00:03:01.519><c> property</c><00:03:02.080><c> otherwise</c>
+
+00:03:02.710 --> 00:03:02.720 align:start position:0%
+simply return this property otherwise
+ 
+
+00:03:02.720 --> 00:03:03.350 align:start position:0%
+simply return this property otherwise
+return
+
+00:03:03.350 --> 00:03:03.360 align:start position:0%
+return
+ 
+
+00:03:03.360 --> 00:03:05.589 align:start position:0%
+return
+no<00:03:03.840><c> and</c><00:03:04.159><c> this</c><00:03:04.400><c> will</c><00:03:04.640><c> give</c><00:03:04.879><c> you</c><00:03:05.040><c> some</c><00:03:05.280><c> kind</c><00:03:05.519><c> of</c>
+
+00:03:05.589 --> 00:03:05.599 align:start position:0%
+no and this will give you some kind of
+ 
+
+00:03:05.599 --> 00:03:07.110 align:start position:0%
+no and this will give you some kind of
+error<00:03:05.920><c> handling</c><00:03:06.400><c> where</c><00:03:06.720><c> instead</c><00:03:07.040><c> of</c>
+
+00:03:07.110 --> 00:03:07.120 align:start position:0%
+error handling where instead of
+ 
+
+00:03:07.120 --> 00:03:09.110 align:start position:0%
+error handling where instead of
+triggering<00:03:07.680><c> warnings</c><00:03:08.159><c> and</c><00:03:08.480><c> errors</c><00:03:08.879><c> you're</c>
+
+00:03:09.110 --> 00:03:09.120 align:start position:0%
+triggering warnings and errors you're
+ 
+
+00:03:09.120 --> 00:03:11.030 align:start position:0%
+triggering warnings and errors you're
+returning<00:03:09.599><c> the</c><00:03:09.760><c> default</c><00:03:10.239><c> null</c><00:03:10.560><c> value</c>
+
+00:03:11.030 --> 00:03:11.040 align:start position:0%
+returning the default null value
+ 
+
+00:03:11.040 --> 00:03:12.790 align:start position:0%
+returning the default null value
+and<00:03:11.120><c> this</c><00:03:11.280><c> would</c><00:03:11.519><c> kind</c><00:03:11.760><c> of</c><00:03:11.920><c> give</c><00:03:12.159><c> you</c><00:03:12.400><c> this</c>
+
+00:03:12.790 --> 00:03:12.800 align:start position:0%
+and this would kind of give you this
+ 
+
+00:03:12.800 --> 00:03:15.190 align:start position:0%
+and this would kind of give you this
+read-only<00:03:13.440><c> access</c><00:03:13.920><c> if</c><00:03:14.080><c> you</c><00:03:14.319><c> do</c><00:03:14.480><c> not</c><00:03:14.720><c> define</c>
+
+00:03:15.190 --> 00:03:15.200 align:start position:0%
+read-only access if you do not define
+ 
+
+00:03:15.200 --> 00:03:17.270 align:start position:0%
+read-only access if you do not define
+the<00:03:15.360><c> setter</c><00:03:15.760><c> method</c><00:03:16.239><c> so</c><00:03:16.400><c> if</c><00:03:16.560><c> we</c><00:03:16.640><c> comment</c><00:03:17.040><c> this</c>
+
+00:03:17.270 --> 00:03:17.280 align:start position:0%
+the setter method so if we comment this
+ 
+
+00:03:17.280 --> 00:03:19.589 align:start position:0%
+the setter method so if we comment this
+out<00:03:17.599><c> and</c><00:03:17.760><c> let's</c><00:03:17.920><c> say</c><00:03:18.159><c> we</c><00:03:18.400><c> had</c><00:03:18.720><c> a</c><00:03:18.800><c> constructor</c>
+
+00:03:19.589 --> 00:03:19.599 align:start position:0%
+out and let's say we had a constructor
+ 
+
+00:03:19.599 --> 00:03:19.990 align:start position:0%
+out and let's say we had a constructor
+here
+
+00:03:19.990 --> 00:03:20.000 align:start position:0%
+here
+ 
+
+00:03:20.000 --> 00:03:22.790 align:start position:0%
+here
+where<00:03:20.239><c> we</c><00:03:20.560><c> set</c><00:03:20.800><c> the</c><00:03:21.040><c> amount</c><00:03:21.680><c> to</c><00:03:22.080><c> the</c><00:03:22.319><c> given</c>
+
+00:03:22.790 --> 00:03:22.800 align:start position:0%
+where we set the amount to the given
+ 
+
+00:03:22.800 --> 00:03:23.350 align:start position:0%
+where we set the amount to the given
+amount
+
+00:03:23.350 --> 00:03:23.360 align:start position:0%
+amount
+ 
+
+00:03:23.360 --> 00:03:25.830 align:start position:0%
+amount
+and<00:03:23.519><c> we</c><00:03:23.760><c> pass</c><00:03:24.159><c> something</c><00:03:24.560><c> like</c><00:03:24.879><c> 15</c><00:03:25.440><c> here</c><00:03:25.680><c> and</c>
+
+00:03:25.830 --> 00:03:25.840 align:start position:0%
+and we pass something like 15 here and
+ 
+
+00:03:25.840 --> 00:03:26.949 align:start position:0%
+and we pass something like 15 here and
+let's<00:03:26.080><c> comment</c><00:03:26.400><c> that</c><00:03:26.640><c> out</c>
+
+00:03:26.949 --> 00:03:26.959 align:start position:0%
+let's comment that out
+ 
+
+00:03:26.959 --> 00:03:29.670 align:start position:0%
+let's comment that out
+we<00:03:27.200><c> run</c><00:03:27.360><c> the</c><00:03:27.519><c> code</c><00:03:28.080><c> it</c><00:03:28.239><c> prints</c><00:03:28.640><c> 15.</c><00:03:29.280><c> so</c><00:03:29.440><c> as</c><00:03:29.519><c> you</c>
+
+00:03:29.670 --> 00:03:29.680 align:start position:0%
+we run the code it prints 15. so as you
+ 
+
+00:03:29.680 --> 00:03:30.949 align:start position:0%
+we run the code it prints 15. so as you
+can<00:03:29.760><c> see</c><00:03:29.920><c> even</c><00:03:30.159><c> though</c><00:03:30.400><c> this</c><00:03:30.640><c> is</c><00:03:30.720><c> not</c>
+
+00:03:30.949 --> 00:03:30.959 align:start position:0%
+can see even though this is not
+ 
+
+00:03:30.959 --> 00:03:32.789 align:start position:0%
+can see even though this is not
+accessible<00:03:31.519><c> publicly</c><00:03:32.159><c> we're</c><00:03:32.400><c> still</c>
+
+00:03:32.789 --> 00:03:32.799 align:start position:0%
+accessible publicly we're still
+ 
+
+00:03:32.799 --> 00:03:35.350 align:start position:0%
+accessible publicly we're still
+able<00:03:33.120><c> to</c><00:03:33.519><c> read</c><00:03:33.840><c> that</c><00:03:34.239><c> value</c><00:03:34.640><c> but</c><00:03:34.799><c> we're</c><00:03:35.040><c> not</c>
+
+00:03:35.350 --> 00:03:35.360 align:start position:0%
+able to read that value but we're not
+ 
+
+00:03:35.360 --> 00:03:37.589 align:start position:0%
+able to read that value but we're not
+able<00:03:35.599><c> to</c><00:03:35.760><c> overwrite</c><00:03:36.319><c> it</c><00:03:36.400><c> so</c><00:03:36.560><c> if</c><00:03:36.720><c> we</c><00:03:36.879><c> try</c><00:03:37.120><c> to</c><00:03:37.360><c> run</c>
+
+00:03:37.589 --> 00:03:37.599 align:start position:0%
+able to overwrite it so if we try to run
+ 
+
+00:03:37.599 --> 00:03:39.750 align:start position:0%
+able to overwrite it so if we try to run
+this<00:03:37.840><c> code</c><00:03:38.239><c> we're</c><00:03:38.480><c> going</c><00:03:38.640><c> to</c><00:03:38.879><c> get</c><00:03:39.120><c> error</c><00:03:39.440><c> now</c>
+
+00:03:39.750 --> 00:03:39.760 align:start position:0%
+this code we're going to get error now
+ 
+
+00:03:39.760 --> 00:03:41.670 align:start position:0%
+this code we're going to get error now
+because<00:03:40.000><c> we</c><00:03:40.080><c> have</c><00:03:40.239><c> the</c><00:03:40.400><c> property</c><00:03:40.799><c> that</c><00:03:41.040><c> exists</c>
+
+00:03:41.670 --> 00:03:41.680 align:start position:0%
+because we have the property that exists
+ 
+
+00:03:41.680 --> 00:03:42.710 align:start position:0%
+because we have the property that exists
+but<00:03:41.920><c> it</c><00:03:42.159><c> is</c><00:03:42.319><c> not</c>
+
+00:03:42.710 --> 00:03:42.720 align:start position:0%
+but it is not
+ 
+
+00:03:42.720 --> 00:03:44.550 align:start position:0%
+but it is not
+public<00:03:43.200><c> and</c><00:03:43.360><c> therefore</c><00:03:43.760><c> we're</c><00:03:44.000><c> getting</c><00:03:44.319><c> this</c>
+
+00:03:44.550 --> 00:03:44.560 align:start position:0%
+public and therefore we're getting this
+ 
+
+00:03:44.560 --> 00:03:45.990 align:start position:0%
+public and therefore we're getting this
+error<00:03:44.879><c> if</c><00:03:45.120><c> you</c><00:03:45.280><c> wanted</c><00:03:45.680><c> to</c>
+
+00:03:45.990 --> 00:03:46.000 align:start position:0%
+error if you wanted to
+ 
+
+00:03:46.000 --> 00:03:48.470 align:start position:0%
+error if you wanted to
+make<00:03:46.239><c> it</c><00:03:46.480><c> mutable</c><00:03:47.200><c> also</c><00:03:47.680><c> then</c><00:03:48.000><c> you</c><00:03:48.159><c> could</c>
+
+00:03:48.470 --> 00:03:48.480 align:start position:0%
+make it mutable also then you could
+ 
+
+00:03:48.480 --> 00:03:50.149 align:start position:0%
+make it mutable also then you could
+define<00:03:48.959><c> the</c><00:03:49.200><c> setter</c><00:03:49.599><c> method</c>
+
+00:03:50.149 --> 00:03:50.159 align:start position:0%
+define the setter method
+ 
+
+00:03:50.159 --> 00:03:52.710 align:start position:0%
+define the setter method
+and<00:03:50.319><c> do</c><00:03:50.480><c> the</c><00:03:50.640><c> same</c><00:03:50.959><c> thing</c><00:03:51.200><c> as</c><00:03:51.440><c> this</c><00:03:52.080><c> and</c><00:03:52.319><c> simply</c>
+
+00:03:52.710 --> 00:03:52.720 align:start position:0%
+and do the same thing as this and simply
+ 
+
+00:03:52.720 --> 00:03:53.429 align:start position:0%
+and do the same thing as this and simply
+do<00:03:52.959><c> this</c>
+
+00:03:53.429 --> 00:03:53.439 align:start position:0%
+do this
+ 
+
+00:03:53.439 --> 00:03:56.470 align:start position:0%
+do this
+name<00:03:53.920><c> equals</c><00:03:54.400><c> to</c><00:03:54.640><c> value</c><00:03:55.200><c> and</c><00:03:55.280><c> this</c><00:03:55.519><c> would</c><00:03:55.760><c> only</c>
+
+00:03:56.470 --> 00:03:56.480 align:start position:0%
+name equals to value and this would only
+ 
+
+00:03:56.480 --> 00:03:58.869 align:start position:0%
+name equals to value and this would only
+mutate<00:03:57.040><c> the</c><00:03:57.200><c> available</c><00:03:57.840><c> properties</c><00:03:58.400><c> so</c><00:03:58.560><c> if</c><00:03:58.720><c> i</c>
+
+00:03:58.869 --> 00:03:58.879 align:start position:0%
+mutate the available properties so if i
+ 
+
+00:03:58.879 --> 00:04:00.949 align:start position:0%
+mutate the available properties so if i
+run<00:03:59.120><c> the</c><00:03:59.360><c> code</c><00:03:59.840><c> we</c><00:04:00.000><c> see</c><00:04:00.159><c> that</c><00:04:00.400><c> everything</c><00:04:00.799><c> is</c>
+
+00:04:00.949 --> 00:04:00.959 align:start position:0%
+run the code we see that everything is
+ 
+
+00:04:00.959 --> 00:04:02.630 align:start position:0%
+run the code we see that everything is
+working<00:04:01.360><c> so</c><00:04:01.519><c> even</c><00:04:01.840><c> if</c><00:04:02.000><c> we</c><00:04:02.159><c> set</c><00:04:02.319><c> this</c><00:04:02.480><c> to</c>
+
+00:04:02.630 --> 00:04:02.640 align:start position:0%
+working so even if we set this to
+ 
+
+00:04:02.640 --> 00:04:03.990 align:start position:0%
+working so even if we set this to
+something<00:04:02.959><c> like</c><00:04:03.200><c> 35</c>
+
+00:04:03.990 --> 00:04:04.000 align:start position:0%
+something like 35
+ 
+
+00:04:04.000 --> 00:04:06.070 align:start position:0%
+something like 35
+we<00:04:04.159><c> see</c><00:04:04.319><c> that</c><00:04:04.480><c> now</c><00:04:04.720><c> we're</c><00:04:04.959><c> able</c><00:04:05.280><c> to</c><00:04:05.519><c> change</c><00:04:05.920><c> the</c>
+
+00:04:06.070 --> 00:04:06.080 align:start position:0%
+we see that now we're able to change the
+ 
+
+00:04:06.080 --> 00:04:08.229 align:start position:0%
+we see that now we're able to change the
+value<00:04:06.640><c> though</c><00:04:06.879><c> this</c><00:04:07.120><c> in</c><00:04:07.200><c> my</c><00:04:07.439><c> opinion</c><00:04:07.920><c> is</c><00:04:08.080><c> not</c>
+
+00:04:08.229 --> 00:04:08.239 align:start position:0%
+value though this in my opinion is not
+ 
+
+00:04:08.239 --> 00:04:09.990 align:start position:0%
+value though this in my opinion is not
+the<00:04:08.400><c> best</c><00:04:08.799><c> use</c><00:04:09.040><c> case</c><00:04:09.280><c> for</c><00:04:09.519><c> it</c><00:04:09.680><c> and</c><00:04:09.840><c> i</c>
+
+00:04:09.990 --> 00:04:10.000 align:start position:0%
+the best use case for it and i
+ 
+
+00:04:10.000 --> 00:04:10.550 align:start position:0%
+the best use case for it and i
+personally
+
+00:04:10.550 --> 00:04:10.560 align:start position:0%
+personally
+ 
+
+00:04:10.560 --> 00:04:13.270 align:start position:0%
+personally
+am<00:04:10.720><c> not</c><00:04:10.959><c> a</c><00:04:11.040><c> big</c><00:04:11.360><c> fan</c><00:04:11.599><c> of</c><00:04:11.680><c> this</c><00:04:12.000><c> because</c><00:04:12.640><c> for</c><00:04:12.879><c> one</c>
+
+00:04:13.270 --> 00:04:13.280 align:start position:0%
+am not a big fan of this because for one
+ 
+
+00:04:13.280 --> 00:04:14.949 align:start position:0%
+am not a big fan of this because for one
+it<00:04:13.519><c> breaks</c><00:04:13.840><c> the</c><00:04:13.920><c> encapsulation</c>
+
+00:04:14.949 --> 00:04:14.959 align:start position:0%
+it breaks the encapsulation
+ 
+
+00:04:14.959 --> 00:04:16.870 align:start position:0%
+it breaks the encapsulation
+and<00:04:15.200><c> second</c><00:04:15.599><c> when</c><00:04:15.760><c> you</c><00:04:15.920><c> use</c><00:04:16.160><c> type</c><00:04:16.479><c> hinting</c>
+
+00:04:16.870 --> 00:04:16.880 align:start position:0%
+and second when you use type hinting
+ 
+
+00:04:16.880 --> 00:04:19.349 align:start position:0%
+and second when you use type hinting
+especially<00:04:17.600><c> with</c><00:04:17.840><c> streak</c><00:04:18.239><c> types</c><00:04:18.639><c> enabled</c><00:04:19.199><c> and</c>
+
+00:04:19.349 --> 00:04:19.359 align:start position:0%
+especially with streak types enabled and
+ 
+
+00:04:19.359 --> 00:04:21.590 align:start position:0%
+especially with streak types enabled and
+you<00:04:19.519><c> try</c><00:04:19.759><c> to</c><00:04:20.000><c> set</c><00:04:20.239><c> a</c><00:04:20.320><c> property</c><00:04:20.799><c> to</c><00:04:20.959><c> a</c><00:04:21.120><c> value</c>
+
+00:04:21.590 --> 00:04:21.600 align:start position:0%
+you try to set a property to a value
+ 
+
+00:04:21.600 --> 00:04:23.909 align:start position:0%
+you try to set a property to a value
+that<00:04:21.840><c> is</c><00:04:22.000><c> not</c><00:04:22.320><c> the</c><00:04:22.479><c> same</c><00:04:22.880><c> type</c><00:04:23.360><c> as</c><00:04:23.600><c> your</c>
+
+00:04:23.909 --> 00:04:23.919 align:start position:0%
+that is not the same type as your
+ 
+
+00:04:23.919 --> 00:04:26.070 align:start position:0%
+that is not the same type as your
+defined<00:04:24.479><c> property</c><00:04:25.040><c> you</c><00:04:25.199><c> would</c><00:04:25.360><c> get</c><00:04:25.600><c> an</c><00:04:25.759><c> error</c>
+
+00:04:26.070 --> 00:04:26.080 align:start position:0%
+defined property you would get an error
+ 
+
+00:04:26.080 --> 00:04:27.590 align:start position:0%
+defined property you would get an error
+so<00:04:26.240><c> then</c><00:04:26.400><c> you</c><00:04:26.479><c> would</c><00:04:26.639><c> have</c><00:04:26.800><c> to</c><00:04:26.960><c> implement</c><00:04:27.360><c> some</c>
+
+00:04:27.590 --> 00:04:27.600 align:start position:0%
+so then you would have to implement some
+ 
+
+00:04:27.600 --> 00:04:28.710 align:start position:0%
+so then you would have to implement some
+kind<00:04:27.759><c> of</c><00:04:27.840><c> validation</c>
+
+00:04:28.710 --> 00:04:28.720 align:start position:0%
+kind of validation
+ 
+
+00:04:28.720 --> 00:04:31.030 align:start position:0%
+kind of validation
+in<00:04:28.960><c> the</c><00:04:29.199><c> magic</c><00:04:29.520><c> setter</c><00:04:29.919><c> method</c><00:04:30.320><c> and</c><00:04:30.479><c> so</c><00:04:30.639><c> on</c><00:04:30.880><c> so</c>
+
+00:04:31.030 --> 00:04:31.040 align:start position:0%
+in the magic setter method and so on so
+ 
+
+00:04:31.040 --> 00:04:32.710 align:start position:0%
+in the magic setter method and so on so
+i<00:04:31.199><c> personally</c><00:04:31.680><c> don't</c><00:04:31.919><c> like</c><00:04:32.160><c> it</c><00:04:32.320><c> and</c><00:04:32.479><c> i</c><00:04:32.560><c> would</c>
+
+00:04:32.710 --> 00:04:32.720 align:start position:0%
+i personally don't like it and i would
+ 
+
+00:04:32.720 --> 00:04:33.510 align:start position:0%
+i personally don't like it and i would
+not<00:04:32.960><c> recommend</c>
+
+00:04:33.510 --> 00:04:33.520 align:start position:0%
+not recommend
+ 
+
+00:04:33.520 --> 00:04:35.590 align:start position:0%
+not recommend
+using<00:04:34.000><c> these</c><00:04:34.240><c> methods</c><00:04:34.800><c> this</c><00:04:35.040><c> way</c><00:04:35.280><c> i</c><00:04:35.440><c> just</c>
+
+00:04:35.590 --> 00:04:35.600 align:start position:0%
+using these methods this way i just
+ 
+
+00:04:35.600 --> 00:04:36.790 align:start position:0%
+using these methods this way i just
+wanted<00:04:35.840><c> to</c><00:04:36.000><c> show</c><00:04:36.240><c> it</c><00:04:36.320><c> to</c><00:04:36.479><c> you</c>
+
+00:04:36.790 --> 00:04:36.800 align:start position:0%
+wanted to show it to you
+ 
+
+00:04:36.800 --> 00:04:38.870 align:start position:0%
+wanted to show it to you
+that<00:04:37.040><c> it's</c><00:04:37.280><c> possible</c><00:04:37.759><c> another</c><00:04:38.160><c> use</c><00:04:38.400><c> case</c><00:04:38.720><c> is</c>
+
+00:04:38.870 --> 00:04:38.880 align:start position:0%
+that it's possible another use case is
+ 
+
+00:04:38.880 --> 00:04:40.870 align:start position:0%
+that it's possible another use case is
+that<00:04:39.199><c> instead</c><00:04:39.520><c> of</c><00:04:39.600><c> defining</c><00:04:40.160><c> the</c><00:04:40.320><c> properties</c>
+
+00:04:40.870 --> 00:04:40.880 align:start position:0%
+that instead of defining the properties
+ 
+
+00:04:40.880 --> 00:04:41.990 align:start position:0%
+that instead of defining the properties
+and<00:04:40.960><c> instead</c><00:04:41.280><c> of</c><00:04:41.360><c> having</c><00:04:41.600><c> a</c><00:04:41.600><c> bunch</c><00:04:41.840><c> of</c>
+
+00:04:41.990 --> 00:04:42.000 align:start position:0%
+and instead of having a bunch of
+ 
+
+00:04:42.000 --> 00:04:43.670 align:start position:0%
+and instead of having a bunch of
+properties<00:04:42.479><c> you</c><00:04:42.560><c> could</c><00:04:42.800><c> store</c><00:04:43.120><c> them</c><00:04:43.360><c> in</c><00:04:43.520><c> an</c>
+
+00:04:43.670 --> 00:04:43.680 align:start position:0%
+properties you could store them in an
+ 
+
+00:04:43.680 --> 00:04:46.310 align:start position:0%
+properties you could store them in an
+array<00:04:44.000><c> so</c><00:04:44.240><c> something</c><00:04:44.560><c> like</c><00:04:44.800><c> protected</c><00:04:45.600><c> array</c>
+
+00:04:46.310 --> 00:04:46.320 align:start position:0%
+array so something like protected array
+ 
+
+00:04:46.320 --> 00:04:48.629 align:start position:0%
+array so something like protected array
+data<00:04:46.960><c> and</c><00:04:47.040><c> then</c><00:04:47.280><c> instead</c><00:04:47.600><c> of</c><00:04:47.759><c> doing</c><00:04:48.080><c> this</c><00:04:48.479><c> you</c>
+
+00:04:48.629 --> 00:04:48.639 align:start position:0%
+data and then instead of doing this you
+ 
+
+00:04:48.639 --> 00:04:49.670 align:start position:0%
+data and then instead of doing this you
+could<00:04:48.880><c> simply</c><00:04:49.360><c> do</c>
+
+00:04:49.670 --> 00:04:49.680 align:start position:0%
+could simply do
+ 
+
+00:04:49.680 --> 00:04:52.870 align:start position:0%
+could simply do
+if<00:04:50.000><c> array</c><00:04:50.639><c> key</c><00:04:50.880><c> exists</c><00:04:51.680><c> where</c><00:04:51.919><c> the</c><00:04:52.160><c> key</c><00:04:52.479><c> is</c><00:04:52.639><c> the</c>
+
+00:04:52.870 --> 00:04:52.880 align:start position:0%
+if array key exists where the key is the
+ 
+
+00:04:52.880 --> 00:04:54.790 align:start position:0%
+if array key exists where the key is the
+name<00:04:53.199><c> that</c><00:04:53.360><c> we're</c><00:04:53.600><c> trying</c><00:04:53.919><c> to</c><00:04:54.160><c> access</c>
+
+00:04:54.790 --> 00:04:54.800 align:start position:0%
+name that we're trying to access
+ 
+
+00:04:54.800 --> 00:04:57.909 align:start position:0%
+name that we're trying to access
+and<00:04:55.360><c> the</c><00:04:55.520><c> array</c><00:04:56.080><c> is</c><00:04:56.400><c> the</c><00:04:56.720><c> data</c><00:04:57.120><c> property</c><00:04:57.759><c> we</c>
+
+00:04:57.909 --> 00:04:57.919 align:start position:0%
+and the array is the data property we
+ 
+
+00:04:57.919 --> 00:05:00.070 align:start position:0%
+and the array is the data property we
+would<00:04:58.080><c> return</c><00:04:58.479><c> the</c><00:04:58.639><c> value</c><00:04:59.199><c> from</c><00:04:59.520><c> the</c>
+
+00:05:00.070 --> 00:05:00.080 align:start position:0%
+would return the value from the
+ 
+
+00:05:00.080 --> 00:05:02.150 align:start position:0%
+would return the value from the
+data<00:05:00.479><c> array</c><00:05:00.880><c> so</c><00:05:01.039><c> we</c><00:05:01.120><c> would</c><00:05:01.280><c> do</c><00:05:01.440><c> something</c><00:05:01.759><c> like</c>
+
+00:05:02.150 --> 00:05:02.160 align:start position:0%
+data array so we would do something like
+ 
+
+00:05:02.160 --> 00:05:03.350 align:start position:0%
+data array so we would do something like
+this<00:05:02.479><c> data</c>
+
+00:05:03.350 --> 00:05:03.360 align:start position:0%
+this data
+ 
+
+00:05:03.360 --> 00:05:05.909 align:start position:0%
+this data
+name<00:05:03.759><c> and</c><00:05:03.919><c> same</c><00:05:04.240><c> goes</c><00:05:04.639><c> with</c><00:05:04.880><c> the</c><00:05:05.120><c> magic</c><00:05:05.520><c> setter</c>
+
+00:05:05.909 --> 00:05:05.919 align:start position:0%
+name and same goes with the magic setter
+ 
+
+00:05:05.919 --> 00:05:08.390 align:start position:0%
+name and same goes with the magic setter
+method<00:05:06.240><c> we</c><00:05:06.400><c> would</c><00:05:06.560><c> simply</c><00:05:06.960><c> do</c><00:05:07.280><c> this</c><00:05:07.600><c> data</c>
+
+00:05:08.390 --> 00:05:08.400 align:start position:0%
+method we would simply do this data
+ 
+
+00:05:08.400 --> 00:05:10.870 align:start position:0%
+method we would simply do this data
+name<00:05:08.800><c> equals</c><00:05:09.360><c> to</c><00:05:09.520><c> value</c><00:05:10.080><c> now</c><00:05:10.240><c> if</c><00:05:10.400><c> we</c><00:05:10.479><c> run</c><00:05:10.720><c> the</c>
+
+00:05:10.870 --> 00:05:10.880 align:start position:0%
+name equals to value now if we run the
+ 
+
+00:05:10.880 --> 00:05:13.350 align:start position:0%
+name equals to value now if we run the
+code<00:05:11.199><c> we</c><00:05:11.440><c> see</c><00:05:11.600><c> that</c><00:05:11.759><c> 35</c><00:05:12.240><c> gets</c><00:05:12.560><c> set</c><00:05:12.880><c> and</c><00:05:13.120><c> then</c>
+
+00:05:13.350 --> 00:05:13.360 align:start position:0%
+code we see that 35 gets set and then
+ 
+
+00:05:13.360 --> 00:05:14.469 align:start position:0%
+code we see that 35 gets set and then
+when<00:05:13.600><c> we</c><00:05:13.759><c> retrieve</c><00:05:14.240><c> it</c>
+
+00:05:14.469 --> 00:05:14.479 align:start position:0%
+when we retrieve it
+ 
+
+00:05:14.479 --> 00:05:18.469 align:start position:0%
+when we retrieve it
+it's<00:05:14.639><c> set</c><00:05:14.880><c> to</c><00:05:15.039><c> 35.</c><00:05:15.759><c> if</c><00:05:15.840><c> we</c><00:05:16.160><c> var</c><00:05:16.479><c> dump</c><00:05:17.120><c> invoice</c>
+
+00:05:18.469 --> 00:05:18.479 align:start position:0%
+it's set to 35. if we var dump invoice
+ 
+
+00:05:18.479 --> 00:05:20.390 align:start position:0%
+it's set to 35. if we var dump invoice
+we<00:05:18.639><c> see</c><00:05:18.880><c> the</c><00:05:19.039><c> data</c><00:05:19.440><c> array</c><00:05:19.759><c> contains</c><00:05:20.240><c> the</c>
+
+00:05:20.390 --> 00:05:20.400 align:start position:0%
+we see the data array contains the
+ 
+
+00:05:20.400 --> 00:05:22.390 align:start position:0%
+we see the data array contains the
+amount<00:05:21.039><c> the</c><00:05:21.199><c> next</c><00:05:21.440><c> magic</c><00:05:21.759><c> methods</c><00:05:22.160><c> that</c><00:05:22.240><c> we're</c>
+
+00:05:22.390 --> 00:05:22.400 align:start position:0%
+amount the next magic methods that we're
+ 
+
+00:05:22.400 --> 00:05:24.629 align:start position:0%
+amount the next magic methods that we're
+going<00:05:22.560><c> to</c><00:05:22.720><c> cover</c><00:05:23.120><c> are</c><00:05:23.280><c> the</c><00:05:23.440><c> eset</c><00:05:24.000><c> and</c><00:05:24.160><c> onset</c>
+
+00:05:24.629 --> 00:05:24.639 align:start position:0%
+going to cover are the eset and onset
+ 
+
+00:05:24.639 --> 00:05:26.150 align:start position:0%
+going to cover are the eset and onset
+magic<00:05:25.039><c> method</c><00:05:25.360><c> so</c><00:05:25.520><c> we</c><00:05:25.759><c> have</c>
+
+00:05:26.150 --> 00:05:26.160 align:start position:0%
+magic method so we have
+ 
+
+00:05:26.160 --> 00:05:29.430 align:start position:0%
+magic method so we have
+eset<00:05:27.039><c> and</c><00:05:27.360><c> unset</c><00:05:28.240><c> the</c><00:05:28.400><c> eset</c><00:05:28.880><c> method</c><00:05:29.199><c> gets</c>
+
+00:05:29.430 --> 00:05:29.440 align:start position:0%
+eset and unset the eset method gets
+ 
+
+00:05:29.440 --> 00:05:30.550 align:start position:0%
+eset and unset the eset method gets
+called<00:05:29.759><c> when</c><00:05:29.919><c> you</c><00:05:30.160><c> use</c>
+
+00:05:30.550 --> 00:05:30.560 align:start position:0%
+called when you use
+ 
+
+00:05:30.560 --> 00:05:33.670 align:start position:0%
+called when you use
+eset<00:05:31.120><c> or</c><00:05:31.440><c> empty</c><00:05:32.080><c> functions</c><00:05:32.639><c> on</c><00:05:32.880><c> undefined</c><00:05:33.520><c> or</c>
+
+00:05:33.670 --> 00:05:33.680 align:start position:0%
+eset or empty functions on undefined or
+ 
+
+00:05:33.680 --> 00:05:35.990 align:start position:0%
+eset or empty functions on undefined or
+inaccessible<00:05:34.400><c> properties</c><00:05:34.960><c> and</c><00:05:35.120><c> onset</c><00:05:35.600><c> method</c>
+
+00:05:35.990 --> 00:05:36.000 align:start position:0%
+inaccessible properties and onset method
+ 
+
+00:05:36.000 --> 00:05:37.749 align:start position:0%
+inaccessible properties and onset method
+gets<00:05:36.240><c> called</c><00:05:36.560><c> when</c><00:05:36.720><c> you</c><00:05:36.880><c> use</c><00:05:37.120><c> the</c><00:05:37.280><c> onset</c>
+
+00:05:37.749 --> 00:05:37.759 align:start position:0%
+gets called when you use the onset
+ 
+
+00:05:37.759 --> 00:05:38.310 align:start position:0%
+gets called when you use the onset
+function
+
+00:05:38.310 --> 00:05:38.320 align:start position:0%
+function
+ 
+
+00:05:38.320 --> 00:05:40.870 align:start position:0%
+function
+on<00:05:38.720><c> undefined</c><00:05:39.360><c> or</c><00:05:39.520><c> inaccessible</c><00:05:40.240><c> properties</c>
+
+00:05:40.870 --> 00:05:40.880 align:start position:0%
+on undefined or inaccessible properties
+ 
+
+00:05:40.880 --> 00:05:42.469 align:start position:0%
+on undefined or inaccessible properties
+and<00:05:40.960><c> the</c><00:05:41.120><c> magic</c><00:05:41.440><c> eset</c><00:05:41.840><c> method</c><00:05:42.160><c> needs</c><00:05:42.320><c> to</c>
+
+00:05:42.469 --> 00:05:42.479 align:start position:0%
+and the magic eset method needs to
+ 
+
+00:05:42.479 --> 00:05:44.390 align:start position:0%
+and the magic eset method needs to
+return<00:05:42.880><c> the</c><00:05:43.039><c> boolean</c><00:05:43.520><c> value</c><00:05:43.919><c> so</c><00:05:44.080><c> we</c><00:05:44.240><c> could</c>
+
+00:05:44.390 --> 00:05:44.400 align:start position:0%
+return the boolean value so we could
+ 
+
+00:05:44.400 --> 00:05:45.830 align:start position:0%
+return the boolean value so we could
+simply<00:05:44.800><c> do</c><00:05:45.039><c> return</c>
+
+00:05:45.830 --> 00:05:45.840 align:start position:0%
+simply do return
+ 
+
+00:05:45.840 --> 00:05:48.710 align:start position:0%
+simply do return
+array<00:05:46.560><c> key</c><00:05:46.960><c> exist</c><00:05:47.680><c> where</c><00:05:47.840><c> the</c><00:05:48.080><c> key</c><00:05:48.320><c> is</c><00:05:48.479><c> the</c>
+
+00:05:48.710 --> 00:05:48.720 align:start position:0%
+array key exist where the key is the
+ 
+
+00:05:48.720 --> 00:05:49.110 align:start position:0%
+array key exist where the key is the
+name
+
+00:05:49.110 --> 00:05:49.120 align:start position:0%
+name
+ 
+
+00:05:49.120 --> 00:05:51.590 align:start position:0%
+name
+and<00:05:49.280><c> then</c><00:05:49.520><c> the</c><00:05:49.759><c> array</c><00:05:50.160><c> is</c><00:05:50.320><c> the</c><00:05:50.479><c> data</c><00:05:50.880><c> property</c>
+
+00:05:51.590 --> 00:05:51.600 align:start position:0%
+and then the array is the data property
+ 
+
+00:05:51.600 --> 00:05:53.749 align:start position:0%
+and then the array is the data property
+and<00:05:51.840><c> for</c><00:05:52.000><c> the</c><00:05:52.160><c> onset</c><00:05:52.720><c> we</c><00:05:52.880><c> could</c><00:05:53.039><c> simply</c><00:05:53.440><c> call</c>
+
+00:05:53.749 --> 00:05:53.759 align:start position:0%
+and for the onset we could simply call
+ 
+
+00:05:53.759 --> 00:05:54.469 align:start position:0%
+and for the onset we could simply call
+onset
+
+00:05:54.469 --> 00:05:54.479 align:start position:0%
+onset
+ 
+
+00:05:54.479 --> 00:05:56.790 align:start position:0%
+onset
+on<00:05:54.960><c> the</c><00:05:55.199><c> array</c><00:05:55.600><c> to</c><00:05:55.759><c> remove</c><00:05:56.080><c> the</c><00:05:56.240><c> element</c><00:05:56.639><c> from</c>
+
+00:05:56.790 --> 00:05:56.800 align:start position:0%
+on the array to remove the element from
+ 
+
+00:05:56.800 --> 00:05:57.510 align:start position:0%
+on the array to remove the element from
+the<00:05:57.039><c> array</c>
+
+00:05:57.510 --> 00:05:57.520 align:start position:0%
+the array
+ 
+
+00:05:57.520 --> 00:06:00.230 align:start position:0%
+the array
+now<00:05:57.680><c> if</c><00:05:57.840><c> we</c><00:05:58.000><c> go</c><00:05:58.160><c> in</c><00:05:58.400><c> here</c><00:05:58.800><c> and</c><00:05:59.039><c> we</c><00:05:59.280><c> call</c><00:05:59.919><c> bar</c>
+
+00:06:00.230 --> 00:06:00.240 align:start position:0%
+now if we go in here and we call bar
+ 
+
+00:06:00.240 --> 00:06:00.790 align:start position:0%
+now if we go in here and we call bar
+dump
+
+00:06:00.790 --> 00:06:00.800 align:start position:0%
+dump
+ 
+
+00:06:00.800 --> 00:06:04.790 align:start position:0%
+dump
+eset<00:06:01.680><c> invoice</c><00:06:02.800><c> amount</c><00:06:03.520><c> and</c><00:06:03.680><c> we</c><00:06:03.840><c> run</c><00:06:04.080><c> the</c><00:06:04.319><c> code</c>
+
+00:06:04.790 --> 00:06:04.800 align:start position:0%
+eset invoice amount and we run the code
+ 
+
+00:06:04.800 --> 00:06:06.550 align:start position:0%
+eset invoice amount and we run the code
+we<00:06:04.960><c> get</c><00:06:05.120><c> this</c><00:06:05.360><c> error</c><00:06:05.680><c> because</c><00:06:06.000><c> we</c><00:06:06.160><c> haven't</c>
+
+00:06:06.550 --> 00:06:06.560 align:start position:0%
+we get this error because we haven't
+ 
+
+00:06:06.560 --> 00:06:08.790 align:start position:0%
+we get this error because we haven't
+initialized<00:06:07.280><c> the</c><00:06:07.680><c> data</c><00:06:08.160><c> property</c>
+
+00:06:08.790 --> 00:06:08.800 align:start position:0%
+initialized the data property
+ 
+
+00:06:08.800 --> 00:06:11.430 align:start position:0%
+initialized the data property
+so<00:06:09.039><c> i</c><00:06:09.199><c> need</c><00:06:09.440><c> to</c><00:06:10.080><c> set</c><00:06:10.319><c> this</c><00:06:10.479><c> to</c><00:06:10.639><c> an</c><00:06:10.800><c> empty</c><00:06:11.039><c> array</c>
+
+00:06:11.430 --> 00:06:11.440 align:start position:0%
+so i need to set this to an empty array
+ 
+
+00:06:11.440 --> 00:06:12.790 align:start position:0%
+so i need to set this to an empty array
+because<00:06:11.600><c> we</c><00:06:11.759><c> don't</c><00:06:11.840><c> have</c><00:06:12.000><c> the</c><00:06:12.160><c> constructor</c>
+
+00:06:12.790 --> 00:06:12.800 align:start position:0%
+because we don't have the constructor
+ 
+
+00:06:12.800 --> 00:06:13.110 align:start position:0%
+because we don't have the constructor
+here
+
+00:06:13.110 --> 00:06:13.120 align:start position:0%
+here
+ 
+
+00:06:13.120 --> 00:06:15.430 align:start position:0%
+here
+so<00:06:13.280><c> if</c><00:06:13.440><c> i</c><00:06:13.600><c> run</c><00:06:13.759><c> it</c><00:06:13.919><c> again</c><00:06:14.319><c> we</c><00:06:14.479><c> get</c><00:06:14.800><c> false</c><00:06:15.280><c> to</c>
+
+00:06:15.430 --> 00:06:15.440 align:start position:0%
+so if i run it again we get false to
+ 
+
+00:06:15.440 --> 00:06:17.590 align:start position:0%
+so if i run it again we get false to
+ensure<00:06:16.000><c> that</c><00:06:16.319><c> this</c><00:06:16.560><c> gets</c><00:06:16.880><c> triggered</c><00:06:17.280><c> we</c><00:06:17.440><c> can</c>
+
+00:06:17.590 --> 00:06:17.600 align:start position:0%
+ensure that this gets triggered we can
+ 
+
+00:06:17.600 --> 00:06:18.150 align:start position:0%
+ensure that this gets triggered we can
+simply
+
+00:06:18.150 --> 00:06:18.160 align:start position:0%
+simply
+ 
+
+00:06:18.160 --> 00:06:20.710 align:start position:0%
+simply
+var<00:06:18.400><c> dump</c><00:06:18.720><c> here</c><00:06:19.120><c> and</c><00:06:19.360><c> call</c><00:06:19.600><c> it</c><00:06:19.759><c> eset</c><00:06:20.400><c> and</c><00:06:20.560><c> we</c>
+
+00:06:20.710 --> 00:06:20.720 align:start position:0%
+var dump here and call it eset and we
+ 
+
+00:06:20.720 --> 00:06:21.350 align:start position:0%
+var dump here and call it eset and we
+can<00:06:21.039><c> var</c>
+
+00:06:21.350 --> 00:06:21.360 align:start position:0%
+can var
+ 
+
+00:06:21.360 --> 00:06:23.830 align:start position:0%
+can var
+dump<00:06:21.759><c> here</c><00:06:22.240><c> and</c><00:06:22.479><c> call</c><00:06:22.720><c> it</c><00:06:22.960><c> onset</c><00:06:23.520><c> and</c><00:06:23.600><c> let's</c>
+
+00:06:23.830 --> 00:06:23.840 align:start position:0%
+dump here and call it onset and let's
+ 
+
+00:06:23.840 --> 00:06:24.790 align:start position:0%
+dump here and call it onset and let's
+clear<00:06:24.240><c> this</c><00:06:24.479><c> out</c>
+
+00:06:24.790 --> 00:06:24.800 align:start position:0%
+clear this out
+ 
+
+00:06:24.800 --> 00:06:26.710 align:start position:0%
+clear this out
+run<00:06:25.039><c> it</c><00:06:25.199><c> again</c><00:06:25.600><c> and</c><00:06:25.759><c> it's</c><00:06:25.919><c> working</c><00:06:26.319><c> now</c><00:06:26.479><c> let's</c>
+
+00:06:26.710 --> 00:06:26.720 align:start position:0%
+run it again and it's working now let's
+ 
+
+00:06:26.720 --> 00:06:28.390 align:start position:0%
+run it again and it's working now let's
+set<00:06:26.960><c> the</c><00:06:27.280><c> amount</c><00:06:27.759><c> property</c>
+
+00:06:28.390 --> 00:06:28.400 align:start position:0%
+set the amount property
+ 
+
+00:06:28.400 --> 00:06:31.270 align:start position:0%
+set the amount property
+on<00:06:28.560><c> the</c><00:06:28.720><c> invoice</c><00:06:29.280><c> to</c><00:06:29.520><c> 15.</c><00:06:30.240><c> let's</c><00:06:30.560><c> run</c><00:06:30.720><c> it</c><00:06:30.880><c> again</c>
+
+00:06:31.270 --> 00:06:31.280 align:start position:0%
+on the invoice to 15. let's run it again
+ 
+
+00:06:31.280 --> 00:06:31.830 align:start position:0%
+on the invoice to 15. let's run it again
+and<00:06:31.440><c> now</c>
+
+00:06:31.830 --> 00:06:31.840 align:start position:0%
+and now
+ 
+
+00:06:31.840 --> 00:06:34.309 align:start position:0%
+and now
+the<00:06:32.000><c> eset</c><00:06:32.400><c> returns</c><00:06:32.960><c> true</c><00:06:33.280><c> now</c><00:06:33.520><c> let's</c><00:06:33.840><c> call</c><00:06:34.080><c> the</c>
+
+00:06:34.309 --> 00:06:34.319 align:start position:0%
+the eset returns true now let's call the
+ 
+
+00:06:34.319 --> 00:06:36.469 align:start position:0%
+the eset returns true now let's call the
+onset<00:06:34.880><c> on</c><00:06:35.120><c> that</c><00:06:35.360><c> property</c><00:06:35.840><c> so</c><00:06:36.000><c> we</c><00:06:36.160><c> can</c><00:06:36.240><c> do</c>
+
+00:06:36.469 --> 00:06:36.479 align:start position:0%
+onset on that property so we can do
+ 
+
+00:06:36.479 --> 00:06:37.670 align:start position:0%
+onset on that property so we can do
+onset<00:06:36.960><c> amount</c>
+
+00:06:37.670 --> 00:06:37.680 align:start position:0%
+onset amount
+ 
+
+00:06:37.680 --> 00:06:40.390 align:start position:0%
+onset amount
+and<00:06:37.840><c> let's</c><00:06:38.080><c> simply</c><00:06:38.560><c> bar</c><00:06:38.800><c> dump</c><00:06:39.120><c> this</c><00:06:39.680><c> again</c><00:06:40.240><c> and</c>
+
+00:06:40.390 --> 00:06:40.400 align:start position:0%
+and let's simply bar dump this again and
+ 
+
+00:06:40.400 --> 00:06:42.150 align:start position:0%
+and let's simply bar dump this again and
+we<00:06:40.560><c> run</c><00:06:40.800><c> it</c><00:06:41.039><c> and</c><00:06:41.280><c> we</c><00:06:41.520><c> see</c><00:06:41.759><c> that</c>
+
+00:06:42.150 --> 00:06:42.160 align:start position:0%
+we run it and we see that
+ 
+
+00:06:42.160 --> 00:06:45.029 align:start position:0%
+we run it and we see that
+first<00:06:42.560><c> eset</c><00:06:43.039><c> was</c><00:06:43.280><c> called</c><00:06:43.759><c> and</c><00:06:44.000><c> this</c><00:06:44.240><c> was</c><00:06:44.560><c> true</c>
+
+00:06:45.029 --> 00:06:45.039 align:start position:0%
+first eset was called and this was true
+ 
+
+00:06:45.039 --> 00:06:46.469 align:start position:0%
+first eset was called and this was true
+then<00:06:45.360><c> onset</c><00:06:45.840><c> is</c><00:06:46.000><c> called</c>
+
+00:06:46.469 --> 00:06:46.479 align:start position:0%
+then onset is called
+ 
+
+00:06:46.479 --> 00:06:48.390 align:start position:0%
+then onset is called
+which<00:06:46.720><c> is</c><00:06:46.880><c> right</c><00:06:47.120><c> here</c><00:06:47.520><c> and</c><00:06:47.600><c> then</c><00:06:47.840><c> e</c><00:06:48.000><c> set</c><00:06:48.240><c> is</c>
+
+00:06:48.390 --> 00:06:48.400 align:start position:0%
+which is right here and then e set is
+ 
+
+00:06:48.400 --> 00:06:50.230 align:start position:0%
+which is right here and then e set is
+again<00:06:48.720><c> called</c><00:06:49.039><c> because</c><00:06:49.360><c> we</c><00:06:49.520><c> have</c><00:06:49.680><c> the</c><00:06:49.759><c> e</c><00:06:49.919><c> set</c>
+
+00:06:50.230 --> 00:06:50.240 align:start position:0%
+again called because we have the e set
+ 
+
+00:06:50.240 --> 00:06:52.070 align:start position:0%
+again called because we have the e set
+here<00:06:50.479><c> and</c><00:06:50.639><c> now</c><00:06:50.880><c> it's</c><00:06:51.039><c> false</c><00:06:51.440><c> now</c><00:06:51.680><c> instead</c><00:06:51.919><c> of</c>
+
+00:06:52.070 --> 00:06:52.080 align:start position:0%
+here and now it's false now instead of
+ 
+
+00:06:52.080 --> 00:06:53.990 align:start position:0%
+here and now it's false now instead of
+eset<00:06:52.560><c> we</c><00:06:52.720><c> can</c><00:06:52.880><c> simply</c><00:06:53.360><c> just</c><00:06:53.680><c> var</c>
+
+00:06:53.990 --> 00:06:54.000 align:start position:0%
+eset we can simply just var
+ 
+
+00:06:54.000 --> 00:06:56.629 align:start position:0%
+eset we can simply just var
+dump<00:06:54.479><c> the</c><00:06:54.720><c> object</c><00:06:55.199><c> itself</c><00:06:55.840><c> and</c><00:06:56.000><c> we</c><00:06:56.160><c> can</c><00:06:56.400><c> bar</c>
+
+00:06:56.629 --> 00:06:56.639 align:start position:0%
+dump the object itself and we can bar
+ 
+
+00:06:56.639 --> 00:06:57.909 align:start position:0%
+dump the object itself and we can bar
+dump<00:06:56.880><c> the</c><00:06:57.120><c> object</c>
+
+00:06:57.909 --> 00:06:57.919 align:start position:0%
+dump the object
+ 
+
+00:06:57.919 --> 00:07:00.230 align:start position:0%
+dump the object
+here<00:06:58.240><c> as</c><00:06:58.400><c> well</c><00:06:58.880><c> and</c><00:06:59.039><c> we</c><00:06:59.199><c> run</c><00:06:59.360><c> the</c><00:06:59.520><c> code</c><00:07:00.000><c> and</c><00:07:00.080><c> we</c>
+
+00:07:00.230 --> 00:07:00.240 align:start position:0%
+here as well and we run the code and we
+ 
+
+00:07:00.240 --> 00:07:02.150 align:start position:0%
+here as well and we run the code and we
+see<00:07:00.479><c> that</c><00:07:00.720><c> initially</c><00:07:01.360><c> it</c><00:07:01.599><c> contains</c>
+
+00:07:02.150 --> 00:07:02.160 align:start position:0%
+see that initially it contains
+ 
+
+00:07:02.160 --> 00:07:04.550 align:start position:0%
+see that initially it contains
+the<00:07:02.319><c> amount</c><00:07:03.039><c> which</c><00:07:03.280><c> is</c><00:07:03.440><c> right</c><00:07:03.680><c> here</c><00:07:04.080><c> and</c><00:07:04.240><c> after</c>
+
+00:07:04.550 --> 00:07:04.560 align:start position:0%
+the amount which is right here and after
+ 
+
+00:07:04.560 --> 00:07:06.790 align:start position:0%
+the amount which is right here and after
+onset<00:07:05.039><c> it</c><00:07:05.120><c> does</c><00:07:05.280><c> not</c><00:07:05.520><c> contain</c><00:07:05.919><c> the</c><00:07:06.160><c> amount</c><00:07:06.639><c> in</c>
+
+00:07:06.790 --> 00:07:06.800 align:start position:0%
+onset it does not contain the amount in
+ 
+
+00:07:06.800 --> 00:07:08.790 align:start position:0%
+onset it does not contain the amount in
+that<00:07:07.120><c> array</c><00:07:07.599><c> something</c><00:07:08.000><c> worth</c><00:07:08.319><c> noting</c>
+
+00:07:08.790 --> 00:07:08.800 align:start position:0%
+that array something worth noting
+ 
+
+00:07:08.800 --> 00:07:10.710 align:start position:0%
+that array something worth noting
+is<00:07:08.960><c> that</c><00:07:09.280><c> these</c><00:07:09.520><c> four</c><00:07:09.759><c> magic</c><00:07:10.080><c> methods</c><00:07:10.560><c> will</c>
+
+00:07:10.710 --> 00:07:10.720 align:start position:0%
+is that these four magic methods will
+ 
+
+00:07:10.720 --> 00:07:12.790 align:start position:0%
+is that these four magic methods will
+not<00:07:10.960><c> get</c><00:07:11.199><c> called</c><00:07:11.680><c> in</c><00:07:11.840><c> the</c><00:07:12.000><c> context</c>
+
+00:07:12.790 --> 00:07:12.800 align:start position:0%
+not get called in the context
+ 
+
+00:07:12.800 --> 00:07:15.430 align:start position:0%
+not get called in the context
+of<00:07:13.120><c> statics</c><00:07:13.680><c> so</c><00:07:13.919><c> if</c><00:07:14.080><c> you</c><00:07:14.160><c> try</c><00:07:14.479><c> to</c><00:07:14.720><c> access</c><00:07:15.280><c> a</c>
+
+00:07:15.430 --> 00:07:15.440 align:start position:0%
+of statics so if you try to access a
+ 
+
+00:07:15.440 --> 00:07:15.990 align:start position:0%
+of statics so if you try to access a
+variable
+
+00:07:15.990 --> 00:07:16.000 align:start position:0%
+variable
+ 
+
+00:07:16.000 --> 00:07:18.710 align:start position:0%
+variable
+that<00:07:16.240><c> does</c><00:07:16.479><c> not</c><00:07:16.720><c> exist</c><00:07:17.120><c> which</c><00:07:17.440><c> is</c><00:07:17.599><c> static</c><00:07:18.400><c> then</c>
+
+00:07:18.710 --> 00:07:18.720 align:start position:0%
+that does not exist which is static then
+ 
+
+00:07:18.720 --> 00:07:20.309 align:start position:0%
+that does not exist which is static then
+this<00:07:18.960><c> is</c><00:07:19.120><c> going</c><00:07:19.360><c> to</c><00:07:19.520><c> result</c><00:07:19.919><c> in</c><00:07:20.080><c> an</c>
+
+00:07:20.309 --> 00:07:20.319 align:start position:0%
+this is going to result in an
+ 
+
+00:07:20.319 --> 00:07:22.309 align:start position:0%
+this is going to result in an
+error<00:07:20.560><c> so</c><00:07:20.720><c> if</c><00:07:20.880><c> i</c><00:07:21.039><c> run</c><00:07:21.280><c> it</c><00:07:21.440><c> we're</c><00:07:21.680><c> going</c><00:07:21.840><c> to</c><00:07:22.080><c> get</c>
+
+00:07:22.309 --> 00:07:22.319 align:start position:0%
+error so if i run it we're going to get
+ 
+
+00:07:22.319 --> 00:07:24.469 align:start position:0%
+error so if i run it we're going to get
+this<00:07:22.560><c> error</c><00:07:22.880><c> and</c><00:07:23.120><c> the</c><00:07:23.280><c> magic</c><00:07:23.680><c> get</c><00:07:24.000><c> method</c><00:07:24.400><c> is</c>
+
+00:07:24.469 --> 00:07:24.479 align:start position:0%
+this error and the magic get method is
+ 
+
+00:07:24.479 --> 00:07:26.230 align:start position:0%
+this error and the magic get method is
+not<00:07:24.720><c> going</c><00:07:24.960><c> to</c><00:07:25.039><c> be</c><00:07:25.280><c> called</c><00:07:25.680><c> because</c><00:07:26.000><c> these</c>
+
+00:07:26.230 --> 00:07:26.240 align:start position:0%
+not going to be called because these
+ 
+
+00:07:26.240 --> 00:07:28.070 align:start position:0%
+not going to be called because these
+four<00:07:26.560><c> magic</c><00:07:26.960><c> methods</c><00:07:27.360><c> require</c>
+
+00:07:28.070 --> 00:07:28.080 align:start position:0%
+four magic methods require
+ 
+
+00:07:28.080 --> 00:07:29.990 align:start position:0%
+four magic methods require
+objects<00:07:28.639><c> also</c><00:07:28.960><c> i</c><00:07:29.039><c> want</c><00:07:29.199><c> to</c><00:07:29.360><c> mention</c><00:07:29.759><c> that</c>
+
+00:07:29.990 --> 00:07:30.000 align:start position:0%
+objects also i want to mention that
+ 
+
+00:07:30.000 --> 00:07:32.070 align:start position:0%
+objects also i want to mention that
+these<00:07:30.240><c> magic</c><00:07:30.639><c> methods</c><00:07:31.039><c> are</c><00:07:31.199><c> not</c><00:07:31.520><c> meant</c><00:07:31.840><c> to</c>
+
+00:07:32.070 --> 00:07:32.080 align:start position:0%
+these magic methods are not meant to
+ 
+
+00:07:32.080 --> 00:07:34.150 align:start position:0%
+these magic methods are not meant to
+replace<00:07:32.560><c> the</c><00:07:32.720><c> standard</c><00:07:33.280><c> getter</c><00:07:33.680><c> and</c><00:07:33.840><c> setter</c>
+
+00:07:34.150 --> 00:07:34.160 align:start position:0%
+replace the standard getter and setter
+ 
+
+00:07:34.160 --> 00:07:35.830 align:start position:0%
+replace the standard getter and setter
+methods<00:07:34.639><c> they're</c><00:07:34.880><c> useful</c><00:07:35.280><c> when</c><00:07:35.440><c> you</c><00:07:35.599><c> want</c><00:07:35.759><c> to</c>
+
+00:07:35.830 --> 00:07:35.840 align:start position:0%
+methods they're useful when you want to
+ 
+
+00:07:35.840 --> 00:07:37.270 align:start position:0%
+methods they're useful when you want to
+have<00:07:36.080><c> special</c><00:07:36.479><c> handling</c><00:07:36.960><c> when</c>
+
+00:07:37.270 --> 00:07:37.280 align:start position:0%
+have special handling when
+ 
+
+00:07:37.280 --> 00:07:39.430 align:start position:0%
+have special handling when
+undefined<00:07:37.840><c> or</c><00:07:38.000><c> inaccessible</c><00:07:38.720><c> property</c><00:07:39.280><c> is</c>
+
+00:07:39.430 --> 00:07:39.440 align:start position:0%
+undefined or inaccessible property is
+ 
+
+00:07:39.440 --> 00:07:41.589 align:start position:0%
+undefined or inaccessible property is
+being<00:07:39.680><c> accessed</c><00:07:40.240><c> or</c><00:07:40.479><c> being</c><00:07:40.720><c> set</c><00:07:41.120><c> let's</c><00:07:41.360><c> move</c>
+
+00:07:41.589 --> 00:07:41.599 align:start position:0%
+being accessed or being set let's move
+ 
+
+00:07:41.599 --> 00:07:43.430 align:start position:0%
+being accessed or being set let's move
+on<00:07:41.759><c> so</c><00:07:41.919><c> i'm</c><00:07:42.080><c> going</c><00:07:42.240><c> to</c><00:07:42.400><c> delete</c><00:07:42.880><c> these</c>
+
+00:07:43.430 --> 00:07:43.440 align:start position:0%
+on so i'm going to delete these
+ 
+
+00:07:43.440 --> 00:07:45.510 align:start position:0%
+on so i'm going to delete these
+magic<00:07:43.840><c> methods</c><00:07:44.319><c> from</c><00:07:44.639><c> here</c><00:07:45.039><c> and</c><00:07:45.199><c> then</c><00:07:45.360><c> the</c>
+
+00:07:45.510 --> 00:07:45.520 align:start position:0%
+magic methods from here and then the
+ 
+
+00:07:45.520 --> 00:07:47.670 align:start position:0%
+magic methods from here and then the
+next<00:07:45.840><c> magic</c><00:07:46.160><c> methods</c><00:07:46.560><c> we're</c><00:07:46.800><c> going</c><00:07:47.039><c> to</c><00:07:47.199><c> cover</c>
+
+00:07:47.670 --> 00:07:47.680 align:start position:0%
+next magic methods we're going to cover
+ 
+
+00:07:47.680 --> 00:07:49.990 align:start position:0%
+next magic methods we're going to cover
+are<00:07:47.919><c> the</c><00:07:48.160><c> call</c><00:07:48.560><c> and</c><00:07:48.800><c> call</c><00:07:49.120><c> static</c><00:07:49.599><c> magic</c>
+
+00:07:49.990 --> 00:07:50.000 align:start position:0%
+are the call and call static magic
+ 
+
+00:07:50.000 --> 00:07:51.909 align:start position:0%
+are the call and call static magic
+methods<00:07:50.479><c> so</c><00:07:50.720><c> if</c><00:07:50.800><c> we</c><00:07:51.039><c> try</c><00:07:51.360><c> to</c>
+
+00:07:51.909 --> 00:07:51.919 align:start position:0%
+methods so if we try to
+ 
+
+00:07:51.919 --> 00:07:53.990 align:start position:0%
+methods so if we try to
+call<00:07:52.240><c> a</c><00:07:52.319><c> method</c><00:07:52.639><c> that</c><00:07:52.879><c> does</c><00:07:53.039><c> not</c><00:07:53.280><c> exist</c><00:07:53.680><c> on</c><00:07:53.840><c> an</c>
+
+00:07:53.990 --> 00:07:54.000 align:start position:0%
+call a method that does not exist on an
+ 
+
+00:07:54.000 --> 00:07:56.150 align:start position:0%
+call a method that does not exist on an
+object<00:07:54.720><c> something</c><00:07:55.120><c> like</c><00:07:55.360><c> process</c>
+
+00:07:56.150 --> 00:07:56.160 align:start position:0%
+object something like process
+ 
+
+00:07:56.160 --> 00:07:58.469 align:start position:0%
+object something like process
+for<00:07:56.319><c> example</c><00:07:56.960><c> this</c><00:07:57.120><c> will</c><00:07:57.360><c> result</c><00:07:57.840><c> in</c><00:07:58.000><c> an</c><00:07:58.160><c> error</c>
+
+00:07:58.469 --> 00:07:58.479 align:start position:0%
+for example this will result in an error
+ 
+
+00:07:58.479 --> 00:08:00.390 align:start position:0%
+for example this will result in an error
+right<00:07:58.879><c> if</c><00:07:59.039><c> we</c><00:07:59.120><c> run</c><00:07:59.360><c> it</c><00:07:59.440><c> we</c><00:07:59.599><c> get</c><00:07:59.759><c> that</c><00:08:00.000><c> fatal</c>
+
+00:08:00.390 --> 00:08:00.400 align:start position:0%
+right if we run it we get that fatal
+ 
+
+00:08:00.400 --> 00:08:02.469 align:start position:0%
+right if we run it we get that fatal
+error<00:08:00.720><c> however</c><00:08:01.199><c> you</c><00:08:01.280><c> can</c><00:08:01.520><c> hook</c><00:08:01.759><c> into</c><00:08:02.080><c> that</c><00:08:02.319><c> as</c>
+
+00:08:02.469 --> 00:08:02.479 align:start position:0%
+error however you can hook into that as
+ 
+
+00:08:02.479 --> 00:08:04.390 align:start position:0%
+error however you can hook into that as
+well<00:08:02.800><c> and</c><00:08:02.960><c> you</c><00:08:03.039><c> can</c><00:08:03.280><c> define</c><00:08:03.680><c> the</c><00:08:03.919><c> magic</c>
+
+00:08:04.390 --> 00:08:04.400 align:start position:0%
+well and you can define the magic
+ 
+
+00:08:04.400 --> 00:08:07.270 align:start position:0%
+well and you can define the magic
+call<00:08:04.639><c> method</c><00:08:05.199><c> and</c><00:08:05.280><c> let's</c><00:08:05.599><c> var</c><00:08:05.919><c> dump</c><00:08:06.560><c> name</c><00:08:07.039><c> and</c>
+
+00:08:07.270 --> 00:08:07.280 align:start position:0%
+call method and let's var dump name and
+ 
+
+00:08:07.280 --> 00:08:08.070 align:start position:0%
+call method and let's var dump name and
+arguments
+
+00:08:08.070 --> 00:08:08.080 align:start position:0%
+arguments
+ 
+
+00:08:08.080 --> 00:08:09.909 align:start position:0%
+arguments
+and<00:08:08.240><c> we</c><00:08:08.400><c> run</c><00:08:08.639><c> it</c><00:08:08.720><c> again</c><00:08:09.120><c> and</c><00:08:09.280><c> we</c><00:08:09.440><c> see</c><00:08:09.599><c> that</c><00:08:09.759><c> we</c>
+
+00:08:09.909 --> 00:08:09.919 align:start position:0%
+and we run it again and we see that we
+ 
+
+00:08:09.919 --> 00:08:11.830 align:start position:0%
+and we run it again and we see that we
+no<00:08:10.080><c> longer</c><00:08:10.400><c> get</c><00:08:10.639><c> the</c><00:08:10.800><c> error</c><00:08:11.199><c> instead</c><00:08:11.680><c> it</c>
+
+00:08:11.830 --> 00:08:11.840 align:start position:0%
+no longer get the error instead it
+ 
+
+00:08:11.840 --> 00:08:13.350 align:start position:0%
+no longer get the error instead it
+prints<00:08:12.160><c> the</c><00:08:12.319><c> name</c><00:08:12.639><c> of</c><00:08:12.720><c> the</c><00:08:12.879><c> method</c>
+
+00:08:13.350 --> 00:08:13.360 align:start position:0%
+prints the name of the method
+ 
+
+00:08:13.360 --> 00:08:15.589 align:start position:0%
+prints the name of the method
+and<00:08:13.440><c> the</c><00:08:13.599><c> arguments</c><00:08:14.240><c> that</c><00:08:14.560><c> were</c><00:08:14.879><c> passed</c><00:08:15.360><c> into</c>
+
+00:08:15.589 --> 00:08:15.599 align:start position:0%
+and the arguments that were passed into
+ 
+
+00:08:15.599 --> 00:08:17.110 align:start position:0%
+and the arguments that were passed into
+that<00:08:15.840><c> method</c><00:08:16.240><c> so</c><00:08:16.400><c> as</c><00:08:16.479><c> you</c><00:08:16.639><c> notice</c>
+
+00:08:17.110 --> 00:08:17.120 align:start position:0%
+that method so as you notice
+ 
+
+00:08:17.120 --> 00:08:19.350 align:start position:0%
+that method so as you notice
+this<00:08:17.440><c> magic</c><00:08:17.840><c> method</c><00:08:18.240><c> gets</c><00:08:18.560><c> two</c><00:08:18.800><c> arguments</c><00:08:19.199><c> the</c>
+
+00:08:19.350 --> 00:08:19.360 align:start position:0%
+this magic method gets two arguments the
+ 
+
+00:08:19.360 --> 00:08:21.350 align:start position:0%
+this magic method gets two arguments the
+first<00:08:19.599><c> one</c><00:08:19.840><c> is</c><00:08:19.919><c> the</c><00:08:20.160><c> name</c><00:08:20.400><c> of</c><00:08:20.560><c> the</c><00:08:20.720><c> method</c><00:08:21.120><c> that</c>
+
+00:08:21.350 --> 00:08:21.360 align:start position:0%
+first one is the name of the method that
+ 
+
+00:08:21.360 --> 00:08:23.189 align:start position:0%
+first one is the name of the method that
+is<00:08:21.520><c> being</c><00:08:21.840><c> called</c><00:08:22.160><c> and</c><00:08:22.319><c> second</c><00:08:22.720><c> is</c><00:08:22.879><c> the</c>
+
+00:08:23.189 --> 00:08:23.199 align:start position:0%
+is being called and second is the
+ 
+
+00:08:23.199 --> 00:08:25.029 align:start position:0%
+is being called and second is the
+arguments<00:08:23.680><c> that</c><00:08:23.840><c> are</c><00:08:24.000><c> being</c><00:08:24.319><c> passed</c><00:08:24.800><c> into</c>
+
+00:08:25.029 --> 00:08:25.039 align:start position:0%
+arguments that are being passed into
+ 
+
+00:08:25.039 --> 00:08:26.950 align:start position:0%
+arguments that are being passed into
+that<00:08:25.280><c> method</c><00:08:25.599><c> call</c><00:08:25.919><c> so</c><00:08:26.080><c> if</c><00:08:26.240><c> we</c><00:08:26.479><c> passed</c>
+
+00:08:26.950 --> 00:08:26.960 align:start position:0%
+that method call so if we passed
+ 
+
+00:08:26.960 --> 00:08:29.510 align:start position:0%
+that method call so if we passed
+one<00:08:27.280><c> two</c><00:08:27.680><c> three</c><00:08:28.000><c> here</c><00:08:28.400><c> we</c><00:08:28.639><c> run</c><00:08:28.800><c> it</c><00:08:28.960><c> again</c><00:08:29.360><c> we</c>
+
+00:08:29.510 --> 00:08:29.520 align:start position:0%
+one two three here we run it again we
+ 
+
+00:08:29.520 --> 00:08:31.430 align:start position:0%
+one two three here we run it again we
+see<00:08:29.680><c> that</c><00:08:29.840><c> those</c><00:08:30.080><c> arguments</c><00:08:30.639><c> are</c><00:08:30.800><c> captured</c>
+
+00:08:31.430 --> 00:08:31.440 align:start position:0%
+see that those arguments are captured
+ 
+
+00:08:31.440 --> 00:08:33.750 align:start position:0%
+see that those arguments are captured
+and<00:08:31.759><c> available</c><00:08:32.320><c> within</c><00:08:32.640><c> the</c><00:08:32.880><c> arguments</c><00:08:33.360><c> array</c>
+
+00:08:33.750 --> 00:08:33.760 align:start position:0%
+and available within the arguments array
+ 
+
+00:08:33.760 --> 00:08:35.990 align:start position:0%
+and available within the arguments array
+this<00:08:34.000><c> magic</c><00:08:34.320><c> method</c><00:08:34.719><c> does</c><00:08:34.959><c> not</c><00:08:35.200><c> get</c><00:08:35.440><c> triggered</c>
+
+00:08:35.990 --> 00:08:36.000 align:start position:0%
+this magic method does not get triggered
+ 
+
+00:08:36.000 --> 00:08:38.630 align:start position:0%
+this magic method does not get triggered
+whenever<00:08:36.640><c> a</c><00:08:36.800><c> static</c><00:08:37.279><c> method</c><00:08:37.599><c> call</c><00:08:38.000><c> is</c><00:08:38.159><c> made</c>
+
+00:08:38.630 --> 00:08:38.640 align:start position:0%
+whenever a static method call is made
+ 
+
+00:08:38.640 --> 00:08:40.389 align:start position:0%
+whenever a static method call is made
+so<00:08:38.880><c> if</c><00:08:39.039><c> you</c><00:08:39.200><c> try</c><00:08:39.440><c> to</c><00:08:39.599><c> call</c><00:08:39.839><c> this</c><00:08:40.080><c> method</c>
+
+00:08:40.389 --> 00:08:40.399 align:start position:0%
+so if you try to call this method
+ 
+
+00:08:40.399 --> 00:08:41.829 align:start position:0%
+so if you try to call this method
+statically<00:08:41.200><c> this</c><00:08:41.440><c> way</c>
+
+00:08:41.829 --> 00:08:41.839 align:start position:0%
+statically this way
+ 
+
+00:08:41.839 --> 00:08:43.750 align:start position:0%
+statically this way
+we<00:08:42.080><c> run</c><00:08:42.240><c> the</c><00:08:42.479><c> code</c><00:08:42.880><c> we're</c><00:08:43.120><c> going</c><00:08:43.279><c> to</c><00:08:43.440><c> get</c><00:08:43.599><c> the</c>
+
+00:08:43.750 --> 00:08:43.760 align:start position:0%
+we run the code we're going to get the
+ 
+
+00:08:43.760 --> 00:08:45.829 align:start position:0%
+we run the code we're going to get the
+fatal<00:08:44.159><c> error</c><00:08:44.480><c> for</c><00:08:44.720><c> that</c><00:08:45.040><c> case</c><00:08:45.440><c> you</c><00:08:45.600><c> have</c>
+
+00:08:45.829 --> 00:08:45.839 align:start position:0%
+fatal error for that case you have
+ 
+
+00:08:45.839 --> 00:08:47.590 align:start position:0%
+fatal error for that case you have
+another<00:08:46.240><c> magic</c><00:08:46.640><c> method</c><00:08:47.120><c> called</c>
+
+00:08:47.590 --> 00:08:47.600 align:start position:0%
+another magic method called
+ 
+
+00:08:47.600 --> 00:08:50.070 align:start position:0%
+another magic method called
+call<00:08:47.920><c> static</c><00:08:48.480><c> which</c><00:08:48.720><c> needs</c><00:08:48.880><c> to</c><00:08:49.040><c> be</c><00:08:49.200><c> defined</c><00:08:49.839><c> as</c>
+
+00:08:50.070 --> 00:08:50.080 align:start position:0%
+call static which needs to be defined as
+ 
+
+00:08:50.080 --> 00:08:51.269 align:start position:0%
+call static which needs to be defined as
+the<00:08:50.240><c> static</c><00:08:50.720><c> method</c>
+
+00:08:51.269 --> 00:08:51.279 align:start position:0%
+the static method
+ 
+
+00:08:51.279 --> 00:08:53.750 align:start position:0%
+the static method
+and<00:08:51.440><c> now</c><00:08:51.600><c> with</c><00:08:51.920><c> our</c><00:08:52.160><c> dump</c><00:08:52.640><c> here</c><00:08:53.120><c> and</c><00:08:53.279><c> let's</c><00:08:53.519><c> say</c>
+
+00:08:53.750 --> 00:08:53.760 align:start position:0%
+and now with our dump here and let's say
+ 
+
+00:08:53.760 --> 00:08:54.310 align:start position:0%
+and now with our dump here and let's say
+that<00:08:54.000><c> this</c>
+
+00:08:54.310 --> 00:08:54.320 align:start position:0%
+that this
+ 
+
+00:08:54.320 --> 00:08:57.030 align:start position:0%
+that this
+is<00:08:54.560><c> static</c><00:08:55.440><c> we</c><00:08:55.680><c> run</c><00:08:55.839><c> the</c><00:08:56.000><c> code</c><00:08:56.240><c> again</c><00:08:56.720><c> and</c><00:08:56.880><c> we</c>
+
+00:08:57.030 --> 00:08:57.040 align:start position:0%
+is static we run the code again and we
+ 
+
+00:08:57.040 --> 00:08:59.030 align:start position:0%
+is static we run the code again and we
+see<00:08:57.200><c> that</c><00:08:57.440><c> now</c><00:08:57.680><c> we</c><00:08:57.839><c> no</c><00:08:58.000><c> longer</c><00:08:58.320><c> get</c><00:08:58.480><c> the</c><00:08:58.720><c> error</c>
+
+00:08:59.030 --> 00:08:59.040 align:start position:0%
+see that now we no longer get the error
+ 
+
+00:08:59.040 --> 00:09:00.790 align:start position:0%
+see that now we no longer get the error
+now<00:08:59.200><c> this</c><00:08:59.440><c> is</c><00:08:59.519><c> actually</c><00:08:59.920><c> very</c><00:09:00.160><c> powerful</c><00:09:00.720><c> and</c>
+
+00:09:00.790 --> 00:09:00.800 align:start position:0%
+now this is actually very powerful and
+ 
+
+00:09:00.800 --> 00:09:02.870 align:start position:0%
+now this is actually very powerful and
+you<00:09:00.959><c> will</c><00:09:01.200><c> see</c><00:09:01.360><c> this</c><00:09:01.600><c> being</c><00:09:01.920><c> used</c><00:09:02.320><c> in</c><00:09:02.399><c> popular</c>
+
+00:09:02.870 --> 00:09:02.880 align:start position:0%
+you will see this being used in popular
+ 
+
+00:09:02.880 --> 00:09:05.030 align:start position:0%
+you will see this being used in popular
+frameworks<00:09:03.440><c> like</c><00:09:03.680><c> larval</c><00:09:04.160><c> for</c><00:09:04.399><c> example</c><00:09:04.880><c> to</c>
+
+00:09:05.030 --> 00:09:05.040 align:start position:0%
+frameworks like larval for example to
+ 
+
+00:09:05.040 --> 00:09:06.870 align:start position:0%
+frameworks like larval for example to
+sprinkle<00:09:05.600><c> some</c><00:09:05.839><c> of</c><00:09:06.000><c> that</c><00:09:06.240><c> magic</c>
+
+00:09:06.870 --> 00:09:06.880 align:start position:0%
+sprinkle some of that magic
+ 
+
+00:09:06.880 --> 00:09:08.790 align:start position:0%
+sprinkle some of that magic
+into<00:09:07.200><c> the</c><00:09:07.360><c> framework</c><00:09:08.000><c> that</c><00:09:08.320><c> sometimes</c>
+
+00:09:08.790 --> 00:09:08.800 align:start position:0%
+into the framework that sometimes
+ 
+
+00:09:08.800 --> 00:09:10.630 align:start position:0%
+into the framework that sometimes
+developers<00:09:09.519><c> don't</c><00:09:09.680><c> know</c><00:09:10.000><c> how</c><00:09:10.160><c> it</c><00:09:10.320><c> actually</c>
+
+00:09:10.630 --> 00:09:10.640 align:start position:0%
+developers don't know how it actually
+ 
+
+00:09:10.640 --> 00:09:12.150 align:start position:0%
+developers don't know how it actually
+works<00:09:10.959><c> behind</c><00:09:11.360><c> the</c><00:09:11.519><c> scenes</c>
+
+00:09:12.150 --> 00:09:12.160 align:start position:0%
+works behind the scenes
+ 
+
+00:09:12.160 --> 00:09:13.750 align:start position:0%
+works behind the scenes
+for<00:09:12.320><c> example</c><00:09:12.640><c> you</c><00:09:12.720><c> could</c><00:09:12.959><c> use</c><00:09:13.120><c> these</c><00:09:13.360><c> methods</c>
+
+00:09:13.750 --> 00:09:13.760 align:start position:0%
+for example you could use these methods
+ 
+
+00:09:13.760 --> 00:09:16.790 align:start position:0%
+for example you could use these methods
+to<00:09:14.000><c> defer</c><00:09:14.560><c> the</c><00:09:14.880><c> calls</c><00:09:15.279><c> to</c><00:09:15.600><c> another</c><00:09:16.080><c> object</c><00:09:16.640><c> or</c>
+
+00:09:16.790 --> 00:09:16.800 align:start position:0%
+to defer the calls to another object or
+ 
+
+00:09:16.800 --> 00:09:18.790 align:start position:0%
+to defer the calls to another object or
+even<00:09:17.120><c> within</c><00:09:17.440><c> this</c><00:09:17.760><c> object</c><00:09:18.240><c> if</c><00:09:18.320><c> we</c><00:09:18.480><c> had</c><00:09:18.720><c> a</c>
+
+00:09:18.790 --> 00:09:18.800 align:start position:0%
+even within this object if we had a
+ 
+
+00:09:18.800 --> 00:09:20.949 align:start position:0%
+even within this object if we had a
+method<00:09:19.200><c> available</c><00:09:19.839><c> process</c><00:09:20.320><c> here</c><00:09:20.560><c> so</c><00:09:20.720><c> if</c><00:09:20.880><c> we</c>
+
+00:09:20.949 --> 00:09:20.959 align:start position:0%
+method available process here so if we
+ 
+
+00:09:20.959 --> 00:09:21.430 align:start position:0%
+method available process here so if we
+define
+
+00:09:21.430 --> 00:09:21.440 align:start position:0%
+define
+ 
+
+00:09:21.440 --> 00:09:23.670 align:start position:0%
+define
+public<00:09:21.839><c> function</c><00:09:22.560><c> process</c><00:09:23.200><c> and</c><00:09:23.360><c> let's</c><00:09:23.519><c> say</c>
+
+00:09:23.670 --> 00:09:23.680 align:start position:0%
+public function process and let's say
+ 
+
+00:09:23.680 --> 00:09:24.870 align:start position:0%
+public function process and let's say
+we've<00:09:24.000><c> our</c><00:09:24.240><c> dumped</c>
+
+00:09:24.870 --> 00:09:24.880 align:start position:0%
+we've our dumped
+ 
+
+00:09:24.880 --> 00:09:27.990 align:start position:0%
+we've our dumped
+process<00:09:25.440><c> here</c><00:09:26.000><c> we</c><00:09:26.160><c> go</c><00:09:26.399><c> to</c><00:09:26.760><c> index.php</c>
+
+00:09:27.990 --> 00:09:28.000 align:start position:0%
+process here we go to index.php
+ 
+
+00:09:28.000 --> 00:09:30.949 align:start position:0%
+process here we go to index.php
+and<00:09:28.560><c> we</c><00:09:28.800><c> try</c><00:09:29.040><c> to</c><00:09:29.279><c> call</c><00:09:29.519><c> it</c><00:09:29.760><c> on</c><00:09:29.839><c> the</c><00:09:30.160><c> object</c><00:09:30.800><c> we</c>
+
+00:09:30.949 --> 00:09:30.959 align:start position:0%
+and we try to call it on the object we
+ 
+
+00:09:30.959 --> 00:09:31.910 align:start position:0%
+and we try to call it on the object we
+run<00:09:31.200><c> the</c><00:09:31.360><c> code</c>
+
+00:09:31.910 --> 00:09:31.920 align:start position:0%
+run the code
+ 
+
+00:09:31.920 --> 00:09:33.509 align:start position:0%
+run the code
+now<00:09:32.080><c> it's</c><00:09:32.240><c> simply</c><00:09:32.560><c> calling</c><00:09:32.880><c> that</c><00:09:33.120><c> method</c>
+
+00:09:33.509 --> 00:09:33.519 align:start position:0%
+now it's simply calling that method
+ 
+
+00:09:33.519 --> 00:09:35.350 align:start position:0%
+now it's simply calling that method
+because<00:09:33.839><c> it's</c><00:09:34.000><c> available</c><00:09:34.560><c> if</c><00:09:34.640><c> we</c><00:09:34.800><c> change</c><00:09:35.120><c> this</c>
+
+00:09:35.350 --> 00:09:35.360 align:start position:0%
+because it's available if we change this
+ 
+
+00:09:35.360 --> 00:09:37.190 align:start position:0%
+because it's available if we change this
+again<00:09:35.680><c> to</c><00:09:35.839><c> be</c><00:09:36.000><c> inaccessible</c><00:09:36.800><c> something</c><00:09:37.040><c> like</c>
+
+00:09:37.190 --> 00:09:37.200 align:start position:0%
+again to be inaccessible something like
+ 
+
+00:09:37.200 --> 00:09:39.110 align:start position:0%
+again to be inaccessible something like
+protected<00:09:37.760><c> or</c><00:09:37.920><c> private</c><00:09:38.399><c> we</c><00:09:38.640><c> run</c><00:09:38.880><c> it</c>
+
+00:09:39.110 --> 00:09:39.120 align:start position:0%
+protected or private we run it
+ 
+
+00:09:39.120 --> 00:09:41.190 align:start position:0%
+protected or private we run it
+now<00:09:39.360><c> again</c><00:09:39.600><c> the</c><00:09:39.760><c> magic</c><00:09:40.080><c> method</c><00:09:40.480><c> is</c><00:09:40.640><c> called</c><00:09:41.120><c> you</c>
+
+00:09:41.190 --> 00:09:41.200 align:start position:0%
+now again the magic method is called you
+ 
+
+00:09:41.200 --> 00:09:43.350 align:start position:0%
+now again the magic method is called you
+could<00:09:41.440><c> use</c><00:09:41.600><c> this</c><00:09:41.839><c> magic</c><00:09:42.160><c> method</c><00:09:42.480><c> to</c><00:09:42.720><c> simply</c><00:09:43.120><c> do</c>
+
+00:09:43.350 --> 00:09:43.360 align:start position:0%
+could use this magic method to simply do
+ 
+
+00:09:43.360 --> 00:09:44.150 align:start position:0%
+could use this magic method to simply do
+something<00:09:43.760><c> like</c>
+
+00:09:44.150 --> 00:09:44.160 align:start position:0%
+something like
+ 
+
+00:09:44.160 --> 00:09:47.430 align:start position:0%
+something like
+if<00:09:44.560><c> method</c><00:09:45.120><c> exists</c><00:09:45.839><c> on</c><00:09:46.000><c> the</c><00:09:46.240><c> current</c><00:09:46.720><c> object</c>
+
+00:09:47.430 --> 00:09:47.440 align:start position:0%
+if method exists on the current object
+ 
+
+00:09:47.440 --> 00:09:50.389 align:start position:0%
+if method exists on the current object
+then<00:09:47.839><c> call</c><00:09:48.480><c> the</c><00:09:48.640><c> method</c><00:09:49.200><c> we</c><00:09:49.440><c> run</c><00:09:49.600><c> the</c><00:09:49.839><c> code</c><00:09:50.320><c> and</c>
+
+00:09:50.389 --> 00:09:50.399 align:start position:0%
+then call the method we run the code and
+ 
+
+00:09:50.399 --> 00:09:51.990 align:start position:0%
+then call the method we run the code and
+you<00:09:50.560><c> see</c><00:09:50.720><c> that</c><00:09:50.959><c> it's</c><00:09:51.120><c> running</c><00:09:51.440><c> the</c><00:09:51.600><c> process</c>
+
+00:09:51.990 --> 00:09:52.000 align:start position:0%
+you see that it's running the process
+ 
+
+00:09:52.000 --> 00:09:53.829 align:start position:0%
+you see that it's running the process
+method<00:09:52.399><c> but</c><00:09:52.560><c> there's</c><00:09:52.880><c> a</c><00:09:53.040><c> problem</c><00:09:53.360><c> with</c><00:09:53.600><c> this</c>
+
+00:09:53.829 --> 00:09:53.839 align:start position:0%
+method but there's a problem with this
+ 
+
+00:09:53.839 --> 00:09:55.030 align:start position:0%
+method but there's a problem with this
+because<00:09:54.240><c> what</c><00:09:54.480><c> if</c><00:09:54.640><c> this</c>
+
+00:09:55.030 --> 00:09:55.040 align:start position:0%
+because what if this
+ 
+
+00:09:55.040 --> 00:09:57.430 align:start position:0%
+because what if this
+process<00:09:55.440><c> method</c><00:09:55.839><c> accepted</c><00:09:56.560><c> some</c><00:09:56.880><c> arguments</c>
+
+00:09:57.430 --> 00:09:57.440 align:start position:0%
+process method accepted some arguments
+ 
+
+00:09:57.440 --> 00:09:58.230 align:start position:0%
+process method accepted some arguments
+like<00:09:57.680><c> amount</c>
+
+00:09:58.230 --> 00:09:58.240 align:start position:0%
+like amount
+ 
+
+00:09:58.240 --> 00:10:00.310 align:start position:0%
+like amount
+and<00:09:58.480><c> description</c><00:09:59.279><c> how</c><00:09:59.440><c> would</c><00:09:59.600><c> we</c><00:09:59.760><c> pass</c><00:10:00.080><c> these</c>
+
+00:10:00.310 --> 00:10:00.320 align:start position:0%
+and description how would we pass these
+ 
+
+00:10:00.320 --> 00:10:02.630 align:start position:0%
+and description how would we pass these
+arguments<00:10:00.880><c> to</c><00:10:01.200><c> this</c><00:10:01.519><c> method</c><00:10:01.920><c> call</c><00:10:02.160><c> here</c><00:10:02.399><c> if</c><00:10:02.560><c> we</c>
+
+00:10:02.630 --> 00:10:02.640 align:start position:0%
+arguments to this method call here if we
+ 
+
+00:10:02.640 --> 00:10:04.630 align:start position:0%
+arguments to this method call here if we
+simply<00:10:03.040><c> pass</c><00:10:03.360><c> in</c><00:10:03.519><c> the</c><00:10:03.680><c> arguments</c><00:10:04.240><c> here</c>
+
+00:10:04.630 --> 00:10:04.640 align:start position:0%
+simply pass in the arguments here
+ 
+
+00:10:04.640 --> 00:10:06.550 align:start position:0%
+simply pass in the arguments here
+and<00:10:04.800><c> let's</c><00:10:04.959><c> say</c><00:10:05.120><c> that</c><00:10:05.279><c> this</c><00:10:05.519><c> was</c><00:10:05.839><c> flow</c><00:10:06.320><c> now</c>
+
+00:10:06.550 --> 00:10:06.560 align:start position:0%
+and let's say that this was flow now
+ 
+
+00:10:06.560 --> 00:10:07.990 align:start position:0%
+and let's say that this was flow now
+when<00:10:06.800><c> we</c><00:10:07.040><c> call</c><00:10:07.440><c> process</c>
+
+00:10:07.990 --> 00:10:08.000 align:start position:0%
+when we call process
+ 
+
+00:10:08.000 --> 00:10:11.829 align:start position:0%
+when we call process
+here<00:10:08.560><c> we</c><00:10:08.720><c> pass</c><00:10:09.120><c> in</c><00:10:09.360><c> 15</c><00:10:10.079><c> and</c><00:10:10.640><c> some</c><00:10:10.959><c> description</c>
+
+00:10:11.829 --> 00:10:11.839 align:start position:0%
+here we pass in 15 and some description
+ 
+
+00:10:11.839 --> 00:10:13.910 align:start position:0%
+here we pass in 15 and some description
+when<00:10:12.079><c> we</c><00:10:12.240><c> run</c><00:10:12.480><c> the</c><00:10:12.720><c> code</c><00:10:13.200><c> this</c><00:10:13.440><c> is</c><00:10:13.519><c> going</c><00:10:13.760><c> to</c>
+
+00:10:13.910 --> 00:10:13.920 align:start position:0%
+when we run the code this is going to
+ 
+
+00:10:13.920 --> 00:10:15.750 align:start position:0%
+when we run the code this is going to
+result<00:10:14.399><c> in</c><00:10:14.640><c> error</c><00:10:15.040><c> because</c>
+
+00:10:15.750 --> 00:10:15.760 align:start position:0%
+result in error because
+ 
+
+00:10:15.760 --> 00:10:18.310 align:start position:0%
+result in error because
+the<00:10:16.000><c> argument</c><00:10:16.480><c> that</c><00:10:16.720><c> is</c><00:10:16.800><c> being</c><00:10:17.200><c> passed</c><00:10:17.680><c> into</c>
+
+00:10:18.310 --> 00:10:18.320 align:start position:0%
+the argument that is being passed into
+ 
+
+00:10:18.320 --> 00:10:19.509 align:start position:0%
+the argument that is being passed into
+the<00:10:18.560><c> process</c><00:10:19.040><c> method</c>
+
+00:10:19.509 --> 00:10:19.519 align:start position:0%
+the process method
+ 
+
+00:10:19.519 --> 00:10:21.590 align:start position:0%
+the process method
+is<00:10:19.839><c> an</c><00:10:20.000><c> array</c><00:10:20.399><c> because</c><00:10:20.720><c> it's</c><00:10:20.880><c> passing</c><00:10:21.360><c> the</c>
+
+00:10:21.590 --> 00:10:21.600 align:start position:0%
+is an array because it's passing the
+ 
+
+00:10:21.600 --> 00:10:24.310 align:start position:0%
+is an array because it's passing the
+entire<00:10:22.480><c> arguments</c><00:10:23.120><c> array</c><00:10:23.519><c> as</c><00:10:23.760><c> the</c><00:10:24.000><c> first</c>
+
+00:10:24.310 --> 00:10:24.320 align:start position:0%
+entire arguments array as the first
+ 
+
+00:10:24.320 --> 00:10:25.990 align:start position:0%
+entire arguments array as the first
+argument<00:10:24.720><c> so</c><00:10:24.880><c> instead</c><00:10:25.200><c> of</c><00:10:25.279><c> the</c><00:10:25.360><c> float</c><00:10:25.760><c> we're</c>
+
+00:10:25.990 --> 00:10:26.000 align:start position:0%
+argument so instead of the float we're
+ 
+
+00:10:26.000 --> 00:10:27.030 align:start position:0%
+argument so instead of the float we're
+getting<00:10:26.399><c> an</c><00:10:26.640><c> array</c>
+
+00:10:27.030 --> 00:10:27.040 align:start position:0%
+getting an array
+ 
+
+00:10:27.040 --> 00:10:28.790 align:start position:0%
+getting an array
+to<00:10:27.200><c> solve</c><00:10:27.440><c> this</c><00:10:27.680><c> problem</c><00:10:28.079><c> you</c><00:10:28.240><c> could</c><00:10:28.480><c> use</c><00:10:28.720><c> a</c>
+
+00:10:28.790 --> 00:10:28.800 align:start position:0%
+to solve this problem you could use a
+ 
+
+00:10:28.800 --> 00:10:30.389 align:start position:0%
+to solve this problem you could use a
+function<00:10:29.360><c> called</c><00:10:29.920><c> call</c>
+
+00:10:30.389 --> 00:10:30.399 align:start position:0%
+function called call
+ 
+
+00:10:30.399 --> 00:10:33.190 align:start position:0%
+function called call
+user<00:10:30.959><c> func</c><00:10:31.440><c> array</c><00:10:31.920><c> which</c><00:10:32.160><c> accepts</c><00:10:32.640><c> a</c><00:10:32.720><c> callable</c>
+
+00:10:33.190 --> 00:10:33.200 align:start position:0%
+user func array which accepts a callable
+ 
+
+00:10:33.200 --> 00:10:34.790 align:start position:0%
+user func array which accepts a callable
+or<00:10:33.360><c> you</c><00:10:33.440><c> could</c><00:10:33.600><c> simply</c><00:10:33.920><c> pass</c><00:10:34.240><c> in</c><00:10:34.399><c> an</c><00:10:34.480><c> array</c>
+
+00:10:34.790 --> 00:10:34.800 align:start position:0%
+or you could simply pass in an array
+ 
+
+00:10:34.800 --> 00:10:36.069 align:start position:0%
+or you could simply pass in an array
+where<00:10:35.040><c> the</c><00:10:35.200><c> first</c><00:10:35.519><c> element</c>
+
+00:10:36.069 --> 00:10:36.079 align:start position:0%
+where the first element
+ 
+
+00:10:36.079 --> 00:10:37.829 align:start position:0%
+where the first element
+is<00:10:36.240><c> the</c><00:10:36.480><c> object</c><00:10:36.880><c> where</c><00:10:37.040><c> you</c><00:10:37.120><c> want</c><00:10:37.279><c> to</c><00:10:37.440><c> call</c><00:10:37.680><c> the</c>
+
+00:10:37.829 --> 00:10:37.839 align:start position:0%
+is the object where you want to call the
+ 
+
+00:10:37.839 --> 00:10:40.069 align:start position:0%
+is the object where you want to call the
+method<00:10:38.320><c> on</c><00:10:38.640><c> and</c><00:10:38.800><c> in</c><00:10:38.880><c> this</c><00:10:39.040><c> case</c><00:10:39.360><c> that</c><00:10:39.600><c> is</c><00:10:39.760><c> this</c>
+
+00:10:40.069 --> 00:10:40.079 align:start position:0%
+method on and in this case that is this
+ 
+
+00:10:40.079 --> 00:10:41.910 align:start position:0%
+method on and in this case that is this
+and<00:10:40.240><c> the</c><00:10:40.320><c> second</c><00:10:40.720><c> element</c><00:10:41.200><c> is</c><00:10:41.360><c> the</c><00:10:41.519><c> name</c><00:10:41.839><c> of</c>
+
+00:10:41.910 --> 00:10:41.920 align:start position:0%
+and the second element is the name of
+ 
+
+00:10:41.920 --> 00:10:43.509 align:start position:0%
+and the second element is the name of
+the<00:10:42.079><c> method</c><00:10:42.480><c> which</c><00:10:42.800><c> is</c><00:10:43.120><c> name</c>
+
+00:10:43.509 --> 00:10:43.519 align:start position:0%
+the method which is name
+ 
+
+00:10:43.519 --> 00:10:45.670 align:start position:0%
+the method which is name
+and<00:10:43.680><c> then</c><00:10:43.920><c> second</c><00:10:44.320><c> argument</c><00:10:44.800><c> that</c><00:10:44.959><c> you</c><00:10:45.200><c> pass</c>
+
+00:10:45.670 --> 00:10:45.680 align:start position:0%
+and then second argument that you pass
+ 
+
+00:10:45.680 --> 00:10:47.750 align:start position:0%
+and then second argument that you pass
+is<00:10:45.839><c> the</c><00:10:46.079><c> arguments</c><00:10:46.720><c> and</c><00:10:47.040><c> we</c><00:10:47.279><c> have</c><00:10:47.519><c> that</c>
+
+00:10:47.750 --> 00:10:47.760 align:start position:0%
+is the arguments and we have that
+ 
+
+00:10:47.760 --> 00:10:48.470 align:start position:0%
+is the arguments and we have that
+arguments
+
+00:10:48.470 --> 00:10:48.480 align:start position:0%
+arguments
+ 
+
+00:10:48.480 --> 00:10:51.030 align:start position:0%
+arguments
+captured<00:10:49.120><c> right</c><00:10:49.360><c> here</c><00:10:49.760><c> so</c><00:10:49.920><c> we</c><00:10:50.160><c> pass</c><00:10:50.399><c> that</c><00:10:50.640><c> in</c>
+
+00:10:51.030 --> 00:10:51.040 align:start position:0%
+captured right here so we pass that in
+ 
+
+00:10:51.040 --> 00:10:53.430 align:start position:0%
+captured right here so we pass that in
+we<00:10:51.279><c> run</c><00:10:51.440><c> the</c><00:10:51.600><c> code</c><00:10:52.079><c> and</c><00:10:52.320><c> now</c><00:10:52.640><c> no</c><00:10:52.800><c> more</c><00:10:53.040><c> errors</c>
+
+00:10:53.430 --> 00:10:53.440 align:start position:0%
+we run the code and now no more errors
+ 
+
+00:10:53.440 --> 00:10:54.949 align:start position:0%
+we run the code and now no more errors
+is<00:10:53.600><c> calling</c><00:10:54.000><c> process</c><00:10:54.320><c> method</c><00:10:54.640><c> with</c><00:10:54.880><c> the</c>
+
+00:10:54.949 --> 00:10:54.959 align:start position:0%
+is calling process method with the
+ 
+
+00:10:54.959 --> 00:10:57.030 align:start position:0%
+is calling process method with the
+correct<00:10:55.360><c> arguments</c><00:10:55.839><c> in</c><00:10:56.000><c> fact</c><00:10:56.320><c> we</c><00:10:56.480><c> can</c><00:10:56.640><c> simply</c>
+
+00:10:57.030 --> 00:10:57.040 align:start position:0%
+correct arguments in fact we can simply
+ 
+
+00:10:57.040 --> 00:10:58.310 align:start position:0%
+correct arguments in fact we can simply
+var<00:10:57.279><c> dump</c><00:10:57.600><c> the</c><00:10:57.760><c> amount</c>
+
+00:10:58.310 --> 00:10:58.320 align:start position:0%
+var dump the amount
+ 
+
+00:10:58.320 --> 00:11:00.310 align:start position:0%
+var dump the amount
+and<00:10:58.560><c> description</c><00:10:59.279><c> and</c><00:10:59.360><c> we</c><00:10:59.600><c> run</c><00:10:59.760><c> it</c><00:11:00.000><c> and</c><00:11:00.160><c> it's</c>
+
+00:11:00.310 --> 00:11:00.320 align:start position:0%
+and description and we run it and it's
+ 
+
+00:11:00.320 --> 00:11:01.509 align:start position:0%
+and description and we run it and it's
+working<00:11:00.720><c> as</c><00:11:00.959><c> expected</c>
+
+00:11:01.509 --> 00:11:01.519 align:start position:0%
+working as expected
+ 
+
+00:11:01.519 --> 00:11:03.350 align:start position:0%
+working as expected
+and<00:11:01.680><c> same</c><00:11:01.920><c> would</c><00:11:02.160><c> apply</c><00:11:02.399><c> to</c><00:11:02.560><c> call</c><00:11:02.880><c> static</c><00:11:03.279><c> you</c>
+
+00:11:03.350 --> 00:11:03.360 align:start position:0%
+and same would apply to call static you
+ 
+
+00:11:03.360 --> 00:11:05.110 align:start position:0%
+and same would apply to call static you
+would<00:11:03.519><c> check</c><00:11:03.760><c> if</c><00:11:03.920><c> the</c><00:11:04.000><c> method</c><00:11:04.399><c> exists</c><00:11:04.720><c> on</c><00:11:04.880><c> some</c>
+
+00:11:05.110 --> 00:11:05.120 align:start position:0%
+would check if the method exists on some
+ 
+
+00:11:05.120 --> 00:11:07.269 align:start position:0%
+would check if the method exists on some
+sort<00:11:05.360><c> of</c><00:11:05.600><c> object</c><00:11:06.160><c> and</c><00:11:06.240><c> then</c><00:11:06.480><c> you</c><00:11:06.560><c> would</c><00:11:06.720><c> defer</c>
+
+00:11:07.269 --> 00:11:07.279 align:start position:0%
+sort of object and then you would defer
+ 
+
+00:11:07.279 --> 00:11:09.670 align:start position:0%
+sort of object and then you would defer
+that<00:11:07.600><c> call</c><00:11:08.079><c> this</c><00:11:08.399><c> makes</c><00:11:08.720><c> both</c><00:11:08.959><c> of</c><00:11:09.120><c> these</c><00:11:09.279><c> magic</c>
+
+00:11:09.670 --> 00:11:09.680 align:start position:0%
+that call this makes both of these magic
+ 
+
+00:11:09.680 --> 00:11:11.910 align:start position:0%
+that call this makes both of these magic
+methods<00:11:10.079><c> very</c><00:11:10.399><c> powerful</c><00:11:10.959><c> that</c><00:11:11.200><c> allows</c><00:11:11.600><c> you</c><00:11:11.760><c> to</c>
+
+00:11:11.910 --> 00:11:11.920 align:start position:0%
+methods very powerful that allows you to
+ 
+
+00:11:11.920 --> 00:11:13.910 align:start position:0%
+methods very powerful that allows you to
+sprinkle<00:11:12.399><c> a</c><00:11:12.480><c> bit</c><00:11:12.720><c> of</c><00:11:12.880><c> magic</c><00:11:13.279><c> to</c><00:11:13.440><c> your</c><00:11:13.600><c> code</c>
+
+00:11:13.910 --> 00:11:13.920 align:start position:0%
+sprinkle a bit of magic to your code
+ 
+
+00:11:13.920 --> 00:11:14.310 align:start position:0%
+sprinkle a bit of magic to your code
+base
+
+00:11:14.310 --> 00:11:14.320 align:start position:0%
+base
+ 
+
+00:11:14.320 --> 00:11:16.470 align:start position:0%
+base
+you're<00:11:14.560><c> able</c><00:11:14.800><c> to</c><00:11:14.959><c> defer</c><00:11:15.360><c> the</c><00:11:15.600><c> method</c><00:11:15.920><c> calls</c><00:11:16.240><c> to</c>
+
+00:11:16.470 --> 00:11:16.480 align:start position:0%
+you're able to defer the method calls to
+ 
+
+00:11:16.480 --> 00:11:18.470 align:start position:0%
+you're able to defer the method calls to
+other<00:11:16.800><c> objects</c><00:11:17.279><c> which</c><00:11:17.519><c> do</c><00:11:17.680><c> not</c><00:11:17.920><c> have</c><00:11:18.160><c> to</c><00:11:18.320><c> be</c>
+
+00:11:18.470 --> 00:11:18.480 align:start position:0%
+other objects which do not have to be
+ 
+
+00:11:18.480 --> 00:11:19.590 align:start position:0%
+other objects which do not have to be
+the<00:11:18.640><c> current</c><00:11:19.120><c> object</c>
+
+00:11:19.590 --> 00:11:19.600 align:start position:0%
+the current object
+ 
+
+00:11:19.600 --> 00:11:21.430 align:start position:0%
+the current object
+in<00:11:19.680><c> this</c><00:11:19.920><c> example</c><00:11:20.399><c> i</c><00:11:20.560><c> used</c><00:11:20.800><c> the</c><00:11:20.959><c> current</c>
+
+00:11:21.430 --> 00:11:21.440 align:start position:0%
+in this example i used the current
+ 
+
+00:11:21.440 --> 00:11:23.509 align:start position:0%
+in this example i used the current
+object<00:11:21.839><c> to</c><00:11:22.000><c> call</c><00:11:22.160><c> the</c><00:11:22.320><c> protected</c><00:11:22.880><c> method</c><00:11:23.279><c> but</c>
+
+00:11:23.509 --> 00:11:23.519 align:start position:0%
+object to call the protected method but
+ 
+
+00:11:23.519 --> 00:11:25.430 align:start position:0%
+object to call the protected method but
+you<00:11:23.600><c> could</c><00:11:23.839><c> essentially</c><00:11:24.399><c> resolve</c><00:11:24.959><c> another</c>
+
+00:11:25.430 --> 00:11:25.440 align:start position:0%
+you could essentially resolve another
+ 
+
+00:11:25.440 --> 00:11:27.590 align:start position:0%
+you could essentially resolve another
+object<00:11:25.920><c> maybe</c><00:11:26.240><c> from</c><00:11:26.399><c> a</c><00:11:26.480><c> container</c><00:11:27.279><c> and</c>
+
+00:11:27.590 --> 00:11:27.600 align:start position:0%
+object maybe from a container and
+ 
+
+00:11:27.600 --> 00:11:29.750 align:start position:0%
+object maybe from a container and
+call<00:11:27.839><c> the</c><00:11:28.000><c> method</c><00:11:28.320><c> on</c><00:11:28.480><c> that</c><00:11:28.720><c> object</c><00:11:29.120><c> instead</c><00:11:29.600><c> i</c>
+
+00:11:29.750 --> 00:11:29.760 align:start position:0%
+call the method on that object instead i
+ 
+
+00:11:29.760 --> 00:11:31.509 align:start position:0%
+call the method on that object instead i
+use<00:11:29.920><c> the</c><00:11:30.079><c> current</c><00:11:30.560><c> object</c><00:11:30.959><c> simply</c><00:11:31.360><c> to</c>
+
+00:11:31.509 --> 00:11:31.519 align:start position:0%
+use the current object simply to
+ 
+
+00:11:31.519 --> 00:11:32.949 align:start position:0%
+use the current object simply to
+demonstrate<00:11:32.160><c> as</c><00:11:32.320><c> an</c><00:11:32.480><c> example</c>
+
+00:11:32.949 --> 00:11:32.959 align:start position:0%
+demonstrate as an example
+ 
+
+00:11:32.959 --> 00:11:34.790 align:start position:0%
+demonstrate as an example
+you<00:11:33.040><c> could</c><00:11:33.279><c> even</c><00:11:33.519><c> call</c><00:11:33.760><c> non-static</c><00:11:34.399><c> method</c>
+
+00:11:34.790 --> 00:11:34.800 align:start position:0%
+you could even call non-static method
+ 
+
+00:11:34.800 --> 00:11:36.790 align:start position:0%
+you could even call non-static method
+statically<00:11:35.360><c> by</c><00:11:35.600><c> resolving</c><00:11:36.160><c> the</c><00:11:36.399><c> object</c>
+
+00:11:36.790 --> 00:11:36.800 align:start position:0%
+statically by resolving the object
+ 
+
+00:11:36.800 --> 00:11:38.949 align:start position:0%
+statically by resolving the object
+within<00:11:37.120><c> the</c><00:11:37.279><c> call</c><00:11:37.600><c> static</c><00:11:38.000><c> magic</c><00:11:38.399><c> method</c><00:11:38.800><c> and</c>
+
+00:11:38.949 --> 00:11:38.959 align:start position:0%
+within the call static magic method and
+ 
+
+00:11:38.959 --> 00:11:41.190 align:start position:0%
+within the call static magic method and
+then<00:11:39.120><c> defer</c><00:11:39.600><c> the</c><00:11:39.760><c> call</c><00:11:40.079><c> to</c><00:11:40.320><c> that</c><00:11:40.560><c> object</c><00:11:41.040><c> this</c>
+
+00:11:41.190 --> 00:11:41.200 align:start position:0%
+then defer the call to that object this
+ 
+
+00:11:41.200 --> 00:11:43.190 align:start position:0%
+then defer the call to that object this
+is<00:11:41.360><c> exactly</c><00:11:41.839><c> how</c><00:11:42.160><c> laravel</c><00:11:42.640><c> frameworks</c>
+
+00:11:43.190 --> 00:11:43.200 align:start position:0%
+is exactly how laravel frameworks
+ 
+
+00:11:43.200 --> 00:11:45.110 align:start position:0%
+is exactly how laravel frameworks
+facades<00:11:43.839><c> work</c><00:11:44.160><c> behind</c><00:11:44.480><c> the</c><00:11:44.640><c> scenes</c>
+
+00:11:45.110 --> 00:11:45.120 align:start position:0%
+facades work behind the scenes
+ 
+
+00:11:45.120 --> 00:11:46.790 align:start position:0%
+facades work behind the scenes
+don't<00:11:45.279><c> get</c><00:11:45.440><c> overwhelmed</c><00:11:46.000><c> by</c><00:11:46.240><c> this</c><00:11:46.480><c> you</c><00:11:46.640><c> don't</c>
+
+00:11:46.790 --> 00:11:46.800 align:start position:0%
+don't get overwhelmed by this you don't
+ 
+
+00:11:46.800 --> 00:11:48.310 align:start position:0%
+don't get overwhelmed by this you don't
+need<00:11:46.959><c> to</c><00:11:47.040><c> worry</c><00:11:47.279><c> about</c><00:11:47.600><c> this</c><00:11:47.760><c> for</c><00:11:48.000><c> now</c>
+
+00:11:48.310 --> 00:11:48.320 align:start position:0%
+need to worry about this for now
+ 
+
+00:11:48.320 --> 00:11:50.389 align:start position:0%
+need to worry about this for now
+just<00:11:48.560><c> wanted</c><00:11:48.880><c> to</c><00:11:48.959><c> give</c><00:11:49.200><c> you</c><00:11:49.440><c> an</c><00:11:49.600><c> idea</c><00:11:50.000><c> on</c><00:11:50.160><c> how</c>
+
+00:11:50.389 --> 00:11:50.399 align:start position:0%
+just wanted to give you an idea on how
+ 
+
+00:11:50.399 --> 00:11:52.230 align:start position:0%
+just wanted to give you an idea on how
+they<00:11:50.560><c> are</c><00:11:50.720><c> used</c><00:11:51.120><c> the</c><00:11:51.200><c> next</c><00:11:51.440><c> magic</c><00:11:51.760><c> method</c><00:11:52.079><c> that</c>
+
+00:11:52.230 --> 00:11:52.240 align:start position:0%
+they are used the next magic method that
+ 
+
+00:11:52.240 --> 00:11:54.150 align:start position:0%
+they are used the next magic method that
+we're<00:11:52.480><c> going</c><00:11:52.639><c> to</c><00:11:52.800><c> look</c><00:11:53.040><c> at</c><00:11:53.279><c> is</c><00:11:53.519><c> a</c><00:11:53.600><c> two</c><00:11:53.839><c> string</c>
+
+00:11:54.150 --> 00:11:54.160 align:start position:0%
+we're going to look at is a two string
+ 
+
+00:11:54.160 --> 00:11:55.910 align:start position:0%
+we're going to look at is a two string
+method<00:11:54.480><c> which</c><00:11:54.720><c> gets</c><00:11:54.959><c> called</c><00:11:55.279><c> whenever</c><00:11:55.680><c> you</c>
+
+00:11:55.910 --> 00:11:55.920 align:start position:0%
+method which gets called whenever you
+ 
+
+00:11:55.920 --> 00:11:57.590 align:start position:0%
+method which gets called whenever you
+try<00:11:56.160><c> to</c><00:11:56.320><c> interact</c><00:11:56.959><c> with</c><00:11:57.200><c> the</c>
+
+00:11:57.590 --> 00:11:57.600 align:start position:0%
+try to interact with the
+ 
+
+00:11:57.600 --> 00:12:00.230 align:start position:0%
+try to interact with the
+object<00:11:58.160><c> as</c><00:11:58.560><c> string</c><00:11:58.959><c> maybe</c><00:11:59.279><c> you</c><00:11:59.519><c> try</c><00:11:59.680><c> to</c><00:11:59.839><c> echo</c>
+
+00:12:00.230 --> 00:12:00.240 align:start position:0%
+object as string maybe you try to echo
+ 
+
+00:12:00.240 --> 00:12:02.230 align:start position:0%
+object as string maybe you try to echo
+it<00:12:00.399><c> out</c><00:12:00.639><c> or</c><00:12:00.880><c> cast</c><00:12:01.200><c> it</c><00:12:01.360><c> into</c><00:12:01.600><c> a</c><00:12:01.680><c> string</c>
+
+00:12:02.230 --> 00:12:02.240 align:start position:0%
+it out or cast it into a string
+ 
+
+00:12:02.240 --> 00:12:04.470 align:start position:0%
+it out or cast it into a string
+so<00:12:02.560><c> that</c><00:12:02.800><c> is</c><00:12:03.040><c> underscore</c><00:12:03.519><c> underscore</c><00:12:04.240><c> to</c>
+
+00:12:04.470 --> 00:12:04.480 align:start position:0%
+so that is underscore underscore to
+ 
+
+00:12:04.480 --> 00:12:06.389 align:start position:0%
+so that is underscore underscore to
+string<00:12:05.040><c> and</c><00:12:05.279><c> you</c><00:12:05.440><c> must</c><00:12:05.760><c> return</c>
+
+00:12:06.389 --> 00:12:06.399 align:start position:0%
+string and you must return
+ 
+
+00:12:06.399 --> 00:12:09.190 align:start position:0%
+string and you must return
+string<00:12:06.880><c> so</c><00:12:07.040><c> we</c><00:12:07.200><c> can</c><00:12:07.360><c> simply</c><00:12:07.839><c> return</c><00:12:08.560><c> hello</c><00:12:08.959><c> for</c>
+
+00:12:09.190 --> 00:12:09.200 align:start position:0%
+string so we can simply return hello for
+ 
+
+00:12:09.200 --> 00:12:10.389 align:start position:0%
+string so we can simply return hello for
+now<00:12:09.519><c> and</c><00:12:09.680><c> we</c><00:12:09.839><c> go</c><00:12:10.079><c> to</c>
+
+00:12:10.389 --> 00:12:10.399 align:start position:0%
+now and we go to
+ 
+
+00:12:10.399 --> 00:12:13.430 align:start position:0%
+now and we go to
+index<00:12:11.040><c> and</c><00:12:11.279><c> we</c><00:12:11.519><c> try</c><00:12:11.839><c> to</c><00:12:12.160><c> echo</c><00:12:12.800><c> invoice</c>
+
+00:12:13.430 --> 00:12:13.440 align:start position:0%
+index and we try to echo invoice
+ 
+
+00:12:13.440 --> 00:12:15.750 align:start position:0%
+index and we try to echo invoice
+we<00:12:13.680><c> run</c><00:12:13.920><c> the</c><00:12:14.079><c> code</c><00:12:14.560><c> this</c><00:12:14.800><c> prints</c><00:12:15.120><c> hello</c><00:12:15.519><c> if</c><00:12:15.600><c> we</c>
+
+00:12:15.750 --> 00:12:15.760 align:start position:0%
+we run the code this prints hello if we
+ 
+
+00:12:15.760 --> 00:12:17.590 align:start position:0%
+we run the code this prints hello if we
+comment<00:12:16.160><c> this</c><00:12:16.399><c> out</c><00:12:16.639><c> and</c><00:12:16.720><c> we</c><00:12:16.880><c> run</c><00:12:17.120><c> it</c><00:12:17.200><c> again</c>
+
+00:12:17.590 --> 00:12:17.600 align:start position:0%
+comment this out and we run it again
+ 
+
+00:12:17.600 --> 00:12:19.670 align:start position:0%
+comment this out and we run it again
+we<00:12:17.760><c> get</c><00:12:18.000><c> this</c><00:12:18.240><c> error</c><00:12:18.560><c> that</c><00:12:18.800><c> the</c><00:12:18.959><c> object</c><00:12:19.360><c> cannot</c>
+
+00:12:19.670 --> 00:12:19.680 align:start position:0%
+we get this error that the object cannot
+ 
+
+00:12:19.680 --> 00:12:21.030 align:start position:0%
+we get this error that the object cannot
+be<00:12:19.839><c> converted</c><00:12:20.320><c> to</c><00:12:20.560><c> string</c>
+
+00:12:21.030 --> 00:12:21.040 align:start position:0%
+be converted to string
+ 
+
+00:12:21.040 --> 00:12:23.030 align:start position:0%
+be converted to string
+this<00:12:21.279><c> makes</c><00:12:21.600><c> things</c><00:12:21.920><c> very</c><00:12:22.160><c> flexible</c><00:12:22.720><c> because</c>
+
+00:12:23.030 --> 00:12:23.040 align:start position:0%
+this makes things very flexible because
+ 
+
+00:12:23.040 --> 00:12:24.870 align:start position:0%
+this makes things very flexible because
+now<00:12:23.279><c> you</c><00:12:23.360><c> can</c><00:12:23.519><c> have</c><00:12:23.839><c> objects</c><00:12:24.320><c> that</c><00:12:24.480><c> can</c><00:12:24.639><c> be</c>
+
+00:12:24.870 --> 00:12:24.880 align:start position:0%
+now you can have objects that can be
+ 
+
+00:12:24.880 --> 00:12:26.150 align:start position:0%
+now you can have objects that can be
+interacted<00:12:25.519><c> with</c><00:12:25.760><c> as</c>
+
+00:12:26.150 --> 00:12:26.160 align:start position:0%
+interacted with as
+ 
+
+00:12:26.160 --> 00:12:27.829 align:start position:0%
+interacted with as
+strings<00:12:26.639><c> it</c><00:12:26.720><c> could</c><00:12:26.959><c> return</c><00:12:27.279><c> something</c><00:12:27.600><c> like</c>
+
+00:12:27.829 --> 00:12:27.839 align:start position:0%
+strings it could return something like
+ 
+
+00:12:27.839 --> 00:12:29.910 align:start position:0%
+strings it could return something like
+this<00:12:28.079><c> invoice</c><00:12:28.480><c> with</c><00:12:28.639><c> amount</c><00:12:29.120><c> 55</c>
+
+00:12:29.910 --> 00:12:29.920 align:start position:0%
+this invoice with amount 55
+ 
+
+00:12:29.920 --> 00:12:32.470 align:start position:0%
+this invoice with amount 55
+was<00:12:30.240><c> processed</c><00:12:30.880><c> on</c><00:12:31.040><c> this</c><00:12:31.279><c> date</c><00:12:31.600><c> and</c><00:12:31.760><c> so</c><00:12:31.920><c> on</c><00:12:32.320><c> one</c>
+
+00:12:32.470 --> 00:12:32.480 align:start position:0%
+was processed on this date and so on one
+ 
+
+00:12:32.480 --> 00:12:34.150 align:start position:0%
+was processed on this date and so on one
+thing<00:12:32.639><c> to</c><00:12:32.800><c> note</c><00:12:33.040><c> here</c><00:12:33.279><c> is</c><00:12:33.360><c> that</c><00:12:33.519><c> if</c><00:12:33.680><c> you</c><00:12:33.839><c> try</c><00:12:34.000><c> to</c>
+
+00:12:34.150 --> 00:12:34.160 align:start position:0%
+thing to note here is that if you try to
+ 
+
+00:12:34.160 --> 00:12:35.910 align:start position:0%
+thing to note here is that if you try to
+return<00:12:34.480><c> something</c><00:12:34.880><c> other</c><00:12:35.120><c> than</c><00:12:35.360><c> string</c><00:12:35.760><c> like</c>
+
+00:12:35.910 --> 00:12:35.920 align:start position:0%
+return something other than string like
+ 
+
+00:12:35.920 --> 00:12:38.069 align:start position:0%
+return something other than string like
+an<00:12:36.079><c> integer</c><00:12:36.480><c> for</c><00:12:36.639><c> example</c><00:12:37.040><c> this</c><00:12:37.279><c> will</c><00:12:37.600><c> work</c>
+
+00:12:38.069 --> 00:12:38.079 align:start position:0%
+an integer for example this will work
+ 
+
+00:12:38.079 --> 00:12:40.710 align:start position:0%
+an integer for example this will work
+only<00:12:38.560><c> if</c><00:12:38.720><c> you're</c><00:12:38.959><c> not</c><00:12:39.279><c> in</c><00:12:39.440><c> strict</c><00:12:39.920><c> mode</c><00:12:40.399><c> if</c><00:12:40.560><c> we</c>
+
+00:12:40.710 --> 00:12:40.720 align:start position:0%
+only if you're not in strict mode if we
+ 
+
+00:12:40.720 --> 00:12:42.870 align:start position:0%
+only if you're not in strict mode if we
+were<00:12:41.040><c> in</c><00:12:41.279><c> strict</c><00:12:41.680><c> mode</c><00:12:41.920><c> where</c><00:12:42.160><c> we</c><00:12:42.320><c> declare</c>
+
+00:12:42.870 --> 00:12:42.880 align:start position:0%
+were in strict mode where we declare
+ 
+
+00:12:42.880 --> 00:12:43.829 align:start position:0%
+were in strict mode where we declare
+strict<00:12:43.360><c> types</c>
+
+00:12:43.829 --> 00:12:43.839 align:start position:0%
+strict types
+ 
+
+00:12:43.839 --> 00:12:46.150 align:start position:0%
+strict types
+as<00:12:44.079><c> you</c><00:12:44.160><c> can</c><00:12:44.320><c> see</c><00:12:44.480><c> the</c><00:12:44.720><c> id</c><00:12:45.120><c> is</c><00:12:45.279><c> underlining</c><00:12:46.000><c> it</c>
+
+00:12:46.150 --> 00:12:46.160 align:start position:0%
+as you can see the id is underlining it
+ 
+
+00:12:46.160 --> 00:12:48.069 align:start position:0%
+as you can see the id is underlining it
+here<00:12:46.560><c> and</c><00:12:46.880><c> if</c><00:12:46.959><c> we</c><00:12:47.200><c> run</c><00:12:47.360><c> the</c><00:12:47.600><c> code</c>
+
+00:12:48.069 --> 00:12:48.079 align:start position:0%
+here and if we run the code
+ 
+
+00:12:48.079 --> 00:12:49.829 align:start position:0%
+here and if we run the code
+we're<00:12:48.240><c> going</c><00:12:48.480><c> to</c><00:12:48.560><c> get</c><00:12:48.800><c> this</c><00:12:49.040><c> error</c><00:12:49.440><c> so</c><00:12:49.600><c> just</c>
+
+00:12:49.829 --> 00:12:49.839 align:start position:0%
+we're going to get this error so just
+ 
+
+00:12:49.839 --> 00:12:51.750 align:start position:0%
+we're going to get this error so just
+make<00:12:50.000><c> sure</c><00:12:50.320><c> that</c><00:12:50.480><c> this</c><00:12:50.800><c> always</c><00:12:51.200><c> returns</c>
+
+00:12:51.750 --> 00:12:51.760 align:start position:0%
+make sure that this always returns
+ 
+
+00:12:51.760 --> 00:12:52.310 align:start position:0%
+make sure that this always returns
+string
+
+00:12:52.310 --> 00:12:52.320 align:start position:0%
+string
+ 
+
+00:12:52.320 --> 00:12:54.389 align:start position:0%
+string
+even<00:12:52.560><c> when</c><00:12:52.720><c> you're</c><00:12:52.959><c> not</c><00:12:53.200><c> using</c><00:12:53.600><c> strict</c><00:12:53.920><c> types</c>
+
+00:12:54.389 --> 00:12:54.399 align:start position:0%
+even when you're not using strict types
+ 
+
+00:12:54.399 --> 00:12:57.110 align:start position:0%
+even when you're not using strict types
+another<00:12:54.800><c> thing</c><00:12:54.959><c> to</c><00:12:55.120><c> note</c><00:12:55.440><c> is</c><00:12:55.600><c> that</c><00:12:55.839><c> since</c><00:12:56.079><c> php8</c>
+
+00:12:57.110 --> 00:12:57.120 align:start position:0%
+another thing to note is that since php8
+ 
+
+00:12:57.120 --> 00:12:59.750 align:start position:0%
+another thing to note is that since php8
+classes<00:12:57.680><c> that</c><00:12:58.000><c> define</c><00:12:58.560><c> the</c><00:12:58.880><c> magic</c><00:12:59.279><c> tostring</c>
+
+00:12:59.750 --> 00:12:59.760 align:start position:0%
+classes that define the magic tostring
+ 
+
+00:12:59.760 --> 00:13:01.430 align:start position:0%
+classes that define the magic tostring
+method<00:13:00.240><c> will</c><00:13:00.480><c> implicitly</c>
+
+00:13:01.430 --> 00:13:01.440 align:start position:0%
+method will implicitly
+ 
+
+00:13:01.440 --> 00:13:03.990 align:start position:0%
+method will implicitly
+implement<00:13:02.160><c> the</c><00:13:02.320><c> stringable</c><00:13:02.959><c> interface</c><00:13:03.600><c> so</c><00:13:03.839><c> if</c>
+
+00:13:03.990 --> 00:13:04.000 align:start position:0%
+implement the stringable interface so if
+ 
+
+00:13:04.000 --> 00:13:07.030 align:start position:0%
+implement the stringable interface so if
+we<00:13:04.160><c> go</c><00:13:04.320><c> to</c><00:13:04.600><c> index.php</c><00:13:05.680><c> and</c><00:13:05.839><c> we</c><00:13:06.079><c> var</c><00:13:06.399><c> dump</c>
+
+00:13:07.030 --> 00:13:07.040 align:start position:0%
+we go to index.php and we var dump
+ 
+
+00:13:07.040 --> 00:13:10.230 align:start position:0%
+we go to index.php and we var dump
+invoice<00:13:07.839><c> instance</c><00:13:08.399><c> of</c><00:13:08.720><c> stringable</c><00:13:09.600><c> which</c><00:13:09.839><c> is</c>
+
+00:13:10.230 --> 00:13:10.240 align:start position:0%
+invoice instance of stringable which is
+ 
+
+00:13:10.240 --> 00:13:12.949 align:start position:0%
+invoice instance of stringable which is
+an<00:13:10.399><c> interface</c><00:13:10.959><c> offered</c><00:13:11.279><c> by</c><00:13:11.600><c> php</c><00:13:12.320><c> if</c><00:13:12.480><c> we</c><00:13:12.720><c> run</c>
+
+00:13:12.949 --> 00:13:12.959 align:start position:0%
+an interface offered by php if we run
+ 
+
+00:13:12.959 --> 00:13:13.750 align:start position:0%
+an interface offered by php if we run
+this<00:13:13.279><c> code</c>
+
+00:13:13.750 --> 00:13:13.760 align:start position:0%
+this code
+ 
+
+00:13:13.760 --> 00:13:15.829 align:start position:0%
+this code
+we<00:13:13.920><c> see</c><00:13:14.079><c> that</c><00:13:14.320><c> it's</c><00:13:14.480><c> returning</c><00:13:15.120><c> true</c><00:13:15.519><c> and</c><00:13:15.600><c> this</c>
+
+00:13:15.829 --> 00:13:15.839 align:start position:0%
+we see that it's returning true and this
+ 
+
+00:13:15.839 --> 00:13:17.350 align:start position:0%
+we see that it's returning true and this
+implicit<00:13:16.399><c> implementation</c>
+
+00:13:17.350 --> 00:13:17.360 align:start position:0%
+implicit implementation
+ 
+
+00:13:17.360 --> 00:13:20.389 align:start position:0%
+implicit implementation
+happens<00:13:17.839><c> since</c><00:13:18.160><c> php8</c><00:13:19.040><c> prior</c><00:13:19.360><c> to</c><00:13:19.519><c> phb8</c><00:13:20.240><c> you</c>
+
+00:13:20.389 --> 00:13:20.399 align:start position:0%
+happens since php8 prior to phb8 you
+ 
+
+00:13:20.399 --> 00:13:21.670 align:start position:0%
+happens since php8 prior to phb8 you
+would<00:13:20.560><c> have</c><00:13:20.639><c> to</c><00:13:20.880><c> explicitly</c>
+
+00:13:21.670 --> 00:13:21.680 align:start position:0%
+would have to explicitly
+ 
+
+00:13:21.680 --> 00:13:23.590 align:start position:0%
+would have to explicitly
+implement<00:13:22.079><c> the</c><00:13:22.240><c> stringable</c><00:13:22.880><c> interface</c><00:13:23.440><c> and</c>
+
+00:13:23.590 --> 00:13:23.600 align:start position:0%
+implement the stringable interface and
+ 
+
+00:13:23.600 --> 00:13:25.430 align:start position:0%
+implement the stringable interface and
+if<00:13:23.760><c> we</c><00:13:23.920><c> click</c><00:13:24.160><c> into</c><00:13:24.399><c> it</c><00:13:24.560><c> the</c><00:13:24.720><c> stringable</c><00:13:25.200><c> we</c>
+
+00:13:25.430 --> 00:13:25.440 align:start position:0%
+if we click into it the stringable we
+ 
+
+00:13:25.440 --> 00:13:26.069 align:start position:0%
+if we click into it the stringable we
+see<00:13:25.680><c> that</c>
+
+00:13:26.069 --> 00:13:26.079 align:start position:0%
+see that
+ 
+
+00:13:26.079 --> 00:13:28.629 align:start position:0%
+see that
+it<00:13:26.320><c> has</c><00:13:26.720><c> the</c><00:13:26.959><c> tostring</c><00:13:27.519><c> method</c><00:13:27.920><c> declaration</c>
+
+00:13:28.629 --> 00:13:28.639 align:start position:0%
+it has the tostring method declaration
+ 
+
+00:13:28.639 --> 00:13:30.069 align:start position:0%
+it has the tostring method declaration
+which<00:13:28.880><c> means</c><00:13:29.120><c> that</c><00:13:29.279><c> all</c><00:13:29.519><c> classes</c><00:13:29.920><c> that</c>
+
+00:13:30.069 --> 00:13:30.079 align:start position:0%
+which means that all classes that
+ 
+
+00:13:30.079 --> 00:13:32.069 align:start position:0%
+which means that all classes that
+implement<00:13:30.480><c> this</c><00:13:30.720><c> interface</c><00:13:31.279><c> must</c><00:13:31.519><c> define</c>
+
+00:13:32.069 --> 00:13:32.079 align:start position:0%
+implement this interface must define
+ 
+
+00:13:32.079 --> 00:13:34.310 align:start position:0%
+implement this interface must define
+tostring<00:13:32.639><c> method</c><00:13:33.040><c> so</c><00:13:33.200><c> this</c><00:13:33.440><c> is</c><00:13:33.519><c> good</c><00:13:33.839><c> in</c><00:13:34.000><c> a</c><00:13:34.079><c> way</c>
+
+00:13:34.310 --> 00:13:34.320 align:start position:0%
+tostring method so this is good in a way
+ 
+
+00:13:34.320 --> 00:13:35.990 align:start position:0%
+tostring method so this is good in a way
+to<00:13:34.560><c> force</c><00:13:34.959><c> the</c><00:13:35.200><c> class</c><00:13:35.680><c> to</c>
+
+00:13:35.990 --> 00:13:36.000 align:start position:0%
+to force the class to
+ 
+
+00:13:36.000 --> 00:13:38.069 align:start position:0%
+to force the class to
+define<00:13:36.480><c> the</c><00:13:36.639><c> two</c><00:13:36.880><c> string</c><00:13:37.200><c> method</c><00:13:37.600><c> but</c><00:13:37.760><c> it</c><00:13:37.920><c> is</c>
+
+00:13:38.069 --> 00:13:38.079 align:start position:0%
+define the two string method but it is
+ 
+
+00:13:38.079 --> 00:13:39.350 align:start position:0%
+define the two string method but it is
+no<00:13:38.240><c> longer</c><00:13:38.560><c> required</c>
+
+00:13:39.350 --> 00:13:39.360 align:start position:0%
+no longer required
+ 
+
+00:13:39.360 --> 00:13:41.350 align:start position:0%
+no longer required
+if<00:13:39.519><c> you're</c><00:13:39.920><c> defining</c><00:13:40.399><c> the</c><00:13:40.560><c> two</c><00:13:40.720><c> string</c><00:13:40.959><c> method</c>
+
+00:13:41.350 --> 00:13:41.360 align:start position:0%
+if you're defining the two string method
+ 
+
+00:13:41.360 --> 00:13:43.350 align:start position:0%
+if you're defining the two string method
+this<00:13:41.600><c> class</c><00:13:41.920><c> will</c><00:13:42.160><c> implicitly</c><00:13:42.880><c> implement</c>
+
+00:13:43.350 --> 00:13:43.360 align:start position:0%
+this class will implicitly implement
+ 
+
+00:13:43.360 --> 00:13:44.069 align:start position:0%
+this class will implicitly implement
+stringable
+
+00:13:44.069 --> 00:13:44.079 align:start position:0%
+stringable
+ 
+
+00:13:44.079 --> 00:13:45.829 align:start position:0%
+stringable
+interface<00:13:44.720><c> next</c><00:13:44.959><c> magic</c><00:13:45.279><c> method</c><00:13:45.600><c> that</c><00:13:45.680><c> we're</c>
+
+00:13:45.829 --> 00:13:45.839 align:start position:0%
+interface next magic method that we're
+ 
+
+00:13:45.839 --> 00:13:47.350 align:start position:0%
+interface next magic method that we're
+going<00:13:46.079><c> to</c><00:13:46.240><c> cover</c><00:13:46.639><c> is</c><00:13:46.959><c> called</c>
+
+00:13:47.350 --> 00:13:47.360 align:start position:0%
+going to cover is called
+ 
+
+00:13:47.360 --> 00:13:49.509 align:start position:0%
+going to cover is called
+invoke<00:13:48.160><c> and</c><00:13:48.320><c> this</c><00:13:48.480><c> method</c><00:13:48.880><c> gets</c><00:13:49.120><c> triggered</c>
+
+00:13:49.509 --> 00:13:49.519 align:start position:0%
+invoke and this method gets triggered
+ 
+
+00:13:49.519 --> 00:13:51.189 align:start position:0%
+invoke and this method gets triggered
+when<00:13:49.760><c> you</c><00:13:50.000><c> try</c><00:13:50.320><c> to</c><00:13:50.560><c> call</c><00:13:50.880><c> the</c>
+
+00:13:51.189 --> 00:13:51.199 align:start position:0%
+when you try to call the
+ 
+
+00:13:51.199 --> 00:13:54.389 align:start position:0%
+when you try to call the
+object<00:13:51.839><c> directly</c><00:13:52.399><c> so</c><00:13:52.560><c> if</c><00:13:52.720><c> we</c><00:13:52.800><c> go</c><00:13:53.040><c> to</c><00:13:53.320><c> index.php</c>
+
+00:13:54.389 --> 00:13:54.399 align:start position:0%
+object directly so if we go to index.php
+ 
+
+00:13:54.399 --> 00:13:56.470 align:start position:0%
+object directly so if we go to index.php
+and<00:13:54.560><c> we</c><00:13:54.720><c> try</c><00:13:54.880><c> to</c><00:13:55.040><c> simply</c><00:13:55.440><c> call</c><00:13:55.680><c> the</c><00:13:55.920><c> object</c>
+
+00:13:56.470 --> 00:13:56.480 align:start position:0%
+and we try to simply call the object
+ 
+
+00:13:56.480 --> 00:13:57.030 align:start position:0%
+and we try to simply call the object
+this<00:13:56.720><c> way</c>
+
+00:13:57.030 --> 00:13:57.040 align:start position:0%
+this way
+ 
+
+00:13:57.040 --> 00:14:00.230 align:start position:0%
+this way
+we<00:13:57.279><c> go</c><00:13:57.600><c> here</c><00:13:58.000><c> and</c><00:13:58.160><c> we</c><00:13:58.399><c> simply</c><00:13:59.279><c> var</c><00:13:59.600><c> dump</c>
+
+00:14:00.230 --> 00:14:00.240 align:start position:0%
+we go here and we simply var dump
+ 
+
+00:14:00.240 --> 00:14:02.870 align:start position:0%
+we go here and we simply var dump
+invoked<00:14:00.959><c> we</c><00:14:01.199><c> run</c><00:14:01.440><c> the</c><00:14:01.600><c> code</c><00:14:02.079><c> we</c><00:14:02.320><c> see</c><00:14:02.480><c> that</c><00:14:02.720><c> it's</c>
+
+00:14:02.870 --> 00:14:02.880 align:start position:0%
+invoked we run the code we see that it's
+ 
+
+00:14:02.880 --> 00:14:03.910 align:start position:0%
+invoked we run the code we see that it's
+printing<00:14:03.360><c> invoked</c>
+
+00:14:03.910 --> 00:14:03.920 align:start position:0%
+printing invoked
+ 
+
+00:14:03.920 --> 00:14:06.150 align:start position:0%
+printing invoked
+if<00:14:04.079><c> we</c><00:14:04.240><c> comment</c><00:14:04.639><c> this</c><00:14:04.959><c> out</c><00:14:05.360><c> and</c><00:14:05.519><c> we</c><00:14:05.680><c> run</c><00:14:05.920><c> it</c>
+
+00:14:06.150 --> 00:14:06.160 align:start position:0%
+if we comment this out and we run it
+ 
+
+00:14:06.160 --> 00:14:07.590 align:start position:0%
+if we comment this out and we run it
+we'll<00:14:06.320><c> get</c><00:14:06.560><c> that</c><00:14:06.800><c> fatal</c><00:14:07.199><c> error</c>
+
+00:14:07.590 --> 00:14:07.600 align:start position:0%
+we'll get that fatal error
+ 
+
+00:14:07.600 --> 00:14:09.829 align:start position:0%
+we'll get that fatal error
+that<00:14:07.920><c> it</c><00:14:08.160><c> is</c><00:14:08.240><c> not</c><00:14:08.480><c> callable</c><00:14:09.040><c> in</c><00:14:09.199><c> fact</c><00:14:09.519><c> we</c><00:14:09.680><c> can</c>
+
+00:14:09.829 --> 00:14:09.839 align:start position:0%
+that it is not callable in fact we can
+ 
+
+00:14:09.839 --> 00:14:11.030 align:start position:0%
+that it is not callable in fact we can
+simply<00:14:10.320><c> var</c><00:14:10.560><c> dump</c>
+
+00:14:11.030 --> 00:14:11.040 align:start position:0%
+simply var dump
+ 
+
+00:14:11.040 --> 00:14:13.750 align:start position:0%
+simply var dump
+if<00:14:11.279><c> the</c><00:14:11.680><c> object</c><00:14:12.240><c> is</c><00:14:12.399><c> callable</c><00:14:13.040><c> and</c><00:14:13.199><c> we</c><00:14:13.360><c> run</c><00:14:13.600><c> the</c>
+
+00:14:13.750 --> 00:14:13.760 align:start position:0%
+if the object is callable and we run the
+ 
+
+00:14:13.760 --> 00:14:14.230 align:start position:0%
+if the object is callable and we run the
+code
+
+00:14:14.230 --> 00:14:14.240 align:start position:0%
+code
+ 
+
+00:14:14.240 --> 00:14:16.389 align:start position:0%
+code
+and<00:14:14.399><c> we</c><00:14:14.560><c> get</c><00:14:14.800><c> false</c><00:14:15.279><c> but</c><00:14:15.440><c> when</c><00:14:15.680><c> we</c><00:14:15.839><c> define</c>
+
+00:14:16.389 --> 00:14:16.399 align:start position:0%
+and we get false but when we define
+ 
+
+00:14:16.399 --> 00:14:18.069 align:start position:0%
+and we get false but when we define
+invoke<00:14:17.120><c> magic</c><00:14:17.600><c> method</c>
+
+00:14:18.069 --> 00:14:18.079 align:start position:0%
+invoke magic method
+ 
+
+00:14:18.079 --> 00:14:20.389 align:start position:0%
+invoke magic method
+and<00:14:18.160><c> we</c><00:14:18.399><c> run</c><00:14:18.560><c> the</c><00:14:18.720><c> code</c><00:14:19.199><c> we</c><00:14:19.360><c> see</c><00:14:19.600><c> that</c><00:14:19.839><c> now</c><00:14:20.160><c> it's</c>
+
+00:14:20.389 --> 00:14:20.399 align:start position:0%
+and we run the code we see that now it's
+ 
+
+00:14:20.399 --> 00:14:22.550 align:start position:0%
+and we run the code we see that now it's
+true<00:14:20.880><c> and</c><00:14:21.040><c> it</c><00:14:21.199><c> prints</c><00:14:21.519><c> invoked</c><00:14:22.000><c> this</c><00:14:22.160><c> magic</c>
+
+00:14:22.550 --> 00:14:22.560 align:start position:0%
+true and it prints invoked this magic
+ 
+
+00:14:22.560 --> 00:14:23.030 align:start position:0%
+true and it prints invoked this magic
+method
+
+00:14:23.030 --> 00:14:23.040 align:start position:0%
+method
+ 
+
+00:14:23.040 --> 00:14:25.030 align:start position:0%
+method
+is<00:14:23.199><c> very</c><00:14:23.440><c> useful</c><00:14:23.839><c> to</c><00:14:24.079><c> implement</c><00:14:24.639><c> single</c>
+
+00:14:25.030 --> 00:14:25.040 align:start position:0%
+is very useful to implement single
+ 
+
+00:14:25.040 --> 00:14:27.189 align:start position:0%
+is very useful to implement single
+action<00:14:25.440><c> classes</c><00:14:25.920><c> and</c><00:14:26.079><c> i</c><00:14:26.160><c> use</c><00:14:26.399><c> it</c><00:14:26.560><c> quite</c><00:14:26.880><c> often</c>
+
+00:14:27.189 --> 00:14:27.199 align:start position:0%
+action classes and i use it quite often
+ 
+
+00:14:27.199 --> 00:14:28.629 align:start position:0%
+action classes and i use it quite often
+when<00:14:27.440><c> i</c><00:14:27.519><c> want</c><00:14:27.760><c> to</c><00:14:28.000><c> have</c><00:14:28.240><c> single</c>
+
+00:14:28.629 --> 00:14:28.639 align:start position:0%
+when i want to have single
+ 
+
+00:14:28.639 --> 00:14:29.990 align:start position:0%
+when i want to have single
+responsibility<00:14:29.519><c> classes</c>
+
+00:14:29.990 --> 00:14:30.000 align:start position:0%
+responsibility classes
+ 
+
+00:14:30.000 --> 00:14:31.910 align:start position:0%
+responsibility classes
+where<00:14:30.240><c> class</c><00:14:30.560><c> is</c><00:14:30.720><c> responsible</c><00:14:31.279><c> for</c><00:14:31.519><c> only</c><00:14:31.839><c> a</c>
+
+00:14:31.910 --> 00:14:31.920 align:start position:0%
+where class is responsible for only a
+ 
+
+00:14:31.920 --> 00:14:33.829 align:start position:0%
+where class is responsible for only a
+single<00:14:32.320><c> thing</c><00:14:32.639><c> for</c><00:14:32.880><c> example</c><00:14:33.199><c> if</c><00:14:33.360><c> this</c><00:14:33.600><c> class</c>
+
+00:14:33.829 --> 00:14:33.839 align:start position:0%
+single thing for example if this class
+ 
+
+00:14:33.839 --> 00:14:35.030 align:start position:0%
+single thing for example if this class
+was<00:14:34.079><c> called</c><00:14:34.399><c> something</c><00:14:34.720><c> like</c>
+
+00:14:35.030 --> 00:14:35.040 align:start position:0%
+was called something like
+ 
+
+00:14:35.040 --> 00:14:37.829 align:start position:0%
+was called something like
+process<00:14:35.760><c> invoice</c><00:14:36.480><c> instead</c><00:14:36.800><c> of</c><00:14:37.040><c> the</c><00:14:37.279><c> generic</c>
+
+00:14:37.829 --> 00:14:37.839 align:start position:0%
+process invoice instead of the generic
+ 
+
+00:14:37.839 --> 00:14:38.470 align:start position:0%
+process invoice instead of the generic
+invoice
+
+00:14:38.470 --> 00:14:38.480 align:start position:0%
+invoice
+ 
+
+00:14:38.480 --> 00:14:41.110 align:start position:0%
+invoice
+i<00:14:38.720><c> am</c><00:14:38.880><c> indicating</c><00:14:39.600><c> by</c><00:14:39.760><c> the</c><00:14:39.920><c> class</c><00:14:40.320><c> name</c><00:14:40.639><c> that</c>
+
+00:14:41.110 --> 00:14:41.120 align:start position:0%
+i am indicating by the class name that
+ 
+
+00:14:41.120 --> 00:14:41.910 align:start position:0%
+i am indicating by the class name that
+this<00:14:41.440><c> class</c>
+
+00:14:41.910 --> 00:14:41.920 align:start position:0%
+this class
+ 
+
+00:14:41.920 --> 00:14:44.230 align:start position:0%
+this class
+supposed<00:14:42.399><c> to</c><00:14:42.639><c> process</c><00:14:43.199><c> invoice</c><00:14:43.839><c> putting</c>
+
+00:14:44.230 --> 00:14:44.240 align:start position:0%
+supposed to process invoice putting
+ 
+
+00:14:44.240 --> 00:14:45.030 align:start position:0%
+supposed to process invoice putting
+other<00:14:44.560><c> logic</c>
+
+00:14:45.030 --> 00:14:45.040 align:start position:0%
+other logic
+ 
+
+00:14:45.040 --> 00:14:46.710 align:start position:0%
+other logic
+in<00:14:45.199><c> this</c><00:14:45.440><c> class</c><00:14:45.760><c> would</c><00:14:45.920><c> not</c><00:14:46.079><c> really</c><00:14:46.399><c> make</c>
+
+00:14:46.710 --> 00:14:46.720 align:start position:0%
+in this class would not really make
+ 
+
+00:14:46.720 --> 00:14:48.470 align:start position:0%
+in this class would not really make
+sense<00:14:47.120><c> and</c><00:14:47.199><c> kind</c><00:14:47.440><c> of</c><00:14:47.600><c> break</c><00:14:47.920><c> that</c><00:14:48.079><c> single</c>
+
+00:14:48.470 --> 00:14:48.480 align:start position:0%
+sense and kind of break that single
+ 
+
+00:14:48.480 --> 00:14:49.910 align:start position:0%
+sense and kind of break that single
+responsibility<00:14:49.279><c> principle</c>
+
+00:14:49.910 --> 00:14:49.920 align:start position:0%
+responsibility principle
+ 
+
+00:14:49.920 --> 00:14:51.670 align:start position:0%
+responsibility principle
+that<00:14:50.079><c> we'll</c><00:14:50.320><c> talk</c><00:14:50.560><c> about</c><00:14:50.959><c> later</c><00:14:51.519><c> and</c>
+
+00:14:51.670 --> 00:14:51.680 align:start position:0%
+that we'll talk about later and
+ 
+
+00:14:51.680 --> 00:14:53.590 align:start position:0%
+that we'll talk about later and
+therefore<00:14:52.160><c> i</c><00:14:52.240><c> don't</c><00:14:52.399><c> need</c><00:14:52.639><c> bunch</c><00:14:52.959><c> of</c><00:14:53.120><c> methods</c>
+
+00:14:53.590 --> 00:14:53.600 align:start position:0%
+therefore i don't need bunch of methods
+ 
+
+00:14:53.600 --> 00:14:55.670 align:start position:0%
+therefore i don't need bunch of methods
+here<00:14:53.760><c> i</c><00:14:54.000><c> actually</c><00:14:54.320><c> need</c><00:14:54.560><c> a</c><00:14:54.639><c> single</c><00:14:55.040><c> method</c><00:14:55.440><c> and</c>
+
+00:14:55.670 --> 00:14:55.680 align:start position:0%
+here i actually need a single method and
+ 
+
+00:14:55.680 --> 00:14:57.509 align:start position:0%
+here i actually need a single method and
+instead<00:14:55.920><c> of</c><00:14:56.000><c> defining</c><00:14:56.560><c> that</c><00:14:56.720><c> single</c><00:14:57.040><c> method</c><00:14:57.440><c> i</c>
+
+00:14:57.509 --> 00:14:57.519 align:start position:0%
+instead of defining that single method i
+ 
+
+00:14:57.519 --> 00:14:59.829 align:start position:0%
+instead of defining that single method i
+can<00:14:57.760><c> simply</c><00:14:58.079><c> make</c><00:14:58.320><c> it</c><00:14:58.480><c> invocable</c><00:14:59.199><c> and</c><00:14:59.440><c> invoke</c>
+
+00:14:59.829 --> 00:14:59.839 align:start position:0%
+can simply make it invocable and invoke
+ 
+
+00:14:59.839 --> 00:15:02.230 align:start position:0%
+can simply make it invocable and invoke
+that<00:15:00.079><c> call</c><00:15:00.320><c> by</c><00:15:00.639><c> simply</c><00:15:01.040><c> calling</c><00:15:01.600><c> the</c><00:15:01.839><c> object</c>
+
+00:15:02.230 --> 00:15:02.240 align:start position:0%
+that call by simply calling the object
+ 
+
+00:15:02.240 --> 00:15:04.069 align:start position:0%
+that call by simply calling the object
+directly<00:15:02.800><c> hope</c><00:15:03.040><c> that</c><00:15:03.199><c> makes</c><00:15:03.440><c> sense</c><00:15:03.839><c> please</c>
+
+00:15:04.069 --> 00:15:04.079 align:start position:0%
+directly hope that makes sense please
+ 
+
+00:15:04.079 --> 00:15:05.430 align:start position:0%
+directly hope that makes sense please
+let<00:15:04.240><c> me</c><00:15:04.320><c> know</c><00:15:04.480><c> in</c><00:15:04.560><c> the</c><00:15:04.639><c> comments</c><00:15:05.040><c> what</c><00:15:05.279><c> do</c><00:15:05.360><c> you</c>
+
+00:15:05.430 --> 00:15:05.440 align:start position:0%
+let me know in the comments what do you
+ 
+
+00:15:05.440 --> 00:15:06.949 align:start position:0%
+let me know in the comments what do you
+think<00:15:05.600><c> about</c><00:15:05.839><c> this</c><00:15:06.160><c> and</c><00:15:06.240><c> if</c><00:15:06.399><c> you</c><00:15:06.480><c> have</c><00:15:06.720><c> any</c>
+
+00:15:06.949 --> 00:15:06.959 align:start position:0%
+think about this and if you have any
+ 
+
+00:15:06.959 --> 00:15:08.150 align:start position:0%
+think about this and if you have any
+questions<00:15:07.360><c> or</c><00:15:07.519><c> feedback</c>
+
+00:15:08.150 --> 00:15:08.160 align:start position:0%
+questions or feedback
+ 
+
+00:15:08.160 --> 00:15:11.030 align:start position:0%
+questions or feedback
+and<00:15:08.320><c> finally</c><00:15:08.800><c> we</c><00:15:09.040><c> have</c><00:15:09.199><c> the</c><00:15:09.440><c> debug</c><00:15:10.079><c> info</c><00:15:10.639><c> magic</c>
+
+00:15:11.030 --> 00:15:11.040 align:start position:0%
+and finally we have the debug info magic
+ 
+
+00:15:11.040 --> 00:15:13.189 align:start position:0%
+and finally we have the debug info magic
+method<00:15:11.519><c> which</c><00:15:11.839><c> is</c><00:15:12.000><c> underscore</c><00:15:12.560><c> underscore</c>
+
+00:15:13.189 --> 00:15:13.199 align:start position:0%
+method which is underscore underscore
+ 
+
+00:15:13.199 --> 00:15:14.230 align:start position:0%
+method which is underscore underscore
+debug<00:15:13.680><c> info</c>
+
+00:15:14.230 --> 00:15:14.240 align:start position:0%
+debug info
+ 
+
+00:15:14.240 --> 00:15:16.550 align:start position:0%
+debug info
+and<00:15:14.399><c> this</c><00:15:14.639><c> should</c><00:15:14.880><c> return</c><00:15:15.440><c> either</c><00:15:15.760><c> null</c><00:15:16.160><c> or</c><00:15:16.320><c> an</c>
+
+00:15:16.550 --> 00:15:16.560 align:start position:0%
+and this should return either null or an
+ 
+
+00:15:16.560 --> 00:15:18.629 align:start position:0%
+and this should return either null or an
+array<00:15:17.040><c> that</c><00:15:17.279><c> should</c><00:15:17.440><c> be</c><00:15:17.680><c> printed</c><00:15:18.079><c> when</c><00:15:18.320><c> you</c>
+
+00:15:18.629 --> 00:15:18.639 align:start position:0%
+array that should be printed when you
+ 
+
+00:15:18.639 --> 00:15:20.870 align:start position:0%
+array that should be printed when you
+var<00:15:18.880><c> dump</c><00:15:19.199><c> the</c><00:15:19.440><c> object</c><00:15:19.920><c> so</c><00:15:20.079><c> for</c><00:15:20.240><c> example</c><00:15:20.639><c> if</c><00:15:20.800><c> i</c>
+
+00:15:20.870 --> 00:15:20.880 align:start position:0%
+var dump the object so for example if i
+ 
+
+00:15:20.880 --> 00:15:22.230 align:start position:0%
+var dump the object so for example if i
+comment<00:15:21.279><c> this</c><00:15:21.440><c> out</c><00:15:21.600><c> for</c><00:15:21.839><c> now</c>
+
+00:15:22.230 --> 00:15:22.240 align:start position:0%
+comment this out for now
+ 
+
+00:15:22.240 --> 00:15:24.470 align:start position:0%
+comment this out for now
+and<00:15:22.480><c> we</c><00:15:22.639><c> had</c><00:15:22.880><c> some</c><00:15:23.199><c> private</c><00:15:23.600><c> properties</c><00:15:24.160><c> here</c>
+
+00:15:24.470 --> 00:15:24.480 align:start position:0%
+and we had some private properties here
+ 
+
+00:15:24.480 --> 00:15:26.069 align:start position:0%
+and we had some private properties here
+like<00:15:24.880><c> float</c><00:15:25.360><c> amount</c>
+
+00:15:26.069 --> 00:15:26.079 align:start position:0%
+like float amount
+ 
+
+00:15:26.079 --> 00:15:29.509 align:start position:0%
+like float amount
+and<00:15:26.320><c> private</c><00:15:26.959><c> int</c><00:15:27.600><c> id</c><00:15:28.320><c> and</c><00:15:28.560><c> maybe</c><00:15:28.959><c> private</c>
+
+00:15:29.509 --> 00:15:29.519 align:start position:0%
+and private int id and maybe private
+ 
+
+00:15:29.519 --> 00:15:30.310 align:start position:0%
+and private int id and maybe private
+string
+
+00:15:30.310 --> 00:15:30.320 align:start position:0%
+string
+ 
+
+00:15:30.320 --> 00:15:32.629 align:start position:0%
+string
+account<00:15:31.120><c> number</c><00:15:31.759><c> and</c><00:15:31.839><c> then</c><00:15:32.000><c> we</c><00:15:32.160><c> simply</c><00:15:32.480><c> bar</c>
+
+00:15:32.629 --> 00:15:32.639 align:start position:0%
+account number and then we simply bar
+ 
+
+00:15:32.639 --> 00:15:34.710 align:start position:0%
+account number and then we simply bar
+dump<00:15:32.880><c> the</c><00:15:33.040><c> invoice</c><00:15:33.440><c> and</c><00:15:33.600><c> we</c><00:15:33.759><c> run</c><00:15:34.000><c> the</c><00:15:34.160><c> code</c><00:15:34.480><c> we</c>
+
+00:15:34.710 --> 00:15:34.720 align:start position:0%
+dump the invoice and we run the code we
+ 
+
+00:15:34.720 --> 00:15:36.550 align:start position:0%
+dump the invoice and we run the code we
+see<00:15:34.959><c> that</c><00:15:35.199><c> it's</c><00:15:35.440><c> printing</c><00:15:35.839><c> object</c><00:15:36.240><c> with</c><00:15:36.399><c> all</c>
+
+00:15:36.550 --> 00:15:36.560 align:start position:0%
+see that it's printing object with all
+ 
+
+00:15:36.560 --> 00:15:38.310 align:start position:0%
+see that it's printing object with all
+of<00:15:36.639><c> its</c><00:15:36.800><c> available</c><00:15:37.279><c> properties</c><00:15:37.839><c> even</c><00:15:38.079><c> the</c>
+
+00:15:38.310 --> 00:15:38.320 align:start position:0%
+of its available properties even the
+ 
+
+00:15:38.320 --> 00:15:39.110 align:start position:0%
+of its available properties even the
+private<00:15:38.720><c> ones</c>
+
+00:15:39.110 --> 00:15:39.120 align:start position:0%
+private ones
+ 
+
+00:15:39.120 --> 00:15:41.269 align:start position:0%
+private ones
+so<00:15:39.279><c> if</c><00:15:39.360><c> we</c><00:15:39.519><c> had</c><00:15:39.680><c> some</c><00:15:39.920><c> sensitive</c><00:15:40.480><c> info</c><00:15:40.880><c> in</c><00:15:41.040><c> here</c>
+
+00:15:41.269 --> 00:15:41.279 align:start position:0%
+so if we had some sensitive info in here
+ 
+
+00:15:41.279 --> 00:15:43.990 align:start position:0%
+so if we had some sensitive info in here
+we<00:15:41.440><c> could</c><00:15:41.680><c> use</c><00:15:42.000><c> the</c><00:15:42.079><c> debug</c><00:15:42.560><c> info</c><00:15:42.959><c> to</c><00:15:43.279><c> specify</c>
+
+00:15:43.990 --> 00:15:44.000 align:start position:0%
+we could use the debug info to specify
+ 
+
+00:15:44.000 --> 00:15:46.629 align:start position:0%
+we could use the debug info to specify
+exactly<00:15:44.639><c> what</c><00:15:44.880><c> should</c><00:15:45.040><c> be</c><00:15:45.440><c> printed</c><00:15:46.079><c> when</c><00:15:46.399><c> var</c>
+
+00:15:46.629 --> 00:15:46.639 align:start position:0%
+exactly what should be printed when var
+ 
+
+00:15:46.639 --> 00:15:48.870 align:start position:0%
+exactly what should be printed when var
+dump<00:15:46.959><c> is</c><00:15:47.120><c> used</c><00:15:47.440><c> so</c><00:15:47.680><c> in</c><00:15:47.839><c> here</c><00:15:48.079><c> we</c><00:15:48.240><c> could</c><00:15:48.399><c> do</c>
+
+00:15:48.870 --> 00:15:48.880 align:start position:0%
+dump is used so in here we could do
+ 
+
+00:15:48.880 --> 00:15:51.430 align:start position:0%
+dump is used so in here we could do
+return<00:15:49.600><c> an</c><00:15:49.759><c> empty</c><00:15:50.079><c> array</c><00:15:50.399><c> for</c><00:15:50.560><c> example</c><00:15:51.279><c> and</c>
+
+00:15:51.430 --> 00:15:51.440 align:start position:0%
+return an empty array for example and
+ 
+
+00:15:51.440 --> 00:15:53.030 align:start position:0%
+return an empty array for example and
+now<00:15:51.600><c> when</c><00:15:51.759><c> we've</c><00:15:52.000><c> already</c><00:15:52.480><c> nothing</c><00:15:52.800><c> gets</c>
+
+00:15:53.030 --> 00:15:53.040 align:start position:0%
+now when we've already nothing gets
+ 
+
+00:15:53.040 --> 00:15:53.990 align:start position:0%
+now when we've already nothing gets
+printed<00:15:53.440><c> but</c><00:15:53.600><c> we</c><00:15:53.759><c> could</c>
+
+00:15:53.990 --> 00:15:54.000 align:start position:0%
+printed but we could
+ 
+
+00:15:54.000 --> 00:15:57.269 align:start position:0%
+printed but we could
+make<00:15:54.240><c> it</c><00:15:54.399><c> so</c><00:15:54.639><c> that</c><00:15:54.800><c> it</c><00:15:55.040><c> returns</c><00:15:56.000><c> id</c><00:15:56.720><c> and</c><00:15:56.880><c> maybe</c>
+
+00:15:57.269 --> 00:15:57.279 align:start position:0%
+make it so that it returns id and maybe
+ 
+
+00:15:57.279 --> 00:16:00.069 align:start position:0%
+make it so that it returns id and maybe
+returns<00:15:58.000><c> account</c><00:15:58.480><c> number</c><00:15:58.959><c> but</c><00:15:59.199><c> only</c><00:15:59.519><c> returns</c>
+
+00:16:00.069 --> 00:16:00.079 align:start position:0%
+returns account number but only returns
+ 
+
+00:16:00.079 --> 00:16:01.829 align:start position:0%
+returns account number but only returns
+the<00:16:00.240><c> last</c><00:16:00.560><c> four</c><00:16:00.720><c> digits</c><00:16:01.199><c> of</c><00:16:01.279><c> the</c><00:16:01.440><c> account</c>
+
+00:16:01.829 --> 00:16:01.839 align:start position:0%
+the last four digits of the account
+ 
+
+00:16:01.839 --> 00:16:03.910 align:start position:0%
+the last four digits of the account
+number<00:16:02.240><c> and</c><00:16:02.399><c> returns</c><00:16:02.880><c> something</c><00:16:03.199><c> like</c><00:16:03.440><c> this</c>
+
+00:16:03.910 --> 00:16:03.920 align:start position:0%
+number and returns something like this
+ 
+
+00:16:03.920 --> 00:16:07.910 align:start position:0%
+number and returns something like this
+and<00:16:04.240><c> substring</c><00:16:05.279><c> this</c><00:16:05.680><c> account</c><00:16:06.079><c> number</c><00:16:06.880><c> -4</c><00:16:07.759><c> and</c>
+
+00:16:07.910 --> 00:16:07.920 align:start position:0%
+and substring this account number -4 and
+ 
+
+00:16:07.920 --> 00:16:09.269 align:start position:0%
+and substring this account number -4 and
+this<00:16:08.160><c> is</c><00:16:08.160><c> supposed</c><00:16:08.560><c> to</c><00:16:08.720><c> be</c>
+
+00:16:09.269 --> 00:16:09.279 align:start position:0%
+this is supposed to be
+ 
+
+00:16:09.279 --> 00:16:11.670 align:start position:0%
+this is supposed to be
+this<00:16:09.600><c> id</c><00:16:10.240><c> and</c><00:16:10.399><c> we</c><00:16:10.560><c> run</c><00:16:10.800><c> the</c><00:16:10.959><c> code</c><00:16:11.279><c> and</c><00:16:11.440><c> we're</c>
+
+00:16:11.670 --> 00:16:11.680 align:start position:0%
+this id and we run the code and we're
+ 
+
+00:16:11.680 --> 00:16:13.030 align:start position:0%
+this id and we run the code and we're
+going<00:16:11.839><c> to</c><00:16:11.920><c> get</c><00:16:12.079><c> this</c><00:16:12.320><c> error</c><00:16:12.639><c> because</c><00:16:12.880><c> we</c>
+
+00:16:13.030 --> 00:16:13.040 align:start position:0%
+going to get this error because we
+ 
+
+00:16:13.040 --> 00:16:15.269 align:start position:0%
+going to get this error because we
+haven't<00:16:13.440><c> initialized</c><00:16:14.240><c> these</c><00:16:14.480><c> values</c><00:16:15.040><c> so</c>
+
+00:16:15.269 --> 00:16:15.279 align:start position:0%
+haven't initialized these values so
+ 
+
+00:16:15.279 --> 00:16:16.310 align:start position:0%
+haven't initialized these values so
+let's<00:16:15.600><c> put</c><00:16:15.839><c> some</c>
+
+00:16:16.310 --> 00:16:16.320 align:start position:0%
+let's put some
+ 
+
+00:16:16.320 --> 00:16:18.870 align:start position:0%
+let's put some
+values<00:16:16.800><c> here</c><00:16:17.120><c> we</c><00:16:17.279><c> run</c><00:16:17.519><c> the</c><00:16:17.759><c> code</c><00:16:18.160><c> we</c><00:16:18.320><c> see</c><00:16:18.560><c> that</c>
+
+00:16:18.870 --> 00:16:18.880 align:start position:0%
+values here we run the code we see that
+ 
+
+00:16:18.880 --> 00:16:20.710 align:start position:0%
+values here we run the code we see that
+now<00:16:19.199><c> account</c><00:16:19.600><c> number</c><00:16:20.000><c> is</c><00:16:20.240><c> only</c>
+
+00:16:20.710 --> 00:16:20.720 align:start position:0%
+now account number is only
+ 
+
+00:16:20.720 --> 00:16:23.189 align:start position:0%
+now account number is only
+bar<00:16:20.959><c> dumped</c><00:16:21.440><c> with</c><00:16:21.839><c> last</c><00:16:22.160><c> four</c><00:16:22.399><c> digits</c><00:16:22.959><c> so</c><00:16:23.120><c> as</c>
+
+00:16:23.189 --> 00:16:23.199 align:start position:0%
+bar dumped with last four digits so as
+ 
+
+00:16:23.199 --> 00:16:25.030 align:start position:0%
+bar dumped with last four digits so as
+you<00:16:23.360><c> can</c><00:16:23.440><c> see</c><00:16:23.680><c> this</c><00:16:23.839><c> can</c><00:16:24.079><c> be</c><00:16:24.240><c> useful</c><00:16:24.639><c> though</c><00:16:24.959><c> i</c>
+
+00:16:25.030 --> 00:16:25.040 align:start position:0%
+you can see this can be useful though i
+ 
+
+00:16:25.040 --> 00:16:26.790 align:start position:0%
+you can see this can be useful though i
+haven't<00:16:25.360><c> really</c><00:16:25.680><c> used</c><00:16:25.920><c> this</c><00:16:26.160><c> method</c>
+
+00:16:26.790 --> 00:16:26.800 align:start position:0%
+haven't really used this method
+ 
+
+00:16:26.800 --> 00:16:29.110 align:start position:0%
+haven't really used this method
+a<00:16:26.880><c> lot</c><00:16:27.120><c> in</c><00:16:27.199><c> my</c><00:16:27.440><c> applications</c><00:16:28.160><c> i</c><00:16:28.399><c> only</c><00:16:28.639><c> use</c><00:16:28.880><c> them</c>
+
+00:16:29.110 --> 00:16:29.120 align:start position:0%
+a lot in my applications i only use them
+ 
+
+00:16:29.120 --> 00:16:30.870 align:start position:0%
+a lot in my applications i only use them
+once<00:16:29.440><c> or</c><00:16:29.600><c> twice</c><00:16:30.000><c> but</c><00:16:30.240><c> it's</c><00:16:30.399><c> still</c><00:16:30.560><c> good</c><00:16:30.720><c> to</c>
+
+00:16:30.870 --> 00:16:30.880 align:start position:0%
+once or twice but it's still good to
+ 
+
+00:16:30.880 --> 00:16:32.790 align:start position:0%
+once or twice but it's still good to
+know<00:16:31.120><c> that</c><00:16:31.279><c> this</c><00:16:31.519><c> is</c><00:16:31.600><c> available</c><00:16:32.079><c> when</c><00:16:32.320><c> needed</c>
+
+00:16:32.790 --> 00:16:32.800 align:start position:0%
+know that this is available when needed
+ 
+
+00:16:32.800 --> 00:16:34.230 align:start position:0%
+know that this is available when needed
+we'll<00:16:32.959><c> talk</c><00:16:33.199><c> about</c><00:16:33.440><c> some</c><00:16:33.680><c> other</c><00:16:33.920><c> magic</c>
+
+00:16:34.230 --> 00:16:34.240 align:start position:0%
+we'll talk about some other magic
+ 
+
+00:16:34.240 --> 00:16:36.389 align:start position:0%
+we'll talk about some other magic
+methods<00:16:34.639><c> like</c><00:16:34.880><c> clone</c><00:16:35.199><c> wake</c><00:16:35.519><c> up</c><00:16:35.680><c> serialize</c><00:16:36.320><c> and</c>
+
+00:16:36.389 --> 00:16:36.399 align:start position:0%
+methods like clone wake up serialize and
+ 
+
+00:16:36.399 --> 00:16:38.470 align:start position:0%
+methods like clone wake up serialize and
+serialize<00:16:37.040><c> and</c><00:16:37.199><c> sleep</c><00:16:37.519><c> in</c><00:16:37.680><c> separate</c><00:16:38.079><c> videos</c>
+
+00:16:38.470 --> 00:16:38.480 align:start position:0%
+serialize and sleep in separate videos
+ 
+
+00:16:38.480 --> 00:16:40.310 align:start position:0%
+serialize and sleep in separate videos
+once<00:16:38.720><c> we</c><00:16:38.880><c> cover</c><00:16:39.199><c> object</c><00:16:39.600><c> cloning</c><00:16:40.160><c> and</c>
+
+00:16:40.310 --> 00:16:40.320 align:start position:0%
+once we cover object cloning and
+ 
+
+00:16:40.320 --> 00:16:42.150 align:start position:0%
+once we cover object cloning and
+serialization<00:16:41.199><c> thank</c><00:16:41.440><c> you</c><00:16:41.519><c> so</c><00:16:41.759><c> much</c><00:16:42.000><c> for</c>
+
+00:16:42.150 --> 00:16:42.160 align:start position:0%
+serialization thank you so much for
+ 
+
+00:16:42.160 --> 00:16:43.829 align:start position:0%
+serialization thank you so much for
+watching<00:16:42.560><c> please</c><00:16:42.800><c> give</c><00:16:42.959><c> this</c><00:16:43.120><c> video</c><00:16:43.440><c> a</c><00:16:43.519><c> thumbs</c>
+
+00:16:43.829 --> 00:16:43.839 align:start position:0%
+watching please give this video a thumbs
+ 
+
+00:16:43.839 --> 00:16:45.670 align:start position:0%
+watching please give this video a thumbs
+up<00:16:44.000><c> if</c><00:16:44.160><c> you</c><00:16:44.320><c> enjoy</c><00:16:44.639><c> my</c><00:16:44.800><c> videos</c><00:16:45.199><c> and</c><00:16:45.279><c> want</c><00:16:45.519><c> to</c>
+
+00:16:45.670 --> 00:16:45.680 align:start position:0%
+up if you enjoy my videos and want to
+ 
+
+00:16:45.680 --> 00:16:47.030 align:start position:0%
+up if you enjoy my videos and want to
+see<00:16:45.920><c> more</c><00:16:46.160><c> and</c><00:16:46.320><c> if</c><00:16:46.480><c> you're</c><00:16:46.639><c> new</c><00:16:46.800><c> to</c><00:16:46.959><c> the</c>
+
+00:16:47.030 --> 00:16:47.040 align:start position:0%
+see more and if you're new to the
+ 
+
+00:16:47.040 --> 00:16:48.870 align:start position:0%
+see more and if you're new to the
+channel<00:16:47.440><c> hit</c><00:16:47.600><c> that</c><00:16:47.839><c> subscribe</c><00:16:48.320><c> button</c><00:16:48.720><c> and</c>
+
+00:16:48.870 --> 00:16:48.880 align:start position:0%
+channel hit that subscribe button and
+ 
+
+00:16:48.880 --> 00:16:50.069 align:start position:0%
+channel hit that subscribe button and
+the<00:16:49.120><c> bell</c><00:16:49.360><c> notification</c>
+
+00:16:50.069 --> 00:16:50.079 align:start position:0%
+the bell notification
+ 
+
+00:16:50.079 --> 00:16:51.670 align:start position:0%
+the bell notification
+icon<00:16:50.480><c> to</c><00:16:50.560><c> make</c><00:16:50.720><c> sure</c><00:16:50.959><c> that</c><00:16:51.120><c> you</c><00:16:51.199><c> don't</c><00:16:51.360><c> miss</c>
+
+00:16:51.670 --> 00:16:51.680 align:start position:0%
+icon to make sure that you don't miss
+ 
+
+00:16:51.680 --> 00:16:53.590 align:start position:0%
+icon to make sure that you don't miss
+any<00:16:51.839><c> of</c><00:16:51.920><c> my</c><00:16:52.079><c> new</c><00:16:52.320><c> videos</c><00:16:52.800><c> thanks</c><00:16:53.120><c> again</c><00:16:53.440><c> and</c>
+
+00:16:53.590 --> 00:16:53.600 align:start position:0%
+any of my new videos thanks again and
+ 
+
+00:16:53.600 --> 00:16:56.399 align:start position:0%
+any of my new videos thanks again and
+i'll<00:16:53.680><c> see</c><00:16:53.839><c> you</c><00:16:54.000><c> next</c><00:16:54.240><c> time</c>
+

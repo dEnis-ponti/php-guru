@@ -1,0 +1,3424 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.750 --> 00:00:05.430 align:start position:0%
+ 
+[Music]
+
+00:00:05.430 --> 00:00:05.440 align:start position:0%
+ 
+ 
+
+00:00:05.440 --> 00:00:08.230 align:start position:0%
+ 
+today's<00:00:05.839><c> topic</c><00:00:06.319><c> is</c><00:00:06.640><c> curl</c><00:00:07.200><c> which</c><00:00:07.440><c> stands</c><00:00:07.919><c> for</c>
+
+00:00:08.230 --> 00:00:08.240 align:start position:0%
+today's topic is curl which stands for
+ 
+
+00:00:08.240 --> 00:00:11.110 align:start position:0%
+today's topic is curl which stands for
+client<00:00:08.800><c> url</c><00:00:09.360><c> and</c><00:00:09.599><c> is</c><00:00:09.840><c> used</c><00:00:10.080><c> to</c><00:00:10.240><c> transfer</c><00:00:10.800><c> data</c>
+
+00:00:11.110 --> 00:00:11.120 align:start position:0%
+client url and is used to transfer data
+ 
+
+00:00:11.120 --> 00:00:13.669 align:start position:0%
+client url and is used to transfer data
+with<00:00:11.360><c> urls</c><00:00:12.000><c> between</c><00:00:12.639><c> networks</c><00:00:13.280><c> using</c>
+
+00:00:13.669 --> 00:00:13.679 align:start position:0%
+with urls between networks using
+ 
+
+00:00:13.679 --> 00:00:16.070 align:start position:0%
+with urls between networks using
+different<00:00:14.160><c> protocols</c><00:00:14.960><c> it</c><00:00:15.200><c> is</c><00:00:15.280><c> a</c><00:00:15.440><c> package</c><00:00:15.839><c> that</c>
+
+00:00:16.070 --> 00:00:16.080 align:start position:0%
+different protocols it is a package that
+ 
+
+00:00:16.080 --> 00:00:18.950 align:start position:0%
+different protocols it is a package that
+provides<00:00:16.800><c> both</c><00:00:17.199><c> the</c><00:00:17.359><c> library</c><00:00:18.080><c> called</c><00:00:18.640><c> lib</c>
+
+00:00:18.950 --> 00:00:18.960 align:start position:0%
+provides both the library called lib
+ 
+
+00:00:18.960 --> 00:00:21.990 align:start position:0%
+provides both the library called lib
+curl<00:00:19.439><c> and</c><00:00:19.600><c> the</c><00:00:19.760><c> cli</c><00:00:20.320><c> tool</c><00:00:20.720><c> called</c><00:00:21.279><c> curl</c><00:00:21.760><c> we're</c>
+
+00:00:21.990 --> 00:00:22.000 align:start position:0%
+curl and the cli tool called curl we're
+ 
+
+00:00:22.000 --> 00:00:24.310 align:start position:0%
+curl and the cli tool called curl we're
+going<00:00:22.160><c> to</c><00:00:22.320><c> be</c><00:00:22.480><c> focusing</c><00:00:23.119><c> on</c><00:00:23.359><c> the</c><00:00:23.600><c> http</c>
+
+00:00:24.310 --> 00:00:24.320 align:start position:0%
+going to be focusing on the http
+ 
+
+00:00:24.320 --> 00:00:27.109 align:start position:0%
+going to be focusing on the http
+protocol<00:00:25.039><c> in</c><00:00:25.119><c> this</c><00:00:25.359><c> lesson</c><00:00:25.840><c> as</c><00:00:26.000><c> well</c><00:00:26.320><c> as</c><00:00:26.640><c> learn</c>
+
+00:00:27.109 --> 00:00:27.119 align:start position:0%
+protocol in this lesson as well as learn
+ 
+
+00:00:27.119 --> 00:00:30.230 align:start position:0%
+protocol in this lesson as well as learn
+the<00:00:27.279><c> basics</c><00:00:27.920><c> of</c><00:00:28.240><c> apis</c><00:00:29.039><c> before</c><00:00:29.359><c> we</c><00:00:29.519><c> get</c><00:00:29.760><c> started</c>
+
+00:00:30.230 --> 00:00:30.240 align:start position:0%
+the basics of apis before we get started
+ 
+
+00:00:30.240 --> 00:00:31.990 align:start position:0%
+the basics of apis before we get started
+please<00:00:30.480><c> give</c><00:00:30.640><c> this</c><00:00:30.880><c> video</c><00:00:31.199><c> a</c><00:00:31.359><c> thumbs</c><00:00:31.679><c> up</c><00:00:31.840><c> if</c>
+
+00:00:31.990 --> 00:00:32.000 align:start position:0%
+please give this video a thumbs up if
+ 
+
+00:00:32.000 --> 00:00:33.430 align:start position:0%
+please give this video a thumbs up if
+you're<00:00:32.239><c> looking</c><00:00:32.559><c> forward</c><00:00:32.960><c> to</c><00:00:33.120><c> it</c><00:00:33.280><c> and</c>
+
+00:00:33.430 --> 00:00:33.440 align:start position:0%
+you're looking forward to it and
+ 
+
+00:00:33.440 --> 00:00:35.270 align:start position:0%
+you're looking forward to it and
+subscribe<00:00:34.000><c> to</c><00:00:34.160><c> the</c><00:00:34.320><c> channel</c><00:00:34.719><c> if</c><00:00:34.880><c> you</c><00:00:34.960><c> haven't</c>
+
+00:00:35.270 --> 00:00:35.280 align:start position:0%
+subscribe to the channel if you haven't
+ 
+
+00:00:35.280 --> 00:00:38.150 align:start position:0%
+subscribe to the channel if you haven't
+already<00:00:35.680><c> done</c><00:00:35.920><c> so</c><00:00:36.399><c> php</c><00:00:36.880><c> supports</c><00:00:37.520><c> leap</c><00:00:37.760><c> curl</c>
+
+00:00:38.150 --> 00:00:38.160 align:start position:0%
+already done so php supports leap curl
+ 
+
+00:00:38.160 --> 00:00:40.869 align:start position:0%
+already done so php supports leap curl
+and<00:00:38.399><c> provides</c><00:00:38.960><c> access</c><00:00:39.520><c> to</c><00:00:39.760><c> its</c><00:00:39.920><c> functions</c><00:00:40.640><c> but</c>
+
+00:00:40.869 --> 00:00:40.879 align:start position:0%
+and provides access to its functions but
+ 
+
+00:00:40.879 --> 00:00:43.030 align:start position:0%
+and provides access to its functions but
+in<00:00:40.960><c> order</c><00:00:41.360><c> to</c><00:00:41.520><c> use</c><00:00:41.840><c> its</c><00:00:42.000><c> functions</c><00:00:42.640><c> it</c><00:00:42.800><c> needs</c>
+
+00:00:43.030 --> 00:00:43.040 align:start position:0%
+in order to use its functions it needs
+ 
+
+00:00:43.040 --> 00:00:45.590 align:start position:0%
+in order to use its functions it needs
+to<00:00:43.200><c> be</c><00:00:43.440><c> installed</c><00:00:44.160><c> now</c><00:00:44.399><c> in</c><00:00:44.640><c> most</c><00:00:44.960><c> cases</c><00:00:45.440><c> it</c>
+
+00:00:45.590 --> 00:00:45.600 align:start position:0%
+to be installed now in most cases it
+ 
+
+00:00:45.600 --> 00:00:47.830 align:start position:0%
+to be installed now in most cases it
+will<00:00:45.920><c> probably</c><00:00:46.480><c> already</c><00:00:46.960><c> be</c><00:00:47.200><c> installed</c><00:00:47.760><c> in</c>
+
+00:00:47.830 --> 00:00:47.840 align:start position:0%
+will probably already be installed in
+ 
+
+00:00:47.840 --> 00:00:49.990 align:start position:0%
+will probably already be installed in
+your<00:00:48.079><c> machine</c><00:00:48.480><c> or</c><00:00:48.719><c> in</c><00:00:48.800><c> your</c><00:00:49.039><c> environment</c><00:00:49.760><c> in</c>
+
+00:00:49.990 --> 00:00:50.000 align:start position:0%
+your machine or in your environment in
+ 
+
+00:00:50.000 --> 00:00:52.150 align:start position:0%
+your machine or in your environment in
+our<00:00:50.239><c> case</c><00:00:50.559><c> we're</c><00:00:50.800><c> using</c><00:00:51.280><c> docker</c><00:00:51.840><c> and</c><00:00:52.000><c> an</c>
+
+00:00:52.150 --> 00:00:52.160 align:start position:0%
+our case we're using docker and an
+ 
+
+00:00:52.160 --> 00:00:54.950 align:start position:0%
+our case we're using docker and an
+official<00:00:52.640><c> php</c><00:00:53.199><c> image</c><00:00:53.680><c> so</c><00:00:53.840><c> we</c><00:00:54.079><c> have</c><00:00:54.320><c> the</c><00:00:54.559><c> curl</c>
+
+00:00:54.950 --> 00:00:54.960 align:start position:0%
+official php image so we have the curl
+ 
+
+00:00:54.960 --> 00:00:57.189 align:start position:0%
+official php image so we have the curl
+already<00:00:55.520><c> installed</c><00:00:56.079><c> and</c><00:00:56.320><c> set</c><00:00:56.559><c> up</c><00:00:56.879><c> if</c><00:00:57.039><c> you've</c>
+
+00:00:57.189 --> 00:00:57.199 align:start position:0%
+already installed and set up if you've
+ 
+
+00:00:57.199 --> 00:00:58.790 align:start position:0%
+already installed and set up if you've
+been<00:00:57.360><c> following</c><00:00:57.840><c> this</c><00:00:58.000><c> lesson</c><00:00:58.399><c> and</c><00:00:58.559><c> you're</c>
+
+00:00:58.790 --> 00:00:58.800 align:start position:0%
+been following this lesson and you're
+ 
+
+00:00:58.800 --> 00:01:01.029 align:start position:0%
+been following this lesson and you're
+using<00:00:59.199><c> the</c><00:00:59.359><c> same</c><00:00:59.680><c> docker</c><00:01:00.000><c> configuration</c><00:01:00.800><c> that</c>
+
+00:01:01.029 --> 00:01:01.039 align:start position:0%
+using the same docker configuration that
+ 
+
+00:01:01.039 --> 00:01:02.869 align:start position:0%
+using the same docker configuration that
+i'm<00:01:01.280><c> using</c><00:01:01.680><c> then</c><00:01:01.920><c> you</c><00:01:02.000><c> should</c><00:01:02.239><c> already</c><00:01:02.640><c> have</c>
+
+00:01:02.869 --> 00:01:02.879 align:start position:0%
+i'm using then you should already have
+ 
+
+00:01:02.879 --> 00:01:04.630 align:start position:0%
+i'm using then you should already have
+it<00:01:03.039><c> all</c><00:01:03.280><c> set</c><00:01:03.520><c> up</c><00:01:03.680><c> if</c><00:01:03.840><c> you're</c><00:01:04.000><c> using</c><00:01:04.320><c> something</c>
+
+00:01:04.630 --> 00:01:04.640 align:start position:0%
+it all set up if you're using something
+ 
+
+00:01:04.640 --> 00:01:06.789 align:start position:0%
+it all set up if you're using something
+like<00:01:04.960><c> xampp</c><00:01:05.439><c> it</c><00:01:05.600><c> should</c><00:01:05.760><c> already</c><00:01:06.159><c> have</c><00:01:06.400><c> curl</c>
+
+00:01:06.789 --> 00:01:06.799 align:start position:0%
+like xampp it should already have curl
+ 
+
+00:01:06.799 --> 00:01:08.550 align:start position:0%
+like xampp it should already have curl
+installed<00:01:07.280><c> as</c><00:01:07.439><c> well</c><00:01:07.760><c> now</c><00:01:08.000><c> let's</c><00:01:08.159><c> open</c><00:01:08.400><c> the</c>
+
+00:01:08.550 --> 00:01:08.560 align:start position:0%
+installed as well now let's open the
+ 
+
+00:01:08.560 --> 00:01:11.190 align:start position:0%
+installed as well now let's open the
+terminal<00:01:09.119><c> and</c><00:01:09.360><c> run</c><00:01:09.680><c> a</c><00:01:09.840><c> basic</c><00:01:10.240><c> curl</c><00:01:10.560><c> command</c><00:01:11.040><c> so</c>
+
+00:01:11.190 --> 00:01:11.200 align:start position:0%
+terminal and run a basic curl command so
+ 
+
+00:01:11.200 --> 00:01:13.270 align:start position:0%
+terminal and run a basic curl command so
+we<00:01:11.360><c> can</c><00:01:11.439><c> see</c><00:01:11.680><c> how</c><00:01:11.920><c> it</c><00:01:12.080><c> works</c><00:01:12.640><c> we're</c><00:01:12.880><c> going</c><00:01:13.119><c> to</c>
+
+00:01:13.270 --> 00:01:13.280 align:start position:0%
+we can see how it works we're going to
+ 
+
+00:01:13.280 --> 00:01:16.870 align:start position:0%
+we can see how it works we're going to
+type<00:01:13.600><c> in</c><00:01:13.920><c> curl</c><00:01:14.560><c> dash</c><00:01:15.040><c> s</c><00:01:15.439><c> and</c><00:01:15.600><c> then</c><00:01:15.840><c> the</c><00:01:16.080><c> url</c><00:01:16.720><c> we</c>
+
+00:01:16.870 --> 00:01:16.880 align:start position:0%
+type in curl dash s and then the url we
+ 
+
+00:01:16.880 --> 00:01:19.510 align:start position:0%
+type in curl dash s and then the url we
+want<00:01:17.040><c> to</c><00:01:17.200><c> make</c><00:01:17.360><c> the</c><00:01:17.520><c> request</c><00:01:18.080><c> to</c><00:01:18.560><c> we</c><00:01:18.720><c> hit</c><00:01:18.960><c> enter</c>
+
+00:01:19.510 --> 00:01:19.520 align:start position:0%
+want to make the request to we hit enter
+ 
+
+00:01:19.520 --> 00:01:21.830 align:start position:0%
+want to make the request to we hit enter
+and<00:01:19.680><c> as</c><00:01:19.920><c> you</c><00:01:20.000><c> can</c><00:01:20.159><c> see</c><00:01:20.479><c> it</c><00:01:20.720><c> is</c><00:01:20.880><c> printing</c><00:01:21.600><c> the</c>
+
+00:01:21.830 --> 00:01:21.840 align:start position:0%
+and as you can see it is printing the
+ 
+
+00:01:21.840 --> 00:01:24.950 align:start position:0%
+and as you can see it is printing the
+content<00:01:22.479><c> of</c><00:01:22.720><c> that</c><00:01:22.960><c> website</c><00:01:23.680><c> or</c><00:01:23.920><c> of</c><00:01:24.080><c> that</c><00:01:24.320><c> url</c>
+
+00:01:24.950 --> 00:01:24.960 align:start position:0%
+content of that website or of that url
+ 
+
+00:01:24.960 --> 00:01:28.469 align:start position:0%
+content of that website or of that url
+so<00:01:25.200><c> it's</c><00:01:25.360><c> making</c><00:01:25.759><c> a</c><00:01:25.920><c> request</c><00:01:26.720><c> to</c><00:01:27.119><c> example.com</c>
+
+00:01:28.469 --> 00:01:28.479 align:start position:0%
+so it's making a request to example.com
+ 
+
+00:01:28.479 --> 00:01:30.789 align:start position:0%
+so it's making a request to example.com
+and<00:01:28.640><c> then</c><00:01:28.880><c> it's</c><00:01:29.040><c> printing</c><00:01:29.600><c> the</c><00:01:29.759><c> results</c><00:01:30.479><c> now</c>
+
+00:01:30.789 --> 00:01:30.799 align:start position:0%
+and then it's printing the results now
+ 
+
+00:01:30.799 --> 00:01:33.990 align:start position:0%
+and then it's printing the results now
+let's<00:01:30.960><c> see</c><00:01:31.119><c> the</c><00:01:31.280><c> basic</c><00:01:31.759><c> example</c><00:01:32.320><c> in</c><00:01:32.560><c> php</c><00:01:33.439><c> using</c>
+
+00:01:33.990 --> 00:01:34.000 align:start position:0%
+let's see the basic example in php using
+ 
+
+00:01:34.000 --> 00:01:36.310 align:start position:0%
+let's see the basic example in php using
+curl<00:01:34.400><c> functions</c><00:01:35.200><c> as</c><00:01:35.360><c> you</c><00:01:35.520><c> can</c><00:01:35.680><c> see</c><00:01:35.920><c> i</c><00:01:36.000><c> have</c><00:01:36.159><c> the</c>
+
+00:01:36.310 --> 00:01:36.320 align:start position:0%
+curl functions as you can see i have the
+ 
+
+00:01:36.320 --> 00:01:38.789 align:start position:0%
+curl functions as you can see i have the
+curl<00:01:36.640><c> controller</c><00:01:37.280><c> created</c><00:01:37.840><c> here</c><00:01:38.159><c> with</c><00:01:38.400><c> the</c>
+
+00:01:38.789 --> 00:01:38.799 align:start position:0%
+curl controller created here with the
+ 
+
+00:01:38.799 --> 00:01:40.870 align:start position:0%
+curl controller created here with the
+single<00:01:39.119><c> method</c><00:01:39.600><c> called</c><00:01:39.920><c> index</c><00:01:40.479><c> with</c><00:01:40.720><c> the</c>
+
+00:01:40.870 --> 00:01:40.880 align:start position:0%
+single method called index with the
+ 
+
+00:01:40.880 --> 00:01:43.749 align:start position:0%
+single method called index with the
+route<00:01:41.360><c> curl</c><00:01:41.840><c> so</c><00:01:42.000><c> we'll</c><00:01:42.240><c> use</c><00:01:42.479><c> this</c><00:01:43.119><c> route</c><00:01:43.520><c> to</c>
+
+00:01:43.749 --> 00:01:43.759 align:start position:0%
+route curl so we'll use this route to
+ 
+
+00:01:43.759 --> 00:01:46.149 align:start position:0%
+route curl so we'll use this route to
+test<00:01:44.000><c> things</c><00:01:44.399><c> out</c><00:01:44.799><c> with</c><00:01:45.040><c> a</c><00:01:45.119><c> curl</c><00:01:45.680><c> we</c><00:01:45.840><c> first</c>
+
+00:01:46.149 --> 00:01:46.159 align:start position:0%
+test things out with a curl we first
+ 
+
+00:01:46.159 --> 00:01:48.950 align:start position:0%
+test things out with a curl we first
+need<00:01:46.399><c> to</c><00:01:46.560><c> initialize</c><00:01:47.360><c> a</c><00:01:47.520><c> curl</c><00:01:47.920><c> session</c><00:01:48.640><c> so</c><00:01:48.799><c> we</c>
+
+00:01:48.950 --> 00:01:48.960 align:start position:0%
+need to initialize a curl session so we
+ 
+
+00:01:48.960 --> 00:01:51.590 align:start position:0%
+need to initialize a curl session so we
+can<00:01:49.200><c> call</c><00:01:49.680><c> curl</c><00:01:50.079><c> init</c><00:01:50.640><c> to</c><00:01:50.799><c> do</c><00:01:51.040><c> that</c><00:01:51.360><c> this</c>
+
+00:01:51.590 --> 00:01:51.600 align:start position:0%
+can call curl init to do that this
+ 
+
+00:01:51.600 --> 00:01:54.630 align:start position:0%
+can call curl init to do that this
+function<00:01:52.079><c> returns</c><00:01:52.880><c> curl</c><00:01:53.280><c> handle</c><00:01:53.840><c> object</c><00:01:54.479><c> if</c>
+
+00:01:54.630 --> 00:01:54.640 align:start position:0%
+function returns curl handle object if
+ 
+
+00:01:54.640 --> 00:01:57.190 align:start position:0%
+function returns curl handle object if
+we<00:01:54.880><c> inspect</c><00:01:55.360><c> this</c><00:01:55.600><c> function</c><00:01:56.159><c> we</c><00:01:56.399><c> see</c><00:01:56.719><c> that</c><00:01:57.040><c> it</c>
+
+00:01:57.190 --> 00:01:57.200 align:start position:0%
+we inspect this function we see that it
+ 
+
+00:01:57.200 --> 00:02:00.630 align:start position:0%
+we inspect this function we see that it
+returns<00:01:57.920><c> a</c><00:01:58.159><c> curl</c><00:01:58.719><c> handle</c><00:01:59.360><c> object</c><00:02:00.000><c> prior</c><00:02:00.479><c> to</c>
+
+00:02:00.630 --> 00:02:00.640 align:start position:0%
+returns a curl handle object prior to
+ 
+
+00:02:00.640 --> 00:02:03.590 align:start position:0%
+returns a curl handle object prior to
+php8<00:02:01.439><c> it</c><00:02:01.680><c> used</c><00:02:01.920><c> to</c><00:02:02.079><c> return</c><00:02:02.719><c> resource</c><00:02:03.360><c> but</c>
+
+00:02:03.590 --> 00:02:03.600 align:start position:0%
+php8 it used to return resource but
+ 
+
+00:02:03.600 --> 00:02:06.630 align:start position:0%
+php8 it used to return resource but
+since<00:02:03.840><c> php8</c><00:02:04.799><c> now</c><00:02:05.040><c> it</c><00:02:05.200><c> returns</c><00:02:05.759><c> an</c><00:02:06.000><c> object</c><00:02:06.399><c> of</c>
+
+00:02:06.630 --> 00:02:06.640 align:start position:0%
+since php8 now it returns an object of
+ 
+
+00:02:06.640 --> 00:02:09.190 align:start position:0%
+since php8 now it returns an object of
+curl<00:02:07.040><c> handle</c><00:02:07.520><c> class</c><00:02:08.160><c> as</c><00:02:08.319><c> you</c><00:02:08.399><c> can</c><00:02:08.560><c> see</c><00:02:08.800><c> we</c><00:02:08.959><c> can</c>
+
+00:02:09.190 --> 00:02:09.200 align:start position:0%
+curl handle class as you can see we can
+ 
+
+00:02:09.200 --> 00:02:12.710 align:start position:0%
+curl handle class as you can see we can
+optionally<00:02:10.000><c> also</c><00:02:10.479><c> pass</c><00:02:10.959><c> the</c><00:02:11.280><c> url</c><00:02:12.080><c> into</c><00:02:12.400><c> this</c>
+
+00:02:12.710 --> 00:02:12.720 align:start position:0%
+optionally also pass the url into this
+ 
+
+00:02:12.720 --> 00:02:15.270 align:start position:0%
+optionally also pass the url into this
+function<00:02:13.360><c> which</c><00:02:13.599><c> essentially</c><00:02:14.319><c> just</c><00:02:14.640><c> sets</c><00:02:14.959><c> the</c>
+
+00:02:15.270 --> 00:02:15.280 align:start position:0%
+function which essentially just sets the
+ 
+
+00:02:15.280 --> 00:02:18.309 align:start position:0%
+function which essentially just sets the
+option<00:02:15.760><c> for</c><00:02:16.000><c> us</c><00:02:16.400><c> and</c><00:02:16.720><c> uses</c><00:02:17.200><c> that</c><00:02:17.440><c> url</c><00:02:18.000><c> or</c><00:02:18.160><c> we</c>
+
+00:02:18.309 --> 00:02:18.319 align:start position:0%
+option for us and uses that url or we
+ 
+
+00:02:18.319 --> 00:02:21.110 align:start position:0%
+option for us and uses that url or we
+can<00:02:18.640><c> set</c><00:02:18.879><c> the</c><00:02:19.120><c> option</c><00:02:19.680><c> ourselves</c><00:02:20.400><c> along</c><00:02:20.879><c> with</c>
+
+00:02:21.110 --> 00:02:21.120 align:start position:0%
+can set the option ourselves along with
+ 
+
+00:02:21.120 --> 00:02:23.190 align:start position:0%
+can set the option ourselves along with
+some<00:02:21.440><c> other</c><00:02:21.760><c> options</c><00:02:22.239><c> which</c><00:02:22.480><c> brings</c><00:02:22.879><c> us</c><00:02:23.040><c> to</c>
+
+00:02:23.190 --> 00:02:23.200 align:start position:0%
+some other options which brings us to
+ 
+
+00:02:23.200 --> 00:02:25.510 align:start position:0%
+some other options which brings us to
+the<00:02:23.360><c> next</c><00:02:23.760><c> part</c><00:02:24.160><c> where</c><00:02:24.400><c> we</c><00:02:24.560><c> configure</c><00:02:25.280><c> some</c>
+
+00:02:25.510 --> 00:02:25.520 align:start position:0%
+the next part where we configure some
+ 
+
+00:02:25.520 --> 00:02:27.830 align:start position:0%
+the next part where we configure some
+options<00:02:26.000><c> for</c><00:02:26.239><c> our</c><00:02:26.480><c> curl</c><00:02:26.879><c> session</c><00:02:27.440><c> so</c><00:02:27.680><c> let's</c>
+
+00:02:27.830 --> 00:02:27.840 align:start position:0%
+options for our curl session so let's
+ 
+
+00:02:27.840 --> 00:02:30.390 align:start position:0%
+options for our curl session so let's
+switch<00:02:28.160><c> back</c><00:02:28.480><c> here</c><00:02:28.879><c> and</c><00:02:29.120><c> we</c><00:02:29.280><c> can</c><00:02:29.520><c> use</c><00:02:29.920><c> curl</c>
+
+00:02:30.390 --> 00:02:30.400 align:start position:0%
+switch back here and we can use curl
+ 
+
+00:02:30.400 --> 00:02:33.430 align:start position:0%
+switch back here and we can use curl
+underscore<00:02:31.120><c> setup</c><00:02:31.920><c> function</c><00:02:32.640><c> to</c><00:02:32.879><c> set</c><00:02:33.200><c> our</c>
+
+00:02:33.430 --> 00:02:33.440 align:start position:0%
+underscore setup function to set our
+ 
+
+00:02:33.440 --> 00:02:35.910 align:start position:0%
+underscore setup function to set our
+options<00:02:34.080><c> we</c><00:02:34.239><c> need</c><00:02:34.400><c> to</c><00:02:34.640><c> pass</c><00:02:34.959><c> the</c><00:02:35.200><c> handle</c><00:02:35.680><c> as</c>
+
+00:02:35.910 --> 00:02:35.920 align:start position:0%
+options we need to pass the handle as
+ 
+
+00:02:35.920 --> 00:02:38.150 align:start position:0%
+options we need to pass the handle as
+the<00:02:36.000><c> first</c><00:02:36.400><c> argument</c><00:02:37.040><c> then</c><00:02:37.280><c> we</c><00:02:37.360><c> need</c><00:02:37.519><c> to</c><00:02:37.760><c> pass</c>
+
+00:02:38.150 --> 00:02:38.160 align:start position:0%
+the first argument then we need to pass
+ 
+
+00:02:38.160 --> 00:02:40.390 align:start position:0%
+the first argument then we need to pass
+the<00:02:38.480><c> option</c><00:02:38.959><c> as</c><00:02:39.200><c> the</c><00:02:39.280><c> second</c><00:02:39.680><c> argument</c><00:02:40.239><c> and</c>
+
+00:02:40.390 --> 00:02:40.400 align:start position:0%
+the option as the second argument and
+ 
+
+00:02:40.400 --> 00:02:42.869 align:start position:0%
+the option as the second argument and
+the<00:02:40.560><c> value</c><00:02:41.200><c> as</c><00:02:41.440><c> the</c><00:02:41.599><c> third</c><00:02:41.920><c> argument</c><00:02:42.640><c> there</c>
+
+00:02:42.869 --> 00:02:42.879 align:start position:0%
+the value as the third argument there
+ 
+
+00:02:42.879 --> 00:02:45.190 align:start position:0%
+the value as the third argument there
+are<00:02:42.959><c> a</c><00:02:43.040><c> bunch</c><00:02:43.360><c> of</c><00:02:43.599><c> constants</c><00:02:44.239><c> that</c><00:02:44.400><c> we</c><00:02:44.560><c> can</c><00:02:44.879><c> use</c>
+
+00:02:45.190 --> 00:02:45.200 align:start position:0%
+are a bunch of constants that we can use
+ 
+
+00:02:45.200 --> 00:02:48.229 align:start position:0%
+are a bunch of constants that we can use
+to<00:02:45.440><c> pass</c><00:02:46.080><c> in</c><00:02:46.319><c> place</c><00:02:46.640><c> of</c><00:02:46.879><c> options</c><00:02:47.440><c> here</c><00:02:47.840><c> and</c><00:02:48.080><c> the</c>
+
+00:02:48.229 --> 00:02:48.239 align:start position:0%
+to pass in place of options here and the
+ 
+
+00:02:48.239 --> 00:02:51.030 align:start position:0%
+to pass in place of options here and the
+one<00:02:48.480><c> for</c><00:02:48.720><c> url</c><00:02:49.280><c> is</c><00:02:49.440><c> called</c><00:02:49.920><c> curl</c><00:02:50.400><c> opt</c>
+
+00:02:51.030 --> 00:02:51.040 align:start position:0%
+one for url is called curl opt
+ 
+
+00:02:51.040 --> 00:02:53.509 align:start position:0%
+one for url is called curl opt
+underscore<00:02:52.000><c> url</c><00:02:52.560><c> and</c><00:02:52.800><c> you</c><00:02:52.959><c> can</c><00:02:53.200><c> check</c><00:02:53.360><c> the</c>
+
+00:02:53.509 --> 00:02:53.519 align:start position:0%
+underscore url and you can check the
+ 
+
+00:02:53.519 --> 00:02:56.150 align:start position:0%
+underscore url and you can check the
+documentation<00:02:54.480><c> for</c><00:02:54.720><c> a</c><00:02:54.879><c> list</c><00:02:55.200><c> of</c><00:02:55.440><c> all</c><00:02:55.760><c> the</c>
+
+00:02:56.150 --> 00:02:56.160 align:start position:0%
+documentation for a list of all the
+ 
+
+00:02:56.160 --> 00:02:58.309 align:start position:0%
+documentation for a list of all the
+options<00:02:56.720><c> or</c><00:02:56.959><c> if</c><00:02:57.040><c> you're</c><00:02:57.280><c> using</c><00:02:57.599><c> id</c><00:02:58.080><c> like</c>
+
+00:02:58.309 --> 00:02:58.319 align:start position:0%
+options or if you're using id like
+ 
+
+00:02:58.319 --> 00:03:00.949 align:start position:0%
+options or if you're using id like
+phpstorm<00:02:59.360><c> it</c><00:02:59.519><c> will</c><00:02:59.760><c> auto-complete</c><00:03:00.640><c> when</c><00:03:00.800><c> you</c>
+
+00:03:00.949 --> 00:03:00.959 align:start position:0%
+phpstorm it will auto-complete when you
+ 
+
+00:03:00.959 --> 00:03:03.509 align:start position:0%
+phpstorm it will auto-complete when you
+type<00:03:01.280><c> in</c><00:03:01.519><c> curl</c><00:03:01.840><c> opt</c><00:03:02.239><c> just</c><00:03:02.480><c> like</c><00:03:02.800><c> i</c><00:03:02.959><c> did</c><00:03:03.360><c> and</c>
+
+00:03:03.509 --> 00:03:03.519 align:start position:0%
+type in curl opt just like i did and
+ 
+
+00:03:03.519 --> 00:03:05.350 align:start position:0%
+type in curl opt just like i did and
+you'll<00:03:03.760><c> be</c><00:03:03.920><c> able</c><00:03:04.080><c> to</c><00:03:04.319><c> find</c><00:03:04.560><c> the</c><00:03:04.800><c> option</c><00:03:05.200><c> that</c>
+
+00:03:05.350 --> 00:03:05.360 align:start position:0%
+you'll be able to find the option that
+ 
+
+00:03:05.360 --> 00:03:07.509 align:start position:0%
+you'll be able to find the option that
+you<00:03:05.599><c> want</c><00:03:06.080><c> that</c><00:03:06.319><c> way</c><00:03:06.640><c> and</c><00:03:06.879><c> for</c><00:03:07.040><c> the</c><00:03:07.200><c> third</c>
+
+00:03:07.509 --> 00:03:07.519 align:start position:0%
+you want that way and for the third
+ 
+
+00:03:07.519 --> 00:03:09.509 align:start position:0%
+you want that way and for the third
+argument<00:03:07.920><c> we're</c><00:03:08.159><c> going</c><00:03:08.400><c> to</c><00:03:08.560><c> pass</c><00:03:08.959><c> in</c><00:03:09.200><c> our</c>
+
+00:03:09.509 --> 00:03:09.519 align:start position:0%
+argument we're going to pass in our
+ 
+
+00:03:09.519 --> 00:03:12.229 align:start position:0%
+argument we're going to pass in our
+value<00:03:09.920><c> which</c><00:03:10.159><c> is</c><00:03:10.239><c> the</c><00:03:10.480><c> url</c><00:03:11.200><c> now</c><00:03:11.440><c> to</c><00:03:11.760><c> make</c><00:03:12.000><c> the</c>
+
+00:03:12.229 --> 00:03:12.239 align:start position:0%
+value which is the url now to make the
+ 
+
+00:03:12.239 --> 00:03:14.869 align:start position:0%
+value which is the url now to make the
+request<00:03:12.800><c> we</c><00:03:12.959><c> need</c><00:03:13.120><c> to</c><00:03:13.440><c> execute</c><00:03:14.159><c> our</c><00:03:14.480><c> curl</c>
+
+00:03:14.869 --> 00:03:14.879 align:start position:0%
+request we need to execute our curl
+ 
+
+00:03:14.879 --> 00:03:17.350 align:start position:0%
+request we need to execute our curl
+session<00:03:15.360><c> and</c><00:03:15.440><c> we</c><00:03:15.599><c> can</c><00:03:15.920><c> call</c><00:03:16.239><c> curl</c><00:03:16.720><c> exec</c>
+
+00:03:17.350 --> 00:03:17.360 align:start position:0%
+session and we can call curl exec
+ 
+
+00:03:17.360 --> 00:03:20.149 align:start position:0%
+session and we can call curl exec
+function<00:03:18.080><c> to</c><00:03:18.239><c> do</c><00:03:18.400><c> that</c><00:03:18.720><c> and</c><00:03:18.959><c> pass</c><00:03:19.280><c> the</c><00:03:19.519><c> handle</c>
+
+00:03:20.149 --> 00:03:20.159 align:start position:0%
+function to do that and pass the handle
+ 
+
+00:03:20.159 --> 00:03:22.630 align:start position:0%
+function to do that and pass the handle
+into<00:03:20.480><c> it</c><00:03:20.720><c> as</c><00:03:20.879><c> an</c><00:03:21.040><c> argument</c><00:03:21.760><c> curl</c><00:03:22.159><c> exact</c>
+
+00:03:22.630 --> 00:03:22.640 align:start position:0%
+into it as an argument curl exact
+ 
+
+00:03:22.640 --> 00:03:25.509 align:start position:0%
+into it as an argument curl exact
+function<00:03:23.200><c> returns</c><00:03:23.920><c> true</c><00:03:24.319><c> on</c><00:03:24.560><c> success</c><00:03:25.200><c> or</c>
+
+00:03:25.509 --> 00:03:25.519 align:start position:0%
+function returns true on success or
+ 
+
+00:03:25.519 --> 00:03:27.910 align:start position:0%
+function returns true on success or
+false<00:03:25.920><c> otherwise</c><00:03:26.560><c> though</c><00:03:26.879><c> it</c><00:03:27.040><c> can</c><00:03:27.280><c> return</c><00:03:27.680><c> the</c>
+
+00:03:27.910 --> 00:03:27.920 align:start position:0%
+false otherwise though it can return the
+ 
+
+00:03:27.920 --> 00:03:30.550 align:start position:0%
+false otherwise though it can return the
+result<00:03:28.480><c> instead</c><00:03:28.879><c> of</c><00:03:29.120><c> true</c><00:03:29.680><c> if</c><00:03:29.920><c> a</c><00:03:30.080><c> certain</c>
+
+00:03:30.550 --> 00:03:30.560 align:start position:0%
+result instead of true if a certain
+ 
+
+00:03:30.560 --> 00:03:32.949 align:start position:0%
+result instead of true if a certain
+option<00:03:31.040><c> is</c><00:03:31.200><c> that</c><00:03:31.599><c> which</c><00:03:31.840><c> we'll</c><00:03:32.080><c> talk</c><00:03:32.319><c> about</c><00:03:32.799><c> in</c>
+
+00:03:32.949 --> 00:03:32.959 align:start position:0%
+option is that which we'll talk about in
+ 
+
+00:03:32.959 --> 00:03:35.110 align:start position:0%
+option is that which we'll talk about in
+a<00:03:33.040><c> minute</c><00:03:33.440><c> finally</c><00:03:33.920><c> to</c><00:03:34.159><c> close</c><00:03:34.480><c> the</c><00:03:34.640><c> session</c>
+
+00:03:35.110 --> 00:03:35.120 align:start position:0%
+a minute finally to close the session
+ 
+
+00:03:35.120 --> 00:03:37.350 align:start position:0%
+a minute finally to close the session
+and<00:03:35.280><c> free</c><00:03:35.599><c> up</c><00:03:35.760><c> the</c><00:03:35.920><c> resources</c><00:03:36.560><c> we</c><00:03:36.720><c> can</c><00:03:37.040><c> call</c>
+
+00:03:37.350 --> 00:03:37.360 align:start position:0%
+and free up the resources we can call
+ 
+
+00:03:37.360 --> 00:03:39.750 align:start position:0%
+and free up the resources we can call
+curl<00:03:37.760><c> close</c><00:03:38.400><c> function</c><00:03:39.040><c> as</c><00:03:39.280><c> i</c><00:03:39.360><c> mentioned</c>
+
+00:03:39.750 --> 00:03:39.760 align:start position:0%
+curl close function as i mentioned
+ 
+
+00:03:39.760 --> 00:03:42.869 align:start position:0%
+curl close function as i mentioned
+before<00:03:40.239><c> prior</c><00:03:40.640><c> to</c><00:03:40.799><c> php</c><00:03:41.360><c> aid</c><00:03:41.760><c> curl</c><00:03:42.159><c> init</c><00:03:42.640><c> was</c>
+
+00:03:42.869 --> 00:03:42.879 align:start position:0%
+before prior to php aid curl init was
+ 
+
+00:03:42.879 --> 00:03:45.910 align:start position:0%
+before prior to php aid curl init was
+returning<00:03:43.760><c> a</c><00:03:43.920><c> resource</c><00:03:44.799><c> so</c><00:03:45.040><c> calling</c><00:03:45.519><c> curl</c>
+
+00:03:45.910 --> 00:03:45.920 align:start position:0%
+returning a resource so calling curl
+ 
+
+00:03:45.920 --> 00:03:48.470 align:start position:0%
+returning a resource so calling curl
+close<00:03:46.400><c> made</c><00:03:46.799><c> sense</c><00:03:47.200><c> then</c><00:03:47.599><c> to</c><00:03:47.840><c> free</c><00:03:48.159><c> up</c><00:03:48.319><c> the</c>
+
+00:03:48.470 --> 00:03:48.480 align:start position:0%
+close made sense then to free up the
+ 
+
+00:03:48.480 --> 00:03:50.869 align:start position:0%
+close made sense then to free up the
+resources<00:03:49.200><c> and</c><00:03:49.360><c> close</c><00:03:49.680><c> the</c><00:03:49.920><c> session</c><00:03:50.400><c> however</c>
+
+00:03:50.869 --> 00:03:50.879 align:start position:0%
+resources and close the session however
+ 
+
+00:03:50.879 --> 00:03:53.350 align:start position:0%
+resources and close the session however
+since<00:03:51.200><c> php</c><00:03:51.680><c> 8</c><00:03:51.920><c> it</c><00:03:52.080><c> no</c><00:03:52.319><c> longer</c><00:03:52.720><c> returns</c><00:03:53.200><c> a</c>
+
+00:03:53.350 --> 00:03:53.360 align:start position:0%
+since php 8 it no longer returns a
+ 
+
+00:03:53.360 --> 00:03:56.390 align:start position:0%
+since php 8 it no longer returns a
+resource<00:03:53.920><c> directly</c><00:03:54.560><c> but</c><00:03:54.799><c> returns</c><00:03:55.360><c> an</c><00:03:55.680><c> object</c>
+
+00:03:56.390 --> 00:03:56.400 align:start position:0%
+resource directly but returns an object
+ 
+
+00:03:56.400 --> 00:03:59.030 align:start position:0%
+resource directly but returns an object
+instead<00:03:57.040><c> and</c><00:03:57.280><c> curl</c><00:03:57.599><c> handles</c><00:03:58.159><c> are</c><00:03:58.400><c> closed</c>
+
+00:03:59.030 --> 00:03:59.040 align:start position:0%
+instead and curl handles are closed
+ 
+
+00:03:59.040 --> 00:04:01.830 align:start position:0%
+instead and curl handles are closed
+whenever<00:03:59.680><c> object</c><00:04:00.239><c> is</c><00:04:00.319><c> destroyed</c><00:04:01.040><c> or</c><00:04:01.280><c> whenever</c>
+
+00:04:01.830 --> 00:04:01.840 align:start position:0%
+whenever object is destroyed or whenever
+ 
+
+00:04:01.840 --> 00:04:03.990 align:start position:0%
+whenever object is destroyed or whenever
+there<00:04:02.080><c> are</c><00:04:02.319><c> no</c><00:04:02.480><c> more</c><00:04:02.720><c> references</c><00:04:03.439><c> to</c><00:04:03.760><c> that</c>
+
+00:04:03.990 --> 00:04:04.000 align:start position:0%
+there are no more references to that
+ 
+
+00:04:04.000 --> 00:04:06.229 align:start position:0%
+there are no more references to that
+object<00:04:04.560><c> so</c><00:04:04.720><c> we</c><00:04:04.959><c> don't</c><00:04:05.120><c> really</c><00:04:05.439><c> need</c><00:04:05.680><c> to</c><00:04:05.920><c> call</c>
+
+00:04:06.229 --> 00:04:06.239 align:start position:0%
+object so we don't really need to call
+ 
+
+00:04:06.239 --> 00:04:08.789 align:start position:0%
+object so we don't really need to call
+the<00:04:06.480><c> curl</c><00:04:06.959><c> close</c><00:04:07.519><c> here</c><00:04:07.840><c> let's</c><00:04:08.080><c> test</c><00:04:08.319><c> this</c><00:04:08.560><c> out</c>
+
+00:04:08.789 --> 00:04:08.799 align:start position:0%
+the curl close here let's test this out
+ 
+
+00:04:08.799 --> 00:04:11.429 align:start position:0%
+the curl close here let's test this out
+let's<00:04:09.040><c> open</c><00:04:09.280><c> the</c><00:04:09.439><c> browser</c><00:04:10.239><c> visit</c><00:04:10.640><c> localhost</c>
+
+00:04:11.429 --> 00:04:11.439 align:start position:0%
+let's open the browser visit localhost
+ 
+
+00:04:11.439 --> 00:04:15.190 align:start position:0%
+let's open the browser visit localhost
+port<00:04:11.760><c> 8000</c><00:04:12.640><c> slash</c><00:04:13.120><c> curl</c><00:04:13.599><c> hit</c><00:04:13.920><c> enter</c><00:04:14.560><c> and</c><00:04:14.879><c> sure</c>
+
+00:04:15.190 --> 00:04:15.200 align:start position:0%
+port 8000 slash curl hit enter and sure
+ 
+
+00:04:15.200 --> 00:04:18.150 align:start position:0%
+port 8000 slash curl hit enter and sure
+enough<00:04:15.680><c> we</c><00:04:15.920><c> get</c><00:04:16.079><c> the</c><00:04:16.239><c> page</c><00:04:16.720><c> from</c><00:04:17.000><c> example.com</c>
+
+00:04:18.150 --> 00:04:18.160 align:start position:0%
+enough we get the page from example.com
+ 
+
+00:04:18.160 --> 00:04:20.469 align:start position:0%
+enough we get the page from example.com
+website<00:04:18.880><c> now</c><00:04:19.120><c> this</c><00:04:19.359><c> is</c><00:04:19.440><c> probably</c><00:04:20.000><c> not</c><00:04:20.239><c> that</c>
+
+00:04:20.469 --> 00:04:20.479 align:start position:0%
+website now this is probably not that
+ 
+
+00:04:20.479 --> 00:04:22.629 align:start position:0%
+website now this is probably not that
+useful<00:04:21.040><c> because</c><00:04:21.280><c> we're</c><00:04:21.600><c> just</c><00:04:21.919><c> rendering</c><00:04:22.400><c> the</c>
+
+00:04:22.629 --> 00:04:22.639 align:start position:0%
+useful because we're just rendering the
+ 
+
+00:04:22.639 --> 00:04:26.150 align:start position:0%
+useful because we're just rendering the
+same<00:04:23.040><c> html</c><00:04:23.759><c> that</c><00:04:24.080><c> we</c><00:04:24.320><c> got</c><00:04:24.639><c> from</c><00:04:25.080><c> example.com</c>
+
+00:04:26.150 --> 00:04:26.160 align:start position:0%
+same html that we got from example.com
+ 
+
+00:04:26.160 --> 00:04:28.390 align:start position:0%
+same html that we got from example.com
+what<00:04:26.400><c> if</c><00:04:26.479><c> we</c><00:04:26.639><c> want</c><00:04:26.800><c> to</c><00:04:26.960><c> store</c><00:04:27.360><c> the</c><00:04:27.520><c> result</c><00:04:28.080><c> in</c><00:04:28.240><c> a</c>
+
+00:04:28.390 --> 00:04:28.400 align:start position:0%
+what if we want to store the result in a
+ 
+
+00:04:28.400 --> 00:04:30.710 align:start position:0%
+what if we want to store the result in a
+variable<00:04:28.960><c> instead</c><00:04:29.280><c> of</c><00:04:29.440><c> it</c><00:04:29.600><c> being</c><00:04:30.000><c> outputted</c>
+
+00:04:30.710 --> 00:04:30.720 align:start position:0%
+variable instead of it being outputted
+ 
+
+00:04:30.720 --> 00:04:33.030 align:start position:0%
+variable instead of it being outputted
+on<00:04:30.800><c> the</c><00:04:30.960><c> screen</c><00:04:31.360><c> directly</c><00:04:32.000><c> we</c><00:04:32.160><c> can</c><00:04:32.320><c> do</c><00:04:32.560><c> that</c><00:04:32.800><c> by</c>
+
+00:04:33.030 --> 00:04:33.040 align:start position:0%
+on the screen directly we can do that by
+ 
+
+00:04:33.040 --> 00:04:35.510 align:start position:0%
+on the screen directly we can do that by
+setting<00:04:33.440><c> the</c><00:04:33.600><c> return</c><00:04:34.080><c> transfer</c><00:04:34.720><c> option</c><00:04:35.280><c> to</c>
+
+00:04:35.510 --> 00:04:35.520 align:start position:0%
+setting the return transfer option to
+ 
+
+00:04:35.520 --> 00:04:37.830 align:start position:0%
+setting the return transfer option to
+true<00:04:36.080><c> so</c><00:04:36.240><c> let's</c><00:04:36.479><c> go</c><00:04:36.639><c> back</c><00:04:36.880><c> to</c><00:04:37.040><c> code</c><00:04:37.680><c> we</c>
+
+00:04:37.830 --> 00:04:37.840 align:start position:0%
+true so let's go back to code we
+ 
+
+00:04:37.840 --> 00:04:41.430 align:start position:0%
+true so let's go back to code we
+duplicate<00:04:38.400><c> this</c><00:04:39.120><c> and</c><00:04:39.360><c> we'll</c><00:04:39.680><c> set</c><00:04:40.320><c> curl</c><00:04:40.800><c> upped</c>
+
+00:04:41.430 --> 00:04:41.440 align:start position:0%
+duplicate this and we'll set curl upped
+ 
+
+00:04:41.440 --> 00:04:44.469 align:start position:0%
+duplicate this and we'll set curl upped
+return<00:04:42.080><c> transfer</c><00:04:42.800><c> to</c><00:04:43.040><c> true</c><00:04:43.600><c> and</c><00:04:43.840><c> in</c><00:04:43.919><c> this</c><00:04:44.160><c> case</c>
+
+00:04:44.469 --> 00:04:44.479 align:start position:0%
+return transfer to true and in this case
+ 
+
+00:04:44.479 --> 00:04:47.030 align:start position:0%
+return transfer to true and in this case
+when<00:04:44.639><c> this</c><00:04:44.880><c> is</c><00:04:45.040><c> set</c><00:04:45.199><c> to</c><00:04:45.440><c> true</c><00:04:46.000><c> curl</c><00:04:46.320><c> exact</c><00:04:46.800><c> will</c>
+
+00:04:47.030 --> 00:04:47.040 align:start position:0%
+when this is set to true curl exact will
+ 
+
+00:04:47.040 --> 00:04:49.749 align:start position:0%
+when this is set to true curl exact will
+return<00:04:47.840><c> the</c><00:04:48.000><c> result</c><00:04:48.560><c> instead</c><00:04:48.880><c> of</c><00:04:49.120><c> printing</c><00:04:49.520><c> it</c>
+
+00:04:49.749 --> 00:04:49.759 align:start position:0%
+return the result instead of printing it
+ 
+
+00:04:49.759 --> 00:04:52.310 align:start position:0%
+return the result instead of printing it
+on<00:04:49.840><c> the</c><00:04:50.080><c> screen</c><00:04:50.639><c> so</c><00:04:50.800><c> we</c><00:04:50.960><c> can</c><00:04:51.199><c> assign</c><00:04:51.600><c> this</c><00:04:52.000><c> to</c><00:04:52.160><c> a</c>
+
+00:04:52.310 --> 00:04:52.320 align:start position:0%
+on the screen so we can assign this to a
+ 
+
+00:04:52.320 --> 00:04:55.270 align:start position:0%
+on the screen so we can assign this to a
+variable<00:04:53.120><c> like</c><00:04:53.440><c> this</c><00:04:53.919><c> and</c><00:04:54.080><c> then</c><00:04:54.400><c> we</c><00:04:54.639><c> can</c><00:04:54.960><c> var</c>
+
+00:04:55.270 --> 00:04:55.280 align:start position:0%
+variable like this and then we can var
+ 
+
+00:04:55.280 --> 00:04:58.469 align:start position:0%
+variable like this and then we can var
+dump<00:04:55.840><c> the</c><00:04:56.080><c> content</c><00:04:56.880><c> let's</c><00:04:57.199><c> open</c><00:04:57.440><c> the</c><00:04:57.759><c> browser</c>
+
+00:04:58.469 --> 00:04:58.479 align:start position:0%
+dump the content let's open the browser
+ 
+
+00:04:58.479 --> 00:05:01.350 align:start position:0%
+dump the content let's open the browser
+refresh<00:04:58.960><c> the</c><00:04:59.120><c> page</c><00:04:59.919><c> and</c><00:05:00.160><c> sure</c><00:05:00.479><c> enough</c><00:05:01.039><c> it</c><00:05:01.199><c> is</c>
+
+00:05:01.350 --> 00:05:01.360 align:start position:0%
+refresh the page and sure enough it is
+ 
+
+00:05:01.360 --> 00:05:04.310 align:start position:0%
+refresh the page and sure enough it is
+still<00:05:01.680><c> printing</c><00:05:02.240><c> the</c><00:05:02.479><c> page</c><00:05:03.039><c> but</c><00:05:03.520><c> it</c><00:05:03.759><c> is</c><00:05:03.919><c> not</c>
+
+00:05:04.310 --> 00:05:04.320 align:start position:0%
+still printing the page but it is not
+ 
+
+00:05:04.320 --> 00:05:07.110 align:start position:0%
+still printing the page but it is not
+printing<00:05:04.800><c> it</c><00:05:04.960><c> directly</c><00:05:05.919><c> it</c><00:05:06.160><c> is</c><00:05:06.320><c> doing</c><00:05:06.720><c> a</c><00:05:06.880><c> var</c>
+
+00:05:07.110 --> 00:05:07.120 align:start position:0%
+printing it directly it is doing a var
+ 
+
+00:05:07.120 --> 00:05:09.350 align:start position:0%
+printing it directly it is doing a var
+dump<00:05:07.520><c> because</c><00:05:07.840><c> we</c><00:05:08.000><c> can</c><00:05:08.240><c> see</c><00:05:08.720><c> the</c><00:05:08.880><c> number</c><00:05:09.199><c> of</c>
+
+00:05:09.350 --> 00:05:09.360 align:start position:0%
+dump because we can see the number of
+ 
+
+00:05:09.360 --> 00:05:11.909 align:start position:0%
+dump because we can see the number of
+characters<00:05:10.080><c> right</c><00:05:10.400><c> here</c><00:05:10.800><c> in</c><00:05:11.039><c> fact</c><00:05:11.520><c> instead</c><00:05:11.840><c> of</c>
+
+00:05:11.909 --> 00:05:11.919 align:start position:0%
+characters right here in fact instead of
+ 
+
+00:05:11.919 --> 00:05:15.270 align:start position:0%
+characters right here in fact instead of
+doing<00:05:12.240><c> var</c><00:05:12.560><c> dump</c><00:05:13.120><c> we</c><00:05:13.280><c> can</c><00:05:13.520><c> simply</c><00:05:14.000><c> do</c><00:05:14.479><c> echo</c>
+
+00:05:15.270 --> 00:05:15.280 align:start position:0%
+doing var dump we can simply do echo
+ 
+
+00:05:15.280 --> 00:05:17.270 align:start position:0%
+doing var dump we can simply do echo
+string<00:05:15.759><c> length</c>
+
+00:05:17.270 --> 00:05:17.280 align:start position:0%
+string length
+ 
+
+00:05:17.280 --> 00:05:19.749 align:start position:0%
+string length
+refresh<00:05:17.759><c> the</c><00:05:17.919><c> page</c><00:05:18.479><c> and</c><00:05:18.639><c> we</c><00:05:18.880><c> get</c><00:05:19.039><c> the</c><00:05:19.280><c> length</c>
+
+00:05:19.749 --> 00:05:19.759 align:start position:0%
+refresh the page and we get the length
+ 
+
+00:05:19.759 --> 00:05:22.070 align:start position:0%
+refresh the page and we get the length
+of<00:05:20.000><c> the</c><00:05:20.240><c> content</c><00:05:20.960><c> also</c><00:05:21.280><c> just</c><00:05:21.520><c> to</c><00:05:21.600><c> note</c><00:05:21.919><c> we</c>
+
+00:05:22.070 --> 00:05:22.080 align:start position:0%
+of the content also just to note we
+ 
+
+00:05:22.080 --> 00:05:24.550 align:start position:0%
+of the content also just to note we
+could<00:05:22.400><c> set</c><00:05:22.639><c> multiple</c><00:05:23.199><c> options</c><00:05:24.000><c> together</c>
+
+00:05:24.550 --> 00:05:24.560 align:start position:0%
+could set multiple options together
+ 
+
+00:05:24.560 --> 00:05:26.310 align:start position:0%
+could set multiple options together
+instead<00:05:24.800><c> of</c><00:05:24.960><c> setting</c><00:05:25.360><c> them</c><00:05:25.600><c> one</c><00:05:25.759><c> by</c><00:05:26.000><c> one</c><00:05:26.240><c> we</c>
+
+00:05:26.310 --> 00:05:26.320 align:start position:0%
+instead of setting them one by one we
+ 
+
+00:05:26.320 --> 00:05:28.790 align:start position:0%
+instead of setting them one by one we
+could<00:05:26.560><c> use</c><00:05:26.720><c> a</c><00:05:26.880><c> function</c><00:05:27.360><c> called</c><00:05:27.759><c> curl</c><00:05:28.240><c> set</c>
+
+00:05:28.790 --> 00:05:28.800 align:start position:0%
+could use a function called curl set
+ 
+
+00:05:28.800 --> 00:05:31.510 align:start position:0%
+could use a function called curl set
+option<00:05:29.440><c> array</c><00:05:30.000><c> and</c><00:05:30.320><c> pass</c><00:05:30.639><c> the</c><00:05:30.800><c> handle</c><00:05:31.280><c> and</c>
+
+00:05:31.510 --> 00:05:31.520 align:start position:0%
+option array and pass the handle and
+ 
+
+00:05:31.520 --> 00:05:33.990 align:start position:0%
+option array and pass the handle and
+pass<00:05:31.840><c> an</c><00:05:32.000><c> array</c><00:05:32.400><c> of</c><00:05:32.639><c> options</c><00:05:33.120><c> here</c><00:05:33.520><c> with</c><00:05:33.759><c> their</c>
+
+00:05:33.990 --> 00:05:34.000 align:start position:0%
+pass an array of options here with their
+ 
+
+00:05:34.000 --> 00:05:36.629 align:start position:0%
+pass an array of options here with their
+values<00:05:34.800><c> we</c><00:05:34.960><c> could</c><00:05:35.199><c> get</c><00:05:35.520><c> more</c><00:05:35.759><c> information</c>
+
+00:05:36.629 --> 00:05:36.639 align:start position:0%
+values we could get more information
+ 
+
+00:05:36.639 --> 00:05:38.790 align:start position:0%
+values we could get more information
+about<00:05:37.039><c> the</c><00:05:37.199><c> data</c><00:05:37.520><c> transfer</c><00:05:38.160><c> or</c><00:05:38.320><c> about</c><00:05:38.639><c> the</c>
+
+00:05:38.790 --> 00:05:38.800 align:start position:0%
+about the data transfer or about the
+ 
+
+00:05:38.800 --> 00:05:41.590 align:start position:0%
+about the data transfer or about the
+request<00:05:39.360><c> by</c><00:05:39.680><c> using</c><00:05:40.240><c> a</c><00:05:40.479><c> curl</c><00:05:40.880><c> get</c><00:05:41.199><c> info</c>
+
+00:05:41.590 --> 00:05:41.600 align:start position:0%
+request by using a curl get info
+ 
+
+00:05:41.600 --> 00:05:43.110 align:start position:0%
+request by using a curl get info
+function<00:05:42.160><c> and</c><00:05:42.320><c> as</c><00:05:42.400><c> you</c><00:05:42.560><c> can</c><00:05:42.639><c> see</c><00:05:42.880><c> this</c>
+
+00:05:43.110 --> 00:05:43.120 align:start position:0%
+function and as you can see this
+ 
+
+00:05:43.120 --> 00:05:45.029 align:start position:0%
+function and as you can see this
+function<00:05:43.600><c> accepts</c><00:05:44.000><c> a</c><00:05:44.080><c> second</c><00:05:44.560><c> optional</c>
+
+00:05:45.029 --> 00:05:45.039 align:start position:0%
+function accepts a second optional
+ 
+
+00:05:45.039 --> 00:05:47.749 align:start position:0%
+function accepts a second optional
+argument<00:05:45.600><c> and</c><00:05:45.840><c> that</c><00:05:46.320><c> argument</c><00:05:46.960><c> is</c><00:05:47.199><c> just</c><00:05:47.520><c> an</c>
+
+00:05:47.749 --> 00:05:47.759 align:start position:0%
+argument and that argument is just an
+ 
+
+00:05:47.759 --> 00:05:50.310 align:start position:0%
+argument and that argument is just an
+option<00:05:48.240><c> then</c><00:05:48.400><c> we</c><00:05:48.560><c> can</c><00:05:48.880><c> pass</c><00:05:49.360><c> if</c><00:05:49.520><c> we</c><00:05:49.759><c> pass</c><00:05:50.080><c> that</c>
+
+00:05:50.310 --> 00:05:50.320 align:start position:0%
+option then we can pass if we pass that
+ 
+
+00:05:50.320 --> 00:05:53.029 align:start position:0%
+option then we can pass if we pass that
+option<00:05:50.800><c> it</c><00:05:50.960><c> will</c><00:05:51.199><c> return</c><00:05:51.840><c> only</c><00:05:52.240><c> the</c><00:05:52.400><c> value</c><00:05:52.880><c> for</c>
+
+00:05:53.029 --> 00:05:53.039 align:start position:0%
+option it will return only the value for
+ 
+
+00:05:53.039 --> 00:05:55.110 align:start position:0%
+option it will return only the value for
+that<00:05:53.280><c> option</c><00:05:53.680><c> otherwise</c><00:05:54.240><c> it</c><00:05:54.400><c> will</c><00:05:54.560><c> return</c><00:05:54.960><c> an</c>
+
+00:05:55.110 --> 00:05:55.120 align:start position:0%
+that option otherwise it will return an
+ 
+
+00:05:55.120 --> 00:05:57.430 align:start position:0%
+that option otherwise it will return an
+associative<00:05:55.759><c> array</c><00:05:56.080><c> of</c><00:05:56.319><c> all</c><00:05:56.560><c> options</c><00:05:57.199><c> so</c>
+
+00:05:57.430 --> 00:05:57.440 align:start position:0%
+associative array of all options so
+ 
+
+00:05:57.440 --> 00:05:59.830 align:start position:0%
+associative array of all options so
+let's<00:05:57.680><c> close</c><00:05:58.000><c> that</c><00:05:58.400><c> let</c><00:05:58.560><c> me</c><00:05:58.720><c> comment</c><00:05:59.039><c> this</c><00:05:59.360><c> out</c>
+
+00:05:59.830 --> 00:05:59.840 align:start position:0%
+let's close that let me comment this out
+ 
+
+00:05:59.840 --> 00:06:02.230 align:start position:0%
+let's close that let me comment this out
+let's<00:06:00.160><c> refresh</c><00:06:00.560><c> the</c><00:06:00.720><c> page</c><00:06:01.280><c> and</c><00:06:01.440><c> sure</c><00:06:01.759><c> enough</c>
+
+00:06:02.230 --> 00:06:02.240 align:start position:0%
+let's refresh the page and sure enough
+ 
+
+00:06:02.240 --> 00:06:04.629 align:start position:0%
+let's refresh the page and sure enough
+it<00:06:02.479><c> is</c><00:06:02.639><c> printing</c><00:06:03.280><c> some</c><00:06:03.520><c> of</c><00:06:03.600><c> the</c><00:06:03.759><c> options</c><00:06:04.400><c> now</c>
+
+00:06:04.629 --> 00:06:04.639 align:start position:0%
+it is printing some of the options now
+ 
+
+00:06:04.639 --> 00:06:06.870 align:start position:0%
+it is printing some of the options now
+let's<00:06:04.960><c> format</c><00:06:05.440><c> this</c><00:06:05.759><c> a</c><00:06:05.919><c> bit</c><00:06:06.160><c> better</c><00:06:06.639><c> instead</c>
+
+00:06:06.870 --> 00:06:06.880 align:start position:0%
+let's format this a bit better instead
+ 
+
+00:06:06.880 --> 00:06:09.990 align:start position:0%
+let's format this a bit better instead
+of<00:06:07.039><c> our</c><00:06:07.280><c> dom</c><00:06:07.520><c> values</c><00:06:08.000><c> print</c><00:06:08.400><c> r</c><00:06:08.800><c> and</c><00:06:09.039><c> we'll</c><00:06:09.280><c> echo</c>
+
+00:06:09.990 --> 00:06:10.000 align:start position:0%
+of our dom values print r and we'll echo
+ 
+
+00:06:10.000 --> 00:06:12.790 align:start position:0%
+of our dom values print r and we'll echo
+a<00:06:10.160><c> pre</c><00:06:10.479><c> tag</c><00:06:10.960><c> let's</c><00:06:11.199><c> refresh</c><00:06:11.600><c> the</c><00:06:11.759><c> page</c><00:06:12.319><c> and</c><00:06:12.639><c> as</c>
+
+00:06:12.790 --> 00:06:12.800 align:start position:0%
+a pre tag let's refresh the page and as
+ 
+
+00:06:12.800 --> 00:06:15.029 align:start position:0%
+a pre tag let's refresh the page and as
+you<00:06:12.880><c> can</c><00:06:13.039><c> see</c><00:06:13.360><c> we</c><00:06:13.600><c> have</c><00:06:13.759><c> the</c><00:06:13.919><c> url</c><00:06:14.560><c> we</c><00:06:14.720><c> have</c>
+
+00:06:15.029 --> 00:06:15.039 align:start position:0%
+you can see we have the url we have
+ 
+
+00:06:15.039 --> 00:06:17.749 align:start position:0%
+you can see we have the url we have
+content<00:06:15.600><c> type</c><00:06:16.000><c> we</c><00:06:16.160><c> have</c><00:06:16.400><c> http</c><00:06:17.039><c> code</c><00:06:17.520><c> the</c>
+
+00:06:17.749 --> 00:06:17.759 align:start position:0%
+content type we have http code the
+ 
+
+00:06:17.759 --> 00:06:20.870 align:start position:0%
+content type we have http code the
+header<00:06:18.160><c> size</c><00:06:18.639><c> request</c><00:06:19.280><c> size</c><00:06:19.919><c> and</c><00:06:20.160><c> so</c><00:06:20.319><c> on</c><00:06:20.720><c> in</c>
+
+00:06:20.870 --> 00:06:20.880 align:start position:0%
+header size request size and so on in
+ 
+
+00:06:20.880 --> 00:06:23.510 align:start position:0%
+header size request size and so on in
+case<00:06:21.199><c> there</c><00:06:21.440><c> are</c><00:06:21.680><c> errors</c><00:06:22.240><c> we</c><00:06:22.400><c> can</c><00:06:22.639><c> use</c><00:06:23.039><c> curl</c>
+
+00:06:23.510 --> 00:06:23.520 align:start position:0%
+case there are errors we can use curl
+ 
+
+00:06:23.520 --> 00:06:25.670 align:start position:0%
+case there are errors we can use curl
+underscore<00:06:24.160><c> error</c><00:06:24.479><c> function</c><00:06:25.039><c> to</c><00:06:25.280><c> get</c><00:06:25.520><c> the</c>
+
+00:06:25.670 --> 00:06:25.680 align:start position:0%
+underscore error function to get the
+ 
+
+00:06:25.680 --> 00:06:28.230 align:start position:0%
+underscore error function to get the
+last<00:06:26.000><c> error</c><00:06:26.479><c> for</c><00:06:26.639><c> the</c><00:06:26.800><c> current</c><00:06:27.280><c> session</c><00:06:27.919><c> so</c><00:06:28.080><c> we</c>
+
+00:06:28.230 --> 00:06:28.240 align:start position:0%
+last error for the current session so we
+ 
+
+00:06:28.240 --> 00:06:30.550 align:start position:0%
+last error for the current session so we
+could<00:06:28.479><c> do</c><00:06:28.639><c> something</c><00:06:29.039><c> like</c><00:06:29.360><c> if</c><00:06:29.680><c> error</c><00:06:30.080><c> equals</c>
+
+00:06:30.550 --> 00:06:30.560 align:start position:0%
+could do something like if error equals
+ 
+
+00:06:30.560 --> 00:06:33.350 align:start position:0%
+could do something like if error equals
+curl<00:06:31.039><c> error</c><00:06:31.680><c> then</c><00:06:32.000><c> do</c><00:06:32.240><c> something</c><00:06:32.800><c> otherwise</c>
+
+00:06:33.350 --> 00:06:33.360 align:start position:0%
+curl error then do something otherwise
+ 
+
+00:06:33.360 --> 00:06:35.189 align:start position:0%
+curl error then do something otherwise
+we<00:06:33.520><c> could</c><00:06:33.600><c> do</c><00:06:33.840><c> something</c><00:06:34.160><c> else</c><00:06:34.560><c> and</c><00:06:34.720><c> so</c><00:06:34.880><c> on</c>
+
+00:06:35.189 --> 00:06:35.199 align:start position:0%
+we could do something else and so on
+ 
+
+00:06:35.199 --> 00:06:37.590 align:start position:0%
+we could do something else and so on
+alright<00:06:35.600><c> so</c><00:06:35.840><c> now</c><00:06:36.000><c> we</c><00:06:36.240><c> know</c><00:06:36.400><c> the</c><00:06:36.639><c> basics</c><00:06:37.360><c> of</c>
+
+00:06:37.590 --> 00:06:37.600 align:start position:0%
+alright so now we know the basics of
+ 
+
+00:06:37.600 --> 00:06:40.230 align:start position:0%
+alright so now we know the basics of
+curl<00:06:38.240><c> let's</c><00:06:38.479><c> now</c><00:06:38.800><c> talk</c><00:06:39.039><c> a</c><00:06:39.120><c> little</c><00:06:39.440><c> bit</c><00:06:39.680><c> about</c>
+
+00:06:40.230 --> 00:06:40.240 align:start position:0%
+curl let's now talk a little bit about
+ 
+
+00:06:40.240 --> 00:06:44.150 align:start position:0%
+curl let's now talk a little bit about
+apis<00:06:41.280><c> so</c><00:06:41.600><c> what</c><00:06:41.840><c> is</c><00:06:42.000><c> an</c><00:06:42.160><c> api</c><00:06:42.960><c> api</c><00:06:43.520><c> stands</c><00:06:43.840><c> for</c>
+
+00:06:44.150 --> 00:06:44.160 align:start position:0%
+apis so what is an api api stands for
+ 
+
+00:06:44.160 --> 00:06:46.790 align:start position:0%
+apis so what is an api api stands for
+application<00:06:44.960><c> programming</c><00:06:45.600><c> interface</c><00:06:46.400><c> and</c><00:06:46.639><c> is</c>
+
+00:06:46.790 --> 00:06:46.800 align:start position:0%
+application programming interface and is
+ 
+
+00:06:46.800 --> 00:06:49.510 align:start position:0%
+application programming interface and is
+basically<00:06:47.520><c> a</c><00:06:47.600><c> way</c><00:06:47.919><c> for</c><00:06:48.240><c> multiple</c><00:06:48.720><c> programs</c><00:06:49.280><c> or</c>
+
+00:06:49.510 --> 00:06:49.520 align:start position:0%
+basically a way for multiple programs or
+ 
+
+00:06:49.520 --> 00:06:52.070 align:start position:0%
+basically a way for multiple programs or
+devices<00:06:50.240><c> to</c><00:06:50.400><c> communicate</c><00:06:51.280><c> with</c><00:06:51.520><c> each</c><00:06:51.759><c> other</c>
+
+00:06:52.070 --> 00:06:52.080 align:start position:0%
+devices to communicate with each other
+ 
+
+00:06:52.080 --> 00:06:54.309 align:start position:0%
+devices to communicate with each other
+when<00:06:52.240><c> you</c><00:06:52.400><c> go</c><00:06:52.639><c> on</c><00:06:52.800><c> amazon.com</c><00:06:53.599><c> for</c><00:06:53.840><c> example</c>
+
+00:06:54.309 --> 00:06:54.319 align:start position:0%
+when you go on amazon.com for example
+ 
+
+00:06:54.319 --> 00:06:56.309 align:start position:0%
+when you go on amazon.com for example
+and<00:06:54.479><c> make</c><00:06:54.720><c> a</c><00:06:54.800><c> purchase</c><00:06:55.520><c> a</c><00:06:55.599><c> lot</c><00:06:55.759><c> of</c><00:06:55.919><c> things</c>
+
+00:06:56.309 --> 00:06:56.319 align:start position:0%
+and make a purchase a lot of things
+ 
+
+00:06:56.319 --> 00:06:58.469 align:start position:0%
+and make a purchase a lot of things
+happen<00:06:56.800><c> behind</c><00:06:57.199><c> the</c><00:06:57.360><c> scenes</c><00:06:57.759><c> even</c><00:06:58.000><c> though</c><00:06:58.319><c> you</c>
+
+00:06:58.469 --> 00:06:58.479 align:start position:0%
+happen behind the scenes even though you
+ 
+
+00:06:58.479 --> 00:07:00.629 align:start position:0%
+happen behind the scenes even though you
+only<00:06:58.880><c> click</c><00:06:59.280><c> one</c><00:06:59.520><c> or</c><00:06:59.680><c> two</c><00:06:59.840><c> buttons</c><00:07:00.400><c> it</c>
+
+00:07:00.629 --> 00:07:00.639 align:start position:0%
+only click one or two buttons it
+ 
+
+00:07:00.639 --> 00:07:02.309 align:start position:0%
+only click one or two buttons it
+probably<00:07:01.120><c> communicates</c><00:07:01.759><c> with</c><00:07:01.919><c> a</c><00:07:02.000><c> few</c>
+
+00:07:02.309 --> 00:07:02.319 align:start position:0%
+probably communicates with a few
+ 
+
+00:07:02.319 --> 00:07:04.710 align:start position:0%
+probably communicates with a few
+services<00:07:02.880><c> behind</c><00:07:03.280><c> the</c><00:07:03.440><c> scenes</c><00:07:03.840><c> to</c><00:07:04.080><c> place</c><00:07:04.479><c> that</c>
+
+00:07:04.710 --> 00:07:04.720 align:start position:0%
+services behind the scenes to place that
+ 
+
+00:07:04.720 --> 00:07:06.870 align:start position:0%
+services behind the scenes to place that
+order<00:07:05.199><c> maybe</c><00:07:05.520><c> there</c><00:07:05.680><c> is</c><00:07:05.840><c> a</c><00:07:06.000><c> shipping</c><00:07:06.400><c> service</c>
+
+00:07:06.870 --> 00:07:06.880 align:start position:0%
+order maybe there is a shipping service
+ 
+
+00:07:06.880 --> 00:07:09.189 align:start position:0%
+order maybe there is a shipping service
+the<00:07:07.039><c> billing</c><00:07:07.440><c> service</c><00:07:08.080><c> and</c><00:07:08.319><c> so</c><00:07:08.479><c> on</c><00:07:08.800><c> you</c><00:07:08.960><c> can</c>
+
+00:07:09.189 --> 00:07:09.199 align:start position:0%
+the billing service and so on you can
+ 
+
+00:07:09.199 --> 00:07:11.749 align:start position:0%
+the billing service and so on you can
+place<00:07:09.520><c> that</c><00:07:09.759><c> order</c><00:07:10.160><c> from</c><00:07:10.400><c> a</c><00:07:10.479><c> mobile</c><00:07:10.960><c> device</c><00:07:11.520><c> a</c>
+
+00:07:11.749 --> 00:07:11.759 align:start position:0%
+place that order from a mobile device a
+ 
+
+00:07:11.759 --> 00:07:15.350 align:start position:0%
+place that order from a mobile device a
+desktop<00:07:12.479><c> an</c><00:07:12.720><c> ipad</c><00:07:13.520><c> and</c><00:07:13.759><c> so</c><00:07:14.000><c> on</c><00:07:14.400><c> apis</c><00:07:14.960><c> make</c><00:07:15.199><c> it</c>
+
+00:07:15.350 --> 00:07:15.360 align:start position:0%
+desktop an ipad and so on apis make it
+ 
+
+00:07:15.360 --> 00:07:17.189 align:start position:0%
+desktop an ipad and so on apis make it
+easier<00:07:15.759><c> to</c><00:07:15.919><c> communicate</c><00:07:16.560><c> between</c><00:07:16.880><c> those</c>
+
+00:07:17.189 --> 00:07:17.199 align:start position:0%
+easier to communicate between those
+ 
+
+00:07:17.199 --> 00:07:19.990 align:start position:0%
+easier to communicate between those
+multiple<00:07:17.680><c> services</c><00:07:18.319><c> devices</c><00:07:19.039><c> and</c><00:07:19.280><c> software</c>
+
+00:07:19.990 --> 00:07:20.000 align:start position:0%
+multiple services devices and software
+ 
+
+00:07:20.000 --> 00:07:22.469 align:start position:0%
+multiple services devices and software
+think<00:07:20.240><c> of</c><00:07:20.400><c> an</c><00:07:20.560><c> api</c><00:07:21.280><c> as</c><00:07:21.440><c> a</c><00:07:21.599><c> messenger</c><00:07:22.240><c> that</c>
+
+00:07:22.469 --> 00:07:22.479 align:start position:0%
+think of an api as a messenger that
+ 
+
+00:07:22.479 --> 00:07:24.710 align:start position:0%
+think of an api as a messenger that
+takes<00:07:22.720><c> the</c><00:07:22.880><c> request</c><00:07:23.680><c> delivers</c><00:07:24.319><c> it</c><00:07:24.479><c> to</c><00:07:24.639><c> the</c>
+
+00:07:24.710 --> 00:07:24.720 align:start position:0%
+takes the request delivers it to the
+ 
+
+00:07:24.720 --> 00:07:27.110 align:start position:0%
+takes the request delivers it to the
+destination<00:07:25.440><c> like</c><00:07:25.680><c> to</c><00:07:25.840><c> some</c><00:07:26.080><c> kind</c><00:07:26.319><c> of</c><00:07:26.479><c> service</c>
+
+00:07:27.110 --> 00:07:27.120 align:start position:0%
+destination like to some kind of service
+ 
+
+00:07:27.120 --> 00:07:29.270 align:start position:0%
+destination like to some kind of service
+tells<00:07:27.440><c> that</c><00:07:27.680><c> service</c><00:07:28.080><c> or</c><00:07:28.240><c> software</c><00:07:28.880><c> what</c><00:07:29.120><c> to</c>
+
+00:07:29.270 --> 00:07:29.280 align:start position:0%
+tells that service or software what to
+ 
+
+00:07:29.280 --> 00:07:31.510 align:start position:0%
+tells that service or software what to
+do<00:07:29.759><c> then</c><00:07:30.000><c> it</c><00:07:30.160><c> takes</c><00:07:30.479><c> the</c><00:07:30.639><c> response</c><00:07:31.199><c> that's</c>
+
+00:07:31.510 --> 00:07:31.520 align:start position:0%
+do then it takes the response that's
+ 
+
+00:07:31.520 --> 00:07:33.909 align:start position:0%
+do then it takes the response that's
+generated<00:07:32.160><c> by</c><00:07:32.319><c> that</c><00:07:32.639><c> service</c><00:07:33.199><c> and</c><00:07:33.440><c> brings</c><00:07:33.759><c> it</c>
+
+00:07:33.909 --> 00:07:33.919 align:start position:0%
+generated by that service and brings it
+ 
+
+00:07:33.919 --> 00:07:36.230 align:start position:0%
+generated by that service and brings it
+back<00:07:34.319><c> i'm</c><00:07:34.560><c> going</c><00:07:34.800><c> to</c><00:07:34.960><c> use</c><00:07:35.199><c> a</c><00:07:35.360><c> very</c><00:07:35.759><c> common</c>
+
+00:07:36.230 --> 00:07:36.240 align:start position:0%
+back i'm going to use a very common
+ 
+
+00:07:36.240 --> 00:07:39.589 align:start position:0%
+back i'm going to use a very common
+analogy<00:07:36.960><c> and</c><00:07:37.120><c> an</c><00:07:37.360><c> example</c><00:07:37.840><c> to</c><00:07:38.160><c> explain</c><00:07:38.639><c> api</c><00:07:39.440><c> in</c>
+
+00:07:39.589 --> 00:07:39.599 align:start position:0%
+analogy and an example to explain api in
+ 
+
+00:07:39.599 --> 00:07:42.230 align:start position:0%
+analogy and an example to explain api in
+a<00:07:39.680><c> much</c><00:07:40.080><c> easier</c><00:07:40.639><c> way</c><00:07:41.120><c> think</c><00:07:41.360><c> of</c><00:07:41.520><c> a</c><00:07:41.599><c> situation</c>
+
+00:07:42.230 --> 00:07:42.240 align:start position:0%
+a much easier way think of a situation
+ 
+
+00:07:42.240 --> 00:07:44.070 align:start position:0%
+a much easier way think of a situation
+in<00:07:42.400><c> a</c><00:07:42.479><c> restaurant</c><00:07:43.120><c> you're</c><00:07:43.360><c> sitting</c><00:07:43.680><c> down</c><00:07:44.000><c> at</c>
+
+00:07:44.070 --> 00:07:44.080 align:start position:0%
+in a restaurant you're sitting down at
+ 
+
+00:07:44.080 --> 00:07:46.390 align:start position:0%
+in a restaurant you're sitting down at
+the<00:07:44.240><c> table</c><00:07:44.720><c> and</c><00:07:44.960><c> want</c><00:07:45.199><c> to</c><00:07:45.360><c> place</c><00:07:45.680><c> an</c><00:07:45.919><c> order</c><00:07:46.240><c> for</c>
+
+00:07:46.390 --> 00:07:46.400 align:start position:0%
+the table and want to place an order for
+ 
+
+00:07:46.400 --> 00:07:48.309 align:start position:0%
+the table and want to place an order for
+some<00:07:46.639><c> food</c><00:07:47.039><c> you</c><00:07:47.199><c> have</c><00:07:47.360><c> a</c><00:07:47.520><c> menu</c><00:07:48.000><c> and</c><00:07:48.160><c> the</c>
+
+00:07:48.309 --> 00:07:48.319 align:start position:0%
+some food you have a menu and the
+ 
+
+00:07:48.319 --> 00:07:50.550 align:start position:0%
+some food you have a menu and the
+kitchen<00:07:48.800><c> is</c><00:07:49.039><c> ready</c><00:07:49.280><c> to</c><00:07:49.440><c> take</c><00:07:49.680><c> your</c><00:07:49.919><c> order</c><00:07:50.319><c> and</c>
+
+00:07:50.550 --> 00:07:50.560 align:start position:0%
+kitchen is ready to take your order and
+ 
+
+00:07:50.560 --> 00:07:52.309 align:start position:0%
+kitchen is ready to take your order and
+prepare<00:07:50.960><c> the</c><00:07:51.120><c> food</c><00:07:51.599><c> that</c><00:07:51.759><c> needs</c><00:07:52.000><c> to</c><00:07:52.080><c> be</c>
+
+00:07:52.309 --> 00:07:52.319 align:start position:0%
+prepare the food that needs to be
+ 
+
+00:07:52.319 --> 00:07:54.950 align:start position:0%
+prepare the food that needs to be
+delivered<00:07:53.039><c> to</c><00:07:53.199><c> your</c><00:07:53.520><c> table</c><00:07:54.080><c> now</c><00:07:54.319><c> what</c><00:07:54.639><c> piece</c>
+
+00:07:54.950 --> 00:07:54.960 align:start position:0%
+delivered to your table now what piece
+ 
+
+00:07:54.960 --> 00:07:57.430 align:start position:0%
+delivered to your table now what piece
+is<00:07:55.120><c> missing</c><00:07:55.599><c> here</c><00:07:56.000><c> the</c><00:07:56.240><c> messenger</c><00:07:56.960><c> is</c><00:07:57.120><c> what's</c>
+
+00:07:57.430 --> 00:07:57.440 align:start position:0%
+is missing here the messenger is what's
+ 
+
+00:07:57.440 --> 00:07:59.670 align:start position:0%
+is missing here the messenger is what's
+missing<00:07:57.919><c> we</c><00:07:58.080><c> need</c><00:07:58.319><c> somebody</c><00:07:58.960><c> to</c><00:07:59.199><c> take</c><00:07:59.520><c> the</c>
+
+00:07:59.670 --> 00:07:59.680 align:start position:0%
+missing we need somebody to take the
+ 
+
+00:07:59.680 --> 00:08:01.990 align:start position:0%
+missing we need somebody to take the
+order<00:08:00.319><c> bring</c><00:08:00.560><c> it</c><00:08:00.639><c> to</c><00:08:00.800><c> the</c><00:08:00.960><c> kitchen</c><00:08:01.520><c> then</c><00:08:01.759><c> take</c>
+
+00:08:01.990 --> 00:08:02.000 align:start position:0%
+order bring it to the kitchen then take
+ 
+
+00:08:02.000 --> 00:08:03.990 align:start position:0%
+order bring it to the kitchen then take
+the<00:08:02.240><c> food</c><00:08:02.479><c> that's</c><00:08:02.720><c> prepared</c><00:08:03.199><c> by</c><00:08:03.360><c> the</c><00:08:03.520><c> kitchen</c>
+
+00:08:03.990 --> 00:08:04.000 align:start position:0%
+the food that's prepared by the kitchen
+ 
+
+00:08:04.000 --> 00:08:06.309 align:start position:0%
+the food that's prepared by the kitchen
+and<00:08:04.160><c> deliver</c><00:08:04.479><c> it</c><00:08:04.639><c> back</c><00:08:04.960><c> to</c><00:08:05.199><c> us</c><00:08:05.520><c> on</c><00:08:05.680><c> the</c><00:08:05.840><c> table</c>
+
+00:08:06.309 --> 00:08:06.319 align:start position:0%
+and deliver it back to us on the table
+ 
+
+00:08:06.319 --> 00:08:09.110 align:start position:0%
+and deliver it back to us on the table
+this<00:08:06.560><c> messenger</c><00:08:07.280><c> is</c><00:08:07.440><c> the</c><00:08:07.680><c> waiter</c><00:08:08.240><c> and</c><00:08:08.479><c> waiter</c>
+
+00:08:09.110 --> 00:08:09.120 align:start position:0%
+this messenger is the waiter and waiter
+ 
+
+00:08:09.120 --> 00:08:11.670 align:start position:0%
+this messenger is the waiter and waiter
+is<00:08:09.280><c> the</c><00:08:09.520><c> api</c><00:08:10.479><c> menu</c><00:08:11.039><c> is</c><00:08:11.199><c> the</c><00:08:11.280><c> api</c>
+
+00:08:11.670 --> 00:08:11.680 align:start position:0%
+is the api menu is the api
+ 
+
+00:08:11.680 --> 00:08:13.990 align:start position:0%
+is the api menu is the api
+specifications<00:08:12.560><c> or</c><00:08:12.800><c> the</c><00:08:12.960><c> options</c><00:08:13.599><c> and</c><00:08:13.759><c> the</c>
+
+00:08:13.990 --> 00:08:14.000 align:start position:0%
+specifications or the options and the
+ 
+
+00:08:14.000 --> 00:08:17.430 align:start position:0%
+specifications or the options and the
+kitchen<00:08:14.639><c> is</c><00:08:14.800><c> the</c><00:08:14.960><c> service</c><00:08:15.520><c> or</c><00:08:15.759><c> software</c><00:08:16.639><c> api</c>
+
+00:08:17.430 --> 00:08:17.440 align:start position:0%
+kitchen is the service or software api
+ 
+
+00:08:17.440 --> 00:08:20.230 align:start position:0%
+kitchen is the service or software api
+is<00:08:17.599><c> a</c><00:08:17.680><c> huge</c><00:08:18.160><c> topic</c><00:08:18.720><c> on</c><00:08:18.879><c> its</c><00:08:19.120><c> own</c><00:08:19.520><c> and</c><00:08:19.759><c> we</c><00:08:19.919><c> can't</c>
+
+00:08:20.230 --> 00:08:20.240 align:start position:0%
+is a huge topic on its own and we can't
+ 
+
+00:08:20.240 --> 00:08:22.309 align:start position:0%
+is a huge topic on its own and we can't
+cover<00:08:20.720><c> everything</c><00:08:21.199><c> in</c><00:08:21.360><c> this</c><00:08:21.599><c> series</c><00:08:22.000><c> because</c>
+
+00:08:22.309 --> 00:08:22.319 align:start position:0%
+cover everything in this series because
+ 
+
+00:08:22.319 --> 00:08:25.589 align:start position:0%
+cover everything in this series because
+this<00:08:22.639><c> series</c><00:08:23.199><c> is</c><00:08:23.520><c> about</c><00:08:24.000><c> php</c><00:08:24.639><c> and</c><00:08:24.879><c> not</c><00:08:25.120><c> exactly</c>
+
+00:08:25.589 --> 00:08:25.599 align:start position:0%
+this series is about php and not exactly
+ 
+
+00:08:25.599 --> 00:08:28.070 align:start position:0%
+this series is about php and not exactly
+about<00:08:26.000><c> api</c><00:08:26.720><c> that</c><00:08:26.960><c> being</c><00:08:27.280><c> said</c><00:08:27.599><c> though</c><00:08:27.919><c> i</c>
+
+00:08:28.070 --> 00:08:28.080 align:start position:0%
+about api that being said though i
+ 
+
+00:08:28.080 --> 00:08:30.309 align:start position:0%
+about api that being said though i
+wanted<00:08:28.400><c> to</c><00:08:28.639><c> cover</c><00:08:28.960><c> the</c><00:08:29.199><c> basics</c><00:08:29.759><c> about</c><00:08:30.160><c> it</c>
+
+00:08:30.309 --> 00:08:30.319 align:start position:0%
+wanted to cover the basics about it
+ 
+
+00:08:30.319 --> 00:08:32.310 align:start position:0%
+wanted to cover the basics about it
+because<00:08:30.720><c> it</c><00:08:30.879><c> will</c><00:08:31.039><c> make</c><00:08:31.280><c> it</c><00:08:31.440><c> easier</c><00:08:32.000><c> when</c><00:08:32.159><c> you</c>
+
+00:08:32.310 --> 00:08:32.320 align:start position:0%
+because it will make it easier when you
+ 
+
+00:08:32.320 --> 00:08:35.589 align:start position:0%
+because it will make it easier when you
+do<00:08:32.560><c> need</c><00:08:32.800><c> to</c><00:08:33.039><c> learn</c><00:08:33.680><c> more</c><00:08:34.000><c> about</c><00:08:34.399><c> apis</c><00:08:35.360><c> down</c>
+
+00:08:35.589 --> 00:08:35.599 align:start position:0%
+do need to learn more about apis down
+ 
+
+00:08:35.599 --> 00:08:37.509 align:start position:0%
+do need to learn more about apis down
+the<00:08:35.760><c> road</c><00:08:36.240><c> especially</c><00:08:36.800><c> when</c><00:08:37.039><c> you</c><00:08:37.120><c> need</c><00:08:37.360><c> to</c>
+
+00:08:37.509 --> 00:08:37.519 align:start position:0%
+the road especially when you need to
+ 
+
+00:08:37.519 --> 00:08:39.350 align:start position:0%
+the road especially when you need to
+integrate<00:08:38.080><c> with</c><00:08:38.320><c> some</c><00:08:38.560><c> of</c><00:08:38.640><c> the</c><00:08:38.800><c> public</c><00:08:39.200><c> or</c>
+
+00:08:39.350 --> 00:08:39.360 align:start position:0%
+integrate with some of the public or
+ 
+
+00:08:39.360 --> 00:08:41.589 align:start position:0%
+integrate with some of the public or
+private<00:08:39.839><c> apis</c><00:08:40.640><c> now</c><00:08:40.800><c> when</c><00:08:41.039><c> it</c><00:08:41.200><c> comes</c><00:08:41.440><c> to</c>
+
+00:08:41.589 --> 00:08:41.599 align:start position:0%
+private apis now when it comes to
+ 
+
+00:08:41.599 --> 00:08:44.070 align:start position:0%
+private apis now when it comes to
+authentication<00:08:42.640><c> there</c><00:08:42.880><c> are</c><00:08:43.120><c> different</c><00:08:43.599><c> ways</c>
+
+00:08:44.070 --> 00:08:44.080 align:start position:0%
+authentication there are different ways
+ 
+
+00:08:44.080 --> 00:08:46.630 align:start position:0%
+authentication there are different ways
+we<00:08:44.240><c> can</c><00:08:44.399><c> authenticate</c><00:08:45.120><c> with</c><00:08:45.360><c> apis</c><00:08:46.240><c> and</c><00:08:46.399><c> that</c>
+
+00:08:46.630 --> 00:08:46.640 align:start position:0%
+we can authenticate with apis and that
+ 
+
+00:08:46.640 --> 00:08:48.710 align:start position:0%
+we can authenticate with apis and that
+kind<00:08:46.880><c> of</c><00:08:47.040><c> depends</c><00:08:47.519><c> on</c><00:08:47.600><c> the</c><00:08:47.839><c> api</c><00:08:48.320><c> that</c><00:08:48.480><c> you're</c>
+
+00:08:48.710 --> 00:08:48.720 align:start position:0%
+kind of depends on the api that you're
+ 
+
+00:08:48.720 --> 00:08:51.030 align:start position:0%
+kind of depends on the api that you're
+trying<00:08:48.959><c> to</c><00:08:49.120><c> integrate</c><00:08:49.600><c> with</c><00:08:50.000><c> now</c><00:08:50.240><c> some</c><00:08:50.480><c> apis</c>
+
+00:08:51.030 --> 00:08:51.040 align:start position:0%
+trying to integrate with now some apis
+ 
+
+00:08:51.040 --> 00:08:52.949 align:start position:0%
+trying to integrate with now some apis
+might<00:08:51.279><c> just</c><00:08:51.440><c> let</c><00:08:51.600><c> you</c><00:08:51.760><c> generate</c><00:08:52.320><c> the</c><00:08:52.399><c> token</c><00:08:52.800><c> or</c>
+
+00:08:52.949 --> 00:08:52.959 align:start position:0%
+might just let you generate the token or
+ 
+
+00:08:52.959 --> 00:08:55.430 align:start position:0%
+might just let you generate the token or
+api<00:08:53.360><c> key</c><00:08:53.600><c> directly</c><00:08:54.160><c> from</c><00:08:54.399><c> your</c><00:08:54.640><c> account</c><00:08:55.279><c> and</c>
+
+00:08:55.430 --> 00:08:55.440 align:start position:0%
+api key directly from your account and
+ 
+
+00:08:55.440 --> 00:08:57.590 align:start position:0%
+api key directly from your account and
+then<00:08:55.680><c> let</c><00:08:55.839><c> you</c><00:08:56.080><c> use</c><00:08:56.320><c> that</c><00:08:56.640><c> without</c><00:08:57.040><c> the</c><00:08:57.279><c> full</c>
+
+00:08:57.590 --> 00:08:57.600 align:start position:0%
+then let you use that without the full
+ 
+
+00:08:57.600 --> 00:09:00.389 align:start position:0%
+then let you use that without the full
+oauth<00:08:58.160><c> authentication</c><00:08:59.279><c> or</c><00:08:59.519><c> some</c><00:08:59.839><c> may</c><00:09:00.080><c> have</c>
+
+00:09:00.389 --> 00:09:00.399 align:start position:0%
+oauth authentication or some may have
+ 
+
+00:09:00.399 --> 00:09:02.389 align:start position:0%
+oauth authentication or some may have
+different<00:09:00.800><c> ways</c><00:09:01.200><c> of</c><00:09:01.360><c> authenticating</c><00:09:02.160><c> their</c>
+
+00:09:02.389 --> 00:09:02.399 align:start position:0%
+different ways of authenticating their
+ 
+
+00:09:02.399 --> 00:09:05.509 align:start position:0%
+different ways of authenticating their
+apis<00:09:03.279><c> the</c><00:09:03.440><c> tokens</c><00:09:03.920><c> or</c><00:09:04.080><c> api</c><00:09:04.560><c> keys</c><00:09:04.880><c> are</c><00:09:05.040><c> usually</c>
+
+00:09:05.509 --> 00:09:05.519 align:start position:0%
+apis the tokens or api keys are usually
+ 
+
+00:09:05.519 --> 00:09:08.230 align:start position:0%
+apis the tokens or api keys are usually
+sent<00:09:05.920><c> within</c><00:09:06.240><c> the</c><00:09:06.399><c> requests</c><00:09:07.040><c> by</c><00:09:07.279><c> a</c><00:09:07.440><c> header</c><00:09:08.000><c> or</c>
+
+00:09:08.230 --> 00:09:08.240 align:start position:0%
+sent within the requests by a header or
+ 
+
+00:09:08.240 --> 00:09:11.030 align:start position:0%
+sent within the requests by a header or
+it<00:09:08.320><c> can</c><00:09:08.480><c> be</c><00:09:08.720><c> sent</c><00:09:09.200><c> as</c><00:09:09.440><c> a</c><00:09:09.519><c> request</c><00:09:10.080><c> param</c><00:09:10.720><c> again</c>
+
+00:09:11.030 --> 00:09:11.040 align:start position:0%
+it can be sent as a request param again
+ 
+
+00:09:11.040 --> 00:09:13.910 align:start position:0%
+it can be sent as a request param again
+depending<00:09:11.680><c> on</c><00:09:11.839><c> the</c><00:09:12.080><c> api</c><00:09:12.800><c> the</c><00:09:12.959><c> api</c><00:09:13.519><c> usually</c>
+
+00:09:13.910 --> 00:09:13.920 align:start position:0%
+depending on the api the api usually
+ 
+
+00:09:13.920 --> 00:09:16.550 align:start position:0%
+depending on the api the api usually
+responds<00:09:14.480><c> back</c><00:09:14.800><c> with</c><00:09:15.040><c> a</c><00:09:15.200><c> certain</c><00:09:15.519><c> status</c><00:09:16.000><c> code</c>
+
+00:09:16.550 --> 00:09:16.560 align:start position:0%
+responds back with a certain status code
+ 
+
+00:09:16.560 --> 00:09:18.470 align:start position:0%
+responds back with a certain status code
+and<00:09:16.640><c> the</c><00:09:16.800><c> response</c><00:09:17.440><c> body</c><00:09:17.839><c> there</c><00:09:18.080><c> are</c><00:09:18.240><c> many</c>
+
+00:09:18.470 --> 00:09:18.480 align:start position:0%
+and the response body there are many
+ 
+
+00:09:18.480 --> 00:09:20.870 align:start position:0%
+and the response body there are many
+status<00:09:18.880><c> codes</c><00:09:19.200><c> that</c><00:09:19.360><c> api</c><00:09:19.760><c> can</c><00:09:20.000><c> respond</c><00:09:20.480><c> with</c>
+
+00:09:20.870 --> 00:09:20.880 align:start position:0%
+status codes that api can respond with
+ 
+
+00:09:20.880 --> 00:09:23.269 align:start position:0%
+status codes that api can respond with
+and<00:09:21.120><c> each</c><00:09:21.360><c> one</c><00:09:21.680><c> can</c><00:09:21.920><c> have</c><00:09:22.160><c> its</c><00:09:22.320><c> own</c><00:09:22.480><c> definition</c>
+
+00:09:23.269 --> 00:09:23.279 align:start position:0%
+and each one can have its own definition
+ 
+
+00:09:23.279 --> 00:09:25.670 align:start position:0%
+and each one can have its own definition
+we<00:09:23.440><c> covered</c><00:09:23.839><c> http</c><00:09:24.480><c> headers</c><00:09:24.959><c> and</c><00:09:25.200><c> response</c>
+
+00:09:25.670 --> 00:09:25.680 align:start position:0%
+we covered http headers and response
+ 
+
+00:09:25.680 --> 00:09:27.509 align:start position:0%
+we covered http headers and response
+codes<00:09:26.160><c> in</c><00:09:26.240><c> the</c><00:09:26.480><c> second</c><00:09:26.800><c> section</c><00:09:27.200><c> of</c><00:09:27.279><c> the</c>
+
+00:09:27.509 --> 00:09:27.519 align:start position:0%
+codes in the second section of the
+ 
+
+00:09:27.519 --> 00:09:29.269 align:start position:0%
+codes in the second section of the
+course<00:09:27.839><c> so</c><00:09:28.080><c> if</c><00:09:28.240><c> you</c><00:09:28.320><c> need</c><00:09:28.480><c> a</c><00:09:28.560><c> refresher</c><00:09:29.200><c> on</c>
+
+00:09:29.269 --> 00:09:29.279 align:start position:0%
+course so if you need a refresher on
+ 
+
+00:09:29.279 --> 00:09:31.269 align:start position:0%
+course so if you need a refresher on
+that<00:09:29.760><c> i'm</c><00:09:29.920><c> going</c><00:09:30.080><c> to</c><00:09:30.240><c> leave</c><00:09:30.480><c> the</c><00:09:30.640><c> link</c><00:09:30.880><c> to</c><00:09:31.040><c> that</c>
+
+00:09:31.269 --> 00:09:31.279 align:start position:0%
+that i'm going to leave the link to that
+ 
+
+00:09:31.279 --> 00:09:33.190 align:start position:0%
+that i'm going to leave the link to that
+lesson<00:09:31.600><c> in</c><00:09:31.760><c> the</c><00:09:31.839><c> description</c><00:09:32.560><c> and</c><00:09:32.800><c> check</c><00:09:33.040><c> it</c>
+
+00:09:33.190 --> 00:09:33.200 align:start position:0%
+lesson in the description and check it
+ 
+
+00:09:33.200 --> 00:09:35.590 align:start position:0%
+lesson in the description and check it
+out<00:09:33.519><c> the</c><00:09:33.680><c> response</c><00:09:34.160><c> of</c><00:09:34.320><c> an</c><00:09:34.480><c> api</c><00:09:34.880><c> request</c><00:09:35.360><c> is</c>
+
+00:09:35.590 --> 00:09:35.600 align:start position:0%
+out the response of an api request is
+ 
+
+00:09:35.600 --> 00:09:38.470 align:start position:0%
+out the response of an api request is
+usually<00:09:36.240><c> in</c><00:09:36.399><c> json</c><00:09:36.959><c> format</c><00:09:37.760><c> now</c><00:09:38.000><c> of</c><00:09:38.080><c> course</c><00:09:38.320><c> it</c>
+
+00:09:38.470 --> 00:09:38.480 align:start position:0%
+usually in json format now of course it
+ 
+
+00:09:38.480 --> 00:09:40.710 align:start position:0%
+usually in json format now of course it
+can<00:09:38.640><c> be</c><00:09:38.880><c> in</c><00:09:38.959><c> different</c><00:09:39.360><c> formats</c><00:09:40.240><c> but</c><00:09:40.480><c> most</c>
+
+00:09:40.710 --> 00:09:40.720 align:start position:0%
+can be in different formats but most
+ 
+
+00:09:40.720 --> 00:09:43.430 align:start position:0%
+can be in different formats but most
+common<00:09:41.120><c> one</c><00:09:41.440><c> is</c><00:09:41.760><c> json</c><00:09:42.480><c> according</c><00:09:42.880><c> to</c><00:09:43.040><c> formal</c>
+
+00:09:43.430 --> 00:09:43.440 align:start position:0%
+common one is json according to formal
+ 
+
+00:09:43.440 --> 00:09:46.230 align:start position:0%
+common one is json according to formal
+definition<00:09:44.080><c> json</c><00:09:44.640><c> is</c><00:09:44.800><c> an</c><00:09:44.959><c> open</c><00:09:45.279><c> standard</c><00:09:45.920><c> file</c>
+
+00:09:46.230 --> 00:09:46.240 align:start position:0%
+definition json is an open standard file
+ 
+
+00:09:46.240 --> 00:09:48.550 align:start position:0%
+definition json is an open standard file
+format<00:09:46.800><c> and</c><00:09:46.880><c> the</c><00:09:47.040><c> data</c><00:09:47.440><c> interchange</c><00:09:48.080><c> format</c>
+
+00:09:48.550 --> 00:09:48.560 align:start position:0%
+format and the data interchange format
+ 
+
+00:09:48.560 --> 00:09:51.509 align:start position:0%
+format and the data interchange format
+that<00:09:48.880><c> uses</c><00:09:49.279><c> human</c><00:09:49.600><c> readable</c><00:09:50.160><c> text</c><00:09:50.640><c> to</c><00:09:50.880><c> store</c>
+
+00:09:51.509 --> 00:09:51.519 align:start position:0%
+that uses human readable text to store
+ 
+
+00:09:51.519 --> 00:09:54.230 align:start position:0%
+that uses human readable text to store
+and<00:09:51.839><c> transmit</c><00:09:52.480><c> data</c><00:09:52.959><c> objects</c><00:09:53.440><c> consisting</c><00:09:54.000><c> of</c>
+
+00:09:54.230 --> 00:09:54.240 align:start position:0%
+and transmit data objects consisting of
+ 
+
+00:09:54.240 --> 00:09:56.790 align:start position:0%
+and transmit data objects consisting of
+attribute<00:09:54.720><c> value</c><00:09:55.200><c> pairs</c><00:09:55.680><c> and</c><00:09:55.920><c> arrays</c><00:09:56.480><c> as</c><00:09:56.720><c> i</c>
+
+00:09:56.790 --> 00:09:56.800 align:start position:0%
+attribute value pairs and arrays as i
+ 
+
+00:09:56.800 --> 00:09:58.870 align:start position:0%
+attribute value pairs and arrays as i
+mentioned<00:09:57.200><c> before</c><00:09:57.519><c> each</c><00:09:57.760><c> api</c><00:09:58.399><c> might</c><00:09:58.640><c> have</c>
+
+00:09:58.870 --> 00:09:58.880 align:start position:0%
+mentioned before each api might have
+ 
+
+00:09:58.880 --> 00:10:00.790 align:start position:0%
+mentioned before each api might have
+more<00:09:59.040><c> steps</c><00:09:59.440><c> involved</c><00:09:59.920><c> when</c><00:10:00.160><c> integrating</c>
+
+00:10:00.790 --> 00:10:00.800 align:start position:0%
+more steps involved when integrating
+ 
+
+00:10:00.800 --> 00:10:02.470 align:start position:0%
+more steps involved when integrating
+with<00:10:00.959><c> them</c><00:10:01.279><c> they</c><00:10:01.440><c> might</c><00:10:01.680><c> use</c><00:10:01.920><c> different</c>
+
+00:10:02.470 --> 00:10:02.480 align:start position:0%
+with them they might use different
+ 
+
+00:10:02.480 --> 00:10:04.389 align:start position:0%
+with them they might use different
+methods<00:10:02.880><c> of</c><00:10:03.040><c> authentication</c><00:10:04.000><c> they</c><00:10:04.240><c> might</c>
+
+00:10:04.389 --> 00:10:04.399 align:start position:0%
+methods of authentication they might
+ 
+
+00:10:04.399 --> 00:10:06.310 align:start position:0%
+methods of authentication they might
+return<00:10:04.880><c> different</c><00:10:05.279><c> status</c><00:10:05.680><c> codes</c><00:10:06.000><c> or</c><00:10:06.160><c> the</c>
+
+00:10:06.310 --> 00:10:06.320 align:start position:0%
+return different status codes or the
+ 
+
+00:10:06.320 --> 00:10:08.150 align:start position:0%
+return different status codes or the
+status<00:10:06.720><c> codes</c><00:10:06.959><c> that</c><00:10:07.040><c> they</c><00:10:07.200><c> return</c><00:10:07.760><c> might</c><00:10:08.000><c> have</c>
+
+00:10:08.150 --> 00:10:08.160 align:start position:0%
+status codes that they return might have
+ 
+
+00:10:08.160 --> 00:10:10.630 align:start position:0%
+status codes that they return might have
+different<00:10:08.640><c> messages</c><00:10:09.279><c> and</c><00:10:09.519><c> meanings</c><00:10:10.240><c> it</c><00:10:10.399><c> might</c>
+
+00:10:10.630 --> 00:10:10.640 align:start position:0%
+different messages and meanings it might
+ 
+
+00:10:10.640 --> 00:10:13.190 align:start position:0%
+different messages and meanings it might
+respond<00:10:11.200><c> in</c><00:10:11.360><c> a</c><00:10:11.440><c> different</c><00:10:11.839><c> format</c><00:10:12.480><c> and</c><00:10:12.640><c> so</c><00:10:12.800><c> on</c>
+
+00:10:13.190 --> 00:10:13.200 align:start position:0%
+respond in a different format and so on
+ 
+
+00:10:13.200 --> 00:10:14.949 align:start position:0%
+respond in a different format and so on
+you<00:10:13.360><c> would</c><00:10:13.519><c> need</c><00:10:13.680><c> to</c><00:10:13.839><c> refer</c><00:10:14.240><c> to</c><00:10:14.399><c> the</c><00:10:14.480><c> api</c>
+
+00:10:14.949 --> 00:10:14.959 align:start position:0%
+you would need to refer to the api
+ 
+
+00:10:14.959 --> 00:10:17.190 align:start position:0%
+you would need to refer to the api
+specification<00:10:15.760><c> and</c><00:10:15.920><c> the</c><00:10:16.079><c> documentation</c><00:10:17.040><c> of</c>
+
+00:10:17.190 --> 00:10:17.200 align:start position:0%
+specification and the documentation of
+ 
+
+00:10:17.200 --> 00:10:19.509 align:start position:0%
+specification and the documentation of
+whatever<00:10:17.600><c> api</c><00:10:18.320><c> you</c><00:10:18.480><c> are</c><00:10:18.640><c> integrating</c><00:10:19.279><c> for</c>
+
+00:10:19.509 --> 00:10:19.519 align:start position:0%
+whatever api you are integrating for
+ 
+
+00:10:19.519 --> 00:10:21.910 align:start position:0%
+whatever api you are integrating for
+more<00:10:19.760><c> information</c><00:10:20.399><c> and</c><00:10:20.640><c> guidance</c><00:10:21.279><c> on</c><00:10:21.440><c> how</c><00:10:21.680><c> to</c>
+
+00:10:21.910 --> 00:10:21.920 align:start position:0%
+more information and guidance on how to
+ 
+
+00:10:21.920 --> 00:10:23.750 align:start position:0%
+more information and guidance on how to
+integrate<00:10:22.480><c> with</c><00:10:22.640><c> them</c><00:10:22.959><c> the</c><00:10:23.120><c> reason</c><00:10:23.440><c> why</c><00:10:23.600><c> we</c>
+
+00:10:23.750 --> 00:10:23.760 align:start position:0%
+integrate with them the reason why we
+ 
+
+00:10:23.760 --> 00:10:26.790 align:start position:0%
+integrate with them the reason why we
+talked<00:10:24.000><c> about</c><00:10:24.399><c> api</c><00:10:25.120><c> and</c><00:10:25.360><c> curl</c><00:10:25.920><c> together</c><00:10:26.560><c> is</c>
+
+00:10:26.790 --> 00:10:26.800 align:start position:0%
+talked about api and curl together is
+ 
+
+00:10:26.800 --> 00:10:29.590 align:start position:0%
+talked about api and curl together is
+because<00:10:27.360><c> we</c><00:10:27.519><c> can</c><00:10:27.839><c> use</c><00:10:28.160><c> curl</c><00:10:28.640><c> to</c><00:10:28.880><c> make</c><00:10:29.120><c> api</c>
+
+00:10:29.590 --> 00:10:29.600 align:start position:0%
+because we can use curl to make api
+ 
+
+00:10:29.600 --> 00:10:32.470 align:start position:0%
+because we can use curl to make api
+requests<00:10:30.480><c> now</c><00:10:30.720><c> in</c><00:10:30.880><c> most</c><00:10:31.200><c> cases</c><00:10:31.760><c> you</c><00:10:32.000><c> probably</c>
+
+00:10:32.470 --> 00:10:32.480 align:start position:0%
+requests now in most cases you probably
+ 
+
+00:10:32.480 --> 00:10:35.110 align:start position:0%
+requests now in most cases you probably
+will<00:10:32.720><c> not</c><00:10:33.120><c> need</c><00:10:33.519><c> to</c><00:10:33.760><c> use</c><00:10:34.079><c> crow</c><00:10:34.480><c> functions</c>
+
+00:10:35.110 --> 00:10:35.120 align:start position:0%
+will not need to use crow functions
+ 
+
+00:10:35.120 --> 00:10:37.910 align:start position:0%
+will not need to use crow functions
+directly<00:10:35.760><c> to</c><00:10:36.000><c> integrate</c><00:10:36.560><c> with</c><00:10:36.800><c> apis</c><00:10:37.519><c> because</c>
+
+00:10:37.910 --> 00:10:37.920 align:start position:0%
+directly to integrate with apis because
+ 
+
+00:10:37.920 --> 00:10:40.949 align:start position:0%
+directly to integrate with apis because
+most<00:10:38.240><c> apis</c><00:10:38.959><c> come</c><00:10:39.200><c> with</c><00:10:39.600><c> some</c><00:10:39.839><c> sort</c><00:10:40.160><c> of</c><00:10:40.399><c> sdk</c>
+
+00:10:40.949 --> 00:10:40.959 align:start position:0%
+most apis come with some sort of sdk
+ 
+
+00:10:40.959 --> 00:10:44.230 align:start position:0%
+most apis come with some sort of sdk
+libraries<00:10:41.680><c> and</c><00:10:41.839><c> some</c><00:10:42.160><c> even</c><00:10:42.399><c> include</c><00:10:42.880><c> php</c><00:10:43.680><c> sdk</c>
+
+00:10:44.230 --> 00:10:44.240 align:start position:0%
+libraries and some even include php sdk
+ 
+
+00:10:44.240 --> 00:10:46.470 align:start position:0%
+libraries and some even include php sdk
+library<00:10:44.800><c> today</c><00:10:45.120><c> we're</c><00:10:45.360><c> going</c><00:10:45.600><c> to</c><00:10:45.760><c> do</c><00:10:46.000><c> a</c><00:10:46.160><c> quick</c>
+
+00:10:46.470 --> 00:10:46.480 align:start position:0%
+library today we're going to do a quick
+ 
+
+00:10:46.480 --> 00:10:48.630 align:start position:0%
+library today we're going to do a quick
+api<00:10:47.040><c> test</c><00:10:47.360><c> with</c><00:10:47.519><c> an</c><00:10:47.680><c> email</c><00:10:48.000><c> validation</c>
+
+00:10:48.630 --> 00:10:48.640 align:start position:0%
+api test with an email validation
+ 
+
+00:10:48.640 --> 00:10:51.110 align:start position:0%
+api test with an email validation
+service<00:10:49.040><c> to</c><00:10:49.279><c> check</c><00:10:49.519><c> if</c><00:10:49.760><c> email</c><00:10:50.320><c> is</c><00:10:50.560><c> valid</c><00:10:50.959><c> and</c>
+
+00:10:51.110 --> 00:10:51.120 align:start position:0%
+service to check if email is valid and
+ 
+
+00:10:51.120 --> 00:10:53.670 align:start position:0%
+service to check if email is valid and
+deliverable<00:10:51.920><c> or</c><00:10:52.079><c> not</c><00:10:52.480><c> we're</c><00:10:52.800><c> going</c><00:10:52.959><c> to</c><00:10:53.200><c> use</c>
+
+00:10:53.670 --> 00:10:53.680 align:start position:0%
+deliverable or not we're going to use
+ 
+
+00:10:53.680 --> 00:10:56.389 align:start position:0%
+deliverable or not we're going to use
+emailable<00:10:54.480><c> service</c><00:10:55.040><c> for</c><00:10:55.279><c> that</c><00:10:55.680><c> note</c><00:10:56.079><c> that</c>
+
+00:10:56.389 --> 00:10:56.399 align:start position:0%
+emailable service for that note that
+ 
+
+00:10:56.399 --> 00:10:59.190 align:start position:0%
+emailable service for that note that
+this<00:10:56.640><c> video</c><00:10:57.120><c> is</c><00:10:57.279><c> not</c><00:10:57.519><c> sponsored</c><00:10:58.240><c> by</c><00:10:58.480><c> emailable</c>
+
+00:10:59.190 --> 00:10:59.200 align:start position:0%
+this video is not sponsored by emailable
+ 
+
+00:10:59.200 --> 00:11:01.990 align:start position:0%
+this video is not sponsored by emailable
+i<00:10:59.360><c> just</c><00:10:59.600><c> liked</c><00:11:00.000><c> their</c><00:11:00.320><c> api</c><00:11:00.959><c> and</c><00:11:01.200><c> wanted</c><00:11:01.519><c> to</c><00:11:01.760><c> use</c>
+
+00:11:01.990 --> 00:11:02.000 align:start position:0%
+i just liked their api and wanted to use
+ 
+
+00:11:02.000 --> 00:11:04.069 align:start position:0%
+i just liked their api and wanted to use
+that<00:11:02.240><c> as</c><00:11:02.399><c> an</c><00:11:02.560><c> example</c><00:11:03.120><c> so</c><00:11:03.360><c> let's</c><00:11:03.600><c> go</c><00:11:03.760><c> to</c><00:11:03.920><c> the</c>
+
+00:11:04.069 --> 00:11:04.079 align:start position:0%
+that as an example so let's go to the
+ 
+
+00:11:04.079 --> 00:11:07.190 align:start position:0%
+that as an example so let's go to the
+api<00:11:04.560><c> docs</c><00:11:05.040><c> and</c><00:11:05.360><c> follow</c><00:11:05.680><c> the</c><00:11:05.920><c> instructions</c><00:11:06.959><c> as</c>
+
+00:11:07.190 --> 00:11:07.200 align:start position:0%
+api docs and follow the instructions as
+ 
+
+00:11:07.200 --> 00:11:08.949 align:start position:0%
+api docs and follow the instructions as
+you<00:11:07.279><c> can</c><00:11:07.440><c> see</c><00:11:07.680><c> within</c><00:11:08.000><c> the</c><00:11:08.160><c> introduction</c><00:11:08.800><c> the</c>
+
+00:11:08.949 --> 00:11:08.959 align:start position:0%
+you can see within the introduction the
+ 
+
+00:11:08.959 --> 00:11:10.790 align:start position:0%
+you can see within the introduction the
+first<00:11:09.200><c> thing</c><00:11:09.440><c> that</c><00:11:09.600><c> we</c><00:11:09.760><c> need</c><00:11:09.920><c> to</c><00:11:10.079><c> do</c><00:11:10.399><c> is</c><00:11:10.640><c> we</c>
+
+00:11:10.790 --> 00:11:10.800 align:start position:0%
+first thing that we need to do is we
+ 
+
+00:11:10.800 --> 00:11:13.590 align:start position:0%
+first thing that we need to do is we
+need<00:11:10.959><c> to</c><00:11:11.120><c> create</c><00:11:11.519><c> an</c><00:11:11.680><c> account</c><00:11:12.560><c> and</c><00:11:12.959><c> generate</c>
+
+00:11:13.590 --> 00:11:13.600 align:start position:0%
+need to create an account and generate
+ 
+
+00:11:13.600 --> 00:11:16.389 align:start position:0%
+need to create an account and generate
+our<00:11:13.839><c> api</c><00:11:14.480><c> key</c><00:11:14.959><c> now</c><00:11:15.120><c> i've</c><00:11:15.360><c> already</c><00:11:15.839><c> created</c><00:11:16.240><c> an</c>
+
+00:11:16.389 --> 00:11:16.399 align:start position:0%
+our api key now i've already created an
+ 
+
+00:11:16.399 --> 00:11:18.389 align:start position:0%
+our api key now i've already created an
+account<00:11:16.800><c> with</c><00:11:17.040><c> them</c><00:11:17.279><c> behind</c><00:11:17.760><c> the</c><00:11:17.920><c> scene</c><00:11:18.240><c> so</c>
+
+00:11:18.389 --> 00:11:18.399 align:start position:0%
+account with them behind the scene so
+ 
+
+00:11:18.399 --> 00:11:20.470 align:start position:0%
+account with them behind the scene so
+i'm<00:11:18.560><c> just</c><00:11:18.720><c> going</c><00:11:18.959><c> to</c><00:11:19.200><c> open</c><00:11:19.680><c> my</c><00:11:19.839><c> dashboard</c>
+
+00:11:20.470 --> 00:11:20.480 align:start position:0%
+i'm just going to open my dashboard
+ 
+
+00:11:20.480 --> 00:11:22.630 align:start position:0%
+i'm just going to open my dashboard
+within<00:11:20.800><c> the</c><00:11:20.959><c> dashboard</c><00:11:21.600><c> we</c><00:11:21.760><c> click</c><00:11:22.079><c> on</c><00:11:22.399><c> get</c>
+
+00:11:22.630 --> 00:11:22.640 align:start position:0%
+within the dashboard we click on get
+ 
+
+00:11:22.640 --> 00:11:25.670 align:start position:0%
+within the dashboard we click on get
+started<00:11:23.200><c> and</c><00:11:23.519><c> here</c><00:11:23.760><c> we</c><00:11:24.000><c> can</c><00:11:24.240><c> create</c><00:11:24.800><c> our</c><00:11:25.040><c> api</c>
+
+00:11:25.670 --> 00:11:25.680 align:start position:0%
+started and here we can create our api
+ 
+
+00:11:25.680 --> 00:11:28.389 align:start position:0%
+started and here we can create our api
+key<00:11:26.000><c> we're</c><00:11:26.240><c> going</c><00:11:26.480><c> to</c><00:11:26.720><c> make</c><00:11:27.040><c> it</c><00:11:27.279><c> a</c><00:11:27.440><c> private</c><00:11:28.000><c> key</c>
+
+00:11:28.389 --> 00:11:28.399 align:start position:0%
+key we're going to make it a private key
+ 
+
+00:11:28.399 --> 00:11:31.910 align:start position:0%
+key we're going to make it a private key
+and<00:11:28.640><c> then</c><00:11:28.959><c> we</c><00:11:29.120><c> can</c><00:11:29.440><c> also</c><00:11:30.320><c> list</c><00:11:30.640><c> the</c><00:11:30.880><c> trusted</c><00:11:31.519><c> ip</c>
+
+00:11:31.910 --> 00:11:31.920 align:start position:0%
+and then we can also list the trusted ip
+ 
+
+00:11:31.920 --> 00:11:34.550 align:start position:0%
+and then we can also list the trusted ip
+addresses<00:11:32.480><c> if</c><00:11:32.640><c> we</c><00:11:32.800><c> wanted</c><00:11:33.120><c> to</c><00:11:33.440><c> limit</c><00:11:33.839><c> access</c>
+
+00:11:34.550 --> 00:11:34.560 align:start position:0%
+addresses if we wanted to limit access
+ 
+
+00:11:34.560 --> 00:11:37.190 align:start position:0%
+addresses if we wanted to limit access
+to<00:11:34.800><c> only</c><00:11:35.200><c> these</c><00:11:35.600><c> ip</c><00:11:35.920><c> addresses</c><00:11:36.720><c> and</c><00:11:36.959><c> we'll</c>
+
+00:11:37.190 --> 00:11:37.200 align:start position:0%
+to only these ip addresses and we'll
+ 
+
+00:11:37.200 --> 00:11:40.630 align:start position:0%
+to only these ip addresses and we'll
+select<00:11:37.839><c> test</c><00:11:38.399><c> api</c><00:11:38.959><c> key</c><00:11:39.519><c> for</c><00:11:39.760><c> this</c><00:11:40.000><c> example</c>
+
+00:11:40.630 --> 00:11:40.640 align:start position:0%
+select test api key for this example
+ 
+
+00:11:40.640 --> 00:11:43.030 align:start position:0%
+select test api key for this example
+because<00:11:40.880><c> we</c><00:11:41.040><c> don't</c><00:11:41.200><c> want</c><00:11:41.360><c> to</c><00:11:41.519><c> waste</c><00:11:42.000><c> our</c><00:11:42.640><c> free</c>
+
+00:11:43.030 --> 00:11:43.040 align:start position:0%
+because we don't want to waste our free
+ 
+
+00:11:43.040 --> 00:11:45.670 align:start position:0%
+because we don't want to waste our free
+credits<00:11:43.760><c> using</c><00:11:44.160><c> the</c><00:11:44.320><c> live</c><00:11:44.720><c> key</c><00:11:45.120><c> when</c><00:11:45.360><c> we</c><00:11:45.519><c> are</c>
+
+00:11:45.670 --> 00:11:45.680 align:start position:0%
+credits using the live key when we are
+ 
+
+00:11:45.680 --> 00:11:47.670 align:start position:0%
+credits using the live key when we are
+in<00:11:45.839><c> the</c><00:11:45.920><c> development</c><00:11:46.640><c> process</c><00:11:47.279><c> so</c><00:11:47.440><c> we'll</c>
+
+00:11:47.670 --> 00:11:47.680 align:start position:0%
+in the development process so we'll
+ 
+
+00:11:47.680 --> 00:11:50.150 align:start position:0%
+in the development process so we'll
+click<00:11:48.000><c> save</c><00:11:48.480><c> and</c><00:11:48.640><c> the</c><00:11:48.720><c> api</c><00:11:49.279><c> key</c><00:11:49.600><c> has</c><00:11:49.839><c> been</c>
+
+00:11:50.150 --> 00:11:50.160 align:start position:0%
+click save and the api key has been
+ 
+
+00:11:50.160 --> 00:11:52.470 align:start position:0%
+click save and the api key has been
+generated<00:11:50.880><c> as</c><00:11:51.120><c> you</c><00:11:51.200><c> can</c><00:11:51.360><c> see</c><00:11:51.680><c> it</c><00:11:51.839><c> even</c><00:11:52.079><c> gives</c>
+
+00:11:52.470 --> 00:11:52.480 align:start position:0%
+generated as you can see it even gives
+ 
+
+00:11:52.480 --> 00:11:55.269 align:start position:0%
+generated as you can see it even gives
+us<00:11:52.639><c> a</c><00:11:52.800><c> sample</c><00:11:53.200><c> url</c><00:11:53.680><c> that</c><00:11:53.839><c> we</c><00:11:54.000><c> can</c><00:11:54.240><c> use</c><00:11:54.560><c> to</c><00:11:54.959><c> test</c>
+
+00:11:55.269 --> 00:11:55.279 align:start position:0%
+us a sample url that we can use to test
+ 
+
+00:11:55.279 --> 00:11:59.269 align:start position:0%
+us a sample url that we can use to test
+it<00:11:55.680><c> in</c><00:11:55.920><c> browser</c><00:11:56.639><c> the</c><00:11:56.959><c> v1</c><00:11:57.760><c> slash</c><00:11:58.240><c> verify</c><00:11:58.959><c> is</c><00:11:59.120><c> the</c>
+
+00:11:59.269 --> 00:11:59.279 align:start position:0%
+it in browser the v1 slash verify is the
+ 
+
+00:11:59.279 --> 00:12:02.389 align:start position:0%
+it in browser the v1 slash verify is the
+end<00:11:59.600><c> point</c><00:12:00.160><c> or</c><00:12:00.320><c> the</c><00:12:00.560><c> route</c><00:12:01.200><c> right</c><00:12:01.440><c> here</c><00:12:02.000><c> now</c><00:12:02.240><c> as</c>
+
+00:12:02.389 --> 00:12:02.399 align:start position:0%
+end point or the route right here now as
+ 
+
+00:12:02.399 --> 00:12:05.350 align:start position:0%
+end point or the route right here now as
+i<00:12:02.480><c> mentioned</c><00:12:02.959><c> before</c><00:12:03.839><c> some</c><00:12:04.160><c> apis</c><00:12:04.880><c> may</c><00:12:05.120><c> do</c>
+
+00:12:05.350 --> 00:12:05.360 align:start position:0%
+i mentioned before some apis may do
+ 
+
+00:12:05.360 --> 00:12:07.350 align:start position:0%
+i mentioned before some apis may do
+authentication<00:12:06.240><c> differently</c><00:12:06.800><c> and</c><00:12:06.880><c> this</c><00:12:07.120><c> is</c><00:12:07.279><c> a</c>
+
+00:12:07.350 --> 00:12:07.360 align:start position:0%
+authentication differently and this is a
+ 
+
+00:12:07.360 --> 00:12:09.190 align:start position:0%
+authentication differently and this is a
+great<00:12:07.600><c> example</c><00:12:08.160><c> of</c><00:12:08.399><c> that</c><00:12:08.639><c> it</c><00:12:08.800><c> does</c><00:12:08.959><c> not</c>
+
+00:12:09.190 --> 00:12:09.200 align:start position:0%
+great example of that it does not
+ 
+
+00:12:09.200 --> 00:12:11.430 align:start position:0%
+great example of that it does not
+require<00:12:09.839><c> any</c><00:12:10.079><c> complicated</c><00:12:10.800><c> or</c>
+
+00:12:11.430 --> 00:12:11.440 align:start position:0%
+require any complicated or
+ 
+
+00:12:11.440 --> 00:12:13.670 align:start position:0%
+require any complicated or
+authentication<00:12:12.560><c> it</c><00:12:12.639><c> does</c><00:12:12.800><c> not</c><00:12:13.040><c> require</c><00:12:13.440><c> you</c>
+
+00:12:13.670 --> 00:12:13.680 align:start position:0%
+authentication it does not require you
+ 
+
+00:12:13.680 --> 00:12:16.310 align:start position:0%
+authentication it does not require you
+to<00:12:13.920><c> pass</c><00:12:14.399><c> headers</c><00:12:14.959><c> and</c><00:12:15.120><c> so</c><00:12:15.360><c> on</c><00:12:15.600><c> you're</c><00:12:15.839><c> simply</c>
+
+00:12:16.310 --> 00:12:16.320 align:start position:0%
+to pass headers and so on you're simply
+ 
+
+00:12:16.320 --> 00:12:19.350 align:start position:0%
+to pass headers and so on you're simply
+passing<00:12:16.880><c> api</c><00:12:17.360><c> key</c><00:12:17.680><c> via</c><00:12:18.079><c> get</c><00:12:18.320><c> param</c><00:12:18.880><c> now</c><00:12:19.040><c> let's</c>
+
+00:12:19.350 --> 00:12:19.360 align:start position:0%
+passing api key via get param now let's
+ 
+
+00:12:19.360 --> 00:12:21.990 align:start position:0%
+passing api key via get param now let's
+open<00:12:19.680><c> this</c><00:12:19.920><c> url</c><00:12:20.480><c> in</c><00:12:20.720><c> browser</c><00:12:21.279><c> and</c><00:12:21.519><c> as</c><00:12:21.680><c> you</c><00:12:21.760><c> can</c>
+
+00:12:21.990 --> 00:12:22.000 align:start position:0%
+open this url in browser and as you can
+ 
+
+00:12:22.000 --> 00:12:24.710 align:start position:0%
+open this url in browser and as you can
+see<00:12:22.320><c> it</c><00:12:22.560><c> responded</c><00:12:23.200><c> back</c><00:12:23.519><c> with</c><00:12:23.760><c> a</c><00:12:23.920><c> json</c>
+
+00:12:24.710 --> 00:12:24.720 align:start position:0%
+see it responded back with a json
+ 
+
+00:12:24.720 --> 00:12:27.590 align:start position:0%
+see it responded back with a json
+response<00:12:25.360><c> containing</c><00:12:26.240><c> the</c><00:12:26.480><c> information</c><00:12:27.440><c> it</c>
+
+00:12:27.590 --> 00:12:27.600 align:start position:0%
+response containing the information it
+ 
+
+00:12:27.600 --> 00:12:29.910 align:start position:0%
+response containing the information it
+contains<00:12:28.240><c> the</c><00:12:28.399><c> email</c><00:12:28.880><c> that</c><00:12:29.120><c> we</c><00:12:29.360><c> passed</c><00:12:29.760><c> it</c>
+
+00:12:29.910 --> 00:12:29.920 align:start position:0%
+contains the email that we passed it
+ 
+
+00:12:29.920 --> 00:12:32.550 align:start position:0%
+contains the email that we passed it
+contains<00:12:30.560><c> some</c><00:12:30.880><c> additional</c><00:12:31.440><c> information</c><00:12:32.240><c> and</c>
+
+00:12:32.550 --> 00:12:32.560 align:start position:0%
+contains some additional information and
+ 
+
+00:12:32.560 --> 00:12:35.430 align:start position:0%
+contains some additional information and
+most<00:12:32.880><c> importantly</c><00:12:33.920><c> it</c><00:12:34.160><c> gives</c><00:12:34.480><c> us</c><00:12:34.720><c> the</c><00:12:34.880><c> status</c>
+
+00:12:35.430 --> 00:12:35.440 align:start position:0%
+most importantly it gives us the status
+ 
+
+00:12:35.440 --> 00:12:37.269 align:start position:0%
+most importantly it gives us the status
+or<00:12:35.519><c> the</c><00:12:35.680><c> state</c><00:12:36.079><c> whether</c><00:12:36.399><c> the</c><00:12:36.560><c> email</c><00:12:37.120><c> is</c>
+
+00:12:37.269 --> 00:12:37.279 align:start position:0%
+or the state whether the email is
+ 
+
+00:12:37.279 --> 00:12:39.750 align:start position:0%
+or the state whether the email is
+deliverable<00:12:38.160><c> or</c><00:12:38.480><c> not</c><00:12:38.959><c> in</c><00:12:39.120><c> this</c><00:12:39.279><c> case</c><00:12:39.600><c> it's</c>
+
+00:12:39.750 --> 00:12:39.760 align:start position:0%
+deliverable or not in this case it's
+ 
+
+00:12:39.760 --> 00:12:41.750 align:start position:0%
+deliverable or not in this case it's
+saying<00:12:40.160><c> it's</c><00:12:40.320><c> undeliverable</c><00:12:41.279><c> but</c><00:12:41.440><c> again</c>
+
+00:12:41.750 --> 00:12:41.760 align:start position:0%
+saying it's undeliverable but again
+ 
+
+00:12:41.760 --> 00:12:44.389 align:start position:0%
+saying it's undeliverable but again
+we're<00:12:42.079><c> using</c><00:12:42.480><c> a</c><00:12:42.560><c> test</c><00:12:42.880><c> api</c><00:12:43.360><c> so</c><00:12:43.600><c> this</c><00:12:43.839><c> data</c><00:12:44.240><c> is</c>
+
+00:12:44.389 --> 00:12:44.399 align:start position:0%
+we're using a test api so this data is
+ 
+
+00:12:44.399 --> 00:12:46.949 align:start position:0%
+we're using a test api so this data is
+not<00:12:44.639><c> accurate</c><00:12:45.200><c> and</c><00:12:45.519><c> it's</c><00:12:46.079><c> random</c><00:12:46.560><c> so</c><00:12:46.720><c> if</c><00:12:46.880><c> we</c>
+
+00:12:46.949 --> 00:12:46.959 align:start position:0%
+not accurate and it's random so if we
+ 
+
+00:12:46.959 --> 00:12:49.430 align:start position:0%
+not accurate and it's random so if we
+refresh<00:12:47.839><c> you</c><00:12:48.000><c> see</c><00:12:48.240><c> that</c><00:12:48.480><c> it</c><00:12:48.560><c> keeps</c><00:12:48.959><c> changing</c>
+
+00:12:49.430 --> 00:12:49.440 align:start position:0%
+refresh you see that it keeps changing
+ 
+
+00:12:49.440 --> 00:12:51.750 align:start position:0%
+refresh you see that it keeps changing
+it's<00:12:49.600><c> just</c><00:12:49.839><c> random</c><00:12:50.320><c> data</c><00:12:50.880><c> now</c><00:12:51.040><c> we</c><00:12:51.200><c> can</c><00:12:51.440><c> copy</c>
+
+00:12:51.750 --> 00:12:51.760 align:start position:0%
+it's just random data now we can copy
+ 
+
+00:12:51.760 --> 00:12:54.550 align:start position:0%
+it's just random data now we can copy
+this<00:12:52.000><c> url</c><00:12:52.560><c> and</c><00:12:52.720><c> paste</c><00:12:53.120><c> it</c><00:12:53.440><c> within</c><00:12:53.920><c> our</c><00:12:54.240><c> curl</c>
+
+00:12:54.550 --> 00:12:54.560 align:start position:0%
+this url and paste it within our curl
+ 
+
+00:12:54.560 --> 00:12:57.750 align:start position:0%
+this url and paste it within our curl
+functions<00:12:55.200><c> to</c><00:12:55.360><c> make</c><00:12:55.600><c> api</c><00:12:56.079><c> requests</c><00:12:56.639><c> from</c><00:12:56.959><c> php</c>
+
+00:12:57.750 --> 00:12:57.760 align:start position:0%
+functions to make api requests from php
+ 
+
+00:12:57.760 --> 00:12:59.990 align:start position:0%
+functions to make api requests from php
+if<00:12:57.920><c> we</c><00:12:58.079><c> go</c><00:12:58.240><c> back</c><00:12:58.480><c> to</c><00:12:58.560><c> the</c><00:12:58.720><c> documentation</c><00:12:59.680><c> and</c>
+
+00:12:59.990 --> 00:13:00.000 align:start position:0%
+if we go back to the documentation and
+ 
+
+00:13:00.000 --> 00:13:02.470 align:start position:0%
+if we go back to the documentation and
+click<00:13:00.320><c> on</c><00:13:00.480><c> the</c><00:13:00.800><c> email</c><00:13:01.360><c> section</c><00:13:01.839><c> here</c><00:13:02.160><c> which</c><00:13:02.399><c> is</c>
+
+00:13:02.470 --> 00:13:02.480 align:start position:0%
+click on the email section here which is
+ 
+
+00:13:02.480 --> 00:13:05.269 align:start position:0%
+click on the email section here which is
+the<00:13:02.720><c> api</c><00:13:03.279><c> documentation</c><00:13:04.160><c> for</c><00:13:04.320><c> the</c><00:13:04.560><c> verify</c>
+
+00:13:05.269 --> 00:13:05.279 align:start position:0%
+the api documentation for the verify
+ 
+
+00:13:05.279 --> 00:13:07.590 align:start position:0%
+the api documentation for the verify
+endpoint<00:13:06.000><c> we</c><00:13:06.160><c> can</c><00:13:06.399><c> see</c><00:13:06.720><c> some</c><00:13:06.959><c> snippets</c><00:13:07.440><c> of</c>
+
+00:13:07.590 --> 00:13:07.600 align:start position:0%
+endpoint we can see some snippets of
+ 
+
+00:13:07.600 --> 00:13:10.710 align:start position:0%
+endpoint we can see some snippets of
+code<00:13:08.000><c> available</c><00:13:08.720><c> on</c><00:13:08.800><c> the</c><00:13:09.040><c> right</c><00:13:09.680><c> using</c><00:13:10.160><c> curl</c>
+
+00:13:10.710 --> 00:13:10.720 align:start position:0%
+code available on the right using curl
+ 
+
+00:13:10.720 --> 00:13:12.790 align:start position:0%
+code available on the right using curl
+now<00:13:10.880><c> in</c><00:13:11.040><c> addition</c><00:13:11.440><c> to</c><00:13:11.600><c> that</c><00:13:11.839><c> it</c><00:13:12.000><c> also</c><00:13:12.320><c> provides</c>
+
+00:13:12.790 --> 00:13:12.800 align:start position:0%
+now in addition to that it also provides
+ 
+
+00:13:12.800 --> 00:13:15.269 align:start position:0%
+now in addition to that it also provides
+snippets<00:13:13.279><c> of</c><00:13:13.440><c> code</c><00:13:14.079><c> for</c><00:13:14.399><c> some</c><00:13:14.800><c> programming</c>
+
+00:13:15.269 --> 00:13:15.279 align:start position:0%
+snippets of code for some programming
+ 
+
+00:13:15.279 --> 00:13:17.030 align:start position:0%
+snippets of code for some programming
+languages<00:13:15.760><c> like</c><00:13:16.079><c> ruby</c>
+
+00:13:17.030 --> 00:13:17.040 align:start position:0%
+languages like ruby
+ 
+
+00:13:17.040 --> 00:13:20.389 align:start position:0%
+languages like ruby
+node<00:13:17.839><c> and</c><00:13:18.160><c> python</c><00:13:19.120><c> unfortunately</c><00:13:20.000><c> they</c><00:13:20.240><c> do</c>
+
+00:13:20.389 --> 00:13:20.399 align:start position:0%
+node and python unfortunately they do
+ 
+
+00:13:20.399 --> 00:13:23.430 align:start position:0%
+node and python unfortunately they do
+not<00:13:20.720><c> have</c><00:13:21.200><c> option</c><00:13:21.680><c> for</c><00:13:22.000><c> php</c><00:13:22.639><c> but</c><00:13:22.800><c> that's</c><00:13:23.040><c> not</c><00:13:23.279><c> a</c>
+
+00:13:23.430 --> 00:13:23.440 align:start position:0%
+not have option for php but that's not a
+ 
+
+00:13:23.440 --> 00:13:25.030 align:start position:0%
+not have option for php but that's not a
+problem<00:13:23.920><c> because</c><00:13:24.240><c> we</c><00:13:24.399><c> can</c><00:13:24.560><c> build</c><00:13:24.880><c> it</c>
+
+00:13:25.030 --> 00:13:25.040 align:start position:0%
+problem because we can build it
+ 
+
+00:13:25.040 --> 00:13:27.430 align:start position:0%
+problem because we can build it
+ourselves<00:13:25.760><c> using</c><00:13:26.160><c> curl</c><00:13:26.560><c> so</c><00:13:26.720><c> what</c><00:13:26.880><c> we</c><00:13:27.040><c> can</c><00:13:27.200><c> do</c>
+
+00:13:27.430 --> 00:13:27.440 align:start position:0%
+ourselves using curl so what we can do
+ 
+
+00:13:27.440 --> 00:13:29.509 align:start position:0%
+ourselves using curl so what we can do
+is<00:13:27.519><c> that</c><00:13:27.760><c> we</c><00:13:27.920><c> can</c><00:13:28.160><c> copy</c><00:13:28.480><c> this</c><00:13:28.720><c> url</c><00:13:29.200><c> that</c><00:13:29.360><c> we</c>
+
+00:13:29.509 --> 00:13:29.519 align:start position:0%
+is that we can copy this url that we
+ 
+
+00:13:29.519 --> 00:13:32.150 align:start position:0%
+is that we can copy this url that we
+tested<00:13:29.920><c> here</c><00:13:30.320><c> and</c><00:13:30.480><c> we</c><00:13:30.639><c> can</c><00:13:30.880><c> open</c><00:13:31.120><c> the</c><00:13:31.279><c> code</c><00:13:31.920><c> and</c>
+
+00:13:32.150 --> 00:13:32.160 align:start position:0%
+tested here and we can open the code and
+ 
+
+00:13:32.160 --> 00:13:35.350 align:start position:0%
+tested here and we can open the code and
+simply<00:13:32.560><c> replace</c><00:13:33.200><c> this</c><00:13:33.440><c> url</c><00:13:34.320><c> with</c><00:13:34.560><c> this</c><00:13:35.120><c> and</c>
+
+00:13:35.350 --> 00:13:35.360 align:start position:0%
+simply replace this url with this and
+ 
+
+00:13:35.360 --> 00:13:37.670 align:start position:0%
+simply replace this url with this and
+test<00:13:35.680><c> it</c><00:13:35.839><c> out</c><00:13:36.079><c> i'm</c><00:13:36.240><c> going</c><00:13:36.480><c> to</c><00:13:36.639><c> get</c><00:13:36.880><c> rid</c><00:13:37.040><c> of</c><00:13:37.200><c> this</c>
+
+00:13:37.670 --> 00:13:37.680 align:start position:0%
+test it out i'm going to get rid of this
+ 
+
+00:13:37.680 --> 00:13:40.389 align:start position:0%
+test it out i'm going to get rid of this
+let's<00:13:38.000><c> open</c><00:13:38.240><c> the</c><00:13:38.399><c> browser</c><00:13:39.120><c> refresh</c><00:13:39.600><c> the</c><00:13:39.839><c> page</c>
+
+00:13:40.389 --> 00:13:40.399 align:start position:0%
+let's open the browser refresh the page
+ 
+
+00:13:40.399 --> 00:13:42.790 align:start position:0%
+let's open the browser refresh the page
+and<00:13:40.639><c> making</c><00:13:41.040><c> api</c><00:13:41.519><c> requests</c><00:13:42.160><c> might</c><00:13:42.399><c> take</c><00:13:42.720><c> a</c>
+
+00:13:42.790 --> 00:13:42.800 align:start position:0%
+and making api requests might take a
+ 
+
+00:13:42.800 --> 00:13:45.350 align:start position:0%
+and making api requests might take a
+couple<00:13:43.120><c> of</c><00:13:43.279><c> seconds</c><00:13:44.000><c> and</c><00:13:44.240><c> sure</c><00:13:44.560><c> enough</c><00:13:45.120><c> it</c>
+
+00:13:45.350 --> 00:13:45.360 align:start position:0%
+couple of seconds and sure enough it
+ 
+
+00:13:45.360 --> 00:13:48.310 align:start position:0%
+couple of seconds and sure enough it
+works<00:13:45.760><c> and</c><00:13:45.920><c> we</c><00:13:46.160><c> got</c><00:13:46.480><c> the</c><00:13:46.720><c> json</c><00:13:47.279><c> response</c><00:13:48.079><c> now</c>
+
+00:13:48.310 --> 00:13:48.320 align:start position:0%
+works and we got the json response now
+ 
+
+00:13:48.320 --> 00:13:51.509 align:start position:0%
+works and we got the json response now
+we<00:13:48.480><c> can</c><00:13:48.720><c> convert</c><00:13:49.199><c> the</c><00:13:49.360><c> json</c><00:13:49.920><c> into</c><00:13:50.639><c> an</c><00:13:50.800><c> array</c><00:13:51.360><c> so</c>
+
+00:13:51.509 --> 00:13:51.519 align:start position:0%
+we can convert the json into an array so
+ 
+
+00:13:51.519 --> 00:13:55.030 align:start position:0%
+we can convert the json into an array so
+we<00:13:51.680><c> can</c><00:13:51.920><c> do</c><00:13:52.160><c> something</c><00:13:52.639><c> like</c><00:13:53.360><c> if</c><00:13:53.839><c> content</c><00:13:54.800><c> is</c>
+
+00:13:55.030 --> 00:13:55.040 align:start position:0%
+we can do something like if content is
+ 
+
+00:13:55.040 --> 00:13:57.829 align:start position:0%
+we can do something like if content is
+not<00:13:55.279><c> equal</c><00:13:55.600><c> to</c><00:13:55.839><c> false</c><00:13:56.560><c> we</c><00:13:56.800><c> can</c><00:13:57.040><c> create</c><00:13:57.360><c> a</c><00:13:57.519><c> data</c>
+
+00:13:57.829 --> 00:13:57.839 align:start position:0%
+not equal to false we can create a data
+ 
+
+00:13:57.839 --> 00:14:01.430 align:start position:0%
+not equal to false we can create a data
+variable<00:13:58.480><c> and</c><00:13:58.800><c> call</c><00:13:59.120><c> json</c><00:13:59.920><c> the</c><00:14:00.160><c> code</c><00:14:00.800><c> and</c><00:14:01.040><c> pass</c>
+
+00:14:01.430 --> 00:14:01.440 align:start position:0%
+variable and call json the code and pass
+ 
+
+00:14:01.440 --> 00:14:04.389 align:start position:0%
+variable and call json the code and pass
+content<00:14:02.079><c> here</c><00:14:02.560><c> and</c><00:14:02.639><c> then</c><00:14:02.959><c> simply</c><00:14:03.519><c> move</c>
+
+00:14:04.389 --> 00:14:04.399 align:start position:0%
+content here and then simply move
+ 
+
+00:14:04.399 --> 00:14:07.269 align:start position:0%
+content here and then simply move
+these<00:14:04.720><c> two</c><00:14:05.040><c> lines</c><00:14:05.760><c> above</c><00:14:06.399><c> let's</c><00:14:06.720><c> replace</c><00:14:07.120><c> the</c>
+
+00:14:07.269 --> 00:14:07.279 align:start position:0%
+these two lines above let's replace the
+ 
+
+00:14:07.279 --> 00:14:09.750 align:start position:0%
+these two lines above let's replace the
+content<00:14:07.839><c> with</c><00:14:08.079><c> data</c><00:14:08.720><c> and</c><00:14:08.959><c> let's</c><00:14:09.199><c> refresh</c><00:14:09.600><c> the</c>
+
+00:14:09.750 --> 00:14:09.760 align:start position:0%
+content with data and let's refresh the
+ 
+
+00:14:09.760 --> 00:14:12.710 align:start position:0%
+content with data and let's refresh the
+page<00:14:10.560><c> and</c><00:14:10.800><c> sure</c><00:14:11.040><c> enough</c><00:14:11.519><c> it</c><00:14:11.760><c> works</c><00:14:12.240><c> now</c><00:14:12.399><c> we</c><00:14:12.560><c> can</c>
+
+00:14:12.710 --> 00:14:12.720 align:start position:0%
+page and sure enough it works now we can
+ 
+
+00:14:12.720 --> 00:14:14.710 align:start position:0%
+page and sure enough it works now we can
+do<00:14:12.880><c> a</c><00:14:12.880><c> couple</c><00:14:13.120><c> of</c><00:14:13.360><c> improvements</c><00:14:13.920><c> here</c><00:14:14.240><c> because</c>
+
+00:14:14.710 --> 00:14:14.720 align:start position:0%
+do a couple of improvements here because
+ 
+
+00:14:14.720 --> 00:14:16.949 align:start position:0%
+do a couple of improvements here because
+we<00:14:14.880><c> don't</c><00:14:15.040><c> want</c><00:14:15.199><c> to</c><00:14:15.360><c> keep</c><00:14:15.680><c> our</c><00:14:16.000><c> apa</c><00:14:16.560><c> keys</c>
+
+00:14:16.949 --> 00:14:16.959 align:start position:0%
+we don't want to keep our apa keys
+ 
+
+00:14:16.959 --> 00:14:19.269 align:start position:0%
+we don't want to keep our apa keys
+directly<00:14:17.519><c> hard-coded</c><00:14:18.160><c> here</c><00:14:18.560><c> we</c><00:14:18.800><c> are</c><00:14:18.959><c> using</c>
+
+00:14:19.269 --> 00:14:19.279 align:start position:0%
+directly hard-coded here we are using
+ 
+
+00:14:19.279 --> 00:14:21.269 align:start position:0%
+directly hard-coded here we are using
+environment<00:14:19.839><c> variables</c><00:14:20.480><c> so</c><00:14:20.639><c> we</c><00:14:20.800><c> can</c><00:14:21.040><c> move</c>
+
+00:14:21.269 --> 00:14:21.279 align:start position:0%
+environment variables so we can move
+ 
+
+00:14:21.279 --> 00:14:23.670 align:start position:0%
+environment variables so we can move
+this<00:14:21.600><c> into</c><00:14:22.079><c> an</c><00:14:22.320><c> environment</c><00:14:22.800><c> variable</c><00:14:23.279><c> within</c>
+
+00:14:23.670 --> 00:14:23.680 align:start position:0%
+this into an environment variable within
+ 
+
+00:14:23.680 --> 00:14:27.350 align:start position:0%
+this into an environment variable within
+our<00:14:23.920><c> emv</c><00:14:24.399><c> file</c><00:14:24.880><c> so</c><00:14:25.040><c> we'll</c><00:14:25.279><c> create</c><00:14:26.160><c> a</c><00:14:26.320><c> mailable</c>
+
+00:14:27.350 --> 00:14:27.360 align:start position:0%
+our emv file so we'll create a mailable
+ 
+
+00:14:27.360 --> 00:14:30.310 align:start position:0%
+our emv file so we'll create a mailable
+api<00:14:28.000><c> key</c><00:14:28.560><c> and</c><00:14:28.800><c> set</c><00:14:29.120><c> it</c><00:14:29.199><c> to</c><00:14:29.440><c> that</c><00:14:30.000><c> and</c><00:14:30.079><c> then</c>
+
+00:14:30.310 --> 00:14:30.320 align:start position:0%
+api key and set it to that and then
+ 
+
+00:14:30.320 --> 00:14:33.750 align:start position:0%
+api key and set it to that and then
+we'll<00:14:30.560><c> simply</c><00:14:31.040><c> assign</c><00:14:31.440><c> that</c><00:14:31.839><c> to</c><00:14:32.160><c> some</c><00:14:32.480><c> api</c><00:14:33.199><c> key</c>
+
+00:14:33.750 --> 00:14:33.760 align:start position:0%
+we'll simply assign that to some api key
+ 
+
+00:14:33.760 --> 00:14:36.389 align:start position:0%
+we'll simply assign that to some api key
+variable<00:14:34.320><c> let's</c><00:14:34.639><c> grab</c><00:14:34.959><c> that</c><00:14:35.199><c> from</c><00:14:35.360><c> the</c><00:14:35.519><c> env</c>
+
+00:14:36.389 --> 00:14:36.399 align:start position:0%
+variable let's grab that from the env
+ 
+
+00:14:36.399 --> 00:14:38.870 align:start position:0%
+variable let's grab that from the env
+super<00:14:36.720><c> global</c><00:14:37.440><c> and</c><00:14:37.680><c> we'll</c><00:14:38.000><c> also</c><00:14:38.399><c> move</c><00:14:38.639><c> the</c>
+
+00:14:38.870 --> 00:14:38.880 align:start position:0%
+super global and we'll also move the
+ 
+
+00:14:38.880 --> 00:14:41.189 align:start position:0%
+super global and we'll also move the
+email<00:14:39.680><c> out</c><00:14:39.839><c> of</c><00:14:40.000><c> here</c><00:14:40.399><c> and</c><00:14:40.560><c> we're</c><00:14:40.800><c> going</c><00:14:41.040><c> to</c>
+
+00:14:41.189 --> 00:14:41.199 align:start position:0%
+email out of here and we're going to
+ 
+
+00:14:41.199 --> 00:14:43.670 align:start position:0%
+email out of here and we're going to
+hard<00:14:41.519><c> code</c><00:14:41.839><c> the</c><00:14:42.000><c> email</c><00:14:42.560><c> to</c><00:14:42.880><c> email</c><00:14:43.279><c> variable</c>
+
+00:14:43.670 --> 00:14:43.680 align:start position:0%
+hard code the email to email variable
+ 
+
+00:14:43.680 --> 00:14:45.509 align:start position:0%
+hard code the email to email variable
+for<00:14:43.920><c> now</c><00:14:44.240><c> but</c><00:14:44.399><c> this</c><00:14:44.639><c> could</c><00:14:44.800><c> be</c><00:14:44.880><c> coming</c><00:14:45.199><c> from</c><00:14:45.360><c> an</c>
+
+00:14:45.509 --> 00:14:45.519 align:start position:0%
+for now but this could be coming from an
+ 
+
+00:14:45.519 --> 00:14:47.670 align:start position:0%
+for now but this could be coming from an
+user<00:14:45.839><c> input</c><00:14:46.160><c> or</c><00:14:46.240><c> from</c><00:14:46.480><c> database</c><00:14:47.040><c> or</c><00:14:47.279><c> somewhere</c>
+
+00:14:47.670 --> 00:14:47.680 align:start position:0%
+user input or from database or somewhere
+ 
+
+00:14:47.680 --> 00:14:49.990 align:start position:0%
+user input or from database or somewhere
+else<00:14:48.000><c> let's</c><00:14:48.240><c> refresh</c><00:14:48.639><c> the</c><00:14:48.800><c> page</c><00:14:49.519><c> and</c><00:14:49.680><c> sure</c>
+
+00:14:49.990 --> 00:14:50.000 align:start position:0%
+else let's refresh the page and sure
+ 
+
+00:14:50.000 --> 00:14:51.990 align:start position:0%
+else let's refresh the page and sure
+enough<00:14:50.480><c> everything</c><00:14:50.880><c> is</c><00:14:51.040><c> still</c><00:14:51.199><c> working</c><00:14:51.760><c> now</c>
+
+00:14:51.990 --> 00:14:52.000 align:start position:0%
+enough everything is still working now
+ 
+
+00:14:52.000 --> 00:14:54.310 align:start position:0%
+enough everything is still working now
+as<00:14:52.160><c> you</c><00:14:52.240><c> can</c><00:14:52.480><c> imagine</c><00:14:53.279><c> there</c><00:14:53.600><c> can</c><00:14:53.839><c> be</c><00:14:54.079><c> more</c>
+
+00:14:54.310 --> 00:14:54.320 align:start position:0%
+as you can imagine there can be more
+ 
+
+00:14:54.320 --> 00:14:56.389 align:start position:0%
+as you can imagine there can be more
+parameters<00:14:54.959><c> that</c><00:14:55.120><c> you</c><00:14:55.279><c> could</c><00:14:55.519><c> pass</c><00:14:55.920><c> here</c><00:14:56.240><c> and</c>
+
+00:14:56.389 --> 00:14:56.399 align:start position:0%
+parameters that you could pass here and
+ 
+
+00:14:56.399 --> 00:14:58.870 align:start position:0%
+parameters that you could pass here and
+building<00:14:56.800><c> urls</c><00:14:57.360><c> manually</c><00:14:57.839><c> like</c><00:14:58.079><c> this</c><00:14:58.480><c> can</c><00:14:58.720><c> be</c>
+
+00:14:58.870 --> 00:14:58.880 align:start position:0%
+building urls manually like this can be
+ 
+
+00:14:58.880 --> 00:15:01.350 align:start position:0%
+building urls manually like this can be
+painful<00:14:59.600><c> now</c><00:14:59.760><c> instead</c><00:15:00.079><c> of</c><00:15:00.240><c> doing</c><00:15:00.480><c> this</c><00:15:00.880><c> we</c><00:15:01.040><c> can</c>
+
+00:15:01.350 --> 00:15:01.360 align:start position:0%
+painful now instead of doing this we can
+ 
+
+00:15:01.360 --> 00:15:05.030 align:start position:0%
+painful now instead of doing this we can
+use<00:15:01.760><c> http</c><00:15:02.639><c> build</c><00:15:03.120><c> query</c><00:15:03.760><c> function</c><00:15:04.480><c> to</c><00:15:04.720><c> build</c>
+
+00:15:05.030 --> 00:15:05.040 align:start position:0%
+use http build query function to build
+ 
+
+00:15:05.040 --> 00:15:07.670 align:start position:0%
+use http build query function to build
+the<00:15:05.199><c> query</c><00:15:05.839><c> from</c><00:15:06.160><c> the</c><00:15:06.320><c> given</c><00:15:06.639><c> array</c><00:15:07.120><c> so</c><00:15:07.279><c> we</c><00:15:07.440><c> can</c>
+
+00:15:07.670 --> 00:15:07.680 align:start position:0%
+the query from the given array so we can
+ 
+
+00:15:07.680 --> 00:15:11.829 align:start position:0%
+the query from the given array so we can
+do<00:15:08.000><c> something</c><00:15:08.480><c> like</c><00:15:09.120><c> params</c><00:15:09.760><c> equals</c><00:15:10.639><c> to</c><00:15:11.040><c> api</c>
+
+00:15:11.829 --> 00:15:11.839 align:start position:0%
+do something like params equals to api
+ 
+
+00:15:11.839 --> 00:15:15.350 align:start position:0%
+do something like params equals to api
+key<00:15:12.399><c> api</c><00:15:12.959><c> key</c><00:15:13.360><c> and</c><00:15:13.519><c> then</c><00:15:13.839><c> email</c><00:15:14.560><c> email</c><00:15:14.959><c> we</c><00:15:15.120><c> can</c>
+
+00:15:15.350 --> 00:15:15.360 align:start position:0%
+key api key and then email email we can
+ 
+
+00:15:15.360 --> 00:15:17.750 align:start position:0%
+key api key and then email email we can
+then<00:15:15.680><c> take</c><00:15:16.000><c> this</c><00:15:16.480><c> and</c><00:15:16.720><c> get</c><00:15:16.880><c> rid</c><00:15:17.120><c> of</c><00:15:17.279><c> this</c><00:15:17.440><c> whole</c>
+
+00:15:17.750 --> 00:15:17.760 align:start position:0%
+then take this and get rid of this whole
+ 
+
+00:15:17.760 --> 00:15:20.790 align:start position:0%
+then take this and get rid of this whole
+thing<00:15:18.000><c> here</c><00:15:18.480><c> and</c><00:15:18.639><c> simply</c><00:15:19.120><c> call</c><00:15:19.440><c> http</c><00:15:20.320><c> build</c>
+
+00:15:20.790 --> 00:15:20.800 align:start position:0%
+thing here and simply call http build
+ 
+
+00:15:20.800 --> 00:15:23.829 align:start position:0%
+thing here and simply call http build
+query<00:15:21.600><c> and</c><00:15:21.920><c> pass</c><00:15:22.480><c> params</c><00:15:23.120><c> let's</c><00:15:23.360><c> refresh</c><00:15:23.760><c> the</c>
+
+00:15:23.829 --> 00:15:23.839 align:start position:0%
+query and pass params let's refresh the
+ 
+
+00:15:23.839 --> 00:15:25.990 align:start position:0%
+query and pass params let's refresh the
+page<00:15:24.160><c> to</c><00:15:24.320><c> make</c><00:15:24.560><c> sure</c><00:15:24.800><c> that</c><00:15:24.959><c> it</c><00:15:25.120><c> still</c><00:15:25.360><c> works</c>
+
+00:15:25.990 --> 00:15:26.000 align:start position:0%
+page to make sure that it still works
+ 
+
+00:15:26.000 --> 00:15:28.230 align:start position:0%
+page to make sure that it still works
+and<00:15:26.240><c> sure</c><00:15:26.560><c> enough</c><00:15:27.120><c> it</c><00:15:27.279><c> does</c><00:15:27.760><c> now</c><00:15:28.000><c> as</c><00:15:28.160><c> i</c>
+
+00:15:28.230 --> 00:15:28.240 align:start position:0%
+and sure enough it does now as i
+ 
+
+00:15:28.240 --> 00:15:30.790 align:start position:0%
+and sure enough it does now as i
+mentioned<00:15:28.639><c> before</c><00:15:29.199><c> we're</c><00:15:29.440><c> not</c><00:15:29.920><c> doing</c><00:15:30.320><c> a</c><00:15:30.480><c> full</c>
+
+00:15:30.790 --> 00:15:30.800 align:start position:0%
+mentioned before we're not doing a full
+ 
+
+00:15:30.800 --> 00:15:33.430 align:start position:0%
+mentioned before we're not doing a full
+api<00:15:31.360><c> coverage</c><00:15:31.839><c> here</c><00:15:32.160><c> and</c><00:15:32.399><c> we're</c><00:15:32.639><c> not</c><00:15:32.959><c> doing</c><00:15:33.279><c> a</c>
+
+00:15:33.430 --> 00:15:33.440 align:start position:0%
+api coverage here and we're not doing a
+ 
+
+00:15:33.440 --> 00:15:35.990 align:start position:0%
+api coverage here and we're not doing a
+full<00:15:33.759><c> integration</c><00:15:34.480><c> with</c><00:15:34.639><c> this</c><00:15:34.959><c> api</c><00:15:35.519><c> we're</c><00:15:35.759><c> not</c>
+
+00:15:35.990 --> 00:15:36.000 align:start position:0%
+full integration with this api we're not
+ 
+
+00:15:36.000 --> 00:15:38.470 align:start position:0%
+full integration with this api we're not
+doing<00:15:36.320><c> things</c><00:15:36.639><c> like</c><00:15:36.959><c> error</c><00:15:37.279><c> handling</c><00:15:38.079><c> status</c>
+
+00:15:38.470 --> 00:15:38.480 align:start position:0%
+doing things like error handling status
+ 
+
+00:15:38.480 --> 00:15:40.790 align:start position:0%
+doing things like error handling status
+code<00:15:38.800><c> checks</c><00:15:39.279><c> and</c><00:15:39.519><c> so</c><00:15:39.759><c> on</c><00:15:40.079><c> but</c><00:15:40.240><c> you</c><00:15:40.399><c> get</c><00:15:40.560><c> the</c>
+
+00:15:40.790 --> 00:15:40.800 align:start position:0%
+code checks and so on but you get the
+ 
+
+00:15:40.800 --> 00:15:44.150 align:start position:0%
+code checks and so on but you get the
+basic<00:15:41.199><c> idea</c><00:15:41.759><c> of</c><00:15:42.079><c> how</c><00:15:42.240><c> to</c><00:15:42.480><c> work</c><00:15:42.959><c> with</c><00:15:43.199><c> apis</c><00:15:44.000><c> you</c>
+
+00:15:44.150 --> 00:15:44.160 align:start position:0%
+basic idea of how to work with apis you
+ 
+
+00:15:44.160 --> 00:15:45.670 align:start position:0%
+basic idea of how to work with apis you
+would<00:15:44.320><c> need</c><00:15:44.480><c> to</c><00:15:44.639><c> check</c><00:15:44.880><c> the</c><00:15:45.120><c> api</c>
+
+00:15:45.670 --> 00:15:45.680 align:start position:0%
+would need to check the api
+ 
+
+00:15:45.680 --> 00:15:47.829 align:start position:0%
+would need to check the api
+documentation<00:15:46.560><c> for</c><00:15:46.800><c> more</c><00:15:47.040><c> information</c><00:15:47.680><c> on</c>
+
+00:15:47.829 --> 00:15:47.839 align:start position:0%
+documentation for more information on
+ 
+
+00:15:47.839 --> 00:15:50.470 align:start position:0%
+documentation for more information on
+the<00:15:48.000><c> request</c><00:15:48.560><c> and</c><00:15:48.800><c> response</c><00:15:49.519><c> structures</c><00:15:50.240><c> and</c>
+
+00:15:50.470 --> 00:15:50.480 align:start position:0%
+the request and response structures and
+ 
+
+00:15:50.480 --> 00:15:52.949 align:start position:0%
+the request and response structures and
+so<00:15:50.639><c> on</c><00:15:51.040><c> if</c><00:15:51.199><c> we</c><00:15:51.279><c> go</c><00:15:51.519><c> back</c><00:15:51.680><c> to</c><00:15:51.839><c> the</c><00:15:51.920><c> documentation</c>
+
+00:15:52.949 --> 00:15:52.959 align:start position:0%
+so on if we go back to the documentation
+ 
+
+00:15:52.959 --> 00:15:55.829 align:start position:0%
+so on if we go back to the documentation
+we<00:15:53.120><c> can</c><00:15:53.440><c> see</c><00:15:53.759><c> more</c><00:15:54.079><c> information</c><00:15:54.959><c> right</c><00:15:55.279><c> here</c>
+
+00:15:55.829 --> 00:15:55.839 align:start position:0%
+we can see more information right here
+ 
+
+00:15:55.839 --> 00:15:58.069 align:start position:0%
+we can see more information right here
+we<00:15:56.000><c> see</c><00:15:56.240><c> that</c><00:15:56.560><c> this</c><00:15:56.720><c> is</c><00:15:56.880><c> a</c><00:15:56.959><c> get</c><00:15:57.199><c> request</c><00:15:57.920><c> to</c>
+
+00:15:58.069 --> 00:15:58.079 align:start position:0%
+we see that this is a get request to
+ 
+
+00:15:58.079 --> 00:16:00.389 align:start position:0%
+we see that this is a get request to
+this<00:15:58.399><c> endpoint</c><00:15:59.199><c> we</c><00:15:59.360><c> can</c><00:15:59.519><c> see</c><00:15:59.759><c> the</c><00:16:00.000><c> overall</c>
+
+00:16:00.389 --> 00:16:00.399 align:start position:0%
+this endpoint we can see the overall
+ 
+
+00:16:00.399 --> 00:16:02.069 align:start position:0%
+this endpoint we can see the overall
+structure<00:16:00.880><c> of</c><00:16:01.040><c> the</c><00:16:01.199><c> request</c><00:16:01.680><c> and</c><00:16:01.839><c> what</c>
+
+00:16:02.069 --> 00:16:02.079 align:start position:0%
+structure of the request and what
+ 
+
+00:16:02.079 --> 00:16:03.910 align:start position:0%
+structure of the request and what
+parameters<00:16:02.720><c> are</c><00:16:02.880><c> required</c><00:16:03.519><c> what</c><00:16:03.759><c> are</c>
+
+00:16:03.910 --> 00:16:03.920 align:start position:0%
+parameters are required what are
+ 
+
+00:16:03.920 --> 00:16:06.389 align:start position:0%
+parameters are required what are
+optional<00:16:04.560><c> and</c><00:16:04.720><c> so</c><00:16:04.880><c> on</c><00:16:05.199><c> we</c><00:16:05.360><c> can</c><00:16:05.519><c> see</c><00:16:05.680><c> that</c><00:16:05.920><c> email</c>
+
+00:16:06.389 --> 00:16:06.399 align:start position:0%
+optional and so on we can see that email
+ 
+
+00:16:06.399 --> 00:16:08.710 align:start position:0%
+optional and so on we can see that email
+and<00:16:06.560><c> api</c><00:16:07.040><c> key</c><00:16:07.199><c> parameters</c><00:16:07.839><c> are</c><00:16:08.000><c> required</c>
+
+00:16:08.710 --> 00:16:08.720 align:start position:0%
+and api key parameters are required
+ 
+
+00:16:08.720 --> 00:16:10.790 align:start position:0%
+and api key parameters are required
+everything<00:16:09.199><c> else</c><00:16:09.680><c> are</c><00:16:09.920><c> optional</c><00:16:10.480><c> if</c><00:16:10.639><c> we</c>
+
+00:16:10.790 --> 00:16:10.800 align:start position:0%
+everything else are optional if we
+ 
+
+00:16:10.800 --> 00:16:12.870 align:start position:0%
+everything else are optional if we
+scroll<00:16:11.040><c> a</c><00:16:11.120><c> little</c><00:16:11.360><c> bit</c><00:16:11.519><c> down</c><00:16:11.839><c> we</c><00:16:12.000><c> can</c><00:16:12.240><c> see</c><00:16:12.560><c> the</c>
+
+00:16:12.870 --> 00:16:12.880 align:start position:0%
+scroll a little bit down we can see the
+ 
+
+00:16:12.880 --> 00:16:15.269 align:start position:0%
+scroll a little bit down we can see the
+structure<00:16:13.519><c> of</c><00:16:13.759><c> the</c><00:16:13.920><c> response</c><00:16:14.560><c> it</c><00:16:14.800><c> includes</c>
+
+00:16:15.269 --> 00:16:15.279 align:start position:0%
+structure of the response it includes
+ 
+
+00:16:15.279 --> 00:16:17.430 align:start position:0%
+structure of the response it includes
+all<00:16:15.440><c> the</c><00:16:15.600><c> attributes</c><00:16:16.240><c> that</c><00:16:16.399><c> it</c><00:16:16.560><c> can</c><00:16:16.800><c> return</c>
+
+00:16:17.430 --> 00:16:17.440 align:start position:0%
+all the attributes that it can return
+ 
+
+00:16:17.440 --> 00:16:19.910 align:start position:0%
+all the attributes that it can return
+along<00:16:17.759><c> with</c><00:16:18.000><c> its</c><00:16:18.240><c> type</c><00:16:18.720><c> and</c><00:16:18.959><c> description</c><00:16:19.759><c> as</c>
+
+00:16:19.910 --> 00:16:19.920 align:start position:0%
+along with its type and description as
+ 
+
+00:16:19.920 --> 00:16:22.949 align:start position:0%
+along with its type and description as
+you<00:16:20.000><c> can</c><00:16:20.240><c> see</c><00:16:20.480><c> it</c><00:16:20.720><c> also</c><00:16:21.120><c> has</c><00:16:21.519><c> another</c><00:16:21.920><c> endpoint</c>
+
+00:16:22.949 --> 00:16:22.959 align:start position:0%
+you can see it also has another endpoint
+ 
+
+00:16:22.959 --> 00:16:26.069 align:start position:0%
+you can see it also has another endpoint
+to<00:16:23.279><c> verify</c><00:16:24.000><c> batch</c><00:16:24.399><c> of</c><00:16:24.639><c> emails</c><00:16:25.440><c> so</c><00:16:25.600><c> when</c><00:16:25.759><c> you're</c>
+
+00:16:26.069 --> 00:16:26.079 align:start position:0%
+to verify batch of emails so when you're
+ 
+
+00:16:26.079 --> 00:16:28.710 align:start position:0%
+to verify batch of emails so when you're
+working<00:16:26.480><c> on</c><00:16:26.639><c> apis</c><00:16:27.360><c> expect</c><00:16:27.839><c> it</c><00:16:28.000><c> to</c><00:16:28.240><c> have</c><00:16:28.480><c> more</c>
+
+00:16:28.710 --> 00:16:28.720 align:start position:0%
+working on apis expect it to have more
+ 
+
+00:16:28.720 --> 00:16:31.030 align:start position:0%
+working on apis expect it to have more
+than<00:16:28.959><c> one</c><00:16:29.199><c> endpoint</c><00:16:29.920><c> unless</c><00:16:30.320><c> of</c><00:16:30.480><c> course</c><00:16:30.880><c> it</c>
+
+00:16:31.030 --> 00:16:31.040 align:start position:0%
+than one endpoint unless of course it
+ 
+
+00:16:31.040 --> 00:16:33.430 align:start position:0%
+than one endpoint unless of course it
+just<00:16:31.279><c> does</c><00:16:31.920><c> one</c><00:16:32.240><c> thing</c><00:16:32.720><c> and</c><00:16:32.800><c> the</c><00:16:33.040><c> api</c>
+
+00:16:33.430 --> 00:16:33.440 align:start position:0%
+just does one thing and the api
+ 
+
+00:16:33.440 --> 00:16:35.829 align:start position:0%
+just does one thing and the api
+documentation<00:16:34.480><c> should</c><00:16:34.720><c> be</c><00:16:34.959><c> enough</c><00:16:35.360><c> to</c><00:16:35.600><c> get</c>
+
+00:16:35.829 --> 00:16:35.839 align:start position:0%
+documentation should be enough to get
+ 
+
+00:16:35.839 --> 00:16:37.749 align:start position:0%
+documentation should be enough to get
+you<00:16:36.079><c> familiar</c><00:16:36.639><c> and</c><00:16:36.800><c> get</c><00:16:36.959><c> you</c><00:16:37.199><c> started</c>
+
+00:16:37.749 --> 00:16:37.759 align:start position:0%
+you familiar and get you started
+ 
+
+00:16:37.759 --> 00:16:40.150 align:start position:0%
+you familiar and get you started
+integrating<00:16:38.560><c> that</c><00:16:38.800><c> api</c><00:16:39.519><c> as</c><00:16:39.759><c> i</c><00:16:39.839><c> mentioned</c>
+
+00:16:40.150 --> 00:16:40.160 align:start position:0%
+integrating that api as i mentioned
+ 
+
+00:16:40.160 --> 00:16:42.790 align:start position:0%
+integrating that api as i mentioned
+before<00:16:40.480><c> some</c><00:16:40.720><c> apis</c><00:16:41.199><c> provide</c><00:16:41.680><c> the</c><00:16:41.839><c> full</c><00:16:42.160><c> sdks</c>
+
+00:16:42.790 --> 00:16:42.800 align:start position:0%
+before some apis provide the full sdks
+ 
+
+00:16:42.800 --> 00:16:45.590 align:start position:0%
+before some apis provide the full sdks
+including<00:16:43.199><c> the</c><00:16:43.279><c> php</c><00:16:43.759><c> sdks</c><00:16:44.399><c> while</c><00:16:44.720><c> some</c><00:16:45.120><c> don't</c>
+
+00:16:45.590 --> 00:16:45.600 align:start position:0%
+including the php sdks while some don't
+ 
+
+00:16:45.600 --> 00:16:47.350 align:start position:0%
+including the php sdks while some don't
+and<00:16:45.759><c> for</c><00:16:45.920><c> the</c><00:16:46.079><c> ones</c><00:16:46.399><c> that</c><00:16:46.639><c> don't</c><00:16:46.959><c> you</c><00:16:47.120><c> could</c>
+
+00:16:47.350 --> 00:16:47.360 align:start position:0%
+and for the ones that don't you could
+ 
+
+00:16:47.360 --> 00:16:50.470 align:start position:0%
+and for the ones that don't you could
+use<00:16:47.839><c> curl</c><00:16:48.399><c> yourself</c><00:16:48.959><c> to</c><00:16:49.199><c> make</c><00:16:49.519><c> the</c><00:16:49.920><c> api</c>
+
+00:16:50.470 --> 00:16:50.480 align:start position:0%
+use curl yourself to make the api
+ 
+
+00:16:50.480 --> 00:16:52.790 align:start position:0%
+use curl yourself to make the api
+requests<00:16:51.279><c> now</c><00:16:51.519><c> there</c><00:16:51.759><c> are</c><00:16:51.920><c> also</c><00:16:52.480><c> other</c>
+
+00:16:52.790 --> 00:16:52.800 align:start position:0%
+requests now there are also other
+ 
+
+00:16:52.800 --> 00:16:55.110 align:start position:0%
+requests now there are also other
+libraries<00:16:53.519><c> that</c><00:16:53.839><c> work</c><00:16:54.160><c> with</c><00:16:54.399><c> curl</c><00:16:54.880><c> and</c>
+
+00:16:55.110 --> 00:16:55.120 align:start position:0%
+libraries that work with curl and
+ 
+
+00:16:55.120 --> 00:16:57.269 align:start position:0%
+libraries that work with curl and
+provide<00:16:55.600><c> additional</c><00:16:56.160><c> functionality</c><00:16:57.040><c> and</c>
+
+00:16:57.269 --> 00:16:57.279 align:start position:0%
+provide additional functionality and
+ 
+
+00:16:57.279 --> 00:16:59.990 align:start position:0%
+provide additional functionality and
+features<00:16:57.920><c> one</c><00:16:58.160><c> such</c><00:16:58.480><c> library</c><00:16:59.120><c> is</c><00:16:59.519><c> guzzle</c>
+
+00:16:59.990 --> 00:17:00.000 align:start position:0%
+features one such library is guzzle
+ 
+
+00:17:00.000 --> 00:17:03.269 align:start position:0%
+features one such library is guzzle
+which<00:17:00.240><c> is</c><00:17:00.399><c> a</c><00:17:00.560><c> php</c><00:17:01.120><c> http</c><00:17:01.839><c> client</c><00:17:02.480><c> and</c><00:17:02.720><c> follows</c>
+
+00:17:03.269 --> 00:17:03.279 align:start position:0%
+which is a php http client and follows
+ 
+
+00:17:03.279 --> 00:17:06.549 align:start position:0%
+which is a php http client and follows
+psr<00:17:04.000><c> 7</c><00:17:04.319><c> standards</c><00:17:05.039><c> psr</c><00:17:05.520><c> 7</c><00:17:05.919><c> provides</c><00:17:06.400><c> the</c>
+
+00:17:06.549 --> 00:17:06.559 align:start position:0%
+psr 7 standards psr 7 provides the
+ 
+
+00:17:06.559 --> 00:17:09.590 align:start position:0%
+psr 7 standards psr 7 provides the
+common<00:17:07.039><c> interfaces</c><00:17:07.760><c> for</c><00:17:08.000><c> http</c><00:17:08.559><c> messages</c><00:17:09.199><c> that</c>
+
+00:17:09.590 --> 00:17:09.600 align:start position:0%
+common interfaces for http messages that
+ 
+
+00:17:09.600 --> 00:17:12.390 align:start position:0%
+common interfaces for http messages that
+these<00:17:10.000><c> frameworks</c><00:17:10.559><c> or</c><00:17:10.720><c> libraries</c><00:17:11.520><c> try</c><00:17:11.839><c> to</c><00:17:12.000><c> use</c>
+
+00:17:12.390 --> 00:17:12.400 align:start position:0%
+these frameworks or libraries try to use
+ 
+
+00:17:12.400 --> 00:17:14.390 align:start position:0%
+these frameworks or libraries try to use
+and<00:17:12.640><c> follow</c><00:17:13.120><c> so</c><00:17:13.360><c> that</c><00:17:13.600><c> it's</c><00:17:13.839><c> easier</c><00:17:14.240><c> for</c>
+
+00:17:14.390 --> 00:17:14.400 align:start position:0%
+and follow so that it's easier for
+ 
+
+00:17:14.400 --> 00:17:16.230 align:start position:0%
+and follow so that it's easier for
+developer<00:17:14.959><c> to</c><00:17:15.120><c> switch</c><00:17:15.439><c> from</c><00:17:15.679><c> one</c><00:17:15.919><c> to</c><00:17:16.079><c> the</c>
+
+00:17:16.230 --> 00:17:16.240 align:start position:0%
+developer to switch from one to the
+ 
+
+00:17:16.240 --> 00:17:18.069 align:start position:0%
+developer to switch from one to the
+other<00:17:16.559><c> we're</c><00:17:16.720><c> not</c><00:17:16.880><c> going</c><00:17:17.120><c> to</c><00:17:17.199><c> cover</c><00:17:17.520><c> guzzle</c><00:17:18.000><c> in</c>
+
+00:17:18.069 --> 00:17:18.079 align:start position:0%
+other we're not going to cover guzzle in
+ 
+
+00:17:18.079 --> 00:17:19.669 align:start position:0%
+other we're not going to cover guzzle in
+this<00:17:18.319><c> lesson</c><00:17:18.640><c> but</c><00:17:18.799><c> i'll</c><00:17:18.959><c> leave</c><00:17:19.120><c> the</c><00:17:19.280><c> link</c><00:17:19.520><c> to</c>
+
+00:17:19.669 --> 00:17:19.679 align:start position:0%
+this lesson but i'll leave the link to
+ 
+
+00:17:19.679 --> 00:17:21.510 align:start position:0%
+this lesson but i'll leave the link to
+the<00:17:19.760><c> documentation</c><00:17:20.640><c> if</c><00:17:20.799><c> you</c><00:17:20.959><c> want</c><00:17:21.120><c> to</c><00:17:21.280><c> know</c>
+
+00:17:21.510 --> 00:17:21.520 align:start position:0%
+the documentation if you want to know
+ 
+
+00:17:21.520 --> 00:17:23.909 align:start position:0%
+the documentation if you want to know
+more<00:17:21.919><c> it's</c><00:17:22.079><c> not</c><00:17:22.319><c> complicated</c><00:17:23.120><c> if</c><00:17:23.360><c> anything</c><00:17:23.760><c> it</c>
+
+00:17:23.909 --> 00:17:23.919 align:start position:0%
+more it's not complicated if anything it
+ 
+
+00:17:23.919 --> 00:17:26.549 align:start position:0%
+more it's not complicated if anything it
+makes<00:17:24.240><c> easier</c><00:17:24.720><c> to</c><00:17:24.880><c> work</c><00:17:25.120><c> with</c><00:17:25.360><c> apis</c><00:17:26.160><c> alright</c>
+
+00:17:26.549 --> 00:17:26.559 align:start position:0%
+makes easier to work with apis alright
+ 
+
+00:17:26.559 --> 00:17:28.150 align:start position:0%
+makes easier to work with apis alright
+so<00:17:26.720><c> this</c><00:17:26.880><c> is</c><00:17:27.039><c> it</c><00:17:27.199><c> for</c><00:17:27.360><c> this</c><00:17:27.520><c> video</c><00:17:27.839><c> this</c><00:17:28.000><c> should</c>
+
+00:17:28.150 --> 00:17:28.160 align:start position:0%
+so this is it for this video this should
+ 
+
+00:17:28.160 --> 00:17:30.070 align:start position:0%
+so this is it for this video this should
+be<00:17:28.319><c> enough</c><00:17:28.640><c> to</c><00:17:28.799><c> get</c><00:17:28.960><c> you</c><00:17:29.120><c> familiar</c><00:17:29.760><c> and</c><00:17:29.919><c> get</c>
+
+00:17:30.070 --> 00:17:30.080 align:start position:0%
+be enough to get you familiar and get
+ 
+
+00:17:30.080 --> 00:17:32.789 align:start position:0%
+be enough to get you familiar and get
+you<00:17:30.320><c> started</c><00:17:30.720><c> with</c><00:17:30.880><c> the</c><00:17:31.039><c> apis</c><00:17:31.760><c> and</c><00:17:32.080><c> curl</c><00:17:32.559><c> in</c>
+
+00:17:32.789 --> 00:17:32.799 align:start position:0%
+you started with the apis and curl in
+ 
+
+00:17:32.799 --> 00:17:34.950 align:start position:0%
+you started with the apis and curl in
+general<00:17:33.280><c> you</c><00:17:33.440><c> can</c><00:17:33.679><c> continue</c><00:17:34.160><c> to</c><00:17:34.400><c> learn</c><00:17:34.720><c> more</c>
+
+00:17:34.950 --> 00:17:34.960 align:start position:0%
+general you can continue to learn more
+ 
+
+00:17:34.960 --> 00:17:37.990 align:start position:0%
+general you can continue to learn more
+about<00:17:35.360><c> apis</c><00:17:35.840><c> by</c><00:17:36.080><c> taking</c><00:17:36.559><c> other</c><00:17:36.880><c> api</c><00:17:37.440><c> specific</c>
+
+00:17:37.990 --> 00:17:38.000 align:start position:0%
+about apis by taking other api specific
+ 
+
+00:17:38.000 --> 00:17:40.549 align:start position:0%
+about apis by taking other api specific
+courses<00:17:38.640><c> and</c><00:17:38.880><c> so</c><00:17:39.039><c> on</c><00:17:39.440><c> but</c><00:17:39.679><c> this</c><00:17:39.919><c> should</c><00:17:40.240><c> set</c>
+
+00:17:40.549 --> 00:17:40.559 align:start position:0%
+courses and so on but this should set
+ 
+
+00:17:40.559 --> 00:17:43.029 align:start position:0%
+courses and so on but this should set
+some<00:17:40.960><c> base</c><00:17:41.280><c> foundation</c><00:17:42.000><c> for</c><00:17:42.240><c> that</c><00:17:42.640><c> and</c><00:17:42.880><c> it</c>
+
+00:17:43.029 --> 00:17:43.039 align:start position:0%
+some base foundation for that and it
+ 
+
+00:17:43.039 --> 00:17:45.350 align:start position:0%
+some base foundation for that and it
+should<00:17:43.200><c> make</c><00:17:43.440><c> it</c><00:17:43.600><c> easier</c><00:17:44.080><c> for</c><00:17:44.240><c> you</c><00:17:44.480><c> to</c><00:17:44.960><c> learn</c>
+
+00:17:45.350 --> 00:17:45.360 align:start position:0%
+should make it easier for you to learn
+ 
+
+00:17:45.360 --> 00:17:47.909 align:start position:0%
+should make it easier for you to learn
+apis<00:17:46.000><c> in</c><00:17:46.160><c> more</c><00:17:46.559><c> detail</c><00:17:47.039><c> so</c><00:17:47.280><c> thank</c><00:17:47.440><c> you</c><00:17:47.600><c> so</c><00:17:47.760><c> much</c>
+
+00:17:47.909 --> 00:17:47.919 align:start position:0%
+apis in more detail so thank you so much
+ 
+
+00:17:47.919 --> 00:17:49.750 align:start position:0%
+apis in more detail so thank you so much
+for<00:17:48.080><c> watching</c><00:17:48.559><c> if</c><00:17:48.640><c> you</c><00:17:48.799><c> enjoyed</c><00:17:49.200><c> this</c><00:17:49.360><c> lesson</c>
+
+00:17:49.750 --> 00:17:49.760 align:start position:0%
+for watching if you enjoyed this lesson
+ 
+
+00:17:49.760 --> 00:17:51.190 align:start position:0%
+for watching if you enjoyed this lesson
+please<00:17:50.000><c> smash</c><00:17:50.320><c> the</c><00:17:50.480><c> like</c><00:17:50.720><c> button</c><00:17:51.120><c> and</c>
+
+00:17:51.190 --> 00:17:51.200 align:start position:0%
+please smash the like button and
+ 
+
+00:17:51.200 --> 00:17:52.870 align:start position:0%
+please smash the like button and
+subscribe<00:17:51.679><c> to</c><00:17:51.840><c> the</c><00:17:51.919><c> channel</c><00:17:52.320><c> if</c><00:17:52.480><c> you</c><00:17:52.559><c> haven't</c>
+
+00:17:52.870 --> 00:17:52.880 align:start position:0%
+subscribe to the channel if you haven't
+ 
+
+00:17:52.880 --> 00:17:56.600 align:start position:0%
+subscribe to the channel if you haven't
+already<00:17:53.360><c> done</c><00:17:53.600><c> so</c>
+

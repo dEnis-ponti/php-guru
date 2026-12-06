@@ -1,0 +1,2392 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.760 --> 00:00:05.349 align:start position:0%
+ 
+[Music]
+
+00:00:05.349 --> 00:00:05.359 align:start position:0%
+ 
+ 
+
+00:00:05.359 --> 00:00:07.749 align:start position:0%
+ 
+in<00:00:05.520><c> the</c><00:00:05.680><c> last</c><00:00:05.920><c> lesson</c><00:00:06.319><c> we</c><00:00:06.560><c> got</c><00:00:06.720><c> the</c><00:00:06.960><c> orm</c><00:00:07.600><c> and</c>
+
+00:00:07.749 --> 00:00:07.759 align:start position:0%
+in the last lesson we got the orm and
+ 
+
+00:00:07.759 --> 00:00:09.990 align:start position:0%
+in the last lesson we got the orm and
+the<00:00:07.919><c> di</c><00:00:08.240><c> container</c><00:00:08.880><c> set</c><00:00:09.120><c> up</c><00:00:09.200><c> and</c><00:00:09.360><c> working</c><00:00:09.840><c> with</c>
+
+00:00:09.990 --> 00:00:10.000 align:start position:0%
+the di container set up and working with
+ 
+
+00:00:10.000 --> 00:00:12.470 align:start position:0%
+the di container set up and working with
+slim<00:00:10.320><c> php</c><00:00:11.120><c> in</c><00:00:11.280><c> this</c><00:00:11.519><c> video</c><00:00:11.840><c> we're</c><00:00:12.080><c> going</c><00:00:12.320><c> to</c>
+
+00:00:12.470 --> 00:00:12.480 align:start position:0%
+slim php in this video we're going to
+ 
+
+00:00:12.480 --> 00:00:15.270 align:start position:0%
+slim php in this video we're going to
+refactor<00:00:13.120><c> the</c><00:00:13.280><c> public</c><00:00:13.679><c> index.php</c><00:00:14.719><c> so</c><00:00:14.880><c> that</c><00:00:15.120><c> we</c>
+
+00:00:15.270 --> 00:00:15.280 align:start position:0%
+refactor the public index.php so that we
+ 
+
+00:00:15.280 --> 00:00:17.670 align:start position:0%
+refactor the public index.php so that we
+don't<00:00:15.519><c> do</c><00:00:15.759><c> all</c><00:00:15.839><c> of</c><00:00:16.000><c> these</c><00:00:16.320><c> things</c><00:00:16.880><c> in</c><00:00:17.039><c> here</c><00:00:17.520><c> i</c>
+
+00:00:17.670 --> 00:00:17.680 align:start position:0%
+don't do all of these things in here i
+ 
+
+00:00:17.680 --> 00:00:19.590 align:start position:0%
+don't do all of these things in here i
+want<00:00:17.840><c> to</c><00:00:18.000><c> have</c><00:00:18.240><c> a</c><00:00:18.320><c> config</c><00:00:18.880><c> file</c><00:00:19.199><c> for</c><00:00:19.439><c> the</c>
+
+00:00:19.590 --> 00:00:19.600 align:start position:0%
+want to have a config file for the
+ 
+
+00:00:19.600 --> 00:00:21.830 align:start position:0%
+want to have a config file for the
+routes<00:00:20.080><c> i</c><00:00:20.160><c> want</c><00:00:20.320><c> to</c><00:00:20.480><c> have</c><00:00:20.720><c> a</c><00:00:20.800><c> config</c><00:00:21.359><c> file</c><00:00:21.680><c> for</c>
+
+00:00:21.830 --> 00:00:21.840 align:start position:0%
+routes i want to have a config file for
+ 
+
+00:00:21.840 --> 00:00:24.310 align:start position:0%
+routes i want to have a config file for
+the<00:00:22.000><c> container</c><00:00:22.560><c> bindings</c><00:00:23.279><c> and</c><00:00:23.519><c> so</c><00:00:23.680><c> on</c><00:00:24.160><c> the</c>
+
+00:00:24.310 --> 00:00:24.320 align:start position:0%
+the container bindings and so on the
+ 
+
+00:00:24.320 --> 00:00:26.470 align:start position:0%
+the container bindings and so on the
+first<00:00:24.560><c> thing</c><00:00:24.720><c> that</c><00:00:24.880><c> i</c><00:00:25.039><c> want</c><00:00:25.279><c> to</c><00:00:25.439><c> do</c><00:00:25.760><c> is</c><00:00:26.000><c> that</c><00:00:26.320><c> i</c>
+
+00:00:26.470 --> 00:00:26.480 align:start position:0%
+first thing that i want to do is that i
+ 
+
+00:00:26.480 --> 00:00:29.029 align:start position:0%
+first thing that i want to do is that i
+want<00:00:26.640><c> to</c><00:00:26.800><c> move</c><00:00:27.119><c> these</c><00:00:27.599><c> path</c><00:00:28.000><c> constants</c><00:00:28.800><c> out</c><00:00:28.960><c> of</c>
+
+00:00:29.029 --> 00:00:29.039 align:start position:0%
+want to move these path constants out of
+ 
+
+00:00:29.039 --> 00:00:31.830 align:start position:0%
+want to move these path constants out of
+here<00:00:29.519><c> into</c><00:00:30.000><c> its</c><00:00:30.240><c> own</c><00:00:30.480><c> config</c><00:00:31.039><c> file</c><00:00:31.359><c> so</c><00:00:31.519><c> we'll</c>
+
+00:00:31.830 --> 00:00:31.840 align:start position:0%
+here into its own config file so we'll
+ 
+
+00:00:31.840 --> 00:00:34.790 align:start position:0%
+here into its own config file so we'll
+create<00:00:32.320><c> a</c><00:00:32.480><c> new</c><00:00:32.800><c> configs</c><00:00:33.440><c> directory</c><00:00:34.320><c> and</c><00:00:34.559><c> we'll</c>
+
+00:00:34.790 --> 00:00:34.800 align:start position:0%
+create a new configs directory and we'll
+ 
+
+00:00:34.800 --> 00:00:37.270 align:start position:0%
+create a new configs directory and we'll
+create<00:00:35.200><c> the</c><00:00:35.440><c> path</c><00:00:35.800><c> constants.php</c><00:00:36.800><c> file</c>
+
+00:00:37.270 --> 00:00:37.280 align:start position:0%
+create the path constants.php file
+ 
+
+00:00:37.280 --> 00:00:39.670 align:start position:0%
+create the path constants.php file
+within<00:00:37.680><c> it</c><00:00:38.239><c> let's</c><00:00:38.559><c> then</c><00:00:38.960><c> move</c><00:00:39.280><c> these</c>
+
+00:00:39.670 --> 00:00:39.680 align:start position:0%
+within it let's then move these
+ 
+
+00:00:39.680 --> 00:00:42.389 align:start position:0%
+within it let's then move these
+constants<00:00:40.480><c> out</c><00:00:40.640><c> of</c><00:00:40.800><c> here</c><00:00:41.440><c> into</c><00:00:41.760><c> the</c><00:00:42.000><c> path</c>
+
+00:00:42.389 --> 00:00:42.399 align:start position:0%
+constants out of here into the path
+ 
+
+00:00:42.399 --> 00:00:44.950 align:start position:0%
+constants out of here into the path
+constants<00:00:43.040><c> and</c><00:00:43.360><c> will</c><00:00:43.600><c> simply</c><00:00:44.000><c> require</c><00:00:44.640><c> this</c>
+
+00:00:44.950 --> 00:00:44.960 align:start position:0%
+constants and will simply require this
+ 
+
+00:00:44.960 --> 00:00:47.990 align:start position:0%
+constants and will simply require this
+file<00:00:45.760><c> in</c><00:00:45.920><c> here</c><00:00:46.399><c> next</c><00:00:46.719><c> i</c><00:00:46.879><c> want</c><00:00:47.120><c> to</c><00:00:47.360><c> store</c><00:00:47.760><c> the</c>
+
+00:00:47.990 --> 00:00:48.000 align:start position:0%
+file in here next i want to store the
+ 
+
+00:00:48.000 --> 00:00:50.630 align:start position:0%
+file in here next i want to store the
+container<00:00:48.719><c> bindings</c><00:00:49.440><c> in</c><00:00:49.600><c> its</c><00:00:49.760><c> own</c><00:00:50.079><c> config</c>
+
+00:00:50.630 --> 00:00:50.640 align:start position:0%
+container bindings in its own config
+ 
+
+00:00:50.640 --> 00:00:52.709 align:start position:0%
+container bindings in its own config
+file<00:00:50.960><c> so</c><00:00:51.120><c> i</c><00:00:51.199><c> want</c><00:00:51.440><c> to</c><00:00:51.600><c> basically</c><00:00:52.160><c> move</c><00:00:52.480><c> these</c>
+
+00:00:52.709 --> 00:00:52.719 align:start position:0%
+file so i want to basically move these
+ 
+
+00:00:52.719 --> 00:00:55.670 align:start position:0%
+file so i want to basically move these
+things<00:00:53.199><c> into</c><00:00:53.520><c> its</c><00:00:53.840><c> own</c><00:00:54.239><c> config</c><00:00:54.719><c> file</c><00:00:55.199><c> so</c><00:00:55.360><c> we'll</c>
+
+00:00:55.670 --> 00:00:55.680 align:start position:0%
+things into its own config file so we'll
+ 
+
+00:00:55.680 --> 00:00:57.590 align:start position:0%
+things into its own config file so we'll
+again<00:00:56.079><c> open</c><00:00:56.399><c> the</c><00:00:56.559><c> project</c><00:00:56.960><c> files</c><00:00:57.360><c> we'll</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+again open the project files we'll
+ 
+
+00:00:57.600 --> 00:00:58.389 align:start position:0%
+again open the project files we'll
+create
+
+00:00:58.389 --> 00:00:58.399 align:start position:0%
+create
+ 
+
+00:00:58.399 --> 00:01:02.150 align:start position:0%
+create
+a<00:00:58.559><c> php</c><00:00:59.120><c> file</c><00:00:59.520><c> called</c><00:01:00.000><c> container</c><00:01:01.039><c> bindings</c><00:01:02.000><c> and</c>
+
+00:01:02.150 --> 00:01:02.160 align:start position:0%
+a php file called container bindings and
+ 
+
+00:01:02.160 --> 00:01:04.869 align:start position:0%
+a php file called container bindings and
+this<00:01:02.480><c> file</c><00:01:02.879><c> will</c><00:01:03.120><c> simply</c><00:01:03.600><c> return</c><00:01:04.239><c> a</c><00:01:04.400><c> list</c><00:01:04.720><c> of</c>
+
+00:01:04.869 --> 00:01:04.879 align:start position:0%
+this file will simply return a list of
+ 
+
+00:01:04.879 --> 00:01:07.750 align:start position:0%
+this file will simply return a list of
+bindings<00:01:05.519><c> so</c><00:01:05.680><c> we</c><00:01:05.840><c> need</c><00:01:06.000><c> to</c><00:01:06.159><c> return</c><00:01:07.040><c> an</c><00:01:07.200><c> array</c>
+
+00:01:07.750 --> 00:01:07.760 align:start position:0%
+bindings so we need to return an array
+ 
+
+00:01:07.760 --> 00:01:10.789 align:start position:0%
+bindings so we need to return an array
+that<00:01:08.000><c> will</c><00:01:08.240><c> contain</c><00:01:09.119><c> our</c><00:01:09.520><c> container</c><00:01:10.080><c> bindings</c>
+
+00:01:10.789 --> 00:01:10.799 align:start position:0%
+that will contain our container bindings
+ 
+
+00:01:10.799 --> 00:01:13.350 align:start position:0%
+that will contain our container bindings
+then<00:01:11.040><c> we're</c><00:01:11.280><c> going</c><00:01:11.600><c> to</c><00:01:12.159><c> move</c><00:01:12.479><c> these</c><00:01:12.799><c> bindings</c>
+
+00:01:13.350 --> 00:01:13.360 align:start position:0%
+then we're going to move these bindings
+ 
+
+00:01:13.360 --> 00:01:15.990 align:start position:0%
+then we're going to move these bindings
+from<00:01:13.680><c> here</c><00:01:14.240><c> into</c><00:01:14.560><c> container</c><00:01:15.200><c> bindings</c><00:01:15.680><c> and</c><00:01:15.840><c> we</c>
+
+00:01:15.990 --> 00:01:16.000 align:start position:0%
+from here into container bindings and we
+ 
+
+00:01:16.000 --> 00:01:18.390 align:start position:0%
+from here into container bindings and we
+want<00:01:16.240><c> to</c><00:01:16.479><c> return</c><00:01:16.880><c> a</c><00:01:17.040><c> key</c><00:01:17.280><c> value</c><00:01:17.680><c> pair</c><00:01:18.000><c> so</c><00:01:18.159><c> this</c>
+
+00:01:18.390 --> 00:01:18.400 align:start position:0%
+want to return a key value pair so this
+ 
+
+00:01:18.400 --> 00:01:20.070 align:start position:0%
+want to return a key value pair so this
+would<00:01:18.560><c> be</c><00:01:18.720><c> the</c><00:01:18.880><c> key</c><00:01:19.200><c> and</c><00:01:19.360><c> this</c><00:01:19.600><c> would</c><00:01:19.759><c> be</c><00:01:19.920><c> the</c>
+
+00:01:20.070 --> 00:01:20.080 align:start position:0%
+would be the key and this would be the
+ 
+
+00:01:20.080 --> 00:01:23.190 align:start position:0%
+would be the key and this would be the
+value<00:01:20.560><c> so</c><00:01:20.799><c> we'll</c><00:01:21.040><c> take</c><00:01:21.439><c> this</c><00:01:21.920><c> put</c><00:01:22.159><c> it</c><00:01:22.320><c> here</c><00:01:23.040><c> and</c>
+
+00:01:23.190 --> 00:01:23.200 align:start position:0%
+value so we'll take this put it here and
+ 
+
+00:01:23.200 --> 00:01:25.830 align:start position:0%
+value so we'll take this put it here and
+then<00:01:23.439><c> we'll</c><00:01:23.680><c> take</c><00:01:24.080><c> this</c><00:01:24.720><c> and</c><00:01:25.040><c> put</c><00:01:25.200><c> it</c><00:01:25.360><c> here</c>
+
+00:01:25.830 --> 00:01:25.840 align:start position:0%
+then we'll take this and put it here
+ 
+
+00:01:25.840 --> 00:01:28.230 align:start position:0%
+then we'll take this and put it here
+let's<00:01:26.159><c> import</c><00:01:26.640><c> all</c><00:01:26.799><c> of</c><00:01:26.880><c> these</c><00:01:27.200><c> things</c><00:01:27.920><c> then</c>
+
+00:01:28.230 --> 00:01:28.240 align:start position:0%
+let's import all of these things then
+ 
+
+00:01:28.240 --> 00:01:30.710 align:start position:0%
+let's import all of these things then
+we'll<00:01:28.479><c> take</c><00:01:28.799><c> the</c><00:01:29.040><c> entity</c><00:01:29.439><c> manager</c><00:01:30.159><c> and</c><00:01:30.400><c> we'll</c>
+
+00:01:30.710 --> 00:01:30.720 align:start position:0%
+we'll take the entity manager and we'll
+ 
+
+00:01:30.720 --> 00:01:34.310 align:start position:0%
+we'll take the entity manager and we'll
+take<00:01:31.119><c> its</c><00:01:31.520><c> value</c><00:01:32.560><c> and</c><00:01:32.880><c> put</c><00:01:33.119><c> it</c><00:01:33.600><c> here</c><00:01:34.000><c> let's</c>
+
+00:01:34.310 --> 00:01:34.320 align:start position:0%
+take its value and put it here let's
+ 
+
+00:01:34.320 --> 00:01:37.030 align:start position:0%
+take its value and put it here let's
+also<00:01:34.720><c> import</c><00:01:35.600><c> these</c><00:01:35.920><c> classes</c>
+
+00:01:37.030 --> 00:01:37.040 align:start position:0%
+also import these classes
+ 
+
+00:01:37.040 --> 00:01:39.670 align:start position:0%
+also import these classes
+and<00:01:37.360><c> let's</c><00:01:37.600><c> go</c><00:01:37.840><c> back</c><00:01:38.159><c> to</c><00:01:38.320><c> the</c><00:01:38.720><c> public</c><00:01:39.280><c> index</c>
+
+00:01:39.670 --> 00:01:39.680 align:start position:0%
+and let's go back to the public index
+ 
+
+00:01:39.680 --> 00:01:42.230 align:start position:0%
+and let's go back to the public index
+and<00:01:39.920><c> now</c><00:01:40.159><c> we</c><00:01:40.320><c> need</c><00:01:40.560><c> to</c><00:01:41.040><c> register</c><00:01:41.920><c> these</c>
+
+00:01:42.230 --> 00:01:42.240 align:start position:0%
+and now we need to register these
+ 
+
+00:01:42.240 --> 00:01:45.030 align:start position:0%
+and now we need to register these
+bindings<00:01:42.880><c> somehow</c><00:01:43.520><c> in</c><00:01:43.680><c> the</c><00:01:43.840><c> container</c><00:01:44.720><c> now</c><00:01:44.880><c> we</c>
+
+00:01:45.030 --> 00:01:45.040 align:start position:0%
+bindings somehow in the container now we
+ 
+
+00:01:45.040 --> 00:01:47.190 align:start position:0%
+bindings somehow in the container now we
+could<00:01:45.280><c> require</c><00:01:46.000><c> these</c><00:01:46.240><c> bindings</c><00:01:46.799><c> into</c><00:01:47.119><c> a</c>
+
+00:01:47.190 --> 00:01:47.200 align:start position:0%
+could require these bindings into a
+ 
+
+00:01:47.200 --> 00:01:49.190 align:start position:0%
+could require these bindings into a
+variable<00:01:47.840><c> and</c><00:01:47.920><c> then</c><00:01:48.159><c> loop</c><00:01:48.560><c> over</c><00:01:48.960><c> that</c>
+
+00:01:49.190 --> 00:01:49.200 align:start position:0%
+variable and then loop over that
+ 
+
+00:01:49.200 --> 00:01:50.710 align:start position:0%
+variable and then loop over that
+variable<00:01:49.600><c> because</c><00:01:49.920><c> it's</c><00:01:50.079><c> essentially</c><00:01:50.560><c> an</c>
+
+00:01:50.710 --> 00:01:50.720 align:start position:0%
+variable because it's essentially an
+ 
+
+00:01:50.720 --> 00:01:54.069 align:start position:0%
+variable because it's essentially an
+array<00:01:51.280><c> and</c><00:01:51.360><c> then</c><00:01:51.680><c> set</c><00:01:52.240><c> each</c><00:01:52.720><c> binding</c><00:01:53.439><c> manually</c>
+
+00:01:54.069 --> 00:01:54.079 align:start position:0%
+array and then set each binding manually
+ 
+
+00:01:54.079 --> 00:01:57.270 align:start position:0%
+array and then set each binding manually
+like<00:01:54.320><c> this</c><00:01:54.799><c> or</c><00:01:55.360><c> we</c><00:01:55.520><c> could</c><00:01:55.759><c> simply</c><00:01:56.399><c> also</c><00:01:56.880><c> add</c><00:01:57.200><c> a</c>
+
+00:01:57.270 --> 00:01:57.280 align:start position:0%
+like this or we could simply also add a
+ 
+
+00:01:57.280 --> 00:01:59.830 align:start position:0%
+like this or we could simply also add a
+list<00:01:57.600><c> of</c><00:01:57.840><c> entries</c><00:01:58.320><c> to</c><00:01:58.560><c> the</c><00:01:58.799><c> container</c><00:01:59.600><c> we've</c>
+
+00:01:59.830 --> 00:01:59.840 align:start position:0%
+list of entries to the container we've
+ 
+
+00:01:59.840 --> 00:02:02.230 align:start position:0%
+list of entries to the container we've
+actually<00:02:00.240><c> been</c><00:02:00.479><c> using</c><00:02:00.880><c> the</c><00:02:01.159><c> phpdi's</c>
+
+00:02:02.230 --> 00:02:02.240 align:start position:0%
+actually been using the phpdi's
+ 
+
+00:02:02.240 --> 00:02:04.550 align:start position:0%
+actually been using the phpdi's
+pre-configured<00:02:03.280><c> container</c><00:02:03.920><c> by</c><00:02:04.159><c> simply</c>
+
+00:02:04.550 --> 00:02:04.560 align:start position:0%
+pre-configured container by simply
+ 
+
+00:02:04.560 --> 00:02:07.109 align:start position:0%
+pre-configured container by simply
+creating<00:02:04.960><c> the</c><00:02:05.119><c> container</c><00:02:05.759><c> instance</c><00:02:06.479><c> this</c><00:02:06.719><c> way</c>
+
+00:02:07.109 --> 00:02:07.119 align:start position:0%
+creating the container instance this way
+ 
+
+00:02:07.119 --> 00:02:09.350 align:start position:0%
+creating the container instance this way
+however<00:02:07.600><c> we</c><00:02:07.759><c> can</c><00:02:08.080><c> change</c><00:02:08.399><c> the</c><00:02:08.640><c> options</c><00:02:09.200><c> and</c>
+
+00:02:09.350 --> 00:02:09.360 align:start position:0%
+however we can change the options and
+ 
+
+00:02:09.360 --> 00:02:11.670 align:start position:0%
+however we can change the options and
+configure<00:02:09.920><c> the</c><00:02:10.080><c> container</c><00:02:10.720><c> to</c><00:02:10.959><c> match</c><00:02:11.360><c> our</c>
+
+00:02:11.670 --> 00:02:11.680 align:start position:0%
+configure the container to match our
+ 
+
+00:02:11.680 --> 00:02:14.949 align:start position:0%
+configure the container to match our
+needs<00:02:12.160><c> by</c><00:02:12.480><c> using</c><00:02:13.120><c> a</c><00:02:13.280><c> container</c><00:02:13.920><c> builder</c><00:02:14.480><c> class</c>
+
+00:02:14.949 --> 00:02:14.959 align:start position:0%
+needs by using a container builder class
+ 
+
+00:02:14.959 --> 00:02:16.710 align:start position:0%
+needs by using a container builder class
+so<00:02:15.200><c> we'll</c><00:02:15.360><c> simply</c><00:02:15.680><c> replace</c><00:02:16.160><c> this</c><00:02:16.480><c> with</c>
+
+00:02:16.710 --> 00:02:16.720 align:start position:0%
+so we'll simply replace this with
+ 
+
+00:02:16.720 --> 00:02:18.710 align:start position:0%
+so we'll simply replace this with
+container<00:02:17.280><c> builder</c><00:02:18.000><c> let's</c><00:02:18.319><c> call</c><00:02:18.560><c> the</c>
+
+00:02:18.710 --> 00:02:18.720 align:start position:0%
+container builder let's call the
+ 
+
+00:02:18.720 --> 00:02:21.510 align:start position:0%
+container builder let's call the
+variable<00:02:19.599><c> container</c><00:02:20.160><c> builder</c><00:02:20.640><c> as</c><00:02:20.800><c> well</c><00:02:21.280><c> then</c>
+
+00:02:21.510 --> 00:02:21.520 align:start position:0%
+variable container builder as well then
+ 
+
+00:02:21.520 --> 00:02:23.990 align:start position:0%
+variable container builder as well then
+we<00:02:21.599><c> can</c><00:02:21.920><c> call</c><00:02:22.239><c> add</c><00:02:22.480><c> definitions</c><00:02:23.280><c> method</c><00:02:23.760><c> to</c>
+
+00:02:23.990 --> 00:02:24.000 align:start position:0%
+we can call add definitions method to
+ 
+
+00:02:24.000 --> 00:02:26.470 align:start position:0%
+we can call add definitions method to
+register<00:02:24.640><c> our</c><00:02:24.959><c> container</c><00:02:25.520><c> bindings</c><00:02:26.080><c> and</c><00:02:26.239><c> this</c>
+
+00:02:26.470 --> 00:02:26.480 align:start position:0%
+register our container bindings and this
+ 
+
+00:02:26.480 --> 00:02:28.710 align:start position:0%
+register our container bindings and this
+method<00:02:26.879><c> accepts</c><00:02:27.280><c> an</c><00:02:27.440><c> array</c><00:02:27.760><c> that</c><00:02:27.920><c> contains</c><00:02:28.560><c> a</c>
+
+00:02:28.710 --> 00:02:28.720 align:start position:0%
+method accepts an array that contains a
+ 
+
+00:02:28.720 --> 00:02:31.990 align:start position:0%
+method accepts an array that contains a
+list<00:02:29.040><c> of</c><00:02:29.599><c> bindings</c><00:02:30.239><c> or</c><00:02:30.560><c> it</c><00:02:30.720><c> can</c><00:02:30.959><c> also</c><00:02:31.280><c> accept</c><00:02:31.760><c> a</c>
+
+00:02:31.990 --> 00:02:32.000 align:start position:0%
+list of bindings or it can also accept a
+ 
+
+00:02:32.000 --> 00:02:35.030 align:start position:0%
+list of bindings or it can also accept a
+path<00:02:32.480><c> to</c><00:02:32.640><c> a</c><00:02:32.800><c> php</c><00:02:33.280><c> file</c><00:02:33.599><c> that</c><00:02:33.760><c> returns</c><00:02:34.480><c> list</c><00:02:34.800><c> of</c>
+
+00:02:35.030 --> 00:02:35.040 align:start position:0%
+path to a php file that returns list of
+ 
+
+00:02:35.040 --> 00:02:37.430 align:start position:0%
+path to a php file that returns list of
+bindings<00:02:35.599><c> so</c><00:02:35.760><c> we'll</c><00:02:36.000><c> simply</c><00:02:36.400><c> pass</c><00:02:36.720><c> the</c><00:02:36.959><c> path</c>
+
+00:02:37.430 --> 00:02:37.440 align:start position:0%
+bindings so we'll simply pass the path
+ 
+
+00:02:37.440 --> 00:02:40.229 align:start position:0%
+bindings so we'll simply pass the path
+to<00:02:37.680><c> our</c><00:02:38.080><c> container</c><00:02:38.640><c> bindings</c><00:02:39.280><c> config</c><00:02:39.760><c> file</c>
+
+00:02:40.229 --> 00:02:40.239 align:start position:0%
+to our container bindings config file
+ 
+
+00:02:40.239 --> 00:02:42.229 align:start position:0%
+to our container bindings config file
+then<00:02:40.480><c> to</c><00:02:40.720><c> actually</c><00:02:41.200><c> get</c><00:02:41.440><c> the</c><00:02:41.599><c> container</c>
+
+00:02:42.229 --> 00:02:42.239 align:start position:0%
+then to actually get the container
+ 
+
+00:02:42.239 --> 00:02:44.949 align:start position:0%
+then to actually get the container
+instance<00:02:42.800><c> we</c><00:02:42.959><c> can</c><00:02:43.200><c> simply</c><00:02:43.760><c> call</c><00:02:44.319><c> the</c><00:02:44.560><c> build</c>
+
+00:02:44.949 --> 00:02:44.959 align:start position:0%
+instance we can simply call the build
+ 
+
+00:02:44.959 --> 00:02:47.190 align:start position:0%
+instance we can simply call the build
+method<00:02:45.519><c> which</c><00:02:45.760><c> returns</c><00:02:46.319><c> the</c><00:02:46.560><c> container</c>
+
+00:02:47.190 --> 00:02:47.200 align:start position:0%
+method which returns the container
+ 
+
+00:02:47.200 --> 00:02:49.509 align:start position:0%
+method which returns the container
+instance<00:02:47.599><c> so</c><00:02:47.760><c> we</c><00:02:47.920><c> can</c><00:02:48.160><c> assign</c><00:02:48.560><c> this</c><00:02:49.200><c> to</c><00:02:49.440><c> a</c>
+
+00:02:49.509 --> 00:02:49.519 align:start position:0%
+instance so we can assign this to a
+ 
+
+00:02:49.519 --> 00:02:51.670 align:start position:0%
+instance so we can assign this to a
+container<00:02:50.080><c> variable</c><00:02:50.720><c> and</c><00:02:50.959><c> everything</c><00:02:51.360><c> should</c>
+
+00:02:51.670 --> 00:02:51.680 align:start position:0%
+container variable and everything should
+ 
+
+00:02:51.680 --> 00:02:53.990 align:start position:0%
+container variable and everything should
+work<00:02:52.160><c> as</c><00:02:52.480><c> expected</c><00:02:53.200><c> so</c><00:02:53.360><c> let's</c><00:02:53.599><c> open</c><00:02:53.840><c> the</c>
+
+00:02:53.990 --> 00:02:54.000 align:start position:0%
+work as expected so let's open the
+ 
+
+00:02:54.000 --> 00:02:56.150 align:start position:0%
+work as expected so let's open the
+browser<00:02:54.560><c> and</c><00:02:54.800><c> test</c><00:02:55.120><c> it</c><00:02:55.280><c> out</c><00:02:55.599><c> we'll</c><00:02:55.760><c> go</c><00:02:56.000><c> to</c>
+
+00:02:56.150 --> 00:02:56.160 align:start position:0%
+browser and test it out we'll go to
+ 
+
+00:02:56.160 --> 00:02:59.270 align:start position:0%
+browser and test it out we'll go to
+localhost<00:02:57.040><c> port</c><00:02:57.360><c> 8000</c><00:02:58.239><c> and</c><00:02:58.480><c> sure</c><00:02:58.720><c> enough</c><00:02:59.120><c> the</c>
+
+00:02:59.270 --> 00:02:59.280 align:start position:0%
+localhost port 8000 and sure enough the
+ 
+
+00:02:59.280 --> 00:03:02.309 align:start position:0%
+localhost port 8000 and sure enough the
+home<00:02:59.599><c> page</c><00:03:00.159><c> loads</c><00:03:00.800><c> let's</c><00:03:01.040><c> go</c><00:03:01.280><c> to</c><00:03:01.440><c> the</c><00:03:01.680><c> invoices</c>
+
+00:03:02.309 --> 00:03:02.319 align:start position:0%
+home page loads let's go to the invoices
+ 
+
+00:03:02.319 --> 00:03:05.430 align:start position:0%
+home page loads let's go to the invoices
+page<00:03:02.879><c> and</c><00:03:03.120><c> sure</c><00:03:03.360><c> enough</c><00:03:03.920><c> invoices</c><00:03:04.560><c> page</c><00:03:05.040><c> loads</c>
+
+00:03:05.430 --> 00:03:05.440 align:start position:0%
+page and sure enough invoices page loads
+ 
+
+00:03:05.440 --> 00:03:07.830 align:start position:0%
+page and sure enough invoices page loads
+as<00:03:05.519><c> well</c><00:03:06.000><c> we</c><00:03:06.159><c> can</c><00:03:06.400><c> further</c><00:03:06.800><c> improve</c><00:03:07.200><c> this</c><00:03:07.519><c> by</c>
+
+00:03:07.830 --> 00:03:07.840 align:start position:0%
+as well we can further improve this by
+ 
+
+00:03:07.840 --> 00:03:10.309 align:start position:0%
+as well we can further improve this by
+extracting<00:03:08.560><c> this</c><00:03:08.879><c> container</c><00:03:09.599><c> definition</c>
+
+00:03:10.309 --> 00:03:10.319 align:start position:0%
+extracting this container definition
+ 
+
+00:03:10.319 --> 00:03:13.750 align:start position:0%
+extracting this container definition
+logic<00:03:10.959><c> into</c><00:03:11.360><c> its</c><00:03:11.680><c> own</c><00:03:12.239><c> config</c><00:03:12.800><c> file</c><00:03:13.200><c> so</c><00:03:13.440><c> let's</c>
+
+00:03:13.750 --> 00:03:13.760 align:start position:0%
+logic into its own config file so let's
+ 
+
+00:03:13.760 --> 00:03:17.030 align:start position:0%
+logic into its own config file so let's
+create<00:03:14.400><c> a</c><00:03:14.560><c> new</c><00:03:15.200><c> config</c><00:03:15.760><c> file</c><00:03:16.080><c> here</c><00:03:16.400><c> called</c>
+
+00:03:17.030 --> 00:03:17.040 align:start position:0%
+create a new config file here called
+ 
+
+00:03:17.040 --> 00:03:18.790 align:start position:0%
+create a new config file here called
+container.php
+
+00:03:18.790 --> 00:03:18.800 align:start position:0%
+container.php
+ 
+
+00:03:18.800 --> 00:03:21.509 align:start position:0%
+container.php
+and<00:03:19.040><c> we're</c><00:03:19.280><c> going</c><00:03:19.599><c> to</c><00:03:20.080><c> take</c><00:03:20.319><c> all</c><00:03:20.480><c> of</c><00:03:20.640><c> this</c><00:03:21.280><c> and</c>
+
+00:03:21.509 --> 00:03:21.519 align:start position:0%
+and we're going to take all of this and
+ 
+
+00:03:21.519 --> 00:03:23.830 align:start position:0%
+and we're going to take all of this and
+paste<00:03:21.840><c> it</c><00:03:22.000><c> here</c><00:03:22.319><c> and</c><00:03:22.560><c> instead</c><00:03:22.879><c> of</c><00:03:23.040><c> assigning</c>
+
+00:03:23.830 --> 00:03:23.840 align:start position:0%
+paste it here and instead of assigning
+ 
+
+00:03:23.840 --> 00:03:26.309 align:start position:0%
+paste it here and instead of assigning
+we<00:03:24.000><c> can</c><00:03:24.159><c> simply</c><00:03:24.560><c> return</c><00:03:25.440><c> the</c><00:03:25.599><c> container</c>
+
+00:03:26.309 --> 00:03:26.319 align:start position:0%
+we can simply return the container
+ 
+
+00:03:26.319 --> 00:03:29.030 align:start position:0%
+we can simply return the container
+instance<00:03:26.959><c> and</c><00:03:27.200><c> within</c><00:03:27.599><c> the</c><00:03:27.840><c> index.php</c><00:03:28.879><c> will</c>
+
+00:03:29.030 --> 00:03:29.040 align:start position:0%
+instance and within the index.php will
+ 
+
+00:03:29.040 --> 00:03:31.589 align:start position:0%
+instance and within the index.php will
+simply<00:03:29.360><c> require</c><00:03:30.159><c> that</c><00:03:30.400><c> container</c><00:03:31.120><c> config</c>
+
+00:03:31.589 --> 00:03:31.599 align:start position:0%
+simply require that container config
+ 
+
+00:03:31.599 --> 00:03:34.149 align:start position:0%
+simply require that container config
+file<00:03:32.000><c> and</c><00:03:32.239><c> assign</c><00:03:32.640><c> it</c><00:03:32.879><c> to</c><00:03:33.040><c> container</c><00:03:33.599><c> variable</c>
+
+00:03:34.149 --> 00:03:34.159 align:start position:0%
+file and assign it to container variable
+ 
+
+00:03:34.159 --> 00:03:36.070 align:start position:0%
+file and assign it to container variable
+let's<00:03:34.480><c> refresh</c><00:03:34.879><c> the</c><00:03:35.040><c> page</c><00:03:35.360><c> to</c><00:03:35.519><c> make</c><00:03:35.680><c> sure</c><00:03:35.840><c> that</c>
+
+00:03:36.070 --> 00:03:36.080 align:start position:0%
+let's refresh the page to make sure that
+ 
+
+00:03:36.080 --> 00:03:39.110 align:start position:0%
+let's refresh the page to make sure that
+it<00:03:36.239><c> still</c><00:03:36.480><c> works</c><00:03:37.120><c> and</c><00:03:37.360><c> sure</c><00:03:37.599><c> enough</c><00:03:38.239><c> it</c><00:03:38.400><c> does</c>
+
+00:03:39.110 --> 00:03:39.120 align:start position:0%
+it still works and sure enough it does
+ 
+
+00:03:39.120 --> 00:03:41.670 align:start position:0%
+it still works and sure enough it does
+so<00:03:39.280><c> we've</c><00:03:39.519><c> extracted</c><00:03:40.319><c> the</c><00:03:40.560><c> container</c><00:03:41.200><c> logic</c>
+
+00:03:41.670 --> 00:03:41.680 align:start position:0%
+so we've extracted the container logic
+ 
+
+00:03:41.680 --> 00:03:44.309 align:start position:0%
+so we've extracted the container logic
+and<00:03:41.840><c> definitions</c><00:03:42.720><c> in</c><00:03:42.879><c> their</c><00:03:43.120><c> own</c><00:03:43.360><c> files</c><00:03:44.080><c> that</c>
+
+00:03:44.309 --> 00:03:44.319 align:start position:0%
+and definitions in their own files that
+ 
+
+00:03:44.319 --> 00:03:46.710 align:start position:0%
+and definitions in their own files that
+way<00:03:44.560><c> we</c><00:03:44.720><c> can</c><00:03:44.959><c> properly</c><00:03:45.519><c> organize</c><00:03:46.159><c> things</c><00:03:46.560><c> we</c>
+
+00:03:46.710 --> 00:03:46.720 align:start position:0%
+way we can properly organize things we
+ 
+
+00:03:46.720 --> 00:03:49.030 align:start position:0%
+way we can properly organize things we
+can<00:03:46.959><c> configure</c><00:03:47.519><c> container</c><00:03:48.159><c> as</c><00:03:48.400><c> needed</c><00:03:48.720><c> within</c>
+
+00:03:49.030 --> 00:03:49.040 align:start position:0%
+can configure container as needed within
+ 
+
+00:03:49.040 --> 00:03:50.949 align:start position:0%
+can configure container as needed within
+the<00:03:49.200><c> container.php</c>
+
+00:03:50.949 --> 00:03:50.959 align:start position:0%
+the container.php
+ 
+
+00:03:50.959 --> 00:03:53.110 align:start position:0%
+the container.php
+and<00:03:51.280><c> we</c><00:03:51.440><c> can</c><00:03:51.680><c> add</c><00:03:52.000><c> more</c><00:03:52.159><c> definitions</c><00:03:52.879><c> as</c>
+
+00:03:53.110 --> 00:03:53.120 align:start position:0%
+and we can add more definitions as
+ 
+
+00:03:53.120 --> 00:03:55.149 align:start position:0%
+and we can add more definitions as
+needed<00:03:53.519><c> within</c><00:03:53.920><c> the</c>
+
+00:03:55.149 --> 00:03:55.159 align:start position:0%
+needed within the
+ 
+
+00:03:55.159 --> 00:03:57.030 align:start position:0%
+needed within the
+containerbindings.php<00:03:56.239><c> or</c><00:03:56.400><c> we</c><00:03:56.560><c> can</c><00:03:56.720><c> even</c>
+
+00:03:57.030 --> 00:03:57.040 align:start position:0%
+containerbindings.php or we can even
+ 
+
+00:03:57.040 --> 00:03:59.670 align:start position:0%
+containerbindings.php or we can even
+create<00:03:57.680><c> an</c><00:03:57.840><c> additional</c><00:03:58.560><c> container</c><00:03:59.040><c> bindings</c>
+
+00:03:59.670 --> 00:03:59.680 align:start position:0%
+create an additional container bindings
+ 
+
+00:03:59.680 --> 00:04:02.390 align:start position:0%
+create an additional container bindings
+config<00:04:00.239><c> file</c><00:04:00.560><c> that</c><00:04:00.799><c> maybe</c><00:04:01.360><c> has</c><00:04:01.680><c> definitions</c>
+
+00:04:02.390 --> 00:04:02.400 align:start position:0%
+config file that maybe has definitions
+ 
+
+00:04:02.400 --> 00:04:05.030 align:start position:0%
+config file that maybe has definitions
+for<00:04:02.720><c> other</c><00:04:02.959><c> sets</c><00:04:03.280><c> of</c><00:04:03.360><c> classes</c><00:04:04.080><c> and</c><00:04:04.319><c> simply</c><00:04:04.799><c> add</c>
+
+00:04:05.030 --> 00:04:05.040 align:start position:0%
+for other sets of classes and simply add
+ 
+
+00:04:05.040 --> 00:04:07.030 align:start position:0%
+for other sets of classes and simply add
+the<00:04:05.200><c> definitions</c><00:04:05.920><c> in</c><00:04:06.080><c> here</c><00:04:06.400><c> this</c><00:04:06.640><c> is</c><00:04:06.720><c> a</c><00:04:06.799><c> good</c>
+
+00:04:07.030 --> 00:04:07.040 align:start position:0%
+the definitions in here this is a good
+ 
+
+00:04:07.040 --> 00:04:09.270 align:start position:0%
+the definitions in here this is a good
+way<00:04:07.280><c> to</c><00:04:07.439><c> stay</c><00:04:07.760><c> organized</c><00:04:08.400><c> because</c><00:04:08.799><c> now</c><00:04:09.040><c> this</c>
+
+00:04:09.270 --> 00:04:09.280 align:start position:0%
+way to stay organized because now this
+ 
+
+00:04:09.280 --> 00:04:11.750 align:start position:0%
+way to stay organized because now this
+file<00:04:09.920><c> deals</c><00:04:10.400><c> with</c><00:04:10.720><c> building</c><00:04:11.360><c> proper</c>
+
+00:04:11.750 --> 00:04:11.760 align:start position:0%
+file deals with building proper
+ 
+
+00:04:11.760 --> 00:04:13.910 align:start position:0%
+file deals with building proper
+container<00:04:12.400><c> instance</c><00:04:12.959><c> the</c><00:04:13.120><c> container</c><00:04:13.599><c> can</c>
+
+00:04:13.910 --> 00:04:13.920 align:start position:0%
+container instance the container can
+ 
+
+00:04:13.920 --> 00:04:15.830 align:start position:0%
+container instance the container can
+also<00:04:14.080><c> be</c><00:04:14.239><c> compiled</c><00:04:14.959><c> to</c><00:04:15.120><c> maximize</c><00:04:15.680><c> the</c>
+
+00:04:15.830 --> 00:04:15.840 align:start position:0%
+also be compiled to maximize the
+ 
+
+00:04:15.840 --> 00:04:18.150 align:start position:0%
+also be compiled to maximize the
+performance<00:04:16.479><c> which</c><00:04:16.720><c> basically</c><00:04:17.199><c> means</c><00:04:17.680><c> cached</c>
+
+00:04:18.150 --> 00:04:18.160 align:start position:0%
+performance which basically means cached
+ 
+
+00:04:18.160 --> 00:04:20.310 align:start position:0%
+performance which basically means cached
+and<00:04:18.479><c> is</c><00:04:18.639><c> recommended</c><00:04:19.280><c> for</c><00:04:19.440><c> production</c><00:04:20.079><c> for</c>
+
+00:04:20.310 --> 00:04:20.320 align:start position:0%
+and is recommended for production for
+ 
+
+00:04:20.320 --> 00:04:22.230 align:start position:0%
+and is recommended for production for
+development<00:04:20.959><c> we</c><00:04:21.199><c> don't</c><00:04:21.359><c> really</c><00:04:21.680><c> need</c><00:04:21.840><c> to</c><00:04:22.000><c> do</c>
+
+00:04:22.230 --> 00:04:22.240 align:start position:0%
+development we don't really need to do
+ 
+
+00:04:22.240 --> 00:04:24.150 align:start position:0%
+development we don't really need to do
+that<00:04:22.479><c> but</c><00:04:22.720><c> if</c><00:04:22.880><c> you're</c><00:04:23.120><c> curious</c><00:04:23.680><c> it</c><00:04:23.840><c> can</c><00:04:24.000><c> be</c>
+
+00:04:24.150 --> 00:04:24.160 align:start position:0%
+that but if you're curious it can be
+ 
+
+00:04:24.160 --> 00:04:26.629 align:start position:0%
+that but if you're curious it can be
+done<00:04:24.479><c> by</c><00:04:24.720><c> simply</c><00:04:25.199><c> calling</c><00:04:25.520><c> the</c><00:04:25.680><c> method</c><00:04:26.240><c> called</c>
+
+00:04:26.629 --> 00:04:26.639 align:start position:0%
+done by simply calling the method called
+ 
+
+00:04:26.639 --> 00:04:29.830 align:start position:0%
+done by simply calling the method called
+enable<00:04:27.199><c> compilation</c><00:04:28.160><c> and</c><00:04:28.560><c> pass</c><00:04:28.880><c> the</c><00:04:29.120><c> path</c><00:04:29.680><c> to</c>
+
+00:04:29.830 --> 00:04:29.840 align:start position:0%
+enable compilation and pass the path to
+ 
+
+00:04:29.840 --> 00:04:32.150 align:start position:0%
+enable compilation and pass the path to
+the<00:04:30.080><c> cache</c><00:04:30.400><c> directory</c><00:04:31.199><c> we'll</c><00:04:31.440><c> probably</c><00:04:31.919><c> do</c>
+
+00:04:32.150 --> 00:04:32.160 align:start position:0%
+the cache directory we'll probably do
+ 
+
+00:04:32.160 --> 00:04:34.230 align:start position:0%
+the cache directory we'll probably do
+that<00:04:32.400><c> once</c><00:04:32.720><c> we</c><00:04:32.960><c> actually</c><00:04:33.360><c> work</c><00:04:33.840><c> on</c><00:04:34.000><c> the</c>
+
+00:04:34.230 --> 00:04:34.240 align:start position:0%
+that once we actually work on the
+ 
+
+00:04:34.240 --> 00:04:37.510 align:start position:0%
+that once we actually work on the
+project<00:04:35.040><c> next</c><00:04:35.360><c> i</c><00:04:35.520><c> want</c><00:04:35.759><c> to</c><00:04:36.000><c> move</c><00:04:36.320><c> the</c><00:04:36.880><c> routing</c>
+
+00:04:37.510 --> 00:04:37.520 align:start position:0%
+project next i want to move the routing
+ 
+
+00:04:37.520 --> 00:04:39.990 align:start position:0%
+project next i want to move the routing
+out<00:04:37.680><c> of</c><00:04:37.840><c> here</c><00:04:38.240><c> and</c><00:04:38.479><c> put</c><00:04:38.720><c> it</c><00:04:38.960><c> into</c><00:04:39.280><c> its</c><00:04:39.600><c> own</c>
+
+00:04:39.990 --> 00:04:40.000 align:start position:0%
+out of here and put it into its own
+ 
+
+00:04:40.000 --> 00:04:42.950 align:start position:0%
+out of here and put it into its own
+route<00:04:40.400><c> config</c><00:04:40.960><c> file</c><00:04:41.360><c> so</c><00:04:41.600><c> let's</c><00:04:41.919><c> create</c><00:04:42.560><c> a</c><00:04:42.639><c> new</c>
+
+00:04:42.950 --> 00:04:42.960 align:start position:0%
+route config file so let's create a new
+ 
+
+00:04:42.960 --> 00:04:45.390 align:start position:0%
+route config file so let's create a new
+config<00:04:43.440><c> file</c><00:04:43.759><c> here</c><00:04:44.160><c> called</c>
+
+00:04:45.390 --> 00:04:45.400 align:start position:0%
+config file here called
+ 
+
+00:04:45.400 --> 00:04:49.270 align:start position:0%
+config file here called
+routes.php<00:04:46.639><c> and</c><00:04:46.960><c> we're</c><00:04:47.280><c> going</c><00:04:47.600><c> to</c><00:04:48.160><c> take</c><00:04:48.479><c> this</c>
+
+00:04:49.270 --> 00:04:49.280 align:start position:0%
+routes.php and we're going to take this
+ 
+
+00:04:49.280 --> 00:04:50.469 align:start position:0%
+routes.php and we're going to take this
+and<00:04:49.520><c> move</c><00:04:49.759><c> it</c>
+
+00:04:50.469 --> 00:04:50.479 align:start position:0%
+and move it
+ 
+
+00:04:50.479 --> 00:04:52.469 align:start position:0%
+and move it
+right<00:04:50.800><c> here</c><00:04:51.280><c> let's</c><00:04:51.600><c> import</c><00:04:52.080><c> these</c>
+
+00:04:52.469 --> 00:04:52.479 align:start position:0%
+right here let's import these
+ 
+
+00:04:52.479 --> 00:04:54.870 align:start position:0%
+right here let's import these
+controllers<00:04:53.440><c> and</c><00:04:53.680><c> as</c><00:04:53.840><c> you</c><00:04:53.919><c> can</c><00:04:54.080><c> see</c><00:04:54.320><c> we</c><00:04:54.479><c> have</c><00:04:54.720><c> a</c>
+
+00:04:54.870 --> 00:04:54.880 align:start position:0%
+controllers and as you can see we have a
+ 
+
+00:04:54.880 --> 00:04:57.590 align:start position:0%
+controllers and as you can see we have a
+problem<00:04:55.280><c> here</c><00:04:55.759><c> because</c><00:04:56.080><c> we</c><00:04:56.240><c> don't</c><00:04:56.560><c> have</c><00:04:57.040><c> app</c>
+
+00:04:57.590 --> 00:04:57.600 align:start position:0%
+problem here because we don't have app
+ 
+
+00:04:57.600 --> 00:05:00.390 align:start position:0%
+problem here because we don't have app
+object<00:04:58.240><c> defined</c><00:04:58.800><c> there</c><00:04:59.040><c> is</c><00:04:59.199><c> no</c><00:04:59.520><c> app</c><00:04:59.759><c> variable</c>
+
+00:05:00.390 --> 00:05:00.400 align:start position:0%
+object defined there is no app variable
+ 
+
+00:05:00.400 --> 00:05:03.270 align:start position:0%
+object defined there is no app variable
+in<00:05:00.560><c> here</c><00:05:00.960><c> and</c><00:05:01.120><c> i</c><00:05:01.280><c> do</c><00:05:01.440><c> not</c><00:05:01.680><c> want</c><00:05:01.919><c> to</c><00:05:02.160><c> use</c><00:05:02.560><c> globals</c>
+
+00:05:03.270 --> 00:05:03.280 align:start position:0%
+in here and i do not want to use globals
+ 
+
+00:05:03.280 --> 00:05:06.150 align:start position:0%
+in here and i do not want to use globals
+or<00:05:03.759><c> include</c><00:05:04.240><c> another</c><00:05:04.639><c> file</c><00:05:05.120><c> to</c><00:05:05.440><c> access</c><00:05:05.919><c> the</c>
+
+00:05:06.150 --> 00:05:06.160 align:start position:0%
+or include another file to access the
+ 
+
+00:05:06.160 --> 00:05:09.189 align:start position:0%
+or include another file to access the
+app<00:05:06.560><c> object</c><00:05:07.120><c> instead</c><00:05:07.759><c> i</c><00:05:07.919><c> want</c><00:05:08.240><c> to</c><00:05:08.560><c> somehow</c>
+
+00:05:09.189 --> 00:05:09.199 align:start position:0%
+app object instead i want to somehow
+ 
+
+00:05:09.199 --> 00:05:12.230 align:start position:0%
+app object instead i want to somehow
+have<00:05:09.520><c> access</c><00:05:10.000><c> to</c><00:05:10.160><c> this</c><00:05:10.479><c> app</c><00:05:10.880><c> object</c><00:05:11.520><c> and</c><00:05:12.000><c> have</c>
+
+00:05:12.230 --> 00:05:12.240 align:start position:0%
+have access to this app object and have
+ 
+
+00:05:12.240 --> 00:05:14.870 align:start position:0%
+have access to this app object and have
+the<00:05:12.479><c> routes</c><00:05:12.880><c> registered</c><00:05:13.680><c> this</c><00:05:13.919><c> way</c><00:05:14.400><c> one</c><00:05:14.639><c> thing</c>
+
+00:05:14.870 --> 00:05:14.880 align:start position:0%
+the routes registered this way one thing
+ 
+
+00:05:14.880 --> 00:05:17.029 align:start position:0%
+the routes registered this way one thing
+we<00:05:15.039><c> can</c><00:05:15.280><c> do</c><00:05:15.600><c> is</c><00:05:15.759><c> that</c><00:05:16.080><c> what</c><00:05:16.320><c> if</c><00:05:16.479><c> we</c><00:05:16.720><c> had</c>
+
+00:05:17.029 --> 00:05:17.039 align:start position:0%
+we can do is that what if we had
+ 
+
+00:05:17.039 --> 00:05:19.510 align:start position:0%
+we can do is that what if we had
+something<00:05:17.440><c> like</c><00:05:17.680><c> a</c><00:05:17.840><c> closure</c><00:05:18.479><c> that</c><00:05:18.720><c> accepts</c>
+
+00:05:19.510 --> 00:05:19.520 align:start position:0%
+something like a closure that accepts
+ 
+
+00:05:19.520 --> 00:05:22.150 align:start position:0%
+something like a closure that accepts
+the<00:05:19.759><c> app</c><00:05:20.080><c> object</c><00:05:20.800><c> as</c><00:05:21.039><c> an</c><00:05:21.199><c> argument</c><00:05:21.840><c> and</c><00:05:22.000><c> then</c>
+
+00:05:22.150 --> 00:05:22.160 align:start position:0%
+the app object as an argument and then
+ 
+
+00:05:22.160 --> 00:05:24.710 align:start position:0%
+the app object as an argument and then
+within<00:05:22.560><c> this</c><00:05:22.800><c> closure</c><00:05:23.600><c> we</c><00:05:23.759><c> would</c><00:05:24.000><c> register</c>
+
+00:05:24.710 --> 00:05:24.720 align:start position:0%
+within this closure we would register
+ 
+
+00:05:24.720 --> 00:05:27.029 align:start position:0%
+within this closure we would register
+all<00:05:24.960><c> the</c><00:05:25.120><c> routes</c><00:05:25.600><c> we</c><00:05:25.680><c> can</c><00:05:25.840><c> simply</c><00:05:26.240><c> return</c><00:05:26.880><c> the</c>
+
+00:05:27.029 --> 00:05:27.039 align:start position:0%
+all the routes we can simply return the
+ 
+
+00:05:27.039 --> 00:05:29.270 align:start position:0%
+all the routes we can simply return the
+closure<00:05:27.680><c> and</c><00:05:27.840><c> then</c><00:05:28.080><c> we'll</c><00:05:28.400><c> call</c><00:05:28.720><c> this</c>
+
+00:05:29.270 --> 00:05:29.280 align:start position:0%
+closure and then we'll call this
+ 
+
+00:05:29.280 --> 00:05:32.150 align:start position:0%
+closure and then we'll call this
+function<00:05:29.840><c> from</c><00:05:30.160><c> the</c><00:05:30.520><c> index.php</c><00:05:31.520><c> and</c><00:05:31.680><c> simply</c>
+
+00:05:32.150 --> 00:05:32.160 align:start position:0%
+function from the index.php and simply
+ 
+
+00:05:32.160 --> 00:05:35.029 align:start position:0%
+function from the index.php and simply
+pass<00:05:32.560><c> the</c><00:05:32.880><c> app</c><00:05:33.280><c> object</c><00:05:33.919><c> so</c><00:05:34.160><c> we'll</c><00:05:34.400><c> go</c><00:05:34.639><c> to</c><00:05:34.800><c> the</c>
+
+00:05:35.029 --> 00:05:35.039 align:start position:0%
+pass the app object so we'll go to the
+ 
+
+00:05:35.039 --> 00:05:38.150 align:start position:0%
+pass the app object so we'll go to the
+index.php<00:05:36.479><c> and</c><00:05:36.720><c> we'll</c><00:05:36.960><c> require</c><00:05:37.600><c> the</c><00:05:37.840><c> route</c>
+
+00:05:38.150 --> 00:05:38.160 align:start position:0%
+index.php and we'll require the route
+ 
+
+00:05:38.160 --> 00:05:40.550 align:start position:0%
+index.php and we'll require the route
+config<00:05:38.639><c> file</c><00:05:38.960><c> here</c><00:05:39.280><c> and</c><00:05:39.440><c> assign</c><00:05:39.919><c> it</c><00:05:40.240><c> to</c><00:05:40.400><c> a</c>
+
+00:05:40.550 --> 00:05:40.560 align:start position:0%
+config file here and assign it to a
+ 
+
+00:05:40.560 --> 00:05:42.950 align:start position:0%
+config file here and assign it to a
+router<00:05:41.039><c> variable</c><00:05:41.759><c> then</c><00:05:42.080><c> after</c><00:05:42.479><c> the</c><00:05:42.639><c> app</c>
+
+00:05:42.950 --> 00:05:42.960 align:start position:0%
+router variable then after the app
+ 
+
+00:05:42.960 --> 00:05:45.189 align:start position:0%
+router variable then after the app
+object<00:05:43.440><c> has</c><00:05:43.600><c> been</c><00:05:43.840><c> created</c><00:05:44.400><c> we'll</c><00:05:44.639><c> simply</c>
+
+00:05:45.189 --> 00:05:45.199 align:start position:0%
+object has been created we'll simply
+ 
+
+00:05:45.199 --> 00:05:47.430 align:start position:0%
+object has been created we'll simply
+call<00:05:45.759><c> the</c><00:05:45.919><c> router</c><00:05:46.400><c> function</c><00:05:46.880><c> because</c><00:05:47.120><c> as</c><00:05:47.280><c> you</c>
+
+00:05:47.430 --> 00:05:47.440 align:start position:0%
+call the router function because as you
+ 
+
+00:05:47.440 --> 00:05:50.150 align:start position:0%
+call the router function because as you
+remember<00:05:47.840><c> this</c><00:05:48.080><c> returns</c><00:05:48.720><c> a</c><00:05:48.880><c> closure</c><00:05:49.360><c> function</c>
+
+00:05:50.150 --> 00:05:50.160 align:start position:0%
+remember this returns a closure function
+ 
+
+00:05:50.160 --> 00:05:52.550 align:start position:0%
+remember this returns a closure function
+and<00:05:50.320><c> will</c><00:05:50.639><c> pass</c><00:05:50.960><c> the</c><00:05:51.199><c> app</c><00:05:51.520><c> object</c><00:05:52.160><c> as</c><00:05:52.400><c> an</c>
+
+00:05:52.550 --> 00:05:52.560 align:start position:0%
+and will pass the app object as an
+ 
+
+00:05:52.560 --> 00:05:54.629 align:start position:0%
+and will pass the app object as an
+argument<00:05:53.199><c> let's</c><00:05:53.440><c> refresh</c><00:05:53.840><c> the</c><00:05:54.000><c> page</c><00:05:54.320><c> to</c><00:05:54.479><c> make</c>
+
+00:05:54.629 --> 00:05:54.639 align:start position:0%
+argument let's refresh the page to make
+ 
+
+00:05:54.639 --> 00:05:56.550 align:start position:0%
+argument let's refresh the page to make
+sure<00:05:54.880><c> that</c><00:05:55.199><c> everything</c><00:05:55.600><c> still</c><00:05:55.919><c> works</c><00:05:56.400><c> and</c>
+
+00:05:56.550 --> 00:05:56.560 align:start position:0%
+sure that everything still works and
+ 
+
+00:05:56.560 --> 00:05:58.950 align:start position:0%
+sure that everything still works and
+sure<00:05:56.800><c> enough</c><00:05:57.199><c> the</c><00:05:57.360><c> page</c><00:05:57.600><c> still</c><00:05:57.919><c> loads</c><00:05:58.639><c> i</c><00:05:58.800><c> think</c>
+
+00:05:58.950 --> 00:05:58.960 align:start position:0%
+sure enough the page still loads i think
+ 
+
+00:05:58.960 --> 00:06:01.590 align:start position:0%
+sure enough the page still loads i think
+we<00:05:59.120><c> can</c><00:05:59.360><c> do</c><00:05:59.520><c> better</c><00:05:59.919><c> here</c><00:06:00.319><c> this</c><00:06:00.560><c> twig</c><00:06:00.960><c> logic</c>
+
+00:06:01.590 --> 00:06:01.600 align:start position:0%
+we can do better here this twig logic
+ 
+
+00:06:01.600 --> 00:06:03.990 align:start position:0%
+we can do better here this twig logic
+right<00:06:01.840><c> here</c><00:06:02.240><c> can</c><00:06:02.479><c> also</c><00:06:02.800><c> be</c><00:06:03.039><c> extracted</c>
+
+00:06:03.990 --> 00:06:04.000 align:start position:0%
+right here can also be extracted
+ 
+
+00:06:04.000 --> 00:06:05.830 align:start position:0%
+right here can also be extracted
+somewhere<00:06:04.400><c> else</c><00:06:04.720><c> we</c><00:06:04.880><c> don't</c><00:06:05.039><c> want</c><00:06:05.199><c> to</c><00:06:05.520><c> deal</c>
+
+00:06:05.830 --> 00:06:05.840 align:start position:0%
+somewhere else we don't want to deal
+ 
+
+00:06:05.840 --> 00:06:08.870 align:start position:0%
+somewhere else we don't want to deal
+with<00:06:06.000><c> this</c><00:06:06.400><c> within</c><00:06:06.880><c> public</c><00:06:07.360><c> index.php</c><00:06:08.479><c> now</c><00:06:08.639><c> we</c>
+
+00:06:08.870 --> 00:06:08.880 align:start position:0%
+with this within public index.php now we
+ 
+
+00:06:08.880 --> 00:06:10.230 align:start position:0%
+with this within public index.php now we
+did<00:06:09.039><c> something</c><00:06:09.440><c> similar</c><00:06:09.919><c> to</c><00:06:10.080><c> the</c>
+
+00:06:10.230 --> 00:06:10.240 align:start position:0%
+did something similar to the
+ 
+
+00:06:10.240 --> 00:06:12.710 align:start position:0%
+did something similar to the
+entitymanager<00:06:11.199><c> in</c><00:06:11.280><c> the</c><00:06:11.440><c> container</c><00:06:12.000><c> bindings</c>
+
+00:06:12.710 --> 00:06:12.720 align:start position:0%
+entitymanager in the container bindings
+ 
+
+00:06:12.720 --> 00:06:14.710 align:start position:0%
+entitymanager in the container bindings
+right<00:06:12.960><c> here</c><00:06:13.280><c> so</c><00:06:13.440><c> why</c><00:06:13.600><c> don't</c><00:06:13.759><c> we</c><00:06:13.919><c> do</c><00:06:14.080><c> the</c><00:06:14.240><c> same</c>
+
+00:06:14.710 --> 00:06:14.720 align:start position:0%
+right here so why don't we do the same
+ 
+
+00:06:14.720 --> 00:06:17.350 align:start position:0%
+right here so why don't we do the same
+for<00:06:14.960><c> the</c><00:06:15.120><c> twig</c><00:06:15.840><c> object</c><00:06:16.400><c> as</c><00:06:16.560><c> well</c><00:06:16.880><c> this</c><00:06:17.120><c> will</c>
+
+00:06:17.350 --> 00:06:17.360 align:start position:0%
+for the twig object as well this will
+ 
+
+00:06:17.360 --> 00:06:19.990 align:start position:0%
+for the twig object as well this will
+also<00:06:17.840><c> allow</c><00:06:18.319><c> us</c><00:06:18.479><c> to</c><00:06:18.720><c> inject</c><00:06:19.199><c> the</c><00:06:19.440><c> twig</c>
+
+00:06:19.990 --> 00:06:20.000 align:start position:0%
+also allow us to inject the twig
+ 
+
+00:06:20.000 --> 00:06:22.469 align:start position:0%
+also allow us to inject the twig
+instance<00:06:20.639><c> within</c><00:06:21.120><c> controller</c><00:06:21.680><c> constructor</c>
+
+00:06:22.469 --> 00:06:22.479 align:start position:0%
+instance within controller constructor
+ 
+
+00:06:22.479 --> 00:06:24.070 align:start position:0%
+instance within controller constructor
+right<00:06:22.639><c> now</c><00:06:22.880><c> we</c><00:06:23.039><c> are</c><00:06:23.280><c> getting</c><00:06:23.520><c> the</c><00:06:23.680><c> twig</c>
+
+00:06:24.070 --> 00:06:24.080 align:start position:0%
+right now we are getting the twig
+ 
+
+00:06:24.080 --> 00:06:26.230 align:start position:0%
+right now we are getting the twig
+instance<00:06:24.639><c> from</c><00:06:24.880><c> the</c><00:06:25.039><c> request</c><00:06:25.680><c> using</c><00:06:26.000><c> this</c>
+
+00:06:26.230 --> 00:06:26.240 align:start position:0%
+instance from the request using this
+ 
+
+00:06:26.240 --> 00:06:28.710 align:start position:0%
+instance from the request using this
+from<00:06:26.479><c> request</c><00:06:27.039><c> method</c><00:06:27.520><c> and</c><00:06:27.680><c> that</c><00:06:27.919><c> is</c><00:06:28.080><c> fine</c><00:06:28.560><c> in</c>
+
+00:06:28.710 --> 00:06:28.720 align:start position:0%
+from request method and that is fine in
+ 
+
+00:06:28.720 --> 00:06:31.270 align:start position:0%
+from request method and that is fine in
+certain<00:06:29.199><c> cases</c><00:06:29.759><c> but</c><00:06:29.919><c> i</c><00:06:30.080><c> prefer</c><00:06:30.479><c> to</c><00:06:30.720><c> inject</c>
+
+00:06:31.270 --> 00:06:31.280 align:start position:0%
+certain cases but i prefer to inject
+ 
+
+00:06:31.280 --> 00:06:33.909 align:start position:0%
+certain cases but i prefer to inject
+dependencies<00:06:32.240><c> in</c><00:06:32.400><c> constructors</c><00:06:33.280><c> so</c><00:06:33.520><c> instead</c>
+
+00:06:33.909 --> 00:06:33.919 align:start position:0%
+dependencies in constructors so instead
+ 
+
+00:06:33.919 --> 00:06:36.710 align:start position:0%
+dependencies in constructors so instead
+i<00:06:34.080><c> want</c><00:06:34.240><c> to</c><00:06:34.560><c> inject</c><00:06:35.360><c> twig</c><00:06:35.759><c> instance</c><00:06:36.479><c> in</c><00:06:36.560><c> the</c>
+
+00:06:36.710 --> 00:06:36.720 align:start position:0%
+i want to inject twig instance in the
+ 
+
+00:06:36.720 --> 00:06:39.430 align:start position:0%
+i want to inject twig instance in the
+constructor<00:06:37.759><c> like</c><00:06:38.000><c> this</c><00:06:38.560><c> then</c><00:06:38.800><c> we'll</c><00:06:39.199><c> take</c>
+
+00:06:39.430 --> 00:06:39.440 align:start position:0%
+constructor like this then we'll take
+ 
+
+00:06:39.440 --> 00:06:41.909 align:start position:0%
+constructor like this then we'll take
+this<00:06:39.680><c> away</c><00:06:40.080><c> from</c><00:06:40.319><c> here</c><00:06:40.720><c> and</c><00:06:40.960><c> simply</c><00:06:41.360><c> replace</c>
+
+00:06:41.909 --> 00:06:41.919 align:start position:0%
+this away from here and simply replace
+ 
+
+00:06:41.919 --> 00:06:45.110 align:start position:0%
+this away from here and simply replace
+it<00:06:42.160><c> to</c><00:06:42.639><c> this</c><00:06:43.199><c> tweak</c><00:06:43.840><c> let's</c><00:06:44.080><c> add</c><00:06:44.400><c> the</c><00:06:44.639><c> return</c>
+
+00:06:45.110 --> 00:06:45.120 align:start position:0%
+it to this tweak let's add the return
+ 
+
+00:06:45.120 --> 00:06:47.110 align:start position:0%
+it to this tweak let's add the return
+type<00:06:45.440><c> here</c><00:06:45.759><c> and</c><00:06:45.919><c> seems</c><00:06:46.240><c> like</c><00:06:46.479><c> we</c><00:06:46.639><c> can</c><00:06:46.880><c> mark</c>
+
+00:06:47.110 --> 00:06:47.120 align:start position:0%
+type here and seems like we can mark
+ 
+
+00:06:47.120 --> 00:06:49.430 align:start position:0%
+type here and seems like we can mark
+this<00:06:47.440><c> as</c><00:06:47.759><c> read-only</c><00:06:48.400><c> now</c><00:06:48.639><c> let's</c><00:06:48.880><c> do</c><00:06:49.039><c> the</c><00:06:49.199><c> same</c>
+
+00:06:49.430 --> 00:06:49.440 align:start position:0%
+this as read-only now let's do the same
+ 
+
+00:06:49.440 --> 00:06:52.070 align:start position:0%
+this as read-only now let's do the same
+thing<00:06:49.759><c> in</c><00:06:49.919><c> the</c><00:06:50.160><c> invoice</c><00:06:50.639><c> controller</c><00:06:51.520><c> so</c><00:06:51.759><c> we'll</c>
+
+00:06:52.070 --> 00:06:52.080 align:start position:0%
+thing in the invoice controller so we'll
+ 
+
+00:06:52.080 --> 00:06:54.710 align:start position:0%
+thing in the invoice controller so we'll
+do<00:06:52.240><c> it</c><00:06:52.720><c> right</c><00:06:52.960><c> here</c><00:06:53.680><c> let's</c><00:06:53.919><c> mark</c><00:06:54.240><c> this</c><00:06:54.560><c> as</c>
+
+00:06:54.710 --> 00:06:54.720 align:start position:0%
+do it right here let's mark this as
+ 
+
+00:06:54.720 --> 00:06:58.070 align:start position:0%
+do it right here let's mark this as
+read-only<00:06:55.440><c> as</c><00:06:55.599><c> well</c><00:06:56.240><c> and</c><00:06:56.479><c> we'll</c><00:06:56.720><c> replace</c><00:06:57.280><c> this</c>
+
+00:06:58.070 --> 00:06:58.080 align:start position:0%
+read-only as well and we'll replace this
+ 
+
+00:06:58.080 --> 00:07:01.270 align:start position:0%
+read-only as well and we'll replace this
+with<00:06:58.479><c> this</c><00:06:59.199><c> tweak</c><00:06:59.919><c> now</c><00:07:00.160><c> this</c><00:07:00.400><c> will</c><00:07:00.639><c> not</c><00:07:00.880><c> work</c>
+
+00:07:01.270 --> 00:07:01.280 align:start position:0%
+with this tweak now this will not work
+ 
+
+00:07:01.280 --> 00:07:03.350 align:start position:0%
+with this tweak now this will not work
+of<00:07:01.440><c> course</c><00:07:01.759><c> if</c><00:07:01.919><c> i</c><00:07:02.080><c> refresh</c><00:07:02.479><c> the</c><00:07:02.639><c> page</c><00:07:03.039><c> we're</c>
+
+00:07:03.350 --> 00:07:03.360 align:start position:0%
+of course if i refresh the page we're
+ 
+
+00:07:03.360 --> 00:07:05.350 align:start position:0%
+of course if i refresh the page we're
+going<00:07:03.599><c> to</c><00:07:03.759><c> get</c><00:07:03.919><c> an</c><00:07:04.160><c> error</c><00:07:04.479><c> that</c><00:07:04.720><c> it</c><00:07:04.880><c> cannot</c>
+
+00:07:05.350 --> 00:07:05.360 align:start position:0%
+going to get an error that it cannot
+ 
+
+00:07:05.360 --> 00:07:08.390 align:start position:0%
+going to get an error that it cannot
+resolve<00:07:06.080><c> the</c><00:07:06.240><c> twig</c><00:07:06.800><c> class</c><00:07:07.360><c> because</c><00:07:07.840><c> it</c><00:07:08.080><c> has</c>
+
+00:07:08.390 --> 00:07:08.400 align:start position:0%
+resolve the twig class because it has
+ 
+
+00:07:08.400 --> 00:07:10.230 align:start position:0%
+resolve the twig class because it has
+some<00:07:08.639><c> dependencies</c><00:07:09.520><c> that</c><00:07:09.680><c> cannot</c><00:07:10.080><c> be</c>
+
+00:07:10.230 --> 00:07:10.240 align:start position:0%
+some dependencies that cannot be
+ 
+
+00:07:10.240 --> 00:07:12.950 align:start position:0%
+some dependencies that cannot be
+resolved<00:07:10.960><c> so</c><00:07:11.120><c> auto</c><00:07:11.440><c> wiring</c><00:07:12.080><c> cannot</c><00:07:12.479><c> work</c><00:07:12.800><c> in</c>
+
+00:07:12.950 --> 00:07:12.960 align:start position:0%
+resolved so auto wiring cannot work in
+ 
+
+00:07:12.960 --> 00:07:16.070 align:start position:0%
+resolved so auto wiring cannot work in
+this<00:07:13.199><c> case</c><00:07:13.840><c> simply</c><00:07:14.319><c> because</c><00:07:14.800><c> the</c><00:07:15.039><c> tweak</c><00:07:15.520><c> class</c>
+
+00:07:16.070 --> 00:07:16.080 align:start position:0%
+this case simply because the tweak class
+ 
+
+00:07:16.080 --> 00:07:18.150 align:start position:0%
+this case simply because the tweak class
+within<00:07:16.479><c> the</c><00:07:16.560><c> constructor</c><00:07:17.599><c> has</c><00:07:17.919><c> some</c>
+
+00:07:18.150 --> 00:07:18.160 align:start position:0%
+within the constructor has some
+ 
+
+00:07:18.160 --> 00:07:19.990 align:start position:0%
+within the constructor has some
+dependencies<00:07:18.960><c> that</c><00:07:19.199><c> cannot</c><00:07:19.680><c> be</c>
+
+00:07:19.990 --> 00:07:20.000 align:start position:0%
+dependencies that cannot be
+ 
+
+00:07:20.000 --> 00:07:22.390 align:start position:0%
+dependencies that cannot be
+automatically<00:07:20.960><c> resolved</c><00:07:21.520><c> so</c><00:07:21.680><c> what</c><00:07:21.840><c> we</c><00:07:22.000><c> can</c><00:07:22.160><c> do</c>
+
+00:07:22.390 --> 00:07:22.400 align:start position:0%
+automatically resolved so what we can do
+ 
+
+00:07:22.400 --> 00:07:24.230 align:start position:0%
+automatically resolved so what we can do
+is<00:07:22.479><c> that</c><00:07:22.720><c> we</c><00:07:22.880><c> can</c><00:07:23.120><c> simply</c><00:07:23.440><c> do</c><00:07:23.599><c> the</c><00:07:23.759><c> same</c><00:07:24.000><c> thing</c>
+
+00:07:24.230 --> 00:07:24.240 align:start position:0%
+is that we can simply do the same thing
+ 
+
+00:07:24.240 --> 00:07:26.390 align:start position:0%
+is that we can simply do the same thing
+we<00:07:24.400><c> did</c><00:07:24.800><c> with</c><00:07:24.960><c> the</c><00:07:25.120><c> entity</c><00:07:25.440><c> manager</c><00:07:26.000><c> so</c><00:07:26.160><c> we'll</c>
+
+00:07:26.390 --> 00:07:26.400 align:start position:0%
+we did with the entity manager so we'll
+ 
+
+00:07:26.400 --> 00:07:30.230 align:start position:0%
+we did with the entity manager so we'll
+go<00:07:26.639><c> here</c><00:07:27.280><c> and</c><00:07:27.520><c> we'll</c><00:07:27.840><c> take</c><00:07:28.560><c> this</c><00:07:29.199><c> and</c><00:07:29.440><c> register</c>
+
+00:07:30.230 --> 00:07:30.240 align:start position:0%
+go here and we'll take this and register
+ 
+
+00:07:30.240 --> 00:07:33.110 align:start position:0%
+go here and we'll take this and register
+twig<00:07:30.720><c> class</c><00:07:31.360><c> and</c><00:07:31.520><c> will</c><00:07:31.840><c> simply</c><00:07:32.479><c> return</c><00:07:32.960><c> the</c>
+
+00:07:33.110 --> 00:07:33.120 align:start position:0%
+twig class and will simply return the
+ 
+
+00:07:33.120 --> 00:07:35.589 align:start position:0%
+twig class and will simply return the
+tweak<00:07:33.440><c> instance</c><00:07:34.080><c> within</c><00:07:34.400><c> the</c><00:07:34.560><c> closure</c><00:07:35.360><c> this</c>
+
+00:07:35.589 --> 00:07:35.599 align:start position:0%
+tweak instance within the closure this
+ 
+
+00:07:35.599 --> 00:07:38.629 align:start position:0%
+tweak instance within the closure this
+way<00:07:36.000><c> let's</c><00:07:36.319><c> import</c><00:07:36.800><c> the</c><00:07:36.960><c> tweak</c><00:07:37.440><c> class</c><00:07:38.240><c> and</c><00:07:38.479><c> we</c>
+
+00:07:38.629 --> 00:07:38.639 align:start position:0%
+way let's import the tweak class and we
+ 
+
+00:07:38.639 --> 00:07:41.350 align:start position:0%
+way let's import the tweak class and we
+also<00:07:38.960><c> need</c><00:07:39.120><c> to</c><00:07:39.360><c> bring</c><00:07:39.759><c> in</c><00:07:40.400><c> this</c><00:07:40.720><c> extension</c>
+
+00:07:41.350 --> 00:07:41.360 align:start position:0%
+also need to bring in this extension
+ 
+
+00:07:41.360 --> 00:07:43.990 align:start position:0%
+also need to bring in this extension
+here<00:07:41.919><c> let's</c><00:07:42.240><c> import</c><00:07:42.720><c> that</c><00:07:42.880><c> as</c><00:07:43.039><c> well</c><00:07:43.520><c> and</c><00:07:43.840><c> in</c>
+
+00:07:43.990 --> 00:07:44.000 align:start position:0%
+here let's import that as well and in
+ 
+
+00:07:44.000 --> 00:07:47.189 align:start position:0%
+here let's import that as well and in
+the<00:07:44.319><c> public</c><00:07:45.000><c> index.php</c><00:07:46.240><c> we</c><00:07:46.400><c> can</c><00:07:46.639><c> simply</c>
+
+00:07:47.189 --> 00:07:47.199 align:start position:0%
+the public index.php we can simply
+ 
+
+00:07:47.199 --> 00:07:49.749 align:start position:0%
+the public index.php we can simply
+access<00:07:47.599><c> the</c><00:07:47.840><c> twig</c><00:07:48.160><c> instance</c><00:07:48.800><c> by</c><00:07:49.199><c> using</c>
+
+00:07:49.749 --> 00:07:49.759 align:start position:0%
+access the twig instance by using
+ 
+
+00:07:49.759 --> 00:07:52.150 align:start position:0%
+access the twig instance by using
+container<00:07:50.319><c> because</c><00:07:50.639><c> we</c><00:07:50.879><c> have</c><00:07:51.120><c> the</c><00:07:51.360><c> container</c>
+
+00:07:52.150 --> 00:07:52.160 align:start position:0%
+container because we have the container
+ 
+
+00:07:52.160 --> 00:07:55.830 align:start position:0%
+container because we have the container
+right<00:07:52.479><c> here</c><00:07:52.960><c> so</c><00:07:53.120><c> we</c><00:07:53.280><c> can</c><00:07:53.599><c> do</c><00:07:54.160><c> container</c><00:07:55.199><c> get</c>
+
+00:07:55.830 --> 00:07:55.840 align:start position:0%
+right here so we can do container get
+ 
+
+00:07:55.840 --> 00:07:58.629 align:start position:0%
+right here so we can do container get
+twig<00:07:56.560><c> class</c><00:07:57.199><c> let's</c><00:07:57.440><c> test</c><00:07:57.680><c> this</c><00:07:57.919><c> out</c><00:07:58.240><c> to</c><00:07:58.400><c> make</c>
+
+00:07:58.629 --> 00:07:58.639 align:start position:0%
+twig class let's test this out to make
+ 
+
+00:07:58.639 --> 00:08:00.550 align:start position:0%
+twig class let's test this out to make
+sure<00:07:58.879><c> that</c><00:07:59.120><c> it</c><00:07:59.280><c> works</c><00:07:59.759><c> let's</c><00:08:00.000><c> refresh</c><00:08:00.400><c> the</c>
+
+00:08:00.550 --> 00:08:00.560 align:start position:0%
+sure that it works let's refresh the
+ 
+
+00:08:00.560 --> 00:08:02.869 align:start position:0%
+sure that it works let's refresh the
+page<00:08:01.120><c> and</c><00:08:01.360><c> sure</c><00:08:01.599><c> enough</c><00:08:02.160><c> we're</c><00:08:02.479><c> back</c><00:08:02.720><c> to</c>
+
+00:08:02.869 --> 00:08:02.879 align:start position:0%
+page and sure enough we're back to
+ 
+
+00:08:02.879 --> 00:08:05.510 align:start position:0%
+page and sure enough we're back to
+normal<00:08:03.520><c> let's</c><00:08:03.759><c> go</c><00:08:03.919><c> to</c><00:08:04.160><c> home</c><00:08:04.400><c> page</c><00:08:05.039><c> and</c><00:08:05.199><c> that</c>
+
+00:08:05.510 --> 00:08:05.520 align:start position:0%
+normal let's go to home page and that
+ 
+
+00:08:05.520 --> 00:08:07.589 align:start position:0%
+normal let's go to home page and that
+works<00:08:06.000><c> as</c><00:08:06.160><c> well</c><00:08:06.560><c> now</c><00:08:06.800><c> there</c><00:08:07.039><c> is</c><00:08:07.199><c> one</c><00:08:07.360><c> more</c>
+
+00:08:07.589 --> 00:08:07.599 align:start position:0%
+works as well now there is one more
+ 
+
+00:08:07.599 --> 00:08:09.510 align:start position:0%
+works as well now there is one more
+thing<00:08:07.759><c> that</c><00:08:08.000><c> i</c><00:08:08.080><c> want</c><00:08:08.319><c> to</c><00:08:08.560><c> fix</c><00:08:09.039><c> in</c><00:08:09.199><c> the</c>
+
+00:08:09.510 --> 00:08:09.520 align:start position:0%
+thing that i want to fix in the
+ 
+
+00:08:09.520 --> 00:08:11.830 align:start position:0%
+thing that i want to fix in the
+container<00:08:10.080><c> bindings</c><00:08:10.639><c> for</c><00:08:10.800><c> the</c><00:08:10.960><c> twig</c><00:08:11.520><c> we're</c>
+
+00:08:11.830 --> 00:08:11.840 align:start position:0%
+container bindings for the twig we're
+ 
+
+00:08:11.840 --> 00:08:14.150 align:start position:0%
+container bindings for the twig we're
+kind<00:08:12.080><c> of</c><00:08:12.240><c> hard-coding</c><00:08:12.879><c> this</c><00:08:13.199><c> auto-reload</c>
+
+00:08:14.150 --> 00:08:14.160 align:start position:0%
+kind of hard-coding this auto-reload
+ 
+
+00:08:14.160 --> 00:08:16.230 align:start position:0%
+kind of hard-coding this auto-reload
+right<00:08:14.479><c> here</c><00:08:14.720><c> to</c><00:08:14.960><c> true</c><00:08:15.360><c> instead</c><00:08:15.759><c> i</c><00:08:15.840><c> want</c><00:08:16.080><c> to</c>
+
+00:08:16.230 --> 00:08:16.240 align:start position:0%
+right here to true instead i want to
+ 
+
+00:08:16.240 --> 00:08:18.230 align:start position:0%
+right here to true instead i want to
+store<00:08:16.639><c> that</c><00:08:16.879><c> in</c><00:08:16.960><c> the</c><00:08:17.039><c> configuration</c><00:08:17.840><c> so</c><00:08:18.080><c> that</c>
+
+00:08:18.230 --> 00:08:18.240 align:start position:0%
+store that in the configuration so that
+ 
+
+00:08:18.240 --> 00:08:20.230 align:start position:0%
+store that in the configuration so that
+we<00:08:18.319><c> can</c><00:08:18.560><c> access</c><00:08:18.879><c> it</c><00:08:19.039><c> from</c><00:08:19.199><c> the</c><00:08:19.280><c> config</c><00:08:19.759><c> file</c>
+
+00:08:20.230 --> 00:08:20.240 align:start position:0%
+we can access it from the config file
+ 
+
+00:08:20.240 --> 00:08:21.749 align:start position:0%
+we can access it from the config file
+because<00:08:20.560><c> we</c><00:08:20.720><c> should</c><00:08:20.879><c> only</c><00:08:21.199><c> care</c><00:08:21.520><c> to</c>
+
+00:08:21.749 --> 00:08:21.759 align:start position:0%
+because we should only care to
+ 
+
+00:08:21.759 --> 00:08:24.469 align:start position:0%
+because we should only care to
+auto-reload<00:08:22.720><c> if</c><00:08:22.879><c> we</c><00:08:23.120><c> are</c><00:08:23.440><c> in</c><00:08:23.759><c> development</c>
+
+00:08:24.469 --> 00:08:24.479 align:start position:0%
+auto-reload if we are in development
+ 
+
+00:08:24.479 --> 00:08:26.390 align:start position:0%
+auto-reload if we are in development
+mode<00:08:24.879><c> if</c><00:08:25.039><c> we're</c><00:08:25.360><c> in</c><00:08:25.520><c> production</c><00:08:26.080><c> we</c><00:08:26.240><c> don't</c>
+
+00:08:26.390 --> 00:08:26.400 align:start position:0%
+mode if we're in production we don't
+ 
+
+00:08:26.400 --> 00:08:28.629 align:start position:0%
+mode if we're in production we don't
+really<00:08:26.639><c> need</c><00:08:26.879><c> to</c><00:08:27.039><c> do</c><00:08:27.280><c> auto</c><00:08:27.599><c> reload</c><00:08:28.240><c> so</c><00:08:28.400><c> we</c><00:08:28.479><c> can</c>
+
+00:08:28.629 --> 00:08:28.639 align:start position:0%
+really need to do auto reload so we can
+ 
+
+00:08:28.639 --> 00:08:30.869 align:start position:0%
+really need to do auto reload so we can
+do<00:08:28.879><c> something</c><00:08:29.280><c> like</c><00:08:29.520><c> config</c><00:08:30.319><c> is</c><00:08:30.639><c> not</c>
+
+00:08:30.869 --> 00:08:30.879 align:start position:0%
+do something like config is not
+ 
+
+00:08:30.879 --> 00:08:34.550 align:start position:0%
+do something like config is not
+production<00:08:31.680><c> or</c><00:08:32.159><c> config</c><00:08:33.200><c> environment</c>
+
+00:08:34.550 --> 00:08:34.560 align:start position:0%
+production or config environment
+ 
+
+00:08:34.560 --> 00:08:37.909 align:start position:0%
+production or config environment
+equals<00:08:35.519><c> to</c><00:08:35.760><c> development</c><00:08:36.800><c> only</c><00:08:37.200><c> then</c><00:08:37.599><c> set</c><00:08:37.839><c> the</c>
+
+00:08:37.909 --> 00:08:37.919 align:start position:0%
+equals to development only then set the
+ 
+
+00:08:37.919 --> 00:08:40.149 align:start position:0%
+equals to development only then set the
+auto<00:08:38.240><c> reload</c><00:08:38.880><c> to</c><00:08:39.120><c> true</c><00:08:39.519><c> now</c><00:08:39.680><c> we</c><00:08:39.839><c> could</c><00:08:40.000><c> of</c>
+
+00:08:40.149 --> 00:08:40.159 align:start position:0%
+auto reload to true now we could of
+ 
+
+00:08:40.159 --> 00:08:42.310 align:start position:0%
+auto reload to true now we could of
+course<00:08:40.399><c> store</c><00:08:40.719><c> this</c><00:08:41.039><c> in</c><00:08:41.200><c> an</c><00:08:41.360><c> enum</c><00:08:41.760><c> class</c><00:08:42.080><c> but</c>
+
+00:08:42.310 --> 00:08:42.320 align:start position:0%
+course store this in an enum class but
+ 
+
+00:08:42.320 --> 00:08:44.790 align:start position:0%
+course store this in an enum class but
+for<00:08:42.479><c> now</c><00:08:42.719><c> this</c><00:08:42.959><c> is</c><00:08:43.120><c> okay</c><00:08:43.680><c> and</c><00:08:43.919><c> we</c><00:08:44.080><c> can</c><00:08:44.399><c> access</c>
+
+00:08:44.790 --> 00:08:44.800 align:start position:0%
+for now this is okay and we can access
+ 
+
+00:08:44.800 --> 00:08:47.509 align:start position:0%
+for now this is okay and we can access
+the<00:08:44.959><c> config</c><00:08:45.519><c> object</c><00:08:46.000><c> by</c><00:08:46.240><c> simply</c><00:08:46.800><c> injecting</c>
+
+00:08:47.509 --> 00:08:47.519 align:start position:0%
+the config object by simply injecting
+ 
+
+00:08:47.519 --> 00:08:50.389 align:start position:0%
+the config object by simply injecting
+the<00:08:47.680><c> dependency</c><00:08:48.399><c> here</c><00:08:48.959><c> the</c><00:08:49.200><c> same</c><00:08:49.440><c> way</c><00:08:49.600><c> we</c><00:08:49.839><c> did</c>
+
+00:08:50.389 --> 00:08:50.399 align:start position:0%
+the dependency here the same way we did
+ 
+
+00:08:50.399 --> 00:08:53.110 align:start position:0%
+the dependency here the same way we did
+right<00:08:50.640><c> here</c><00:08:51.120><c> now</c><00:08:51.279><c> we</c><00:08:51.519><c> just</c><00:08:51.680><c> need</c><00:08:51.839><c> to</c><00:08:52.480><c> add</c><00:08:52.880><c> the</c>
+
+00:08:53.110 --> 00:08:53.120 align:start position:0%
+right here now we just need to add the
+ 
+
+00:08:53.120 --> 00:08:55.590 align:start position:0%
+right here now we just need to add the
+environment<00:08:53.920><c> configuration</c><00:08:54.880><c> option</c><00:08:55.279><c> to</c><00:08:55.440><c> the</c>
+
+00:08:55.590 --> 00:08:55.600 align:start position:0%
+environment configuration option to the
+ 
+
+00:08:55.600 --> 00:08:58.389 align:start position:0%
+environment configuration option to the
+config<00:08:56.240><c> class</c><00:08:56.800><c> so</c><00:08:56.959><c> we'll</c><00:08:57.200><c> open</c><00:08:57.440><c> the</c><00:08:57.600><c> config</c>
+
+00:08:58.389 --> 00:08:58.399 align:start position:0%
+config class so we'll open the config
+ 
+
+00:08:58.399 --> 00:09:00.870 align:start position:0%
+config class so we'll open the config
+and<00:08:58.640><c> let's</c><00:08:58.880><c> add</c><00:08:59.279><c> environment</c><00:09:00.240><c> and</c><00:09:00.399><c> this</c><00:09:00.640><c> will</c>
+
+00:09:00.870 --> 00:09:00.880 align:start position:0%
+and let's add environment and this will
+ 
+
+00:09:00.880 --> 00:09:02.150 align:start position:0%
+and let's add environment and this will
+simply<00:09:01.440><c> be</c>
+
+00:09:02.150 --> 00:09:02.160 align:start position:0%
+simply be
+ 
+
+00:09:02.160 --> 00:09:04.870 align:start position:0%
+simply be
+app<00:09:02.800><c> environment</c><00:09:03.760><c> and</c><00:09:04.000><c> if</c><00:09:04.160><c> it's</c><00:09:04.320><c> not</c><00:09:04.560><c> set</c>
+
+00:09:04.870 --> 00:09:04.880 align:start position:0%
+app environment and if it's not set
+ 
+
+00:09:04.880 --> 00:09:07.750 align:start position:0%
+app environment and if it's not set
+we'll<00:09:05.120><c> set</c><00:09:05.360><c> to</c><00:09:05.600><c> production</c><00:09:06.560><c> by</c><00:09:06.720><c> default</c><00:09:07.519><c> now</c>
+
+00:09:07.750 --> 00:09:07.760 align:start position:0%
+we'll set to production by default now
+ 
+
+00:09:07.760 --> 00:09:11.110 align:start position:0%
+we'll set to production by default now
+let's<00:09:08.080><c> open</c><00:09:08.480><c> our</c><00:09:08.800><c> env</c><00:09:09.360><c> file</c><00:09:09.839><c> and</c><00:09:10.080><c> simply</c><00:09:10.560><c> add</c>
+
+00:09:11.110 --> 00:09:11.120 align:start position:0%
+let's open our env file and simply add
+ 
+
+00:09:11.120 --> 00:09:13.269 align:start position:0%
+let's open our env file and simply add
+the<00:09:11.360><c> up</c><00:09:11.600><c> environment</c><00:09:12.160><c> variable</c><00:09:12.880><c> with</c><00:09:13.120><c> the</c>
+
+00:09:13.269 --> 00:09:13.279 align:start position:0%
+the up environment variable with the
+ 
+
+00:09:13.279 --> 00:09:16.070 align:start position:0%
+the up environment variable with the
+value<00:09:13.839><c> of</c><00:09:14.160><c> development</c><00:09:14.959><c> and</c><00:09:15.279><c> that</c><00:09:15.600><c> should</c><00:09:15.760><c> be</c>
+
+00:09:16.070 --> 00:09:16.080 align:start position:0%
+value of development and that should be
+ 
+
+00:09:16.080 --> 00:09:18.550 align:start position:0%
+value of development and that should be
+good<00:09:16.320><c> enough</c><00:09:16.880><c> now</c><00:09:17.120><c> let's</c><00:09:17.440><c> refresh</c><00:09:17.839><c> the</c><00:09:18.000><c> page</c>
+
+00:09:18.550 --> 00:09:18.560 align:start position:0%
+good enough now let's refresh the page
+ 
+
+00:09:18.560 --> 00:09:20.470 align:start position:0%
+good enough now let's refresh the page
+we<00:09:18.720><c> confirm</c><00:09:19.200><c> that</c><00:09:19.440><c> everything</c><00:09:19.839><c> is</c><00:09:20.000><c> working</c>
+
+00:09:20.470 --> 00:09:20.480 align:start position:0%
+we confirm that everything is working
+ 
+
+00:09:20.480 --> 00:09:22.470 align:start position:0%
+we confirm that everything is working
+and<00:09:20.640><c> to</c><00:09:20.800><c> make</c><00:09:21.040><c> sure</c><00:09:21.440><c> that</c><00:09:21.760><c> this</c><00:09:22.080><c> part</c><00:09:22.320><c> is</c>
+
+00:09:22.470 --> 00:09:22.480 align:start position:0%
+and to make sure that this part is
+ 
+
+00:09:22.480 --> 00:09:24.389 align:start position:0%
+and to make sure that this part is
+working<00:09:23.040><c> what</c><00:09:23.200><c> we</c><00:09:23.360><c> can</c><00:09:23.519><c> do</c><00:09:23.760><c> is</c><00:09:23.920><c> that</c><00:09:24.000><c> we</c><00:09:24.160><c> can</c>
+
+00:09:24.389 --> 00:09:24.399 align:start position:0%
+working what we can do is that we can
+ 
+
+00:09:24.399 --> 00:09:27.430 align:start position:0%
+working what we can do is that we can
+simply<00:09:24.959><c> update</c><00:09:25.720><c> index.twig</c><00:09:26.880><c> to</c><00:09:27.040><c> something</c>
+
+00:09:27.430 --> 00:09:27.440 align:start position:0%
+simply update index.twig to something
+ 
+
+00:09:27.440 --> 00:09:29.590 align:start position:0%
+simply update index.twig to something
+like<00:09:27.760><c> home</c><00:09:28.160><c> 2</c><00:09:28.640><c> and</c><00:09:28.959><c> this</c><00:09:29.279><c> should</c>
+
+00:09:29.590 --> 00:09:29.600 align:start position:0%
+like home 2 and this should
+ 
+
+00:09:29.600 --> 00:09:32.150 align:start position:0%
+like home 2 and this should
+automatically<00:09:30.399><c> reload</c><00:09:31.040><c> because</c><00:09:31.440><c> we</c><00:09:31.680><c> are</c><00:09:32.000><c> in</c>
+
+00:09:32.150 --> 00:09:32.160 align:start position:0%
+automatically reload because we are in
+ 
+
+00:09:32.160 --> 00:09:34.070 align:start position:0%
+automatically reload because we are in
+development<00:09:32.720><c> so</c><00:09:32.959><c> if</c><00:09:33.040><c> i</c><00:09:33.200><c> refresh</c><00:09:33.680><c> we</c><00:09:33.839><c> should</c>
+
+00:09:34.070 --> 00:09:34.080 align:start position:0%
+development so if i refresh we should
+ 
+
+00:09:34.080 --> 00:09:36.949 align:start position:0%
+development so if i refresh we should
+see<00:09:34.399><c> home</c><00:09:34.800><c> 2.</c><00:09:35.120><c> and</c><00:09:35.360><c> sure</c><00:09:35.600><c> enough</c><00:09:36.080><c> we</c><00:09:36.240><c> do</c><00:09:36.640><c> if</c><00:09:36.800><c> we</c>
+
+00:09:36.949 --> 00:09:36.959 align:start position:0%
+see home 2. and sure enough we do if we
+ 
+
+00:09:36.959 --> 00:09:39.670 align:start position:0%
+see home 2. and sure enough we do if we
+were<00:09:37.279><c> not</c><00:09:37.680><c> in</c><00:09:38.000><c> development</c><00:09:38.720><c> mode</c><00:09:39.200><c> then</c><00:09:39.440><c> this</c>
+
+00:09:39.670 --> 00:09:39.680 align:start position:0%
+were not in development mode then this
+ 
+
+00:09:39.680 --> 00:09:41.750 align:start position:0%
+were not in development mode then this
+would<00:09:39.839><c> not</c><00:09:40.160><c> update</c><00:09:40.640><c> because</c><00:09:40.959><c> the</c><00:09:41.200><c> cache</c><00:09:41.519><c> would</c>
+
+00:09:41.750 --> 00:09:41.760 align:start position:0%
+would not update because the cache would
+ 
+
+00:09:41.760 --> 00:09:43.750 align:start position:0%
+would not update because the cache would
+not<00:09:41.920><c> be</c><00:09:42.080><c> cleared</c><00:09:42.640><c> so</c><00:09:42.880><c> let's</c><00:09:43.040><c> go</c><00:09:43.279><c> back</c><00:09:43.519><c> to</c>
+
+00:09:43.750 --> 00:09:43.760 align:start position:0%
+not be cleared so let's go back to
+ 
+
+00:09:43.760 --> 00:09:46.230 align:start position:0%
+not be cleared so let's go back to
+public<00:09:44.279><c> index.php</c><00:09:45.360><c> and</c><00:09:45.440><c> let's</c><00:09:45.760><c> clean</c><00:09:46.000><c> up</c>
+
+00:09:46.230 --> 00:09:46.240 align:start position:0%
+public index.php and let's clean up
+ 
+
+00:09:46.240 --> 00:09:48.230 align:start position:0%
+public index.php and let's clean up
+these<00:09:46.480><c> use</c><00:09:46.800><c> statements</c><00:09:47.360><c> here</c><00:09:47.839><c> and</c><00:09:48.000><c> let's</c>
+
+00:09:48.230 --> 00:09:48.240 align:start position:0%
+these use statements here and let's
+ 
+
+00:09:48.240 --> 00:09:50.790 align:start position:0%
+these use statements here and let's
+remove<00:09:48.640><c> these</c><00:09:48.959><c> comments</c><00:09:49.839><c> and</c><00:09:50.000><c> it</c><00:09:50.160><c> looks</c><00:09:50.480><c> much</c>
+
+00:09:50.790 --> 00:09:50.800 align:start position:0%
+remove these comments and it looks much
+ 
+
+00:09:50.800 --> 00:09:53.430 align:start position:0%
+remove these comments and it looks much
+cleaner<00:09:51.440><c> and</c><00:09:51.680><c> organized</c><00:09:52.480><c> in</c><00:09:52.640><c> my</c><00:09:52.800><c> opinion</c>
+
+00:09:53.430 --> 00:09:53.440 align:start position:0%
+cleaner and organized in my opinion
+ 
+
+00:09:53.440 --> 00:09:55.990 align:start position:0%
+cleaner and organized in my opinion
+we've<00:09:53.760><c> extracted</c><00:09:54.399><c> the</c><00:09:54.640><c> container</c><00:09:55.200><c> logic</c><00:09:55.839><c> and</c>
+
+00:09:55.990 --> 00:09:56.000 align:start position:0%
+we've extracted the container logic and
+ 
+
+00:09:56.000 --> 00:09:58.550 align:start position:0%
+we've extracted the container logic and
+the<00:09:56.160><c> definitions</c><00:09:56.959><c> into</c><00:09:57.279><c> their</c><00:09:57.600><c> own</c><00:09:57.839><c> files</c><00:09:58.399><c> as</c>
+
+00:09:58.550 --> 00:09:58.560 align:start position:0%
+the definitions into their own files as
+ 
+
+00:09:58.560 --> 00:10:01.110 align:start position:0%
+the definitions into their own files as
+well<00:09:58.880><c> as</c><00:09:59.200><c> the</c><00:09:59.360><c> route</c><00:09:59.600><c> definitions</c><00:10:00.480><c> into</c><00:10:00.880><c> its</c>
+
+00:10:01.110 --> 00:10:01.120 align:start position:0%
+well as the route definitions into its
+ 
+
+00:10:01.120 --> 00:10:03.750 align:start position:0%
+well as the route definitions into its
+own<00:10:01.360><c> config</c><00:10:01.839><c> file</c><00:10:02.320><c> we've</c><00:10:02.560><c> also</c><00:10:02.959><c> moved</c><00:10:03.360><c> the</c>
+
+00:10:03.750 --> 00:10:03.760 align:start position:0%
+own config file we've also moved the
+ 
+
+00:10:03.760 --> 00:10:05.990 align:start position:0%
+own config file we've also moved the
+path<00:10:04.160><c> constants</c><00:10:04.959><c> into</c><00:10:05.360><c> its</c><00:10:05.680><c> own</c>
+
+00:10:05.990 --> 00:10:06.000 align:start position:0%
+path constants into its own
+ 
+
+00:10:06.000 --> 00:10:08.150 align:start position:0%
+path constants into its own
+configuration<00:10:06.800><c> file</c><00:10:07.120><c> and</c><00:10:07.279><c> speaking</c><00:10:07.760><c> of</c><00:10:07.920><c> which</c>
+
+00:10:08.150 --> 00:10:08.160 align:start position:0%
+configuration file and speaking of which
+ 
+
+00:10:08.160 --> 00:10:09.990 align:start position:0%
+configuration file and speaking of which
+there<00:10:08.399><c> is</c><00:10:08.560><c> one</c><00:10:08.720><c> more</c><00:10:08.959><c> improvement</c><00:10:09.600><c> that</c><00:10:09.839><c> we</c>
+
+00:10:09.990 --> 00:10:10.000 align:start position:0%
+there is one more improvement that we
+ 
+
+00:10:10.000 --> 00:10:11.910 align:start position:0%
+there is one more improvement that we
+can<00:10:10.240><c> do</c><00:10:10.640><c> here</c><00:10:11.120><c> as</c><00:10:11.279><c> you</c><00:10:11.360><c> can</c><00:10:11.519><c> see</c><00:10:11.680><c> we're</c>
+
+00:10:11.910 --> 00:10:11.920 align:start position:0%
+can do here as you can see we're
+ 
+
+00:10:11.920 --> 00:10:14.069 align:start position:0%
+can do here as you can see we're
+accessing<00:10:12.399><c> the</c><00:10:12.560><c> configs</c><00:10:13.040><c> directory</c><00:10:13.600><c> multiple</c>
+
+00:10:14.069 --> 00:10:14.079 align:start position:0%
+accessing the configs directory multiple
+ 
+
+00:10:14.079 --> 00:10:16.150 align:start position:0%
+accessing the configs directory multiple
+times<00:10:14.480><c> and</c><00:10:14.560><c> we</c><00:10:14.640><c> can</c><00:10:14.880><c> actually</c><00:10:15.279><c> set</c><00:10:15.519><c> this</c><00:10:15.839><c> to</c><00:10:16.000><c> be</c>
+
+00:10:16.150 --> 00:10:16.160 align:start position:0%
+times and we can actually set this to be
+ 
+
+00:10:16.160 --> 00:10:18.630 align:start position:0%
+times and we can actually set this to be
+a<00:10:16.240><c> constant</c><00:10:17.040><c> as</c><00:10:17.279><c> well</c><00:10:17.600><c> so</c><00:10:17.760><c> let's</c><00:10:18.000><c> go</c><00:10:18.240><c> to</c><00:10:18.399><c> the</c>
+
+00:10:18.630 --> 00:10:18.640 align:start position:0%
+a constant as well so let's go to the
+ 
+
+00:10:18.640 --> 00:10:21.430 align:start position:0%
+a constant as well so let's go to the
+path<00:10:19.040><c> constants</c><00:10:19.680><c> and</c><00:10:19.839><c> we'll</c><00:10:20.079><c> simply</c><00:10:20.560><c> define</c>
+
+00:10:21.430 --> 00:10:21.440 align:start position:0%
+path constants and we'll simply define
+ 
+
+00:10:21.440 --> 00:10:24.870 align:start position:0%
+path constants and we'll simply define
+config<00:10:22.320><c> path</c><00:10:22.959><c> and</c><00:10:23.200><c> set</c><00:10:23.519><c> this</c><00:10:23.760><c> to</c><00:10:23.920><c> the</c><00:10:24.160><c> proper</c>
+
+00:10:24.870 --> 00:10:24.880 align:start position:0%
+config path and set this to the proper
+ 
+
+00:10:24.880 --> 00:10:27.590 align:start position:0%
+config path and set this to the proper
+configs<00:10:25.519><c> path</c><00:10:26.160><c> then</c><00:10:26.399><c> within</c><00:10:26.800><c> our</c><00:10:27.040><c> public</c>
+
+00:10:27.590 --> 00:10:27.600 align:start position:0%
+configs path then within our public
+ 
+
+00:10:27.600 --> 00:10:31.509 align:start position:0%
+configs path then within our public
+index.php<00:10:29.040><c> we'll</c><00:10:29.279><c> just</c><00:10:29.680><c> use</c><00:10:30.320><c> config</c><00:10:30.959><c> path</c>
+
+00:10:31.509 --> 00:10:31.519 align:start position:0%
+index.php we'll just use config path
+ 
+
+00:10:31.519 --> 00:10:33.990 align:start position:0%
+index.php we'll just use config path
+constant<00:10:32.480><c> this</c><00:10:32.720><c> way</c><00:10:33.120><c> all</c><00:10:33.279><c> right</c><00:10:33.440><c> so</c><00:10:33.680><c> i</c><00:10:33.760><c> think</c>
+
+00:10:33.990 --> 00:10:34.000 align:start position:0%
+constant this way all right so i think
+ 
+
+00:10:34.000 --> 00:10:35.910 align:start position:0%
+constant this way all right so i think
+we<00:10:34.160><c> are</c><00:10:34.320><c> done</c><00:10:34.560><c> for</c><00:10:34.800><c> now</c><00:10:35.040><c> at</c><00:10:35.200><c> least</c><00:10:35.519><c> for</c><00:10:35.680><c> this</c>
+
+00:10:35.910 --> 00:10:35.920 align:start position:0%
+we are done for now at least for this
+ 
+
+00:10:35.920 --> 00:10:37.829 align:start position:0%
+we are done for now at least for this
+lesson<00:10:36.320><c> in</c><00:10:36.480><c> the</c><00:10:36.560><c> next</c><00:10:36.880><c> video</c><00:10:37.200><c> we're</c><00:10:37.519><c> going</c><00:10:37.680><c> to</c>
+
+00:10:37.829 --> 00:10:37.839 align:start position:0%
+lesson in the next video we're going to
+ 
+
+00:10:37.839 --> 00:10:40.150 align:start position:0%
+lesson in the next video we're going to
+continue<00:10:38.399><c> with</c><00:10:38.560><c> this</c><00:10:38.800><c> refactor</c><00:10:39.600><c> and</c><00:10:39.839><c> we'll</c>
+
+00:10:40.150 --> 00:10:40.160 align:start position:0%
+continue with this refactor and we'll
+ 
+
+00:10:40.160 --> 00:10:43.430 align:start position:0%
+continue with this refactor and we'll
+improve<00:10:40.640><c> our</c><00:10:41.120><c> cli</c><00:10:41.680><c> config</c><00:10:42.320><c> and</c><00:10:42.640><c> migrations</c>
+
+00:10:43.430 --> 00:10:43.440 align:start position:0%
+improve our cli config and migrations
+ 
+
+00:10:43.440 --> 00:10:45.670 align:start position:0%
+improve our cli config and migrations
+php<00:10:44.000><c> files</c><00:10:44.399><c> right</c><00:10:44.640><c> here</c><00:10:45.200><c> as</c><00:10:45.360><c> you</c><00:10:45.519><c> might</c>
+
+00:10:45.670 --> 00:10:45.680 align:start position:0%
+php files right here as you might
+ 
+
+00:10:45.680 --> 00:10:47.910 align:start position:0%
+php files right here as you might
+remember<00:10:46.240><c> we</c><00:10:46.480><c> added</c><00:10:46.800><c> these</c><00:10:47.040><c> two</c><00:10:47.279><c> files</c><00:10:47.680><c> for</c>
+
+00:10:47.910 --> 00:10:47.920 align:start position:0%
+remember we added these two files for
+ 
+
+00:10:47.920 --> 00:10:49.710 align:start position:0%
+remember we added these two files for
+migrations<00:10:48.640><c> to</c><00:10:48.800><c> work</c><00:10:49.120><c> and</c><00:10:49.200><c> the</c>
+
+00:10:49.710 --> 00:10:49.720 align:start position:0%
+migrations to work and the
+ 
+
+00:10:49.720 --> 00:10:51.910 align:start position:0%
+migrations to work and the
+migrations.php<00:10:50.720><c> is</c><00:10:50.880><c> just</c><00:10:51.040><c> a</c><00:10:51.120><c> configuration</c>
+
+00:10:51.910 --> 00:10:51.920 align:start position:0%
+migrations.php is just a configuration
+ 
+
+00:10:51.920 --> 00:10:53.990 align:start position:0%
+migrations.php is just a configuration
+file<00:10:52.160><c> that</c><00:10:52.399><c> we</c><00:10:52.480><c> can</c><00:10:52.800><c> easily</c><00:10:53.279><c> move</c><00:10:53.600><c> into</c><00:10:53.839><c> the</c>
+
+00:10:53.990 --> 00:10:54.000 align:start position:0%
+file that we can easily move into the
+ 
+
+00:10:54.000 --> 00:10:57.269 align:start position:0%
+file that we can easily move into the
+configs<00:10:54.560><c> directory</c><00:10:55.360><c> however</c><00:10:55.760><c> the</c><00:10:56.000><c> cli</c><00:10:56.480><c> config</c>
+
+00:10:57.269 --> 00:10:57.279 align:start position:0%
+configs directory however the cli config
+ 
+
+00:10:57.279 --> 00:10:59.590 align:start position:0%
+configs directory however the cli config
+is<00:10:57.519><c> just</c><00:10:57.839><c> there</c><00:10:58.160><c> to</c><00:10:58.480><c> run</c><00:10:58.800><c> the</c><00:10:58.959><c> migration</c>
+
+00:10:59.590 --> 00:10:59.600 align:start position:0%
+is just there to run the migration
+ 
+
+00:10:59.600 --> 00:11:01.829 align:start position:0%
+is just there to run the migration
+commands<00:11:00.399><c> what</c><00:11:00.640><c> i</c><00:11:00.720><c> want</c><00:11:00.880><c> to</c><00:11:01.040><c> do</c><00:11:01.279><c> in</c><00:11:01.360><c> the</c><00:11:01.519><c> next</c>
+
+00:11:01.829 --> 00:11:01.839 align:start position:0%
+commands what i want to do in the next
+ 
+
+00:11:01.839 --> 00:11:04.230 align:start position:0%
+commands what i want to do in the next
+lesson<00:11:02.320><c> is</c><00:11:02.480><c> that</c><00:11:02.720><c> i</c><00:11:02.800><c> want</c><00:11:02.959><c> to</c><00:11:03.120><c> be</c><00:11:03.360><c> able</c><00:11:03.680><c> to</c><00:11:03.920><c> use</c>
+
+00:11:04.230 --> 00:11:04.240 align:start position:0%
+lesson is that i want to be able to use
+ 
+
+00:11:04.240 --> 00:11:06.790 align:start position:0%
+lesson is that i want to be able to use
+the<00:11:04.399><c> doctrine</c><00:11:05.040><c> commands</c><00:11:05.519><c> to</c><00:11:05.760><c> create</c><00:11:06.240><c> entities</c>
+
+00:11:06.790 --> 00:11:06.800 align:start position:0%
+the doctrine commands to create entities
+ 
+
+00:11:06.800 --> 00:11:09.190 align:start position:0%
+the doctrine commands to create entities
+and<00:11:06.959><c> run</c><00:11:07.200><c> migrations</c><00:11:08.000><c> without</c><00:11:08.399><c> having</c><00:11:08.640><c> to</c><00:11:08.880><c> use</c>
+
+00:11:09.190 --> 00:11:09.200 align:start position:0%
+and run migrations without having to use
+ 
+
+00:11:09.200 --> 00:11:11.750 align:start position:0%
+and run migrations without having to use
+vendor<00:11:09.600><c> bin</c><00:11:09.839><c> doctrine</c><00:11:10.240><c> migrations</c><00:11:11.040><c> or</c><00:11:11.279><c> vendor</c>
+
+00:11:11.750 --> 00:11:11.760 align:start position:0%
+vendor bin doctrine migrations or vendor
+ 
+
+00:11:11.760 --> 00:11:13.910 align:start position:0%
+vendor bin doctrine migrations or vendor
+bin<00:11:12.079><c> doctrine</c><00:11:12.720><c> in</c><00:11:12.959><c> laravel</c><00:11:13.440><c> you</c><00:11:13.600><c> can</c><00:11:13.760><c> do</c>
+
+00:11:13.910 --> 00:11:13.920 align:start position:0%
+bin doctrine in laravel you can do
+ 
+
+00:11:13.920 --> 00:11:16.230 align:start position:0%
+bin doctrine in laravel you can do
+things<00:11:14.240><c> like</c><00:11:14.480><c> php</c><00:11:14.959><c> artisan</c><00:11:15.360><c> migrate</c><00:11:16.000><c> to</c>
+
+00:11:16.230 --> 00:11:16.240 align:start position:0%
+things like php artisan migrate to
+ 
+
+00:11:16.240 --> 00:11:18.310 align:start position:0%
+things like php artisan migrate to
+migrate<00:11:16.640><c> the</c><00:11:16.800><c> database</c><00:11:17.360><c> you</c><00:11:17.440><c> can</c><00:11:17.600><c> do</c><00:11:17.839><c> php</c>
+
+00:11:18.310 --> 00:11:18.320 align:start position:0%
+migrate the database you can do php
+ 
+
+00:11:18.320 --> 00:11:20.550 align:start position:0%
+migrate the database you can do php
+artisan<00:11:18.800><c> make</c><00:11:19.040><c> model</c><00:11:19.519><c> which</c><00:11:19.839><c> creates</c><00:11:20.320><c> a</c><00:11:20.399><c> new</c>
+
+00:11:20.550 --> 00:11:20.560 align:start position:0%
+artisan make model which creates a new
+ 
+
+00:11:20.560 --> 00:11:22.870 align:start position:0%
+artisan make model which creates a new
+model<00:11:20.959><c> class</c><00:11:21.360><c> and</c><00:11:21.600><c> so</c><00:11:21.760><c> on</c><00:11:22.079><c> i</c><00:11:22.160><c> want</c><00:11:22.320><c> to</c><00:11:22.480><c> be</c><00:11:22.640><c> able</c>
+
+00:11:22.870 --> 00:11:22.880 align:start position:0%
+model class and so on i want to be able
+ 
+
+00:11:22.880 --> 00:11:25.110 align:start position:0%
+model class and so on i want to be able
+to<00:11:22.959><c> do</c><00:11:23.120><c> the</c><00:11:23.279><c> same</c><00:11:23.680><c> but</c><00:11:23.920><c> with</c><00:11:24.160><c> doctrine</c><00:11:24.880><c> and</c>
+
+00:11:25.110 --> 00:11:25.120 align:start position:0%
+to do the same but with doctrine and
+ 
+
+00:11:25.120 --> 00:11:27.670 align:start position:0%
+to do the same but with doctrine and
+doctrine<00:11:25.760><c> already</c><00:11:26.240><c> has</c><00:11:26.560><c> commands</c><00:11:27.120><c> for</c><00:11:27.360><c> it</c><00:11:27.519><c> we</c>
+
+00:11:27.670 --> 00:11:27.680 align:start position:0%
+doctrine already has commands for it we
+ 
+
+00:11:27.680 --> 00:11:29.829 align:start position:0%
+doctrine already has commands for it we
+just<00:11:27.920><c> need</c><00:11:28.079><c> to</c><00:11:28.399><c> build</c><00:11:28.800><c> like</c><00:11:29.040><c> an</c><00:11:29.200><c> executable</c>
+
+00:11:29.829 --> 00:11:29.839 align:start position:0%
+just need to build like an executable
+ 
+
+00:11:29.839 --> 00:11:32.389 align:start position:0%
+just need to build like an executable
+php<00:11:30.320><c> script</c><00:11:30.720><c> that</c><00:11:30.959><c> is</c><00:11:31.120><c> able</c><00:11:31.360><c> to</c><00:11:31.600><c> execute</c><00:11:32.079><c> those</c>
+
+00:11:32.389 --> 00:11:32.399 align:start position:0%
+php script that is able to execute those
+ 
+
+00:11:32.399 --> 00:11:34.389 align:start position:0%
+php script that is able to execute those
+commands<00:11:33.040><c> so</c><00:11:33.200><c> in</c><00:11:33.279><c> the</c><00:11:33.440><c> next</c><00:11:33.680><c> lesson</c><00:11:34.079><c> that</c><00:11:34.320><c> is</c>
+
+00:11:34.389 --> 00:11:34.399 align:start position:0%
+commands so in the next lesson that is
+ 
+
+00:11:34.399 --> 00:11:36.150 align:start position:0%
+commands so in the next lesson that is
+what<00:11:34.560><c> we're</c><00:11:34.880><c> going</c><00:11:35.040><c> to</c><00:11:35.200><c> be</c><00:11:35.360><c> doing</c><00:11:35.839><c> now</c><00:11:36.000><c> you</c>
+
+00:11:36.150 --> 00:11:36.160 align:start position:0%
+what we're going to be doing now you
+ 
+
+00:11:36.160 --> 00:11:38.230 align:start position:0%
+what we're going to be doing now you
+might<00:11:36.320><c> be</c><00:11:36.560><c> asking</c><00:11:36.959><c> why</c><00:11:37.120><c> we're</c><00:11:37.440><c> covering</c><00:11:37.920><c> this</c>
+
+00:11:38.230 --> 00:11:38.240 align:start position:0%
+might be asking why we're covering this
+ 
+
+00:11:38.240 --> 00:11:40.389 align:start position:0%
+might be asking why we're covering this
+and<00:11:38.480><c> why</c><00:11:38.720><c> we're</c><00:11:38.959><c> refactoring</c><00:11:39.760><c> this</c><00:11:40.000><c> and</c><00:11:40.240><c> why</c>
+
+00:11:40.389 --> 00:11:40.399 align:start position:0%
+and why we're refactoring this and why
+ 
+
+00:11:40.399 --> 00:11:42.150 align:start position:0%
+and why we're refactoring this and why
+we're<00:11:40.640><c> spending</c><00:11:41.040><c> so</c><00:11:41.200><c> much</c><00:11:41.440><c> time</c><00:11:41.680><c> on</c><00:11:41.839><c> this</c>
+
+00:11:42.150 --> 00:11:42.160 align:start position:0%
+we're spending so much time on this
+ 
+
+00:11:42.160 --> 00:11:44.389 align:start position:0%
+we're spending so much time on this
+what's<00:11:42.399><c> the</c><00:11:42.640><c> point</c><00:11:43.120><c> the</c><00:11:43.360><c> point</c><00:11:43.760><c> is</c><00:11:43.920><c> that</c><00:11:44.240><c> we</c>
+
+00:11:44.389 --> 00:11:44.399 align:start position:0%
+what's the point the point is that we
+ 
+
+00:11:44.399 --> 00:11:46.470 align:start position:0%
+what's the point the point is that we
+will<00:11:44.560><c> be</c><00:11:44.720><c> starting</c><00:11:45.040><c> to</c><00:11:45.200><c> work</c><00:11:45.519><c> on</c><00:11:45.680><c> a</c><00:11:45.760><c> project</c><00:11:46.320><c> in</c>
+
+00:11:46.470 --> 00:11:46.480 align:start position:0%
+will be starting to work on a project in
+ 
+
+00:11:46.480 --> 00:11:48.389 align:start position:0%
+will be starting to work on a project in
+a<00:11:46.560><c> couple</c><00:11:46.800><c> of</c><00:11:46.959><c> videos</c><00:11:47.440><c> and</c><00:11:47.680><c> i</c><00:11:47.760><c> want</c><00:11:47.920><c> you</c><00:11:48.079><c> to</c><00:11:48.240><c> be</c>
+
+00:11:48.389 --> 00:11:48.399 align:start position:0%
+a couple of videos and i want you to be
+ 
+
+00:11:48.399 --> 00:11:50.310 align:start position:0%
+a couple of videos and i want you to be
+prepared<00:11:49.040><c> these</c><00:11:49.279><c> lessons</c><00:11:49.680><c> are</c><00:11:49.839><c> very</c><00:11:50.079><c> much</c>
+
+00:11:50.310 --> 00:11:50.320 align:start position:0%
+prepared these lessons are very much
+ 
+
+00:11:50.320 --> 00:11:52.470 align:start position:0%
+prepared these lessons are very much
+part<00:11:50.560><c> of</c><00:11:50.720><c> it</c><00:11:50.880><c> so</c><00:11:51.120><c> technically</c><00:11:51.680><c> we</c><00:11:51.839><c> are</c><00:11:52.079><c> already</c>
+
+00:11:52.470 --> 00:11:52.480 align:start position:0%
+part of it so technically we are already
+ 
+
+00:11:52.480 --> 00:11:54.550 align:start position:0%
+part of it so technically we are already
+building<00:11:52.880><c> the</c><00:11:53.120><c> foundation</c><00:11:53.760><c> of</c><00:11:53.920><c> the</c><00:11:54.079><c> project</c>
+
+00:11:54.550 --> 00:11:54.560 align:start position:0%
+building the foundation of the project
+ 
+
+00:11:54.560 --> 00:11:56.790 align:start position:0%
+building the foundation of the project
+that<00:11:54.800><c> it</c><00:11:54.959><c> will</c><00:11:55.120><c> be</c><00:11:55.279><c> based</c><00:11:55.680><c> on</c><00:11:56.079><c> taking</c><00:11:56.480><c> baby</c>
+
+00:11:56.790 --> 00:11:56.800 align:start position:0%
+that it will be based on taking baby
+ 
+
+00:11:56.800 --> 00:11:59.269 align:start position:0%
+that it will be based on taking baby
+steps<00:11:57.200><c> is</c><00:11:57.440><c> important</c><00:11:58.000><c> to</c><00:11:58.240><c> not</c><00:11:58.480><c> be</c><00:11:58.639><c> overwhelmed</c>
+
+00:11:59.269 --> 00:11:59.279 align:start position:0%
+steps is important to not be overwhelmed
+ 
+
+00:11:59.279 --> 00:12:01.670 align:start position:0%
+steps is important to not be overwhelmed
+with<00:11:59.519><c> a</c><00:11:59.600><c> lot</c><00:11:59.760><c> of</c><00:11:59.920><c> information</c><00:12:00.880><c> so</c><00:12:01.120><c> play</c><00:12:01.279><c> around</c>
+
+00:12:01.670 --> 00:12:01.680 align:start position:0%
+with a lot of information so play around
+ 
+
+00:12:01.680 --> 00:12:03.590 align:start position:0%
+with a lot of information so play around
+with<00:12:01.839><c> this</c><00:12:02.079><c> get</c><00:12:02.320><c> comfortable</c><00:12:03.040><c> and</c><00:12:03.279><c> i'll</c><00:12:03.440><c> see</c>
+
+00:12:03.590 --> 00:12:03.600 align:start position:0%
+with this get comfortable and i'll see
+ 
+
+00:12:03.600 --> 00:12:05.670 align:start position:0%
+with this get comfortable and i'll see
+you<00:12:03.920><c> in</c><00:12:04.000><c> the</c><00:12:04.160><c> next</c><00:12:04.399><c> video</c><00:12:04.959><c> so</c><00:12:05.200><c> thank</c><00:12:05.360><c> you</c><00:12:05.519><c> so</c>
+
+00:12:05.670 --> 00:12:05.680 align:start position:0%
+you in the next video so thank you so
+ 
+
+00:12:05.680 --> 00:12:07.269 align:start position:0%
+you in the next video so thank you so
+much<00:12:05.920><c> for</c><00:12:06.079><c> watching</c><00:12:06.480><c> this</c><00:12:06.639><c> video</c><00:12:06.959><c> if</c><00:12:07.120><c> you</c>
+
+00:12:07.269 --> 00:12:07.279 align:start position:0%
+much for watching this video if you
+ 
+
+00:12:07.279 --> 00:12:09.110 align:start position:0%
+much for watching this video if you
+enjoyed<00:12:07.680><c> it</c><00:12:07.920><c> and</c><00:12:08.079><c> are</c><00:12:08.240><c> looking</c><00:12:08.560><c> forward</c><00:12:08.959><c> to</c>
+
+00:12:09.110 --> 00:12:09.120 align:start position:0%
+enjoyed it and are looking forward to
+ 
+
+00:12:09.120 --> 00:12:11.269 align:start position:0%
+enjoyed it and are looking forward to
+the<00:12:09.279><c> project</c><00:12:09.839><c> please</c><00:12:10.160><c> smash</c><00:12:10.480><c> the</c><00:12:10.639><c> like</c><00:12:10.880><c> button</c>
+
+00:12:11.269 --> 00:12:11.279 align:start position:0%
+the project please smash the like button
+ 
+
+00:12:11.279 --> 00:12:13.030 align:start position:0%
+the project please smash the like button
+and<00:12:11.440><c> subscribe</c><00:12:11.920><c> to</c><00:12:12.079><c> the</c><00:12:12.240><c> channel</c><00:12:12.800><c> if</c><00:12:12.959><c> you</c>
+
+00:12:13.030 --> 00:12:13.040 align:start position:0%
+and subscribe to the channel if you
+ 
+
+00:12:13.040 --> 00:12:17.079 align:start position:0%
+and subscribe to the channel if you
+haven't<00:12:13.440><c> already</c><00:12:13.839><c> done</c><00:12:14.079><c> so</c>
+

@@ -1,0 +1,3144 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.359 --> 00:00:07.030 align:start position:0%
+ 
+in<00:00:05.440><c> the</c><00:00:05.600><c> previous</c><00:00:06.080><c> video</c><00:00:06.399><c> you'll</c><00:00:06.560><c> learn</c><00:00:06.879><c> the</c>
+
+00:00:07.030 --> 00:00:07.040 align:start position:0%
+in the previous video you'll learn the
+ 
+
+00:00:07.040 --> 00:00:09.110 align:start position:0%
+in the previous video you'll learn the
+basics<00:00:07.520><c> of</c><00:00:07.600><c> the</c><00:00:07.839><c> functions</c><00:00:08.240><c> how</c><00:00:08.480><c> to</c><00:00:08.639><c> create</c>
+
+00:00:09.110 --> 00:00:09.120 align:start position:0%
+basics of the functions how to create
+ 
+
+00:00:09.120 --> 00:00:11.110 align:start position:0%
+basics of the functions how to create
+functions<00:00:09.599><c> how</c><00:00:09.760><c> to</c><00:00:09.920><c> return</c><00:00:10.400><c> values</c><00:00:10.960><c> the</c>
+
+00:00:11.110 --> 00:00:11.120 align:start position:0%
+functions how to return values the
+ 
+
+00:00:11.120 --> 00:00:12.549 align:start position:0%
+functions how to return values the
+return<00:00:11.599><c> types</c><00:00:11.920><c> and</c><00:00:12.080><c> so</c><00:00:12.240><c> on</c>
+
+00:00:12.549 --> 00:00:12.559 align:start position:0%
+return types and so on
+ 
+
+00:00:12.559 --> 00:00:14.070 align:start position:0%
+return types and so on
+in<00:00:12.719><c> this</c><00:00:12.880><c> video</c><00:00:13.120><c> we're</c><00:00:13.280><c> going</c><00:00:13.519><c> to</c><00:00:13.599><c> talk</c><00:00:13.759><c> about</c>
+
+00:00:14.070 --> 00:00:14.080 align:start position:0%
+in this video we're going to talk about
+ 
+
+00:00:14.080 --> 00:00:16.390 align:start position:0%
+in this video we're going to talk about
+accepting<00:00:14.639><c> arguments</c><00:00:15.200><c> the</c><00:00:15.360><c> default</c><00:00:15.759><c> values</c>
+
+00:00:16.390 --> 00:00:16.400 align:start position:0%
+accepting arguments the default values
+ 
+
+00:00:16.400 --> 00:00:18.470 align:start position:0%
+accepting arguments the default values
+union<00:00:16.800><c> types</c><00:00:17.279><c> argument</c><00:00:17.840><c> unpacking</c>
+
+00:00:18.470 --> 00:00:18.480 align:start position:0%
+union types argument unpacking
+ 
+
+00:00:18.480 --> 00:00:20.230 align:start position:0%
+union types argument unpacking
+and<00:00:18.640><c> more</c><00:00:18.880><c> you're</c><00:00:19.199><c> able</c><00:00:19.439><c> to</c><00:00:19.600><c> define</c>
+
+00:00:20.230 --> 00:00:20.240 align:start position:0%
+and more you're able to define
+ 
+
+00:00:20.240 --> 00:00:22.150 align:start position:0%
+and more you're able to define
+parameters<00:00:20.960><c> of</c><00:00:21.119><c> the</c><00:00:21.279><c> function</c><00:00:21.760><c> within</c><00:00:22.080><c> the</c>
+
+00:00:22.150 --> 00:00:22.160 align:start position:0%
+parameters of the function within the
+ 
+
+00:00:22.160 --> 00:00:23.990 align:start position:0%
+parameters of the function within the
+parentheses<00:00:22.800><c> of</c><00:00:22.960><c> the</c><00:00:23.039><c> function</c><00:00:23.439><c> definition</c>
+
+00:00:23.990 --> 00:00:24.000 align:start position:0%
+parentheses of the function definition
+ 
+
+00:00:24.000 --> 00:00:25.429 align:start position:0%
+parentheses of the function definition
+so<00:00:24.160><c> for</c><00:00:24.400><c> example</c><00:00:24.720><c> let's</c><00:00:24.880><c> say</c><00:00:25.039><c> we</c><00:00:25.199><c> have</c><00:00:25.359><c> a</c>
+
+00:00:25.429 --> 00:00:25.439 align:start position:0%
+so for example let's say we have a
+ 
+
+00:00:25.439 --> 00:00:27.349 align:start position:0%
+so for example let's say we have a
+function<00:00:25.920><c> called</c><00:00:26.240><c> foo</c><00:00:26.560><c> so</c><00:00:26.720><c> we</c><00:00:26.800><c> can</c><00:00:27.039><c> say</c>
+
+00:00:27.349 --> 00:00:27.359 align:start position:0%
+function called foo so we can say
+ 
+
+00:00:27.359 --> 00:00:30.550 align:start position:0%
+function called foo so we can say
+x<00:00:28.000><c> comma</c><00:00:28.640><c> y</c><00:00:29.119><c> comma</c><00:00:29.519><c> and</c><00:00:29.679><c> as</c><00:00:29.760><c> many</c><00:00:30.000><c> parameters</c>
+
+00:00:30.550 --> 00:00:30.560 align:start position:0%
+x comma y comma and as many parameters
+ 
+
+00:00:30.560 --> 00:00:32.229 align:start position:0%
+x comma y comma and as many parameters
+as<00:00:30.720><c> you</c><00:00:30.800><c> need</c><00:00:31.039><c> let's</c><00:00:31.199><c> say</c><00:00:31.359><c> that</c><00:00:31.519><c> this</c><00:00:31.760><c> function</c>
+
+00:00:32.229 --> 00:00:32.239 align:start position:0%
+as you need let's say that this function
+ 
+
+00:00:32.239 --> 00:00:34.709 align:start position:0%
+as you need let's say that this function
+simply<00:00:32.640><c> just</c><00:00:32.880><c> multiplies</c><00:00:33.680><c> x</c><00:00:34.000><c> by</c><00:00:34.239><c> y</c><00:00:34.559><c> and</c>
+
+00:00:34.709 --> 00:00:34.719 align:start position:0%
+simply just multiplies x by y and
+ 
+
+00:00:34.719 --> 00:00:36.630 align:start position:0%
+simply just multiplies x by y and
+returns<00:00:35.200><c> that</c><00:00:35.520><c> value</c><00:00:35.920><c> then</c><00:00:36.160><c> when</c><00:00:36.320><c> we're</c>
+
+00:00:36.630 --> 00:00:36.640 align:start position:0%
+returns that value then when we're
+ 
+
+00:00:36.640 --> 00:00:38.549 align:start position:0%
+returns that value then when we're
+calling<00:00:36.960><c> that</c><00:00:37.200><c> function</c><00:00:37.600><c> we</c><00:00:37.760><c> need</c><00:00:37.920><c> to</c><00:00:38.160><c> pass</c>
+
+00:00:38.549 --> 00:00:38.559 align:start position:0%
+calling that function we need to pass
+ 
+
+00:00:38.559 --> 00:00:40.709 align:start position:0%
+calling that function we need to pass
+the<00:00:38.800><c> argument</c><00:00:39.280><c> so</c><00:00:39.440><c> we</c><00:00:39.600><c> can</c><00:00:39.840><c> say</c><00:00:40.160><c> 5</c>
+
+00:00:40.709 --> 00:00:40.719 align:start position:0%
+the argument so we can say 5
+ 
+
+00:00:40.719 --> 00:00:43.350 align:start position:0%
+the argument so we can say 5
+and<00:00:40.960><c> 10</c><00:00:41.360><c> and</c><00:00:41.520><c> we</c><00:00:41.680><c> can</c><00:00:42.000><c> echo</c><00:00:42.320><c> that</c><00:00:42.559><c> out</c><00:00:42.879><c> refresh</c>
+
+00:00:43.350 --> 00:00:43.360 align:start position:0%
+and 10 and we can echo that out refresh
+ 
+
+00:00:43.360 --> 00:00:45.430 align:start position:0%
+and 10 and we can echo that out refresh
+the<00:00:43.440><c> page</c><00:00:43.840><c> we</c><00:00:44.000><c> get</c><00:00:44.160><c> 50.</c><00:00:44.559><c> now</c><00:00:44.800><c> i</c><00:00:44.960><c> mentioned</c>
+
+00:00:45.430 --> 00:00:45.440 align:start position:0%
+the page we get 50. now i mentioned
+ 
+
+00:00:45.440 --> 00:00:47.590 align:start position:0%
+the page we get 50. now i mentioned
+parameters<00:00:46.079><c> and</c><00:00:46.239><c> arguments</c><00:00:46.800><c> parameters</c><00:00:47.440><c> are</c>
+
+00:00:47.590 --> 00:00:47.600 align:start position:0%
+parameters and arguments parameters are
+ 
+
+00:00:47.600 --> 00:00:48.709 align:start position:0%
+parameters and arguments parameters are
+these<00:00:47.920><c> x</c><00:00:48.160><c> and</c><00:00:48.320><c> y</c>
+
+00:00:48.709 --> 00:00:48.719 align:start position:0%
+these x and y
+ 
+
+00:00:48.719 --> 00:00:50.549 align:start position:0%
+these x and y
+here<00:00:49.039><c> when</c><00:00:49.200><c> they</c><00:00:49.360><c> are</c><00:00:49.520><c> defined</c><00:00:50.079><c> within</c><00:00:50.399><c> the</c>
+
+00:00:50.549 --> 00:00:50.559 align:start position:0%
+here when they are defined within the
+ 
+
+00:00:50.559 --> 00:00:52.470 align:start position:0%
+here when they are defined within the
+function<00:00:50.879><c> definition</c><00:00:51.520><c> so</c><00:00:51.680><c> we</c><00:00:51.920><c> call</c><00:00:52.239><c> these</c>
+
+00:00:52.470 --> 00:00:52.480 align:start position:0%
+function definition so we call these
+ 
+
+00:00:52.480 --> 00:00:54.630 align:start position:0%
+function definition so we call these
+parameters<00:00:53.120><c> the</c><00:00:53.280><c> arguments</c><00:00:53.840><c> are</c><00:00:54.000><c> the</c><00:00:54.160><c> actual</c>
+
+00:00:54.630 --> 00:00:54.640 align:start position:0%
+parameters the arguments are the actual
+ 
+
+00:00:54.640 --> 00:00:56.869 align:start position:0%
+parameters the arguments are the actual
+values<00:00:55.120><c> that</c><00:00:55.360><c> we</c><00:00:55.600><c> pass</c><00:00:55.920><c> to</c><00:00:56.079><c> the</c><00:00:56.239><c> function</c><00:00:56.640><c> for</c>
+
+00:00:56.869 --> 00:00:56.879 align:start position:0%
+values that we pass to the function for
+ 
+
+00:00:56.879 --> 00:00:58.709 align:start position:0%
+values that we pass to the function for
+those<00:00:57.199><c> parameters</c><00:00:57.840><c> so</c><00:00:58.079><c> in</c><00:00:58.160><c> this</c><00:00:58.399><c> case</c>
+
+00:00:58.709 --> 00:00:58.719 align:start position:0%
+those parameters so in this case
+ 
+
+00:00:58.719 --> 00:01:01.510 align:start position:0%
+those parameters so in this case
+x<00:00:58.879><c> and</c><00:00:59.039><c> y</c><00:00:59.359><c> are</c><00:00:59.520><c> the</c><00:00:59.680><c> parameters</c><00:01:00.399><c> and</c><00:01:00.640><c> 5</c><00:01:00.960><c> and</c><00:01:01.199><c> 10</c>
+
+00:01:01.510 --> 00:01:01.520 align:start position:0%
+x and y are the parameters and 5 and 10
+ 
+
+00:01:01.520 --> 00:01:03.189 align:start position:0%
+x and y are the parameters and 5 and 10
+are<00:01:01.680><c> the</c><00:01:01.840><c> arguments</c><00:01:02.399><c> that</c><00:01:02.559><c> are</c><00:01:02.640><c> being</c><00:01:02.879><c> passed</c>
+
+00:01:03.189 --> 00:01:03.199 align:start position:0%
+are the arguments that are being passed
+ 
+
+00:01:03.199 --> 00:01:05.109 align:start position:0%
+are the arguments that are being passed
+just<00:01:03.440><c> like</c><00:01:03.600><c> you</c><00:01:03.760><c> were</c><00:01:04.000><c> able</c><00:01:04.239><c> to</c><00:01:04.400><c> type</c><00:01:04.720><c> hint</c><00:01:04.960><c> the</c>
+
+00:01:05.109 --> 00:01:05.119 align:start position:0%
+just like you were able to type hint the
+ 
+
+00:01:05.119 --> 00:01:07.429 align:start position:0%
+just like you were able to type hint the
+return<00:01:05.519><c> values</c><00:01:06.000><c> you're</c><00:01:06.240><c> also</c><00:01:06.560><c> able</c><00:01:06.799><c> to</c><00:01:07.040><c> type</c>
+
+00:01:07.429 --> 00:01:07.439 align:start position:0%
+return values you're also able to type
+ 
+
+00:01:07.439 --> 00:01:09.750 align:start position:0%
+return values you're also able to type
+in<00:01:07.600><c> the</c><00:01:07.760><c> parameters</c><00:01:08.400><c> so</c><00:01:08.640><c> we</c><00:01:08.720><c> can</c><00:01:09.040><c> say</c><00:01:09.360><c> that</c><00:01:09.600><c> we</c>
+
+00:01:09.750 --> 00:01:09.760 align:start position:0%
+in the parameters so we can say that we
+ 
+
+00:01:09.760 --> 00:01:10.710 align:start position:0%
+in the parameters so we can say that we
+are<00:01:09.920><c> expecting</c>
+
+00:01:10.710 --> 00:01:10.720 align:start position:0%
+are expecting
+ 
+
+00:01:10.720 --> 00:01:13.350 align:start position:0%
+are expecting
+x<00:01:10.960><c> to</c><00:01:11.119><c> be</c><00:01:11.360><c> integer</c><00:01:11.920><c> and</c><00:01:12.080><c> y</c><00:01:12.400><c> to</c><00:01:12.560><c> the</c><00:01:12.720><c> integer</c><00:01:13.200><c> as</c>
+
+00:01:13.350 --> 00:01:13.360 align:start position:0%
+x to be integer and y to the integer as
+ 
+
+00:01:13.360 --> 00:01:15.270 align:start position:0%
+x to be integer and y to the integer as
+well<00:01:13.600><c> now</c><00:01:13.840><c> if</c><00:01:14.000><c> we</c><00:01:14.240><c> pass</c><00:01:14.560><c> something</c><00:01:14.960><c> like</c>
+
+00:01:15.270 --> 00:01:15.280 align:start position:0%
+well now if we pass something like
+ 
+
+00:01:15.280 --> 00:01:17.510 align:start position:0%
+well now if we pass something like
+float<00:01:15.759><c> or</c><00:01:16.000><c> string</c><00:01:16.560><c> well</c><00:01:16.799><c> this</c><00:01:16.960><c> will</c><00:01:17.200><c> still</c>
+
+00:01:17.510 --> 00:01:17.520 align:start position:0%
+float or string well this will still
+ 
+
+00:01:17.520 --> 00:01:19.429 align:start position:0%
+float or string well this will still
+work<00:01:17.920><c> because</c><00:01:18.159><c> we</c><00:01:18.320><c> are</c><00:01:18.479><c> not</c><00:01:18.720><c> enforcing</c><00:01:19.280><c> the</c>
+
+00:01:19.429 --> 00:01:19.439 align:start position:0%
+work because we are not enforcing the
+ 
+
+00:01:19.439 --> 00:01:21.670 align:start position:0%
+work because we are not enforcing the
+strict<00:01:19.840><c> types</c><00:01:20.240><c> as</c><00:01:20.479><c> mentioned</c><00:01:20.880><c> before</c><00:01:21.360><c> to</c><00:01:21.520><c> do</c>
+
+00:01:21.670 --> 00:01:21.680 align:start position:0%
+strict types as mentioned before to do
+ 
+
+00:01:21.680 --> 00:01:23.830 align:start position:0%
+strict types as mentioned before to do
+that<00:01:21.920><c> we</c><00:01:22.080><c> can</c><00:01:22.240><c> declare</c><00:01:22.720><c> strict</c><00:01:23.119><c> types</c><00:01:23.520><c> and</c><00:01:23.600><c> now</c>
+
+00:01:23.830 --> 00:01:23.840 align:start position:0%
+that we can declare strict types and now
+ 
+
+00:01:23.840 --> 00:01:25.190 align:start position:0%
+that we can declare strict types and now
+we'll<00:01:24.000><c> get</c><00:01:24.159><c> an</c><00:01:24.320><c> error</c><00:01:24.560><c> i</c><00:01:24.720><c> mentioned</c><00:01:25.040><c> this</c>
+
+00:01:25.190 --> 00:01:25.200 align:start position:0%
+we'll get an error i mentioned this
+ 
+
+00:01:25.200 --> 00:01:26.550 align:start position:0%
+we'll get an error i mentioned this
+before<00:01:25.520><c> but</c><00:01:25.759><c> i'll</c><00:01:25.920><c> say</c><00:01:26.080><c> it</c><00:01:26.159><c> again</c><00:01:26.479><c> i</c>
+
+00:01:26.550 --> 00:01:26.560 align:start position:0%
+before but i'll say it again i
+ 
+
+00:01:26.560 --> 00:01:28.550 align:start position:0%
+before but i'll say it again i
+personally<00:01:27.119><c> like</c><00:01:27.360><c> using</c><00:01:27.759><c> strict</c><00:01:28.080><c> types</c><00:01:28.320><c> and</c><00:01:28.479><c> i</c>
+
+00:01:28.550 --> 00:01:28.560 align:start position:0%
+personally like using strict types and i
+ 
+
+00:01:28.560 --> 00:01:30.069 align:start position:0%
+personally like using strict types and i
+highly<00:01:28.880><c> recommend</c><00:01:29.360><c> it</c><00:01:29.520><c> because</c><00:01:29.759><c> when</c><00:01:29.920><c> you</c>
+
+00:01:30.069 --> 00:01:30.079 align:start position:0%
+highly recommend it because when you
+ 
+
+00:01:30.079 --> 00:01:31.990 align:start position:0%
+highly recommend it because when you
+explicitly<00:01:30.720><c> define</c><00:01:31.119><c> the</c><00:01:31.360><c> types</c>
+
+00:01:31.990 --> 00:01:32.000 align:start position:0%
+explicitly define the types
+ 
+
+00:01:32.000 --> 00:01:33.830 align:start position:0%
+explicitly define the types
+you<00:01:32.159><c> basically</c><00:01:32.640><c> know</c><00:01:32.960><c> exactly</c><00:01:33.439><c> what</c><00:01:33.680><c> the</c>
+
+00:01:33.830 --> 00:01:33.840 align:start position:0%
+you basically know exactly what the
+ 
+
+00:01:33.840 --> 00:01:35.510 align:start position:0%
+you basically know exactly what the
+expected<00:01:34.400><c> type</c><00:01:34.720><c> of</c><00:01:34.880><c> arguments</c>
+
+00:01:35.510 --> 00:01:35.520 align:start position:0%
+expected type of arguments
+ 
+
+00:01:35.520 --> 00:01:37.270 align:start position:0%
+expected type of arguments
+are<00:01:35.759><c> and</c><00:01:35.840><c> what</c><00:01:36.000><c> the</c><00:01:36.159><c> expected</c><00:01:36.720><c> type</c><00:01:37.040><c> of</c><00:01:37.119><c> the</c>
+
+00:01:37.270 --> 00:01:37.280 align:start position:0%
+are and what the expected type of the
+ 
+
+00:01:37.280 --> 00:01:38.630 align:start position:0%
+are and what the expected type of the
+return<00:01:37.759><c> value</c><00:01:38.240><c> is</c>
+
+00:01:38.630 --> 00:01:38.640 align:start position:0%
+return value is
+ 
+
+00:01:38.640 --> 00:01:40.789 align:start position:0%
+return value is
+if<00:01:38.799><c> you</c><00:01:38.960><c> want</c><00:01:39.200><c> to</c><00:01:39.439><c> accept</c><00:01:39.920><c> multiple</c><00:01:40.400><c> types</c>
+
+00:01:40.789 --> 00:01:40.799 align:start position:0%
+if you want to accept multiple types
+ 
+
+00:01:40.799 --> 00:01:42.789 align:start position:0%
+if you want to accept multiple types
+thanks<00:01:41.040><c> to</c><00:01:41.200><c> php8</c><00:01:42.079><c> now</c><00:01:42.240><c> we</c><00:01:42.479><c> have</c>
+
+00:01:42.789 --> 00:01:42.799 align:start position:0%
+thanks to php8 now we have
+ 
+
+00:01:42.799 --> 00:01:44.789 align:start position:0%
+thanks to php8 now we have
+union<00:01:43.200><c> types</c><00:01:43.520><c> which</c><00:01:43.759><c> allows</c><00:01:44.079><c> you</c><00:01:44.240><c> to</c><00:01:44.399><c> do</c><00:01:44.560><c> that</c>
+
+00:01:44.789 --> 00:01:44.799 align:start position:0%
+union types which allows you to do that
+ 
+
+00:01:44.799 --> 00:01:46.469 align:start position:0%
+union types which allows you to do that
+and<00:01:44.960><c> we</c><00:01:45.119><c> covered</c><00:01:45.520><c> that</c><00:01:45.759><c> briefly</c><00:01:46.240><c> in</c><00:01:46.320><c> the</c>
+
+00:01:46.469 --> 00:01:46.479 align:start position:0%
+and we covered that briefly in the
+ 
+
+00:01:46.479 --> 00:01:48.550 align:start position:0%
+and we covered that briefly in the
+previous<00:01:46.960><c> lesson</c><00:01:47.360><c> with</c><00:01:47.520><c> the</c><00:01:47.680><c> return</c><00:01:48.079><c> type</c><00:01:48.320><c> so</c>
+
+00:01:48.550 --> 00:01:48.560 align:start position:0%
+previous lesson with the return type so
+ 
+
+00:01:48.560 --> 00:01:50.069 align:start position:0%
+previous lesson with the return type so
+you<00:01:48.640><c> can</c><00:01:48.799><c> do</c><00:01:48.960><c> that</c><00:01:49.119><c> with</c><00:01:49.280><c> the</c><00:01:49.439><c> pipe</c><00:01:49.680><c> character</c>
+
+00:01:50.069 --> 00:01:50.079 align:start position:0%
+you can do that with the pipe character
+ 
+
+00:01:50.079 --> 00:01:51.510 align:start position:0%
+you can do that with the pipe character
+so<00:01:50.240><c> we</c><00:01:50.399><c> can</c><00:01:50.479><c> say</c><00:01:50.640><c> that</c><00:01:50.799><c> we're</c><00:01:51.040><c> expecting</c>
+
+00:01:51.510 --> 00:01:51.520 align:start position:0%
+so we can say that we're expecting
+ 
+
+00:01:51.520 --> 00:01:53.350 align:start position:0%
+so we can say that we're expecting
+either<00:01:51.759><c> integer</c><00:01:52.240><c> or</c><00:01:52.399><c> float</c><00:01:52.799><c> and</c><00:01:52.960><c> we</c><00:01:53.040><c> can</c><00:01:53.200><c> do</c>
+
+00:01:53.350 --> 00:01:53.360 align:start position:0%
+either integer or float and we can do
+ 
+
+00:01:53.360 --> 00:01:54.069 align:start position:0%
+either integer or float and we can do
+the<00:01:53.520><c> same</c><00:01:53.680><c> thing</c>
+
+00:01:54.069 --> 00:01:54.079 align:start position:0%
+the same thing
+ 
+
+00:01:54.079 --> 00:01:55.910 align:start position:0%
+the same thing
+here<00:01:54.479><c> and</c><00:01:54.560><c> this</c><00:01:54.799><c> will</c><00:01:55.040><c> still</c><00:01:55.360><c> fail</c><00:01:55.680><c> because</c>
+
+00:01:55.910 --> 00:01:55.920 align:start position:0%
+here and this will still fail because
+ 
+
+00:01:55.920 --> 00:01:57.749 align:start position:0%
+here and this will still fail because
+we're<00:01:56.159><c> passing</c><00:01:56.640><c> string</c><00:01:57.040><c> here</c><00:01:57.280><c> so</c><00:01:57.439><c> we</c><00:01:57.600><c> can</c>
+
+00:01:57.749 --> 00:01:57.759 align:start position:0%
+we're passing string here so we can
+ 
+
+00:01:57.759 --> 00:01:59.270 align:start position:0%
+we're passing string here so we can
+change<00:01:58.079><c> that</c><00:01:58.320><c> back</c><00:01:58.560><c> to</c><00:01:58.719><c> integer</c>
+
+00:01:59.270 --> 00:01:59.280 align:start position:0%
+change that back to integer
+ 
+
+00:01:59.280 --> 00:02:00.950 align:start position:0%
+change that back to integer
+and<00:01:59.439><c> refresh</c><00:02:00.000><c> and</c><00:02:00.159><c> everything</c><00:02:00.479><c> works</c><00:02:00.799><c> as</c>
+
+00:02:00.950 --> 00:02:00.960 align:start position:0%
+and refresh and everything works as
+ 
+
+00:02:00.960 --> 00:02:02.870 align:start position:0%
+and refresh and everything works as
+expected<00:02:01.520><c> as</c><00:02:01.680><c> i</c><00:02:01.759><c> mentioned</c><00:02:02.079><c> before</c><00:02:02.399><c> i</c><00:02:02.560><c> highly</c>
+
+00:02:02.870 --> 00:02:02.880 align:start position:0%
+expected as i mentioned before i highly
+ 
+
+00:02:02.880 --> 00:02:04.870 align:start position:0%
+expected as i mentioned before i highly
+recommend<00:02:03.280><c> to</c><00:02:03.439><c> use</c><00:02:03.680><c> strict</c><00:02:04.000><c> type</c><00:02:04.320><c> especially</c>
+
+00:02:04.870 --> 00:02:04.880 align:start position:0%
+recommend to use strict type especially
+ 
+
+00:02:04.880 --> 00:02:07.030 align:start position:0%
+recommend to use strict type especially
+when<00:02:05.040><c> you</c><00:02:05.200><c> are</c><00:02:05.360><c> using</c><00:02:05.759><c> union</c><00:02:06.159><c> types</c><00:02:06.560><c> because</c>
+
+00:02:07.030 --> 00:02:07.040 align:start position:0%
+when you are using union types because
+ 
+
+00:02:07.040 --> 00:02:09.589 align:start position:0%
+when you are using union types because
+type<00:02:07.360><c> coercion</c><00:02:08.000><c> can</c><00:02:08.239><c> be</c><00:02:08.399><c> tricky</c><00:02:08.959><c> and</c><00:02:09.200><c> result</c>
+
+00:02:09.589 --> 00:02:09.599 align:start position:0%
+type coercion can be tricky and result
+ 
+
+00:02:09.599 --> 00:02:11.670 align:start position:0%
+type coercion can be tricky and result
+in<00:02:09.759><c> unexpected</c><00:02:10.399><c> values</c><00:02:10.879><c> i'm</c><00:02:11.039><c> going</c><00:02:11.280><c> to</c><00:02:11.440><c> leave</c>
+
+00:02:11.670 --> 00:02:11.680 align:start position:0%
+in unexpected values i'm going to leave
+ 
+
+00:02:11.680 --> 00:02:13.110 align:start position:0%
+in unexpected values i'm going to leave
+the<00:02:11.840><c> link</c><00:02:12.160><c> in</c><00:02:12.239><c> the</c><00:02:12.319><c> description</c><00:02:12.879><c> to</c><00:02:13.040><c> the</c>
+
+00:02:13.110 --> 00:02:13.120 align:start position:0%
+the link in the description to the
+ 
+
+00:02:13.120 --> 00:02:15.030 align:start position:0%
+the link in the description to the
+documentation<00:02:14.000><c> where</c><00:02:14.239><c> you</c><00:02:14.400><c> can</c><00:02:14.560><c> read</c><00:02:14.800><c> more</c>
+
+00:02:15.030 --> 00:02:15.040 align:start position:0%
+documentation where you can read more
+ 
+
+00:02:15.040 --> 00:02:17.030 align:start position:0%
+documentation where you can read more
+about<00:02:15.360><c> it</c><00:02:15.520><c> for</c><00:02:15.760><c> every</c><00:02:16.000><c> parameter</c><00:02:16.560><c> you</c><00:02:16.720><c> need</c><00:02:16.879><c> to</c>
+
+00:02:17.030 --> 00:02:17.040 align:start position:0%
+about it for every parameter you need to
+ 
+
+00:02:17.040 --> 00:02:18.949 align:start position:0%
+about it for every parameter you need to
+pass<00:02:17.360><c> an</c><00:02:17.520><c> argument</c><00:02:18.000><c> otherwise</c><00:02:18.480><c> you</c><00:02:18.640><c> will</c><00:02:18.800><c> get</c>
+
+00:02:18.949 --> 00:02:18.959 align:start position:0%
+pass an argument otherwise you will get
+ 
+
+00:02:18.959 --> 00:02:20.869 align:start position:0%
+pass an argument otherwise you will get
+an<00:02:19.120><c> error</c><00:02:19.440><c> so</c><00:02:19.599><c> for</c><00:02:19.760><c> example</c><00:02:20.160><c> if</c><00:02:20.239><c> we</c><00:02:20.400><c> forgot</c><00:02:20.720><c> to</c>
+
+00:02:20.869 --> 00:02:20.879 align:start position:0%
+an error so for example if we forgot to
+ 
+
+00:02:20.879 --> 00:02:21.750 align:start position:0%
+an error so for example if we forgot to
+pass<00:02:21.120><c> the</c><00:02:21.280><c> second</c>
+
+00:02:21.750 --> 00:02:21.760 align:start position:0%
+pass the second
+ 
+
+00:02:21.760 --> 00:02:23.589 align:start position:0%
+pass the second
+argument<00:02:22.239><c> here</c><00:02:22.560><c> and</c><00:02:22.640><c> we</c><00:02:22.800><c> refresh</c><00:02:23.120><c> the</c><00:02:23.280><c> page</c>
+
+00:02:23.589 --> 00:02:23.599 align:start position:0%
+argument here and we refresh the page
+ 
+
+00:02:23.599 --> 00:02:25.270 align:start position:0%
+argument here and we refresh the page
+we're<00:02:23.840><c> going</c><00:02:24.000><c> to</c><00:02:24.160><c> get</c><00:02:24.319><c> an</c><00:02:24.480><c> error</c><00:02:24.800><c> you're</c><00:02:25.040><c> able</c>
+
+00:02:25.270 --> 00:02:25.280 align:start position:0%
+we're going to get an error you're able
+ 
+
+00:02:25.280 --> 00:02:27.190 align:start position:0%
+we're going to get an error you're able
+to<00:02:25.440><c> set</c><00:02:25.680><c> the</c><00:02:25.760><c> defaults</c><00:02:26.239><c> of</c><00:02:26.400><c> the</c><00:02:26.480><c> parameters</c><00:02:27.040><c> so</c>
+
+00:02:27.190 --> 00:02:27.200 align:start position:0%
+to set the defaults of the parameters so
+ 
+
+00:02:27.200 --> 00:02:28.309 align:start position:0%
+to set the defaults of the parameters so
+you<00:02:27.280><c> can</c><00:02:27.520><c> say</c><00:02:27.680><c> that</c><00:02:28.000><c> y</c>
+
+00:02:28.309 --> 00:02:28.319 align:start position:0%
+you can say that y
+ 
+
+00:02:28.319 --> 00:02:30.550 align:start position:0%
+you can say that y
+by<00:02:28.560><c> default</c><00:02:29.040><c> if</c><00:02:29.200><c> not</c><00:02:29.440><c> passed</c><00:02:29.760><c> in</c><00:02:30.000><c> can</c><00:02:30.160><c> be</c><00:02:30.319><c> set</c>
+
+00:02:30.550 --> 00:02:30.560 align:start position:0%
+by default if not passed in can be set
+ 
+
+00:02:30.560 --> 00:02:31.750 align:start position:0%
+by default if not passed in can be set
+to<00:02:30.720><c> 10</c><00:02:31.040><c> for</c><00:02:31.200><c> example</c>
+
+00:02:31.750 --> 00:02:31.760 align:start position:0%
+to 10 for example
+ 
+
+00:02:31.760 --> 00:02:33.270 align:start position:0%
+to 10 for example
+and<00:02:31.840><c> now</c><00:02:32.080><c> when</c><00:02:32.239><c> we</c><00:02:32.400><c> refresh</c><00:02:32.800><c> the</c><00:02:32.879><c> page</c>
+
+00:02:33.270 --> 00:02:33.280 align:start position:0%
+and now when we refresh the page
+ 
+
+00:02:33.280 --> 00:02:34.869 align:start position:0%
+and now when we refresh the page
+everything<00:02:33.760><c> is</c><00:02:33.840><c> still</c><00:02:34.080><c> working</c><00:02:34.480><c> you</c><00:02:34.640><c> could</c>
+
+00:02:34.869 --> 00:02:34.879 align:start position:0%
+everything is still working you could
+ 
+
+00:02:34.879 --> 00:02:37.030 align:start position:0%
+everything is still working you could
+assign<00:02:35.280><c> scalar</c><00:02:35.760><c> array</c><00:02:36.160><c> and</c><00:02:36.239><c> null</c><00:02:36.480><c> values</c><00:02:36.959><c> as</c>
+
+00:02:37.030 --> 00:02:37.040 align:start position:0%
+assign scalar array and null values as
+ 
+
+00:02:37.040 --> 00:02:39.350 align:start position:0%
+assign scalar array and null values as
+defaults<00:02:37.599><c> it</c><00:02:37.760><c> cannot</c><00:02:38.080><c> be</c><00:02:38.239><c> a</c><00:02:38.319><c> function</c><00:02:38.800><c> call</c><00:02:39.120><c> or</c>
+
+00:02:39.350 --> 00:02:39.360 align:start position:0%
+defaults it cannot be a function call or
+ 
+
+00:02:39.360 --> 00:02:41.030 align:start position:0%
+defaults it cannot be a function call or
+it<00:02:39.440><c> cannot</c><00:02:39.760><c> be</c><00:02:39.920><c> an</c><00:02:40.080><c> object</c><00:02:40.640><c> or</c>
+
+00:02:41.030 --> 00:02:41.040 align:start position:0%
+it cannot be an object or
+ 
+
+00:02:41.040 --> 00:02:42.630 align:start position:0%
+it cannot be an object or
+things<00:02:41.280><c> like</c><00:02:41.440><c> that</c><00:02:41.599><c> it</c><00:02:41.760><c> has</c><00:02:41.920><c> to</c><00:02:42.000><c> be</c><00:02:42.160><c> a</c><00:02:42.239><c> constant</c>
+
+00:02:42.630 --> 00:02:42.640 align:start position:0%
+things like that it has to be a constant
+ 
+
+00:02:42.640 --> 00:02:44.470 align:start position:0%
+things like that it has to be a constant
+expression<00:02:43.120><c> another</c><00:02:43.440><c> thing</c><00:02:43.599><c> to</c><00:02:43.840><c> note</c><00:02:44.080><c> is</c><00:02:44.239><c> that</c>
+
+00:02:44.470 --> 00:02:44.480 align:start position:0%
+expression another thing to note is that
+ 
+
+00:02:44.480 --> 00:02:46.470 align:start position:0%
+expression another thing to note is that
+optional<00:02:44.879><c> parameters</c><00:02:45.519><c> must</c><00:02:45.760><c> be</c><00:02:45.920><c> defined</c>
+
+00:02:46.470 --> 00:02:46.480 align:start position:0%
+optional parameters must be defined
+ 
+
+00:02:46.480 --> 00:02:48.869 align:start position:0%
+optional parameters must be defined
+after<00:02:46.879><c> any</c><00:02:47.200><c> non-optional</c><00:02:47.920><c> parameters</c><00:02:48.560><c> so</c><00:02:48.720><c> you</c>
+
+00:02:48.869 --> 00:02:48.879 align:start position:0%
+after any non-optional parameters so you
+ 
+
+00:02:48.879 --> 00:02:50.949 align:start position:0%
+after any non-optional parameters so you
+cannot<00:02:49.120><c> do</c><00:02:49.280><c> something</c><00:02:49.680><c> like</c><00:02:49.920><c> have</c><00:02:50.080><c> a</c><00:02:50.160><c> required</c>
+
+00:02:50.949 --> 00:02:50.959 align:start position:0%
+cannot do something like have a required
+ 
+
+00:02:50.959 --> 00:02:52.710 align:start position:0%
+cannot do something like have a required
+parameter<00:02:51.599><c> and</c><00:02:51.680><c> then</c><00:02:51.840><c> have</c><00:02:52.000><c> an</c><00:02:52.239><c> optional</c>
+
+00:02:52.710 --> 00:02:52.720 align:start position:0%
+parameter and then have an optional
+ 
+
+00:02:52.720 --> 00:02:54.949 align:start position:0%
+parameter and then have an optional
+parameter<00:02:53.280><c> and</c><00:02:53.440><c> then</c><00:02:53.599><c> have</c><00:02:53.840><c> another</c><00:02:54.319><c> required</c>
+
+00:02:54.949 --> 00:02:54.959 align:start position:0%
+parameter and then have another required
+ 
+
+00:02:54.959 --> 00:02:56.869 align:start position:0%
+parameter and then have another required
+parameter<00:02:55.599><c> this</c><00:02:55.760><c> is</c><00:02:55.920><c> not</c><00:02:56.080><c> going</c><00:02:56.239><c> to</c><00:02:56.400><c> work</c><00:02:56.720><c> you</c>
+
+00:02:56.869 --> 00:02:56.879 align:start position:0%
+parameter this is not going to work you
+ 
+
+00:02:56.879 --> 00:02:59.030 align:start position:0%
+parameter this is not going to work you
+have<00:02:57.040><c> to</c><00:02:57.120><c> have</c><00:02:57.360><c> your</c><00:02:57.680><c> optional</c><00:02:58.239><c> parameters</c>
+
+00:02:59.030 --> 00:02:59.040 align:start position:0%
+have to have your optional parameters
+ 
+
+00:02:59.040 --> 00:03:01.030 align:start position:0%
+have to have your optional parameters
+after<00:02:59.440><c> all</c><00:02:59.599><c> the</c><00:02:59.760><c> required</c><00:03:00.319><c> parameters</c>
+
+00:03:01.030 --> 00:03:01.040 align:start position:0%
+after all the required parameters
+ 
+
+00:03:01.040 --> 00:03:03.030 align:start position:0%
+after all the required parameters
+arguments<00:03:01.519><c> by</c><00:03:01.680><c> default</c><00:03:02.239><c> are</c><00:03:02.400><c> passed</c><00:03:02.720><c> by</c>
+
+00:03:03.030 --> 00:03:03.040 align:start position:0%
+arguments by default are passed by
+ 
+
+00:03:03.040 --> 00:03:04.550 align:start position:0%
+arguments by default are passed by
+value<00:03:03.440><c> and</c><00:03:03.519><c> you</c><00:03:03.680><c> could</c><00:03:03.920><c> change</c><00:03:04.239><c> that</c><00:03:04.480><c> and</c>
+
+00:03:04.550 --> 00:03:04.560 align:start position:0%
+value and you could change that and
+ 
+
+00:03:04.560 --> 00:03:07.110 align:start position:0%
+value and you could change that and
+specify<00:03:05.120><c> to</c><00:03:05.360><c> pass</c><00:03:05.680><c> by</c><00:03:05.920><c> reference</c><00:03:06.480><c> instead</c><00:03:06.959><c> in</c>
+
+00:03:07.110 --> 00:03:07.120 align:start position:0%
+specify to pass by reference instead in
+ 
+
+00:03:07.120 --> 00:03:08.470 align:start position:0%
+specify to pass by reference instead in
+this<00:03:07.360><c> example</c><00:03:07.920><c> function</c>
+
+00:03:08.470 --> 00:03:08.480 align:start position:0%
+this example function
+ 
+
+00:03:08.480 --> 00:03:10.470 align:start position:0%
+this example function
+foo<00:03:08.800><c> accepts</c><00:03:09.200><c> two</c><00:03:09.440><c> arguments</c><00:03:10.000><c> and</c><00:03:10.159><c> if</c><00:03:10.319><c> the</c>
+
+00:03:10.470 --> 00:03:10.480 align:start position:0%
+foo accepts two arguments and if the
+ 
+
+00:03:10.480 --> 00:03:12.710 align:start position:0%
+foo accepts two arguments and if the
+first<00:03:10.800><c> argument</c><00:03:11.360><c> is</c><00:03:11.599><c> an</c><00:03:11.760><c> even</c><00:03:12.000><c> number</c><00:03:12.400><c> then</c><00:03:12.640><c> it</c>
+
+00:03:12.710 --> 00:03:12.720 align:start position:0%
+first argument is an even number then it
+ 
+
+00:03:12.720 --> 00:03:13.830 align:start position:0%
+first argument is an even number then it
+divides<00:03:13.200><c> by</c><00:03:13.519><c> two</c>
+
+00:03:13.830 --> 00:03:13.840 align:start position:0%
+divides by two
+ 
+
+00:03:13.840 --> 00:03:15.430 align:start position:0%
+divides by two
+otherwise<00:03:14.239><c> it</c><00:03:14.319><c> multiplies</c><00:03:14.959><c> the</c><00:03:15.120><c> first</c>
+
+00:03:15.430 --> 00:03:15.440 align:start position:0%
+otherwise it multiplies the first
+ 
+
+00:03:15.440 --> 00:03:17.110 align:start position:0%
+otherwise it multiplies the first
+argument<00:03:15.840><c> with</c><00:03:16.000><c> the</c><00:03:16.159><c> second</c><00:03:16.480><c> argument</c><00:03:16.959><c> by</c>
+
+00:03:17.110 --> 00:03:17.120 align:start position:0%
+argument with the second argument by
+ 
+
+00:03:17.120 --> 00:03:18.790 align:start position:0%
+argument with the second argument by
+default<00:03:17.440><c> when</c><00:03:17.599><c> you</c><00:03:17.840><c> pass</c><00:03:18.080><c> the</c><00:03:18.239><c> arguments</c>
+
+00:03:18.790 --> 00:03:18.800 align:start position:0%
+default when you pass the arguments
+ 
+
+00:03:18.800 --> 00:03:20.710 align:start position:0%
+default when you pass the arguments
+they're<00:03:19.040><c> passed</c><00:03:19.360><c> by</c><00:03:19.599><c> value</c><00:03:20.080><c> so</c><00:03:20.319><c> this</c><00:03:20.560><c> is</c>
+
+00:03:20.710 --> 00:03:20.720 align:start position:0%
+they're passed by value so this is
+ 
+
+00:03:20.720 --> 00:03:23.750 align:start position:0%
+they're passed by value so this is
+evaluated<00:03:21.360><c> to</c><00:03:21.599><c> 6</c><00:03:21.920><c> and</c><00:03:22.159><c> 6</c><00:03:22.480><c> is</c><00:03:22.720><c> passed</c><00:03:23.120><c> by</c><00:03:23.280><c> value</c>
+
+00:03:23.750 --> 00:03:23.760 align:start position:0%
+evaluated to 6 and 6 is passed by value
+ 
+
+00:03:23.760 --> 00:03:24.630 align:start position:0%
+evaluated to 6 and 6 is passed by value
+if<00:03:23.920><c> you</c><00:03:24.159><c> change</c>
+
+00:03:24.630 --> 00:03:24.640 align:start position:0%
+if you change
+ 
+
+00:03:24.640 --> 00:03:26.630 align:start position:0%
+if you change
+x<00:03:24.959><c> here</c><00:03:25.200><c> like</c><00:03:25.440><c> we're</c><00:03:25.599><c> doing</c><00:03:25.920><c> it</c><00:03:26.080><c> right</c><00:03:26.319><c> we're</c>
+
+00:03:26.630 --> 00:03:26.640 align:start position:0%
+x here like we're doing it right we're
+ 
+
+00:03:26.640 --> 00:03:29.509 align:start position:0%
+x here like we're doing it right we're
+saying<00:03:27.040><c> x</c><00:03:27.360><c> equals</c><00:03:27.760><c> to</c><00:03:28.000><c> x</c><00:03:28.239><c> divided</c><00:03:28.720><c> by</c><00:03:28.959><c> 2</c><00:03:29.200><c> so</c>
+
+00:03:29.509 --> 00:03:29.519 align:start position:0%
+saying x equals to x divided by 2 so
+ 
+
+00:03:29.519 --> 00:03:32.070 align:start position:0%
+saying x equals to x divided by 2 so
+x<00:03:29.760><c> now</c><00:03:30.000><c> becomes</c><00:03:30.560><c> 3.</c><00:03:30.959><c> it</c><00:03:31.120><c> does</c><00:03:31.280><c> not</c><00:03:31.519><c> affect</c><00:03:31.920><c> the</c>
+
+00:03:32.070 --> 00:03:32.080 align:start position:0%
+x now becomes 3. it does not affect the
+ 
+
+00:03:32.080 --> 00:03:33.830 align:start position:0%
+x now becomes 3. it does not affect the
+original<00:03:32.560><c> variable</c><00:03:32.959><c> we</c><00:03:33.120><c> see</c><00:03:33.360><c> here</c><00:03:33.599><c> that</c><00:03:33.760><c> the</c>
+
+00:03:33.830 --> 00:03:33.840 align:start position:0%
+original variable we see here that the
+ 
+
+00:03:33.840 --> 00:03:34.550 align:start position:0%
+original variable we see here that the
+variable<00:03:34.319><c> a</c>
+
+00:03:34.550 --> 00:03:34.560 align:start position:0%
+variable a
+ 
+
+00:03:34.560 --> 00:03:36.470 align:start position:0%
+variable a
+is<00:03:34.720><c> still</c><00:03:35.040><c> six</c><00:03:35.360><c> it</c><00:03:35.519><c> could</c><00:03:35.680><c> add</c><00:03:35.840><c> them</c><00:03:36.080><c> percent</c>
+
+00:03:36.470 --> 00:03:36.480 align:start position:0%
+is still six it could add them percent
+ 
+
+00:03:36.480 --> 00:03:38.470 align:start position:0%
+is still six it could add them percent
+here<00:03:36.879><c> and</c><00:03:37.040><c> now</c><00:03:37.280><c> this</c><00:03:37.519><c> indicates</c><00:03:38.000><c> that</c><00:03:38.159><c> we're</c>
+
+00:03:38.470 --> 00:03:38.480 align:start position:0%
+here and now this indicates that we're
+ 
+
+00:03:38.480 --> 00:03:40.710 align:start position:0%
+here and now this indicates that we're
+passing<00:03:38.959><c> the</c><00:03:39.200><c> argument</c><00:03:39.680><c> here</c><00:03:39.920><c> by</c><00:03:40.159><c> reference</c>
+
+00:03:40.710 --> 00:03:40.720 align:start position:0%
+passing the argument here by reference
+ 
+
+00:03:40.720 --> 00:03:42.390 align:start position:0%
+passing the argument here by reference
+so<00:03:40.959><c> in</c><00:03:41.040><c> this</c><00:03:41.200><c> case</c><00:03:41.440><c> when</c><00:03:41.599><c> we're</c><00:03:41.840><c> passing</c>
+
+00:03:42.390 --> 00:03:42.400 align:start position:0%
+so in this case when we're passing
+ 
+
+00:03:42.400 --> 00:03:45.270 align:start position:0%
+so in this case when we're passing
+a<00:03:42.799><c> instead</c><00:03:43.120><c> of</c><00:03:43.280><c> passing</c><00:03:43.680><c> the</c><00:03:43.920><c> value</c><00:03:44.720><c> six</c><00:03:45.040><c> we're</c>
+
+00:03:45.270 --> 00:03:45.280 align:start position:0%
+a instead of passing the value six we're
+ 
+
+00:03:45.280 --> 00:03:47.509 align:start position:0%
+a instead of passing the value six we're
+passing<00:03:45.680><c> the</c><00:03:45.920><c> reference</c><00:03:46.400><c> to</c><00:03:46.560><c> the</c><00:03:46.720><c> variable</c><00:03:47.200><c> a</c>
+
+00:03:47.509 --> 00:03:47.519 align:start position:0%
+passing the reference to the variable a
+ 
+
+00:03:47.519 --> 00:03:49.190 align:start position:0%
+passing the reference to the variable a
+so<00:03:47.680><c> right</c><00:03:47.840><c> now</c><00:03:48.080><c> if</c><00:03:48.239><c> we</c><00:03:48.319><c> refresh</c><00:03:48.799><c> we're</c><00:03:49.040><c> still</c>
+
+00:03:49.190 --> 00:03:49.200 align:start position:0%
+so right now if we refresh we're still
+ 
+
+00:03:49.200 --> 00:03:51.670 align:start position:0%
+so right now if we refresh we're still
+going<00:03:49.440><c> to</c><00:03:49.599><c> get</c><00:03:49.840><c> 21</c><00:03:50.480><c> but</c><00:03:50.720><c> as</c><00:03:50.879><c> you</c><00:03:51.040><c> notice</c><00:03:51.440><c> the</c>
+
+00:03:51.670 --> 00:03:51.680 align:start position:0%
+going to get 21 but as you notice the
+ 
+
+00:03:51.680 --> 00:03:54.070 align:start position:0%
+going to get 21 but as you notice the
+six<00:03:51.920><c> here</c><00:03:52.239><c> change</c><00:03:52.560><c> to</c><00:03:52.799><c> three</c><00:03:53.040><c> so</c><00:03:53.200><c> the</c><00:03:53.439><c> a</c><00:03:53.680><c> is</c><00:03:53.840><c> no</c>
+
+00:03:54.070 --> 00:03:54.080 align:start position:0%
+six here change to three so the a is no
+ 
+
+00:03:54.080 --> 00:03:54.630 align:start position:0%
+six here change to three so the a is no
+longer
+
+00:03:54.630 --> 00:03:54.640 align:start position:0%
+longer
+ 
+
+00:03:54.640 --> 00:03:56.949 align:start position:0%
+longer
+six<00:03:55.040><c> it</c><00:03:55.280><c> now</c><00:03:55.519><c> equals</c><00:03:55.840><c> to</c><00:03:56.080><c> three</c><00:03:56.400><c> because</c><00:03:56.799><c> we</c>
+
+00:03:56.949 --> 00:03:56.959 align:start position:0%
+six it now equals to three because we
+ 
+
+00:03:56.959 --> 00:03:58.869 align:start position:0%
+six it now equals to three because we
+modified<00:03:57.599><c> the</c><00:03:57.760><c> variable</c><00:03:58.319><c> within</c><00:03:58.720><c> the</c>
+
+00:03:58.869 --> 00:03:58.879 align:start position:0%
+modified the variable within the
+ 
+
+00:03:58.879 --> 00:04:00.470 align:start position:0%
+modified the variable within the
+function<00:03:59.360><c> all</c><00:03:59.519><c> right</c><00:03:59.680><c> let's</c><00:03:59.920><c> move</c><00:04:00.159><c> on</c><00:04:00.239><c> to</c><00:04:00.400><c> the</c>
+
+00:04:00.470 --> 00:04:00.480 align:start position:0%
+function all right let's move on to the
+ 
+
+00:04:00.480 --> 00:04:02.070 align:start position:0%
+function all right let's move on to the
+splat<00:04:00.879><c> operator</c><00:04:01.360><c> and</c><00:04:01.519><c> the</c><00:04:01.599><c> periodic</c>
+
+00:04:02.070 --> 00:04:02.080 align:start position:0%
+splat operator and the periodic
+ 
+
+00:04:02.080 --> 00:04:03.670 align:start position:0%
+splat operator and the periodic
+functions<00:04:02.560><c> periodic</c><00:04:03.040><c> functions</c><00:04:03.519><c> are</c>
+
+00:04:03.670 --> 00:04:03.680 align:start position:0%
+functions periodic functions are
+ 
+
+00:04:03.680 --> 00:04:05.030 align:start position:0%
+functions periodic functions are
+functions<00:04:04.159><c> that</c><00:04:04.400><c> accept</c>
+
+00:04:05.030 --> 00:04:05.040 align:start position:0%
+functions that accept
+ 
+
+00:04:05.040 --> 00:04:07.030 align:start position:0%
+functions that accept
+variable<00:04:05.519><c> number</c><00:04:05.840><c> of</c><00:04:06.000><c> arguments</c><00:04:06.640><c> i'm</c><00:04:06.799><c> going</c>
+
+00:04:07.030 --> 00:04:07.040 align:start position:0%
+variable number of arguments i'm going
+ 
+
+00:04:07.040 --> 00:04:09.110 align:start position:0%
+variable number of arguments i'm going
+to<00:04:07.120><c> rename</c><00:04:07.519><c> this</c><00:04:07.760><c> function</c><00:04:08.239><c> to</c><00:04:08.560><c> sum</c>
+
+00:04:09.110 --> 00:04:09.120 align:start position:0%
+to rename this function to sum
+ 
+
+00:04:09.120 --> 00:04:11.429 align:start position:0%
+to rename this function to sum
+and<00:04:09.360><c> remove</c><00:04:09.680><c> the</c><00:04:09.840><c> reference</c><00:04:10.400><c> indicator</c><00:04:11.040><c> here</c>
+
+00:04:11.429 --> 00:04:11.439 align:start position:0%
+and remove the reference indicator here
+ 
+
+00:04:11.439 --> 00:04:12.710 align:start position:0%
+and remove the reference indicator here
+and<00:04:11.680><c> simply</c><00:04:12.159><c> say</c>
+
+00:04:12.710 --> 00:04:12.720 align:start position:0%
+and simply say
+ 
+
+00:04:12.720 --> 00:04:15.750 align:start position:0%
+and simply say
+x<00:04:13.120><c> plus</c><00:04:13.519><c> y</c><00:04:13.920><c> now</c><00:04:14.159><c> if</c><00:04:14.319><c> we</c><00:04:14.480><c> do</c><00:04:14.720><c> this</c><00:04:15.280><c> we're</c><00:04:15.519><c> going</c>
+
+00:04:15.750 --> 00:04:15.760 align:start position:0%
+x plus y now if we do this we're going
+ 
+
+00:04:15.760 --> 00:04:17.749 align:start position:0%
+x plus y now if we do this we're going
+to<00:04:15.840><c> get</c><00:04:16.079><c> 13.</c><00:04:16.639><c> but</c><00:04:16.880><c> right</c><00:04:17.040><c> now</c><00:04:17.199><c> we're</c><00:04:17.440><c> limited</c>
+
+00:04:17.749 --> 00:04:17.759 align:start position:0%
+to get 13. but right now we're limited
+ 
+
+00:04:17.759 --> 00:04:19.509 align:start position:0%
+to get 13. but right now we're limited
+to<00:04:17.919><c> two</c><00:04:18.160><c> arguments</c><00:04:18.639><c> right</c><00:04:18.880><c> i</c><00:04:18.959><c> mean</c><00:04:19.120><c> we</c><00:04:19.280><c> could</c>
+
+00:04:19.509 --> 00:04:19.519 align:start position:0%
+to two arguments right i mean we could
+ 
+
+00:04:19.519 --> 00:04:20.390 align:start position:0%
+to two arguments right i mean we could
+pass<00:04:19.840><c> another</c>
+
+00:04:20.390 --> 00:04:20.400 align:start position:0%
+pass another
+ 
+
+00:04:20.400 --> 00:04:22.469 align:start position:0%
+pass another
+value<00:04:20.880><c> here</c><00:04:21.199><c> like</c><00:04:21.440><c> 50.</c><00:04:21.919><c> it</c><00:04:22.000><c> doesn't</c><00:04:22.240><c> get</c>
+
+00:04:22.469 --> 00:04:22.479 align:start position:0%
+value here like 50. it doesn't get
+ 
+
+00:04:22.479 --> 00:04:24.310 align:start position:0%
+value here like 50. it doesn't get
+included<00:04:22.960><c> in</c><00:04:23.040><c> the</c><00:04:23.199><c> calculation</c><00:04:23.919><c> yes</c><00:04:24.240><c> you</c>
+
+00:04:24.310 --> 00:04:24.320 align:start position:0%
+included in the calculation yes you
+ 
+
+00:04:24.320 --> 00:04:26.150 align:start position:0%
+included in the calculation yes you
+could<00:04:24.479><c> add</c><00:04:24.639><c> another</c><00:04:24.960><c> parameter</c><00:04:25.440><c> definition</c>
+
+00:04:26.150 --> 00:04:26.160 align:start position:0%
+could add another parameter definition
+ 
+
+00:04:26.160 --> 00:04:26.550 align:start position:0%
+could add another parameter definition
+here
+
+00:04:26.550 --> 00:04:26.560 align:start position:0%
+here
+ 
+
+00:04:26.560 --> 00:04:28.550 align:start position:0%
+here
+and<00:04:26.720><c> accept</c><00:04:27.120><c> the</c><00:04:27.280><c> third</c><00:04:27.600><c> parameter</c><00:04:28.240><c> and</c><00:04:28.320><c> then</c>
+
+00:04:28.550 --> 00:04:28.560 align:start position:0%
+and accept the third parameter and then
+ 
+
+00:04:28.560 --> 00:04:30.310 align:start position:0%
+and accept the third parameter and then
+add<00:04:28.720><c> that</c><00:04:28.960><c> in</c><00:04:29.040><c> the</c><00:04:29.199><c> calculation</c><00:04:29.840><c> but</c><00:04:30.000><c> then</c><00:04:30.240><c> you</c>
+
+00:04:30.310 --> 00:04:30.320 align:start position:0%
+add that in the calculation but then you
+ 
+
+00:04:30.320 --> 00:04:32.310 align:start position:0%
+add that in the calculation but then you
+would<00:04:30.479><c> have</c><00:04:30.560><c> to</c><00:04:30.720><c> do</c><00:04:30.880><c> that</c><00:04:31.120><c> for</c><00:04:31.360><c> every</c><00:04:31.840><c> argument</c>
+
+00:04:32.310 --> 00:04:32.320 align:start position:0%
+would have to do that for every argument
+ 
+
+00:04:32.320 --> 00:04:33.110 align:start position:0%
+would have to do that for every argument
+that<00:04:32.479><c> you</c><00:04:32.720><c> pass</c>
+
+00:04:33.110 --> 00:04:33.120 align:start position:0%
+that you pass
+ 
+
+00:04:33.120 --> 00:04:34.710 align:start position:0%
+that you pass
+so<00:04:33.360><c> instead</c><00:04:33.600><c> of</c><00:04:33.759><c> defining</c><00:04:34.240><c> multiple</c>
+
+00:04:34.710 --> 00:04:34.720 align:start position:0%
+so instead of defining multiple
+ 
+
+00:04:34.720 --> 00:04:36.550 align:start position:0%
+so instead of defining multiple
+parameters<00:04:35.280><c> you</c><00:04:35.440><c> can</c><00:04:35.600><c> just</c><00:04:35.840><c> use</c><00:04:36.080><c> the</c><00:04:36.160><c> splat</c>
+
+00:04:36.550 --> 00:04:36.560 align:start position:0%
+parameters you can just use the splat
+ 
+
+00:04:36.560 --> 00:04:38.550 align:start position:0%
+parameters you can just use the splat
+operator<00:04:37.120><c> which</c><00:04:37.360><c> is</c><00:04:37.520><c> dot</c><00:04:37.759><c> dot</c><00:04:38.000><c> dot</c><00:04:38.240><c> and</c><00:04:38.400><c> then</c>
+
+00:04:38.550 --> 00:04:38.560 align:start position:0%
+operator which is dot dot dot and then
+ 
+
+00:04:38.560 --> 00:04:40.230 align:start position:0%
+operator which is dot dot dot and then
+the<00:04:38.720><c> variable</c><00:04:39.120><c> name</c><00:04:39.440><c> and</c><00:04:39.600><c> it</c><00:04:39.680><c> will</c><00:04:39.840><c> capture</c>
+
+00:04:40.230 --> 00:04:40.240 align:start position:0%
+the variable name and it will capture
+ 
+
+00:04:40.240 --> 00:04:41.909 align:start position:0%
+the variable name and it will capture
+the<00:04:40.400><c> arguments</c><00:04:40.880><c> that</c><00:04:41.040><c> are</c><00:04:41.199><c> being</c><00:04:41.520><c> passed</c><00:04:41.759><c> to</c>
+
+00:04:41.909 --> 00:04:41.919 align:start position:0%
+the arguments that are being passed to
+ 
+
+00:04:41.919 --> 00:04:43.749 align:start position:0%
+the arguments that are being passed to
+the<00:04:42.000><c> function</c><00:04:42.479><c> into</c><00:04:42.720><c> an</c><00:04:42.880><c> array</c><00:04:43.280><c> and</c><00:04:43.440><c> numbers</c>
+
+00:04:43.749 --> 00:04:43.759 align:start position:0%
+the function into an array and numbers
+ 
+
+00:04:43.759 --> 00:04:45.590 align:start position:0%
+the function into an array and numbers
+will<00:04:43.919><c> now</c><00:04:44.160><c> be</c><00:04:44.320><c> an</c><00:04:44.479><c> array</c><00:04:44.800><c> containing</c><00:04:45.440><c> all</c>
+
+00:04:45.590 --> 00:04:45.600 align:start position:0%
+will now be an array containing all
+ 
+
+00:04:45.600 --> 00:04:46.469 align:start position:0%
+will now be an array containing all
+those<00:04:45.919><c> arguments</c>
+
+00:04:46.469 --> 00:04:46.479 align:start position:0%
+those arguments
+ 
+
+00:04:46.479 --> 00:04:47.990 align:start position:0%
+those arguments
+so<00:04:46.639><c> now</c><00:04:46.800><c> you</c><00:04:46.880><c> could</c><00:04:47.120><c> do</c><00:04:47.440><c> all</c><00:04:47.600><c> kinds</c><00:04:47.840><c> of</c>
+
+00:04:47.990 --> 00:04:48.000 align:start position:0%
+so now you could do all kinds of
+ 
+
+00:04:48.000 --> 00:04:49.590 align:start position:0%
+so now you could do all kinds of
+calculations<00:04:48.639><c> to</c><00:04:48.800><c> this</c><00:04:49.040><c> because</c><00:04:49.280><c> it's</c><00:04:49.440><c> an</c>
+
+00:04:49.590 --> 00:04:49.600 align:start position:0%
+calculations to this because it's an
+ 
+
+00:04:49.600 --> 00:04:51.030 align:start position:0%
+calculations to this because it's an
+array<00:04:49.919><c> and</c><00:04:50.000><c> you</c><00:04:50.160><c> could</c><00:04:50.320><c> use</c><00:04:50.560><c> bunch</c><00:04:50.880><c> of</c>
+
+00:04:51.030 --> 00:04:51.040 align:start position:0%
+array and you could use bunch of
+ 
+
+00:04:51.040 --> 00:04:51.590 align:start position:0%
+array and you could use bunch of
+built-in
+
+00:04:51.590 --> 00:04:51.600 align:start position:0%
+built-in
+ 
+
+00:04:51.600 --> 00:04:53.510 align:start position:0%
+built-in
+array<00:04:51.919><c> functions</c><00:04:52.400><c> you</c><00:04:52.560><c> could</c><00:04:52.720><c> also</c><00:04:53.040><c> iterate</c>
+
+00:04:53.510 --> 00:04:53.520 align:start position:0%
+array functions you could also iterate
+ 
+
+00:04:53.520 --> 00:04:55.510 align:start position:0%
+array functions you could also iterate
+over<00:04:53.840><c> that</c><00:04:54.080><c> array</c><00:04:54.479><c> and</c><00:04:54.639><c> just</c><00:04:54.800><c> calculate</c><00:04:55.280><c> the</c>
+
+00:04:55.510 --> 00:04:55.520 align:start position:0%
+over that array and just calculate the
+ 
+
+00:04:55.520 --> 00:04:57.590 align:start position:0%
+over that array and just calculate the
+sum<00:04:55.840><c> manually</c><00:04:56.320><c> so</c><00:04:56.479><c> you</c><00:04:56.560><c> could</c><00:04:56.720><c> do</c><00:04:56.960><c> sum</c><00:04:57.280><c> equals</c>
+
+00:04:57.590 --> 00:04:57.600 align:start position:0%
+sum manually so you could do sum equals
+ 
+
+00:04:57.600 --> 00:04:57.990 align:start position:0%
+sum manually so you could do sum equals
+to
+
+00:04:57.990 --> 00:04:58.000 align:start position:0%
+to
+ 
+
+00:04:58.000 --> 00:05:01.670 align:start position:0%
+to
+zero<00:04:58.400><c> and</c><00:04:58.560><c> then</c><00:04:58.800><c> for</c><00:04:59.120><c> each</c><00:04:59.840><c> numbers</c><00:05:00.639><c> as</c><00:05:01.120><c> number</c>
+
+00:05:01.670 --> 00:05:01.680 align:start position:0%
+zero and then for each numbers as number
+ 
+
+00:05:01.680 --> 00:05:04.710 align:start position:0%
+zero and then for each numbers as number
+sum<00:05:02.160><c> plus</c><00:05:02.720><c> equals</c><00:05:03.199><c> to</c><00:05:03.440><c> number</c><00:05:03.840><c> and</c><00:05:04.080><c> return</c>
+
+00:05:04.710 --> 00:05:04.720 align:start position:0%
+sum plus equals to number and return
+ 
+
+00:05:04.720 --> 00:05:07.189 align:start position:0%
+sum plus equals to number and return
+sum<00:05:05.039><c> now</c><00:05:05.199><c> we</c><00:05:05.360><c> can</c><00:05:05.600><c> pass</c><00:05:05.919><c> as</c><00:05:06.080><c> many</c><00:05:06.400><c> arguments</c><00:05:07.039><c> as</c>
+
+00:05:07.189 --> 00:05:07.199 align:start position:0%
+sum now we can pass as many arguments as
+ 
+
+00:05:07.199 --> 00:05:08.710 align:start position:0%
+sum now we can pass as many arguments as
+we<00:05:07.440><c> want</c><00:05:07.759><c> and</c><00:05:07.919><c> we</c><00:05:08.160><c> refresh</c>
+
+00:05:08.710 --> 00:05:08.720 align:start position:0%
+we want and we refresh
+ 
+
+00:05:08.720 --> 00:05:10.469 align:start position:0%
+we want and we refresh
+we<00:05:08.880><c> get</c><00:05:09.120><c> the</c><00:05:09.199><c> correct</c><00:05:09.600><c> value</c><00:05:10.080><c> instead</c><00:05:10.400><c> of</c>
+
+00:05:10.469 --> 00:05:10.479 align:start position:0%
+we get the correct value instead of
+ 
+
+00:05:10.479 --> 00:05:11.909 align:start position:0%
+we get the correct value instead of
+doing<00:05:10.720><c> this</c><00:05:10.880><c> you</c><00:05:11.039><c> could</c><00:05:11.199><c> actually</c><00:05:11.520><c> use</c><00:05:11.759><c> an</c>
+
+00:05:11.909 --> 00:05:11.919 align:start position:0%
+doing this you could actually use an
+ 
+
+00:05:11.919 --> 00:05:13.830 align:start position:0%
+doing this you could actually use an
+array<00:05:12.240><c> built</c><00:05:12.560><c> in</c><00:05:12.720><c> function</c><00:05:13.199><c> to</c><00:05:13.440><c> sum</c><00:05:13.680><c> the</c>
+
+00:05:13.830 --> 00:05:13.840 align:start position:0%
+array built in function to sum the
+ 
+
+00:05:13.840 --> 00:05:15.189 align:start position:0%
+array built in function to sum the
+values<00:05:14.320><c> you</c><00:05:14.479><c> could</c><00:05:14.720><c> call</c>
+
+00:05:15.189 --> 00:05:15.199 align:start position:0%
+values you could call
+ 
+
+00:05:15.199 --> 00:05:17.990 align:start position:0%
+values you could call
+array<00:05:15.919><c> sum</c><00:05:16.400><c> numbers</c><00:05:16.960><c> and</c><00:05:17.120><c> get</c><00:05:17.280><c> rid</c><00:05:17.440><c> of</c><00:05:17.600><c> this</c>
+
+00:05:17.990 --> 00:05:18.000 align:start position:0%
+array sum numbers and get rid of this
+ 
+
+00:05:18.000 --> 00:05:18.790 align:start position:0%
+array sum numbers and get rid of this
+and<00:05:18.160><c> refresh</c>
+
+00:05:18.790 --> 00:05:18.800 align:start position:0%
+and refresh
+ 
+
+00:05:18.800 --> 00:05:20.629 align:start position:0%
+and refresh
+and<00:05:18.960><c> you</c><00:05:19.120><c> get</c><00:05:19.360><c> the</c><00:05:19.440><c> same</c><00:05:19.680><c> value</c><00:05:20.080><c> note</c><00:05:20.320><c> that</c><00:05:20.479><c> the</c>
+
+00:05:20.629 --> 00:05:20.639 align:start position:0%
+and you get the same value note that the
+ 
+
+00:05:20.639 --> 00:05:23.029 align:start position:0%
+and you get the same value note that the
+splat<00:05:20.960><c> operator</c><00:05:21.520><c> can</c><00:05:21.680><c> be</c><00:05:21.840><c> used</c><00:05:22.160><c> after</c><00:05:22.560><c> a</c><00:05:22.720><c> fixed</c>
+
+00:05:23.029 --> 00:05:23.039 align:start position:0%
+splat operator can be used after a fixed
+ 
+
+00:05:23.039 --> 00:05:25.110 align:start position:0%
+splat operator can be used after a fixed
+number<00:05:23.360><c> of</c><00:05:23.520><c> parameters</c><00:05:24.160><c> in</c><00:05:24.320><c> which</c><00:05:24.560><c> case</c><00:05:24.880><c> only</c>
+
+00:05:25.110 --> 00:05:25.120 align:start position:0%
+number of parameters in which case only
+ 
+
+00:05:25.120 --> 00:05:26.629 align:start position:0%
+number of parameters in which case only
+the<00:05:25.280><c> arguments</c><00:05:25.759><c> passed</c><00:05:26.160><c> after</c>
+
+00:05:26.629 --> 00:05:26.639 align:start position:0%
+the arguments passed after
+ 
+
+00:05:26.639 --> 00:05:28.469 align:start position:0%
+the arguments passed after
+that<00:05:26.960><c> will</c><00:05:27.120><c> be</c><00:05:27.360><c> added</c><00:05:27.600><c> to</c><00:05:27.759><c> the</c><00:05:27.919><c> array</c><00:05:28.240><c> what</c><00:05:28.400><c> i</c>
+
+00:05:28.469 --> 00:05:28.479 align:start position:0%
+that will be added to the array what i
+ 
+
+00:05:28.479 --> 00:05:30.150 align:start position:0%
+that will be added to the array what i
+mean<00:05:28.639><c> by</c><00:05:28.800><c> that</c><00:05:29.039><c> is</c><00:05:29.120><c> that</c><00:05:29.280><c> it</c><00:05:29.360><c> could</c><00:05:29.520><c> define</c>
+
+00:05:30.150 --> 00:05:30.160 align:start position:0%
+mean by that is that it could define
+ 
+
+00:05:30.160 --> 00:05:33.590 align:start position:0%
+mean by that is that it could define
+the<00:05:30.320><c> way</c><00:05:30.479><c> we</c><00:05:30.720><c> had</c><00:05:30.880><c> it</c><00:05:31.039><c> before</c><00:05:31.680><c> int</c><00:05:32.160><c> load</c><00:05:32.720><c> x</c><00:05:33.120><c> and</c>
+
+00:05:33.590 --> 00:05:33.600 align:start position:0%
+the way we had it before int load x and
+ 
+
+00:05:33.600 --> 00:05:36.710 align:start position:0%
+the way we had it before int load x and
+float<00:05:34.320><c> y</c><00:05:34.800><c> and</c><00:05:35.199><c> only</c><00:05:35.520><c> after</c><00:05:35.840><c> that</c><00:05:36.160><c> capture</c>
+
+00:05:36.710 --> 00:05:36.720 align:start position:0%
+float y and only after that capture
+ 
+
+00:05:36.720 --> 00:05:38.710 align:start position:0%
+float y and only after that capture
+all<00:05:36.880><c> the</c><00:05:37.039><c> other</c><00:05:37.360><c> arguments</c><00:05:37.840><c> into</c><00:05:38.160><c> the</c><00:05:38.240><c> numbers</c>
+
+00:05:38.710 --> 00:05:38.720 align:start position:0%
+all the other arguments into the numbers
+ 
+
+00:05:38.720 --> 00:05:40.310 align:start position:0%
+all the other arguments into the numbers
+array<00:05:39.039><c> so</c><00:05:39.199><c> now</c><00:05:39.360><c> what's</c><00:05:39.600><c> going</c><00:05:39.759><c> to</c><00:05:39.840><c> happen</c><00:05:40.160><c> is</c>
+
+00:05:40.310 --> 00:05:40.320 align:start position:0%
+array so now what's going to happen is
+ 
+
+00:05:40.320 --> 00:05:41.270 align:start position:0%
+array so now what's going to happen is
+that<00:05:40.560><c> x</c><00:05:40.800><c> and</c><00:05:40.960><c> y</c>
+
+00:05:41.270 --> 00:05:41.280 align:start position:0%
+that x and y
+ 
+
+00:05:41.280 --> 00:05:43.590 align:start position:0%
+that x and y
+will<00:05:41.520><c> equal</c><00:05:41.759><c> to</c><00:05:42.000><c> 6</c><00:05:42.320><c> and</c><00:05:42.479><c> 7</c><00:05:42.880><c> and</c><00:05:43.120><c> everything</c>
+
+00:05:43.590 --> 00:05:43.600 align:start position:0%
+will equal to 6 and 7 and everything
+ 
+
+00:05:43.600 --> 00:05:45.510 align:start position:0%
+will equal to 6 and 7 and everything
+else<00:05:43.840><c> will</c><00:05:44.000><c> be</c><00:05:44.240><c> captured</c><00:05:44.720><c> within</c><00:05:44.960><c> the</c><00:05:45.120><c> numbers</c>
+
+00:05:45.510 --> 00:05:45.520 align:start position:0%
+else will be captured within the numbers
+ 
+
+00:05:45.520 --> 00:05:47.029 align:start position:0%
+else will be captured within the numbers
+array<00:05:45.840><c> so</c><00:05:46.000><c> here</c><00:05:46.160><c> we</c><00:05:46.320><c> could</c><00:05:46.479><c> do</c><00:05:46.720><c> x</c>
+
+00:05:47.029 --> 00:05:47.039 align:start position:0%
+array so here we could do x
+ 
+
+00:05:47.039 --> 00:05:49.909 align:start position:0%
+array so here we could do x
+plus<00:05:47.440><c> y</c><00:05:47.840><c> plus</c><00:05:48.479><c> erase</c><00:05:48.880><c> some</c><00:05:49.120><c> numbers</c><00:05:49.600><c> and</c><00:05:49.759><c> we'll</c>
+
+00:05:49.909 --> 00:05:49.919 align:start position:0%
+plus y plus erase some numbers and we'll
+ 
+
+00:05:49.919 --> 00:05:51.510 align:start position:0%
+plus y plus erase some numbers and we'll
+get<00:05:50.160><c> the</c><00:05:50.320><c> same</c><00:05:50.639><c> result</c><00:05:50.960><c> now</c><00:05:51.120><c> in</c><00:05:51.280><c> real</c>
+
+00:05:51.510 --> 00:05:51.520 align:start position:0%
+get the same result now in real
+ 
+
+00:05:51.520 --> 00:05:52.950 align:start position:0%
+get the same result now in real
+application<00:05:51.919><c> you</c><00:05:52.080><c> would</c><00:05:52.240><c> probably</c><00:05:52.560><c> never</c><00:05:52.800><c> do</c>
+
+00:05:52.950 --> 00:05:52.960 align:start position:0%
+application you would probably never do
+ 
+
+00:05:52.960 --> 00:05:54.550 align:start position:0%
+application you would probably never do
+something<00:05:53.280><c> like</c><00:05:53.440><c> this</c><00:05:53.680><c> in</c><00:05:53.840><c> real</c><00:05:54.080><c> application</c>
+
+00:05:54.550 --> 00:05:54.560 align:start position:0%
+something like this in real application
+ 
+
+00:05:54.560 --> 00:05:55.830 align:start position:0%
+something like this in real application
+you<00:05:54.639><c> would</c><00:05:54.800><c> maybe</c><00:05:55.120><c> do</c><00:05:55.360><c> some</c><00:05:55.520><c> kind</c><00:05:55.680><c> of</c>
+
+00:05:55.830 --> 00:05:55.840 align:start position:0%
+you would maybe do some kind of
+ 
+
+00:05:55.840 --> 00:05:57.110 align:start position:0%
+you would maybe do some kind of
+processing<00:05:56.479><c> with</c><00:05:56.720><c> the</c>
+
+00:05:57.110 --> 00:05:57.120 align:start position:0%
+processing with the
+ 
+
+00:05:57.120 --> 00:05:58.950 align:start position:0%
+processing with the
+arguments<00:05:57.600><c> that</c><00:05:57.759><c> are</c><00:05:57.919><c> being</c><00:05:58.240><c> passed</c><00:05:58.639><c> maybe</c>
+
+00:05:58.950 --> 00:05:58.960 align:start position:0%
+arguments that are being passed maybe
+ 
+
+00:05:58.960 --> 00:06:00.230 align:start position:0%
+arguments that are being passed maybe
+you<00:05:59.039><c> would</c><00:05:59.280><c> iterate</c><00:05:59.680><c> over</c><00:05:59.919><c> them</c>
+
+00:06:00.230 --> 00:06:00.240 align:start position:0%
+you would iterate over them
+ 
+
+00:06:00.240 --> 00:06:02.309 align:start position:0%
+you would iterate over them
+perform<00:06:00.720><c> some</c><00:06:01.039><c> checks</c><00:06:01.360><c> some</c><00:06:01.600><c> processing</c><00:06:02.160><c> and</c>
+
+00:06:02.309 --> 00:06:02.319 align:start position:0%
+perform some checks some processing and
+ 
+
+00:06:02.319 --> 00:06:03.830 align:start position:0%
+perform some checks some processing and
+only<00:06:02.639><c> then</c><00:06:03.120><c> do</c><00:06:03.360><c> your</c>
+
+00:06:03.830 --> 00:06:03.840 align:start position:0%
+only then do your
+ 
+
+00:06:03.840 --> 00:06:05.670 align:start position:0%
+only then do your
+calculations<00:06:04.639><c> but</c><00:06:04.800><c> this</c><00:06:05.039><c> is</c><00:06:05.120><c> just</c><00:06:05.360><c> to</c><00:06:05.520><c> show</c>
+
+00:06:05.670 --> 00:06:05.680 align:start position:0%
+calculations but this is just to show
+ 
+
+00:06:05.680 --> 00:06:07.510 align:start position:0%
+calculations but this is just to show
+you<00:06:05.840><c> how</c><00:06:06.080><c> it</c><00:06:06.160><c> works</c><00:06:06.479><c> you</c><00:06:06.639><c> could</c><00:06:06.880><c> also</c><00:06:07.199><c> type</c>
+
+00:06:07.510 --> 00:06:07.520 align:start position:0%
+you how it works you could also type
+ 
+
+00:06:07.520 --> 00:06:09.189 align:start position:0%
+you how it works you could also type
+hint<00:06:07.840><c> all</c><00:06:08.000><c> the</c><00:06:08.240><c> arguments</c><00:06:08.639><c> that</c><00:06:08.800><c> are</c><00:06:08.960><c> being</c>
+
+00:06:09.189 --> 00:06:09.199 align:start position:0%
+hint all the arguments that are being
+ 
+
+00:06:09.199 --> 00:06:11.110 align:start position:0%
+hint all the arguments that are being
+passed<00:06:09.520><c> right</c><00:06:09.759><c> now</c><00:06:10.000><c> we</c><00:06:10.160><c> can</c><00:06:10.400><c> pass</c><00:06:10.720><c> this</c><00:06:10.960><c> as</c>
+
+00:06:11.110 --> 00:06:11.120 align:start position:0%
+passed right now we can pass this as
+ 
+
+00:06:11.120 --> 00:06:13.029 align:start position:0%
+passed right now we can pass this as
+strings<00:06:11.680><c> and</c><00:06:11.840><c> it</c><00:06:11.919><c> will</c><00:06:12.160><c> still</c><00:06:12.400><c> work</c><00:06:12.639><c> we're</c><00:06:12.880><c> not</c>
+
+00:06:13.029 --> 00:06:13.039 align:start position:0%
+strings and it will still work we're not
+ 
+
+00:06:13.039 --> 00:06:14.629 align:start position:0%
+strings and it will still work we're not
+going<00:06:13.280><c> to</c><00:06:13.360><c> get</c><00:06:13.520><c> any</c><00:06:13.840><c> errors</c><00:06:14.160><c> even</c><00:06:14.400><c> though</c><00:06:14.560><c> we</c>
+
+00:06:14.629 --> 00:06:14.639 align:start position:0%
+going to get any errors even though we
+ 
+
+00:06:14.639 --> 00:06:16.629 align:start position:0%
+going to get any errors even though we
+are<00:06:14.800><c> in</c><00:06:14.960><c> strict</c><00:06:15.280><c> mode</c><00:06:15.600><c> you</c><00:06:15.759><c> could</c><00:06:16.000><c> type</c><00:06:16.319><c> in</c><00:06:16.479><c> the</c>
+
+00:06:16.629 --> 00:06:16.639 align:start position:0%
+are in strict mode you could type in the
+ 
+
+00:06:16.639 --> 00:06:18.150 align:start position:0%
+are in strict mode you could type in the
+numbers<00:06:17.120><c> here</c><00:06:17.360><c> the</c><00:06:17.520><c> same</c><00:06:17.759><c> way</c>
+
+00:06:18.150 --> 00:06:18.160 align:start position:0%
+numbers here the same way
+ 
+
+00:06:18.160 --> 00:06:20.629 align:start position:0%
+numbers here the same way
+hint<00:06:18.639><c> or</c><00:06:18.880><c> float</c><00:06:19.280><c> and</c><00:06:19.440><c> now</c><00:06:19.759><c> all</c><00:06:20.000><c> the</c><00:06:20.160><c> arguments</c>
+
+00:06:20.629 --> 00:06:20.639 align:start position:0%
+hint or float and now all the arguments
+ 
+
+00:06:20.639 --> 00:06:22.469 align:start position:0%
+hint or float and now all the arguments
+that<00:06:20.800><c> are</c><00:06:20.960><c> being</c><00:06:21.199><c> passed</c><00:06:21.600><c> and</c><00:06:21.759><c> captured</c><00:06:22.240><c> by</c>
+
+00:06:22.469 --> 00:06:22.479 align:start position:0%
+that are being passed and captured by
+ 
+
+00:06:22.479 --> 00:06:23.830 align:start position:0%
+that are being passed and captured by
+the<00:06:22.639><c> array</c><00:06:23.039><c> have</c><00:06:23.280><c> to</c><00:06:23.440><c> be</c>
+
+00:06:23.830 --> 00:06:23.840 align:start position:0%
+the array have to be
+ 
+
+00:06:23.840 --> 00:06:25.510 align:start position:0%
+the array have to be
+of<00:06:24.080><c> that</c><00:06:24.319><c> type</c><00:06:24.560><c> so</c><00:06:24.720><c> as</c><00:06:24.880><c> you</c><00:06:24.960><c> can</c><00:06:25.120><c> see</c><00:06:25.280><c> it's</c>
+
+00:06:25.510 --> 00:06:25.520 align:start position:0%
+of that type so as you can see it's
+ 
+
+00:06:25.520 --> 00:06:27.510 align:start position:0%
+of that type so as you can see it's
+underlining<00:06:26.160><c> these</c><00:06:26.479><c> two</c><00:06:26.800><c> and</c><00:06:26.960><c> we're</c><00:06:27.199><c> going</c><00:06:27.440><c> to</c>
+
+00:06:27.510 --> 00:06:27.520 align:start position:0%
+underlining these two and we're going to
+ 
+
+00:06:27.520 --> 00:06:29.110 align:start position:0%
+underlining these two and we're going to
+get<00:06:27.680><c> an</c><00:06:27.919><c> error</c><00:06:28.080><c> we'll</c><00:06:28.319><c> have</c><00:06:28.479><c> to</c><00:06:28.639><c> change</c><00:06:28.960><c> this</c>
+
+00:06:29.110 --> 00:06:29.120 align:start position:0%
+get an error we'll have to change this
+ 
+
+00:06:29.120 --> 00:06:31.350 align:start position:0%
+get an error we'll have to change this
+to<00:06:29.360><c> integer</c><00:06:29.840><c> or</c><00:06:30.080><c> float</c><00:06:30.479><c> you</c><00:06:30.560><c> might</c><00:06:30.800><c> be</c><00:06:30.960><c> asking</c>
+
+00:06:31.350 --> 00:06:31.360 align:start position:0%
+to integer or float you might be asking
+ 
+
+00:06:31.360 --> 00:06:33.590 align:start position:0%
+to integer or float you might be asking
+can't<00:06:31.600><c> you</c><00:06:31.759><c> just</c><00:06:32.000><c> use</c><00:06:32.240><c> an</c><00:06:32.400><c> array</c><00:06:32.880><c> and</c><00:06:33.039><c> accept</c>
+
+00:06:33.590 --> 00:06:33.600 align:start position:0%
+can't you just use an array and accept
+ 
+
+00:06:33.600 --> 00:06:33.990 align:start position:0%
+can't you just use an array and accept
+one
+
+00:06:33.990 --> 00:06:34.000 align:start position:0%
+one
+ 
+
+00:06:34.000 --> 00:06:36.150 align:start position:0%
+one
+parameter<00:06:34.720><c> as</c><00:06:34.880><c> an</c><00:06:35.039><c> array</c><00:06:35.520><c> and</c><00:06:35.680><c> just</c><00:06:35.919><c> pass</c>
+
+00:06:36.150 --> 00:06:36.160 align:start position:0%
+parameter as an array and just pass
+ 
+
+00:06:36.160 --> 00:06:38.150 align:start position:0%
+parameter as an array and just pass
+these<00:06:36.400><c> arguments</c><00:06:36.960><c> as</c><00:06:37.120><c> elements</c><00:06:37.600><c> within</c><00:06:38.000><c> an</c>
+
+00:06:38.150 --> 00:06:38.160 align:start position:0%
+these arguments as elements within an
+ 
+
+00:06:38.160 --> 00:06:40.230 align:start position:0%
+these arguments as elements within an
+array<00:06:38.479><c> the</c><00:06:38.560><c> answer</c><00:06:38.880><c> to</c><00:06:39.039><c> that</c><00:06:39.360><c> is</c><00:06:39.520><c> yes</c><00:06:39.919><c> but</c><00:06:40.080><c> the</c>
+
+00:06:40.230 --> 00:06:40.240 align:start position:0%
+array the answer to that is yes but the
+ 
+
+00:06:40.240 --> 00:06:42.550 align:start position:0%
+array the answer to that is yes but the
+splat<00:06:40.560><c> operator</c><00:06:41.120><c> allows</c><00:06:41.520><c> you</c><00:06:41.600><c> to</c><00:06:41.840><c> define</c><00:06:42.240><c> the</c>
+
+00:06:42.550 --> 00:06:42.560 align:start position:0%
+splat operator allows you to define the
+ 
+
+00:06:42.560 --> 00:06:43.189 align:start position:0%
+splat operator allows you to define the
+types
+
+00:06:43.189 --> 00:06:43.199 align:start position:0%
+types
+ 
+
+00:06:43.199 --> 00:06:45.270 align:start position:0%
+types
+of<00:06:43.440><c> each</c><00:06:43.759><c> element</c><00:06:44.160><c> where</c><00:06:44.400><c> in</c><00:06:44.560><c> an</c><00:06:44.720><c> array</c><00:06:45.120><c> you</c>
+
+00:06:45.270 --> 00:06:45.280 align:start position:0%
+of each element where in an array you
+ 
+
+00:06:45.280 --> 00:06:47.590 align:start position:0%
+of each element where in an array you
+cannot<00:06:45.759><c> define</c><00:06:46.160><c> the</c><00:06:46.400><c> type</c><00:06:46.720><c> splat</c><00:06:47.120><c> operator</c>
+
+00:06:47.590 --> 00:06:47.600 align:start position:0%
+cannot define the type splat operator
+ 
+
+00:06:47.600 --> 00:06:50.150 align:start position:0%
+cannot define the type splat operator
+can<00:06:47.840><c> also</c><00:06:48.080><c> be</c><00:06:48.319><c> used</c><00:06:48.560><c> to</c><00:06:48.800><c> unpack</c><00:06:49.360><c> array</c><00:06:49.840><c> into</c>
+
+00:06:50.150 --> 00:06:50.160 align:start position:0%
+can also be used to unpack array into
+ 
+
+00:06:50.160 --> 00:06:51.909 align:start position:0%
+can also be used to unpack array into
+argument<00:06:50.639><c> list</c><00:06:50.960><c> for</c><00:06:51.120><c> example</c><00:06:51.520><c> what</c><00:06:51.680><c> if</c><00:06:51.840><c> you</c>
+
+00:06:51.909 --> 00:06:51.919 align:start position:0%
+argument list for example what if you
+ 
+
+00:06:51.919 --> 00:06:52.629 align:start position:0%
+argument list for example what if you
+had<00:06:52.160><c> these</c>
+
+00:06:52.629 --> 00:06:52.639 align:start position:0%
+had these
+ 
+
+00:06:52.639 --> 00:06:54.790 align:start position:0%
+had these
+in<00:06:52.800><c> an</c><00:06:52.960><c> array</c><00:06:53.360><c> so</c><00:06:53.599><c> let's</c><00:06:53.759><c> say</c><00:06:53.919><c> we</c><00:06:54.160><c> had</c><00:06:54.400><c> numbers</c>
+
+00:06:54.790 --> 00:06:54.800 align:start position:0%
+in an array so let's say we had numbers
+ 
+
+00:06:54.800 --> 00:06:56.790 align:start position:0%
+in an array so let's say we had numbers
+here<00:06:55.120><c> we</c><00:06:55.280><c> cannot</c><00:06:55.680><c> just</c><00:06:55.919><c> pass</c><00:06:56.240><c> this</c><00:06:56.479><c> in</c><00:06:56.639><c> right</c>
+
+00:06:56.790 --> 00:06:56.800 align:start position:0%
+here we cannot just pass this in right
+ 
+
+00:06:56.800 --> 00:06:58.469 align:start position:0%
+here we cannot just pass this in right
+we're<00:06:57.039><c> going</c><00:06:57.199><c> to</c><00:06:57.280><c> get</c><00:06:57.520><c> an</c><00:06:57.680><c> error</c><00:06:58.000><c> because</c>
+
+00:06:58.469 --> 00:06:58.479 align:start position:0%
+we're going to get an error because
+ 
+
+00:06:58.479 --> 00:07:00.230 align:start position:0%
+we're going to get an error because
+this<00:06:58.720><c> is</c><00:06:58.800><c> not</c><00:06:59.039><c> an</c><00:06:59.199><c> integer</c><00:06:59.599><c> or</c><00:06:59.759><c> float</c><00:07:00.080><c> you</c>
+
+00:07:00.230 --> 00:07:00.240 align:start position:0%
+this is not an integer or float you
+ 
+
+00:07:00.240 --> 00:07:01.510 align:start position:0%
+this is not an integer or float you
+could<00:07:00.400><c> actually</c><00:07:00.880><c> unpack</c>
+
+00:07:01.510 --> 00:07:01.520 align:start position:0%
+could actually unpack
+ 
+
+00:07:01.520 --> 00:07:03.670 align:start position:0%
+could actually unpack
+these<00:07:01.919><c> into</c><00:07:02.560><c> separate</c><00:07:03.039><c> arguments</c><00:07:03.520><c> and</c><00:07:03.599><c> you</c>
+
+00:07:03.670 --> 00:07:03.680 align:start position:0%
+these into separate arguments and you
+ 
+
+00:07:03.680 --> 00:07:05.510 align:start position:0%
+these into separate arguments and you
+can<00:07:03.840><c> do</c><00:07:04.000><c> that</c><00:07:04.160><c> by</c><00:07:04.319><c> using</c><00:07:04.560><c> the</c><00:07:04.720><c> splat</c><00:07:05.039><c> operator</c>
+
+00:07:05.510 --> 00:07:05.520 align:start position:0%
+can do that by using the splat operator
+ 
+
+00:07:05.520 --> 00:07:07.350 align:start position:0%
+can do that by using the splat operator
+here<00:07:05.759><c> so</c><00:07:05.919><c> you</c><00:07:06.000><c> can</c><00:07:06.160><c> add</c><00:07:06.400><c> three</c><00:07:06.639><c> dots</c><00:07:06.960><c> here</c><00:07:07.199><c> and</c>
+
+00:07:07.350 --> 00:07:07.360 align:start position:0%
+here so you can add three dots here and
+ 
+
+00:07:07.360 --> 00:07:08.710 align:start position:0%
+here so you can add three dots here and
+what's<00:07:07.599><c> going</c><00:07:07.759><c> to</c><00:07:07.840><c> happen</c><00:07:08.160><c> is</c><00:07:08.319><c> that</c><00:07:08.400><c> it</c><00:07:08.560><c> will</c>
+
+00:07:08.710 --> 00:07:08.720 align:start position:0%
+what's going to happen is that it will
+ 
+
+00:07:08.720 --> 00:07:10.950 align:start position:0%
+what's going to happen is that it will
+pass<00:07:09.120><c> these</c><00:07:09.440><c> as</c><00:07:09.599><c> separate</c><00:07:10.080><c> arguments</c><00:07:10.639><c> so</c><00:07:10.800><c> if</c>
+
+00:07:10.950 --> 00:07:10.960 align:start position:0%
+pass these as separate arguments so if
+ 
+
+00:07:10.960 --> 00:07:12.629 align:start position:0%
+pass these as separate arguments so if
+we<00:07:11.039><c> refresh</c><00:07:11.520><c> we're</c><00:07:11.680><c> going</c><00:07:11.919><c> to</c><00:07:12.000><c> get</c><00:07:12.160><c> the</c><00:07:12.319><c> same</c>
+
+00:07:12.629 --> 00:07:12.639 align:start position:0%
+we refresh we're going to get the same
+ 
+
+00:07:12.639 --> 00:07:13.189 align:start position:0%
+we refresh we're going to get the same
+result
+
+00:07:13.189 --> 00:07:13.199 align:start position:0%
+result
+ 
+
+00:07:13.199 --> 00:07:15.430 align:start position:0%
+result
+note<00:07:13.440><c> that</c><00:07:13.599><c> the</c><00:07:13.759><c> splat</c><00:07:14.240><c> is</c><00:07:14.400><c> not</c><00:07:14.720><c> an</c><00:07:14.880><c> official</c>
+
+00:07:15.430 --> 00:07:15.440 align:start position:0%
+note that the splat is not an official
+ 
+
+00:07:15.440 --> 00:07:17.430 align:start position:0%
+note that the splat is not an official
+name<00:07:15.680><c> of</c><00:07:15.840><c> this</c><00:07:16.080><c> operator</c><00:07:16.720><c> i'm</c><00:07:16.880><c> just</c><00:07:17.120><c> using</c>
+
+00:07:17.430 --> 00:07:17.440 align:start position:0%
+name of this operator i'm just using
+ 
+
+00:07:17.440 --> 00:07:19.430 align:start position:0%
+name of this operator i'm just using
+that<00:07:17.759><c> because</c><00:07:18.080><c> it's</c><00:07:18.319><c> what's</c><00:07:18.639><c> most</c><00:07:18.880><c> commonly</c>
+
+00:07:19.430 --> 00:07:19.440 align:start position:0%
+that because it's what's most commonly
+ 
+
+00:07:19.440 --> 00:07:21.270 align:start position:0%
+that because it's what's most commonly
+used<00:07:19.680><c> but</c><00:07:19.840><c> you</c><00:07:19.919><c> may</c><00:07:20.080><c> have</c><00:07:20.319><c> seen</c><00:07:20.560><c> this</c><00:07:20.800><c> operator</c>
+
+00:07:21.270 --> 00:07:21.280 align:start position:0%
+used but you may have seen this operator
+ 
+
+00:07:21.280 --> 00:07:23.510 align:start position:0%
+used but you may have seen this operator
+being<00:07:21.520><c> called</c><00:07:21.759><c> ellipsis</c><00:07:22.319><c> operator</c><00:07:22.880><c> unpacking</c>
+
+00:07:23.510 --> 00:07:23.520 align:start position:0%
+being called ellipsis operator unpacking
+ 
+
+00:07:23.520 --> 00:07:24.230 align:start position:0%
+being called ellipsis operator unpacking
+operator
+
+00:07:24.230 --> 00:07:24.240 align:start position:0%
+operator
+ 
+
+00:07:24.240 --> 00:07:27.270 align:start position:0%
+operator
+and<00:07:24.400><c> so</c><00:07:24.560><c> on</c><00:07:24.880><c> also</c><00:07:25.280><c> since</c><00:07:25.520><c> php</c><00:07:26.080><c> 7.4</c><00:07:26.880><c> you</c><00:07:27.039><c> could</c>
+
+00:07:27.270 --> 00:07:27.280 align:start position:0%
+and so on also since php 7.4 you could
+ 
+
+00:07:27.280 --> 00:07:29.749 align:start position:0%
+and so on also since php 7.4 you could
+use<00:07:27.599><c> this</c><00:07:27.840><c> operator</c><00:07:28.479><c> to</c><00:07:28.720><c> unpack</c><00:07:29.280><c> arrays</c>
+
+00:07:29.749 --> 00:07:29.759 align:start position:0%
+use this operator to unpack arrays
+ 
+
+00:07:29.759 --> 00:07:31.029 align:start position:0%
+use this operator to unpack arrays
+within<00:07:30.160><c> other</c><00:07:30.479><c> arrays</c>
+
+00:07:31.029 --> 00:07:31.039 align:start position:0%
+within other arrays
+ 
+
+00:07:31.039 --> 00:07:33.029 align:start position:0%
+within other arrays
+which<00:07:31.199><c> can</c><00:07:31.440><c> also</c><00:07:31.680><c> be</c><00:07:31.919><c> referred</c><00:07:32.400><c> to</c><00:07:32.639><c> as</c><00:07:32.880><c> a</c>
+
+00:07:33.029 --> 00:07:33.039 align:start position:0%
+which can also be referred to as a
+ 
+
+00:07:33.039 --> 00:07:34.870 align:start position:0%
+which can also be referred to as a
+spread<00:07:33.440><c> operation</c><00:07:34.080><c> with</c><00:07:34.240><c> that</c><00:07:34.479><c> being</c><00:07:34.720><c> said</c>
+
+00:07:34.870 --> 00:07:34.880 align:start position:0%
+spread operation with that being said
+ 
+
+00:07:34.880 --> 00:07:36.629 align:start position:0%
+spread operation with that being said
+let's<00:07:35.120><c> move</c><00:07:35.360><c> on</c><00:07:35.440><c> to</c><00:07:35.599><c> a</c><00:07:35.680><c> new</c><00:07:35.919><c> feature</c><00:07:36.240><c> that</c><00:07:36.400><c> was</c>
+
+00:07:36.629 --> 00:07:36.639 align:start position:0%
+let's move on to a new feature that was
+ 
+
+00:07:36.639 --> 00:07:38.870 align:start position:0%
+let's move on to a new feature that was
+introduced<00:07:37.120><c> in</c><00:07:37.199><c> php</c><00:07:37.759><c> 8</c><00:07:38.080><c> and</c><00:07:38.160><c> that</c><00:07:38.400><c> is</c><00:07:38.560><c> named</c>
+
+00:07:38.870 --> 00:07:38.880 align:start position:0%
+introduced in php 8 and that is named
+ 
+
+00:07:38.880 --> 00:07:39.589 align:start position:0%
+introduced in php 8 and that is named
+arguments
+
+00:07:39.589 --> 00:07:39.599 align:start position:0%
+arguments
+ 
+
+00:07:39.599 --> 00:07:41.350 align:start position:0%
+arguments
+named<00:07:39.919><c> arguments</c><00:07:40.400><c> allow</c><00:07:40.720><c> you</c><00:07:40.800><c> to</c><00:07:41.039><c> pass</c>
+
+00:07:41.350 --> 00:07:41.360 align:start position:0%
+named arguments allow you to pass
+ 
+
+00:07:41.360 --> 00:07:43.110 align:start position:0%
+named arguments allow you to pass
+arguments<00:07:41.840><c> to</c><00:07:42.000><c> the</c><00:07:42.080><c> function</c><00:07:42.560><c> based</c><00:07:42.880><c> on</c><00:07:42.960><c> the</c>
+
+00:07:43.110 --> 00:07:43.120 align:start position:0%
+arguments to the function based on the
+ 
+
+00:07:43.120 --> 00:07:44.150 align:start position:0%
+arguments to the function based on the
+parameter<00:07:43.680><c> variable</c>
+
+00:07:44.150 --> 00:07:44.160 align:start position:0%
+parameter variable
+ 
+
+00:07:44.160 --> 00:07:46.070 align:start position:0%
+parameter variable
+name<00:07:44.479><c> which</c><00:07:44.720><c> means</c><00:07:44.960><c> that</c><00:07:45.199><c> it</c><00:07:45.360><c> doesn't</c><00:07:45.680><c> have</c><00:07:45.919><c> to</c>
+
+00:07:46.070 --> 00:07:46.080 align:start position:0%
+name which means that it doesn't have to
+ 
+
+00:07:46.080 --> 00:07:47.909 align:start position:0%
+name which means that it doesn't have to
+be<00:07:46.319><c> in</c><00:07:46.560><c> order</c><00:07:46.879><c> what</c><00:07:47.039><c> i</c><00:07:47.120><c> mean</c><00:07:47.280><c> by</c><00:07:47.440><c> that</c><00:07:47.680><c> is</c><00:07:47.759><c> that</c>
+
+00:07:47.909 --> 00:07:47.919 align:start position:0%
+be in order what i mean by that is that
+ 
+
+00:07:47.919 --> 00:07:49.430 align:start position:0%
+be in order what i mean by that is that
+when<00:07:48.080><c> you're</c><00:07:48.319><c> passing</c><00:07:48.800><c> arguments</c><00:07:49.120><c> to</c><00:07:49.280><c> the</c>
+
+00:07:49.430 --> 00:07:49.440 align:start position:0%
+when you're passing arguments to the
+ 
+
+00:07:49.440 --> 00:07:51.510 align:start position:0%
+when you're passing arguments to the
+function<00:07:49.840><c> you</c><00:07:50.000><c> have</c><00:07:50.080><c> to</c><00:07:50.319><c> pass</c><00:07:50.560><c> them</c><00:07:50.800><c> in</c><00:07:51.039><c> order</c>
+
+00:07:51.510 --> 00:07:51.520 align:start position:0%
+function you have to pass them in order
+ 
+
+00:07:51.520 --> 00:07:53.270 align:start position:0%
+function you have to pass them in order
+in<00:07:51.680><c> which</c><00:07:51.919><c> they</c><00:07:52.080><c> were</c><00:07:52.240><c> defined</c><00:07:52.800><c> in</c><00:07:52.960><c> this</c><00:07:53.120><c> case</c>
+
+00:07:53.270 --> 00:07:53.280 align:start position:0%
+in which they were defined in this case
+ 
+
+00:07:53.280 --> 00:07:54.710 align:start position:0%
+in which they were defined in this case
+we're<00:07:53.520><c> defining</c><00:07:54.000><c> the</c><00:07:54.080><c> parameter</c>
+
+00:07:54.710 --> 00:07:54.720 align:start position:0%
+we're defining the parameter
+ 
+
+00:07:54.720 --> 00:07:56.550 align:start position:0%
+we're defining the parameter
+x<00:07:54.879><c> and</c><00:07:55.039><c> parameter</c><00:07:55.599><c> y</c><00:07:55.919><c> and</c><00:07:56.080><c> here</c><00:07:56.319><c> we're</c>
+
+00:07:56.550 --> 00:07:56.560 align:start position:0%
+x and parameter y and here we're
+ 
+
+00:07:56.560 --> 00:07:58.790 align:start position:0%
+x and parameter y and here we're
+checking<00:07:56.960><c> if</c><00:07:57.199><c> x</c><00:07:57.440><c> is</c><00:07:57.599><c> divisible</c><00:07:58.160><c> by</c><00:07:58.400><c> y</c>
+
+00:07:58.790 --> 00:07:58.800 align:start position:0%
+checking if x is divisible by y
+ 
+
+00:07:58.800 --> 00:08:00.790 align:start position:0%
+checking if x is divisible by y
+evenly<00:07:59.280><c> then</c><00:07:59.440><c> divide</c><00:07:59.840><c> it</c><00:08:00.000><c> and</c><00:08:00.160><c> return</c><00:08:00.639><c> it</c>
+
+00:08:00.790 --> 00:08:00.800 align:start position:0%
+evenly then divide it and return it
+ 
+
+00:08:00.800 --> 00:08:02.710 align:start position:0%
+evenly then divide it and return it
+otherwise<00:08:01.280><c> just</c><00:08:01.440><c> return</c><00:08:01.919><c> the</c><00:08:02.080><c> x</c><00:08:02.400><c> and</c><00:08:02.560><c> here</c>
+
+00:08:02.710 --> 00:08:02.720 align:start position:0%
+otherwise just return the x and here
+ 
+
+00:08:02.720 --> 00:08:04.869 align:start position:0%
+otherwise just return the x and here
+we're<00:08:02.960><c> passing</c><00:08:03.280><c> the</c><00:08:03.440><c> values</c><00:08:03.840><c> for</c><00:08:04.080><c> x</c><00:08:04.319><c> and</c><00:08:04.479><c> y</c><00:08:04.720><c> and</c>
+
+00:08:04.869 --> 00:08:04.879 align:start position:0%
+we're passing the values for x and y and
+ 
+
+00:08:04.879 --> 00:08:06.230 align:start position:0%
+we're passing the values for x and y and
+we're<00:08:05.039><c> getting</c><00:08:05.280><c> the</c><00:08:05.440><c> correct</c><00:08:05.840><c> result</c><00:08:06.160><c> but</c>
+
+00:08:06.230 --> 00:08:06.240 align:start position:0%
+we're getting the correct result but
+ 
+
+00:08:06.240 --> 00:08:07.990 align:start position:0%
+we're getting the correct result but
+what<00:08:06.400><c> if</c><00:08:06.560><c> you</c><00:08:06.720><c> messed</c><00:08:07.039><c> up</c><00:08:07.199><c> the</c><00:08:07.360><c> order</c><00:08:07.759><c> and</c><00:08:07.919><c> you</c>
+
+00:08:07.990 --> 00:08:08.000 align:start position:0%
+what if you messed up the order and you
+ 
+
+00:08:08.000 --> 00:08:08.309 align:start position:0%
+what if you messed up the order and you
+put
+
+00:08:08.309 --> 00:08:08.319 align:start position:0%
+put
+ 
+
+00:08:08.319 --> 00:08:10.710 align:start position:0%
+put
+y<00:08:08.639><c> first</c><00:08:09.120><c> and</c><00:08:09.280><c> then</c><00:08:09.440><c> you</c><00:08:09.599><c> put</c><00:08:09.840><c> x</c><00:08:10.160><c> after</c><00:08:10.560><c> you</c>
+
+00:08:10.710 --> 00:08:10.720 align:start position:0%
+y first and then you put x after you
+ 
+
+00:08:10.720 --> 00:08:11.350 align:start position:0%
+y first and then you put x after you
+refresh
+
+00:08:11.350 --> 00:08:11.360 align:start position:0%
+refresh
+ 
+
+00:08:11.360 --> 00:08:13.270 align:start position:0%
+refresh
+and<00:08:11.520><c> you're</c><00:08:11.680><c> going</c><00:08:11.919><c> to</c><00:08:12.080><c> get</c><00:08:12.400><c> 3</c><00:08:12.800><c> which</c><00:08:13.039><c> is</c><00:08:13.120><c> the</c>
+
+00:08:13.270 --> 00:08:13.280 align:start position:0%
+and you're going to get 3 which is the
+ 
+
+00:08:13.280 --> 00:08:15.189 align:start position:0%
+and you're going to get 3 which is the
+value<00:08:13.759><c> of</c><00:08:13.919><c> y</c><00:08:14.240><c> now</c><00:08:14.400><c> what's</c><00:08:14.639><c> happening</c><00:08:15.039><c> is</c><00:08:15.120><c> that</c>
+
+00:08:15.189 --> 00:08:15.199 align:start position:0%
+value of y now what's happening is that
+ 
+
+00:08:15.199 --> 00:08:17.589 align:start position:0%
+value of y now what's happening is that
+you're<00:08:15.360><c> passing</c><00:08:15.759><c> the</c><00:08:15.919><c> value</c><00:08:16.240><c> of</c><00:08:16.479><c> y</c><00:08:16.720><c> which</c><00:08:16.960><c> is</c><00:08:17.120><c> 3</c>
+
+00:08:17.589 --> 00:08:17.599 align:start position:0%
+you're passing the value of y which is 3
+ 
+
+00:08:17.599 --> 00:08:20.469 align:start position:0%
+you're passing the value of y which is 3
+in<00:08:17.680><c> the</c><00:08:17.840><c> place</c><00:08:18.240><c> of</c><00:08:18.400><c> parameter</c><00:08:19.120><c> x</c><00:08:19.599><c> and</c><00:08:19.840><c> 3</c><00:08:20.160><c> is</c><00:08:20.319><c> not</c>
+
+00:08:20.469 --> 00:08:20.479 align:start position:0%
+in the place of parameter x and 3 is not
+ 
+
+00:08:20.479 --> 00:08:21.430 align:start position:0%
+in the place of parameter x and 3 is not
+divisible<00:08:21.039><c> by</c>
+
+00:08:21.430 --> 00:08:21.440 align:start position:0%
+divisible by
+ 
+
+00:08:21.440 --> 00:08:23.589 align:start position:0%
+divisible by
+6<00:08:21.919><c> and</c><00:08:22.080><c> therefore</c><00:08:22.479><c> you're</c><00:08:22.639><c> returning</c><00:08:23.280><c> 3.</c>
+
+00:08:23.589 --> 00:08:23.599 align:start position:0%
+6 and therefore you're returning 3.
+ 
+
+00:08:23.599 --> 00:08:26.309 align:start position:0%
+6 and therefore you're returning 3.
+since<00:08:23.840><c> php</c><00:08:24.479><c> 8</c><00:08:24.720><c> php</c><00:08:25.280><c> actually</c><00:08:25.599><c> allows</c><00:08:25.919><c> you</c><00:08:26.080><c> to</c>
+
+00:08:26.309 --> 00:08:26.319 align:start position:0%
+since php 8 php actually allows you to
+ 
+
+00:08:26.319 --> 00:08:28.070 align:start position:0%
+since php 8 php actually allows you to
+name<00:08:26.560><c> your</c><00:08:26.800><c> argument</c><00:08:27.199><c> so</c><00:08:27.440><c> you</c><00:08:27.520><c> can</c><00:08:27.680><c> say</c><00:08:27.840><c> that</c>
+
+00:08:28.070 --> 00:08:28.080 align:start position:0%
+name your argument so you can say that
+ 
+
+00:08:28.080 --> 00:08:28.390 align:start position:0%
+name your argument so you can say that
+this
+
+00:08:28.390 --> 00:08:28.400 align:start position:0%
+this
+ 
+
+00:08:28.400 --> 00:08:30.790 align:start position:0%
+this
+is<00:08:28.560><c> the</c><00:08:28.720><c> value</c><00:08:29.199><c> for</c><00:08:29.440><c> the</c><00:08:29.599><c> parameter</c><00:08:30.240><c> y</c><00:08:30.639><c> and</c>
+
+00:08:30.790 --> 00:08:30.800 align:start position:0%
+is the value for the parameter y and
+ 
+
+00:08:30.800 --> 00:08:32.709 align:start position:0%
+is the value for the parameter y and
+this<00:08:31.039><c> is</c><00:08:31.120><c> the</c><00:08:31.360><c> value</c><00:08:31.759><c> for</c><00:08:31.919><c> the</c><00:08:32.000><c> parameter</c>
+
+00:08:32.709 --> 00:08:32.719 align:start position:0%
+this is the value for the parameter
+ 
+
+00:08:32.719 --> 00:08:34.949 align:start position:0%
+this is the value for the parameter
+x<00:08:33.039><c> now</c><00:08:33.279><c> if</c><00:08:33.440><c> we</c><00:08:33.599><c> refresh</c><00:08:34.240><c> we're</c><00:08:34.479><c> going</c><00:08:34.640><c> to</c><00:08:34.800><c> get</c>
+
+00:08:34.949 --> 00:08:34.959 align:start position:0%
+x now if we refresh we're going to get
+ 
+
+00:08:34.959 --> 00:08:37.110 align:start position:0%
+x now if we refresh we're going to get
+the<00:08:35.120><c> correct</c><00:08:35.519><c> result</c><00:08:35.919><c> the</c><00:08:36.159><c> order</c><00:08:36.560><c> no</c><00:08:36.800><c> longer</c>
+
+00:08:37.110 --> 00:08:37.120 align:start position:0%
+the correct result the order no longer
+ 
+
+00:08:37.120 --> 00:08:37.670 align:start position:0%
+the correct result the order no longer
+matters
+
+00:08:37.670 --> 00:08:37.680 align:start position:0%
+matters
+ 
+
+00:08:37.680 --> 00:08:39.589 align:start position:0%
+matters
+there<00:08:37.839><c> are</c><00:08:38.000><c> many</c><00:08:38.320><c> use</c><00:08:38.560><c> cases</c><00:08:38.959><c> for</c><00:08:39.120><c> this</c><00:08:39.279><c> one</c><00:08:39.440><c> of</c>
+
+00:08:39.589 --> 00:08:39.599 align:start position:0%
+there are many use cases for this one of
+ 
+
+00:08:39.599 --> 00:08:41.430 align:start position:0%
+there are many use cases for this one of
+them<00:08:39.760><c> is</c><00:08:40.000><c> that</c><00:08:40.240><c> if</c><00:08:40.399><c> you</c><00:08:40.560><c> ever</c><00:08:40.800><c> want</c><00:08:40.959><c> to</c><00:08:41.120><c> change</c>
+
+00:08:41.430 --> 00:08:41.440 align:start position:0%
+them is that if you ever want to change
+ 
+
+00:08:41.440 --> 00:08:43.430 align:start position:0%
+them is that if you ever want to change
+the<00:08:41.599><c> order</c><00:08:42.080><c> of</c><00:08:42.159><c> the</c><00:08:42.320><c> parameter</c><00:08:42.880><c> definition</c>
+
+00:08:43.430 --> 00:08:43.440 align:start position:0%
+the order of the parameter definition
+ 
+
+00:08:43.440 --> 00:08:44.949 align:start position:0%
+the order of the parameter definition
+here<00:08:43.760><c> you</c><00:08:43.919><c> would</c><00:08:44.000><c> have</c><00:08:44.159><c> to</c><00:08:44.399><c> go</c><00:08:44.640><c> in</c>
+
+00:08:44.949 --> 00:08:44.959 align:start position:0%
+here you would have to go in
+ 
+
+00:08:44.959 --> 00:08:46.630 align:start position:0%
+here you would have to go in
+and<00:08:45.200><c> search</c><00:08:45.600><c> in</c><00:08:45.680><c> your</c><00:08:45.920><c> code</c><00:08:46.240><c> where</c><00:08:46.399><c> this</c>
+
+00:08:46.630 --> 00:08:46.640 align:start position:0%
+and search in your code where this
+ 
+
+00:08:46.640 --> 00:08:48.870 align:start position:0%
+and search in your code where this
+function<00:08:47.040><c> is</c><00:08:47.200><c> used</c><00:08:47.600><c> and</c><00:08:47.839><c> update</c><00:08:48.240><c> the</c><00:08:48.320><c> ordering</c>
+
+00:08:48.870 --> 00:08:48.880 align:start position:0%
+function is used and update the ordering
+ 
+
+00:08:48.880 --> 00:08:50.470 align:start position:0%
+function is used and update the ordering
+there<00:08:49.120><c> as</c><00:08:49.279><c> well</c><00:08:49.519><c> with</c><00:08:49.680><c> the</c><00:08:49.760><c> named</c><00:08:50.080><c> arguments</c>
+
+00:08:50.470 --> 00:08:50.480 align:start position:0%
+there as well with the named arguments
+ 
+
+00:08:50.480 --> 00:08:52.070 align:start position:0%
+there as well with the named arguments
+you<00:08:50.640><c> no</c><00:08:50.800><c> longer</c><00:08:51.120><c> have</c><00:08:51.360><c> to</c><00:08:51.440><c> worry</c><00:08:51.760><c> about</c>
+
+00:08:52.070 --> 00:08:52.080 align:start position:0%
+you no longer have to worry about
+ 
+
+00:08:52.080 --> 00:08:53.030 align:start position:0%
+you no longer have to worry about
+updating<00:08:52.640><c> your</c>
+
+00:08:53.030 --> 00:08:53.040 align:start position:0%
+updating your
+ 
+
+00:08:53.040 --> 00:08:55.350 align:start position:0%
+updating your
+existing<00:08:53.519><c> functions</c><00:08:54.080><c> because</c><00:08:54.720><c> the</c><00:08:54.880><c> ordering</c>
+
+00:08:55.350 --> 00:08:55.360 align:start position:0%
+existing functions because the ordering
+ 
+
+00:08:55.360 --> 00:08:57.110 align:start position:0%
+existing functions because the ordering
+doesn't<00:08:55.760><c> matter</c><00:08:56.080><c> when</c><00:08:56.240><c> you're</c><00:08:56.480><c> using</c><00:08:56.800><c> named</c>
+
+00:08:57.110 --> 00:08:57.120 align:start position:0%
+doesn't matter when you're using named
+ 
+
+00:08:57.120 --> 00:08:59.269 align:start position:0%
+doesn't matter when you're using named
+arguments<00:08:57.600><c> however</c><00:08:58.000><c> if</c><00:08:58.160><c> you</c><00:08:58.320><c> ever</c><00:08:58.640><c> change</c><00:08:59.040><c> the</c>
+
+00:08:59.269 --> 00:08:59.279 align:start position:0%
+arguments however if you ever change the
+ 
+
+00:08:59.279 --> 00:09:01.030 align:start position:0%
+arguments however if you ever change the
+name<00:08:59.519><c> of</c><00:08:59.680><c> the</c><00:08:59.839><c> parameter</c><00:09:00.480><c> then</c><00:09:00.720><c> you</c><00:09:00.800><c> will</c>
+
+00:09:01.030 --> 00:09:01.040 align:start position:0%
+name of the parameter then you will
+ 
+
+00:09:01.040 --> 00:09:02.230 align:start position:0%
+name of the parameter then you will
+still<00:09:01.279><c> have</c><00:09:01.519><c> to</c><00:09:01.680><c> go</c><00:09:01.920><c> in</c>
+
+00:09:02.230 --> 00:09:02.240 align:start position:0%
+still have to go in
+ 
+
+00:09:02.240 --> 00:09:04.550 align:start position:0%
+still have to go in
+your<00:09:02.480><c> code</c><00:09:02.800><c> and</c><00:09:02.959><c> update</c><00:09:03.279><c> the</c><00:09:03.519><c> named</c><00:09:03.920><c> arguments</c>
+
+00:09:04.550 --> 00:09:04.560 align:start position:0%
+your code and update the named arguments
+ 
+
+00:09:04.560 --> 00:09:06.550 align:start position:0%
+your code and update the named arguments
+because<00:09:04.800><c> now</c><00:09:05.040><c> the</c><00:09:05.200><c> named</c><00:09:05.600><c> argument</c><00:09:06.080><c> would</c><00:09:06.320><c> not</c>
+
+00:09:06.550 --> 00:09:06.560 align:start position:0%
+because now the named argument would not
+ 
+
+00:09:06.560 --> 00:09:08.630 align:start position:0%
+because now the named argument would not
+match<00:09:06.880><c> the</c><00:09:07.120><c> name</c><00:09:07.440><c> of</c><00:09:07.519><c> the</c><00:09:07.680><c> parameter</c><00:09:08.240><c> another</c>
+
+00:09:08.630 --> 00:09:08.640 align:start position:0%
+match the name of the parameter another
+ 
+
+00:09:08.640 --> 00:09:10.389 align:start position:0%
+match the name of the parameter another
+really<00:09:08.880><c> good</c><00:09:09.120><c> use</c><00:09:09.279><c> case</c><00:09:09.519><c> for</c><00:09:09.680><c> named</c><00:09:09.920><c> arguments</c>
+
+00:09:10.389 --> 00:09:10.399 align:start position:0%
+really good use case for named arguments
+ 
+
+00:09:10.399 --> 00:09:12.150 align:start position:0%
+really good use case for named arguments
+is<00:09:10.560><c> when</c><00:09:10.720><c> you</c><00:09:10.800><c> have</c><00:09:10.959><c> a</c><00:09:11.040><c> bunch</c><00:09:11.360><c> of</c><00:09:11.519><c> parameters</c>
+
+00:09:12.150 --> 00:09:12.160 align:start position:0%
+is when you have a bunch of parameters
+ 
+
+00:09:12.160 --> 00:09:14.470 align:start position:0%
+is when you have a bunch of parameters
+that<00:09:12.320><c> have</c><00:09:12.480><c> default</c><00:09:13.040><c> values</c><00:09:13.519><c> for</c><00:09:13.680><c> example</c><00:09:14.000><c> php</c>
+
+00:09:14.470 --> 00:09:14.480 align:start position:0%
+that have default values for example php
+ 
+
+00:09:14.480 --> 00:09:16.150 align:start position:0%
+that have default values for example php
+has<00:09:14.640><c> a</c><00:09:14.720><c> function</c><00:09:15.120><c> called</c><00:09:15.360><c> set</c><00:09:15.600><c> cookie</c><00:09:16.000><c> and</c>
+
+00:09:16.150 --> 00:09:16.160 align:start position:0%
+has a function called set cookie and
+ 
+
+00:09:16.160 --> 00:09:17.590 align:start position:0%
+has a function called set cookie and
+we're<00:09:16.320><c> going</c><00:09:16.480><c> to</c><00:09:16.640><c> talk</c><00:09:16.800><c> about</c><00:09:17.040><c> cookies</c><00:09:17.519><c> in</c>
+
+00:09:17.590 --> 00:09:17.600 align:start position:0%
+we're going to talk about cookies in
+ 
+
+00:09:17.600 --> 00:09:19.590 align:start position:0%
+we're going to talk about cookies in
+later<00:09:17.920><c> videos</c><00:09:18.399><c> just</c><00:09:18.640><c> bear</c><00:09:18.800><c> with</c><00:09:18.959><c> me</c><00:09:19.120><c> here</c><00:09:19.440><c> if</c>
+
+00:09:19.590 --> 00:09:19.600 align:start position:0%
+later videos just bear with me here if
+ 
+
+00:09:19.600 --> 00:09:20.949 align:start position:0%
+later videos just bear with me here if
+you<00:09:19.680><c> look</c><00:09:19.839><c> at</c><00:09:19.920><c> its</c><00:09:20.080><c> parameters</c><00:09:20.640><c> bunch</c><00:09:20.880><c> of</c>
+
+00:09:20.949 --> 00:09:20.959 align:start position:0%
+you look at its parameters bunch of
+ 
+
+00:09:20.959 --> 00:09:22.790 align:start position:0%
+you look at its parameters bunch of
+these<00:09:21.200><c> parameters</c><00:09:21.760><c> have</c><00:09:21.920><c> defaults</c><00:09:22.480><c> so</c><00:09:22.640><c> you</c>
+
+00:09:22.790 --> 00:09:22.800 align:start position:0%
+these parameters have defaults so you
+ 
+
+00:09:22.800 --> 00:09:23.750 align:start position:0%
+these parameters have defaults so you
+just<00:09:22.959><c> need</c><00:09:23.120><c> to</c><00:09:23.360><c> pass</c>
+
+00:09:23.750 --> 00:09:23.760 align:start position:0%
+just need to pass
+ 
+
+00:09:23.760 --> 00:09:25.829 align:start position:0%
+just need to pass
+in<00:09:23.920><c> the</c><00:09:24.080><c> name</c><00:09:24.560><c> argument</c><00:09:25.120><c> and</c><00:09:25.279><c> it</c><00:09:25.360><c> will</c><00:09:25.519><c> work</c>
+
+00:09:25.829 --> 00:09:25.839 align:start position:0%
+in the name argument and it will work
+ 
+
+00:09:25.839 --> 00:09:27.750 align:start position:0%
+in the name argument and it will work
+just<00:09:26.080><c> fine</c><00:09:26.320><c> but</c><00:09:26.480><c> what</c><00:09:26.720><c> if</c><00:09:26.880><c> you</c><00:09:26.959><c> wanted</c><00:09:27.279><c> to</c><00:09:27.440><c> pass</c>
+
+00:09:27.750 --> 00:09:27.760 align:start position:0%
+just fine but what if you wanted to pass
+ 
+
+00:09:27.760 --> 00:09:28.550 align:start position:0%
+just fine but what if you wanted to pass
+the<00:09:28.000><c> name</c>
+
+00:09:28.550 --> 00:09:28.560 align:start position:0%
+the name
+ 
+
+00:09:28.560 --> 00:09:31.509 align:start position:0%
+the name
+value<00:09:29.200><c> and</c><00:09:29.440><c> only</c><00:09:30.000><c> the</c><00:09:30.160><c> last</c><00:09:30.640><c> argument</c><00:09:31.120><c> in</c><00:09:31.279><c> that</c>
+
+00:09:31.509 --> 00:09:31.519 align:start position:0%
+value and only the last argument in that
+ 
+
+00:09:31.519 --> 00:09:33.350 align:start position:0%
+value and only the last argument in that
+case<00:09:31.839><c> let's</c><00:09:32.000><c> say</c><00:09:32.160><c> we</c><00:09:32.399><c> pass</c><00:09:32.720><c> in</c><00:09:32.959><c> foo</c>
+
+00:09:33.350 --> 00:09:33.360 align:start position:0%
+case let's say we pass in foo
+ 
+
+00:09:33.360 --> 00:09:35.509 align:start position:0%
+case let's say we pass in foo
+and<00:09:33.519><c> then</c><00:09:33.760><c> some</c><00:09:34.000><c> kind</c><00:09:34.240><c> of</c><00:09:34.480><c> value</c><00:09:35.040><c> and</c><00:09:35.120><c> then</c><00:09:35.360><c> to</c>
+
+00:09:35.509 --> 00:09:35.519 align:start position:0%
+and then some kind of value and then to
+ 
+
+00:09:35.519 --> 00:09:37.509 align:start position:0%
+and then some kind of value and then to
+get<00:09:35.760><c> to</c><00:09:36.000><c> the</c><00:09:36.160><c> last</c><00:09:36.640><c> argument</c><00:09:37.120><c> you</c><00:09:37.279><c> have</c><00:09:37.440><c> to</c>
+
+00:09:37.509 --> 00:09:37.519 align:start position:0%
+get to the last argument you have to
+ 
+
+00:09:37.519 --> 00:09:39.350 align:start position:0%
+get to the last argument you have to
+pass<00:09:37.839><c> all</c><00:09:38.000><c> the</c><00:09:38.160><c> other</c><00:09:38.399><c> arguments</c><00:09:38.880><c> as</c><00:09:39.040><c> well</c><00:09:39.200><c> and</c>
+
+00:09:39.350 --> 00:09:39.360 align:start position:0%
+pass all the other arguments as well and
+ 
+
+00:09:39.360 --> 00:09:41.190 align:start position:0%
+pass all the other arguments as well and
+you<00:09:39.519><c> have</c><00:09:39.680><c> to</c><00:09:39.839><c> put</c><00:09:40.080><c> in</c><00:09:40.240><c> the</c><00:09:40.320><c> default</c><00:09:40.800><c> values</c>
+
+00:09:41.190 --> 00:09:41.200 align:start position:0%
+you have to put in the default values
+ 
+
+00:09:41.200 --> 00:09:42.710 align:start position:0%
+you have to put in the default values
+yourself<00:09:41.600><c> so</c><00:09:41.760><c> you</c><00:09:41.839><c> have</c><00:09:41.920><c> to</c><00:09:42.000><c> put</c><00:09:42.240><c> zero</c>
+
+00:09:42.710 --> 00:09:42.720 align:start position:0%
+yourself so you have to put zero
+ 
+
+00:09:42.720 --> 00:09:45.350 align:start position:0%
+yourself so you have to put zero
+empty<00:09:43.040><c> string</c><00:09:43.600><c> empty</c><00:09:43.920><c> string</c><00:09:44.560><c> false</c><00:09:45.040><c> and</c><00:09:45.200><c> in</c>
+
+00:09:45.350 --> 00:09:45.360 align:start position:0%
+empty string empty string false and in
+ 
+
+00:09:45.360 --> 00:09:47.910 align:start position:0%
+empty string empty string false and in
+http<00:09:46.000><c> only</c><00:09:46.480><c> you</c><00:09:46.640><c> would</c><00:09:46.800><c> have</c><00:09:46.880><c> to</c><00:09:47.040><c> turn</c><00:09:47.360><c> into</c>
+
+00:09:47.910 --> 00:09:47.920 align:start position:0%
+http only you would have to turn into
+ 
+
+00:09:47.920 --> 00:09:49.670 align:start position:0%
+http only you would have to turn into
+true<00:09:48.240><c> so</c><00:09:48.399><c> as</c><00:09:48.560><c> you</c><00:09:48.640><c> can</c><00:09:48.720><c> see</c><00:09:48.880><c> in</c><00:09:49.040><c> order</c><00:09:49.279><c> for</c><00:09:49.519><c> us</c>
+
+00:09:49.670 --> 00:09:49.680 align:start position:0%
+true so as you can see in order for us
+ 
+
+00:09:49.680 --> 00:09:52.150 align:start position:0%
+true so as you can see in order for us
+to<00:09:49.920><c> turn</c><00:09:50.240><c> on</c><00:09:50.320><c> the</c><00:09:50.480><c> http</c><00:09:51.200><c> only</c><00:09:51.600><c> to</c><00:09:51.760><c> true</c>
+
+00:09:52.150 --> 00:09:52.160 align:start position:0%
+to turn on the http only to true
+ 
+
+00:09:52.160 --> 00:09:53.590 align:start position:0%
+to turn on the http only to true
+we<00:09:52.240><c> have</c><00:09:52.399><c> to</c><00:09:52.560><c> pass</c><00:09:52.880><c> all</c><00:09:53.040><c> these</c><00:09:53.279><c> other</c>
+
+00:09:53.590 --> 00:09:53.600 align:start position:0%
+we have to pass all these other
+ 
+
+00:09:53.600 --> 00:09:55.350 align:start position:0%
+we have to pass all these other
+arguments<00:09:54.160><c> ourselves</c><00:09:54.800><c> with</c><00:09:54.959><c> the</c><00:09:55.040><c> named</c>
+
+00:09:55.350 --> 00:09:55.360 align:start position:0%
+arguments ourselves with the named
+ 
+
+00:09:55.360 --> 00:09:56.870 align:start position:0%
+arguments ourselves with the named
+arguments<00:09:55.760><c> you</c><00:09:55.920><c> actually</c><00:09:56.240><c> don't</c><00:09:56.399><c> need</c><00:09:56.560><c> to</c><00:09:56.720><c> do</c>
+
+00:09:56.870 --> 00:09:56.880 align:start position:0%
+arguments you actually don't need to do
+ 
+
+00:09:56.880 --> 00:09:58.310 align:start position:0%
+arguments you actually don't need to do
+that<00:09:57.120><c> and</c><00:09:57.200><c> you</c><00:09:57.360><c> can</c><00:09:57.600><c> simply</c>
+
+00:09:58.310 --> 00:09:58.320 align:start position:0%
+that and you can simply
+ 
+
+00:09:58.320 --> 00:10:01.030 align:start position:0%
+that and you can simply
+name<00:09:58.560><c> this</c><00:09:58.800><c> argument</c><00:09:59.279><c> http</c><00:10:00.160><c> only</c><00:10:00.640><c> and</c><00:10:00.800><c> name</c>
+
+00:10:01.030 --> 00:10:01.040 align:start position:0%
+name this argument http only and name
+ 
+
+00:10:01.040 --> 00:10:02.230 align:start position:0%
+name this argument http only and name
+the<00:10:01.200><c> other</c><00:10:01.440><c> ones</c><00:10:01.760><c> too</c>
+
+00:10:02.230 --> 00:10:02.240 align:start position:0%
+the other ones too
+ 
+
+00:10:02.240 --> 00:10:04.630 align:start position:0%
+the other ones too
+name<00:10:02.720><c> value</c><00:10:03.279><c> and</c><00:10:03.440><c> this</c><00:10:03.600><c> will</c><00:10:03.839><c> work</c><00:10:04.079><c> just</c><00:10:04.399><c> fine</c>
+
+00:10:04.630 --> 00:10:04.640 align:start position:0%
+name value and this will work just fine
+ 
+
+00:10:04.640 --> 00:10:06.230 align:start position:0%
+name value and this will work just fine
+as<00:10:04.800><c> you</c><00:10:04.880><c> can</c><00:10:05.040><c> see</c><00:10:05.279><c> this</c><00:10:05.519><c> looks</c><00:10:05.760><c> a</c><00:10:05.839><c> lot</c><00:10:06.079><c> more</c>
+
+00:10:06.230 --> 00:10:06.240 align:start position:0%
+as you can see this looks a lot more
+ 
+
+00:10:06.240 --> 00:10:07.750 align:start position:0%
+as you can see this looks a lot more
+cleaner<00:10:06.720><c> you</c><00:10:06.880><c> don't</c><00:10:06.959><c> have</c><00:10:07.120><c> to</c><00:10:07.200><c> worry</c><00:10:07.519><c> about</c>
+
+00:10:07.750 --> 00:10:07.760 align:start position:0%
+cleaner you don't have to worry about
+ 
+
+00:10:07.760 --> 00:10:09.590 align:start position:0%
+cleaner you don't have to worry about
+passing<00:10:08.160><c> in</c><00:10:08.240><c> those</c><00:10:08.480><c> default</c><00:10:08.880><c> values</c><00:10:09.279><c> and</c><00:10:09.440><c> if</c>
+
+00:10:09.590 --> 00:10:09.600 align:start position:0%
+passing in those default values and if
+ 
+
+00:10:09.600 --> 00:10:11.350 align:start position:0%
+passing in those default values and if
+in<00:10:09.760><c> the</c><00:10:09.839><c> future</c><00:10:10.240><c> those</c><00:10:10.480><c> default</c><00:10:10.880><c> values</c>
+
+00:10:11.350 --> 00:10:11.360 align:start position:0%
+in the future those default values
+ 
+
+00:10:11.360 --> 00:10:11.829 align:start position:0%
+in the future those default values
+change
+
+00:10:11.829 --> 00:10:11.839 align:start position:0%
+change
+ 
+
+00:10:11.839 --> 00:10:13.430 align:start position:0%
+change
+you<00:10:11.920><c> don't</c><00:10:12.079><c> have</c><00:10:12.240><c> to</c><00:10:12.480><c> change</c><00:10:12.720><c> yourself</c><00:10:13.279><c> in</c>
+
+00:10:13.430 --> 00:10:13.440 align:start position:0%
+you don't have to change yourself in
+ 
+
+00:10:13.440 --> 00:10:15.590 align:start position:0%
+you don't have to change yourself in
+your<00:10:13.600><c> code</c><00:10:14.000><c> if</c><00:10:14.160><c> you</c><00:10:14.320><c> pass</c><00:10:14.640><c> the</c><00:10:14.800><c> same</c><00:10:15.040><c> parameter</c>
+
+00:10:15.590 --> 00:10:15.600 align:start position:0%
+your code if you pass the same parameter
+ 
+
+00:10:15.600 --> 00:10:17.590 align:start position:0%
+your code if you pass the same parameter
+multiple<00:10:16.079><c> times</c><00:10:16.480><c> you</c><00:10:16.560><c> will</c><00:10:16.720><c> get</c><00:10:16.959><c> an</c><00:10:17.120><c> error</c><00:10:17.360><c> so</c>
+
+00:10:17.590 --> 00:10:17.600 align:start position:0%
+multiple times you will get an error so
+ 
+
+00:10:17.600 --> 00:10:19.030 align:start position:0%
+multiple times you will get an error so
+in<00:10:17.680><c> this</c><00:10:17.920><c> case</c><00:10:18.160><c> what</c><00:10:18.320><c> if</c><00:10:18.480><c> we</c><00:10:18.640><c> pass</c>
+
+00:10:19.030 --> 00:10:19.040 align:start position:0%
+in this case what if we pass
+ 
+
+00:10:19.040 --> 00:10:21.509 align:start position:0%
+in this case what if we pass
+x<00:10:19.440><c> multiple</c><00:10:20.000><c> times</c><00:10:20.480><c> like</c><00:10:20.720><c> this</c><00:10:21.040><c> we're</c><00:10:21.360><c> going</c>
+
+00:10:21.509 --> 00:10:21.519 align:start position:0%
+x multiple times like this we're going
+ 
+
+00:10:21.519 --> 00:10:23.670 align:start position:0%
+x multiple times like this we're going
+to<00:10:21.680><c> get</c><00:10:21.839><c> an</c><00:10:22.079><c> error</c><00:10:22.320><c> because</c><00:10:22.720><c> x</c><00:10:22.959><c> overrides</c><00:10:23.519><c> the</c>
+
+00:10:23.670 --> 00:10:23.680 align:start position:0%
+to get an error because x overrides the
+ 
+
+00:10:23.680 --> 00:10:25.829 align:start position:0%
+to get an error because x overrides the
+previous<00:10:24.160><c> argument</c><00:10:24.640><c> you</c><00:10:24.800><c> could</c><00:10:25.040><c> also</c><00:10:25.360><c> combine</c>
+
+00:10:25.829 --> 00:10:25.839 align:start position:0%
+previous argument you could also combine
+ 
+
+00:10:25.839 --> 00:10:27.430 align:start position:0%
+previous argument you could also combine
+named<00:10:26.160><c> arguments</c><00:10:26.560><c> with</c><00:10:26.720><c> the</c><00:10:26.880><c> positional</c>
+
+00:10:27.430 --> 00:10:27.440 align:start position:0%
+named arguments with the positional
+ 
+
+00:10:27.440 --> 00:10:29.430 align:start position:0%
+named arguments with the positional
+arguments<00:10:28.000><c> as</c><00:10:28.160><c> long</c><00:10:28.399><c> as</c><00:10:28.480><c> the</c><00:10:28.640><c> named</c><00:10:28.959><c> arguments</c>
+
+00:10:29.430 --> 00:10:29.440 align:start position:0%
+arguments as long as the named arguments
+ 
+
+00:10:29.440 --> 00:10:29.750 align:start position:0%
+arguments as long as the named arguments
+come
+
+00:10:29.750 --> 00:10:29.760 align:start position:0%
+come
+ 
+
+00:10:29.760 --> 00:10:31.829 align:start position:0%
+come
+after<00:10:30.079><c> the</c><00:10:30.240><c> positional</c><00:10:30.800><c> arguments</c><00:10:31.360><c> so</c><00:10:31.600><c> let's</c>
+
+00:10:31.829 --> 00:10:31.839 align:start position:0%
+after the positional arguments so let's
+ 
+
+00:10:31.839 --> 00:10:33.190 align:start position:0%
+after the positional arguments so let's
+say<00:10:32.079><c> we're</c><00:10:32.399><c> passing</c>
+
+00:10:33.190 --> 00:10:33.200 align:start position:0%
+say we're passing
+ 
+
+00:10:33.200 --> 00:10:35.350 align:start position:0%
+say we're passing
+x<00:10:33.440><c> here</c><00:10:33.839><c> which</c><00:10:34.079><c> is</c><00:10:34.240><c> positional</c><00:10:34.800><c> argument</c><00:10:35.200><c> it's</c>
+
+00:10:35.350 --> 00:10:35.360 align:start position:0%
+x here which is positional argument it's
+ 
+
+00:10:35.360 --> 00:10:37.269 align:start position:0%
+x here which is positional argument it's
+not<00:10:35.600><c> named</c><00:10:35.920><c> so</c><00:10:36.079><c> it</c><00:10:36.160><c> will</c><00:10:36.320><c> pass</c><00:10:36.560><c> this</c><00:10:36.800><c> value</c><00:10:37.120><c> for</c>
+
+00:10:37.269 --> 00:10:37.279 align:start position:0%
+not named so it will pass this value for
+ 
+
+00:10:37.279 --> 00:10:39.350 align:start position:0%
+not named so it will pass this value for
+the<00:10:37.440><c> parameter</c><00:10:38.079><c> x</c><00:10:38.399><c> and</c><00:10:38.560><c> then</c><00:10:38.720><c> for</c><00:10:38.880><c> the</c><00:10:39.040><c> second</c>
+
+00:10:39.350 --> 00:10:39.360 align:start position:0%
+the parameter x and then for the second
+ 
+
+00:10:39.360 --> 00:10:40.949 align:start position:0%
+the parameter x and then for the second
+argument<00:10:39.760><c> we</c><00:10:39.920><c> can</c><00:10:40.160><c> specify</c>
+
+00:10:40.949 --> 00:10:40.959 align:start position:0%
+argument we can specify
+ 
+
+00:10:40.959 --> 00:10:42.870 align:start position:0%
+argument we can specify
+the<00:10:41.200><c> name</c><00:10:41.519><c> and</c><00:10:41.680><c> we</c><00:10:41.760><c> can</c><00:10:41.920><c> say</c><00:10:42.079><c> that</c><00:10:42.240><c> this</c><00:10:42.480><c> is</c><00:10:42.640><c> for</c>
+
+00:10:42.870 --> 00:10:42.880 align:start position:0%
+the name and we can say that this is for
+ 
+
+00:10:42.880 --> 00:10:44.790 align:start position:0%
+the name and we can say that this is for
+y<00:10:43.279><c> and</c><00:10:43.440><c> set</c><00:10:43.680><c> it</c><00:10:43.760><c> like</c><00:10:44.000><c> that</c><00:10:44.240><c> and</c><00:10:44.320><c> it</c><00:10:44.399><c> will</c><00:10:44.560><c> work</c>
+
+00:10:44.790 --> 00:10:44.800 align:start position:0%
+y and set it like that and it will work
+ 
+
+00:10:44.800 --> 00:10:45.990 align:start position:0%
+y and set it like that and it will work
+but<00:10:44.959><c> if</c><00:10:45.120><c> you</c><00:10:45.360><c> set</c><00:10:45.519><c> this</c><00:10:45.680><c> to</c>
+
+00:10:45.990 --> 00:10:46.000 align:start position:0%
+but if you set this to
+ 
+
+00:10:46.000 --> 00:10:48.069 align:start position:0%
+but if you set this to
+x<00:10:46.240><c> again</c><00:10:46.640><c> it</c><00:10:46.720><c> will</c><00:10:46.959><c> also</c><00:10:47.279><c> conflict</c><00:10:47.839><c> because</c>
+
+00:10:48.069 --> 00:10:48.079 align:start position:0%
+x again it will also conflict because
+ 
+
+00:10:48.079 --> 00:10:49.509 align:start position:0%
+x again it will also conflict because
+you<00:10:48.240><c> already</c><00:10:48.560><c> have</c><00:10:48.720><c> an</c><00:10:48.880><c> argument</c><00:10:49.200><c> for</c><00:10:49.360><c> the</c>
+
+00:10:49.509 --> 00:10:49.519 align:start position:0%
+you already have an argument for the
+ 
+
+00:10:49.519 --> 00:10:51.509 align:start position:0%
+you already have an argument for the
+parameter<00:10:50.079><c> x</c><00:10:50.399><c> here</c><00:10:50.640><c> and</c><00:10:50.720><c> you're</c><00:10:50.959><c> passing</c><00:10:51.360><c> in</c>
+
+00:10:51.509 --> 00:10:51.519 align:start position:0%
+parameter x here and you're passing in
+ 
+
+00:10:51.519 --> 00:10:53.110 align:start position:0%
+parameter x here and you're passing in
+another<00:10:51.839><c> one</c><00:10:52.079><c> and</c><00:10:52.160><c> this</c><00:10:52.399><c> will</c><00:10:52.640><c> give</c><00:10:52.800><c> you</c><00:10:52.959><c> an</c>
+
+00:10:53.110 --> 00:10:53.120 align:start position:0%
+another one and this will give you an
+ 
+
+00:10:53.120 --> 00:10:54.949 align:start position:0%
+another one and this will give you an
+error<00:10:53.440><c> one</c><00:10:53.680><c> more</c><00:10:53.920><c> thing</c><00:10:54.079><c> to</c><00:10:54.320><c> note</c><00:10:54.640><c> here</c>
+
+00:10:54.949 --> 00:10:54.959 align:start position:0%
+error one more thing to note here
+ 
+
+00:10:54.959 --> 00:10:56.870 align:start position:0%
+error one more thing to note here
+is<00:10:55.040><c> that</c><00:10:55.360><c> when</c><00:10:55.519><c> you're</c><00:10:55.839><c> using</c><00:10:56.320><c> argument</c>
+
+00:10:56.870 --> 00:10:56.880 align:start position:0%
+is that when you're using argument
+ 
+
+00:10:56.880 --> 00:10:59.269 align:start position:0%
+is that when you're using argument
+unpacking<00:10:57.600><c> if</c><00:10:57.839><c> your</c><00:10:58.079><c> array</c><00:10:58.640><c> contains</c>
+
+00:10:59.269 --> 00:10:59.279 align:start position:0%
+unpacking if your array contains
+ 
+
+00:10:59.279 --> 00:11:01.829 align:start position:0%
+unpacking if your array contains
+associative<00:11:00.079><c> array</c><00:11:00.480><c> keys</c><00:11:00.880><c> then</c><00:11:01.200><c> those</c><00:11:01.519><c> keys</c>
+
+00:11:01.829 --> 00:11:01.839 align:start position:0%
+associative array keys then those keys
+ 
+
+00:11:01.839 --> 00:11:04.069 align:start position:0%
+associative array keys then those keys
+will<00:11:02.000><c> be</c><00:11:02.160><c> treated</c><00:11:02.560><c> as</c><00:11:02.720><c> the</c><00:11:02.880><c> argument</c><00:11:03.440><c> names</c><00:11:03.839><c> so</c>
+
+00:11:04.069 --> 00:11:04.079 align:start position:0%
+will be treated as the argument names so
+ 
+
+00:11:04.079 --> 00:11:04.790 align:start position:0%
+will be treated as the argument names so
+what<00:11:04.240><c> i</c><00:11:04.399><c> mean</c>
+
+00:11:04.790 --> 00:11:04.800 align:start position:0%
+what i mean
+ 
+
+00:11:04.800 --> 00:11:06.949 align:start position:0%
+what i mean
+is<00:11:04.959><c> that</c><00:11:05.279><c> let's</c><00:11:05.440><c> say</c><00:11:05.680><c> instead</c><00:11:05.920><c> of</c><00:11:06.079><c> x</c><00:11:06.320><c> and</c><00:11:06.480><c> y</c><00:11:06.800><c> we</c>
+
+00:11:06.949 --> 00:11:06.959 align:start position:0%
+is that let's say instead of x and y we
+ 
+
+00:11:06.959 --> 00:11:08.310 align:start position:0%
+is that let's say instead of x and y we
+had<00:11:07.600><c> an</c><00:11:07.839><c> array</c>
+
+00:11:08.310 --> 00:11:08.320 align:start position:0%
+had an array
+ 
+
+00:11:08.320 --> 00:11:11.430 align:start position:0%
+had an array
+and<00:11:08.480><c> we</c><00:11:08.640><c> had</c><00:11:08.959><c> x</c><00:11:09.440><c> equals</c><00:11:10.000><c> to</c><00:11:10.240><c> 1</c><00:11:10.800><c> and</c><00:11:11.040><c> y</c>
+
+00:11:11.430 --> 00:11:11.440 align:start position:0%
+and we had x equals to 1 and y
+ 
+
+00:11:11.440 --> 00:11:13.910 align:start position:0%
+and we had x equals to 1 and y
+equals<00:11:11.920><c> to</c><00:11:12.160><c> 2.</c><00:11:12.640><c> and</c><00:11:12.800><c> instead</c><00:11:13.120><c> of</c><00:11:13.279><c> passing</c><00:11:13.680><c> x</c>
+
+00:11:13.910 --> 00:11:13.920 align:start position:0%
+equals to 2. and instead of passing x
+ 
+
+00:11:13.920 --> 00:11:14.790 align:start position:0%
+equals to 2. and instead of passing x
+and<00:11:14.079><c> y</c><00:11:14.399><c> here</c>
+
+00:11:14.790 --> 00:11:14.800 align:start position:0%
+and y here
+ 
+
+00:11:14.800 --> 00:11:16.870 align:start position:0%
+and y here
+that's<00:11:15.040><c> named</c><00:11:15.360><c> arguments</c><00:11:15.839><c> we</c><00:11:16.000><c> just</c><00:11:16.320><c> unpacked</c>
+
+00:11:16.870 --> 00:11:16.880 align:start position:0%
+that's named arguments we just unpacked
+ 
+
+00:11:16.880 --> 00:11:18.389 align:start position:0%
+that's named arguments we just unpacked
+the<00:11:17.040><c> arguments</c><00:11:17.760><c> this</c><00:11:18.079><c> way</c>
+
+00:11:18.389 --> 00:11:18.399 align:start position:0%
+the arguments this way
+ 
+
+00:11:18.399 --> 00:11:20.550 align:start position:0%
+the arguments this way
+and<00:11:18.480><c> now</c><00:11:18.720><c> if</c><00:11:18.880><c> we</c><00:11:19.040><c> refresh</c><00:11:19.760><c> we're</c><00:11:20.000><c> going</c><00:11:20.240><c> to</c><00:11:20.399><c> get</c>
+
+00:11:20.550 --> 00:11:20.560 align:start position:0%
+and now if we refresh we're going to get
+ 
+
+00:11:20.560 --> 00:11:22.310 align:start position:0%
+and now if we refresh we're going to get
+one<00:11:20.880><c> so</c><00:11:21.040><c> let's</c><00:11:21.360><c> var</c><00:11:21.680><c> dump</c>
+
+00:11:22.310 --> 00:11:22.320 align:start position:0%
+one so let's var dump
+ 
+
+00:11:22.320 --> 00:11:25.110 align:start position:0%
+one so let's var dump
+x<00:11:22.640><c> and</c><00:11:22.800><c> y</c><00:11:23.120><c> here</c><00:11:23.680><c> let's</c><00:11:23.839><c> see</c><00:11:24.000><c> what</c><00:11:24.160><c> we</c><00:11:24.320><c> get</c><00:11:24.640><c> so</c><00:11:24.880><c> x</c>
+
+00:11:25.110 --> 00:11:25.120 align:start position:0%
+x and y here let's see what we get so x
+ 
+
+00:11:25.120 --> 00:11:26.230 align:start position:0%
+x and y here let's see what we get so x
+is<00:11:25.279><c> equal</c><00:11:25.600><c> to</c><00:11:25.839><c> 1</c>
+
+00:11:26.230 --> 00:11:26.240 align:start position:0%
+is equal to 1
+ 
+
+00:11:26.240 --> 00:11:28.389 align:start position:0%
+is equal to 1
+and<00:11:26.399><c> y</c><00:11:26.720><c> is</c><00:11:26.800><c> equal</c><00:11:27.120><c> to</c><00:11:27.279><c> 2.</c><00:11:27.519><c> so</c><00:11:27.760><c> as</c><00:11:27.920><c> you</c><00:11:28.000><c> can</c><00:11:28.160><c> see</c>
+
+00:11:28.389 --> 00:11:28.399 align:start position:0%
+and y is equal to 2. so as you can see
+ 
+
+00:11:28.399 --> 00:11:30.790 align:start position:0%
+and y is equal to 2. so as you can see
+these<00:11:28.720><c> keys</c><00:11:29.040><c> are</c><00:11:29.200><c> being</c><00:11:29.440><c> treated</c><00:11:29.920><c> as</c><00:11:30.160><c> argument</c>
+
+00:11:30.790 --> 00:11:30.800 align:start position:0%
+these keys are being treated as argument
+ 
+
+00:11:30.800 --> 00:11:33.590 align:start position:0%
+these keys are being treated as argument
+names<00:11:31.279><c> so</c><00:11:31.440><c> even</c><00:11:31.760><c> if</c><00:11:32.000><c> i</c><00:11:32.399><c> put</c><00:11:32.640><c> these</c><00:11:33.279><c> out</c><00:11:33.440><c> of</c>
+
+00:11:33.590 --> 00:11:33.600 align:start position:0%
+names so even if i put these out of
+ 
+
+00:11:33.600 --> 00:11:35.110 align:start position:0%
+names so even if i put these out of
+order<00:11:34.079><c> it</c><00:11:34.240><c> will</c><00:11:34.480><c> still</c><00:11:34.720><c> work</c>
+
+00:11:35.110 --> 00:11:35.120 align:start position:0%
+order it will still work
+ 
+
+00:11:35.120 --> 00:11:37.269 align:start position:0%
+order it will still work
+and<00:11:35.360><c> x</c><00:11:35.600><c> will</c><00:11:35.839><c> still</c><00:11:36.079><c> be</c><00:11:36.240><c> passed</c><00:11:36.640><c> as</c><00:11:36.800><c> one</c><00:11:37.120><c> the</c>
+
+00:11:37.269 --> 00:11:37.279 align:start position:0%
+and x will still be passed as one the
+ 
+
+00:11:37.279 --> 00:11:39.430 align:start position:0%
+and x will still be passed as one the
+non-associative<00:11:38.240><c> elements</c><00:11:38.720><c> will</c><00:11:38.880><c> be</c><00:11:39.040><c> treated</c>
+
+00:11:39.430 --> 00:11:39.440 align:start position:0%
+non-associative elements will be treated
+ 
+
+00:11:39.440 --> 00:11:40.550 align:start position:0%
+non-associative elements will be treated
+as<00:11:39.680><c> positional</c>
+
+00:11:40.550 --> 00:11:40.560 align:start position:0%
+as positional
+ 
+
+00:11:40.560 --> 00:11:42.790 align:start position:0%
+as positional
+arguments<00:11:41.040><c> so</c><00:11:41.279><c> if</c><00:11:41.440><c> i</c><00:11:41.519><c> remove</c><00:11:42.000><c> this</c><00:11:42.240><c> key</c><00:11:42.480><c> from</c>
+
+00:11:42.790 --> 00:11:42.800 align:start position:0%
+arguments so if i remove this key from
+ 
+
+00:11:42.800 --> 00:11:44.470 align:start position:0%
+arguments so if i remove this key from
+here<00:11:43.120><c> the</c><00:11:43.279><c> two</c><00:11:43.440><c> will</c><00:11:43.600><c> be</c><00:11:43.839><c> passed</c><00:11:44.160><c> for</c><00:11:44.320><c> the</c>
+
+00:11:44.470 --> 00:11:44.480 align:start position:0%
+here the two will be passed for the
+ 
+
+00:11:44.480 --> 00:11:45.190 align:start position:0%
+here the two will be passed for the
+parameter
+
+00:11:45.190 --> 00:11:45.200 align:start position:0%
+parameter
+ 
+
+00:11:45.200 --> 00:11:47.990 align:start position:0%
+parameter
+x<00:11:45.600><c> and</c><00:11:45.839><c> then</c><00:11:46.160><c> it</c><00:11:46.320><c> will</c><00:11:46.560><c> try</c><00:11:46.800><c> to</c><00:11:46.959><c> pass</c><00:11:47.360><c> x</c><00:11:47.600><c> again</c>
+
+00:11:47.990 --> 00:11:48.000 align:start position:0%
+x and then it will try to pass x again
+ 
+
+00:11:48.000 --> 00:11:49.910 align:start position:0%
+x and then it will try to pass x again
+and<00:11:48.160><c> you</c><00:11:48.240><c> will</c><00:11:48.560><c> fail</c><00:11:48.880><c> with</c><00:11:49.040><c> the</c><00:11:49.200><c> same</c><00:11:49.440><c> error</c><00:11:49.760><c> so</c>
+
+00:11:49.910 --> 00:11:49.920 align:start position:0%
+and you will fail with the same error so
+ 
+
+00:11:49.920 --> 00:11:51.590 align:start position:0%
+and you will fail with the same error so
+as<00:11:50.079><c> you</c><00:11:50.160><c> can</c><00:11:50.320><c> see</c><00:11:50.560><c> named</c><00:11:50.800><c> arguments</c><00:11:51.279><c> can</c><00:11:51.440><c> be</c>
+
+00:11:51.590 --> 00:11:51.600 align:start position:0%
+as you can see named arguments can be
+ 
+
+00:11:51.600 --> 00:11:53.190 align:start position:0%
+as you can see named arguments can be
+very<00:11:51.839><c> useful</c><00:11:52.240><c> let</c><00:11:52.399><c> me</c><00:11:52.480><c> know</c><00:11:52.639><c> what</c><00:11:52.800><c> you</c><00:11:52.959><c> think</c>
+
+00:11:53.190 --> 00:11:53.200 align:start position:0%
+very useful let me know what you think
+ 
+
+00:11:53.200 --> 00:11:54.550 align:start position:0%
+very useful let me know what you think
+about<00:11:53.440><c> the</c><00:11:53.519><c> named</c><00:11:53.839><c> arguments</c><00:11:54.320><c> in</c><00:11:54.480><c> the</c>
+
+00:11:54.550 --> 00:11:54.560 align:start position:0%
+about the named arguments in the
+ 
+
+00:11:54.560 --> 00:11:56.230 align:start position:0%
+about the named arguments in the
+comments<00:11:55.040><c> this</c><00:11:55.200><c> is</c><00:11:55.360><c> it</c><00:11:55.440><c> for</c><00:11:55.600><c> this</c><00:11:55.839><c> video</c><00:11:56.160><c> in</c>
+
+00:11:56.230 --> 00:11:56.240 align:start position:0%
+comments this is it for this video in
+ 
+
+00:11:56.240 --> 00:11:57.590 align:start position:0%
+comments this is it for this video in
+the<00:11:56.320><c> next</c><00:11:56.560><c> lesson</c><00:11:56.880><c> we'll</c><00:11:57.040><c> talk</c><00:11:57.200><c> about</c><00:11:57.440><c> the</c>
+
+00:11:57.590 --> 00:11:57.600 align:start position:0%
+the next lesson we'll talk about the
+ 
+
+00:11:57.600 --> 00:11:59.509 align:start position:0%
+the next lesson we'll talk about the
+variable<00:11:58.000><c> scopes</c><00:11:58.560><c> thank</c><00:11:58.800><c> you</c><00:11:58.959><c> so</c><00:11:59.120><c> much</c><00:11:59.360><c> for</c>
+
+00:11:59.509 --> 00:11:59.519 align:start position:0%
+variable scopes thank you so much for
+ 
+
+00:11:59.519 --> 00:12:01.350 align:start position:0%
+variable scopes thank you so much for
+watching<00:11:59.920><c> if</c><00:12:00.079><c> you</c><00:12:00.240><c> like</c><00:12:00.399><c> my</c><00:12:00.560><c> tutorials</c><00:12:01.120><c> please</c>
+
+00:12:01.350 --> 00:12:01.360 align:start position:0%
+watching if you like my tutorials please
+ 
+
+00:12:01.360 --> 00:12:03.030 align:start position:0%
+watching if you like my tutorials please
+give<00:12:01.519><c> this</c><00:12:01.680><c> video</c><00:12:02.079><c> a</c><00:12:02.160><c> thumbs</c><00:12:02.480><c> up</c><00:12:02.639><c> share</c><00:12:02.880><c> and</c>
+
+00:12:03.030 --> 00:12:03.040 align:start position:0%
+give this video a thumbs up share and
+ 
+
+00:12:03.040 --> 00:12:04.470 align:start position:0%
+give this video a thumbs up share and
+subscribe<00:12:03.519><c> and</c><00:12:03.680><c> i'll</c><00:12:03.839><c> see</c><00:12:04.000><c> you</c><00:12:04.079><c> on</c><00:12:04.160><c> the</c><00:12:04.240><c> next</c>
+
+00:12:04.470 --> 00:12:04.480 align:start position:0%
+subscribe and i'll see you on the next
+ 
+
+00:12:04.480 --> 00:12:06.639 align:start position:0%
+subscribe and i'll see you on the next
+one
+

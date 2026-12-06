@@ -1,0 +1,1848 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.760 --> 00:00:05.349 align:start position:0%
+ 
+[Music]
+
+00:00:05.349 --> 00:00:05.359 align:start position:0%
+ 
+ 
+
+00:00:05.359 --> 00:00:07.030 align:start position:0%
+ 
+in<00:00:05.520><c> the</c><00:00:05.600><c> first</c><00:00:05.920><c> section</c><00:00:06.240><c> of</c><00:00:06.319><c> the</c><00:00:06.480><c> course</c><00:00:06.799><c> you</c>
+
+00:00:07.030 --> 00:00:07.040 align:start position:0%
+in the first section of the course you
+ 
+
+00:00:07.040 --> 00:00:08.549 align:start position:0%
+in the first section of the course you
+learned<00:00:07.359><c> anonymous</c><00:00:08.000><c> functions</c>
+
+00:00:08.549 --> 00:00:08.559 align:start position:0%
+learned anonymous functions
+ 
+
+00:00:08.559 --> 00:00:10.629 align:start position:0%
+learned anonymous functions
+in<00:00:08.639><c> this</c><00:00:08.880><c> lesson</c><00:00:09.280><c> we're</c><00:00:09.519><c> going</c><00:00:09.760><c> to</c><00:00:09.920><c> talk</c><00:00:10.160><c> about</c>
+
+00:00:10.629 --> 00:00:10.639 align:start position:0%
+in this lesson we're going to talk about
+ 
+
+00:00:10.639 --> 00:00:13.110 align:start position:0%
+in this lesson we're going to talk about
+anonymous<00:00:11.280><c> classes</c><00:00:11.679><c> because</c><00:00:12.000><c> php</c><00:00:12.480><c> also</c><00:00:12.799><c> has</c>
+
+00:00:13.110 --> 00:00:13.120 align:start position:0%
+anonymous classes because php also has
+ 
+
+00:00:13.120 --> 00:00:14.950 align:start position:0%
+anonymous classes because php also has
+anonymous<00:00:13.679><c> classes</c><00:00:14.240><c> and</c><00:00:14.320><c> you</c><00:00:14.480><c> guessed</c><00:00:14.799><c> the</c>
+
+00:00:14.950 --> 00:00:14.960 align:start position:0%
+anonymous classes and you guessed the
+ 
+
+00:00:14.960 --> 00:00:17.189 align:start position:0%
+anonymous classes and you guessed the
+right<00:00:15.280><c> anonymous</c><00:00:15.839><c> classes</c><00:00:16.400><c> do</c><00:00:16.560><c> not</c><00:00:16.800><c> have</c><00:00:17.039><c> a</c>
+
+00:00:17.189 --> 00:00:17.199 align:start position:0%
+right anonymous classes do not have a
+ 
+
+00:00:17.199 --> 00:00:17.510 align:start position:0%
+right anonymous classes do not have a
+name
+
+00:00:17.510 --> 00:00:17.520 align:start position:0%
+name
+ 
+
+00:00:17.520 --> 00:00:19.590 align:start position:0%
+name
+you<00:00:17.600><c> can</c><00:00:17.840><c> create</c><00:00:18.160><c> an</c><00:00:18.320><c> anonymous</c><00:00:18.960><c> class</c><00:00:19.359><c> by</c>
+
+00:00:19.590 --> 00:00:19.600 align:start position:0%
+you can create an anonymous class by
+ 
+
+00:00:19.600 --> 00:00:21.750 align:start position:0%
+you can create an anonymous class by
+using<00:00:20.000><c> the</c><00:00:20.160><c> class</c><00:00:20.480><c> keyword</c><00:00:21.039><c> combined</c><00:00:21.600><c> with</c>
+
+00:00:21.750 --> 00:00:21.760 align:start position:0%
+using the class keyword combined with
+ 
+
+00:00:21.760 --> 00:00:23.910 align:start position:0%
+using the class keyword combined with
+the<00:00:21.920><c> new</c><00:00:22.240><c> keywords</c><00:00:22.720><c> so</c><00:00:22.880><c> if</c><00:00:23.039><c> we</c><00:00:23.119><c> go</c><00:00:23.359><c> in</c><00:00:23.519><c> here</c>
+
+00:00:23.910 --> 00:00:23.920 align:start position:0%
+the new keywords so if we go in here
+ 
+
+00:00:23.920 --> 00:00:25.990 align:start position:0%
+the new keywords so if we go in here
+we<00:00:24.080><c> can</c><00:00:24.320><c> create</c><00:00:24.720><c> an</c><00:00:24.960><c> object</c><00:00:25.519><c> using</c><00:00:25.840><c> an</c>
+
+00:00:25.990 --> 00:00:26.000 align:start position:0%
+we can create an object using an
+ 
+
+00:00:26.000 --> 00:00:28.070 align:start position:0%
+we can create an object using an
+anonymous<00:00:26.560><c> class</c><00:00:26.960><c> so</c><00:00:27.119><c> we</c><00:00:27.199><c> would</c><00:00:27.439><c> use</c><00:00:27.680><c> the</c><00:00:27.840><c> new</c>
+
+00:00:28.070 --> 00:00:28.080 align:start position:0%
+anonymous class so we would use the new
+ 
+
+00:00:28.080 --> 00:00:28.630 align:start position:0%
+anonymous class so we would use the new
+keyword
+
+00:00:28.630 --> 00:00:28.640 align:start position:0%
+keyword
+ 
+
+00:00:28.640 --> 00:00:30.550 align:start position:0%
+keyword
+and<00:00:28.720><c> then</c><00:00:28.960><c> the</c><00:00:29.119><c> class</c><00:00:29.439><c> keyword</c><00:00:30.000><c> without</c><00:00:30.400><c> the</c>
+
+00:00:30.550 --> 00:00:30.560 align:start position:0%
+and then the class keyword without the
+ 
+
+00:00:30.560 --> 00:00:32.870 align:start position:0%
+and then the class keyword without the
+name<00:00:30.880><c> and</c><00:00:31.039><c> then</c><00:00:31.279><c> open</c><00:00:31.679><c> close</c><00:00:32.079><c> curly</c><00:00:32.399><c> braces</c>
+
+00:00:32.870 --> 00:00:32.880 align:start position:0%
+name and then open close curly braces
+ 
+
+00:00:32.880 --> 00:00:33.990 align:start position:0%
+name and then open close curly braces
+with<00:00:33.120><c> a</c><00:00:33.200><c> semicolon</c>
+
+00:00:33.990 --> 00:00:34.000 align:start position:0%
+with a semicolon
+ 
+
+00:00:34.000 --> 00:00:35.910 align:start position:0%
+with a semicolon
+and<00:00:34.079><c> then</c><00:00:34.320><c> you</c><00:00:34.480><c> put</c><00:00:34.719><c> your</c><00:00:34.960><c> regular</c><00:00:35.520><c> class</c>
+
+00:00:35.910 --> 00:00:35.920 align:start position:0%
+and then you put your regular class
+ 
+
+00:00:35.920 --> 00:00:38.310 align:start position:0%
+and then you put your regular class
+structure<00:00:36.719><c> inside</c><00:00:37.120><c> this</c><00:00:37.360><c> curly</c><00:00:37.680><c> braces</c>
+
+00:00:38.310 --> 00:00:38.320 align:start position:0%
+structure inside this curly braces
+ 
+
+00:00:38.320 --> 00:00:40.869 align:start position:0%
+structure inside this curly braces
+let's<00:00:38.640><c> var</c><00:00:38.960><c> dump</c><00:00:39.520><c> object</c><00:00:40.239><c> and</c><00:00:40.399><c> see</c><00:00:40.559><c> what</c><00:00:40.719><c> we</c>
+
+00:00:40.869 --> 00:00:40.879 align:start position:0%
+let's var dump object and see what we
+ 
+
+00:00:40.879 --> 00:00:41.830 align:start position:0%
+let's var dump object and see what we
+get<00:00:41.120><c> and</c><00:00:41.280><c> we</c><00:00:41.440><c> get</c><00:00:41.600><c> an</c>
+
+00:00:41.830 --> 00:00:41.840 align:start position:0%
+get and we get an
+ 
+
+00:00:41.840 --> 00:00:44.150 align:start position:0%
+get and we get an
+object<00:00:42.239><c> of</c><00:00:42.399><c> an</c><00:00:42.480><c> anonymous</c><00:00:43.120><c> class</c><00:00:43.600><c> anonymous</c>
+
+00:00:44.150 --> 00:00:44.160 align:start position:0%
+object of an anonymous class anonymous
+ 
+
+00:00:44.160 --> 00:00:45.430 align:start position:0%
+object of an anonymous class anonymous
+classes<00:00:44.640><c> can</c><00:00:44.960><c> also</c>
+
+00:00:45.430 --> 00:00:45.440 align:start position:0%
+classes can also
+ 
+
+00:00:45.440 --> 00:00:47.670 align:start position:0%
+classes can also
+accept<00:00:45.920><c> arguments</c><00:00:46.640><c> through</c><00:00:46.800><c> the</c><00:00:46.960><c> constructor</c>
+
+00:00:47.670 --> 00:00:47.680 align:start position:0%
+accept arguments through the constructor
+ 
+
+00:00:47.680 --> 00:00:49.190 align:start position:0%
+accept arguments through the constructor
+so<00:00:47.840><c> as</c><00:00:48.000><c> you</c><00:00:48.160><c> notice</c><00:00:48.480><c> i</c><00:00:48.640><c> did</c><00:00:48.800><c> not</c><00:00:49.039><c> use</c>
+
+00:00:49.190 --> 00:00:49.200 align:start position:0%
+so as you notice i did not use
+ 
+
+00:00:49.200 --> 00:00:51.029 align:start position:0%
+so as you notice i did not use
+parentheses<00:00:49.920><c> here</c><00:00:50.160><c> but</c><00:00:50.399><c> you</c><00:00:50.559><c> could</c><00:00:50.800><c> use</c>
+
+00:00:51.029 --> 00:00:51.039 align:start position:0%
+parentheses here but you could use
+ 
+
+00:00:51.039 --> 00:00:51.910 align:start position:0%
+parentheses here but you could use
+parentheses
+
+00:00:51.910 --> 00:00:51.920 align:start position:0%
+parentheses
+ 
+
+00:00:51.920 --> 00:00:53.750 align:start position:0%
+parentheses
+and<00:00:52.079><c> pass</c><00:00:52.320><c> down</c><00:00:52.640><c> the</c><00:00:52.879><c> arguments</c><00:00:53.440><c> to</c><00:00:53.600><c> the</c>
+
+00:00:53.750 --> 00:00:53.760 align:start position:0%
+and pass down the arguments to the
+ 
+
+00:00:53.760 --> 00:00:55.270 align:start position:0%
+and pass down the arguments to the
+constructor<00:00:54.399><c> so</c><00:00:54.559><c> we</c><00:00:54.719><c> could</c><00:00:54.879><c> pass</c>
+
+00:00:55.270 --> 00:00:55.280 align:start position:0%
+constructor so we could pass
+ 
+
+00:00:55.280 --> 00:00:57.670 align:start position:0%
+constructor so we could pass
+one<00:00:55.600><c> two</c><00:00:55.920><c> and</c><00:00:56.079><c> three</c><00:00:56.480><c> and</c><00:00:56.640><c> we</c><00:00:56.800><c> could</c><00:00:57.039><c> create</c><00:00:57.520><c> a</c>
+
+00:00:57.670 --> 00:00:57.680 align:start position:0%
+one two and three and we could create a
+ 
+
+00:00:57.680 --> 00:00:58.709 align:start position:0%
+one two and three and we could create a
+constructor<00:00:58.399><c> here</c>
+
+00:00:58.709 --> 00:00:58.719 align:start position:0%
+constructor here
+ 
+
+00:00:58.719 --> 00:01:01.029 align:start position:0%
+constructor here
+that<00:00:58.960><c> accepts</c><00:00:59.680><c> three</c><00:01:00.000><c> arguments</c><00:01:00.559><c> so</c><00:01:00.800><c> we</c><00:01:00.879><c> could</c>
+
+00:01:01.029 --> 00:01:01.039 align:start position:0%
+that accepts three arguments so we could
+ 
+
+00:01:01.039 --> 00:01:01.990 align:start position:0%
+that accepts three arguments so we could
+do<00:01:01.359><c> x</c>
+
+00:01:01.990 --> 00:01:02.000 align:start position:0%
+do x
+ 
+
+00:01:02.000 --> 00:01:04.710 align:start position:0%
+do x
+y<00:01:02.719><c> and</c><00:01:02.879><c> z</c><00:01:03.120><c> now</c><00:01:03.280><c> we</c><00:01:03.440><c> could</c><00:01:03.680><c> actually</c><00:01:04.000><c> turn</c><00:01:04.320><c> these</c>
+
+00:01:04.710 --> 00:01:04.720 align:start position:0%
+y and z now we could actually turn these
+ 
+
+00:01:04.720 --> 00:01:06.550 align:start position:0%
+y and z now we could actually turn these
+into<00:01:05.040><c> properties</c><00:01:05.600><c> and</c><00:01:05.760><c> i</c><00:01:05.920><c> will</c><00:01:06.159><c> use</c><00:01:06.400><c> the</c>
+
+00:01:06.550 --> 00:01:06.560 align:start position:0%
+into properties and i will use the
+ 
+
+00:01:06.560 --> 00:01:08.630 align:start position:0%
+into properties and i will use the
+property<00:01:07.040><c> promotion</c><00:01:07.760><c> feature</c><00:01:08.159><c> which</c><00:01:08.400><c> will</c>
+
+00:01:08.630 --> 00:01:08.640 align:start position:0%
+property promotion feature which will
+ 
+
+00:01:08.640 --> 00:01:10.870 align:start position:0%
+property promotion feature which will
+also<00:01:08.960><c> work</c><00:01:09.280><c> in</c><00:01:09.439><c> anonymous</c><00:01:10.080><c> class</c><00:01:10.479><c> so</c><00:01:10.640><c> i'll</c>
+
+00:01:10.870 --> 00:01:10.880 align:start position:0%
+also work in anonymous class so i'll
+ 
+
+00:01:10.880 --> 00:01:11.990 align:start position:0%
+also work in anonymous class so i'll
+make<00:01:11.119><c> these</c><00:01:11.360><c> properties</c>
+
+00:01:11.990 --> 00:01:12.000 align:start position:0%
+make these properties
+ 
+
+00:01:12.000 --> 00:01:15.510 align:start position:0%
+make these properties
+public<00:01:12.560><c> and</c><00:01:12.720><c> now</c><00:01:13.280><c> if</c><00:01:13.520><c> we</c><00:01:13.760><c> var</c><00:01:14.000><c> dump</c><00:01:14.320><c> the</c><00:01:14.560><c> object</c>
+
+00:01:15.510 --> 00:01:15.520 align:start position:0%
+public and now if we var dump the object
+ 
+
+00:01:15.520 --> 00:01:18.310 align:start position:0%
+public and now if we var dump the object
+we<00:01:15.759><c> see</c><00:01:16.000><c> that</c><00:01:16.479><c> it</c><00:01:16.640><c> has</c><00:01:16.960><c> three</c><00:01:17.200><c> properties</c><00:01:17.840><c> x</c><00:01:18.080><c> y</c>
+
+00:01:18.310 --> 00:01:18.320 align:start position:0%
+we see that it has three properties x y
+ 
+
+00:01:18.320 --> 00:01:18.550 align:start position:0%
+we see that it has three properties x y
+z
+
+00:01:18.550 --> 00:01:18.560 align:start position:0%
+z
+ 
+
+00:01:18.560 --> 00:01:20.390 align:start position:0%
+z
+with<00:01:18.720><c> the</c><00:01:18.799><c> values</c><00:01:19.360><c> of</c><00:01:19.520><c> one</c><00:01:19.759><c> two</c><00:01:20.000><c> and</c><00:01:20.080><c> three</c>
+
+00:01:20.390 --> 00:01:20.400 align:start position:0%
+with the values of one two and three
+ 
+
+00:01:20.400 --> 00:01:22.070 align:start position:0%
+with the values of one two and three
+anonymous<00:01:20.960><c> classes</c><00:01:21.360><c> can</c><00:01:21.600><c> also</c><00:01:21.840><c> use</c>
+
+00:01:22.070 --> 00:01:22.080 align:start position:0%
+anonymous classes can also use
+ 
+
+00:01:22.080 --> 00:01:24.469 align:start position:0%
+anonymous classes can also use
+inheritance<00:01:22.799><c> and</c><00:01:22.960><c> extend</c><00:01:23.439><c> other</c><00:01:23.759><c> classes</c><00:01:24.320><c> you</c>
+
+00:01:24.469 --> 00:01:24.479 align:start position:0%
+inheritance and extend other classes you
+ 
+
+00:01:24.479 --> 00:01:26.950 align:start position:0%
+inheritance and extend other classes you
+can<00:01:24.640><c> also</c><00:01:24.960><c> implement</c><00:01:25.439><c> interfaces</c><00:01:26.159><c> use</c><00:01:26.400><c> trades</c>
+
+00:01:26.950 --> 00:01:26.960 align:start position:0%
+can also implement interfaces use trades
+ 
+
+00:01:26.960 --> 00:01:29.190 align:start position:0%
+can also implement interfaces use trades
+and<00:01:27.119><c> so</c><00:01:27.280><c> on</c><00:01:27.600><c> just</c><00:01:27.920><c> like</c><00:01:28.159><c> a</c><00:01:28.240><c> regular</c><00:01:28.720><c> class</c>
+
+00:01:29.190 --> 00:01:29.200 align:start position:0%
+and so on just like a regular class
+ 
+
+00:01:29.200 --> 00:01:31.030 align:start position:0%
+and so on just like a regular class
+so<00:01:29.360><c> if</c><00:01:29.520><c> we</c><00:01:29.600><c> had</c><00:01:29.759><c> an</c><00:01:29.920><c> interface</c><00:01:30.479><c> we</c><00:01:30.640><c> could</c><00:01:30.799><c> do</c>
+
+00:01:31.030 --> 00:01:31.040 align:start position:0%
+so if we had an interface we could do
+ 
+
+00:01:31.040 --> 00:01:32.310 align:start position:0%
+so if we had an interface we could do
+implements<00:01:31.920><c> my</c>
+
+00:01:32.310 --> 00:01:32.320 align:start position:0%
+implements my
+ 
+
+00:01:32.320 --> 00:01:34.230 align:start position:0%
+implements my
+interface<00:01:33.119><c> and</c><00:01:33.200><c> then</c><00:01:33.360><c> we</c><00:01:33.520><c> would</c><00:01:33.759><c> provide</c><00:01:34.079><c> the</c>
+
+00:01:34.230 --> 00:01:34.240 align:start position:0%
+interface and then we would provide the
+ 
+
+00:01:34.240 --> 00:01:35.910 align:start position:0%
+interface and then we would provide the
+implementation<00:01:34.960><c> of</c><00:01:35.119><c> that</c><00:01:35.280><c> method</c><00:01:35.600><c> within</c>
+
+00:01:35.910 --> 00:01:35.920 align:start position:0%
+implementation of that method within
+ 
+
+00:01:35.920 --> 00:01:37.670 align:start position:0%
+implementation of that method within
+this<00:01:36.159><c> anonymous</c><00:01:36.720><c> class</c><00:01:37.040><c> we</c><00:01:37.119><c> could</c><00:01:37.360><c> also</c>
+
+00:01:37.670 --> 00:01:37.680 align:start position:0%
+this anonymous class we could also
+ 
+
+00:01:37.680 --> 00:01:38.390 align:start position:0%
+this anonymous class we could also
+extend
+
+00:01:38.390 --> 00:01:38.400 align:start position:0%
+extend
+ 
+
+00:01:38.400 --> 00:01:40.630 align:start position:0%
+extend
+some<00:01:38.720><c> class</c><00:01:39.280><c> and</c><00:01:39.439><c> we</c><00:01:39.600><c> could</c><00:01:39.840><c> also</c><00:01:40.159><c> use</c><00:01:40.400><c> the</c>
+
+00:01:40.630 --> 00:01:40.640 align:start position:0%
+some class and we could also use the
+ 
+
+00:01:40.640 --> 00:01:42.550 align:start position:0%
+some class and we could also use the
+trait<00:01:41.040><c> so</c><00:01:41.280><c> as</c><00:01:41.439><c> you</c><00:01:41.520><c> can</c><00:01:41.680><c> see</c><00:01:41.920><c> anonymous</c>
+
+00:01:42.550 --> 00:01:42.560 align:start position:0%
+trait so as you can see anonymous
+ 
+
+00:01:42.560 --> 00:01:44.630 align:start position:0%
+trait so as you can see anonymous
+classes<00:01:42.880><c> can</c><00:01:43.040><c> be</c><00:01:43.200><c> structured</c><00:01:43.920><c> same</c><00:01:44.159><c> way</c><00:01:44.399><c> as</c>
+
+00:01:44.630 --> 00:01:44.640 align:start position:0%
+classes can be structured same way as
+ 
+
+00:01:44.640 --> 00:01:46.469 align:start position:0%
+classes can be structured same way as
+regular<00:01:45.119><c> classes</c><00:01:45.600><c> now</c><00:01:45.840><c> just</c><00:01:46.000><c> because</c><00:01:46.320><c> you</c>
+
+00:01:46.469 --> 00:01:46.479 align:start position:0%
+regular classes now just because you
+ 
+
+00:01:46.479 --> 00:01:48.550 align:start position:0%
+regular classes now just because you
+don't<00:01:46.720><c> define</c><00:01:47.119><c> the</c><00:01:47.280><c> name</c><00:01:47.680><c> of</c><00:01:47.840><c> the</c><00:01:47.920><c> anonymous</c>
+
+00:01:48.550 --> 00:01:48.560 align:start position:0%
+don't define the name of the anonymous
+ 
+
+00:01:48.560 --> 00:01:50.069 align:start position:0%
+don't define the name of the anonymous
+class<00:01:48.960><c> it</c><00:01:49.040><c> does</c><00:01:49.280><c> not</c><00:01:49.600><c> mean</c>
+
+00:01:50.069 --> 00:01:50.079 align:start position:0%
+class it does not mean
+ 
+
+00:01:50.079 --> 00:01:52.389 align:start position:0%
+class it does not mean
+it<00:01:50.320><c> has</c><00:01:50.560><c> no</c><00:01:50.799><c> name</c><00:01:51.119><c> the</c><00:01:51.200><c> name</c><00:01:51.439><c> gets</c><00:01:51.759><c> generated</c>
+
+00:01:52.389 --> 00:01:52.399 align:start position:0%
+it has no name the name gets generated
+ 
+
+00:01:52.399 --> 00:01:54.389 align:start position:0%
+it has no name the name gets generated
+and<00:01:52.479><c> assigned</c><00:01:53.040><c> by</c><00:01:53.200><c> the</c><00:01:53.439><c> engine</c><00:01:53.920><c> so</c><00:01:54.079><c> let</c><00:01:54.240><c> me</c>
+
+00:01:54.389 --> 00:01:54.399 align:start position:0%
+and assigned by the engine so let me
+ 
+
+00:01:54.399 --> 00:01:56.630 align:start position:0%
+and assigned by the engine so let me
+remove<00:01:54.799><c> this</c><00:01:55.119><c> so</c><00:01:55.280><c> we</c><00:01:55.520><c> don't</c><00:01:55.680><c> get</c><00:01:55.920><c> any</c><00:01:56.159><c> errors</c>
+
+00:01:56.630 --> 00:01:56.640 align:start position:0%
+remove this so we don't get any errors
+ 
+
+00:01:56.640 --> 00:01:59.510 align:start position:0%
+remove this so we don't get any errors
+we<00:01:56.799><c> can</c><00:01:57.040><c> use</c><00:01:57.360><c> a</c><00:01:57.520><c> function</c><00:01:58.079><c> called</c><00:01:58.560><c> get</c><00:01:58.880><c> class</c>
+
+00:01:59.510 --> 00:01:59.520 align:start position:0%
+we can use a function called get class
+ 
+
+00:01:59.520 --> 00:02:01.749 align:start position:0%
+we can use a function called get class
+to<00:01:59.759><c> find</c><00:02:00.079><c> out</c><00:02:00.240><c> what</c><00:02:00.399><c> the</c><00:02:00.640><c> name</c><00:02:00.960><c> of</c><00:02:01.119><c> the</c><00:02:01.280><c> object</c>
+
+00:02:01.749 --> 00:02:01.759 align:start position:0%
+to find out what the name of the object
+ 
+
+00:02:01.759 --> 00:02:02.149 align:start position:0%
+to find out what the name of the object
+is
+
+00:02:02.149 --> 00:02:02.159 align:start position:0%
+is
+ 
+
+00:02:02.159 --> 00:02:04.149 align:start position:0%
+is
+so<00:02:02.320><c> i'll</c><00:02:02.479><c> clear</c><00:02:02.799><c> this</c><00:02:03.119><c> out</c><00:02:03.520><c> run</c><00:02:03.680><c> the</c><00:02:03.840><c> code</c>
+
+00:02:04.149 --> 00:02:04.159 align:start position:0%
+so i'll clear this out run the code
+ 
+
+00:02:04.159 --> 00:02:05.830 align:start position:0%
+so i'll clear this out run the code
+again<00:02:04.560><c> so</c><00:02:04.719><c> as</c><00:02:04.799><c> you</c><00:02:04.960><c> can</c><00:02:05.040><c> see</c><00:02:05.200><c> the</c><00:02:05.360><c> name</c><00:02:05.600><c> gets</c>
+
+00:02:05.830 --> 00:02:05.840 align:start position:0%
+again so as you can see the name gets
+ 
+
+00:02:05.840 --> 00:02:07.910 align:start position:0%
+again so as you can see the name gets
+assigned<00:02:06.320><c> by</c><00:02:06.479><c> the</c><00:02:06.719><c> engine</c><00:02:07.119><c> but</c><00:02:07.360><c> i</c><00:02:07.520><c> would</c><00:02:07.680><c> not</c>
+
+00:02:07.910 --> 00:02:07.920 align:start position:0%
+assigned by the engine but i would not
+ 
+
+00:02:07.920 --> 00:02:09.749 align:start position:0%
+assigned by the engine but i would not
+rely<00:02:08.399><c> on</c><00:02:08.560><c> this</c><00:02:08.800><c> name</c><00:02:09.039><c> so</c><00:02:09.280><c> always</c>
+
+00:02:09.749 --> 00:02:09.759 align:start position:0%
+rely on this name so always
+ 
+
+00:02:09.759 --> 00:02:11.830 align:start position:0%
+rely on this name so always
+assume<00:02:10.080><c> that</c><00:02:10.319><c> anonymous</c><00:02:10.959><c> classes</c><00:02:11.440><c> have</c><00:02:11.599><c> no</c>
+
+00:02:11.830 --> 00:02:11.840 align:start position:0%
+assume that anonymous classes have no
+ 
+
+00:02:11.840 --> 00:02:14.150 align:start position:0%
+assume that anonymous classes have no
+name<00:02:12.160><c> and</c><00:02:12.319><c> because</c><00:02:12.800><c> anonymous</c><00:02:13.440><c> classes</c><00:02:13.920><c> have</c>
+
+00:02:14.150 --> 00:02:14.160 align:start position:0%
+name and because anonymous classes have
+ 
+
+00:02:14.160 --> 00:02:14.710 align:start position:0%
+name and because anonymous classes have
+no<00:02:14.319><c> name</c>
+
+00:02:14.710 --> 00:02:14.720 align:start position:0%
+no name
+ 
+
+00:02:14.720 --> 00:02:17.030 align:start position:0%
+no name
+you<00:02:14.959><c> cannot</c><00:02:15.599><c> type</c><00:02:15.840><c> hint</c><00:02:16.160><c> them</c><00:02:16.319><c> so</c><00:02:16.480><c> for</c><00:02:16.640><c> example</c>
+
+00:02:17.030 --> 00:02:17.040 align:start position:0%
+you cannot type hint them so for example
+ 
+
+00:02:17.040 --> 00:02:18.869 align:start position:0%
+you cannot type hint them so for example
+if<00:02:17.200><c> we</c><00:02:17.280><c> had</c><00:02:17.520><c> another</c><00:02:17.920><c> function</c><00:02:18.400><c> here</c>
+
+00:02:18.869 --> 00:02:18.879 align:start position:0%
+if we had another function here
+ 
+
+00:02:18.879 --> 00:02:21.190 align:start position:0%
+if we had another function here
+called<00:02:19.280><c> foo</c><00:02:19.680><c> and</c><00:02:19.760><c> we</c><00:02:19.920><c> were</c><00:02:20.160><c> accepting</c><00:02:20.959><c> an</c>
+
+00:02:21.190 --> 00:02:21.200 align:start position:0%
+called foo and we were accepting an
+ 
+
+00:02:21.200 --> 00:02:23.670 align:start position:0%
+called foo and we were accepting an
+object<00:02:21.680><c> as</c><00:02:21.840><c> an</c><00:02:22.000><c> argument</c><00:02:22.560><c> we</c><00:02:22.720><c> cannot</c><00:02:23.120><c> type</c><00:02:23.520><c> in</c>
+
+00:02:23.670 --> 00:02:23.680 align:start position:0%
+object as an argument we cannot type in
+ 
+
+00:02:23.680 --> 00:02:25.510 align:start position:0%
+object as an argument we cannot type in
+this<00:02:23.920><c> to</c><00:02:24.080><c> this</c><00:02:24.319><c> anonymous</c><00:02:24.879><c> class</c><00:02:25.200><c> because</c>
+
+00:02:25.510 --> 00:02:25.520 align:start position:0%
+this to this anonymous class because
+ 
+
+00:02:25.520 --> 00:02:27.670 align:start position:0%
+this to this anonymous class because
+anonymous<00:02:26.080><c> class</c><00:02:26.400><c> is</c><00:02:26.560><c> not</c><00:02:26.800><c> named</c><00:02:27.200><c> however</c>
+
+00:02:27.670 --> 00:02:27.680 align:start position:0%
+anonymous class is not named however
+ 
+
+00:02:27.680 --> 00:02:29.350 align:start position:0%
+anonymous class is not named however
+what<00:02:27.920><c> you</c><00:02:28.080><c> can</c><00:02:28.239><c> do</c><00:02:28.560><c> is</c><00:02:28.720><c> that</c><00:02:28.959><c> you</c><00:02:29.040><c> can</c>
+
+00:02:29.350 --> 00:02:29.360 align:start position:0%
+what you can do is that you can
+ 
+
+00:02:29.360 --> 00:02:30.070 align:start position:0%
+what you can do is that you can
+implement
+
+00:02:30.070 --> 00:02:30.080 align:start position:0%
+implement
+ 
+
+00:02:30.080 --> 00:02:32.710 align:start position:0%
+implement
+an<00:02:30.319><c> interface</c><00:02:31.120><c> as</c><00:02:31.360><c> i</c><00:02:31.440><c> mentioned</c><00:02:31.920><c> before</c><00:02:32.480><c> and</c>
+
+00:02:32.710 --> 00:02:32.720 align:start position:0%
+an interface as i mentioned before and
+ 
+
+00:02:32.720 --> 00:02:35.270 align:start position:0%
+an interface as i mentioned before and
+simply<00:02:33.280><c> type</c><00:02:33.599><c> hint</c><00:02:34.000><c> the</c><00:02:34.239><c> interface</c><00:02:34.879><c> here</c>
+
+00:02:35.270 --> 00:02:35.280 align:start position:0%
+simply type hint the interface here
+ 
+
+00:02:35.280 --> 00:02:37.750 align:start position:0%
+simply type hint the interface here
+and<00:02:35.440><c> now</c><00:02:35.840><c> when</c><00:02:36.080><c> we</c><00:02:36.239><c> call</c><00:02:36.480><c> the</c><00:02:36.720><c> method</c><00:02:37.200><c> full</c><00:02:37.599><c> we</c>
+
+00:02:37.750 --> 00:02:37.760 align:start position:0%
+and now when we call the method full we
+ 
+
+00:02:37.760 --> 00:02:38.550 align:start position:0%
+and now when we call the method full we
+can<00:02:38.000><c> pass</c>
+
+00:02:38.550 --> 00:02:38.560 align:start position:0%
+can pass
+ 
+
+00:02:38.560 --> 00:02:40.550 align:start position:0%
+can pass
+the<00:02:38.800><c> object</c><00:02:39.440><c> and</c><00:02:39.519><c> this</c><00:02:39.760><c> will</c><00:02:39.920><c> work</c><00:02:40.239><c> let</c><00:02:40.400><c> me</c>
+
+00:02:40.550 --> 00:02:40.560 align:start position:0%
+the object and this will work let me
+ 
+
+00:02:40.560 --> 00:02:42.309 align:start position:0%
+the object and this will work let me
+create<00:02:40.879><c> that</c><00:02:41.120><c> interface</c><00:02:41.680><c> quick</c><00:02:41.840><c> so</c><00:02:42.080><c> that</c><00:02:42.239><c> i</c>
+
+00:02:42.309 --> 00:02:42.319 align:start position:0%
+create that interface quick so that i
+ 
+
+00:02:42.319 --> 00:02:43.990 align:start position:0%
+create that interface quick so that i
+can<00:02:42.480><c> demonstrate</c><00:02:43.120><c> and</c><00:02:43.360><c> let's</c><00:02:43.680><c> var</c>
+
+00:02:43.990 --> 00:02:44.000 align:start position:0%
+can demonstrate and let's var
+ 
+
+00:02:44.000 --> 00:02:47.030 align:start position:0%
+can demonstrate and let's var
+dump<00:02:44.640><c> object</c><00:02:45.280><c> here</c><00:02:45.680><c> and</c><00:02:45.840><c> let's</c><00:02:46.080><c> run</c><00:02:46.239><c> the</c><00:02:46.480><c> code</c>
+
+00:02:47.030 --> 00:02:47.040 align:start position:0%
+dump object here and let's run the code
+ 
+
+00:02:47.040 --> 00:02:49.270 align:start position:0%
+dump object here and let's run the code
+we<00:02:47.280><c> see</c><00:02:47.440><c> that</c><00:02:47.840><c> everything</c><00:02:48.319><c> is</c><00:02:48.480><c> working</c><00:02:48.959><c> and</c><00:02:49.120><c> we</c>
+
+00:02:49.270 --> 00:02:49.280 align:start position:0%
+we see that everything is working and we
+ 
+
+00:02:49.280 --> 00:02:51.110 align:start position:0%
+we see that everything is working and we
+have<00:02:49.519><c> type</c><00:02:49.840><c> hinted</c><00:02:50.239><c> the</c><00:02:50.480><c> object</c>
+
+00:02:51.110 --> 00:02:51.120 align:start position:0%
+have type hinted the object
+ 
+
+00:02:51.120 --> 00:02:53.350 align:start position:0%
+have type hinted the object
+to<00:02:51.360><c> the</c><00:02:51.599><c> interface</c><00:02:52.319><c> you</c><00:02:52.480><c> can</c><00:02:52.720><c> also</c><00:02:53.040><c> use</c>
+
+00:02:53.350 --> 00:02:53.360 align:start position:0%
+to the interface you can also use
+ 
+
+00:02:53.360 --> 00:02:55.990 align:start position:0%
+to the interface you can also use
+anonymous<00:02:54.000><c> classes</c><00:02:54.480><c> within</c><00:02:54.879><c> regular</c><00:02:55.440><c> classes</c>
+
+00:02:55.990 --> 00:02:56.000 align:start position:0%
+anonymous classes within regular classes
+ 
+
+00:02:56.000 --> 00:02:57.750 align:start position:0%
+anonymous classes within regular classes
+so<00:02:56.160><c> you</c><00:02:56.239><c> can</c><00:02:56.480><c> sort</c><00:02:56.800><c> of</c><00:02:56.959><c> nest</c><00:02:57.280><c> them</c><00:02:57.519><c> let's</c>
+
+00:02:57.750 --> 00:02:57.760 align:start position:0%
+so you can sort of nest them let's
+ 
+
+00:02:57.760 --> 00:02:59.830 align:start position:0%
+so you can sort of nest them let's
+create<00:02:58.159><c> some</c><00:02:58.400><c> class</c><00:02:58.800><c> with</c><00:02:59.040><c> some</c><00:02:59.200><c> properties</c>
+
+00:02:59.830 --> 00:02:59.840 align:start position:0%
+create some class with some properties
+ 
+
+00:02:59.840 --> 00:03:00.470 align:start position:0%
+create some class with some properties
+and<00:02:59.920><c> methods</c>
+
+00:03:00.470 --> 00:03:00.480 align:start position:0%
+and methods
+ 
+
+00:03:00.480 --> 00:03:02.630 align:start position:0%
+and methods
+so<00:03:00.640><c> i'm</c><00:03:00.800><c> going</c><00:03:01.040><c> to</c><00:03:01.440><c> delete</c><00:03:01.840><c> this</c><00:03:02.080><c> from</c><00:03:02.319><c> here</c>
+
+00:03:02.630 --> 00:03:02.640 align:start position:0%
+so i'm going to delete this from here
+ 
+
+00:03:02.640 --> 00:03:04.149 align:start position:0%
+so i'm going to delete this from here
+and<00:03:02.800><c> i'm</c><00:03:02.959><c> simply</c><00:03:03.280><c> going</c><00:03:03.519><c> to</c><00:03:03.680><c> create</c>
+
+00:03:04.149 --> 00:03:04.159 align:start position:0%
+and i'm simply going to create
+ 
+
+00:03:04.159 --> 00:03:07.110 align:start position:0%
+and i'm simply going to create
+an<00:03:04.319><c> object</c><00:03:04.879><c> of</c><00:03:05.440><c> class</c><00:03:05.920><c> a</c><00:03:06.319><c> and</c><00:03:06.480><c> let's</c><00:03:06.720><c> create</c>
+
+00:03:07.110 --> 00:03:07.120 align:start position:0%
+an object of class a and let's create
+ 
+
+00:03:07.120 --> 00:03:07.990 align:start position:0%
+an object of class a and let's create
+this<00:03:07.440><c> class</c>
+
+00:03:07.990 --> 00:03:08.000 align:start position:0%
+this class
+ 
+
+00:03:08.000 --> 00:03:10.550 align:start position:0%
+this class
+in<00:03:08.239><c> the</c><00:03:08.400><c> app</c><00:03:08.720><c> namespace</c><00:03:09.519><c> and</c><00:03:09.760><c> let's</c><00:03:10.000><c> have</c><00:03:10.480><c> a</c>
+
+00:03:10.550 --> 00:03:10.560 align:start position:0%
+in the app namespace and let's have a
+ 
+
+00:03:10.560 --> 00:03:11.910 align:start position:0%
+in the app namespace and let's have a
+couple<00:03:10.879><c> of</c><00:03:10.959><c> properties</c><00:03:11.519><c> here</c>
+
+00:03:11.910 --> 00:03:11.920 align:start position:0%
+couple of properties here
+ 
+
+00:03:11.920 --> 00:03:14.949 align:start position:0%
+couple of properties here
+public<00:03:12.560><c> and</c><00:03:13.040><c> x</c><00:03:13.680><c> public</c><00:03:14.319><c> and</c>
+
+00:03:14.949 --> 00:03:14.959 align:start position:0%
+public and x public and
+ 
+
+00:03:14.959 --> 00:03:17.750 align:start position:0%
+public and x public and
+y<00:03:15.440><c> and</c><00:03:15.599><c> then</c><00:03:15.840><c> let's</c><00:03:16.159><c> add</c><00:03:16.480><c> a</c><00:03:16.560><c> method</c><00:03:17.200><c> called</c>
+
+00:03:17.750 --> 00:03:17.760 align:start position:0%
+y and then let's add a method called
+ 
+
+00:03:17.760 --> 00:03:18.229 align:start position:0%
+y and then let's add a method called
+full
+
+00:03:18.229 --> 00:03:18.239 align:start position:0%
+full
+ 
+
+00:03:18.239 --> 00:03:20.790 align:start position:0%
+full
+that<00:03:18.400><c> simply</c><00:03:18.879><c> returns</c><00:03:19.680><c> full</c><00:03:20.080><c> and</c><00:03:20.239><c> then</c><00:03:20.480><c> let's</c>
+
+00:03:20.790 --> 00:03:20.800 align:start position:0%
+that simply returns full and then let's
+ 
+
+00:03:20.800 --> 00:03:21.910 align:start position:0%
+that simply returns full and then let's
+add<00:03:21.120><c> a</c><00:03:21.200><c> method</c>
+
+00:03:21.910 --> 00:03:21.920 align:start position:0%
+add a method
+ 
+
+00:03:21.920 --> 00:03:25.110 align:start position:0%
+add a method
+bar<00:03:22.640><c> that</c><00:03:22.879><c> returns</c><00:03:24.000><c> an</c><00:03:24.239><c> instance</c><00:03:24.799><c> of</c><00:03:24.959><c> an</c>
+
+00:03:25.110 --> 00:03:25.120 align:start position:0%
+bar that returns an instance of an
+ 
+
+00:03:25.120 --> 00:03:27.030 align:start position:0%
+bar that returns an instance of an
+anonymous<00:03:25.760><c> class</c><00:03:26.159><c> so</c><00:03:26.319><c> we</c><00:03:26.480><c> could</c><00:03:26.720><c> do</c>
+
+00:03:27.030 --> 00:03:27.040 align:start position:0%
+anonymous class so we could do
+ 
+
+00:03:27.040 --> 00:03:30.630 align:start position:0%
+anonymous class so we could do
+new<00:03:27.440><c> class</c><00:03:28.239><c> curly</c><00:03:28.640><c> braces</c><00:03:29.519><c> and</c><00:03:29.760><c> semicolon</c>
+
+00:03:30.630 --> 00:03:30.640 align:start position:0%
+new class curly braces and semicolon
+ 
+
+00:03:30.640 --> 00:03:33.190 align:start position:0%
+new class curly braces and semicolon
+now<00:03:30.799><c> we</c><00:03:30.959><c> can</c><00:03:31.200><c> type</c><00:03:31.440><c> hint</c><00:03:31.760><c> this</c><00:03:32.159><c> to</c><00:03:32.319><c> return</c><00:03:32.959><c> an</c>
+
+00:03:33.190 --> 00:03:33.200 align:start position:0%
+now we can type hint this to return an
+ 
+
+00:03:33.200 --> 00:03:33.750 align:start position:0%
+now we can type hint this to return an
+object
+
+00:03:33.750 --> 00:03:33.760 align:start position:0%
+object
+ 
+
+00:03:33.760 --> 00:03:35.670 align:start position:0%
+object
+and<00:03:33.920><c> as</c><00:03:34.080><c> i</c><00:03:34.159><c> was</c><00:03:34.319><c> mentioning</c><00:03:34.879><c> before</c><00:03:35.280><c> that</c><00:03:35.519><c> you</c>
+
+00:03:35.670 --> 00:03:35.680 align:start position:0%
+and as i was mentioning before that you
+ 
+
+00:03:35.680 --> 00:03:37.110 align:start position:0%
+and as i was mentioning before that you
+cannot<00:03:36.080><c> really</c><00:03:36.480><c> type</c><00:03:36.879><c> in</c>
+
+00:03:37.110 --> 00:03:37.120 align:start position:0%
+cannot really type in
+ 
+
+00:03:37.120 --> 00:03:39.670 align:start position:0%
+cannot really type in
+the<00:03:37.280><c> classes</c><00:03:37.920><c> what</c><00:03:38.080><c> you</c><00:03:38.239><c> can</c><00:03:38.480><c> type</c><00:03:38.799><c> hint</c><00:03:39.200><c> is</c>
+
+00:03:39.670 --> 00:03:39.680 align:start position:0%
+the classes what you can type hint is
+ 
+
+00:03:39.680 --> 00:03:41.110 align:start position:0%
+the classes what you can type hint is
+just<00:03:39.920><c> the</c><00:03:40.080><c> object</c><00:03:40.640><c> because</c>
+
+00:03:41.110 --> 00:03:41.120 align:start position:0%
+just the object because
+ 
+
+00:03:41.120 --> 00:03:43.430 align:start position:0%
+just the object because
+essentially<00:03:41.920><c> when</c><00:03:42.080><c> you're</c><00:03:42.400><c> doing</c><00:03:42.720><c> new</c><00:03:43.040><c> class</c>
+
+00:03:43.430 --> 00:03:43.440 align:start position:0%
+essentially when you're doing new class
+ 
+
+00:03:43.440 --> 00:03:44.309 align:start position:0%
+essentially when you're doing new class
+it's<00:03:43.599><c> returning</c><00:03:44.080><c> an</c>
+
+00:03:44.309 --> 00:03:44.319 align:start position:0%
+it's returning an
+ 
+
+00:03:44.319 --> 00:03:46.470 align:start position:0%
+it's returning an
+object<00:03:44.799><c> of</c><00:03:45.040><c> the</c><00:03:45.200><c> anonymous</c><00:03:45.840><c> class</c><00:03:46.239><c> so</c><00:03:46.400><c> you</c>
+
+00:03:46.470 --> 00:03:46.480 align:start position:0%
+object of the anonymous class so you
+ 
+
+00:03:46.480 --> 00:03:48.630 align:start position:0%
+object of the anonymous class so you
+cannot<00:03:46.879><c> type</c><00:03:47.200><c> hint</c><00:03:47.519><c> the</c><00:03:47.599><c> specific</c><00:03:48.080><c> anonymous</c>
+
+00:03:48.630 --> 00:03:48.640 align:start position:0%
+cannot type hint the specific anonymous
+ 
+
+00:03:48.640 --> 00:03:50.869 align:start position:0%
+cannot type hint the specific anonymous
+class<00:03:48.959><c> unless</c><00:03:49.360><c> you</c><00:03:49.599><c> use</c><00:03:49.920><c> inheritance</c><00:03:50.640><c> or</c>
+
+00:03:50.869 --> 00:03:50.879 align:start position:0%
+class unless you use inheritance or
+ 
+
+00:03:50.879 --> 00:03:53.110 align:start position:0%
+class unless you use inheritance or
+interfaces<00:03:51.599><c> but</c><00:03:51.760><c> you</c><00:03:51.920><c> could</c><00:03:52.159><c> still</c><00:03:52.480><c> type</c><00:03:52.799><c> hint</c>
+
+00:03:53.110 --> 00:03:53.120 align:start position:0%
+interfaces but you could still type hint
+ 
+
+00:03:53.120 --> 00:03:55.429 align:start position:0%
+interfaces but you could still type hint
+that<00:03:53.439><c> it's</c><00:03:53.599><c> returning</c><00:03:54.159><c> an</c><00:03:54.319><c> object</c><00:03:54.799><c> so</c><00:03:55.120><c> let's</c>
+
+00:03:55.429 --> 00:03:55.439 align:start position:0%
+that it's returning an object so let's
+ 
+
+00:03:55.439 --> 00:03:55.910 align:start position:0%
+that it's returning an object so let's
+go
+
+00:03:55.910 --> 00:03:55.920 align:start position:0%
+go
+ 
+
+00:03:55.920 --> 00:03:58.789 align:start position:0%
+go
+to<00:03:56.360><c> index.php</c><00:03:57.439><c> and</c><00:03:57.599><c> let's</c><00:03:57.840><c> pass</c><00:03:58.239><c> in</c><00:03:58.400><c> one</c><00:03:58.640><c> and</c>
+
+00:03:58.789 --> 00:03:58.799 align:start position:0%
+to index.php and let's pass in one and
+ 
+
+00:03:58.799 --> 00:03:59.270 align:start position:0%
+to index.php and let's pass in one and
+two
+
+00:03:59.270 --> 00:03:59.280 align:start position:0%
+two
+ 
+
+00:03:59.280 --> 00:04:02.149 align:start position:0%
+two
+and<00:03:59.519><c> let's</c><00:03:59.840><c> var</c><00:04:00.159><c> dump</c><00:04:00.720><c> object</c><00:04:01.519><c> bar</c><00:04:01.920><c> let's</c>
+
+00:04:02.149 --> 00:04:02.159 align:start position:0%
+and let's var dump object bar let's
+ 
+
+00:04:02.159 --> 00:04:03.270 align:start position:0%
+and let's var dump object bar let's
+clear<00:04:02.480><c> this</c><00:04:02.799><c> out</c>
+
+00:04:03.270 --> 00:04:03.280 align:start position:0%
+clear this out
+ 
+
+00:04:03.280 --> 00:04:05.270 align:start position:0%
+clear this out
+let's<00:04:03.519><c> run</c><00:04:03.760><c> the</c><00:04:04.000><c> code</c><00:04:04.400><c> and</c><00:04:04.560><c> we</c><00:04:04.720><c> see</c><00:04:04.959><c> that</c>
+
+00:04:05.270 --> 00:04:05.280 align:start position:0%
+let's run the code and we see that
+ 
+
+00:04:05.280 --> 00:04:07.270 align:start position:0%
+let's run the code and we see that
+everything<00:04:05.680><c> is</c><00:04:05.920><c> working</c><00:04:06.319><c> and</c><00:04:06.480><c> it's</c><00:04:06.720><c> returning</c>
+
+00:04:07.270 --> 00:04:07.280 align:start position:0%
+everything is working and it's returning
+ 
+
+00:04:07.280 --> 00:04:07.509 align:start position:0%
+everything is working and it's returning
+an
+
+00:04:07.509 --> 00:04:07.519 align:start position:0%
+an
+ 
+
+00:04:07.519 --> 00:04:09.750 align:start position:0%
+an
+instance<00:04:08.080><c> of</c><00:04:08.239><c> an</c><00:04:08.400><c> anonymous</c><00:04:08.959><c> class</c><00:04:09.360><c> the</c><00:04:09.519><c> thing</c>
+
+00:04:09.750 --> 00:04:09.760 align:start position:0%
+instance of an anonymous class the thing
+ 
+
+00:04:09.760 --> 00:04:11.429 align:start position:0%
+instance of an anonymous class the thing
+to<00:04:10.000><c> note</c><00:04:10.319><c> here</c><00:04:10.720><c> is</c><00:04:10.959><c> that</c>
+
+00:04:11.429 --> 00:04:11.439 align:start position:0%
+to note here is that
+ 
+
+00:04:11.439 --> 00:04:13.830 align:start position:0%
+to note here is that
+within<00:04:11.760><c> the</c><00:04:11.920><c> anonymous</c><00:04:12.560><c> class</c><00:04:13.040><c> you</c><00:04:13.280><c> cannot</c>
+
+00:04:13.830 --> 00:04:13.840 align:start position:0%
+within the anonymous class you cannot
+ 
+
+00:04:13.840 --> 00:04:14.550 align:start position:0%
+within the anonymous class you cannot
+access
+
+00:04:14.550 --> 00:04:14.560 align:start position:0%
+access
+ 
+
+00:04:14.560 --> 00:04:17.590 align:start position:0%
+access
+the<00:04:14.799><c> properties</c><00:04:15.680><c> and</c><00:04:15.920><c> methods</c><00:04:16.639><c> of</c><00:04:16.959><c> the</c><00:04:17.199><c> main</c>
+
+00:04:17.590 --> 00:04:17.600 align:start position:0%
+the properties and methods of the main
+ 
+
+00:04:17.600 --> 00:04:19.430 align:start position:0%
+the properties and methods of the main
+class<00:04:18.000><c> so</c><00:04:18.160><c> we</c><00:04:18.320><c> need</c><00:04:18.479><c> this</c><00:04:18.639><c> class</c><00:04:19.040><c> let's</c><00:04:19.199><c> say</c><00:04:19.359><c> we</c>
+
+00:04:19.430 --> 00:04:19.440 align:start position:0%
+class so we need this class let's say we
+ 
+
+00:04:19.440 --> 00:04:21.110 align:start position:0%
+class so we need this class let's say we
+have<00:04:19.600><c> a</c><00:04:19.680><c> constructor</c><00:04:20.479><c> we</c><00:04:20.639><c> cannot</c><00:04:20.959><c> do</c>
+
+00:04:21.110 --> 00:04:21.120 align:start position:0%
+have a constructor we cannot do
+ 
+
+00:04:21.120 --> 00:04:23.670 align:start position:0%
+have a constructor we cannot do
+something<00:04:21.440><c> like</c><00:04:21.759><c> echo</c><00:04:22.320><c> the</c><00:04:22.479><c> property</c><00:04:23.040><c> x</c><00:04:23.360><c> or</c>
+
+00:04:23.670 --> 00:04:23.680 align:start position:0%
+something like echo the property x or
+ 
+
+00:04:23.680 --> 00:04:25.990 align:start position:0%
+something like echo the property x or
+property<00:04:24.240><c> y</c><00:04:24.720><c> it's</c><00:04:24.960><c> not</c><00:04:25.199><c> going</c><00:04:25.440><c> to</c><00:04:25.600><c> work</c>
+
+00:04:25.990 --> 00:04:26.000 align:start position:0%
+property y it's not going to work
+ 
+
+00:04:26.000 --> 00:04:26.950 align:start position:0%
+property y it's not going to work
+because<00:04:26.320><c> this</c><00:04:26.560><c> here</c>
+
+00:04:26.950 --> 00:04:26.960 align:start position:0%
+because this here
+ 
+
+00:04:26.960 --> 00:04:29.350 align:start position:0%
+because this here
+is<00:04:27.120><c> referring</c><00:04:27.919><c> to</c><00:04:28.240><c> the</c><00:04:28.400><c> anonymous</c><00:04:29.040><c> class</c>
+
+00:04:29.350 --> 00:04:29.360 align:start position:0%
+is referring to the anonymous class
+ 
+
+00:04:29.360 --> 00:04:31.510 align:start position:0%
+is referring to the anonymous class
+itself<00:04:29.840><c> and</c><00:04:30.000><c> it's</c><00:04:30.240><c> not</c><00:04:30.479><c> referring</c><00:04:31.040><c> to</c><00:04:31.280><c> the</c>
+
+00:04:31.510 --> 00:04:31.520 align:start position:0%
+itself and it's not referring to the
+ 
+
+00:04:31.520 --> 00:04:32.550 align:start position:0%
+itself and it's not referring to the
+outer<00:04:32.000><c> class</c>
+
+00:04:32.550 --> 00:04:32.560 align:start position:0%
+outer class
+ 
+
+00:04:32.560 --> 00:04:35.030 align:start position:0%
+outer class
+so<00:04:32.880><c> it</c><00:04:33.040><c> will</c><00:04:33.199><c> not</c><00:04:33.440><c> be</c><00:04:33.600><c> able</c><00:04:33.840><c> to</c><00:04:34.160><c> access</c><00:04:34.720><c> any</c><00:04:34.960><c> of</c>
+
+00:04:35.030 --> 00:04:35.040 align:start position:0%
+so it will not be able to access any of
+ 
+
+00:04:35.040 --> 00:04:36.950 align:start position:0%
+so it will not be able to access any of
+the<00:04:35.199><c> properties</c><00:04:35.759><c> of</c><00:04:35.840><c> the</c><00:04:36.000><c> main</c><00:04:36.240><c> class</c><00:04:36.639><c> or</c><00:04:36.800><c> the</c>
+
+00:04:36.950 --> 00:04:36.960 align:start position:0%
+the properties of the main class or the
+ 
+
+00:04:36.960 --> 00:04:37.510 align:start position:0%
+the properties of the main class or the
+methods
+
+00:04:37.510 --> 00:04:37.520 align:start position:0%
+methods
+ 
+
+00:04:37.520 --> 00:04:39.749 align:start position:0%
+methods
+so<00:04:37.680><c> we</c><00:04:37.840><c> cannot</c><00:04:38.240><c> call</c><00:04:38.479><c> the</c><00:04:38.639><c> method</c><00:04:39.040><c> full</c><00:04:39.440><c> and</c><00:04:39.600><c> so</c>
+
+00:04:39.749 --> 00:04:39.759 align:start position:0%
+so we cannot call the method full and so
+ 
+
+00:04:39.759 --> 00:04:41.590 align:start position:0%
+so we cannot call the method full and so
+on<00:04:40.000><c> what</c><00:04:40.240><c> you</c><00:04:40.320><c> can</c><00:04:40.479><c> do</c><00:04:40.639><c> instead</c><00:04:41.199><c> is</c><00:04:41.360><c> that</c><00:04:41.520><c> if</c>
+
+00:04:41.590 --> 00:04:41.600 align:start position:0%
+on what you can do instead is that if
+ 
+
+00:04:41.600 --> 00:04:43.030 align:start position:0%
+on what you can do instead is that if
+you<00:04:41.759><c> want</c><00:04:41.919><c> to</c><00:04:42.000><c> have</c><00:04:42.240><c> access</c><00:04:42.639><c> to</c><00:04:42.800><c> these</c>
+
+00:04:43.030 --> 00:04:43.040 align:start position:0%
+you want to have access to these
+ 
+
+00:04:43.040 --> 00:04:43.670 align:start position:0%
+you want to have access to these
+properties
+
+00:04:43.670 --> 00:04:43.680 align:start position:0%
+properties
+ 
+
+00:04:43.680 --> 00:04:45.590 align:start position:0%
+properties
+you<00:04:43.840><c> can</c><00:04:44.080><c> simply</c><00:04:44.479><c> pass</c><00:04:44.720><c> them</c><00:04:45.040><c> down</c><00:04:45.440><c> to</c>
+
+00:04:45.590 --> 00:04:45.600 align:start position:0%
+you can simply pass them down to
+ 
+
+00:04:45.600 --> 00:04:47.749 align:start position:0%
+you can simply pass them down to
+constructor<00:04:46.400><c> or</c><00:04:46.720><c> you</c><00:04:46.880><c> could</c><00:04:47.120><c> extend</c>
+
+00:04:47.749 --> 00:04:47.759 align:start position:0%
+constructor or you could extend
+ 
+
+00:04:47.759 --> 00:04:50.310 align:start position:0%
+constructor or you could extend
+class<00:04:48.160><c> a</c><00:04:48.560><c> in</c><00:04:48.720><c> your</c><00:04:49.040><c> anonymous</c><00:04:49.680><c> class</c><00:04:50.000><c> so</c><00:04:50.160><c> we</c>
+
+00:04:50.310 --> 00:04:50.320 align:start position:0%
+class a in your anonymous class so we
+ 
+
+00:04:50.320 --> 00:04:51.670 align:start position:0%
+class a in your anonymous class so we
+can<00:04:50.479><c> do</c><00:04:50.720><c> extends</c>
+
+00:04:51.670 --> 00:04:51.680 align:start position:0%
+can do extends
+ 
+
+00:04:51.680 --> 00:04:54.310 align:start position:0%
+can do extends
+class<00:04:52.080><c> a</c><00:04:52.479><c> and</c><00:04:52.639><c> now</c><00:04:52.800><c> we</c><00:04:52.960><c> can</c><00:04:53.199><c> simply</c><00:04:53.680><c> accept</c><00:04:54.160><c> the</c>
+
+00:04:54.310 --> 00:04:54.320 align:start position:0%
+class a and now we can simply accept the
+ 
+
+00:04:54.320 --> 00:04:54.790 align:start position:0%
+class a and now we can simply accept the
+same
+
+00:04:54.790 --> 00:04:54.800 align:start position:0%
+same
+ 
+
+00:04:54.800 --> 00:04:57.110 align:start position:0%
+same
+arguments<00:04:55.440><c> here</c><00:04:56.000><c> and</c><00:04:56.240><c> call</c><00:04:56.479><c> the</c><00:04:56.720><c> parent</c>
+
+00:04:57.110 --> 00:04:57.120 align:start position:0%
+arguments here and call the parent
+ 
+
+00:04:57.120 --> 00:04:57.990 align:start position:0%
+arguments here and call the parent
+construct
+
+00:04:57.990 --> 00:04:58.000 align:start position:0%
+construct
+ 
+
+00:04:58.000 --> 00:05:00.390 align:start position:0%
+construct
+passing<00:04:58.479><c> in</c><00:04:58.720><c> x</c><00:04:59.040><c> and</c><00:04:59.120><c> y</c><00:04:59.520><c> and</c><00:04:59.600><c> then</c><00:04:59.840><c> you</c><00:04:59.919><c> can</c><00:05:00.160><c> do</c>
+
+00:05:00.390 --> 00:05:00.400 align:start position:0%
+passing in x and y and then you can do
+ 
+
+00:05:00.400 --> 00:05:02.310 align:start position:0%
+passing in x and y and then you can do
+your<00:05:00.639><c> custom</c><00:05:01.039><c> logic</c><00:05:01.440><c> here</c><00:05:01.759><c> or</c><00:05:01.840><c> whatever</c><00:05:02.240><c> you</c>
+
+00:05:02.310 --> 00:05:02.320 align:start position:0%
+your custom logic here or whatever you
+ 
+
+00:05:02.320 --> 00:05:04.070 align:start position:0%
+your custom logic here or whatever you
+need<00:05:02.479><c> to</c><00:05:02.560><c> do</c><00:05:02.800><c> and</c><00:05:02.880><c> now</c><00:05:03.039><c> we</c><00:05:03.199><c> could</c><00:05:03.360><c> also</c><00:05:03.680><c> access</c>
+
+00:05:04.070 --> 00:05:04.080 align:start position:0%
+need to do and now we could also access
+ 
+
+00:05:04.080 --> 00:05:04.950 align:start position:0%
+need to do and now we could also access
+the<00:05:04.160><c> method</c><00:05:04.639><c> foo</c>
+
+00:05:04.950 --> 00:05:04.960 align:start position:0%
+the method foo
+ 
+
+00:05:04.960 --> 00:05:07.270 align:start position:0%
+the method foo
+because<00:05:05.280><c> we're</c><00:05:05.600><c> extending</c><00:05:06.240><c> the</c><00:05:06.400><c> class</c><00:05:06.800><c> a</c><00:05:07.120><c> if</c>
+
+00:05:07.270 --> 00:05:07.280 align:start position:0%
+because we're extending the class a if
+ 
+
+00:05:07.280 --> 00:05:08.710 align:start position:0%
+because we're extending the class a if
+you<00:05:07.360><c> don't</c><00:05:07.520><c> want</c><00:05:07.680><c> to</c><00:05:07.759><c> use</c><00:05:08.000><c> inheritance</c><00:05:08.639><c> and</c>
+
+00:05:08.710 --> 00:05:08.720 align:start position:0%
+you don't want to use inheritance and
+ 
+
+00:05:08.720 --> 00:05:10.390 align:start position:0%
+you don't want to use inheritance and
+you<00:05:08.880><c> don't</c><00:05:08.960><c> want</c><00:05:09.120><c> to</c><00:05:09.360><c> extend</c><00:05:09.840><c> then</c><00:05:10.000><c> you</c><00:05:10.160><c> have</c>
+
+00:05:10.390 --> 00:05:10.400 align:start position:0%
+you don't want to extend then you have
+ 
+
+00:05:10.400 --> 00:05:12.310 align:start position:0%
+you don't want to extend then you have
+two<00:05:10.639><c> options</c><00:05:10.960><c> you</c><00:05:11.120><c> could</c><00:05:11.280><c> either</c><00:05:11.600><c> pass</c><00:05:12.000><c> down</c>
+
+00:05:12.310 --> 00:05:12.320 align:start position:0%
+two options you could either pass down
+ 
+
+00:05:12.320 --> 00:05:13.350 align:start position:0%
+two options you could either pass down
+properties<00:05:12.960><c> as</c>
+
+00:05:13.350 --> 00:05:13.360 align:start position:0%
+properties as
+ 
+
+00:05:13.360 --> 00:05:15.110 align:start position:0%
+properties as
+arguments<00:05:13.919><c> in</c><00:05:14.000><c> the</c><00:05:14.160><c> constructor</c><00:05:14.800><c> so</c><00:05:14.960><c> you</c>
+
+00:05:15.110 --> 00:05:15.120 align:start position:0%
+arguments in the constructor so you
+ 
+
+00:05:15.120 --> 00:05:16.710 align:start position:0%
+arguments in the constructor so you
+could<00:05:15.280><c> do</c><00:05:15.600><c> something</c><00:05:16.000><c> like</c><00:05:16.240><c> this</c>
+
+00:05:16.710 --> 00:05:16.720 align:start position:0%
+could do something like this
+ 
+
+00:05:16.720 --> 00:05:20.310 align:start position:0%
+could do something like this
+this<00:05:17.120><c> x</c><00:05:17.680><c> this</c><00:05:18.000><c> y</c><00:05:18.560><c> and</c><00:05:18.720><c> then</c><00:05:19.120><c> accept</c><00:05:19.600><c> them</c><00:05:19.840><c> here</c>
+
+00:05:20.310 --> 00:05:20.320 align:start position:0%
+this x this y and then accept them here
+ 
+
+00:05:20.320 --> 00:05:22.550 align:start position:0%
+this x this y and then accept them here
+and<00:05:20.560><c> actually</c><00:05:21.039><c> we</c><00:05:21.199><c> need</c><00:05:21.360><c> to</c><00:05:21.680><c> pass</c><00:05:22.000><c> down</c><00:05:22.320><c> the</c>
+
+00:05:22.550 --> 00:05:22.560 align:start position:0%
+and actually we need to pass down the
+ 
+
+00:05:22.560 --> 00:05:24.310 align:start position:0%
+and actually we need to pass down the
+arguments<00:05:23.280><c> here</c><00:05:23.600><c> this</c><00:05:23.919><c> way</c>
+
+00:05:24.310 --> 00:05:24.320 align:start position:0%
+arguments here this way
+ 
+
+00:05:24.320 --> 00:05:26.070 align:start position:0%
+arguments here this way
+even<00:05:24.560><c> when</c><00:05:24.800><c> using</c><00:05:25.199><c> inheritance</c><00:05:25.840><c> because</c>
+
+00:05:26.070 --> 00:05:26.080 align:start position:0%
+even when using inheritance because
+ 
+
+00:05:26.080 --> 00:05:27.350 align:start position:0%
+even when using inheritance because
+we're<00:05:26.400><c> expecting</c><00:05:27.039><c> x</c>
+
+00:05:27.350 --> 00:05:27.360 align:start position:0%
+we're expecting x
+ 
+
+00:05:27.360 --> 00:05:29.270 align:start position:0%
+we're expecting x
+and<00:05:27.520><c> y</c><00:05:27.840><c> in</c><00:05:27.919><c> the</c><00:05:28.000><c> constructor</c><00:05:28.800><c> and</c><00:05:28.960><c> when</c><00:05:29.120><c> we</c>
+
+00:05:29.270 --> 00:05:29.280 align:start position:0%
+and y in the constructor and when we
+ 
+
+00:05:29.280 --> 00:05:31.189 align:start position:0%
+and y in the constructor and when we
+were<00:05:29.520><c> not</c><00:05:29.840><c> passing</c><00:05:30.320><c> anything</c><00:05:30.720><c> here</c><00:05:30.960><c> this</c>
+
+00:05:31.189 --> 00:05:31.199 align:start position:0%
+were not passing anything here this
+ 
+
+00:05:31.199 --> 00:05:31.909 align:start position:0%
+were not passing anything here this
+would<00:05:31.360><c> cause</c><00:05:31.680><c> an</c>
+
+00:05:31.909 --> 00:05:31.919 align:start position:0%
+would cause an
+ 
+
+00:05:31.919 --> 00:05:34.390 align:start position:0%
+would cause an
+error<00:05:32.160><c> so</c><00:05:32.320><c> if</c><00:05:32.479><c> i</c><00:05:32.639><c> open</c><00:05:33.039><c> terminal</c><00:05:33.759><c> and</c><00:05:34.000><c> run</c><00:05:34.160><c> the</c>
+
+00:05:34.390 --> 00:05:34.400 align:start position:0%
+error so if i open terminal and run the
+ 
+
+00:05:34.400 --> 00:05:36.469 align:start position:0%
+error so if i open terminal and run the
+code<00:05:34.800><c> we</c><00:05:34.960><c> get</c><00:05:35.120><c> the</c><00:05:35.280><c> fatal</c><00:05:35.680><c> error</c><00:05:35.919><c> that</c><00:05:36.240><c> we're</c>
+
+00:05:36.469 --> 00:05:36.479 align:start position:0%
+code we get the fatal error that we're
+ 
+
+00:05:36.479 --> 00:05:38.550 align:start position:0%
+code we get the fatal error that we're
+not<00:05:36.720><c> passing</c><00:05:37.199><c> enough</c><00:05:37.600><c> arguments</c><00:05:38.160><c> so</c><00:05:38.320><c> we</c><00:05:38.400><c> need</c>
+
+00:05:38.550 --> 00:05:38.560 align:start position:0%
+not passing enough arguments so we need
+ 
+
+00:05:38.560 --> 00:05:40.070 align:start position:0%
+not passing enough arguments so we need
+to<00:05:38.720><c> pass</c><00:05:39.039><c> in</c><00:05:39.199><c> those</c><00:05:39.440><c> arguments</c><00:05:39.919><c> in</c><00:05:40.000><c> the</c>
+
+00:05:40.070 --> 00:05:40.080 align:start position:0%
+to pass in those arguments in the
+ 
+
+00:05:40.080 --> 00:05:42.150 align:start position:0%
+to pass in those arguments in the
+constructor<00:05:40.800><c> because</c><00:05:41.120><c> we're</c><00:05:41.360><c> expecting</c><00:05:41.919><c> them</c>
+
+00:05:42.150 --> 00:05:42.160 align:start position:0%
+constructor because we're expecting them
+ 
+
+00:05:42.160 --> 00:05:42.550 align:start position:0%
+constructor because we're expecting them
+here
+
+00:05:42.550 --> 00:05:42.560 align:start position:0%
+here
+ 
+
+00:05:42.560 --> 00:05:44.469 align:start position:0%
+here
+and<00:05:42.720><c> then</c><00:05:42.960><c> run</c><00:05:43.199><c> it</c><00:05:43.360><c> again</c><00:05:43.759><c> and</c><00:05:43.919><c> now</c><00:05:44.080><c> everything</c>
+
+00:05:44.469 --> 00:05:44.479 align:start position:0%
+and then run it again and now everything
+ 
+
+00:05:44.479 --> 00:05:46.310 align:start position:0%
+and then run it again and now everything
+is<00:05:44.639><c> working</c><00:05:45.039><c> and</c><00:05:45.120><c> let's</c><00:05:45.360><c> make</c><00:05:45.600><c> sure</c><00:05:45.840><c> that</c>
+
+00:05:46.310 --> 00:05:46.320 align:start position:0%
+is working and let's make sure that
+ 
+
+00:05:46.320 --> 00:05:48.550 align:start position:0%
+is working and let's make sure that
+this<00:05:46.560><c> function</c><00:05:47.120><c> call</c><00:05:47.440><c> works</c><00:05:47.840><c> as</c><00:05:48.000><c> well</c><00:05:48.160><c> we</c><00:05:48.320><c> can</c>
+
+00:05:48.550 --> 00:05:48.560 align:start position:0%
+this function call works as well we can
+ 
+
+00:05:48.560 --> 00:05:50.629 align:start position:0%
+this function call works as well we can
+simply<00:05:48.960><c> echo</c><00:05:49.360><c> this</c><00:05:49.600><c> out</c><00:05:49.840><c> and</c><00:05:50.080><c> run</c><00:05:50.240><c> the</c><00:05:50.400><c> code</c>
+
+00:05:50.629 --> 00:05:50.639 align:start position:0%
+simply echo this out and run the code
+ 
+
+00:05:50.639 --> 00:05:51.990 align:start position:0%
+simply echo this out and run the code
+again<00:05:51.039><c> and</c><00:05:51.199><c> we</c><00:05:51.360><c> see</c><00:05:51.520><c> that</c><00:05:51.759><c> it's</c>
+
+00:05:51.990 --> 00:05:52.000 align:start position:0%
+again and we see that it's
+ 
+
+00:05:52.000 --> 00:05:53.990 align:start position:0%
+again and we see that it's
+printing<00:05:52.479><c> full</c><00:05:52.720><c> right</c><00:05:52.960><c> here</c><00:05:53.360><c> so</c><00:05:53.600><c> let's</c><00:05:53.840><c> get</c>
+
+00:05:53.990 --> 00:05:54.000 align:start position:0%
+printing full right here so let's get
+ 
+
+00:05:54.000 --> 00:05:56.469 align:start position:0%
+printing full right here so let's get
+rid<00:05:54.240><c> of</c><00:05:54.400><c> the</c><00:05:54.800><c> inheritance</c><00:05:55.520><c> and</c><00:05:55.680><c> we</c><00:05:55.840><c> can</c><00:05:56.000><c> remove</c>
+
+00:05:56.469 --> 00:05:56.479 align:start position:0%
+rid of the inheritance and we can remove
+ 
+
+00:05:56.479 --> 00:05:57.430 align:start position:0%
+rid of the inheritance and we can remove
+the<00:05:56.639><c> extents</c>
+
+00:05:57.430 --> 00:05:57.440 align:start position:0%
+the extents
+ 
+
+00:05:57.440 --> 00:06:00.469 align:start position:0%
+the extents
+from<00:05:57.680><c> here</c><00:05:58.000><c> and</c><00:05:58.160><c> we</c><00:05:58.319><c> can</c><00:05:58.479><c> do</c><00:05:58.720><c> var</c><00:05:59.039><c> dump</c><00:05:59.600><c> x</c><00:05:59.919><c> and</c><00:06:00.160><c> y</c>
+
+00:06:00.469 --> 00:06:00.479 align:start position:0%
+from here and we can do var dump x and y
+ 
+
+00:06:00.479 --> 00:06:02.469 align:start position:0%
+from here and we can do var dump x and y
+and<00:06:00.720><c> let's</c><00:06:00.960><c> run</c><00:06:01.199><c> the</c><00:06:01.360><c> code</c><00:06:01.919><c> and</c><00:06:02.000><c> as</c><00:06:02.160><c> you</c><00:06:02.319><c> can</c>
+
+00:06:02.469 --> 00:06:02.479 align:start position:0%
+and let's run the code and as you can
+ 
+
+00:06:02.479 --> 00:06:03.590 align:start position:0%
+and let's run the code and as you can
+see<00:06:02.880><c> it</c><00:06:03.039><c> works</c>
+
+00:06:03.590 --> 00:06:03.600 align:start position:0%
+see it works
+ 
+
+00:06:03.600 --> 00:06:05.909 align:start position:0%
+see it works
+the<00:06:03.840><c> other</c><00:06:04.160><c> option</c><00:06:04.560><c> would</c><00:06:04.720><c> be</c><00:06:04.880><c> to</c><00:06:05.039><c> simply</c><00:06:05.520><c> pass</c>
+
+00:06:05.909 --> 00:06:05.919 align:start position:0%
+the other option would be to simply pass
+ 
+
+00:06:05.919 --> 00:06:07.990 align:start position:0%
+the other option would be to simply pass
+down<00:06:06.400><c> the</c><00:06:06.639><c> current</c><00:06:07.120><c> object</c><00:06:07.520><c> so</c><00:06:07.680><c> you</c><00:06:07.759><c> could</c>
+
+00:06:07.990 --> 00:06:08.000 align:start position:0%
+down the current object so you could
+ 
+
+00:06:08.000 --> 00:06:09.990 align:start position:0%
+down the current object so you could
+pass<00:06:08.319><c> down</c><00:06:08.639><c> the</c><00:06:08.880><c> entire</c><00:06:09.440><c> object</c>
+
+00:06:09.990 --> 00:06:10.000 align:start position:0%
+pass down the entire object
+ 
+
+00:06:10.000 --> 00:06:11.990 align:start position:0%
+pass down the entire object
+so<00:06:10.240><c> this</c><00:06:10.479><c> sounds</c><00:06:10.880><c> cool</c><00:06:11.199><c> but</c><00:06:11.440><c> what</c><00:06:11.680><c> are</c><00:06:11.759><c> the</c>
+
+00:06:11.990 --> 00:06:12.000 align:start position:0%
+so this sounds cool but what are the
+ 
+
+00:06:12.000 --> 00:06:13.590 align:start position:0%
+so this sounds cool but what are the
+actual<00:06:12.400><c> use</c><00:06:12.639><c> cases</c><00:06:13.120><c> for</c><00:06:13.280><c> this</c>
+
+00:06:13.590 --> 00:06:13.600 align:start position:0%
+actual use cases for this
+ 
+
+00:06:13.600 --> 00:06:16.150 align:start position:0%
+actual use cases for this
+the<00:06:13.759><c> main</c><00:06:14.000><c> use</c><00:06:14.240><c> case</c><00:06:14.639><c> for</c><00:06:14.960><c> anonymous</c><00:06:15.600><c> classes</c>
+
+00:06:16.150 --> 00:06:16.160 align:start position:0%
+the main use case for anonymous classes
+ 
+
+00:06:16.160 --> 00:06:16.710 align:start position:0%
+the main use case for anonymous classes
+i<00:06:16.319><c> think</c>
+
+00:06:16.710 --> 00:06:16.720 align:start position:0%
+i think
+ 
+
+00:06:16.720 --> 00:06:19.270 align:start position:0%
+i think
+is<00:06:16.960><c> testing</c><00:06:17.440><c> it</c><00:06:17.680><c> lets</c><00:06:17.919><c> you</c><00:06:18.160><c> create</c><00:06:18.720><c> one</c><00:06:18.960><c> of</c>
+
+00:06:19.270 --> 00:06:19.280 align:start position:0%
+is testing it lets you create one of
+ 
+
+00:06:19.280 --> 00:06:21.590 align:start position:0%
+is testing it lets you create one of
+objects<00:06:19.919><c> based</c><00:06:20.240><c> on</c><00:06:20.400><c> an</c><00:06:20.560><c> anonymous</c><00:06:21.120><c> class</c>
+
+00:06:21.590 --> 00:06:21.600 align:start position:0%
+objects based on an anonymous class
+ 
+
+00:06:21.600 --> 00:06:23.350 align:start position:0%
+objects based on an anonymous class
+then<00:06:21.840><c> you</c><00:06:21.919><c> can</c><00:06:22.080><c> have</c><00:06:22.240><c> the</c><00:06:22.400><c> anonymous</c><00:06:22.960><c> class</c>
+
+00:06:23.350 --> 00:06:23.360 align:start position:0%
+then you can have the anonymous class
+ 
+
+00:06:23.360 --> 00:06:25.110 align:start position:0%
+then you can have the anonymous class
+implement<00:06:23.840><c> interface</c><00:06:24.400><c> or</c><00:06:24.560><c> extend</c><00:06:24.960><c> an</c>
+
+00:06:25.110 --> 00:06:25.120 align:start position:0%
+implement interface or extend an
+ 
+
+00:06:25.120 --> 00:06:27.510 align:start position:0%
+implement interface or extend an
+abstract<00:06:25.600><c> class</c><00:06:26.000><c> or</c><00:06:26.160><c> simply</c><00:06:26.560><c> use</c><00:06:26.800><c> a</c><00:06:26.960><c> trait</c>
+
+00:06:27.510 --> 00:06:27.520 align:start position:0%
+abstract class or simply use a trait
+ 
+
+00:06:27.520 --> 00:06:29.510 align:start position:0%
+abstract class or simply use a trait
+and<00:06:27.680><c> structure</c><00:06:28.240><c> it</c><00:06:28.479><c> based</c><00:06:28.800><c> on</c><00:06:28.960><c> your</c><00:06:29.199><c> test</c>
+
+00:06:29.510 --> 00:06:29.520 align:start position:0%
+and structure it based on your test
+ 
+
+00:06:29.520 --> 00:06:31.909 align:start position:0%
+and structure it based on your test
+needs<00:06:30.000><c> it</c><00:06:30.160><c> is</c><00:06:30.240><c> very</c><00:06:30.560><c> useful</c><00:06:31.039><c> when</c><00:06:31.280><c> it</c><00:06:31.360><c> comes</c><00:06:31.759><c> to</c>
+
+00:06:31.909 --> 00:06:31.919 align:start position:0%
+needs it is very useful when it comes to
+ 
+
+00:06:31.919 --> 00:06:33.830 align:start position:0%
+needs it is very useful when it comes to
+mocking<00:06:32.400><c> we</c><00:06:32.479><c> haven't</c><00:06:32.800><c> covered</c><00:06:33.199><c> testing</c><00:06:33.680><c> and</c>
+
+00:06:33.830 --> 00:06:33.840 align:start position:0%
+mocking we haven't covered testing and
+ 
+
+00:06:33.840 --> 00:06:36.550 align:start position:0%
+mocking we haven't covered testing and
+phpunit<00:06:34.720><c> yet</c><00:06:34.960><c> so</c><00:06:35.120><c> i</c><00:06:35.199><c> won't</c><00:06:35.440><c> get</c><00:06:35.680><c> into</c><00:06:35.919><c> that</c><00:06:36.240><c> now</c>
+
+00:06:36.550 --> 00:06:36.560 align:start position:0%
+phpunit yet so i won't get into that now
+ 
+
+00:06:36.560 --> 00:06:38.550 align:start position:0%
+phpunit yet so i won't get into that now
+but<00:06:36.720><c> we'll</c><00:06:36.960><c> get</c><00:06:37.120><c> into</c><00:06:37.440><c> testing</c><00:06:37.840><c> soon</c><00:06:38.160><c> enough</c>
+
+00:06:38.550 --> 00:06:38.560 align:start position:0%
+but we'll get into testing soon enough
+ 
+
+00:06:38.560 --> 00:06:41.029 align:start position:0%
+but we'll get into testing soon enough
+there<00:06:38.800><c> are</c><00:06:39.039><c> few</c><00:06:39.360><c> other</c><00:06:39.680><c> use</c><00:06:39.919><c> cases</c><00:06:40.479><c> for</c>
+
+00:06:41.029 --> 00:06:41.039 align:start position:0%
+there are few other use cases for
+ 
+
+00:06:41.039 --> 00:06:43.510 align:start position:0%
+there are few other use cases for
+anonymous<00:06:41.680><c> classes</c><00:06:42.240><c> but</c><00:06:42.479><c> i</c><00:06:42.720><c> personally</c><00:06:43.280><c> have</c>
+
+00:06:43.510 --> 00:06:43.520 align:start position:0%
+anonymous classes but i personally have
+ 
+
+00:06:43.520 --> 00:06:44.469 align:start position:0%
+anonymous classes but i personally have
+not<00:06:43.840><c> used</c><00:06:44.160><c> them</c>
+
+00:06:44.469 --> 00:06:44.479 align:start position:0%
+not used them
+ 
+
+00:06:44.479 --> 00:06:46.710 align:start position:0%
+not used them
+outside<00:06:45.039><c> of</c><00:06:45.280><c> testing</c><00:06:45.759><c> here</c><00:06:46.080><c> are</c><00:06:46.240><c> the</c><00:06:46.400><c> three</c>
+
+00:06:46.710 --> 00:06:46.720 align:start position:0%
+outside of testing here are the three
+ 
+
+00:06:46.720 --> 00:06:49.189 align:start position:0%
+outside of testing here are the three
+key<00:06:46.960><c> points</c><00:06:47.360><c> from</c><00:06:47.520><c> the</c><00:06:47.759><c> rfc</c><00:06:48.319><c> that</c><00:06:48.560><c> implemented</c>
+
+00:06:49.189 --> 00:06:49.199 align:start position:0%
+key points from the rfc that implemented
+ 
+
+00:06:49.199 --> 00:06:51.589 align:start position:0%
+key points from the rfc that implemented
+this<00:06:49.440><c> feature</c><00:06:49.840><c> in</c><00:06:50.000><c> php</c><00:06:50.639><c> one</c><00:06:50.880><c> as</c><00:06:51.039><c> i</c><00:06:51.120><c> mentioned</c>
+
+00:06:51.589 --> 00:06:51.599 align:start position:0%
+this feature in php one as i mentioned
+ 
+
+00:06:51.599 --> 00:06:52.550 align:start position:0%
+this feature in php one as i mentioned
+is<00:06:51.840><c> mocking</c>
+
+00:06:52.550 --> 00:06:52.560 align:start position:0%
+is mocking
+ 
+
+00:06:52.560 --> 00:06:55.110 align:start position:0%
+is mocking
+second<00:06:53.120><c> is</c><00:06:53.680><c> you're</c><00:06:53.919><c> keeping</c><00:06:54.319><c> usage</c><00:06:54.800><c> of</c><00:06:54.880><c> these</c>
+
+00:06:55.110 --> 00:06:55.120 align:start position:0%
+second is you're keeping usage of these
+ 
+
+00:06:55.120 --> 00:06:57.270 align:start position:0%
+second is you're keeping usage of these
+classes<00:06:55.680><c> outside</c><00:06:56.160><c> of</c><00:06:56.319><c> the</c><00:06:56.479><c> scope</c><00:06:56.880><c> that</c><00:06:57.039><c> they</c>
+
+00:06:57.270 --> 00:06:57.280 align:start position:0%
+classes outside of the scope that they
+ 
+
+00:06:57.280 --> 00:06:58.230 align:start position:0%
+classes outside of the scope that they
+are<00:06:57.360><c> defined</c><00:06:57.919><c> in</c>
+
+00:06:58.230 --> 00:06:58.240 align:start position:0%
+are defined in
+ 
+
+00:06:58.240 --> 00:07:00.309 align:start position:0%
+are defined in
+and<00:06:58.479><c> third</c><00:06:58.880><c> is</c><00:06:59.120><c> that</c><00:06:59.520><c> it</c><00:06:59.680><c> is</c><00:06:59.840><c> a</c><00:06:59.919><c> micro</c>
+
+00:07:00.309 --> 00:07:00.319 align:start position:0%
+and third is that it is a micro
+ 
+
+00:07:00.319 --> 00:07:01.430 align:start position:0%
+and third is that it is a micro
+optimization
+
+00:07:01.430 --> 00:07:01.440 align:start position:0%
+optimization
+ 
+
+00:07:01.440 --> 00:07:03.830 align:start position:0%
+optimization
+where<00:07:01.840><c> it</c><00:07:02.000><c> avoids</c><00:07:02.560><c> hitting</c><00:07:02.880><c> the</c><00:07:03.039><c> autoloader</c>
+
+00:07:03.830 --> 00:07:03.840 align:start position:0%
+where it avoids hitting the autoloader
+ 
+
+00:07:03.840 --> 00:07:05.670 align:start position:0%
+where it avoids hitting the autoloader
+for<00:07:04.160><c> simple</c><00:07:04.639><c> implementations</c>
+
+00:07:05.670 --> 00:07:05.680 align:start position:0%
+for simple implementations
+ 
+
+00:07:05.680 --> 00:07:07.350 align:start position:0%
+for simple implementations
+so<00:07:05.919><c> this</c><00:07:06.080><c> was</c><00:07:06.319><c> it</c><00:07:06.400><c> for</c><00:07:06.560><c> this</c><00:07:06.720><c> video</c><00:07:07.039><c> thank</c><00:07:07.280><c> you</c>
+
+00:07:07.350 --> 00:07:07.360 align:start position:0%
+so this was it for this video thank you
+ 
+
+00:07:07.360 --> 00:07:09.029 align:start position:0%
+so this was it for this video thank you
+so<00:07:07.520><c> much</c><00:07:07.759><c> for</c><00:07:07.919><c> watching</c><00:07:08.400><c> if</c><00:07:08.560><c> you</c><00:07:08.639><c> like</c><00:07:08.880><c> my</c>
+
+00:07:09.029 --> 00:07:09.039 align:start position:0%
+so much for watching if you like my
+ 
+
+00:07:09.039 --> 00:07:10.790 align:start position:0%
+so much for watching if you like my
+tutorials<00:07:09.599><c> and</c><00:07:09.759><c> want</c><00:07:10.000><c> to</c><00:07:10.160><c> see</c><00:07:10.319><c> more</c><00:07:10.560><c> please</c>
+
+00:07:10.790 --> 00:07:10.800 align:start position:0%
+tutorials and want to see more please
+ 
+
+00:07:10.800 --> 00:07:12.390 align:start position:0%
+tutorials and want to see more please
+give<00:07:10.960><c> the</c><00:07:11.120><c> videos</c><00:07:11.440><c> that</c><00:07:11.599><c> you</c><00:07:11.759><c> like</c><00:07:12.000><c> a</c><00:07:12.080><c> thumbs</c>
+
+00:07:12.390 --> 00:07:12.400 align:start position:0%
+give the videos that you like a thumbs
+ 
+
+00:07:12.400 --> 00:07:14.150 align:start position:0%
+give the videos that you like a thumbs
+up<00:07:12.639><c> it</c><00:07:12.800><c> really</c><00:07:13.039><c> helps</c><00:07:13.280><c> me</c><00:07:13.440><c> with</c><00:07:13.599><c> the</c><00:07:13.759><c> youtube's</c>
+
+00:07:14.150 --> 00:07:14.160 align:start position:0%
+up it really helps me with the youtube's
+ 
+
+00:07:14.160 --> 00:07:15.830 align:start position:0%
+up it really helps me with the youtube's
+algorithm<00:07:14.639><c> thanks</c><00:07:14.960><c> again</c><00:07:15.280><c> and</c><00:07:15.440><c> i'll</c><00:07:15.599><c> see</c><00:07:15.680><c> you</c>
+
+00:07:15.830 --> 00:07:15.840 align:start position:0%
+algorithm thanks again and i'll see you
+ 
+
+00:07:15.840 --> 00:07:18.240 align:start position:0%
+algorithm thanks again and i'll see you
+next<00:07:16.080><c> time</c>
+

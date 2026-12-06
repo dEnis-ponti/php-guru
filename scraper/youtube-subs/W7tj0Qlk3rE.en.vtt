@@ -1,0 +1,2992 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.760 --> 00:00:05.349 align:start position:0%
+ 
+[Music]
+
+00:00:05.349 --> 00:00:05.359 align:start position:0%
+ 
+ 
+
+00:00:05.359 --> 00:00:07.590 align:start position:0%
+ 
+whenever<00:00:05.839><c> you</c><00:00:06.000><c> visit</c><00:00:06.399><c> a</c><00:00:06.480><c> web</c><00:00:06.720><c> page</c><00:00:07.040><c> or</c><00:00:07.279><c> submit</c>
+
+00:00:07.590 --> 00:00:07.600 align:start position:0%
+whenever you visit a web page or submit
+ 
+
+00:00:07.600 --> 00:00:09.990 align:start position:0%
+whenever you visit a web page or submit
+a<00:00:07.759><c> form</c><00:00:08.160><c> or</c><00:00:08.320><c> basically</c><00:00:08.880><c> take</c><00:00:09.120><c> any</c><00:00:09.440><c> action</c><00:00:09.840><c> that</c>
+
+00:00:09.990 --> 00:00:10.000 align:start position:0%
+a form or basically take any action that
+ 
+
+00:00:10.000 --> 00:00:11.350 align:start position:0%
+a form or basically take any action that
+would<00:00:10.240><c> make</c><00:00:10.480><c> a</c><00:00:10.639><c> request</c>
+
+00:00:11.350 --> 00:00:11.360 align:start position:0%
+would make a request
+ 
+
+00:00:11.360 --> 00:00:13.990 align:start position:0%
+would make a request
+the<00:00:11.519><c> client</c><00:00:12.160><c> will</c><00:00:12.400><c> make</c><00:00:12.639><c> an</c><00:00:12.799><c> http</c><00:00:13.360><c> request</c><00:00:13.840><c> to</c>
+
+00:00:13.990 --> 00:00:14.000 align:start position:0%
+the client will make an http request to
+ 
+
+00:00:14.000 --> 00:00:14.629 align:start position:0%
+the client will make an http request to
+the<00:00:14.160><c> server</c>
+
+00:00:14.629 --> 00:00:14.639 align:start position:0%
+the server
+ 
+
+00:00:14.639 --> 00:00:16.630 align:start position:0%
+the server
+the<00:00:14.799><c> server</c><00:00:15.280><c> will</c><00:00:15.440><c> then</c><00:00:15.679><c> take</c><00:00:15.839><c> this</c><00:00:16.080><c> request</c>
+
+00:00:16.630 --> 00:00:16.640 align:start position:0%
+the server will then take this request
+ 
+
+00:00:16.640 --> 00:00:18.470 align:start position:0%
+the server will then take this request
+and<00:00:16.800><c> process</c><00:00:17.279><c> it</c><00:00:17.520><c> and</c><00:00:17.760><c> send</c><00:00:18.080><c> back</c><00:00:18.320><c> the</c>
+
+00:00:18.470 --> 00:00:18.480 align:start position:0%
+and process it and send back the
+ 
+
+00:00:18.480 --> 00:00:19.830 align:start position:0%
+and process it and send back the
+response<00:00:18.960><c> to</c><00:00:19.119><c> the</c><00:00:19.279><c> client</c>
+
+00:00:19.830 --> 00:00:19.840 align:start position:0%
+response to the client
+ 
+
+00:00:19.840 --> 00:00:22.150 align:start position:0%
+response to the client
+this<00:00:20.080><c> basically</c><00:00:20.640><c> is</c><00:00:20.800><c> what</c><00:00:20.960><c> an</c><00:00:21.119><c> http</c><00:00:21.680><c> message</c>
+
+00:00:22.150 --> 00:00:22.160 align:start position:0%
+this basically is what an http message
+ 
+
+00:00:22.160 --> 00:00:24.070 align:start position:0%
+this basically is what an http message
+is<00:00:22.480><c> it's</c><00:00:22.640><c> how</c><00:00:22.800><c> the</c><00:00:22.960><c> data</c><00:00:23.359><c> is</c><00:00:23.519><c> exchanged</c>
+
+00:00:24.070 --> 00:00:24.080 align:start position:0%
+is it's how the data is exchanged
+ 
+
+00:00:24.080 --> 00:00:25.830 align:start position:0%
+is it's how the data is exchanged
+between<00:00:24.480><c> the</c><00:00:24.640><c> server</c><00:00:25.039><c> and</c><00:00:25.199><c> a</c><00:00:25.279><c> client</c>
+
+00:00:25.830 --> 00:00:25.840 align:start position:0%
+between the server and a client
+ 
+
+00:00:25.840 --> 00:00:28.070 align:start position:0%
+between the server and a client
+the<00:00:26.000><c> structure</c><00:00:26.480><c> of</c><00:00:26.560><c> the</c><00:00:26.720><c> http</c><00:00:27.359><c> message</c><00:00:27.840><c> for</c>
+
+00:00:28.070 --> 00:00:28.080 align:start position:0%
+the structure of the http message for
+ 
+
+00:00:28.080 --> 00:00:29.750 align:start position:0%
+the structure of the http message for
+both<00:00:28.400><c> request</c><00:00:28.880><c> and</c><00:00:29.039><c> response</c>
+
+00:00:29.750 --> 00:00:29.760 align:start position:0%
+both request and response
+ 
+
+00:00:29.760 --> 00:00:31.990 align:start position:0%
+both request and response
+is<00:00:30.080><c> actually</c><00:00:30.480><c> similar</c><00:00:31.039><c> both</c><00:00:31.359><c> request</c><00:00:31.920><c> and</c>
+
+00:00:31.990 --> 00:00:32.000 align:start position:0%
+is actually similar both request and
+ 
+
+00:00:32.000 --> 00:00:34.229 align:start position:0%
+is actually similar both request and
+response<00:00:32.640><c> start</c><00:00:32.960><c> with</c><00:00:33.200><c> the</c><00:00:33.440><c> start</c><00:00:33.840><c> line</c>
+
+00:00:34.229 --> 00:00:34.239 align:start position:0%
+response start with the start line
+ 
+
+00:00:34.239 --> 00:00:36.790 align:start position:0%
+response start with the start line
+for<00:00:34.480><c> example</c><00:00:34.960><c> request</c><00:00:35.440><c> starts</c><00:00:35.840><c> with</c><00:00:36.079><c> the</c><00:00:36.239><c> http</c>
+
+00:00:36.790 --> 00:00:36.800 align:start position:0%
+for example request starts with the http
+ 
+
+00:00:36.800 --> 00:00:37.270 align:start position:0%
+for example request starts with the http
+method
+
+00:00:37.270 --> 00:00:37.280 align:start position:0%
+method
+ 
+
+00:00:37.280 --> 00:00:39.910 align:start position:0%
+method
+request<00:00:37.760><c> url</c><00:00:38.399><c> and</c><00:00:38.559><c> protocol</c><00:00:39.040><c> version</c><00:00:39.600><c> while</c>
+
+00:00:39.910 --> 00:00:39.920 align:start position:0%
+request url and protocol version while
+ 
+
+00:00:39.920 --> 00:00:42.069 align:start position:0%
+request url and protocol version while
+respawn<00:00:40.480><c> starts</c><00:00:40.800><c> with</c><00:00:41.040><c> the</c><00:00:41.120><c> protocol</c><00:00:41.600><c> version</c>
+
+00:00:42.069 --> 00:00:42.079 align:start position:0%
+respawn starts with the protocol version
+ 
+
+00:00:42.079 --> 00:00:43.270 align:start position:0%
+respawn starts with the protocol version
+status<00:00:42.719><c> code</c><00:00:43.040><c> and</c>
+
+00:00:43.270 --> 00:00:43.280 align:start position:0%
+status code and
+ 
+
+00:00:43.280 --> 00:00:45.430 align:start position:0%
+status code and
+status<00:00:43.760><c> text</c><00:00:44.239><c> then</c><00:00:44.480><c> both</c><00:00:44.800><c> request</c><00:00:45.280><c> and</c>
+
+00:00:45.430 --> 00:00:45.440 align:start position:0%
+status text then both request and
+ 
+
+00:00:45.440 --> 00:00:47.830 align:start position:0%
+status text then both request and
+response<00:00:46.000><c> contain</c><00:00:46.480><c> the</c><00:00:46.719><c> http</c><00:00:47.280><c> headers</c>
+
+00:00:47.830 --> 00:00:47.840 align:start position:0%
+response contain the http headers
+ 
+
+00:00:47.840 --> 00:00:49.670 align:start position:0%
+response contain the http headers
+headers<00:00:48.239><c> basically</c><00:00:48.719><c> allow</c><00:00:48.960><c> the</c><00:00:49.120><c> client</c><00:00:49.520><c> and</c>
+
+00:00:49.670 --> 00:00:49.680 align:start position:0%
+headers basically allow the client and
+ 
+
+00:00:49.680 --> 00:00:51.350 align:start position:0%
+headers basically allow the client and
+the<00:00:49.760><c> server</c><00:00:50.160><c> to</c><00:00:50.320><c> pass</c><00:00:50.640><c> some</c><00:00:50.879><c> additional</c>
+
+00:00:51.350 --> 00:00:51.360 align:start position:0%
+the server to pass some additional
+ 
+
+00:00:51.360 --> 00:00:52.069 align:start position:0%
+the server to pass some additional
+information
+
+00:00:52.069 --> 00:00:52.079 align:start position:0%
+information
+ 
+
+00:00:52.079 --> 00:00:53.830 align:start position:0%
+information
+there<00:00:52.320><c> are</c><00:00:52.480><c> many</c><00:00:52.800><c> headers</c><00:00:53.199><c> and</c><00:00:53.360><c> i'm</c><00:00:53.520><c> going</c><00:00:53.680><c> to</c>
+
+00:00:53.830 --> 00:00:53.840 align:start position:0%
+there are many headers and i'm going to
+ 
+
+00:00:53.840 --> 00:00:55.590 align:start position:0%
+there are many headers and i'm going to
+leave<00:00:54.079><c> few</c><00:00:54.320><c> links</c><00:00:54.640><c> in</c><00:00:54.719><c> the</c><00:00:54.800><c> description</c><00:00:55.440><c> if</c>
+
+00:00:55.590 --> 00:00:55.600 align:start position:0%
+leave few links in the description if
+ 
+
+00:00:55.600 --> 00:00:57.590 align:start position:0%
+leave few links in the description if
+you<00:00:55.680><c> want</c><00:00:55.920><c> to</c><00:00:56.000><c> read</c><00:00:56.239><c> up</c><00:00:56.399><c> more</c><00:00:56.640><c> on</c><00:00:56.879><c> headers</c><00:00:57.360><c> but</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+you want to read up more on headers but
+ 
+
+00:00:57.600 --> 00:00:58.229 align:start position:0%
+you want to read up more on headers but
+basically
+
+00:00:58.229 --> 00:00:58.239 align:start position:0%
+basically
+ 
+
+00:00:58.239 --> 00:01:00.069 align:start position:0%
+basically
+these<00:00:58.480><c> headers</c><00:00:58.960><c> are</c><00:00:59.039><c> usually</c><00:00:59.520><c> grouped</c><00:00:59.920><c> in</c>
+
+00:01:00.069 --> 00:01:00.079 align:start position:0%
+these headers are usually grouped in
+ 
+
+00:01:00.079 --> 00:01:01.270 align:start position:0%
+these headers are usually grouped in
+categories<00:01:00.960><c> like</c>
+
+00:01:01.270 --> 00:01:01.280 align:start position:0%
+categories like
+ 
+
+00:01:01.280 --> 00:01:03.029 align:start position:0%
+categories like
+request<00:01:01.680><c> headers</c><00:01:02.160><c> response</c><00:01:02.640><c> headers</c>
+
+00:01:03.029 --> 00:01:03.039 align:start position:0%
+request headers response headers
+ 
+
+00:01:03.039 --> 00:01:05.030 align:start position:0%
+request headers response headers
+representation<00:01:03.840><c> headers</c><00:01:04.320><c> and</c><00:01:04.479><c> so</c><00:01:04.720><c> on</c>
+
+00:01:05.030 --> 00:01:05.040 align:start position:0%
+representation headers and so on
+ 
+
+00:01:05.040 --> 00:01:07.750 align:start position:0%
+representation headers and so on
+and<00:01:05.280><c> finally</c><00:01:05.920><c> they</c><00:01:06.159><c> both</c><00:01:06.560><c> contain</c><00:01:07.040><c> the</c><00:01:07.280><c> body</c>
+
+00:01:07.750 --> 00:01:07.760 align:start position:0%
+and finally they both contain the body
+ 
+
+00:01:07.760 --> 00:01:10.149 align:start position:0%
+and finally they both contain the body
+and<00:01:08.000><c> body</c><00:01:08.400><c> is</c><00:01:08.640><c> what</c><00:01:08.880><c> contains</c><00:01:09.360><c> the</c><00:01:09.520><c> data</c><00:01:09.920><c> that</c>
+
+00:01:10.149 --> 00:01:10.159 align:start position:0%
+and body is what contains the data that
+ 
+
+00:01:10.159 --> 00:01:12.230 align:start position:0%
+and body is what contains the data that
+is<00:01:10.320><c> associated</c><00:01:11.040><c> with</c><00:01:11.280><c> the</c><00:01:11.439><c> request</c><00:01:11.920><c> or</c><00:01:12.080><c> the</c>
+
+00:01:12.230 --> 00:01:12.240 align:start position:0%
+is associated with the request or the
+ 
+
+00:01:12.240 --> 00:01:14.710 align:start position:0%
+is associated with the request or the
+data<00:01:12.640><c> or</c><00:01:12.880><c> document</c><00:01:13.439><c> that</c><00:01:13.680><c> is</c><00:01:13.760><c> associated</c><00:01:14.479><c> with</c>
+
+00:01:14.710 --> 00:01:14.720 align:start position:0%
+data or document that is associated with
+ 
+
+00:01:14.720 --> 00:01:16.710 align:start position:0%
+data or document that is associated with
+the<00:01:14.799><c> response</c><00:01:15.439><c> as</c><00:01:15.680><c> mentioned</c><00:01:16.080><c> before</c><00:01:16.479><c> there</c>
+
+00:01:16.710 --> 00:01:16.720 align:start position:0%
+the response as mentioned before there
+ 
+
+00:01:16.720 --> 00:01:18.390 align:start position:0%
+the response as mentioned before there
+are<00:01:16.880><c> many</c><00:01:17.200><c> headers</c><00:01:17.600><c> and</c><00:01:17.759><c> you</c><00:01:17.840><c> don't</c><00:01:18.080><c> need</c><00:01:18.240><c> to</c>
+
+00:01:18.390 --> 00:01:18.400 align:start position:0%
+are many headers and you don't need to
+ 
+
+00:01:18.400 --> 00:01:20.070 align:start position:0%
+are many headers and you don't need to
+know<00:01:18.640><c> all</c><00:01:18.799><c> of</c><00:01:18.960><c> them</c><00:01:19.119><c> you'll</c><00:01:19.360><c> get</c><00:01:19.520><c> familiar</c>
+
+00:01:20.070 --> 00:01:20.080 align:start position:0%
+know all of them you'll get familiar
+ 
+
+00:01:20.080 --> 00:01:20.550 align:start position:0%
+know all of them you'll get familiar
+with<00:01:20.240><c> them</c>
+
+00:01:20.550 --> 00:01:20.560 align:start position:0%
+with them
+ 
+
+00:01:20.560 --> 00:01:22.630 align:start position:0%
+with them
+as<00:01:20.720><c> the</c><00:01:20.880><c> needs</c><00:01:21.200><c> arise</c><00:01:21.680><c> for</c><00:01:21.920><c> example</c><00:01:22.320><c> accept</c>
+
+00:01:22.630 --> 00:01:22.640 align:start position:0%
+as the needs arise for example accept
+ 
+
+00:01:22.640 --> 00:01:24.630 align:start position:0%
+as the needs arise for example accept
+headers<00:01:23.040><c> can</c><00:01:23.200><c> be</c><00:01:23.360><c> sent</c><00:01:23.600><c> with</c><00:01:23.840><c> requests</c><00:01:24.400><c> to</c>
+
+00:01:24.630 --> 00:01:24.640 align:start position:0%
+headers can be sent with requests to
+ 
+
+00:01:24.640 --> 00:01:26.789 align:start position:0%
+headers can be sent with requests to
+indicate<00:01:25.200><c> what</c><00:01:25.439><c> formats</c><00:01:26.000><c> are</c><00:01:26.159><c> allowed</c><00:01:26.640><c> and</c>
+
+00:01:26.789 --> 00:01:26.799 align:start position:0%
+indicate what formats are allowed and
+ 
+
+00:01:26.799 --> 00:01:28.630 align:start position:0%
+indicate what formats are allowed and
+preferred<00:01:27.360><c> for</c><00:01:27.520><c> the</c><00:01:27.680><c> response</c><00:01:28.240><c> then</c><00:01:28.400><c> there</c>
+
+00:01:28.630 --> 00:01:28.640 align:start position:0%
+preferred for the response then there
+ 
+
+00:01:28.640 --> 00:01:30.710 align:start position:0%
+preferred for the response then there
+are<00:01:28.799><c> headers</c><00:01:29.200><c> related</c><00:01:29.600><c> to</c><00:01:29.840><c> authentication</c>
+
+00:01:30.710 --> 00:01:30.720 align:start position:0%
+are headers related to authentication
+ 
+
+00:01:30.720 --> 00:01:33.590 align:start position:0%
+are headers related to authentication
+user<00:01:31.200><c> agent</c><00:01:31.680><c> caching</c><00:01:32.159><c> referrer</c><00:01:32.960><c> cookies</c><00:01:33.439><c> and</c>
+
+00:01:33.590 --> 00:01:33.600 align:start position:0%
+user agent caching referrer cookies and
+ 
+
+00:01:33.600 --> 00:01:35.830 align:start position:0%
+user agent caching referrer cookies and
+so<00:01:33.759><c> on</c><00:01:34.079><c> the</c><00:01:34.240><c> location</c><00:01:34.799><c> header</c><00:01:35.200><c> for</c><00:01:35.360><c> example</c>
+
+00:01:35.830 --> 00:01:35.840 align:start position:0%
+so on the location header for example
+ 
+
+00:01:35.840 --> 00:01:38.149 align:start position:0%
+so on the location header for example
+can<00:01:36.079><c> be</c><00:01:36.240><c> used</c><00:01:36.479><c> to</c><00:01:36.640><c> redirect</c><00:01:37.280><c> the</c><00:01:37.520><c> user</c><00:01:37.920><c> to</c><00:01:38.079><c> a</c>
+
+00:01:38.149 --> 00:01:38.159 align:start position:0%
+can be used to redirect the user to a
+ 
+
+00:01:38.159 --> 00:01:39.109 align:start position:0%
+can be used to redirect the user to a
+different<00:01:38.640><c> page</c>
+
+00:01:39.109 --> 00:01:39.119 align:start position:0%
+different page
+ 
+
+00:01:39.119 --> 00:01:41.910 align:start position:0%
+different page
+or<00:01:39.360><c> a</c><00:01:39.439><c> url</c><00:01:40.079><c> set</c><00:01:40.320><c> cookie</c><00:01:40.640><c> header</c><00:01:41.040><c> can</c><00:01:41.200><c> be</c><00:01:41.439><c> used</c>
+
+00:01:41.910 --> 00:01:41.920 align:start position:0%
+or a url set cookie header can be used
+ 
+
+00:01:41.920 --> 00:01:43.749 align:start position:0%
+or a url set cookie header can be used
+to<00:01:42.159><c> send</c><00:01:42.399><c> a</c><00:01:42.560><c> cookie</c><00:01:42.880><c> from</c><00:01:43.119><c> the</c><00:01:43.280><c> server</c>
+
+00:01:43.749 --> 00:01:43.759 align:start position:0%
+to send a cookie from the server
+ 
+
+00:01:43.759 --> 00:01:45.670 align:start position:0%
+to send a cookie from the server
+then<00:01:43.920><c> we</c><00:01:44.079><c> have</c><00:01:44.240><c> a</c><00:01:44.399><c> content</c><00:01:44.880><c> type</c><00:01:45.119><c> header</c><00:01:45.520><c> that</c>
+
+00:01:45.670 --> 00:01:45.680 align:start position:0%
+then we have a content type header that
+ 
+
+00:01:45.680 --> 00:01:47.749 align:start position:0%
+then we have a content type header that
+can<00:01:45.840><c> be</c><00:01:46.000><c> used</c><00:01:46.240><c> to</c><00:01:46.399><c> specify</c><00:01:46.960><c> the</c><00:01:47.119><c> type</c><00:01:47.439><c> of</c><00:01:47.520><c> the</c>
+
+00:01:47.749 --> 00:01:47.759 align:start position:0%
+can be used to specify the type of the
+ 
+
+00:01:47.759 --> 00:01:49.510 align:start position:0%
+can be used to specify the type of the
+resource<00:01:48.320><c> which</c><00:01:48.560><c> basically</c><00:01:49.040><c> tells</c><00:01:49.360><c> the</c>
+
+00:01:49.510 --> 00:01:49.520 align:start position:0%
+resource which basically tells the
+ 
+
+00:01:49.520 --> 00:01:51.510 align:start position:0%
+resource which basically tells the
+client<00:01:50.000><c> what</c><00:01:50.159><c> the</c><00:01:50.399><c> type</c><00:01:50.720><c> of</c><00:01:50.799><c> the</c><00:01:50.960><c> returned</c>
+
+00:01:51.510 --> 00:01:51.520 align:start position:0%
+client what the type of the returned
+ 
+
+00:01:51.520 --> 00:01:52.149 align:start position:0%
+client what the type of the returned
+content
+
+00:01:52.149 --> 00:01:52.159 align:start position:0%
+content
+ 
+
+00:01:52.159 --> 00:01:54.069 align:start position:0%
+content
+is<00:01:52.560><c> along</c><00:01:52.799><c> with</c><00:01:52.960><c> the</c><00:01:53.119><c> headers</c><00:01:53.520><c> and</c><00:01:53.759><c> other</c>
+
+00:01:54.069 --> 00:01:54.079 align:start position:0%
+is along with the headers and other
+ 
+
+00:01:54.079 --> 00:01:55.590 align:start position:0%
+is along with the headers and other
+things<00:01:54.320><c> that</c><00:01:54.560><c> are</c><00:01:54.720><c> returned</c><00:01:55.280><c> with</c><00:01:55.439><c> the</c>
+
+00:01:55.590 --> 00:01:55.600 align:start position:0%
+things that are returned with the
+ 
+
+00:01:55.600 --> 00:01:57.109 align:start position:0%
+things that are returned with the
+response<00:01:56.159><c> i</c><00:01:56.320><c> mentioned</c><00:01:56.799><c> that</c>
+
+00:01:57.109 --> 00:01:57.119 align:start position:0%
+response i mentioned that
+ 
+
+00:01:57.119 --> 00:01:59.190 align:start position:0%
+response i mentioned that
+it<00:01:57.280><c> also</c><00:01:57.520><c> contains</c><00:01:58.000><c> the</c><00:01:58.159><c> response</c><00:01:58.719><c> status</c>
+
+00:01:59.190 --> 00:01:59.200 align:start position:0%
+it also contains the response status
+ 
+
+00:01:59.200 --> 00:02:01.429 align:start position:0%
+it also contains the response status
+code<00:01:59.600><c> and</c><00:01:59.759><c> the</c><00:01:59.920><c> status</c><00:02:00.399><c> text</c><00:02:00.799><c> within</c><00:02:01.200><c> the</c>
+
+00:02:01.429 --> 00:02:01.439 align:start position:0%
+code and the status text within the
+ 
+
+00:02:01.439 --> 00:02:02.230 align:start position:0%
+code and the status text within the
+first<00:02:01.840><c> line</c>
+
+00:02:02.230 --> 00:02:02.240 align:start position:0%
+first line
+ 
+
+00:02:02.240 --> 00:02:04.069 align:start position:0%
+first line
+there<00:02:02.399><c> are</c><00:02:02.640><c> also</c><00:02:02.880><c> a</c><00:02:02.960><c> lot</c><00:02:03.119><c> of</c><00:02:03.280><c> status</c><00:02:03.680><c> codes</c><00:02:04.000><c> and</c>
+
+00:02:04.069 --> 00:02:04.079 align:start position:0%
+there are also a lot of status codes and
+ 
+
+00:02:04.079 --> 00:02:05.270 align:start position:0%
+there are also a lot of status codes and
+i'm<00:02:04.240><c> going</c><00:02:04.399><c> to</c><00:02:04.560><c> leave</c><00:02:04.719><c> the</c><00:02:04.880><c> links</c><00:02:05.119><c> in</c><00:02:05.200><c> the</c>
+
+00:02:05.270 --> 00:02:05.280 align:start position:0%
+i'm going to leave the links in the
+ 
+
+00:02:05.280 --> 00:02:07.190 align:start position:0%
+i'm going to leave the links in the
+description<00:02:05.840><c> for</c><00:02:06.000><c> you</c><00:02:06.240><c> to</c><00:02:06.399><c> check</c><00:02:06.640><c> it</c><00:02:06.799><c> out</c><00:02:06.960><c> if</c>
+
+00:02:07.190 --> 00:02:07.200 align:start position:0%
+description for you to check it out if
+ 
+
+00:02:07.200 --> 00:02:07.990 align:start position:0%
+description for you to check it out if
+needed<00:02:07.520><c> but</c><00:02:07.759><c> we're</c>
+
+00:02:07.990 --> 00:02:08.000 align:start position:0%
+needed but we're
+ 
+
+00:02:08.000 --> 00:02:09.990 align:start position:0%
+needed but we're
+going<00:02:08.239><c> to</c><00:02:08.399><c> review</c><00:02:08.720><c> the</c><00:02:08.879><c> most</c><00:02:09.200><c> common</c><00:02:09.520><c> ones</c><00:02:09.840><c> we</c>
+
+00:02:09.990 --> 00:02:10.000 align:start position:0%
+going to review the most common ones we
+ 
+
+00:02:10.000 --> 00:02:12.470 align:start position:0%
+going to review the most common ones we
+have<00:02:10.239><c> 100</c><00:02:10.879><c> through</c><00:02:11.120><c> 199</c><00:02:12.000><c> which</c><00:02:12.319><c> are</c>
+
+00:02:12.470 --> 00:02:12.480 align:start position:0%
+have 100 through 199 which are
+ 
+
+00:02:12.480 --> 00:02:14.949 align:start position:0%
+have 100 through 199 which are
+informational<00:02:13.200><c> statuses</c><00:02:13.840><c> we</c><00:02:14.000><c> have</c><00:02:14.160><c> 200</c><00:02:14.800><c> to</c>
+
+00:02:14.949 --> 00:02:14.959 align:start position:0%
+informational statuses we have 200 to
+ 
+
+00:02:14.959 --> 00:02:15.910 align:start position:0%
+informational statuses we have 200 to
+299
+
+00:02:15.910 --> 00:02:15.920 align:start position:0%
+299
+ 
+
+00:02:15.920 --> 00:02:17.990 align:start position:0%
+299
+which<00:02:16.239><c> are</c><00:02:16.400><c> successful</c><00:02:17.040><c> status</c><00:02:17.440><c> codes</c><00:02:17.840><c> for</c>
+
+00:02:17.990 --> 00:02:18.000 align:start position:0%
+which are successful status codes for
+ 
+
+00:02:18.000 --> 00:02:20.630 align:start position:0%
+which are successful status codes for
+example<00:02:18.319><c> 200</c><00:02:18.879><c> means</c><00:02:19.200><c> okay</c><00:02:19.599><c> 201</c><00:02:20.160><c> created</c>
+
+00:02:20.630 --> 00:02:20.640 align:start position:0%
+example 200 means okay 201 created
+ 
+
+00:02:20.640 --> 00:02:21.990 align:start position:0%
+example 200 means okay 201 created
+simply<00:02:20.959><c> means</c><00:02:21.280><c> that</c><00:02:21.360><c> the</c><00:02:21.520><c> resource</c>
+
+00:02:21.990 --> 00:02:22.000 align:start position:0%
+simply means that the resource
+ 
+
+00:02:22.000 --> 00:02:24.470 align:start position:0%
+simply means that the resource
+was<00:02:22.239><c> created</c><00:02:22.800><c> 204</c><00:02:23.520><c> means</c><00:02:23.840><c> that</c><00:02:24.080><c> everything</c>
+
+00:02:24.470 --> 00:02:24.480 align:start position:0%
+was created 204 means that everything
+ 
+
+00:02:24.480 --> 00:02:25.190 align:start position:0%
+was created 204 means that everything
+was<00:02:24.720><c> okay</c>
+
+00:02:25.190 --> 00:02:25.200 align:start position:0%
+was okay
+ 
+
+00:02:25.200 --> 00:02:27.350 align:start position:0%
+was okay
+but<00:02:25.440><c> there</c><00:02:25.599><c> was</c><00:02:25.760><c> no</c><00:02:26.000><c> content</c><00:02:26.480><c> returned</c><00:02:27.040><c> and</c><00:02:27.200><c> so</c>
+
+00:02:27.350 --> 00:02:27.360 align:start position:0%
+but there was no content returned and so
+ 
+
+00:02:27.360 --> 00:02:30.070 align:start position:0%
+but there was no content returned and so
+on<00:02:27.680><c> then</c><00:02:27.840><c> we</c><00:02:28.000><c> have</c><00:02:28.160><c> 300</c><00:02:28.720><c> to</c><00:02:28.879><c> 399</c><00:02:29.680><c> which</c><00:02:29.920><c> are</c>
+
+00:02:30.070 --> 00:02:30.080 align:start position:0%
+on then we have 300 to 399 which are
+ 
+
+00:02:30.080 --> 00:02:32.470 align:start position:0%
+on then we have 300 to 399 which are
+redirects<00:02:30.720><c> 301</c><00:02:31.280><c> for</c><00:02:31.440><c> example</c><00:02:31.840><c> indicates</c><00:02:32.319><c> that</c>
+
+00:02:32.470 --> 00:02:32.480 align:start position:0%
+redirects 301 for example indicates that
+ 
+
+00:02:32.480 --> 00:02:35.030 align:start position:0%
+redirects 301 for example indicates that
+it<00:02:32.560><c> was</c><00:02:32.720><c> moved</c><00:02:33.040><c> to</c><00:02:33.280><c> a</c><00:02:33.360><c> new</c><00:02:33.599><c> url</c><00:02:34.160><c> while</c><00:02:34.480><c> 304</c>
+
+00:02:35.030 --> 00:02:35.040 align:start position:0%
+it was moved to a new url while 304
+ 
+
+00:02:35.040 --> 00:02:37.110 align:start position:0%
+it was moved to a new url while 304
+indicates<00:02:35.519><c> that</c><00:02:35.680><c> it</c><00:02:35.840><c> was</c><00:02:36.000><c> not</c><00:02:36.239><c> modified</c><00:02:36.879><c> which</c>
+
+00:02:37.110 --> 00:02:37.120 align:start position:0%
+indicates that it was not modified which
+ 
+
+00:02:37.120 --> 00:02:39.430 align:start position:0%
+indicates that it was not modified which
+is<00:02:37.280><c> mainly</c><00:02:37.680><c> used</c><00:02:38.000><c> for</c><00:02:38.239><c> caching</c><00:02:38.800><c> this</c><00:02:38.959><c> way</c><00:02:39.200><c> the</c>
+
+00:02:39.430 --> 00:02:39.440 align:start position:0%
+is mainly used for caching this way the
+ 
+
+00:02:39.440 --> 00:02:41.509 align:start position:0%
+is mainly used for caching this way the
+client<00:02:39.760><c> can</c><00:02:40.080><c> use</c><00:02:40.319><c> the</c><00:02:40.560><c> cached</c><00:02:40.959><c> version</c>
+
+00:02:41.509 --> 00:02:41.519 align:start position:0%
+client can use the cached version
+ 
+
+00:02:41.519 --> 00:02:43.430 align:start position:0%
+client can use the cached version
+if<00:02:41.760><c> it</c><00:02:41.840><c> wasn't</c><00:02:42.160><c> modified</c><00:02:42.720><c> then</c><00:02:42.879><c> we</c><00:02:43.040><c> have</c><00:02:43.280><c> the</c>
+
+00:02:43.430 --> 00:02:43.440 align:start position:0%
+if it wasn't modified then we have the
+ 
+
+00:02:43.440 --> 00:02:46.309 align:start position:0%
+if it wasn't modified then we have the
+400<00:02:44.080><c> through</c><00:02:44.400><c> 499</c><00:02:45.280><c> errors</c><00:02:45.680><c> which</c><00:02:46.000><c> are</c><00:02:46.080><c> the</c>
+
+00:02:46.309 --> 00:02:46.319 align:start position:0%
+400 through 499 errors which are the
+ 
+
+00:02:46.319 --> 00:02:47.190 align:start position:0%
+400 through 499 errors which are the
+client<00:02:46.640><c> errors</c>
+
+00:02:47.190 --> 00:02:47.200 align:start position:0%
+client errors
+ 
+
+00:02:47.200 --> 00:02:50.949 align:start position:0%
+client errors
+401<00:02:47.920><c> is</c><00:02:48.239><c> unauthorized</c><00:02:49.120><c> 403</c><00:02:49.920><c> is</c><00:02:50.160><c> forbidden</c><00:02:50.800><c> and</c>
+
+00:02:50.949 --> 00:02:50.959 align:start position:0%
+401 is unauthorized 403 is forbidden and
+ 
+
+00:02:50.959 --> 00:02:53.750 align:start position:0%
+401 is unauthorized 403 is forbidden and
+the<00:02:51.120><c> difference</c><00:02:51.599><c> between</c><00:02:52.000><c> the</c><00:02:52.239><c> 401</c><00:02:52.800><c> and</c><00:02:52.959><c> 403</c>
+
+00:02:53.750 --> 00:02:53.760 align:start position:0%
+the difference between the 401 and 403
+ 
+
+00:02:53.760 --> 00:02:57.030 align:start position:0%
+the difference between the 401 and 403
+is<00:02:54.000><c> that</c><00:02:54.400><c> 401</c><00:02:55.120><c> actually</c><00:02:55.680><c> is</c><00:02:56.040><c> unauthenticated</c>
+
+00:02:57.030 --> 00:02:57.040 align:start position:0%
+is that 401 actually is unauthenticated
+ 
+
+00:02:57.040 --> 00:02:57.750 align:start position:0%
+is that 401 actually is unauthenticated
+meaning<00:02:57.440><c> that</c>
+
+00:02:57.750 --> 00:02:57.760 align:start position:0%
+meaning that
+ 
+
+00:02:57.760 --> 00:02:59.990 align:start position:0%
+meaning that
+it<00:02:57.920><c> should</c><00:02:58.159><c> be</c><00:02:58.319><c> used</c><00:02:58.560><c> whenever</c><00:02:59.040><c> a</c><00:02:59.280><c> user</c><00:02:59.680><c> who's</c>
+
+00:02:59.990 --> 00:03:00.000 align:start position:0%
+it should be used whenever a user who's
+ 
+
+00:03:00.000 --> 00:03:00.869 align:start position:0%
+it should be used whenever a user who's
+not<00:03:00.239><c> logged</c><00:03:00.560><c> in</c>
+
+00:03:00.869 --> 00:03:00.879 align:start position:0%
+not logged in
+ 
+
+00:03:00.879 --> 00:03:04.070 align:start position:0%
+not logged in
+trying<00:03:01.280><c> to</c><00:03:01.599><c> access</c><00:03:02.080><c> something</c><00:03:02.640><c> while</c><00:03:03.040><c> 403</c><00:03:03.920><c> is</c>
+
+00:03:04.070 --> 00:03:04.080 align:start position:0%
+trying to access something while 403 is
+ 
+
+00:03:04.080 --> 00:03:04.949 align:start position:0%
+trying to access something while 403 is
+for<00:03:04.239><c> a</c><00:03:04.400><c> user</c>
+
+00:03:04.949 --> 00:03:04.959 align:start position:0%
+for a user
+ 
+
+00:03:04.959 --> 00:03:07.589 align:start position:0%
+for a user
+who's<00:03:05.360><c> successfully</c><00:03:06.080><c> authenticated</c><00:03:06.959><c> but</c><00:03:07.360><c> is</c>
+
+00:03:07.589 --> 00:03:07.599 align:start position:0%
+who's successfully authenticated but is
+ 
+
+00:03:07.599 --> 00:03:09.270 align:start position:0%
+who's successfully authenticated but is
+trying<00:03:07.840><c> to</c><00:03:08.080><c> access</c><00:03:08.560><c> a</c><00:03:08.720><c> page</c>
+
+00:03:09.270 --> 00:03:09.280 align:start position:0%
+trying to access a page
+ 
+
+00:03:09.280 --> 00:03:12.229 align:start position:0%
+trying to access a page
+or<00:03:09.760><c> perform</c><00:03:10.319><c> an</c><00:03:10.480><c> action</c><00:03:11.200><c> where</c><00:03:11.519><c> that</c><00:03:11.840><c> user</c>
+
+00:03:12.229 --> 00:03:12.239 align:start position:0%
+or perform an action where that user
+ 
+
+00:03:12.239 --> 00:03:14.470 align:start position:0%
+or perform an action where that user
+does<00:03:12.480><c> not</c><00:03:12.720><c> have</c><00:03:12.959><c> the</c><00:03:13.120><c> necessary</c><00:03:13.760><c> permissions</c>
+
+00:03:14.470 --> 00:03:14.480 align:start position:0%
+does not have the necessary permissions
+ 
+
+00:03:14.480 --> 00:03:17.030 align:start position:0%
+does not have the necessary permissions
+to<00:03:14.640><c> do</c><00:03:14.800><c> so</c><00:03:15.120><c> then</c><00:03:15.360><c> we</c><00:03:15.519><c> have</c><00:03:15.680><c> a</c><00:03:15.840><c> well-known</c><00:03:16.400><c> 404</c>
+
+00:03:17.030 --> 00:03:17.040 align:start position:0%
+to do so then we have a well-known 404
+ 
+
+00:03:17.040 --> 00:03:17.750 align:start position:0%
+to do so then we have a well-known 404
+not<00:03:17.280><c> found</c>
+
+00:03:17.750 --> 00:03:17.760 align:start position:0%
+not found
+ 
+
+00:03:17.760 --> 00:03:20.949 align:start position:0%
+not found
+and<00:03:18.000><c> 405</c><00:03:18.800><c> method</c><00:03:19.200><c> not</c><00:03:19.360><c> allowed</c><00:03:19.840><c> 405</c><00:03:20.480><c> is</c><00:03:20.640><c> used</c>
+
+00:03:20.949 --> 00:03:20.959 align:start position:0%
+and 405 method not allowed 405 is used
+ 
+
+00:03:20.959 --> 00:03:23.190 align:start position:0%
+and 405 method not allowed 405 is used
+when<00:03:21.120><c> the</c><00:03:21.360><c> server</c><00:03:21.760><c> does</c><00:03:22.000><c> not</c><00:03:22.239><c> allow</c><00:03:22.720><c> the</c>
+
+00:03:23.190 --> 00:03:23.200 align:start position:0%
+when the server does not allow the
+ 
+
+00:03:23.200 --> 00:03:25.350 align:start position:0%
+when the server does not allow the
+specific<00:03:23.840><c> request</c><00:03:24.400><c> method</c><00:03:24.799><c> that's</c><00:03:25.120><c> being</c>
+
+00:03:25.350 --> 00:03:25.360 align:start position:0%
+specific request method that's being
+ 
+
+00:03:25.360 --> 00:03:27.270 align:start position:0%
+specific request method that's being
+made<00:03:25.680><c> for</c><00:03:25.840><c> example</c><00:03:26.239><c> if</c><00:03:26.400><c> you</c><00:03:26.560><c> make</c><00:03:26.799><c> a</c><00:03:26.959><c> post</c>
+
+00:03:27.270 --> 00:03:27.280 align:start position:0%
+made for example if you make a post
+ 
+
+00:03:27.280 --> 00:03:29.190 align:start position:0%
+made for example if you make a post
+request<00:03:27.760><c> to</c><00:03:27.920><c> a</c><00:03:28.000><c> certain</c><00:03:28.400><c> route</c><00:03:28.799><c> while</c>
+
+00:03:29.190 --> 00:03:29.200 align:start position:0%
+request to a certain route while
+ 
+
+00:03:29.200 --> 00:03:31.589 align:start position:0%
+request to a certain route while
+server<00:03:29.599><c> does</c><00:03:29.840><c> not</c><00:03:30.080><c> support</c><00:03:30.560><c> the</c><00:03:30.799><c> post</c><00:03:31.200><c> method</c>
+
+00:03:31.589 --> 00:03:31.599 align:start position:0%
+server does not support the post method
+ 
+
+00:03:31.599 --> 00:03:33.750 align:start position:0%
+server does not support the post method
+on<00:03:31.840><c> that</c><00:03:32.080><c> route</c><00:03:32.480><c> you</c><00:03:32.640><c> might</c><00:03:32.879><c> get</c><00:03:33.120><c> that</c><00:03:33.360><c> error</c>
+
+00:03:33.750 --> 00:03:33.760 align:start position:0%
+on that route you might get that error
+ 
+
+00:03:33.760 --> 00:03:36.949 align:start position:0%
+on that route you might get that error
+and<00:03:33.920><c> finally</c><00:03:34.400><c> we</c><00:03:34.560><c> have</c><00:03:34.799><c> 500</c><00:03:35.440><c> to</c><00:03:35.680><c> 599</c><00:03:36.480><c> errors</c>
+
+00:03:36.949 --> 00:03:36.959 align:start position:0%
+and finally we have 500 to 599 errors
+ 
+
+00:03:36.959 --> 00:03:38.550 align:start position:0%
+and finally we have 500 to 599 errors
+and<00:03:37.200><c> these</c><00:03:37.519><c> are</c><00:03:37.680><c> server</c><00:03:38.080><c> errors</c>
+
+00:03:38.550 --> 00:03:38.560 align:start position:0%
+and these are server errors
+ 
+
+00:03:38.560 --> 00:03:41.270 align:start position:0%
+and these are server errors
+500<00:03:39.360><c> is</c><00:03:39.599><c> internal</c><00:03:40.000><c> server</c><00:03:40.319><c> error</c><00:03:40.640><c> for</c><00:03:40.799><c> example</c>
+
+00:03:41.270 --> 00:03:41.280 align:start position:0%
+500 is internal server error for example
+ 
+
+00:03:41.280 --> 00:03:42.309 align:start position:0%
+500 is internal server error for example
+and<00:03:41.519><c> 502</c>
+
+00:03:42.309 --> 00:03:42.319 align:start position:0%
+and 502
+ 
+
+00:03:42.319 --> 00:03:44.470 align:start position:0%
+and 502
+is<00:03:42.480><c> bad</c><00:03:42.799><c> gateway</c><00:03:43.360><c> so</c><00:03:43.599><c> now</c><00:03:43.760><c> that</c><00:03:43.920><c> you</c><00:03:44.080><c> know</c><00:03:44.319><c> the</c>
+
+00:03:44.470 --> 00:03:44.480 align:start position:0%
+is bad gateway so now that you know the
+ 
+
+00:03:44.480 --> 00:03:46.470 align:start position:0%
+is bad gateway so now that you know the
+basics<00:03:44.959><c> of</c><00:03:45.040><c> the</c><00:03:45.200><c> headers</c><00:03:45.680><c> and</c><00:03:45.760><c> status</c><00:03:46.159><c> codes</c>
+
+00:03:46.470 --> 00:03:46.480 align:start position:0%
+basics of the headers and status codes
+ 
+
+00:03:46.480 --> 00:03:48.789 align:start position:0%
+basics of the headers and status codes
+let's<00:03:46.720><c> actually</c><00:03:47.120><c> apply</c><00:03:47.519><c> that</c><00:03:47.760><c> to</c><00:03:47.920><c> php</c><00:03:48.560><c> let's</c>
+
+00:03:48.789 --> 00:03:48.799 align:start position:0%
+let's actually apply that to php let's
+ 
+
+00:03:48.799 --> 00:03:50.710 align:start position:0%
+let's actually apply that to php let's
+open<00:03:49.040><c> the</c><00:03:49.120><c> devtools</c><00:03:49.680><c> here</c><00:03:49.920><c> and</c><00:03:50.080><c> let's</c><00:03:50.319><c> refresh</c>
+
+00:03:50.710 --> 00:03:50.720 align:start position:0%
+open the devtools here and let's refresh
+ 
+
+00:03:50.720 --> 00:03:51.350 align:start position:0%
+open the devtools here and let's refresh
+the<00:03:50.879><c> page</c>
+
+00:03:51.350 --> 00:03:51.360 align:start position:0%
+the page
+ 
+
+00:03:51.360 --> 00:03:53.350 align:start position:0%
+the page
+as<00:03:51.519><c> you</c><00:03:51.599><c> can</c><00:03:51.840><c> see</c><00:03:52.080><c> here</c><00:03:52.400><c> we</c><00:03:52.560><c> see</c><00:03:52.720><c> the</c><00:03:52.879><c> status</c>
+
+00:03:53.350 --> 00:03:53.360 align:start position:0%
+as you can see here we see the status
+ 
+
+00:03:53.360 --> 00:03:54.390 align:start position:0%
+as you can see here we see the status
+that<00:03:53.519><c> is</c><00:03:53.680><c> 200</c>
+
+00:03:54.390 --> 00:03:54.400 align:start position:0%
+that is 200
+ 
+
+00:03:54.400 --> 00:03:56.309 align:start position:0%
+that is 200
+means<00:03:54.640><c> that</c><00:03:54.799><c> the</c><00:03:54.959><c> request</c><00:03:55.439><c> was</c><00:03:55.680><c> successful</c>
+
+00:03:56.309 --> 00:03:56.319 align:start position:0%
+means that the request was successful
+ 
+
+00:03:56.319 --> 00:03:58.470 align:start position:0%
+means that the request was successful
+and<00:03:56.480><c> we</c><00:03:56.640><c> got</c><00:03:56.879><c> the</c><00:03:57.040><c> 200</c><00:03:57.599><c> status</c><00:03:58.000><c> code</c><00:03:58.239><c> if</c><00:03:58.319><c> we</c>
+
+00:03:58.470 --> 00:03:58.480 align:start position:0%
+and we got the 200 status code if we
+ 
+
+00:03:58.480 --> 00:04:00.949 align:start position:0%
+and we got the 200 status code if we
+inspect<00:03:58.959><c> that</c><00:03:59.200><c> request</c><00:03:59.840><c> we</c><00:04:00.080><c> see</c><00:04:00.319><c> all</c><00:04:00.480><c> sorts</c><00:04:00.799><c> of</c>
+
+00:04:00.949 --> 00:04:00.959 align:start position:0%
+inspect that request we see all sorts of
+ 
+
+00:04:00.959 --> 00:04:03.350 align:start position:0%
+inspect that request we see all sorts of
+information<00:04:01.599><c> here</c><00:04:01.840><c> we</c><00:04:02.000><c> see</c><00:04:02.159><c> the</c><00:04:02.319><c> request</c><00:04:02.799><c> url</c>
+
+00:04:03.350 --> 00:04:03.360 align:start position:0%
+information here we see the request url
+ 
+
+00:04:03.360 --> 00:04:05.509 align:start position:0%
+information here we see the request url
+the<00:04:03.519><c> request</c><00:04:04.000><c> method</c><00:04:04.400><c> the</c><00:04:04.560><c> status</c><00:04:05.040><c> code</c><00:04:05.439><c> and</c>
+
+00:04:05.509 --> 00:04:05.519 align:start position:0%
+the request method the status code and
+ 
+
+00:04:05.519 --> 00:04:06.229 align:start position:0%
+the request method the status code and
+the<00:04:05.760><c> text</c>
+
+00:04:06.229 --> 00:04:06.239 align:start position:0%
+the text
+ 
+
+00:04:06.239 --> 00:04:08.229 align:start position:0%
+the text
+we<00:04:06.400><c> see</c><00:04:06.560><c> the</c><00:04:06.720><c> response</c><00:04:07.280><c> headers</c><00:04:07.680><c> here</c><00:04:08.000><c> if</c><00:04:08.159><c> we</c>
+
+00:04:08.229 --> 00:04:08.239 align:start position:0%
+we see the response headers here if we
+ 
+
+00:04:08.239 --> 00:04:10.390 align:start position:0%
+we see the response headers here if we
+scroll<00:04:08.560><c> down</c><00:04:08.799><c> we</c><00:04:08.959><c> see</c><00:04:09.120><c> the</c><00:04:09.280><c> request</c><00:04:09.840><c> headers</c>
+
+00:04:10.390 --> 00:04:10.400 align:start position:0%
+scroll down we see the request headers
+ 
+
+00:04:10.400 --> 00:04:13.350 align:start position:0%
+scroll down we see the request headers
+such<00:04:10.640><c> as</c><00:04:10.959><c> accept</c><00:04:11.599><c> user</c><00:04:12.080><c> agent</c><00:04:12.560><c> and</c><00:04:12.799><c> so</c><00:04:12.959><c> on</c><00:04:13.280><c> if</c>
+
+00:04:13.350 --> 00:04:13.360 align:start position:0%
+such as accept user agent and so on if
+ 
+
+00:04:13.360 --> 00:04:15.429 align:start position:0%
+such as accept user agent and so on if
+we<00:04:13.519><c> switch</c><00:04:13.840><c> over</c><00:04:14.080><c> to</c><00:04:14.239><c> the</c><00:04:14.319><c> response</c><00:04:14.879><c> tab</c><00:04:15.200><c> here</c>
+
+00:04:15.429 --> 00:04:15.439 align:start position:0%
+we switch over to the response tab here
+ 
+
+00:04:15.439 --> 00:04:16.310 align:start position:0%
+we switch over to the response tab here
+we<00:04:15.680><c> see</c><00:04:15.920><c> the</c>
+
+00:04:16.310 --> 00:04:16.320 align:start position:0%
+we see the
+ 
+
+00:04:16.320 --> 00:04:19.030 align:start position:0%
+we see the
+html<00:04:16.959><c> document</c><00:04:17.519><c> that</c><00:04:17.759><c> was</c><00:04:18.000><c> returned</c><00:04:18.639><c> so</c><00:04:18.799><c> let's</c>
+
+00:04:19.030 --> 00:04:19.040 align:start position:0%
+html document that was returned so let's
+ 
+
+00:04:19.040 --> 00:04:19.909 align:start position:0%
+html document that was returned so let's
+close<00:04:19.280><c> this</c><00:04:19.519><c> out</c>
+
+00:04:19.909 --> 00:04:19.919 align:start position:0%
+close this out
+ 
+
+00:04:19.919 --> 00:04:21.830 align:start position:0%
+close this out
+and<00:04:20.079><c> let's</c><00:04:20.239><c> see</c><00:04:20.479><c> how</c><00:04:20.639><c> we</c><00:04:20.799><c> can</c><00:04:21.040><c> make</c><00:04:21.280><c> use</c><00:04:21.680><c> of</c>
+
+00:04:21.830 --> 00:04:21.840 align:start position:0%
+and let's see how we can make use of
+ 
+
+00:04:21.840 --> 00:04:23.990 align:start position:0%
+and let's see how we can make use of
+headers<00:04:22.400><c> right</c><00:04:22.639><c> now</c><00:04:22.880><c> if</c><00:04:23.040><c> we</c><00:04:23.199><c> visit</c><00:04:23.520><c> a</c><00:04:23.680><c> page</c>
+
+00:04:23.990 --> 00:04:24.000 align:start position:0%
+headers right now if we visit a page
+ 
+
+00:04:24.000 --> 00:04:25.110 align:start position:0%
+headers right now if we visit a page
+that<00:04:24.160><c> doesn't</c><00:04:24.560><c> exist</c>
+
+00:04:25.110 --> 00:04:25.120 align:start position:0%
+that doesn't exist
+ 
+
+00:04:25.120 --> 00:04:27.430 align:start position:0%
+that doesn't exist
+let's<00:04:25.360><c> say</c><00:04:25.600><c> we</c><00:04:25.759><c> visit</c><00:04:26.080><c> some</c><00:04:26.320><c> kind</c><00:04:26.560><c> of</c><00:04:26.720><c> full</c><00:04:27.040><c> bar</c>
+
+00:04:27.430 --> 00:04:27.440 align:start position:0%
+let's say we visit some kind of full bar
+ 
+
+00:04:27.440 --> 00:04:29.430 align:start position:0%
+let's say we visit some kind of full bar
+page<00:04:27.919><c> we're</c><00:04:28.160><c> getting</c><00:04:28.400><c> this</c><00:04:28.639><c> route</c><00:04:28.880><c> not</c><00:04:29.120><c> found</c>
+
+00:04:29.430 --> 00:04:29.440 align:start position:0%
+page we're getting this route not found
+ 
+
+00:04:29.440 --> 00:04:31.030 align:start position:0%
+page we're getting this route not found
+exception<00:04:29.919><c> which</c><00:04:30.160><c> is</c><00:04:30.240><c> not</c><00:04:30.400><c> that</c><00:04:30.639><c> user</c>
+
+00:04:31.030 --> 00:04:31.040 align:start position:0%
+exception which is not that user
+ 
+
+00:04:31.040 --> 00:04:33.189 align:start position:0%
+exception which is not that user
+friendly<00:04:31.440><c> right</c><00:04:31.680><c> if</c><00:04:31.840><c> we</c><00:04:32.000><c> open</c><00:04:32.240><c> the</c><00:04:32.400><c> dev</c><00:04:32.720><c> tools</c>
+
+00:04:33.189 --> 00:04:33.199 align:start position:0%
+friendly right if we open the dev tools
+ 
+
+00:04:33.199 --> 00:04:35.430 align:start position:0%
+friendly right if we open the dev tools
+and<00:04:33.280><c> we</c><00:04:33.440><c> refresh</c><00:04:34.000><c> page</c><00:04:34.479><c> we</c><00:04:34.720><c> see</c><00:04:34.960><c> that</c><00:04:35.199><c> the</c>
+
+00:04:35.430 --> 00:04:35.440 align:start position:0%
+and we refresh page we see that the
+ 
+
+00:04:35.440 --> 00:04:38.150 align:start position:0%
+and we refresh page we see that the
+response<00:04:36.000><c> status</c><00:04:36.400><c> code</c><00:04:36.720><c> is</c><00:04:36.880><c> actually</c><00:04:37.360><c> 200</c>
+
+00:04:38.150 --> 00:04:38.160 align:start position:0%
+response status code is actually 200
+ 
+
+00:04:38.160 --> 00:04:40.150 align:start position:0%
+response status code is actually 200
+okay<00:04:38.720><c> which</c><00:04:38.960><c> is</c><00:04:39.120><c> not</c><00:04:39.360><c> okay</c><00:04:39.680><c> right</c><00:04:39.919><c> we're</c>
+
+00:04:40.150 --> 00:04:40.160 align:start position:0%
+okay which is not okay right we're
+ 
+
+00:04:40.160 --> 00:04:42.710 align:start position:0%
+okay which is not okay right we're
+getting<00:04:40.639><c> page</c><00:04:41.040><c> not</c><00:04:41.280><c> found</c><00:04:41.680><c> exception</c><00:04:42.320><c> but</c><00:04:42.560><c> the</c>
+
+00:04:42.710 --> 00:04:42.720 align:start position:0%
+getting page not found exception but the
+ 
+
+00:04:42.720 --> 00:04:45.110 align:start position:0%
+getting page not found exception but the
+response<00:04:43.199><c> status</c><00:04:43.600><c> code</c><00:04:43.840><c> is</c><00:04:43.919><c> 200</c><00:04:44.560><c> so</c><00:04:44.720><c> we</c><00:04:44.800><c> can</c>
+
+00:04:45.110 --> 00:04:45.120 align:start position:0%
+response status code is 200 so we can
+ 
+
+00:04:45.120 --> 00:04:46.230 align:start position:0%
+response status code is 200 so we can
+change<00:04:45.440><c> this</c><00:04:45.680><c> and</c><00:04:45.840><c> fix</c>
+
+00:04:46.230 --> 00:04:46.240 align:start position:0%
+change this and fix
+ 
+
+00:04:46.240 --> 00:04:48.150 align:start position:0%
+change this and fix
+it<00:04:46.400><c> to</c><00:04:46.560><c> send</c><00:04:46.800><c> the</c><00:04:46.960><c> proper</c><00:04:47.280><c> status</c><00:04:47.680><c> code</c><00:04:48.000><c> which</c>
+
+00:04:48.150 --> 00:04:48.160 align:start position:0%
+it to send the proper status code which
+ 
+
+00:04:48.160 --> 00:04:50.710 align:start position:0%
+it to send the proper status code which
+is<00:04:48.320><c> 404.</c><00:04:49.120><c> now</c><00:04:49.360><c> to</c><00:04:49.520><c> do</c><00:04:49.680><c> that</c><00:04:49.919><c> we</c><00:04:50.080><c> need</c><00:04:50.240><c> to</c><00:04:50.400><c> catch</c>
+
+00:04:50.710 --> 00:04:50.720 align:start position:0%
+is 404. now to do that we need to catch
+ 
+
+00:04:50.720 --> 00:04:52.469 align:start position:0%
+is 404. now to do that we need to catch
+this<00:04:50.960><c> exception</c><00:04:51.520><c> right</c><00:04:51.759><c> so</c><00:04:51.919><c> we</c><00:04:52.000><c> can</c><00:04:52.240><c> catch</c>
+
+00:04:52.469 --> 00:04:52.479 align:start position:0%
+this exception right so we can catch
+ 
+
+00:04:52.479 --> 00:04:54.629 align:start position:0%
+this exception right so we can catch
+that<00:04:52.720><c> exception</c><00:04:53.120><c> within</c><00:04:53.520><c> our</c><00:04:53.759><c> application</c>
+
+00:04:54.629 --> 00:04:54.639 align:start position:0%
+that exception within our application
+ 
+
+00:04:54.639 --> 00:04:56.310 align:start position:0%
+that exception within our application
+where<00:04:54.880><c> we</c><00:04:55.040><c> resolve</c><00:04:55.520><c> the</c><00:04:55.680><c> route</c><00:04:56.000><c> we</c><00:04:56.160><c> could</c>
+
+00:04:56.310 --> 00:04:56.320 align:start position:0%
+where we resolve the route we could
+ 
+
+00:04:56.320 --> 00:04:57.990 align:start position:0%
+where we resolve the route we could
+essentially<00:04:56.880><c> wrap</c><00:04:57.120><c> the</c><00:04:57.280><c> whole</c><00:04:57.520><c> thing</c><00:04:57.759><c> in</c><00:04:57.919><c> a</c>
+
+00:04:57.990 --> 00:04:58.000 align:start position:0%
+essentially wrap the whole thing in a
+ 
+
+00:04:58.000 --> 00:05:00.070 align:start position:0%
+essentially wrap the whole thing in a
+try-catch<00:04:58.560><c> block</c><00:04:58.960><c> here</c><00:04:59.280><c> or</c><00:04:59.520><c> we</c><00:04:59.680><c> could</c><00:04:59.840><c> just</c>
+
+00:05:00.070 --> 00:05:00.080 align:start position:0%
+try-catch block here or we could just
+ 
+
+00:05:00.080 --> 00:05:02.550 align:start position:0%
+try-catch block here or we could just
+wrap<00:05:00.400><c> the</c><00:05:00.639><c> resolve</c><00:05:01.280><c> only</c><00:05:01.680><c> but</c><00:05:01.919><c> let's</c><00:05:02.160><c> wrap</c><00:05:02.400><c> the</c>
+
+00:05:02.550 --> 00:05:02.560 align:start position:0%
+wrap the resolve only but let's wrap the
+ 
+
+00:05:02.560 --> 00:05:03.830 align:start position:0%
+wrap the resolve only but let's wrap the
+whole<00:05:02.720><c> thing</c><00:05:02.880><c> so</c><00:05:03.120><c> we</c><00:05:03.199><c> have</c><00:05:03.360><c> some</c><00:05:03.520><c> kind</c><00:05:03.680><c> of</c>
+
+00:05:03.830 --> 00:05:03.840 align:start position:0%
+whole thing so we have some kind of
+ 
+
+00:05:03.840 --> 00:05:04.870 align:start position:0%
+whole thing so we have some kind of
+exception<00:05:04.320><c> handling</c>
+
+00:05:04.870 --> 00:05:04.880 align:start position:0%
+exception handling
+ 
+
+00:05:04.880 --> 00:05:07.110 align:start position:0%
+exception handling
+then<00:05:05.120><c> we</c><00:05:05.280><c> can</c><00:05:05.520><c> catch</c><00:05:06.000><c> either</c><00:05:06.479><c> just</c><00:05:06.720><c> the</c><00:05:06.880><c> route</c>
+
+00:05:07.110 --> 00:05:07.120 align:start position:0%
+then we can catch either just the route
+ 
+
+00:05:07.120 --> 00:05:08.230 align:start position:0%
+then we can catch either just the route
+not<00:05:07.360><c> found</c><00:05:07.680><c> exception</c>
+
+00:05:08.230 --> 00:05:08.240 align:start position:0%
+not found exception
+ 
+
+00:05:08.240 --> 00:05:10.230 align:start position:0%
+not found exception
+and<00:05:08.400><c> add</c><00:05:08.560><c> the</c><00:05:08.720><c> handling</c><00:05:09.199><c> for</c><00:05:09.360><c> that</c><00:05:09.600><c> or</c><00:05:09.840><c> we</c><00:05:10.000><c> can</c>
+
+00:05:10.230 --> 00:05:10.240 align:start position:0%
+and add the handling for that or we can
+ 
+
+00:05:10.240 --> 00:05:12.310 align:start position:0%
+and add the handling for that or we can
+catch<00:05:10.560><c> all</c><00:05:10.720><c> kinds</c><00:05:11.039><c> of</c><00:05:11.199><c> exceptions</c><00:05:11.840><c> and</c><00:05:12.000><c> then</c>
+
+00:05:12.310 --> 00:05:12.320 align:start position:0%
+catch all kinds of exceptions and then
+ 
+
+00:05:12.320 --> 00:05:14.070 align:start position:0%
+catch all kinds of exceptions and then
+render<00:05:12.800><c> some</c><00:05:13.039><c> sort</c><00:05:13.199><c> of</c><00:05:13.440><c> generic</c>
+
+00:05:14.070 --> 00:05:14.080 align:start position:0%
+render some sort of generic
+ 
+
+00:05:14.080 --> 00:05:16.230 align:start position:0%
+render some sort of generic
+error<00:05:14.479><c> view</c><00:05:14.880><c> for</c><00:05:15.039><c> now</c><00:05:15.360><c> though</c><00:05:15.600><c> i'm</c><00:05:15.759><c> just</c><00:05:16.000><c> going</c>
+
+00:05:16.230 --> 00:05:16.240 align:start position:0%
+error view for now though i'm just going
+ 
+
+00:05:16.240 --> 00:05:17.909 align:start position:0%
+error view for now though i'm just going
+to<00:05:16.400><c> worry</c><00:05:16.720><c> about</c><00:05:16.960><c> the</c><00:05:17.120><c> route</c><00:05:17.360><c> not</c><00:05:17.600><c> found</c>
+
+00:05:17.909 --> 00:05:17.919 align:start position:0%
+to worry about the route not found
+ 
+
+00:05:17.919 --> 00:05:18.550 align:start position:0%
+to worry about the route not found
+exception
+
+00:05:18.550 --> 00:05:18.560 align:start position:0%
+exception
+ 
+
+00:05:18.560 --> 00:05:20.629 align:start position:0%
+exception
+but<00:05:18.720><c> in</c><00:05:18.880><c> general</c><00:05:19.360><c> it's</c><00:05:19.520><c> better</c><00:05:19.840><c> to</c><00:05:20.160><c> catch</c><00:05:20.479><c> all</c>
+
+00:05:20.629 --> 00:05:20.639 align:start position:0%
+but in general it's better to catch all
+ 
+
+00:05:20.639 --> 00:05:21.990 align:start position:0%
+but in general it's better to catch all
+kinds<00:05:20.880><c> of</c><00:05:21.039><c> exceptions</c><00:05:21.680><c> and</c>
+
+00:05:21.990 --> 00:05:22.000 align:start position:0%
+kinds of exceptions and
+ 
+
+00:05:22.000 --> 00:05:24.550 align:start position:0%
+kinds of exceptions and
+have<00:05:22.320><c> proper</c><00:05:22.720><c> handling</c><00:05:23.280><c> for</c><00:05:23.520><c> them</c><00:05:23.840><c> so</c><00:05:24.080><c> for</c><00:05:24.320><c> now</c>
+
+00:05:24.550 --> 00:05:24.560 align:start position:0%
+have proper handling for them so for now
+ 
+
+00:05:24.560 --> 00:05:26.150 align:start position:0%
+have proper handling for them so for now
+we're<00:05:24.800><c> just</c><00:05:25.039><c> going</c><00:05:25.280><c> to</c><00:05:25.440><c> worry</c><00:05:25.680><c> about</c><00:05:26.000><c> the</c>
+
+00:05:26.150 --> 00:05:26.160 align:start position:0%
+we're just going to worry about the
+ 
+
+00:05:26.160 --> 00:05:27.749 align:start position:0%
+we're just going to worry about the
+route<00:05:26.479><c> not</c><00:05:26.720><c> found</c><00:05:27.120><c> exception</c>
+
+00:05:27.749 --> 00:05:27.759 align:start position:0%
+route not found exception
+ 
+
+00:05:27.759 --> 00:05:30.390 align:start position:0%
+route not found exception
+we'll<00:05:28.000><c> catch</c><00:05:28.400><c> that</c><00:05:29.120><c> and</c><00:05:29.360><c> let's</c><00:05:29.520><c> simply</c><00:05:29.919><c> echo</c>
+
+00:05:30.390 --> 00:05:30.400 align:start position:0%
+we'll catch that and let's simply echo
+ 
+
+00:05:30.400 --> 00:05:30.870 align:start position:0%
+we'll catch that and let's simply echo
+out<00:05:30.560><c> the</c>
+
+00:05:30.870 --> 00:05:30.880 align:start position:0%
+out the
+ 
+
+00:05:30.880 --> 00:05:33.110 align:start position:0%
+out the
+get<00:05:31.199><c> message</c><00:05:31.759><c> to</c><00:05:31.919><c> be</c><00:05:32.000><c> sure</c><00:05:32.320><c> that</c><00:05:32.560><c> it's</c><00:05:32.720><c> working</c>
+
+00:05:33.110 --> 00:05:33.120 align:start position:0%
+get message to be sure that it's working
+ 
+
+00:05:33.120 --> 00:05:35.110 align:start position:0%
+get message to be sure that it's working
+let's<00:05:33.360><c> refresh</c><00:05:33.759><c> the</c><00:05:33.919><c> page</c><00:05:34.320><c> and</c><00:05:34.479><c> sure</c><00:05:34.800><c> enough</c>
+
+00:05:35.110 --> 00:05:35.120 align:start position:0%
+let's refresh the page and sure enough
+ 
+
+00:05:35.120 --> 00:05:36.870 align:start position:0%
+let's refresh the page and sure enough
+we<00:05:35.199><c> don't</c><00:05:35.360><c> see</c><00:05:35.520><c> the</c><00:05:35.680><c> fatal</c><00:05:36.080><c> error</c><00:05:36.320><c> anymore</c><00:05:36.720><c> we</c>
+
+00:05:36.870 --> 00:05:36.880 align:start position:0%
+we don't see the fatal error anymore we
+ 
+
+00:05:36.880 --> 00:05:38.230 align:start position:0%
+we don't see the fatal error anymore we
+just<00:05:37.039><c> see</c><00:05:37.199><c> the</c><00:05:37.280><c> error</c><00:05:37.520><c> message</c>
+
+00:05:38.230 --> 00:05:38.240 align:start position:0%
+just see the error message
+ 
+
+00:05:38.240 --> 00:05:40.550 align:start position:0%
+just see the error message
+so<00:05:38.479><c> what</c><00:05:38.639><c> we</c><00:05:38.800><c> can</c><00:05:38.960><c> do</c><00:05:39.280><c> here</c><00:05:39.600><c> now</c><00:05:39.919><c> is</c><00:05:40.080><c> that</c><00:05:40.400><c> we</c>
+
+00:05:40.550 --> 00:05:40.560 align:start position:0%
+so what we can do here now is that we
+ 
+
+00:05:40.560 --> 00:05:42.870 align:start position:0%
+so what we can do here now is that we
+should<00:05:40.720><c> simply</c><00:05:41.199><c> render</c><00:05:41.600><c> some</c><00:05:41.840><c> kind</c><00:05:42.000><c> of</c><00:05:42.240><c> 404</c>
+
+00:05:42.870 --> 00:05:42.880 align:start position:0%
+should simply render some kind of 404
+ 
+
+00:05:42.880 --> 00:05:44.710 align:start position:0%
+should simply render some kind of 404
+page<00:05:43.360><c> right</c><00:05:43.600><c> so</c><00:05:43.759><c> let's</c><00:05:44.000><c> simply</c>
+
+00:05:44.710 --> 00:05:44.720 align:start position:0%
+page right so let's simply
+ 
+
+00:05:44.720 --> 00:05:47.749 align:start position:0%
+page right so let's simply
+echo<00:05:45.199><c> out</c><00:05:45.600><c> the</c><00:05:45.840><c> view</c><00:05:46.479><c> make</c><00:05:46.960><c> and</c><00:05:47.120><c> we'll</c><00:05:47.360><c> load</c><00:05:47.680><c> up</c>
+
+00:05:47.749 --> 00:05:47.759 align:start position:0%
+echo out the view make and we'll load up
+ 
+
+00:05:47.759 --> 00:05:48.629 align:start position:0%
+echo out the view make and we'll load up
+the<00:05:47.919><c> 404</c>
+
+00:05:48.629 --> 00:05:48.639 align:start position:0%
+the 404
+ 
+
+00:05:48.639 --> 00:05:51.110 align:start position:0%
+the 404
+page<00:05:49.120><c> from</c><00:05:49.280><c> the</c><00:05:49.600><c> error</c><00:05:50.080><c> directory</c><00:05:50.800><c> so</c><00:05:50.960><c> we'll</c>
+
+00:05:51.110 --> 00:05:51.120 align:start position:0%
+page from the error directory so we'll
+ 
+
+00:05:51.120 --> 00:05:52.790 align:start position:0%
+page from the error directory so we'll
+do<00:05:51.360><c> error</c><00:05:51.919><c> 404</c>
+
+00:05:52.790 --> 00:05:52.800 align:start position:0%
+do error 404
+ 
+
+00:05:52.800 --> 00:05:55.830 align:start position:0%
+do error 404
+and<00:05:52.880><c> now</c><00:05:53.120><c> we</c><00:05:53.280><c> need</c><00:05:53.520><c> to</c><00:05:53.680><c> create</c><00:05:54.520><c> 404.php</c><00:05:55.600><c> view</c>
+
+00:05:55.830 --> 00:05:55.840 align:start position:0%
+and now we need to create 404.php view
+ 
+
+00:05:55.840 --> 00:05:56.309 align:start position:0%
+and now we need to create 404.php view
+files
+
+00:05:56.309 --> 00:05:56.319 align:start position:0%
+files
+ 
+
+00:05:56.319 --> 00:05:59.029 align:start position:0%
+files
+so<00:05:56.479><c> let's</c><00:05:56.720><c> create</c><00:05:57.039><c> the</c><00:05:57.479><c> 404.php</c><00:05:58.479><c> within</c><00:05:58.800><c> the</c>
+
+00:05:59.029 --> 00:05:59.039 align:start position:0%
+so let's create the 404.php within the
+ 
+
+00:05:59.039 --> 00:06:00.070 align:start position:0%
+so let's create the 404.php within the
+error<00:05:59.360><c> directory</c>
+
+00:06:00.070 --> 00:06:00.080 align:start position:0%
+error directory
+ 
+
+00:06:00.080 --> 00:06:02.150 align:start position:0%
+error directory
+so<00:06:00.400><c> we'll</c><00:06:00.639><c> add</c><00:06:00.880><c> that</c><00:06:01.120><c> in</c><00:06:01.440><c> and</c><00:06:01.600><c> we're</c><00:06:01.840><c> simply</c>
+
+00:06:02.150 --> 00:06:02.160 align:start position:0%
+so we'll add that in and we're simply
+ 
+
+00:06:02.160 --> 00:06:03.510 align:start position:0%
+so we'll add that in and we're simply
+going<00:06:02.400><c> to</c><00:06:02.560><c> say</c><00:06:02.800><c> 404</c>
+
+00:06:03.510 --> 00:06:03.520 align:start position:0%
+going to say 404
+ 
+
+00:06:03.520 --> 00:06:06.070 align:start position:0%
+going to say 404
+page<00:06:04.160><c> not</c><00:06:04.479><c> found</c><00:06:04.960><c> here</c><00:06:05.280><c> now</c><00:06:05.440><c> i'm</c><00:06:05.520><c> not</c><00:06:05.680><c> going</c><00:06:05.919><c> to</c>
+
+00:06:06.070 --> 00:06:06.080 align:start position:0%
+page not found here now i'm not going to
+ 
+
+00:06:06.080 --> 00:06:08.469 align:start position:0%
+page not found here now i'm not going to
+implement<00:06:06.479><c> any</c><00:06:06.720><c> fancy</c><00:06:07.120><c> ui</c><00:06:07.600><c> here</c><00:06:08.000><c> because</c>
+
+00:06:08.469 --> 00:06:08.479 align:start position:0%
+implement any fancy ui here because
+ 
+
+00:06:08.479 --> 00:06:10.309 align:start position:0%
+implement any fancy ui here because
+that's<00:06:08.720><c> not</c><00:06:08.880><c> the</c><00:06:09.039><c> point</c><00:06:09.360><c> of</c><00:06:09.520><c> this</c><00:06:09.759><c> lesson</c><00:06:10.160><c> but</c>
+
+00:06:10.309 --> 00:06:10.319 align:start position:0%
+that's not the point of this lesson but
+ 
+
+00:06:10.319 --> 00:06:12.390 align:start position:0%
+that's not the point of this lesson but
+the<00:06:10.479><c> point</c><00:06:10.800><c> is</c><00:06:11.039><c> to</c><00:06:11.199><c> get</c><00:06:11.440><c> this</c><00:06:11.680><c> view</c><00:06:11.919><c> rendered</c>
+
+00:06:12.390 --> 00:06:12.400 align:start position:0%
+the point is to get this view rendered
+ 
+
+00:06:12.400 --> 00:06:15.029 align:start position:0%
+the point is to get this view rendered
+whenever<00:06:12.800><c> user</c><00:06:13.199><c> visits</c><00:06:13.680><c> a</c><00:06:13.840><c> non-existing</c><00:06:14.639><c> page</c>
+
+00:06:15.029 --> 00:06:15.039 align:start position:0%
+whenever user visits a non-existing page
+ 
+
+00:06:15.039 --> 00:06:16.710 align:start position:0%
+whenever user visits a non-existing page
+so<00:06:15.199><c> let's</c><00:06:15.440><c> close</c><00:06:15.680><c> that</c><00:06:15.919><c> out</c><00:06:16.240><c> and</c><00:06:16.479><c> let's</c>
+
+00:06:16.710 --> 00:06:16.720 align:start position:0%
+so let's close that out and let's
+ 
+
+00:06:16.720 --> 00:06:18.790 align:start position:0%
+so let's close that out and let's
+refresh<00:06:17.120><c> the</c><00:06:17.280><c> page</c><00:06:17.680><c> now</c><00:06:18.000><c> and</c><00:06:18.240><c> sure</c><00:06:18.479><c> enough</c>
+
+00:06:18.790 --> 00:06:18.800 align:start position:0%
+refresh the page now and sure enough
+ 
+
+00:06:18.800 --> 00:06:20.230 align:start position:0%
+refresh the page now and sure enough
+it's<00:06:19.039><c> rendering</c><00:06:19.600><c> the</c><00:06:19.680><c> page</c>
+
+00:06:20.230 --> 00:06:20.240 align:start position:0%
+it's rendering the page
+ 
+
+00:06:20.240 --> 00:06:22.550 align:start position:0%
+it's rendering the page
+the<00:06:20.400><c> problem</c><00:06:20.800><c> though</c><00:06:21.199><c> is</c><00:06:21.440><c> that</c><00:06:21.759><c> the</c><00:06:21.919><c> status</c><00:06:22.400><c> is</c>
+
+00:06:22.550 --> 00:06:22.560 align:start position:0%
+the problem though is that the status is
+ 
+
+00:06:22.560 --> 00:06:25.110 align:start position:0%
+the problem though is that the status is
+still<00:06:22.800><c> 200</c><00:06:23.360><c> okay</c><00:06:23.759><c> so</c><00:06:24.000><c> we</c><00:06:24.160><c> need</c><00:06:24.319><c> to</c><00:06:24.479><c> send</c><00:06:24.800><c> in</c><00:06:24.960><c> the</c>
+
+00:06:25.110 --> 00:06:25.120 align:start position:0%
+still 200 okay so we need to send in the
+ 
+
+00:06:25.120 --> 00:06:26.870 align:start position:0%
+still 200 okay so we need to send in the
+header<00:06:25.440><c> with</c><00:06:25.600><c> the</c><00:06:25.759><c> proper</c><00:06:26.080><c> status</c><00:06:26.479><c> code</c><00:06:26.720><c> we</c>
+
+00:06:26.870 --> 00:06:26.880 align:start position:0%
+header with the proper status code we
+ 
+
+00:06:26.880 --> 00:06:29.270 align:start position:0%
+header with the proper status code we
+can<00:06:27.039><c> send</c><00:06:27.360><c> headers</c><00:06:27.759><c> in</c><00:06:27.919><c> php</c><00:06:28.400><c> using</c><00:06:28.720><c> the</c><00:06:28.880><c> header</c>
+
+00:06:29.270 --> 00:06:29.280 align:start position:0%
+can send headers in php using the header
+ 
+
+00:06:29.280 --> 00:06:29.749 align:start position:0%
+can send headers in php using the header
+function
+
+00:06:29.749 --> 00:06:29.759 align:start position:0%
+function
+ 
+
+00:06:29.759 --> 00:06:33.029 align:start position:0%
+function
+we<00:06:29.919><c> can</c><00:06:30.080><c> do</c><00:06:30.319><c> http</c><00:06:31.280><c> slash</c><00:06:31.919><c> 1.1</c>
+
+00:06:33.029 --> 00:06:33.039 align:start position:0%
+we can do http slash 1.1
+ 
+
+00:06:33.039 --> 00:06:37.110 align:start position:0%
+we can do http slash 1.1
+404<00:06:34.080><c> not</c><00:06:34.479><c> found</c><00:06:35.520><c> and</c><00:06:35.759><c> i'm</c><00:06:35.919><c> hard</c><00:06:36.240><c> coding</c><00:06:36.720><c> the</c>
+
+00:06:37.110 --> 00:06:37.120 align:start position:0%
+404 not found and i'm hard coding the
+ 
+
+00:06:37.120 --> 00:06:39.749 align:start position:0%
+404 not found and i'm hard coding the
+protocol<00:06:37.600><c> version</c><00:06:38.080><c> number</c><00:06:38.479><c> here</c><00:06:38.880><c> with</c><00:06:39.120><c> http</c>
+
+00:06:39.749 --> 00:06:39.759 align:start position:0%
+protocol version number here with http
+ 
+
+00:06:39.759 --> 00:06:42.070 align:start position:0%
+protocol version number here with http
+1.1<00:06:40.479><c> but</c><00:06:40.639><c> we</c><00:06:40.800><c> don't</c><00:06:40.960><c> need</c><00:06:41.120><c> to</c><00:06:41.280><c> hard</c><00:06:41.520><c> code</c><00:06:41.759><c> it</c><00:06:41.919><c> we</c>
+
+00:06:42.070 --> 00:06:42.080 align:start position:0%
+1.1 but we don't need to hard code it we
+ 
+
+00:06:42.080 --> 00:06:42.629 align:start position:0%
+1.1 but we don't need to hard code it we
+could<00:06:42.319><c> use</c>
+
+00:06:42.629 --> 00:06:42.639 align:start position:0%
+could use
+ 
+
+00:06:42.639 --> 00:06:44.629 align:start position:0%
+could use
+server<00:06:43.039><c> super</c><00:06:43.360><c> global</c><00:06:43.759><c> to</c><00:06:44.000><c> access</c><00:06:44.479><c> the</c>
+
+00:06:44.629 --> 00:06:44.639 align:start position:0%
+server super global to access the
+ 
+
+00:06:44.639 --> 00:06:46.550 align:start position:0%
+server super global to access the
+protocol<00:06:45.199><c> version</c><00:06:45.520><c> but</c><00:06:45.759><c> for</c><00:06:45.919><c> now</c><00:06:46.160><c> we'll</c><00:06:46.319><c> just</c>
+
+00:06:46.550 --> 00:06:46.560 align:start position:0%
+protocol version but for now we'll just
+ 
+
+00:06:46.560 --> 00:06:48.710 align:start position:0%
+protocol version but for now we'll just
+leave<00:06:46.800><c> it</c><00:06:46.960><c> as</c><00:06:47.120><c> is</c><00:06:47.440><c> let's</c><00:06:47.680><c> refresh</c><00:06:48.080><c> the</c><00:06:48.319><c> page</c>
+
+00:06:48.710 --> 00:06:48.720 align:start position:0%
+leave it as is let's refresh the page
+ 
+
+00:06:48.720 --> 00:06:51.350 align:start position:0%
+leave it as is let's refresh the page
+and<00:06:48.960><c> sure</c><00:06:49.280><c> enough</c><00:06:49.759><c> we're</c><00:06:50.080><c> getting</c><00:06:50.479><c> 404</c><00:06:51.120><c> not</c>
+
+00:06:51.350 --> 00:06:51.360 align:start position:0%
+and sure enough we're getting 404 not
+ 
+
+00:06:51.360 --> 00:06:53.430 align:start position:0%
+and sure enough we're getting 404 not
+found<00:06:51.759><c> as</c><00:06:52.000><c> the</c><00:06:52.080><c> response</c><00:06:52.639><c> code</c><00:06:53.039><c> and</c><00:06:53.199><c> we're</c>
+
+00:06:53.430 --> 00:06:53.440 align:start position:0%
+found as the response code and we're
+ 
+
+00:06:53.440 --> 00:06:55.990 align:start position:0%
+found as the response code and we're
+also<00:06:53.759><c> rendering</c><00:06:54.400><c> our</c><00:06:54.639><c> custom</c><00:06:55.199><c> error</c><00:06:55.520><c> page</c>
+
+00:06:55.990 --> 00:06:56.000 align:start position:0%
+also rendering our custom error page
+ 
+
+00:06:56.000 --> 00:06:57.909 align:start position:0%
+also rendering our custom error page
+there<00:06:56.160><c> is</c><00:06:56.319><c> also</c><00:06:56.560><c> an</c><00:06:56.720><c> easier</c><00:06:57.039><c> way</c><00:06:57.199><c> to</c><00:06:57.360><c> send</c><00:06:57.680><c> in</c>
+
+00:06:57.909 --> 00:06:57.919 align:start position:0%
+there is also an easier way to send in
+ 
+
+00:06:57.919 --> 00:07:00.150 align:start position:0%
+there is also an easier way to send in
+proper<00:06:58.319><c> status</c><00:06:58.720><c> code</c><00:06:59.039><c> header</c><00:06:59.360><c> and</c><00:06:59.520><c> that</c><00:06:59.759><c> is</c><00:06:59.919><c> by</c>
+
+00:07:00.150 --> 00:07:00.160 align:start position:0%
+proper status code header and that is by
+ 
+
+00:07:00.160 --> 00:07:00.870 align:start position:0%
+proper status code header and that is by
+using
+
+00:07:00.870 --> 00:07:00.880 align:start position:0%
+using
+ 
+
+00:07:00.880 --> 00:07:04.070 align:start position:0%
+using
+http<00:07:01.840><c> response</c><00:07:02.720><c> code</c><00:07:03.120><c> and</c><00:07:03.360><c> specify</c><00:07:03.919><c> the</c>
+
+00:07:04.070 --> 00:07:04.080 align:start position:0%
+http response code and specify the
+ 
+
+00:07:04.080 --> 00:07:05.029 align:start position:0%
+http response code and specify the
+response<00:07:04.560><c> code</c>
+
+00:07:05.029 --> 00:07:05.039 align:start position:0%
+response code
+ 
+
+00:07:05.039 --> 00:07:07.350 align:start position:0%
+response code
+we<00:07:05.199><c> can</c><00:07:05.360><c> comment</c><00:07:05.759><c> this</c><00:07:06.000><c> out</c><00:07:06.319><c> refresh</c><00:07:06.720><c> the</c><00:07:06.880><c> page</c>
+
+00:07:07.350 --> 00:07:07.360 align:start position:0%
+we can comment this out refresh the page
+ 
+
+00:07:07.360 --> 00:07:09.350 align:start position:0%
+we can comment this out refresh the page
+and<00:07:07.520><c> it</c><00:07:07.680><c> still</c><00:07:08.000><c> sends</c><00:07:08.319><c> in</c><00:07:08.400><c> the</c><00:07:08.639><c> 404.</c>
+
+00:07:09.350 --> 00:07:09.360 align:start position:0%
+and it still sends in the 404.
+ 
+
+00:07:09.360 --> 00:07:11.990 align:start position:0%
+and it still sends in the 404.
+do<00:07:09.599><c> note</c><00:07:09.919><c> that</c><00:07:10.160><c> headers</c><00:07:10.639><c> must</c><00:07:10.960><c> be</c><00:07:11.199><c> sent</c><00:07:11.599><c> before</c>
+
+00:07:11.990 --> 00:07:12.000 align:start position:0%
+do note that headers must be sent before
+ 
+
+00:07:12.000 --> 00:07:13.350 align:start position:0%
+do note that headers must be sent before
+any<00:07:12.319><c> output</c><00:07:12.800><c> is</c><00:07:12.960><c> sent</c>
+
+00:07:13.350 --> 00:07:13.360 align:start position:0%
+any output is sent
+ 
+
+00:07:13.360 --> 00:07:15.350 align:start position:0%
+any output is sent
+remember<00:07:13.759><c> that</c><00:07:14.000><c> headers</c><00:07:14.400><c> already</c><00:07:14.800><c> sent</c><00:07:15.120><c> error</c>
+
+00:07:15.350 --> 00:07:15.360 align:start position:0%
+remember that headers already sent error
+ 
+
+00:07:15.360 --> 00:07:16.790 align:start position:0%
+remember that headers already sent error
+that<00:07:15.520><c> we</c><00:07:15.759><c> got</c><00:07:16.080><c> within</c><00:07:16.479><c> the</c>
+
+00:07:16.790 --> 00:07:16.800 align:start position:0%
+that we got within the
+ 
+
+00:07:16.800 --> 00:07:18.550 align:start position:0%
+that we got within the
+cookies<00:07:17.199><c> and</c><00:07:17.360><c> sessions</c><00:07:17.759><c> lesson</c><00:07:18.160><c> so</c><00:07:18.319><c> that's</c>
+
+00:07:18.550 --> 00:07:18.560 align:start position:0%
+cookies and sessions lesson so that's
+ 
+
+00:07:18.560 --> 00:07:20.230 align:start position:0%
+cookies and sessions lesson so that's
+the<00:07:18.720><c> same</c><00:07:18.960><c> problem</c><00:07:19.280><c> that</c><00:07:19.440><c> we</c><00:07:19.599><c> would</c><00:07:19.840><c> face</c>
+
+00:07:20.230 --> 00:07:20.240 align:start position:0%
+the same problem that we would face
+ 
+
+00:07:20.240 --> 00:07:22.710 align:start position:0%
+the same problem that we would face
+if<00:07:20.400><c> we</c><00:07:20.560><c> were</c><00:07:20.720><c> to</c><00:07:20.960><c> send</c><00:07:21.280><c> in</c><00:07:21.520><c> headers</c><00:07:22.080><c> after</c><00:07:22.560><c> the</c>
+
+00:07:22.710 --> 00:07:22.720 align:start position:0%
+if we were to send in headers after the
+ 
+
+00:07:22.720 --> 00:07:23.350 align:start position:0%
+if we were to send in headers after the
+output
+
+00:07:23.350 --> 00:07:23.360 align:start position:0%
+output
+ 
+
+00:07:23.360 --> 00:07:25.430 align:start position:0%
+output
+though<00:07:23.599><c> the</c><00:07:23.840><c> output</c><00:07:24.240><c> buffering</c><00:07:24.800><c> fixes</c><00:07:25.199><c> that</c>
+
+00:07:25.430 --> 00:07:25.440 align:start position:0%
+though the output buffering fixes that
+ 
+
+00:07:25.440 --> 00:07:27.510 align:start position:0%
+though the output buffering fixes that
+and<00:07:25.599><c> we</c><00:07:25.759><c> covered</c><00:07:26.080><c> that</c><00:07:26.319><c> in</c><00:07:26.479><c> that</c><00:07:26.720><c> lesson</c><00:07:27.039><c> so</c><00:07:27.280><c> go</c>
+
+00:07:27.510 --> 00:07:27.520 align:start position:0%
+and we covered that in that lesson so go
+ 
+
+00:07:27.520 --> 00:07:29.029 align:start position:0%
+and we covered that in that lesson so go
+back<00:07:27.680><c> to</c><00:07:27.840><c> that</c><00:07:28.000><c> lesson</c><00:07:28.400><c> and</c><00:07:28.479><c> watch</c><00:07:28.800><c> it</c><00:07:28.960><c> if</c>
+
+00:07:29.029 --> 00:07:29.039 align:start position:0%
+back to that lesson and watch it if
+ 
+
+00:07:29.039 --> 00:07:30.629 align:start position:0%
+back to that lesson and watch it if
+you're<00:07:29.199><c> not</c><00:07:29.440><c> sure</c><00:07:29.680><c> what</c><00:07:29.840><c> i'm</c><00:07:30.000><c> talking</c><00:07:30.240><c> about</c>
+
+00:07:30.629 --> 00:07:30.639 align:start position:0%
+you're not sure what i'm talking about
+ 
+
+00:07:30.639 --> 00:07:32.309 align:start position:0%
+you're not sure what i'm talking about
+in<00:07:30.800><c> addition</c><00:07:31.120><c> to</c><00:07:31.360><c> output</c><00:07:31.680><c> buffering</c><00:07:32.160><c> to</c>
+
+00:07:32.309 --> 00:07:32.319 align:start position:0%
+in addition to output buffering to
+ 
+
+00:07:32.319 --> 00:07:34.469 align:start position:0%
+in addition to output buffering to
+handle<00:07:32.800><c> with</c><00:07:33.039><c> such</c><00:07:33.360><c> errors</c><00:07:33.840><c> you</c><00:07:33.919><c> could</c><00:07:34.160><c> also</c>
+
+00:07:34.469 --> 00:07:34.479 align:start position:0%
+handle with such errors you could also
+ 
+
+00:07:34.479 --> 00:07:34.790 align:start position:0%
+handle with such errors you could also
+use
+
+00:07:34.790 --> 00:07:34.800 align:start position:0%
+use
+ 
+
+00:07:34.800 --> 00:07:36.870 align:start position:0%
+use
+headers<00:07:35.280><c> underscore</c><00:07:35.840><c> send</c><00:07:36.160><c> function</c><00:07:36.720><c> to</c>
+
+00:07:36.870 --> 00:07:36.880 align:start position:0%
+headers underscore send function to
+ 
+
+00:07:36.880 --> 00:07:38.629 align:start position:0%
+headers underscore send function to
+check<00:07:37.120><c> if</c><00:07:37.280><c> the</c><00:07:37.360><c> headers</c><00:07:37.680><c> were</c><00:07:37.919><c> already</c><00:07:38.319><c> sent</c>
+
+00:07:38.629 --> 00:07:38.639 align:start position:0%
+check if the headers were already sent
+ 
+
+00:07:38.639 --> 00:07:39.990 align:start position:0%
+check if the headers were already sent
+before<00:07:39.039><c> sending</c><00:07:39.440><c> headers</c>
+
+00:07:39.990 --> 00:07:40.000 align:start position:0%
+before sending headers
+ 
+
+00:07:40.000 --> 00:07:42.309 align:start position:0%
+before sending headers
+so<00:07:40.160><c> we</c><00:07:40.319><c> got</c><00:07:40.560><c> the</c><00:07:40.720><c> 404</c><00:07:41.280><c> page</c><00:07:41.599><c> working</c><00:07:42.080><c> let</c><00:07:42.240><c> me</c>
+
+00:07:42.309 --> 00:07:42.319 align:start position:0%
+so we got the 404 page working let me
+ 
+
+00:07:42.319 --> 00:07:44.390 align:start position:0%
+so we got the 404 page working let me
+get<00:07:42.479><c> rid</c><00:07:42.720><c> of</c><00:07:42.880><c> this</c><00:07:43.199><c> and</c><00:07:43.360><c> let's</c><00:07:43.599><c> work</c><00:07:43.840><c> on</c><00:07:44.000><c> a</c><00:07:44.080><c> few</c>
+
+00:07:44.390 --> 00:07:44.400 align:start position:0%
+get rid of this and let's work on a few
+ 
+
+00:07:44.400 --> 00:07:45.270 align:start position:0%
+get rid of this and let's work on a few
+of<00:07:44.479><c> the</c><00:07:44.720><c> other</c>
+
+00:07:45.270 --> 00:07:45.280 align:start position:0%
+of the other
+ 
+
+00:07:45.280 --> 00:07:47.430 align:start position:0%
+of the other
+headers<00:07:45.759><c> if</c><00:07:45.919><c> we</c><00:07:46.080><c> go</c><00:07:46.240><c> to</c><00:07:46.400><c> the</c><00:07:46.560><c> home</c><00:07:46.800><c> controller</c>
+
+00:07:47.430 --> 00:07:47.440 align:start position:0%
+headers if we go to the home controller
+ 
+
+00:07:47.440 --> 00:07:49.270 align:start position:0%
+headers if we go to the home controller
+we<00:07:47.599><c> have</c><00:07:47.759><c> this</c><00:07:48.000><c> upload</c><00:07:48.479><c> method</c><00:07:48.879><c> here</c>
+
+00:07:49.270 --> 00:07:49.280 align:start position:0%
+we have this upload method here
+ 
+
+00:07:49.280 --> 00:07:51.350 align:start position:0%
+we have this upload method here
+where<00:07:49.520><c> we're</c><00:07:49.840><c> uploading</c><00:07:50.319><c> the</c><00:07:50.479><c> file</c><00:07:50.960><c> and</c><00:07:51.120><c> then</c>
+
+00:07:51.350 --> 00:07:51.360 align:start position:0%
+where we're uploading the file and then
+ 
+
+00:07:51.360 --> 00:07:53.350 align:start position:0%
+where we're uploading the file and then
+we're<00:07:51.599><c> simply</c><00:07:52.160><c> var</c><00:07:52.479><c> dumping</c><00:07:52.879><c> something</c>
+
+00:07:53.350 --> 00:07:53.360 align:start position:0%
+we're simply var dumping something
+ 
+
+00:07:53.360 --> 00:07:54.869 align:start position:0%
+we're simply var dumping something
+instead<00:07:53.759><c> of</c><00:07:53.919><c> our</c><00:07:54.080><c> dump</c><00:07:54.319><c> let's</c><00:07:54.560><c> simply</c>
+
+00:07:54.869 --> 00:07:54.879 align:start position:0%
+instead of our dump let's simply
+ 
+
+00:07:54.879 --> 00:07:57.270 align:start position:0%
+instead of our dump let's simply
+redirect<00:07:55.520><c> the</c><00:07:55.599><c> user</c><00:07:56.000><c> back</c><00:07:56.240><c> to</c><00:07:56.319><c> the</c><00:07:56.479><c> home</c><00:07:56.800><c> page</c>
+
+00:07:57.270 --> 00:07:57.280 align:start position:0%
+redirect the user back to the home page
+ 
+
+00:07:57.280 --> 00:07:59.510 align:start position:0%
+redirect the user back to the home page
+indicating<00:07:57.919><c> that</c><00:07:58.080><c> the</c><00:07:58.240><c> file</c><00:07:58.560><c> was</c><00:07:58.800><c> uploaded</c><00:07:59.360><c> we</c>
+
+00:07:59.510 --> 00:07:59.520 align:start position:0%
+indicating that the file was uploaded we
+ 
+
+00:07:59.520 --> 00:08:01.670 align:start position:0%
+indicating that the file was uploaded we
+can<00:07:59.759><c> use</c><00:08:00.000><c> the</c><00:08:00.160><c> location</c><00:08:00.720><c> header</c><00:08:01.120><c> for</c><00:08:01.280><c> that</c><00:08:01.520><c> so</c>
+
+00:08:01.670 --> 00:08:01.680 align:start position:0%
+can use the location header for that so
+ 
+
+00:08:01.680 --> 00:08:02.950 align:start position:0%
+can use the location header for that so
+we<00:08:01.840><c> can</c><00:08:02.000><c> do</c><00:08:02.240><c> header</c>
+
+00:08:02.950 --> 00:08:02.960 align:start position:0%
+we can do header
+ 
+
+00:08:02.960 --> 00:08:05.749 align:start position:0%
+we can do header
+location<00:08:03.919><c> and</c><00:08:04.160><c> simply</c><00:08:04.560><c> specify</c><00:08:05.120><c> the</c><00:08:05.280><c> url</c>
+
+00:08:05.749 --> 00:08:05.759 align:start position:0%
+location and simply specify the url
+ 
+
+00:08:05.759 --> 00:08:08.070 align:start position:0%
+location and simply specify the url
+where<00:08:05.919><c> we</c><00:08:06.160><c> want</c><00:08:06.319><c> to</c><00:08:06.479><c> redirect</c><00:08:07.039><c> the</c><00:08:07.120><c> user</c><00:08:07.599><c> to</c><00:08:07.840><c> so</c>
+
+00:08:08.070 --> 00:08:08.080 align:start position:0%
+where we want to redirect the user to so
+ 
+
+00:08:08.080 --> 00:08:10.070 align:start position:0%
+where we want to redirect the user to so
+in<00:08:08.160><c> this</c><00:08:08.319><c> case</c><00:08:08.560><c> we're</c><00:08:08.720><c> redirecting</c><00:08:09.440><c> user</c><00:08:09.919><c> to</c>
+
+00:08:10.070 --> 00:08:10.080 align:start position:0%
+in this case we're redirecting user to
+ 
+
+00:08:10.080 --> 00:08:12.230 align:start position:0%
+in this case we're redirecting user to
+the<00:08:10.240><c> home</c><00:08:10.479><c> page</c><00:08:10.879><c> you</c><00:08:11.120><c> might</c><00:08:11.360><c> want</c><00:08:11.520><c> to</c><00:08:11.680><c> redirect</c>
+
+00:08:12.230 --> 00:08:12.240 align:start position:0%
+the home page you might want to redirect
+ 
+
+00:08:12.240 --> 00:08:14.150 align:start position:0%
+the home page you might want to redirect
+them<00:08:12.400><c> to</c><00:08:12.639><c> some</c><00:08:12.800><c> kind</c><00:08:12.960><c> of</c><00:08:13.120><c> success</c><00:08:13.599><c> page</c><00:08:14.000><c> but</c>
+
+00:08:14.150 --> 00:08:14.160 align:start position:0%
+them to some kind of success page but
+ 
+
+00:08:14.160 --> 00:08:15.749 align:start position:0%
+them to some kind of success page but
+we're<00:08:14.319><c> not</c><00:08:14.560><c> going</c><00:08:14.720><c> to</c><00:08:14.800><c> do</c><00:08:14.960><c> that</c><00:08:15.199><c> for</c><00:08:15.360><c> now</c><00:08:15.599><c> now</c>
+
+00:08:15.749 --> 00:08:15.759 align:start position:0%
+we're not going to do that for now now
+ 
+
+00:08:15.759 --> 00:08:17.189 align:start position:0%
+we're not going to do that for now now
+let's<00:08:16.000><c> go</c><00:08:16.240><c> to</c><00:08:16.479><c> home</c><00:08:16.720><c> page</c>
+
+00:08:17.189 --> 00:08:17.199 align:start position:0%
+let's go to home page
+ 
+
+00:08:17.199 --> 00:08:19.430 align:start position:0%
+let's go to home page
+and<00:08:17.360><c> let's</c><00:08:17.599><c> upload</c><00:08:18.160><c> some</c><00:08:18.400><c> file</c><00:08:18.800><c> and</c><00:08:18.960><c> let's</c><00:08:19.199><c> hit</c>
+
+00:08:19.430 --> 00:08:19.440 align:start position:0%
+and let's upload some file and let's hit
+ 
+
+00:08:19.440 --> 00:08:21.270 align:start position:0%
+and let's upload some file and let's hit
+upload<00:08:20.000><c> and</c><00:08:20.240><c> sure</c><00:08:20.479><c> enough</c><00:08:20.879><c> we</c><00:08:21.039><c> were</c>
+
+00:08:21.270 --> 00:08:21.280 align:start position:0%
+upload and sure enough we were
+ 
+
+00:08:21.280 --> 00:08:23.110 align:start position:0%
+upload and sure enough we were
+redirected<00:08:22.080><c> to</c><00:08:22.240><c> the</c><00:08:22.400><c> home</c><00:08:22.639><c> page</c>
+
+00:08:23.110 --> 00:08:23.120 align:start position:0%
+redirected to the home page
+ 
+
+00:08:23.120 --> 00:08:25.830 align:start position:0%
+redirected to the home page
+and<00:08:23.280><c> as</c><00:08:23.440><c> you</c><00:08:23.680><c> notice</c><00:08:24.080><c> the</c><00:08:24.319><c> status</c><00:08:24.800><c> code</c><00:08:25.280><c> is</c><00:08:25.440><c> now</c>
+
+00:08:25.830 --> 00:08:25.840 align:start position:0%
+and as you notice the status code is now
+ 
+
+00:08:25.840 --> 00:08:26.629 align:start position:0%
+and as you notice the status code is now
+302
+
+00:08:26.629 --> 00:08:26.639 align:start position:0%
+302
+ 
+
+00:08:26.639 --> 00:08:28.950 align:start position:0%
+302
+and<00:08:26.800><c> not</c><00:08:27.039><c> 200</c><00:08:27.599><c> and</c><00:08:27.759><c> as</c><00:08:27.919><c> you</c><00:08:28.080><c> remember</c><00:08:28.479><c> 300</c>
+
+00:08:28.950 --> 00:08:28.960 align:start position:0%
+and not 200 and as you remember 300
+ 
+
+00:08:28.960 --> 00:08:29.749 align:start position:0%
+and not 200 and as you remember 300
+statuses
+
+00:08:29.749 --> 00:08:29.759 align:start position:0%
+statuses
+ 
+
+00:08:29.759 --> 00:08:32.630 align:start position:0%
+statuses
+are<00:08:30.080><c> redirect</c><00:08:30.720><c> statuses</c><00:08:31.520><c> if</c><00:08:31.680><c> i</c><00:08:31.840><c> open</c><00:08:32.240><c> up</c><00:08:32.399><c> the</c>
+
+00:08:32.630 --> 00:08:32.640 align:start position:0%
+are redirect statuses if i open up the
+ 
+
+00:08:32.640 --> 00:08:35.029 align:start position:0%
+are redirect statuses if i open up the
+storage<00:08:33.039><c> directory</c><00:08:33.760><c> here</c><00:08:34.080><c> we</c><00:08:34.320><c> see</c><00:08:34.479><c> that</c><00:08:34.800><c> file</c>
+
+00:08:35.029 --> 00:08:35.039 align:start position:0%
+storage directory here we see that file
+ 
+
+00:08:35.039 --> 00:08:36.550 align:start position:0%
+storage directory here we see that file
+was<00:08:35.279><c> uploaded</c><00:08:35.680><c> successfully</c>
+
+00:08:36.550 --> 00:08:36.560 align:start position:0%
+was uploaded successfully
+ 
+
+00:08:36.560 --> 00:08:38.310 align:start position:0%
+was uploaded successfully
+the<00:08:36.719><c> header</c><00:08:37.039><c> function</c><00:08:37.519><c> accepts</c><00:08:38.080><c> two</c>
+
+00:08:38.310 --> 00:08:38.320 align:start position:0%
+the header function accepts two
+ 
+
+00:08:38.320 --> 00:08:41.029 align:start position:0%
+the header function accepts two
+additional<00:08:39.039><c> optional</c><00:08:39.839><c> arguments</c><00:08:40.479><c> and</c><00:08:40.719><c> one</c>
+
+00:08:41.029 --> 00:08:41.039 align:start position:0%
+additional optional arguments and one
+ 
+
+00:08:41.039 --> 00:08:43.589 align:start position:0%
+additional optional arguments and one
+is<00:08:41.519><c> replace</c><00:08:42.159><c> and</c><00:08:42.240><c> the</c><00:08:42.399><c> other</c><00:08:42.560><c> one</c><00:08:42.800><c> is</c><00:08:42.959><c> response</c>
+
+00:08:43.589 --> 00:08:43.599 align:start position:0%
+is replace and the other one is response
+ 
+
+00:08:43.599 --> 00:08:45.430 align:start position:0%
+is replace and the other one is response
+code<00:08:44.000><c> so</c><00:08:44.159><c> when</c><00:08:44.320><c> sending</c><00:08:44.720><c> headers</c><00:08:45.120><c> you</c><00:08:45.279><c> could</c>
+
+00:08:45.430 --> 00:08:45.440 align:start position:0%
+code so when sending headers you could
+ 
+
+00:08:45.440 --> 00:08:47.350 align:start position:0%
+code so when sending headers you could
+actually<00:08:45.760><c> specify</c><00:08:46.320><c> the</c><00:08:46.480><c> response</c><00:08:46.959><c> code</c><00:08:47.200><c> to</c>
+
+00:08:47.350 --> 00:08:47.360 align:start position:0%
+actually specify the response code to
+ 
+
+00:08:47.360 --> 00:08:49.269 align:start position:0%
+actually specify the response code to
+accompany<00:08:48.000><c> that</c><00:08:48.240><c> header</c><00:08:48.640><c> and</c><00:08:48.800><c> the</c><00:08:48.880><c> second</c>
+
+00:08:49.269 --> 00:08:49.279 align:start position:0%
+accompany that header and the second
+ 
+
+00:08:49.279 --> 00:08:51.430 align:start position:0%
+accompany that header and the second
+argument<00:08:49.760><c> when</c><00:08:50.000><c> set</c><00:08:50.240><c> to</c><00:08:50.399><c> true</c><00:08:50.800><c> it's</c><00:08:51.040><c> going</c><00:08:51.279><c> to</c>
+
+00:08:51.430 --> 00:08:51.440 align:start position:0%
+argument when set to true it's going to
+ 
+
+00:08:51.440 --> 00:08:52.230 align:start position:0%
+argument when set to true it's going to
+replace
+
+00:08:52.230 --> 00:08:52.240 align:start position:0%
+replace
+ 
+
+00:08:52.240 --> 00:08:54.310 align:start position:0%
+replace
+the<00:08:52.480><c> previous</c><00:08:52.959><c> similar</c><00:08:53.519><c> header</c><00:08:53.839><c> but</c><00:08:54.080><c> you're</c>
+
+00:08:54.310 --> 00:08:54.320 align:start position:0%
+the previous similar header but you're
+ 
+
+00:08:54.320 --> 00:08:56.550 align:start position:0%
+the previous similar header but you're
+able<00:08:54.560><c> to</c><00:08:54.800><c> pass</c><00:08:55.120><c> in</c><00:08:55.360><c> false</c><00:08:55.839><c> which</c><00:08:56.080><c> will</c><00:08:56.240><c> allow</c>
+
+00:08:56.550 --> 00:08:56.560 align:start position:0%
+able to pass in false which will allow
+ 
+
+00:08:56.560 --> 00:08:58.550 align:start position:0%
+able to pass in false which will allow
+you<00:08:56.720><c> to</c><00:08:56.959><c> send</c><00:08:57.279><c> the</c><00:08:57.440><c> same</c><00:08:57.760><c> type</c><00:08:58.000><c> of</c><00:08:58.160><c> header</c>
+
+00:08:58.550 --> 00:08:58.560 align:start position:0%
+you to send the same type of header
+ 
+
+00:08:58.560 --> 00:08:59.509 align:start position:0%
+you to send the same type of header
+multiple<00:08:59.040><c> times</c>
+
+00:08:59.509 --> 00:08:59.519 align:start position:0%
+multiple times
+ 
+
+00:08:59.519 --> 00:09:01.190 align:start position:0%
+multiple times
+all<00:08:59.680><c> right</c><00:08:59.839><c> let's</c><00:09:00.000><c> do</c><00:09:00.160><c> one</c><00:09:00.399><c> more</c><00:09:00.640><c> header</c><00:09:00.959><c> let's</c>
+
+00:09:01.190 --> 00:09:01.200 align:start position:0%
+all right let's do one more header let's
+ 
+
+00:09:01.200 --> 00:09:03.430 align:start position:0%
+all right let's do one more header let's
+say<00:09:01.360><c> that</c><00:09:01.680><c> after</c><00:09:02.000><c> we've</c><00:09:02.320><c> uploaded</c><00:09:02.800><c> this</c><00:09:03.040><c> file</c>
+
+00:09:03.430 --> 00:09:03.440 align:start position:0%
+say that after we've uploaded this file
+ 
+
+00:09:03.440 --> 00:09:05.509 align:start position:0%
+say that after we've uploaded this file
+we<00:09:03.680><c> want</c><00:09:03.920><c> to</c><00:09:04.080><c> download</c><00:09:04.640><c> the</c><00:09:04.800><c> file</c><00:09:05.200><c> and</c><00:09:05.360><c> for</c>
+
+00:09:05.509 --> 00:09:05.519 align:start position:0%
+we want to download the file and for
+ 
+
+00:09:05.519 --> 00:09:07.190 align:start position:0%
+we want to download the file and for
+this<00:09:05.760><c> example</c><00:09:06.160><c> i'm</c><00:09:06.320><c> going</c><00:09:06.560><c> to</c><00:09:06.720><c> assume</c><00:09:07.040><c> that</c>
+
+00:09:07.190 --> 00:09:07.200 align:start position:0%
+this example i'm going to assume that
+ 
+
+00:09:07.200 --> 00:09:09.269 align:start position:0%
+this example i'm going to assume that
+the<00:09:07.360><c> file</c><00:09:07.600><c> we're</c><00:09:07.839><c> downloading</c><00:09:08.480><c> is</c><00:09:08.640><c> pdf</c><00:09:09.120><c> so</c>
+
+00:09:09.269 --> 00:09:09.279 align:start position:0%
+the file we're downloading is pdf so
+ 
+
+00:09:09.279 --> 00:09:10.949 align:start position:0%
+the file we're downloading is pdf so
+that<00:09:09.440><c> i</c><00:09:09.600><c> could</c><00:09:09.760><c> demonstrate</c><00:09:10.399><c> and</c><00:09:10.560><c> i'm</c><00:09:10.720><c> also</c>
+
+00:09:10.949 --> 00:09:10.959 align:start position:0%
+that i could demonstrate and i'm also
+ 
+
+00:09:10.959 --> 00:09:12.870 align:start position:0%
+that i could demonstrate and i'm also
+going<00:09:11.200><c> to</c><00:09:11.360><c> hard</c><00:09:11.600><c> code</c><00:09:11.839><c> the</c><00:09:12.000><c> name</c><00:09:12.240><c> of</c><00:09:12.320><c> this</c><00:09:12.560><c> file</c>
+
+00:09:12.870 --> 00:09:12.880 align:start position:0%
+going to hard code the name of this file
+ 
+
+00:09:12.880 --> 00:09:14.230 align:start position:0%
+going to hard code the name of this file
+so<00:09:13.040><c> first</c><00:09:13.279><c> thing</c><00:09:13.519><c> we</c><00:09:13.680><c> need</c><00:09:13.839><c> to</c><00:09:13.920><c> do</c>
+
+00:09:14.230 --> 00:09:14.240 align:start position:0%
+so first thing we need to do
+ 
+
+00:09:14.240 --> 00:09:16.870 align:start position:0%
+so first thing we need to do
+is<00:09:14.480><c> we</c><00:09:14.640><c> need</c><00:09:14.800><c> to</c><00:09:15.200><c> send</c><00:09:15.440><c> in</c><00:09:15.600><c> the</c><00:09:15.760><c> header</c><00:09:16.320><c> content</c>
+
+00:09:16.870 --> 00:09:16.880 align:start position:0%
+is we need to send in the header content
+ 
+
+00:09:16.880 --> 00:09:17.430 align:start position:0%
+is we need to send in the header content
+type
+
+00:09:17.430 --> 00:09:17.440 align:start position:0%
+type
+ 
+
+00:09:17.440 --> 00:09:19.430 align:start position:0%
+type
+and<00:09:17.600><c> for</c><00:09:17.760><c> the</c><00:09:17.920><c> content</c><00:09:18.399><c> type</c><00:09:18.640><c> we'll</c><00:09:18.880><c> specify</c>
+
+00:09:19.430 --> 00:09:19.440 align:start position:0%
+and for the content type we'll specify
+ 
+
+00:09:19.440 --> 00:09:21.269 align:start position:0%
+and for the content type we'll specify
+that<00:09:19.680><c> it's</c><00:09:19.839><c> application</c>
+
+00:09:21.269 --> 00:09:21.279 align:start position:0%
+that it's application
+ 
+
+00:09:21.279 --> 00:09:23.910 align:start position:0%
+that it's application
+pdf<00:09:22.320><c> then</c><00:09:22.560><c> we'll</c><00:09:22.720><c> send</c><00:09:23.040><c> in</c><00:09:23.120><c> another</c><00:09:23.519><c> header</c>
+
+00:09:23.910 --> 00:09:23.920 align:start position:0%
+pdf then we'll send in another header
+ 
+
+00:09:23.920 --> 00:09:25.829 align:start position:0%
+pdf then we'll send in another header
+called<00:09:24.240><c> content</c><00:09:24.720><c> disposition</c>
+
+00:09:25.829 --> 00:09:25.839 align:start position:0%
+called content disposition
+ 
+
+00:09:25.839 --> 00:09:27.990 align:start position:0%
+called content disposition
+with<00:09:26.000><c> the</c><00:09:26.240><c> file</c><00:09:26.560><c> name</c><00:09:27.120><c> that</c><00:09:27.360><c> we</c><00:09:27.600><c> want</c><00:09:27.760><c> to</c>
+
+00:09:27.990 --> 00:09:28.000 align:start position:0%
+with the file name that we want to
+ 
+
+00:09:28.000 --> 00:09:29.110 align:start position:0%
+with the file name that we want to
+download<00:09:28.480><c> it</c><00:09:28.640><c> as</c>
+
+00:09:29.110 --> 00:09:29.120 align:start position:0%
+download it as
+ 
+
+00:09:29.120 --> 00:09:33.350 align:start position:0%
+download it as
+so<00:09:29.440><c> in</c><00:09:29.519><c> this</c><00:09:29.760><c> case</c><00:09:30.080><c> we</c><00:09:30.240><c> can</c><00:09:30.480><c> say</c><00:09:32.040><c> myfile.pdf</c>
+
+00:09:33.350 --> 00:09:33.360 align:start position:0%
+so in this case we can say myfile.pdf
+ 
+
+00:09:33.360 --> 00:09:35.350 align:start position:0%
+so in this case we can say myfile.pdf
+and<00:09:33.600><c> finally</c><00:09:34.080><c> we</c><00:09:34.240><c> just</c><00:09:34.480><c> need</c><00:09:34.640><c> to</c><00:09:34.880><c> read</c><00:09:35.120><c> the</c>
+
+00:09:35.350 --> 00:09:35.360 align:start position:0%
+and finally we just need to read the
+ 
+
+00:09:35.360 --> 00:09:37.829 align:start position:0%
+and finally we just need to read the
+file<00:09:35.839><c> so</c><00:09:36.000><c> we</c><00:09:36.160><c> can</c><00:09:36.399><c> use</c><00:09:36.560><c> the</c><00:09:36.720><c> storage</c><00:09:37.200><c> path</c><00:09:37.519><c> here</c>
+
+00:09:37.829 --> 00:09:37.839 align:start position:0%
+file so we can use the storage path here
+ 
+
+00:09:37.839 --> 00:09:39.590 align:start position:0%
+file so we can use the storage path here
+and<00:09:38.000><c> i'm</c><00:09:38.160><c> going</c><00:09:38.320><c> to</c><00:09:38.480><c> simply</c><00:09:38.880><c> hard</c><00:09:39.120><c> code</c><00:09:39.360><c> this</c>
+
+00:09:39.590 --> 00:09:39.600 align:start position:0%
+and i'm going to simply hard code this
+ 
+
+00:09:39.600 --> 00:09:40.230 align:start position:0%
+and i'm going to simply hard code this
+file<00:09:39.839><c> name</c>
+
+00:09:40.230 --> 00:09:40.240 align:start position:0%
+file name
+ 
+
+00:09:40.240 --> 00:09:41.910 align:start position:0%
+file name
+and<00:09:40.399><c> to</c><00:09:40.560><c> get</c><00:09:40.800><c> this</c><00:09:40.959><c> to</c><00:09:41.120><c> work</c><00:09:41.440><c> we</c><00:09:41.600><c> need</c><00:09:41.760><c> to</c>
+
+00:09:41.910 --> 00:09:41.920 align:start position:0%
+and to get this to work we need to
+ 
+
+00:09:41.920 --> 00:09:43.590 align:start position:0%
+and to get this to work we need to
+register<00:09:42.399><c> this</c><00:09:42.640><c> route</c><00:09:42.880><c> and</c><00:09:43.040><c> let's</c><00:09:43.279><c> do</c>
+
+00:09:43.590 --> 00:09:43.600 align:start position:0%
+register this route and let's do
+ 
+
+00:09:43.600 --> 00:09:46.550 align:start position:0%
+register this route and let's do
+download<00:09:44.399><c> and</c><00:09:44.640><c> execute</c><00:09:45.360><c> the</c><00:09:45.519><c> download</c><00:09:46.080><c> method</c>
+
+00:09:46.550 --> 00:09:46.560 align:start position:0%
+download and execute the download method
+ 
+
+00:09:46.560 --> 00:09:48.230 align:start position:0%
+download and execute the download method
+let's<00:09:46.800><c> visit</c><00:09:47.200><c> the</c><00:09:47.440><c> download</c>
+
+00:09:48.230 --> 00:09:48.240 align:start position:0%
+let's visit the download
+ 
+
+00:09:48.240 --> 00:09:50.710 align:start position:0%
+let's visit the download
+route<00:09:48.880><c> hit</c><00:09:49.120><c> enter</c><00:09:49.600><c> and</c><00:09:49.839><c> sure</c><00:09:50.160><c> enough</c><00:09:50.480><c> we're</c>
+
+00:09:50.710 --> 00:09:50.720 align:start position:0%
+route hit enter and sure enough we're
+ 
+
+00:09:50.720 --> 00:09:52.790 align:start position:0%
+route hit enter and sure enough we're
+downloading<00:09:51.279><c> the</c><00:09:51.360><c> pdf</c><00:09:51.839><c> file</c><00:09:52.160><c> for</c><00:09:52.320><c> some</c><00:09:52.480><c> reason</c>
+
+00:09:52.790 --> 00:09:52.800 align:start position:0%
+downloading the pdf file for some reason
+ 
+
+00:09:52.800 --> 00:09:54.870 align:start position:0%
+downloading the pdf file for some reason
+the<00:09:53.040><c> file</c><00:09:53.360><c> name</c><00:09:53.680><c> did</c><00:09:53.839><c> not</c><00:09:54.160><c> work</c><00:09:54.399><c> so</c><00:09:54.560><c> let's</c>
+
+00:09:54.870 --> 00:09:54.880 align:start position:0%
+the file name did not work so let's
+ 
+
+00:09:54.880 --> 00:09:56.710 align:start position:0%
+the file name did not work so let's
+check<00:09:55.120><c> it</c><00:09:55.200><c> out</c><00:09:55.440><c> what</c><00:09:55.600><c> happened</c><00:09:56.000><c> if</c><00:09:56.160><c> i</c><00:09:56.320><c> open</c>
+
+00:09:56.710 --> 00:09:56.720 align:start position:0%
+check it out what happened if i open
+ 
+
+00:09:56.720 --> 00:09:57.910 align:start position:0%
+check it out what happened if i open
+home<00:09:57.040><c> controller</c>
+
+00:09:57.910 --> 00:09:57.920 align:start position:0%
+home controller
+ 
+
+00:09:57.920 --> 00:10:00.150 align:start position:0%
+home controller
+i<00:09:58.000><c> have</c><00:09:58.240><c> a</c><00:09:58.320><c> typo</c><00:09:58.720><c> here</c><00:09:58.959><c> we</c><00:09:59.120><c> need</c><00:09:59.360><c> an</c><00:09:59.519><c> equal</c><00:09:59.839><c> sign</c>
+
+00:10:00.150 --> 00:10:00.160 align:start position:0%
+i have a typo here we need an equal sign
+ 
+
+00:10:00.160 --> 00:10:01.750 align:start position:0%
+i have a typo here we need an equal sign
+here<00:10:00.640><c> let's</c><00:10:00.959><c> try</c><00:10:01.120><c> it</c><00:10:01.279><c> again</c>
+
+00:10:01.750 --> 00:10:01.760 align:start position:0%
+here let's try it again
+ 
+
+00:10:01.760 --> 00:10:03.910 align:start position:0%
+here let's try it again
+download<00:10:02.560><c> and</c><00:10:02.800><c> sure</c><00:10:03.040><c> enough</c><00:10:03.360><c> now</c><00:10:03.519><c> the</c><00:10:03.680><c> file</c>
+
+00:10:03.910 --> 00:10:03.920 align:start position:0%
+download and sure enough now the file
+ 
+
+00:10:03.920 --> 00:10:05.670 align:start position:0%
+download and sure enough now the file
+name<00:10:04.160><c> is</c><00:10:04.320><c> there</c><00:10:04.720><c> something</c><00:10:05.040><c> i</c><00:10:05.200><c> forgot</c><00:10:05.519><c> to</c>
+
+00:10:05.670 --> 00:10:05.680 align:start position:0%
+name is there something i forgot to
+ 
+
+00:10:05.680 --> 00:10:06.150 align:start position:0%
+name is there something i forgot to
+mention
+
+00:10:06.150 --> 00:10:06.160 align:start position:0%
+mention
+ 
+
+00:10:06.160 --> 00:10:08.389 align:start position:0%
+mention
+earlier<00:10:06.640><c> is</c><00:10:06.800><c> that</c><00:10:07.200><c> when</c><00:10:07.360><c> we're</c><00:10:07.600><c> redirecting</c><00:10:08.320><c> a</c>
+
+00:10:08.389 --> 00:10:08.399 align:start position:0%
+earlier is that when we're redirecting a
+ 
+
+00:10:08.399 --> 00:10:10.230 align:start position:0%
+earlier is that when we're redirecting a
+user<00:10:08.800><c> for</c><00:10:08.959><c> example</c><00:10:09.360><c> here</c><00:10:09.680><c> we</c><00:10:09.839><c> need</c><00:10:10.000><c> to</c>
+
+00:10:10.230 --> 00:10:10.240 align:start position:0%
+user for example here we need to
+ 
+
+00:10:10.240 --> 00:10:11.750 align:start position:0%
+user for example here we need to
+actually<00:10:10.720><c> exit</c><00:10:11.120><c> the</c><00:10:11.279><c> script</c>
+
+00:10:11.750 --> 00:10:11.760 align:start position:0%
+actually exit the script
+ 
+
+00:10:11.760 --> 00:10:13.829 align:start position:0%
+actually exit the script
+otherwise<00:10:12.320><c> the</c><00:10:12.480><c> code</c><00:10:12.800><c> after</c><00:10:13.120><c> that</c><00:10:13.360><c> will</c><00:10:13.600><c> still</c>
+
+00:10:13.829 --> 00:10:13.839 align:start position:0%
+otherwise the code after that will still
+ 
+
+00:10:13.839 --> 00:10:15.190 align:start position:0%
+otherwise the code after that will still
+execute<00:10:14.320><c> for</c><00:10:14.480><c> the</c><00:10:14.640><c> sake</c><00:10:14.880><c> of</c><00:10:15.040><c> this</c>
+
+00:10:15.190 --> 00:10:15.200 align:start position:0%
+execute for the sake of this
+ 
+
+00:10:15.200 --> 00:10:16.630 align:start position:0%
+execute for the sake of this
+demonstration<00:10:15.839><c> i'm</c><00:10:16.000><c> going</c><00:10:16.160><c> to</c><00:10:16.320><c> use</c><00:10:16.480><c> the</c>
+
+00:10:16.630 --> 00:10:16.640 align:start position:0%
+demonstration i'm going to use the
+ 
+
+00:10:16.640 --> 00:10:18.790 align:start position:0%
+demonstration i'm going to use the
+unlink<00:10:17.120><c> function</c><00:10:17.440><c> to</c><00:10:17.680><c> delete</c><00:10:18.079><c> this</c><00:10:18.399><c> file</c>
+
+00:10:18.790 --> 00:10:18.800 align:start position:0%
+unlink function to delete this file
+ 
+
+00:10:18.800 --> 00:10:21.030 align:start position:0%
+unlink function to delete this file
+so<00:10:18.959><c> i'm</c><00:10:19.040><c> going</c><00:10:19.279><c> to</c><00:10:19.519><c> put</c><00:10:19.760><c> this</c><00:10:20.079><c> right</c><00:10:20.399><c> here</c><00:10:20.880><c> and</c>
+
+00:10:21.030 --> 00:10:21.040 align:start position:0%
+so i'm going to put this right here and
+ 
+
+00:10:21.040 --> 00:10:23.110 align:start position:0%
+so i'm going to put this right here and
+let's<00:10:21.279><c> open</c><00:10:21.680><c> that</c><00:10:21.920><c> storage</c><00:10:22.320><c> directory</c><00:10:22.959><c> the</c>
+
+00:10:23.110 --> 00:10:23.120 align:start position:0%
+let's open that storage directory the
+ 
+
+00:10:23.120 --> 00:10:25.910 align:start position:0%
+let's open that storage directory the
+file<00:10:23.440><c> is</c><00:10:23.600><c> there</c><00:10:23.920><c> we</c><00:10:24.079><c> have</c><00:10:24.240><c> the</c><00:10:24.480><c> file</c><00:10:24.800><c> for</c><00:10:25.120><c> 620</c>
+
+00:10:25.910 --> 00:10:25.920 align:start position:0%
+file is there we have the file for 620
+ 
+
+00:10:25.920 --> 00:10:29.269 align:start position:0%
+file is there we have the file for 620
+2021<00:10:26.800><c> and</c><00:10:26.959><c> if</c><00:10:27.120><c> i</c><00:10:27.279><c> try</c><00:10:27.519><c> to</c><00:10:27.680><c> upload</c><00:10:28.240><c> 619</c>
+
+00:10:29.269 --> 00:10:29.279 align:start position:0%
+2021 and if i try to upload 619
+ 
+
+00:10:29.279 --> 00:10:33.190 align:start position:0%
+2021 and if i try to upload 619
+2021<00:10:30.399><c> we</c><00:10:30.640><c> see</c><00:10:30.800><c> that</c><00:10:31.040><c> 620</c><00:10:31.600><c> 2021</c><00:10:32.320><c> was</c><00:10:32.560><c> deleted</c>
+
+00:10:33.190 --> 00:10:33.200 align:start position:0%
+2021 we see that 620 2021 was deleted
+ 
+
+00:10:33.200 --> 00:10:36.230 align:start position:0%
+2021 we see that 620 2021 was deleted
+but<00:10:33.440><c> 619</c><00:10:34.240><c> 2021</c><00:10:34.959><c> was</c><00:10:35.200><c> uploaded</c><00:10:35.760><c> which</c><00:10:36.000><c> means</c>
+
+00:10:36.230 --> 00:10:36.240 align:start position:0%
+but 619 2021 was uploaded which means
+ 
+
+00:10:36.240 --> 00:10:38.069 align:start position:0%
+but 619 2021 was uploaded which means
+that<00:10:36.560><c> this</c><00:10:36.880><c> section</c><00:10:37.279><c> right</c><00:10:37.440><c> here</c><00:10:37.760><c> actually</c>
+
+00:10:38.069 --> 00:10:38.079 align:start position:0%
+that this section right here actually
+ 
+
+00:10:38.079 --> 00:10:39.110 align:start position:0%
+that this section right here actually
+got<00:10:38.320><c> executed</c>
+
+00:10:39.110 --> 00:10:39.120 align:start position:0%
+got executed
+ 
+
+00:10:39.120 --> 00:10:41.269 align:start position:0%
+got executed
+even<00:10:39.440><c> though</c><00:10:39.600><c> we</c><00:10:39.839><c> redirected</c><00:10:40.480><c> the</c><00:10:40.640><c> user</c><00:10:41.120><c> so</c>
+
+00:10:41.269 --> 00:10:41.279 align:start position:0%
+even though we redirected the user so
+ 
+
+00:10:41.279 --> 00:10:43.269 align:start position:0%
+even though we redirected the user so
+that's<00:10:41.519><c> why</c><00:10:41.920><c> to</c><00:10:42.079><c> make</c><00:10:42.320><c> sure</c><00:10:42.560><c> that</c><00:10:42.800><c> no</c><00:10:43.040><c> code</c>
+
+00:10:43.269 --> 00:10:43.279 align:start position:0%
+that's why to make sure that no code
+ 
+
+00:10:43.279 --> 00:10:44.710 align:start position:0%
+that's why to make sure that no code
+gets<00:10:43.519><c> executed</c><00:10:44.160><c> after</c>
+
+00:10:44.710 --> 00:10:44.720 align:start position:0%
+gets executed after
+ 
+
+00:10:44.720 --> 00:10:46.790 align:start position:0%
+gets executed after
+we<00:10:44.880><c> need</c><00:10:45.120><c> to</c><00:10:45.360><c> add</c><00:10:45.600><c> the</c><00:10:45.680><c> exit</c><00:10:46.079><c> statement</c><00:10:46.640><c> and</c>
+
+00:10:46.790 --> 00:10:46.800 align:start position:0%
+we need to add the exit statement and
+ 
+
+00:10:46.800 --> 00:10:48.790 align:start position:0%
+we need to add the exit statement and
+you<00:10:46.959><c> see</c><00:10:47.120><c> that</c><00:10:47.360><c> phpstorm</c><00:10:48.079><c> is</c><00:10:48.160><c> highlighting</c><00:10:48.640><c> it</c>
+
+00:10:48.790 --> 00:10:48.800 align:start position:0%
+you see that phpstorm is highlighting it
+ 
+
+00:10:48.800 --> 00:10:49.110 align:start position:0%
+you see that phpstorm is highlighting it
+here
+
+00:10:49.110 --> 00:10:49.120 align:start position:0%
+here
+ 
+
+00:10:49.120 --> 00:10:50.710 align:start position:0%
+here
+letting<00:10:49.360><c> me</c><00:10:49.519><c> know</c><00:10:49.760><c> that</c><00:10:50.079><c> this</c><00:10:50.320><c> code</c><00:10:50.560><c> is</c>
+
+00:10:50.710 --> 00:10:50.720 align:start position:0%
+letting me know that this code is
+ 
+
+00:10:50.720 --> 00:10:52.710 align:start position:0%
+letting me know that this code is
+unreachable<00:10:51.360><c> so</c><00:10:51.600><c> we</c><00:10:51.680><c> can</c><00:10:51.839><c> get</c><00:10:52.000><c> rid</c><00:10:52.160><c> of</c><00:10:52.320><c> it</c><00:10:52.480><c> now</c>
+
+00:10:52.710 --> 00:10:52.720 align:start position:0%
+unreachable so we can get rid of it now
+ 
+
+00:10:52.720 --> 00:10:54.710 align:start position:0%
+unreachable so we can get rid of it now
+this<00:10:52.959><c> is</c><00:10:53.040><c> not</c><00:10:53.279><c> the</c><00:10:53.440><c> best</c><00:10:53.760><c> way</c><00:10:54.000><c> to</c><00:10:54.160><c> deal</c><00:10:54.399><c> with</c>
+
+00:10:54.710 --> 00:10:54.720 align:start position:0%
+this is not the best way to deal with
+ 
+
+00:10:54.720 --> 00:10:56.710 align:start position:0%
+this is not the best way to deal with
+requests<00:10:55.279><c> and</c><00:10:55.440><c> responses</c><00:10:56.160><c> and</c><00:10:56.320><c> sending</c>
+
+00:10:56.710 --> 00:10:56.720 align:start position:0%
+requests and responses and sending
+ 
+
+00:10:56.720 --> 00:10:57.990 align:start position:0%
+requests and responses and sending
+headers<00:10:57.279><c> and</c><00:10:57.440><c> so</c><00:10:57.600><c> on</c>
+
+00:10:57.990 --> 00:10:58.000 align:start position:0%
+headers and so on
+ 
+
+00:10:58.000 --> 00:11:00.230 align:start position:0%
+headers and so on
+having<00:10:58.320><c> a</c><00:10:58.399><c> request</c><00:10:58.959><c> and</c><00:10:59.120><c> response</c><00:10:59.680><c> classes</c>
+
+00:11:00.230 --> 00:11:00.240 align:start position:0%
+having a request and response classes
+ 
+
+00:11:00.240 --> 00:11:02.150 align:start position:0%
+having a request and response classes
+where<00:11:00.399><c> we</c><00:11:00.560><c> can</c><00:11:00.800><c> create</c><00:11:01.200><c> objects</c><00:11:01.680><c> from</c><00:11:02.000><c> would</c>
+
+00:11:02.150 --> 00:11:02.160 align:start position:0%
+where we can create objects from would
+ 
+
+00:11:02.160 --> 00:11:03.350 align:start position:0%
+where we can create objects from would
+be<00:11:02.320><c> pretty</c><00:11:02.640><c> cool</c><00:11:02.959><c> right</c>
+
+00:11:03.350 --> 00:11:03.360 align:start position:0%
+be pretty cool right
+ 
+
+00:11:03.360 --> 00:11:05.269 align:start position:0%
+be pretty cool right
+imagine<00:11:03.760><c> we</c><00:11:03.920><c> had</c><00:11:04.079><c> a</c><00:11:04.160><c> request</c><00:11:04.640><c> class</c><00:11:04.959><c> that</c><00:11:05.120><c> we</c>
+
+00:11:05.269 --> 00:11:05.279 align:start position:0%
+imagine we had a request class that we
+ 
+
+00:11:05.279 --> 00:11:07.110 align:start position:0%
+imagine we had a request class that we
+could<00:11:05.519><c> inject</c><00:11:05.920><c> into</c><00:11:06.240><c> this</c><00:11:06.480><c> method</c><00:11:06.880><c> and</c><00:11:06.959><c> then</c>
+
+00:11:07.110 --> 00:11:07.120 align:start position:0%
+could inject into this method and then
+ 
+
+00:11:07.120 --> 00:11:07.590 align:start position:0%
+could inject into this method and then
+we<00:11:07.279><c> could</c>
+
+00:11:07.590 --> 00:11:07.600 align:start position:0%
+we could
+ 
+
+00:11:07.600 --> 00:11:09.590 align:start position:0%
+we could
+use<00:11:07.760><c> that</c><00:11:08.000><c> request</c><00:11:08.560><c> object</c><00:11:08.959><c> to</c><00:11:09.120><c> get</c><00:11:09.360><c> all</c><00:11:09.440><c> the</c>
+
+00:11:09.590 --> 00:11:09.600 align:start position:0%
+use that request object to get all the
+ 
+
+00:11:09.600 --> 00:11:11.910 align:start position:0%
+use that request object to get all the
+necessary<00:11:10.240><c> files</c><00:11:10.640><c> or</c><00:11:10.880><c> all</c><00:11:10.959><c> the</c><00:11:11.120><c> necessary</c><00:11:11.680><c> get</c>
+
+00:11:11.910 --> 00:11:11.920 align:start position:0%
+necessary files or all the necessary get
+ 
+
+00:11:11.920 --> 00:11:13.990 align:start position:0%
+necessary files or all the necessary get
+and<00:11:12.079><c> post</c><00:11:12.399><c> parameters</c><00:11:13.040><c> we</c><00:11:13.200><c> could</c><00:11:13.360><c> also</c><00:11:13.680><c> create</c>
+
+00:11:13.990 --> 00:11:14.000 align:start position:0%
+and post parameters we could also create
+ 
+
+00:11:14.000 --> 00:11:15.829 align:start position:0%
+and post parameters we could also create
+a<00:11:14.160><c> response</c><00:11:14.640><c> object</c><00:11:15.040><c> and</c><00:11:15.200><c> send</c><00:11:15.440><c> in</c><00:11:15.600><c> some</c>
+
+00:11:15.829 --> 00:11:15.839 align:start position:0%
+a response object and send in some
+ 
+
+00:11:15.839 --> 00:11:17.670 align:start position:0%
+a response object and send in some
+headers<00:11:16.320><c> and</c><00:11:16.480><c> so</c><00:11:16.640><c> on</c><00:11:16.959><c> and</c><00:11:17.040><c> that's</c><00:11:17.360><c> actually</c>
+
+00:11:17.670 --> 00:11:17.680 align:start position:0%
+headers and so on and that's actually
+ 
+
+00:11:17.680 --> 00:11:18.870 align:start position:0%
+headers and so on and that's actually
+possible<00:11:18.240><c> by</c><00:11:18.480><c> using</c>
+
+00:11:18.870 --> 00:11:18.880 align:start position:0%
+possible by using
+ 
+
+00:11:18.880 --> 00:11:21.190 align:start position:0%
+possible by using
+existing<00:11:19.360><c> proven</c><00:11:19.760><c> packages</c><00:11:20.399><c> and</c><00:11:20.560><c> components</c>
+
+00:11:21.190 --> 00:11:21.200 align:start position:0%
+existing proven packages and components
+ 
+
+00:11:21.200 --> 00:11:22.870 align:start position:0%
+existing proven packages and components
+that<00:11:21.440><c> do</c><00:11:21.600><c> a</c><00:11:21.680><c> lot</c><00:11:21.839><c> of</c><00:11:22.000><c> these</c><00:11:22.240><c> things</c><00:11:22.560><c> out</c><00:11:22.640><c> of</c><00:11:22.800><c> the</c>
+
+00:11:22.870 --> 00:11:22.880 align:start position:0%
+that do a lot of these things out of the
+ 
+
+00:11:22.880 --> 00:11:23.350 align:start position:0%
+that do a lot of these things out of the
+box
+
+00:11:23.350 --> 00:11:23.360 align:start position:0%
+box
+ 
+
+00:11:23.360 --> 00:11:25.269 align:start position:0%
+box
+and<00:11:23.519><c> do</c><00:11:23.680><c> it</c><00:11:23.839><c> in</c><00:11:24.000><c> a</c><00:11:24.079><c> much</c><00:11:24.320><c> better</c><00:11:24.640><c> way</c><00:11:24.959><c> as</c><00:11:25.120><c> i</c>
+
+00:11:25.269 --> 00:11:25.279 align:start position:0%
+and do it in a much better way as i
+ 
+
+00:11:25.279 --> 00:11:26.949 align:start position:0%
+and do it in a much better way as i
+mentioned<00:11:25.680><c> before</c><00:11:26.079><c> we're</c><00:11:26.240><c> not</c><00:11:26.480><c> going</c><00:11:26.640><c> to</c><00:11:26.800><c> be</c>
+
+00:11:26.949 --> 00:11:26.959 align:start position:0%
+mentioned before we're not going to be
+ 
+
+00:11:26.959 --> 00:11:27.750 align:start position:0%
+mentioned before we're not going to be
+building<00:11:27.440><c> full</c>
+
+00:11:27.750 --> 00:11:27.760 align:start position:0%
+building full
+ 
+
+00:11:27.760 --> 00:11:30.069 align:start position:0%
+building full
+mvc<00:11:28.240><c> framework</c><00:11:28.720><c> from</c><00:11:28.959><c> scratch</c><00:11:29.519><c> instead</c><00:11:29.920><c> for</c>
+
+00:11:30.069 --> 00:11:30.079 align:start position:0%
+mvc framework from scratch instead for
+ 
+
+00:11:30.079 --> 00:11:30.790 align:start position:0%
+mvc framework from scratch instead for
+the<00:11:30.240><c> project</c>
+
+00:11:30.790 --> 00:11:30.800 align:start position:0%
+the project
+ 
+
+00:11:30.800 --> 00:11:32.550 align:start position:0%
+the project
+that<00:11:30.959><c> we'll</c><00:11:31.120><c> be</c><00:11:31.279><c> working</c><00:11:31.680><c> on</c><00:11:31.920><c> we'll</c><00:11:32.079><c> be</c><00:11:32.240><c> using</c>
+
+00:11:32.550 --> 00:11:32.560 align:start position:0%
+that we'll be working on we'll be using
+ 
+
+00:11:32.560 --> 00:11:34.389 align:start position:0%
+that we'll be working on we'll be using
+some<00:11:32.800><c> of</c><00:11:32.959><c> those</c><00:11:33.279><c> existing</c><00:11:33.760><c> packages</c>
+
+00:11:34.389 --> 00:11:34.399 align:start position:0%
+some of those existing packages
+ 
+
+00:11:34.399 --> 00:11:35.910 align:start position:0%
+some of those existing packages
+in<00:11:34.480><c> these</c><00:11:34.720><c> lessons</c><00:11:35.120><c> when</c><00:11:35.279><c> i'm</c><00:11:35.440><c> covering</c><00:11:35.760><c> the</c>
+
+00:11:35.910 --> 00:11:35.920 align:start position:0%
+in these lessons when i'm covering the
+ 
+
+00:11:35.920 --> 00:11:37.750 align:start position:0%
+in these lessons when i'm covering the
+topics<00:11:36.320><c> i'm</c><00:11:36.480><c> simply</c><00:11:36.880><c> showing</c><00:11:37.200><c> you</c><00:11:37.440><c> how</c><00:11:37.600><c> it</c>
+
+00:11:37.750 --> 00:11:37.760 align:start position:0%
+topics i'm simply showing you how it
+ 
+
+00:11:37.760 --> 00:11:40.069 align:start position:0%
+topics i'm simply showing you how it
+works<00:11:38.160><c> and</c><00:11:38.399><c> giving</c><00:11:38.720><c> you</c><00:11:38.880><c> the</c><00:11:39.040><c> basic</c><00:11:39.440><c> idea</c><00:11:39.920><c> so</c>
+
+00:11:40.069 --> 00:11:40.079 align:start position:0%
+works and giving you the basic idea so
+ 
+
+00:11:40.079 --> 00:11:41.750 align:start position:0%
+works and giving you the basic idea so
+that<00:11:40.240><c> once</c><00:11:40.480><c> we</c><00:11:40.640><c> actually</c><00:11:41.040><c> pull</c><00:11:41.279><c> in</c><00:11:41.519><c> these</c>
+
+00:11:41.750 --> 00:11:41.760 align:start position:0%
+that once we actually pull in these
+ 
+
+00:11:41.760 --> 00:11:42.470 align:start position:0%
+that once we actually pull in these
+packages
+
+00:11:42.470 --> 00:11:42.480 align:start position:0%
+packages
+ 
+
+00:11:42.480 --> 00:11:44.470 align:start position:0%
+packages
+it<00:11:42.640><c> all</c><00:11:42.800><c> makes</c><00:11:43.120><c> sense</c><00:11:43.519><c> and</c><00:11:43.680><c> you</c><00:11:43.839><c> know</c><00:11:44.160><c> how</c><00:11:44.320><c> it</c>
+
+00:11:44.470 --> 00:11:44.480 align:start position:0%
+it all makes sense and you know how it
+ 
+
+00:11:44.480 --> 00:11:46.550 align:start position:0%
+it all makes sense and you know how it
+actually<00:11:44.800><c> works</c><00:11:45.279><c> so</c><00:11:45.519><c> don't</c><00:11:45.760><c> think</c><00:11:46.000><c> that</c><00:11:46.240><c> our</c>
+
+00:11:46.550 --> 00:11:46.560 align:start position:0%
+actually works so don't think that our
+ 
+
+00:11:46.560 --> 00:11:48.310 align:start position:0%
+actually works so don't think that our
+project<00:11:47.040><c> will</c><00:11:47.279><c> look</c><00:11:47.519><c> something</c><00:11:47.839><c> like</c><00:11:48.079><c> this</c>
+
+00:11:48.310 --> 00:11:48.320 align:start position:0%
+project will look something like this
+ 
+
+00:11:48.320 --> 00:11:50.230 align:start position:0%
+project will look something like this
+it's<00:11:48.480><c> going</c><00:11:48.640><c> to</c><00:11:48.800><c> be</c><00:11:48.959><c> different</c><00:11:49.519><c> and</c><00:11:49.760><c> we'll</c><00:11:50.000><c> get</c>
+
+00:11:50.230 --> 00:11:50.240 align:start position:0%
+it's going to be different and we'll get
+ 
+
+00:11:50.240 --> 00:11:51.670 align:start position:0%
+it's going to be different and we'll get
+to<00:11:50.399><c> that</c><00:11:50.639><c> in</c><00:11:50.720><c> the</c><00:11:50.880><c> third</c><00:11:51.120><c> section</c><00:11:51.440><c> of</c><00:11:51.519><c> the</c>
+
+00:11:51.670 --> 00:11:51.680 align:start position:0%
+to that in the third section of the
+ 
+
+00:11:51.680 --> 00:11:53.430 align:start position:0%
+to that in the third section of the
+course<00:11:52.000><c> this</c><00:11:52.240><c> is</c><00:11:52.399><c> it</c><00:11:52.480><c> for</c><00:11:52.639><c> this</c><00:11:52.880><c> lesson</c><00:11:53.200><c> thank</c>
+
+00:11:53.430 --> 00:11:53.440 align:start position:0%
+course this is it for this lesson thank
+ 
+
+00:11:53.440 --> 00:11:55.030 align:start position:0%
+course this is it for this lesson thank
+you<00:11:53.600><c> for</c><00:11:53.760><c> watching</c><00:11:54.160><c> please</c><00:11:54.399><c> give</c><00:11:54.560><c> this</c><00:11:54.720><c> video</c>
+
+00:11:55.030 --> 00:11:55.040 align:start position:0%
+you for watching please give this video
+ 
+
+00:11:55.040 --> 00:11:56.790 align:start position:0%
+you for watching please give this video
+a<00:11:55.200><c> thumbs</c><00:11:55.440><c> up</c><00:11:55.600><c> if</c><00:11:55.760><c> you</c><00:11:55.920><c> liked</c><00:11:56.160><c> it</c><00:11:56.320><c> share</c><00:11:56.639><c> and</c>
+
+00:11:56.790 --> 00:11:56.800 align:start position:0%
+a thumbs up if you liked it share and
+ 
+
+00:11:56.800 --> 00:12:00.399 align:start position:0%
+a thumbs up if you liked it share and
+subscribe<00:11:57.279><c> and</c><00:11:57.440><c> i'll</c><00:11:57.519><c> see</c><00:11:57.680><c> you</c><00:11:57.839><c> next</c><00:11:58.079><c> time</c>
+

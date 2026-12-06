@@ -1,0 +1,3448 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.299 --> 00:00:05.210 align:start position:0%
+ 
+foreign
+
+00:00:05.210 --> 00:00:05.220 align:start position:0%
+ 
+ 
+
+00:00:05.220 --> 00:00:07.550 align:start position:0%
+ 
+let's<00:00:05.819><c> start</c><00:00:06.000><c> building</c><00:00:06.359><c> the</c><00:00:06.779><c> basic</c><00:00:07.140><c> user</c>
+
+00:00:07.550 --> 00:00:07.560 align:start position:0%
+let's start building the basic user
+ 
+
+00:00:07.560 --> 00:00:09.770 align:start position:0%
+let's start building the basic user
+authentication<00:00:08.160><c> using</c><00:00:08.760><c> sessions</c><00:00:09.120><c> I</c><00:00:09.660><c> thought</c>
+
+00:00:09.770 --> 00:00:09.780 align:start position:0%
+authentication using sessions I thought
+ 
+
+00:00:09.780 --> 00:00:12.049 align:start position:0%
+authentication using sessions I thought
+hard<00:00:10.080><c> about</c><00:00:10.380><c> this</c><00:00:10.740><c> part</c><00:00:10.980><c> because</c><00:00:11.400><c> user</c>
+
+00:00:12.049 --> 00:00:12.059 align:start position:0%
+hard about this part because user
+ 
+
+00:00:12.059 --> 00:00:14.209 align:start position:0%
+hard about this part because user
+authentication<00:00:12.599><c> is</c><00:00:13.019><c> not</c><00:00:13.259><c> that</c><00:00:13.500><c> easy</c><00:00:13.740><c> to</c><00:00:14.099><c> get</c>
+
+00:00:14.209 --> 00:00:14.219 align:start position:0%
+authentication is not that easy to get
+ 
+
+00:00:14.219 --> 00:00:16.670 align:start position:0%
+authentication is not that easy to get
+it<00:00:14.400><c> right</c><00:00:14.580><c> when</c><00:00:14.940><c> building</c><00:00:15.299><c> from</c><00:00:15.719><c> scratch</c><00:00:16.020><c> I</c>
+
+00:00:16.670 --> 00:00:16.680 align:start position:0%
+it right when building from scratch I
+ 
+
+00:00:16.680 --> 00:00:18.890 align:start position:0%
+it right when building from scratch I
+personally<00:00:16.980><c> prefer</c><00:00:17.460><c> and</c><00:00:17.699><c> recommend</c><00:00:18.240><c> to</c><00:00:18.660><c> use</c>
+
+00:00:18.890 --> 00:00:18.900 align:start position:0%
+personally prefer and recommend to use
+ 
+
+00:00:18.900 --> 00:00:20.810 align:start position:0%
+personally prefer and recommend to use
+already<00:00:19.260><c> established</c><00:00:20.039><c> libraries</c><00:00:20.580><c> or</c>
+
+00:00:20.810 --> 00:00:20.820 align:start position:0%
+already established libraries or
+ 
+
+00:00:20.820 --> 00:00:22.250 align:start position:0%
+already established libraries or
+Frameworks<00:00:21.420><c> that</c><00:00:21.539><c> offer</c><00:00:21.900><c> user</c>
+
+00:00:22.250 --> 00:00:22.260 align:start position:0%
+Frameworks that offer user
+ 
+
+00:00:22.260 --> 00:00:24.109 align:start position:0%
+Frameworks that offer user
+authentication<00:00:22.800><c> out</c><00:00:23.160><c> of</c><00:00:23.279><c> the</c><00:00:23.400><c> box</c><00:00:23.580><c> because</c>
+
+00:00:24.109 --> 00:00:24.119 align:start position:0%
+authentication out of the box because
+ 
+
+00:00:24.119 --> 00:00:26.570 align:start position:0%
+authentication out of the box because
+they<00:00:24.480><c> are</c><00:00:24.600><c> usually</c><00:00:24.900><c> battle</c><00:00:25.199><c> tested</c><00:00:25.800><c> and</c><00:00:26.340><c> well</c>
+
+00:00:26.570 --> 00:00:26.580 align:start position:0%
+they are usually battle tested and well
+ 
+
+00:00:26.580 --> 00:00:28.670 align:start position:0%
+they are usually battle tested and well
+maintained<00:00:27.180><c> and</c><00:00:27.539><c> they</c><00:00:27.960><c> have</c><00:00:28.140><c> thought</c><00:00:28.439><c> about</c>
+
+00:00:28.670 --> 00:00:28.680 align:start position:0%
+maintained and they have thought about
+ 
+
+00:00:28.680 --> 00:00:30.589 align:start position:0%
+maintained and they have thought about
+the<00:00:29.039><c> things</c><00:00:29.279><c> that</c><00:00:29.640><c> you</c><00:00:29.820><c> may</c><00:00:29.939><c> not</c><00:00:30.119><c> think</c><00:00:30.359><c> about</c>
+
+00:00:30.589 --> 00:00:30.599 align:start position:0%
+the things that you may not think about
+ 
+
+00:00:30.599 --> 00:00:32.389 align:start position:0%
+the things that you may not think about
+when<00:00:31.019><c> building</c><00:00:31.320><c> things</c><00:00:31.679><c> like</c><00:00:31.980><c> user</c>
+
+00:00:32.389 --> 00:00:32.399 align:start position:0%
+when building things like user
+ 
+
+00:00:32.399 --> 00:00:34.490 align:start position:0%
+when building things like user
+authentication<00:00:32.940><c> from</c><00:00:33.420><c> scratch</c><00:00:33.719><c> that</c><00:00:34.320><c> being</c>
+
+00:00:34.490 --> 00:00:34.500 align:start position:0%
+authentication from scratch that being
+ 
+
+00:00:34.500 --> 00:00:36.650 align:start position:0%
+authentication from scratch that being
+said<00:00:34.739><c> though</c><00:00:35.040><c> for</c><00:00:35.340><c> this</c><00:00:35.579><c> project</c><00:00:35.760><c> I</c><00:00:36.239><c> decided</c>
+
+00:00:36.650 --> 00:00:36.660 align:start position:0%
+said though for this project I decided
+ 
+
+00:00:36.660 --> 00:00:38.930 align:start position:0%
+said though for this project I decided
+that<00:00:36.960><c> we</c><00:00:37.200><c> are</c><00:00:37.380><c> going</c><00:00:37.500><c> to</c><00:00:37.620><c> build</c><00:00:37.920><c> a</c><00:00:38.219><c> very</c><00:00:38.399><c> basic</c>
+
+00:00:38.930 --> 00:00:38.940 align:start position:0%
+that we are going to build a very basic
+ 
+
+00:00:38.940 --> 00:00:41.150 align:start position:0%
+that we are going to build a very basic
+and<00:00:39.300><c> simple</c><00:00:39.600><c> session</c><00:00:40.020><c> based</c><00:00:40.559><c> authentication</c>
+
+00:00:41.150 --> 00:00:41.160 align:start position:0%
+and simple session based authentication
+ 
+
+00:00:41.160 --> 00:00:43.010 align:start position:0%
+and simple session based authentication
+this<00:00:41.760><c> way</c><00:00:42.000><c> you</c><00:00:42.180><c> will</c><00:00:42.360><c> learn</c><00:00:42.600><c> and</c><00:00:42.780><c> understand</c>
+
+00:00:43.010 --> 00:00:43.020 align:start position:0%
+this way you will learn and understand
+ 
+
+00:00:43.020 --> 00:00:45.290 align:start position:0%
+this way you will learn and understand
+how<00:00:43.620><c> some</c><00:00:43.800><c> of</c><00:00:43.980><c> the</c><00:00:44.160><c> authentication</c><00:00:44.700><c> systems</c>
+
+00:00:45.290 --> 00:00:45.300 align:start position:0%
+how some of the authentication systems
+ 
+
+00:00:45.300 --> 00:00:46.970 align:start position:0%
+how some of the authentication systems
+work<00:00:45.480><c> behind</c><00:00:45.960><c> the</c><00:00:46.140><c> scenes</c><00:00:46.440><c> when</c><00:00:46.680><c> you</c><00:00:46.800><c> take</c>
+
+00:00:46.970 --> 00:00:46.980 align:start position:0%
+work behind the scenes when you take
+ 
+
+00:00:46.980 --> 00:00:49.250 align:start position:0%
+work behind the scenes when you take
+away<00:00:47.160><c> all</c><00:00:47.640><c> the</c><00:00:47.820><c> abstraction</c><00:00:48.239><c> so</c><00:00:48.840><c> as</c><00:00:48.960><c> I</c><00:00:49.140><c> said</c>
+
+00:00:49.250 --> 00:00:49.260 align:start position:0%
+away all the abstraction so as I said
+ 
+
+00:00:49.260 --> 00:00:51.410 align:start position:0%
+away all the abstraction so as I said
+our<00:00:49.559><c> implementation</c><00:00:50.160><c> won't</c><00:00:50.579><c> have</c><00:00:50.879><c> fancy</c>
+
+00:00:51.410 --> 00:00:51.420 align:start position:0%
+our implementation won't have fancy
+ 
+
+00:00:51.420 --> 00:00:53.209 align:start position:0%
+our implementation won't have fancy
+features<00:00:51.780><c> and</c><00:00:52.079><c> different</c><00:00:52.260><c> session</c><00:00:52.739><c> storage</c>
+
+00:00:53.209 --> 00:00:53.219 align:start position:0%
+features and different session storage
+ 
+
+00:00:53.219 --> 00:00:55.790 align:start position:0%
+features and different session storage
+options<00:00:53.700><c> like</c><00:00:54.000><c> redis</c><00:00:54.420><c> memcached</c><00:00:55.140><c> or</c><00:00:55.320><c> database</c>
+
+00:00:55.790 --> 00:00:55.800 align:start position:0%
+options like redis memcached or database
+ 
+
+00:00:55.800 --> 00:00:58.010 align:start position:0%
+options like redis memcached or database
+at<00:00:56.280><c> least</c><00:00:56.460><c> for</c><00:00:56.699><c> now</c><00:00:56.940><c> we'll</c><00:00:57.239><c> use</c><00:00:57.539><c> the</c><00:00:57.780><c> native</c>
+
+00:00:58.010 --> 00:00:58.020 align:start position:0%
+at least for now we'll use the native
+ 
+
+00:00:58.020 --> 00:01:00.590 align:start position:0%
+at least for now we'll use the native
+PHP<00:00:58.559><c> sessions</c><00:00:58.980><c> and</c><00:00:59.399><c> its</c><00:00:59.760><c> default</c><00:01:00.059><c> file</c>
+
+00:01:00.590 --> 00:01:00.600 align:start position:0%
+PHP sessions and its default file
+ 
+
+00:01:00.600 --> 00:01:03.229 align:start position:0%
+PHP sessions and its default file
+storage<00:01:00.840><c> quick</c><00:01:01.559><c> note</c><00:01:01.800><c> that</c><00:01:02.160><c> we</c><00:01:02.460><c> covered</c><00:01:02.940><c> both</c>
+
+00:01:03.229 --> 00:01:03.239 align:start position:0%
+storage quick note that we covered both
+ 
+
+00:01:03.239 --> 00:01:06.050 align:start position:0%
+storage quick note that we covered both
+sessions<00:01:03.899><c> and</c><00:01:04.320><c> cookies</c><00:01:04.619><c> in</c><00:01:05.159><c> second</c><00:01:05.580><c> section</c>
+
+00:01:06.050 --> 00:01:06.060 align:start position:0%
+sessions and cookies in second section
+ 
+
+00:01:06.060 --> 00:01:08.330 align:start position:0%
+sessions and cookies in second section
+of<00:01:06.420><c> the</c><00:01:06.659><c> series</c><00:01:06.840><c> briefly</c><00:01:07.439><c> so</c><00:01:07.680><c> if</c><00:01:07.860><c> you</c><00:01:07.979><c> need</c><00:01:08.159><c> a</c>
+
+00:01:08.330 --> 00:01:08.340 align:start position:0%
+of the series briefly so if you need a
+ 
+
+00:01:08.340 --> 00:01:10.550 align:start position:0%
+of the series briefly so if you need a
+refresher<00:01:08.880><c> on</c><00:01:09.060><c> that</c><00:01:09.299><c> please</c><00:01:09.840><c> take</c><00:01:10.140><c> a</c><00:01:10.260><c> look</c><00:01:10.320><c> at</c>
+
+00:01:10.550 --> 00:01:10.560 align:start position:0%
+refresher on that please take a look at
+ 
+
+00:01:10.560 --> 00:01:12.590 align:start position:0%
+refresher on that please take a look at
+those<00:01:10.740><c> videos</c><00:01:10.979><c> as</c><00:01:11.340><c> a</c><00:01:11.520><c> prerequisite</c><00:01:12.180><c> to</c><00:01:12.360><c> this</c>
+
+00:01:12.590 --> 00:01:12.600 align:start position:0%
+those videos as a prerequisite to this
+ 
+
+00:01:12.600 --> 00:01:14.570 align:start position:0%
+those videos as a prerequisite to this
+lesson<00:01:12.900><c> links</c><00:01:13.380><c> as</c><00:01:13.560><c> always</c><00:01:13.740><c> are</c><00:01:14.220><c> in</c><00:01:14.400><c> the</c>
+
+00:01:14.570 --> 00:01:14.580 align:start position:0%
+lesson links as always are in the
+ 
+
+00:01:14.580 --> 00:01:16.789 align:start position:0%
+lesson links as always are in the
+description<00:01:14.880><c> so</c><00:01:15.479><c> let's</c><00:01:15.720><c> get</c><00:01:15.960><c> started</c><00:01:16.320><c> first</c>
+
+00:01:16.789 --> 00:01:16.799 align:start position:0%
+description so let's get started first
+ 
+
+00:01:16.799 --> 00:01:19.609 align:start position:0%
+description so let's get started first
+we<00:01:17.100><c> want</c><00:01:17.340><c> to</c><00:01:17.460><c> decide</c><00:01:18.000><c> what</c><00:01:18.420><c> route</c><00:01:18.720><c> we</c><00:01:19.260><c> want</c><00:01:19.439><c> to</c>
+
+00:01:19.609 --> 00:01:19.619 align:start position:0%
+we want to decide what route we want to
+ 
+
+00:01:19.619 --> 00:01:22.130 align:start position:0%
+we want to decide what route we want to
+protect<00:01:19.979><c> because</c><00:01:20.640><c> we</c><00:01:21.060><c> want</c><00:01:21.240><c> to</c><00:01:21.360><c> redirect</c><00:01:21.780><c> the</c>
+
+00:01:22.130 --> 00:01:22.140 align:start position:0%
+protect because we want to redirect the
+ 
+
+00:01:22.140 --> 00:01:24.830 align:start position:0%
+protect because we want to redirect the
+user<00:01:22.560><c> to</c><00:01:22.860><c> the</c><00:01:23.040><c> login</c><00:01:23.159><c> page</c><00:01:23.580><c> if</c><00:01:24.060><c> they</c><00:01:24.360><c> try</c><00:01:24.659><c> to</c>
+
+00:01:24.830 --> 00:01:24.840 align:start position:0%
+user to the login page if they try to
+ 
+
+00:01:24.840 --> 00:01:27.050 align:start position:0%
+user to the login page if they try to
+access<00:01:25.080><c> the</c><00:01:25.560><c> pages</c><00:01:25.860><c> that</c><00:01:26.460><c> they're</c><00:01:26.820><c> not</c>
+
+00:01:27.050 --> 00:01:27.060 align:start position:0%
+access the pages that they're not
+ 
+
+00:01:27.060 --> 00:01:29.149 align:start position:0%
+access the pages that they're not
+allowed<00:01:27.479><c> to</c><00:01:27.780><c> access</c><00:01:27.900><c> without</c><00:01:28.439><c> being</c><00:01:28.740><c> logged</c>
+
+00:01:29.149 --> 00:01:29.159 align:start position:0%
+allowed to access without being logged
+ 
+
+00:01:29.159 --> 00:01:31.010 align:start position:0%
+allowed to access without being logged
+in<00:01:29.220><c> so</c><00:01:29.640><c> if</c><00:01:29.820><c> we</c><00:01:29.939><c> open</c><00:01:30.119><c> the</c><00:01:30.420><c> routes</c><00:01:30.720><c> file</c>
+
+00:01:31.010 --> 00:01:31.020 align:start position:0%
+in so if we open the routes file
+ 
+
+00:01:31.020 --> 00:01:33.230 align:start position:0%
+in so if we open the routes file
+technically<00:01:31.740><c> just</c><00:01:32.100><c> need</c><00:01:32.280><c> to</c><00:01:32.460><c> protect</c><00:01:32.880><c> the</c>
+
+00:01:33.230 --> 00:01:33.240 align:start position:0%
+technically just need to protect the
+ 
+
+00:01:33.240 --> 00:01:36.050 align:start position:0%
+technically just need to protect the
+dashboard<00:01:33.600><c> page</c><00:01:34.080><c> and</c><00:01:34.619><c> the</c><00:01:34.860><c> log</c><00:01:35.040><c> out</c><00:01:35.340><c> action</c>
+
+00:01:36.050 --> 00:01:36.060 align:start position:0%
+dashboard page and the log out action
+ 
+
+00:01:36.060 --> 00:01:37.789 align:start position:0%
+dashboard page and the log out action
+because<00:01:36.420><c> these</c><00:01:36.780><c> are</c><00:01:36.900><c> the</c><00:01:37.020><c> two</c><00:01:37.140><c> actions</c><00:01:37.619><c> that</c>
+
+00:01:37.789 --> 00:01:37.799 align:start position:0%
+because these are the two actions that
+ 
+
+00:01:37.799 --> 00:01:40.069 align:start position:0%
+because these are the two actions that
+require<00:01:38.100><c> a</c><00:01:38.400><c> user</c><00:01:38.759><c> to</c><00:01:39.000><c> be</c><00:01:39.180><c> authenticated</c><00:01:39.720><c> the</c>
+
+00:01:40.069 --> 00:01:40.079 align:start position:0%
+require a user to be authenticated the
+ 
+
+00:01:40.079 --> 00:01:41.810 align:start position:0%
+require a user to be authenticated the
+login<00:01:40.259><c> and</c><00:01:40.619><c> the</c><00:01:40.799><c> register</c><00:01:41.040><c> routes</c><00:01:41.520><c> don't</c>
+
+00:01:41.810 --> 00:01:41.820 align:start position:0%
+login and the register routes don't
+ 
+
+00:01:41.820 --> 00:01:44.030 align:start position:0%
+login and the register routes don't
+really<00:01:42.060><c> require</c><00:01:42.540><c> user</c><00:01:43.140><c> to</c><00:01:43.320><c> be</c><00:01:43.500><c> authenticated</c>
+
+00:01:44.030 --> 00:01:44.040 align:start position:0%
+really require user to be authenticated
+ 
+
+00:01:44.040 --> 00:01:46.370 align:start position:0%
+really require user to be authenticated
+in<00:01:44.460><c> fact</c><00:01:44.579><c> they</c><00:01:44.939><c> actually</c><00:01:45.119><c> require</c><00:01:45.540><c> user</c><00:01:46.200><c> not</c>
+
+00:01:46.370 --> 00:01:46.380 align:start position:0%
+in fact they actually require user not
+ 
+
+00:01:46.380 --> 00:01:48.530 align:start position:0%
+in fact they actually require user not
+to<00:01:46.619><c> be</c><00:01:46.680><c> authenticated</c><00:01:47.280><c> so</c><00:01:47.759><c> we</c><00:01:47.880><c> need</c><00:01:48.060><c> to</c><00:01:48.240><c> add</c>
+
+00:01:48.530 --> 00:01:48.540 align:start position:0%
+to be authenticated so we need to add
+ 
+
+00:01:48.540 --> 00:01:50.389 align:start position:0%
+to be authenticated so we need to add
+some<00:01:48.780><c> sort</c><00:01:48.960><c> of</c><00:01:49.079><c> protection</c><00:01:49.439><c> to</c><00:01:49.860><c> the</c><00:01:50.040><c> dashboard</c>
+
+00:01:50.389 --> 00:01:50.399 align:start position:0%
+some sort of protection to the dashboard
+ 
+
+00:01:50.399 --> 00:01:52.850 align:start position:0%
+some sort of protection to the dashboard
+route<00:01:50.759><c> and</c><00:01:51.420><c> the</c><00:01:51.600><c> log</c><00:01:51.780><c> out</c><00:01:51.960><c> route</c><00:01:52.140><c> just</c><00:01:52.680><c> to</c>
+
+00:01:52.850 --> 00:01:52.860 align:start position:0%
+route and the log out route just to
+ 
+
+00:01:52.860 --> 00:01:54.950 align:start position:0%
+route and the log out route just to
+point<00:01:53.040><c> out</c><00:01:53.220><c> I</c><00:01:53.759><c> created</c><00:01:54.060><c> the</c><00:01:54.299><c> login</c><00:01:54.420><c> and</c><00:01:54.720><c> Logo</c>
+
+00:01:54.950 --> 00:01:54.960 align:start position:0%
+point out I created the login and Logo
+ 
+
+00:01:54.960 --> 00:01:57.590 align:start position:0%
+point out I created the login and Logo
+routes<00:01:55.500><c> behind</c><00:01:55.979><c> the</c><00:01:56.159><c> scenes</c><00:01:56.579><c> and</c><00:01:57.060><c> they're</c>
+
+00:01:57.590 --> 00:01:57.600 align:start position:0%
+routes behind the scenes and they're
+ 
+
+00:01:57.600 --> 00:01:59.569 align:start position:0%
+routes behind the scenes and they're
+just<00:01:57.840><c> empty</c><00:01:58.320><c> methods</c><00:01:58.799><c> in</c><00:01:58.979><c> the</c><00:01:59.100><c> controller</c>
+
+00:01:59.569 --> 00:01:59.579 align:start position:0%
+just empty methods in the controller
+ 
+
+00:01:59.579 --> 00:02:01.370 align:start position:0%
+just empty methods in the controller
+that<00:01:59.880><c> we</c><00:02:00.000><c> need</c><00:02:00.180><c> to</c><00:02:00.299><c> fill</c><00:02:00.479><c> in</c><00:02:00.720><c> we're</c><00:02:01.020><c> going</c><00:02:01.259><c> to</c>
+
+00:02:01.370 --> 00:02:01.380 align:start position:0%
+that we need to fill in we're going to
+ 
+
+00:02:01.380 --> 00:02:03.469 align:start position:0%
+that we need to fill in we're going to
+be<00:02:01.500><c> filling</c><00:02:01.920><c> in</c><00:02:02.040><c> the</c><00:02:02.220><c> login</c><00:02:02.340><c> method</c><00:02:02.880><c> here</c><00:02:03.119><c> in</c>
+
+00:02:03.469 --> 00:02:03.479 align:start position:0%
+be filling in the login method here in
+ 
+
+00:02:03.479 --> 00:02:05.090 align:start position:0%
+be filling in the login method here in
+this<00:02:03.659><c> lesson</c><00:02:03.960><c> alright</c><00:02:04.439><c> so</c><00:02:04.560><c> the</c><00:02:04.740><c> way</c><00:02:04.860><c> we</c><00:02:04.979><c> can</c>
+
+00:02:05.090 --> 00:02:05.100 align:start position:0%
+this lesson alright so the way we can
+ 
+
+00:02:05.100 --> 00:02:08.210 align:start position:0%
+this lesson alright so the way we can
+protect<00:02:05.820><c> our</c><00:02:06.060><c> routes</c><00:02:06.479><c> is</c><00:02:06.780><c> by</c><00:02:07.200><c> introducing</c><00:02:07.860><c> a</c>
+
+00:02:08.210 --> 00:02:08.220 align:start position:0%
+protect our routes is by introducing a
+ 
+
+00:02:08.220 --> 00:02:10.430 align:start position:0%
+protect our routes is by introducing a
+middleware<00:02:08.640><c> that</c><00:02:09.179><c> will</c><00:02:09.479><c> intercept</c><00:02:10.080><c> the</c>
+
+00:02:10.430 --> 00:02:10.440 align:start position:0%
+middleware that will intercept the
+ 
+
+00:02:10.440 --> 00:02:12.410 align:start position:0%
+middleware that will intercept the
+request<00:02:10.800><c> and</c><00:02:11.039><c> check</c><00:02:11.280><c> if</c><00:02:11.520><c> the</c><00:02:11.700><c> user</c><00:02:12.000><c> is</c><00:02:12.060><c> logged</c>
+
+00:02:12.410 --> 00:02:12.420 align:start position:0%
+request and check if the user is logged
+ 
+
+00:02:12.420 --> 00:02:14.270 align:start position:0%
+request and check if the user is logged
+in<00:02:12.480><c> and</c><00:02:12.720><c> if</c><00:02:12.900><c> the</c><00:02:13.020><c> user</c><00:02:13.260><c> is</c><00:02:13.379><c> not</c><00:02:13.560><c> logged</c><00:02:13.860><c> in</c><00:02:13.980><c> it</c>
+
+00:02:14.270 --> 00:02:14.280 align:start position:0%
+in and if the user is not logged in it
+ 
+
+00:02:14.280 --> 00:02:16.369 align:start position:0%
+in and if the user is not logged in it
+will<00:02:14.400><c> redirect</c><00:02:14.760><c> the</c><00:02:15.239><c> user</c><00:02:15.599><c> to</c><00:02:15.900><c> either</c><00:02:16.080><c> the</c>
+
+00:02:16.369 --> 00:02:16.379 align:start position:0%
+will redirect the user to either the
+ 
+
+00:02:16.379 --> 00:02:18.110 align:start position:0%
+will redirect the user to either the
+login<00:02:16.440><c> page</c><00:02:16.800><c> or</c><00:02:17.099><c> somewhere</c><00:02:17.459><c> else</c><00:02:17.580><c> we</c><00:02:18.000><c> can</c>
+
+00:02:18.110 --> 00:02:18.120 align:start position:0%
+login page or somewhere else we can
+ 
+
+00:02:18.120 --> 00:02:19.970 align:start position:0%
+login page or somewhere else we can
+register<00:02:18.480><c> the</c><00:02:18.720><c> middlewares</c><00:02:19.319><c> for</c><00:02:19.500><c> a</c><00:02:19.680><c> specific</c>
+
+00:02:19.970 --> 00:02:19.980 align:start position:0%
+register the middlewares for a specific
+ 
+
+00:02:19.980 --> 00:02:22.729 align:start position:0%
+register the middlewares for a specific
+route<00:02:20.280><c> so</c><00:02:20.700><c> we</c><00:02:20.940><c> can</c><00:02:21.060><c> basically</c><00:02:21.540><c> add</c><00:02:22.020><c> the</c><00:02:22.319><c> add</c>
+
+00:02:22.729 --> 00:02:22.739 align:start position:0%
+route so we can basically add the add
+ 
+
+00:02:22.739 --> 00:02:25.430 align:start position:0%
+route so we can basically add the add
+method<00:02:23.220><c> here</c><00:02:23.400><c> right</c><00:02:24.000><c> after</c><00:02:24.180><c> the</c><00:02:24.540><c> route</c><00:02:24.660><c> and</c>
+
+00:02:25.430 --> 00:02:25.440 align:start position:0%
+method here right after the route and
+ 
+
+00:02:25.440 --> 00:02:27.350 align:start position:0%
+method here right after the route and
+register<00:02:25.860><c> the</c><00:02:26.160><c> middleware</c><00:02:26.520><c> for</c><00:02:27.000><c> this</c>
+
+00:02:27.350 --> 00:02:27.360 align:start position:0%
+register the middleware for this
+ 
+
+00:02:27.360 --> 00:02:29.930 align:start position:0%
+register the middleware for this
+specific<00:02:27.780><c> route</c><00:02:28.080><c> we</c><00:02:28.620><c> can</c><00:02:28.739><c> register</c><00:02:29.099><c> some</c><00:02:29.520><c> auth</c>
+
+00:02:29.930 --> 00:02:29.940 align:start position:0%
+specific route we can register some auth
+ 
+
+00:02:29.940 --> 00:02:32.630 align:start position:0%
+specific route we can register some auth
+middleware<00:02:30.420><c> class</c><00:02:30.959><c> or</c><00:02:31.379><c> maybe</c><00:02:31.560><c> requires</c><00:02:32.400><c> of</c>
+
+00:02:32.630 --> 00:02:32.640 align:start position:0%
+middleware class or maybe requires of
+ 
+
+00:02:32.640 --> 00:02:34.550 align:start position:0%
+middleware class or maybe requires of
+middleware<00:02:33.180><c> or</c><00:02:33.540><c> something</c><00:02:33.720><c> like</c><00:02:34.020><c> that</c><00:02:34.200><c> let's</c>
+
+00:02:34.550 --> 00:02:34.560 align:start position:0%
+middleware or something like that let's
+ 
+
+00:02:34.560 --> 00:02:37.610 align:start position:0%
+middleware or something like that let's
+add<00:02:34.860><c> the</c><00:02:35.099><c> same</c><00:02:35.280><c> thing</c><00:02:35.520><c> to</c><00:02:36.180><c> the</c><00:02:36.720><c> logout</c><00:02:37.080><c> action</c>
+
+00:02:37.610 --> 00:02:37.620 align:start position:0%
+add the same thing to the logout action
+ 
+
+00:02:37.620 --> 00:02:39.890 align:start position:0%
+add the same thing to the logout action
+and<00:02:38.099><c> then</c><00:02:38.280><c> let's</c><00:02:38.520><c> create</c><00:02:38.940><c> this</c><00:02:39.599><c> auth</c>
+
+00:02:39.890 --> 00:02:39.900 align:start position:0%
+and then let's create this auth
+ 
+
+00:02:39.900 --> 00:02:42.410 align:start position:0%
+and then let's create this auth
+middleware<00:02:40.440><c> class</c><00:02:40.920><c> we'll</c><00:02:41.519><c> put</c><00:02:41.819><c> this</c><00:02:42.000><c> within</c>
+
+00:02:42.410 --> 00:02:42.420 align:start position:0%
+middleware class we'll put this within
+ 
+
+00:02:42.420 --> 00:02:45.170 align:start position:0%
+middleware class we'll put this within
+the<00:02:42.599><c> middleware</c><00:02:43.080><c> namespace</c><00:02:43.980><c> and</c><00:02:44.700><c> this</c><00:02:44.879><c> needs</c>
+
+00:02:45.170 --> 00:02:45.180 align:start position:0%
+the middleware namespace and this needs
+ 
+
+00:02:45.180 --> 00:02:48.110 align:start position:0%
+the middleware namespace and this needs
+to<00:02:45.360><c> implement</c><00:02:45.980><c> the</c><00:02:46.980><c> middleware</c><00:02:47.400><c> interface</c>
+
+00:02:48.110 --> 00:02:48.120 align:start position:0%
+to implement the middleware interface
+ 
+
+00:02:48.120 --> 00:02:50.990 align:start position:0%
+to implement the middleware interface
+and<00:02:48.780><c> within</c><00:02:49.200><c> the</c><00:02:49.379><c> process</c><00:02:49.739><c> method</c><00:02:50.220><c> we</c><00:02:50.580><c> need</c><00:02:50.760><c> to</c>
+
+00:02:50.990 --> 00:02:51.000 align:start position:0%
+and within the process method we need to
+ 
+
+00:02:51.000 --> 00:02:53.449 align:start position:0%
+and within the process method we need to
+check<00:02:51.300><c> if</c><00:02:51.780><c> the</c><00:02:52.019><c> user</c><00:02:52.379><c> is</c><00:02:52.500><c> logged</c><00:02:52.860><c> in</c><00:02:52.920><c> now</c><00:02:53.220><c> we</c>
+
+00:02:53.449 --> 00:02:53.459 align:start position:0%
+check if the user is logged in now we
+ 
+
+00:02:53.459 --> 00:02:55.850 align:start position:0%
+check if the user is logged in now we
+can<00:02:53.580><c> do</c><00:02:53.760><c> that</c><00:02:54.000><c> by</c><00:02:54.420><c> checking</c><00:02:55.019><c> some</c><00:02:55.379><c> sort</c><00:02:55.680><c> of</c>
+
+00:02:55.850 --> 00:02:55.860 align:start position:0%
+can do that by checking some sort of
+ 
+
+00:02:55.860 --> 00:02:58.250 align:start position:0%
+can do that by checking some sort of
+flag<00:02:56.280><c> within</c><00:02:56.940><c> the</c><00:02:57.120><c> session</c><00:02:57.360><c> that</c><00:02:57.780><c> indicates</c>
+
+00:02:58.250 --> 00:02:58.260 align:start position:0%
+flag within the session that indicates
+ 
+
+00:02:58.260 --> 00:03:00.470 align:start position:0%
+flag within the session that indicates
+the<00:02:58.739><c> user</c><00:02:59.099><c> being</c><00:02:59.280><c> logged</c><00:02:59.700><c> in</c><00:02:59.819><c> we</c><00:03:00.120><c> can</c><00:03:00.239><c> store</c>
+
+00:03:00.470 --> 00:03:00.480 align:start position:0%
+the user being logged in we can store
+ 
+
+00:03:00.480 --> 00:03:02.809 align:start position:0%
+the user being logged in we can store
+something<00:03:00.840><c> like</c><00:03:01.200><c> a</c><00:03:01.440><c> user</c><00:03:01.800><c> ID</c><00:03:01.920><c> when</c><00:03:02.280><c> the</c><00:03:02.519><c> user</c>
+
+00:03:02.809 --> 00:03:02.819 align:start position:0%
+something like a user ID when the user
+ 
+
+00:03:02.819 --> 00:03:04.610 align:start position:0%
+something like a user ID when the user
+logs<00:03:03.180><c> in</c><00:03:03.300><c> and</c><00:03:03.480><c> then</c><00:03:03.660><c> we</c><00:03:03.900><c> can</c><00:03:04.019><c> check</c><00:03:04.260><c> in</c><00:03:04.500><c> this</c>
+
+00:03:04.610 --> 00:03:04.620 align:start position:0%
+logs in and then we can check in this
+ 
+
+00:03:04.620 --> 00:03:07.250 align:start position:0%
+logs in and then we can check in this
+middleware<00:03:05.040><c> if</c><00:03:05.700><c> that</c><00:03:05.940><c> user</c><00:03:06.360><c> is</c><00:03:06.540><c> logged</c><00:03:06.900><c> in</c><00:03:06.959><c> by</c>
+
+00:03:07.250 --> 00:03:07.260 align:start position:0%
+middleware if that user is logged in by
+ 
+
+00:03:07.260 --> 00:03:09.050 align:start position:0%
+middleware if that user is logged in by
+checking<00:03:07.680><c> the</c><00:03:07.980><c> session</c><00:03:08.160><c> if</c><00:03:08.700><c> the</c><00:03:08.879><c> session</c>
+
+00:03:09.050 --> 00:03:09.060 align:start position:0%
+checking the session if the session
+ 
+
+00:03:09.060 --> 00:03:11.270 align:start position:0%
+checking the session if the session
+contains<00:03:09.720><c> the</c><00:03:09.959><c> user</c><00:03:10.319><c> ID</c><00:03:10.440><c> so</c><00:03:10.860><c> we</c><00:03:10.980><c> can</c><00:03:11.159><c> do</c>
+
+00:03:11.270 --> 00:03:11.280 align:start position:0%
+contains the user ID so we can do
+ 
+
+00:03:11.280 --> 00:03:13.790 align:start position:0%
+contains the user ID so we can do
+something<00:03:11.519><c> like</c><00:03:11.819><c> if</c><00:03:12.480><c> the</c><00:03:12.900><c> session</c><00:03:13.140><c> does</c><00:03:13.620><c> not</c>
+
+00:03:13.790 --> 00:03:13.800 align:start position:0%
+something like if the session does not
+ 
+
+00:03:13.800 --> 00:03:16.610 align:start position:0%
+something like if the session does not
+contain<00:03:14.400><c> the</c><00:03:15.000><c> user</c><00:03:15.360><c> flag</c><00:03:15.540><c> or</c><00:03:15.959><c> the</c><00:03:16.140><c> user</c><00:03:16.440><c> ID</c>
+
+00:03:16.610 --> 00:03:16.620 align:start position:0%
+contain the user flag or the user ID
+ 
+
+00:03:16.620 --> 00:03:19.070 align:start position:0%
+contain the user flag or the user ID
+then<00:03:17.220><c> we</c><00:03:17.459><c> can</c><00:03:17.580><c> create</c><00:03:17.879><c> a</c><00:03:18.300><c> new</c><00:03:18.420><c> response</c><00:03:18.900><c> and</c>
+
+00:03:19.070 --> 00:03:19.080 align:start position:0%
+then we can create a new response and
+ 
+
+00:03:19.080 --> 00:03:21.350 align:start position:0%
+then we can create a new response and
+redirect<00:03:19.500><c> the</c><00:03:19.920><c> user</c><00:03:20.340><c> otherwise</c><00:03:20.940><c> we</c><00:03:21.180><c> can</c>
+
+00:03:21.350 --> 00:03:21.360 align:start position:0%
+redirect the user otherwise we can
+ 
+
+00:03:21.360 --> 00:03:23.630 align:start position:0%
+redirect the user otherwise we can
+simply<00:03:21.659><c> continue</c><00:03:21.959><c> handling</c><00:03:22.680><c> the</c><00:03:22.920><c> request</c><00:03:23.220><c> so</c>
+
+00:03:23.630 --> 00:03:23.640 align:start position:0%
+simply continue handling the request so
+ 
+
+00:03:23.640 --> 00:03:26.690 align:start position:0%
+simply continue handling the request so
+to<00:03:23.940><c> create</c><00:03:24.120><c> a</c><00:03:24.599><c> redirect</c><00:03:24.959><c> response</c><00:03:25.680><c> we</c><00:03:26.040><c> need</c><00:03:26.280><c> a</c>
+
+00:03:26.690 --> 00:03:26.700 align:start position:0%
+to create a redirect response we need a
+ 
+
+00:03:26.700 --> 00:03:29.030 align:start position:0%
+to create a redirect response we need a
+response<00:03:27.300><c> Factory</c><00:03:27.540><c> interface</c><00:03:28.440><c> so</c><00:03:28.800><c> let's</c>
+
+00:03:29.030 --> 00:03:29.040 align:start position:0%
+response Factory interface so let's
+ 
+
+00:03:29.040 --> 00:03:33.470 align:start position:0%
+response Factory interface so let's
+inject<00:03:29.519><c> that</c><00:03:29.940><c> in</c><00:03:30.300><c> here</c>
+
+00:03:33.470 --> 00:03:33.480 align:start position:0%
+ 
+ 
+
+00:03:33.480 --> 00:03:35.649 align:start position:0%
+ 
+and<00:03:34.140><c> we'll</c><00:03:34.319><c> do</c><00:03:34.620><c> return</c>
+
+00:03:35.649 --> 00:03:35.659 align:start position:0%
+and we'll do return
+ 
+
+00:03:35.659 --> 00:03:39.369 align:start position:0%
+and we'll do return
+this<00:03:36.659><c> response</c><00:03:37.319><c> Factory</c><00:03:37.560><c> create</c><00:03:38.459><c> response</c>
+
+00:03:39.369 --> 00:03:39.379 align:start position:0%
+this response Factory create response
+ 
+
+00:03:39.379 --> 00:03:43.190 align:start position:0%
+this response Factory create response
+302<00:03:40.379><c> with</c><00:03:40.980><c> header</c><00:03:41.580><c> location</c><00:03:42.180><c> and</c><00:03:43.019><c> will</c>
+
+00:03:43.190 --> 00:03:43.200 align:start position:0%
+302 with header location and will
+ 
+
+00:03:43.200 --> 00:03:45.770 align:start position:0%
+302 with header location and will
+redirect<00:03:43.680><c> to</c><00:03:44.220><c> login</c><00:03:44.459><c> now</c><00:03:45.120><c> let's</c><00:03:45.299><c> test</c><00:03:45.540><c> this</c>
+
+00:03:45.770 --> 00:03:45.780 align:start position:0%
+redirect to login now let's test this
+ 
+
+00:03:45.780 --> 00:03:47.930 align:start position:0%
+redirect to login now let's test this
+out<00:03:45.959><c> to</c><00:03:46.319><c> make</c><00:03:46.500><c> sure</c><00:03:46.739><c> that</c><00:03:47.040><c> it</c><00:03:47.159><c> actually</c><00:03:47.340><c> works</c>
+
+00:03:47.930 --> 00:03:47.940 align:start position:0%
+out to make sure that it actually works
+ 
+
+00:03:47.940 --> 00:03:50.869 align:start position:0%
+out to make sure that it actually works
+so<00:03:48.299><c> let's</c><00:03:48.480><c> go</c><00:03:48.840><c> to</c><00:03:49.019><c> the</c><00:03:49.260><c> browser</c><00:03:49.680><c> let's</c><00:03:50.280><c> try</c><00:03:50.700><c> to</c>
+
+00:03:50.869 --> 00:03:50.879 align:start position:0%
+so let's go to the browser let's try to
+ 
+
+00:03:50.879 --> 00:03:53.690 align:start position:0%
+so let's go to the browser let's try to
+change<00:03:51.420><c> the</c><00:03:51.659><c> url</c><00:03:52.080><c> to</c><00:03:52.319><c> dashboard</c><00:03:52.799><c> page</c><00:03:53.280><c> let's</c>
+
+00:03:53.690 --> 00:03:53.700 align:start position:0%
+change the url to dashboard page let's
+ 
+
+00:03:53.700 --> 00:03:55.850 align:start position:0%
+change the url to dashboard page let's
+visit<00:03:54.000><c> that</c><00:03:54.299><c> and</c><00:03:54.720><c> as</c><00:03:54.840><c> you</c><00:03:55.019><c> can</c><00:03:55.140><c> see</c><00:03:55.260><c> we</c><00:03:55.680><c> are</c>
+
+00:03:55.850 --> 00:03:55.860 align:start position:0%
+visit that and as you can see we are
+ 
+
+00:03:55.860 --> 00:03:58.670 align:start position:0%
+visit that and as you can see we are
+redirected<00:03:56.400><c> back</c><00:03:56.760><c> to</c><00:03:57.239><c> the</c><00:03:57.420><c> login</c><00:03:57.540><c> page</c><00:03:57.959><c> great</c>
+
+00:03:58.670 --> 00:03:58.680 align:start position:0%
+redirected back to the login page great
+ 
+
+00:03:58.680 --> 00:04:01.550 align:start position:0%
+redirected back to the login page great
+so<00:03:59.099><c> the</c><00:03:59.340><c> next</c><00:03:59.459><c> step</c><00:03:59.760><c> now</c><00:04:00.120><c> is</c><00:04:00.480><c> to</c><00:04:00.720><c> implement</c><00:04:01.140><c> the</c>
+
+00:04:01.550 --> 00:04:01.560 align:start position:0%
+so the next step now is to implement the
+ 
+
+00:04:01.560 --> 00:04:04.190 align:start position:0%
+so the next step now is to implement the
+login<00:04:01.739><c> method</c><00:04:02.340><c> on</c><00:04:02.819><c> the</c><00:04:02.940><c> auth</c><00:04:03.239><c> controller</c><00:04:03.900><c> so</c>
+
+00:04:04.190 --> 00:04:04.200 align:start position:0%
+login method on the auth controller so
+ 
+
+00:04:04.200 --> 00:04:06.649 align:start position:0%
+login method on the auth controller so
+let's<00:04:04.379><c> write</c><00:04:04.680><c> down</c><00:04:04.980><c> the</c><00:04:05.340><c> steps</c><00:04:05.879><c> that</c><00:04:06.120><c> we</c><00:04:06.420><c> think</c>
+
+00:04:06.649 --> 00:04:06.659 align:start position:0%
+let's write down the steps that we think
+ 
+
+00:04:06.659 --> 00:04:08.869 align:start position:0%
+let's write down the steps that we think
+that<00:04:07.080><c> needs</c><00:04:07.379><c> to</c><00:04:07.440><c> happen</c><00:04:07.799><c> within</c><00:04:08.519><c> the</c><00:04:08.640><c> login</c>
+
+00:04:08.869 --> 00:04:08.879 align:start position:0%
+that needs to happen within the login
+ 
+
+00:04:08.879 --> 00:04:11.929 align:start position:0%
+that needs to happen within the login
+method<00:04:09.540><c> in</c><00:04:09.959><c> the</c><00:04:10.200><c> controller</c><00:04:10.680><c> so</c><00:04:11.099><c> first</c><00:04:11.340><c> we</c>
+
+00:04:11.929 --> 00:04:11.939 align:start position:0%
+method in the controller so first we
+ 
+
+00:04:11.939 --> 00:04:15.530 align:start position:0%
+method in the controller so first we
+want<00:04:12.180><c> to</c><00:04:12.299><c> validate</c><00:04:13.080><c> the</c><00:04:13.860><c> request</c><00:04:14.220><c> data</c><00:04:15.180><c> then</c>
+
+00:04:15.530 --> 00:04:15.540 align:start position:0%
+want to validate the request data then
+ 
+
+00:04:15.540 --> 00:04:18.170 align:start position:0%
+want to validate the request data then
+we<00:04:15.780><c> want</c><00:04:15.959><c> to</c><00:04:16.079><c> check</c><00:04:16.380><c> the</c><00:04:16.739><c> user</c><00:04:17.180><c> credentials</c>
+
+00:04:18.170 --> 00:04:18.180 align:start position:0%
+we want to check the user credentials
+ 
+
+00:04:18.180 --> 00:04:22.370 align:start position:0%
+we want to check the user credentials
+then<00:04:18.840><c> we</c><00:04:19.139><c> want</c><00:04:19.440><c> to</c><00:04:19.620><c> save</c><00:04:20.519><c> the</c><00:04:20.820><c> user</c><00:04:21.239><c> ID</c><00:04:21.479><c> in</c><00:04:22.199><c> the</c>
+
+00:04:22.370 --> 00:04:22.380 align:start position:0%
+then we want to save the user ID in the
+ 
+
+00:04:22.380 --> 00:04:26.210 align:start position:0%
+then we want to save the user ID in the
+session<00:04:22.560><c> and</c><00:04:23.340><c> finally</c><00:04:23.699><c> redirect</c><00:04:24.540><c> the</c><00:04:25.380><c> user</c><00:04:25.740><c> to</c>
+
+00:04:26.210 --> 00:04:26.220 align:start position:0%
+session and finally redirect the user to
+ 
+
+00:04:26.220 --> 00:04:28.490 align:start position:0%
+session and finally redirect the user to
+the<00:04:26.460><c> home</c><00:04:26.639><c> page</c><00:04:26.940><c> now</c><00:04:27.479><c> the</c><00:04:27.720><c> last</c><00:04:27.900><c> part</c><00:04:28.139><c> we</c>
+
+00:04:28.490 --> 00:04:28.500 align:start position:0%
+the home page now the last part we
+ 
+
+00:04:28.500 --> 00:04:30.530 align:start position:0%
+the home page now the last part we
+already<00:04:28.620><c> have</c><00:04:28.979><c> it</c><00:04:29.160><c> taken</c><00:04:29.520><c> care</c><00:04:29.699><c> of</c><00:04:29.880><c> right</c><00:04:30.360><c> here</c>
+
+00:04:30.530 --> 00:04:30.540 align:start position:0%
+already have it taken care of right here
+ 
+
+00:04:30.540 --> 00:04:32.629 align:start position:0%
+already have it taken care of right here
+so<00:04:30.960><c> we</c><00:04:31.139><c> can</c><00:04:31.259><c> get</c><00:04:31.440><c> rid</c><00:04:31.620><c> of</c><00:04:31.740><c> that</c><00:04:31.919><c> so</c><00:04:32.280><c> we</c><00:04:32.460><c> just</c>
+
+00:04:32.629 --> 00:04:32.639 align:start position:0%
+so we can get rid of that so we just
+ 
+
+00:04:32.639 --> 00:04:35.749 align:start position:0%
+so we can get rid of that so we just
+need<00:04:32.820><c> to</c><00:04:33.000><c> fill</c><00:04:33.180><c> in</c><00:04:33.479><c> these</c><00:04:34.380><c> three</c><00:04:34.500><c> steps</c><00:04:34.919><c> so</c><00:04:35.520><c> for</c>
+
+00:04:35.749 --> 00:04:35.759 align:start position:0%
+need to fill in these three steps so for
+ 
+
+00:04:35.759 --> 00:04:38.090 align:start position:0%
+need to fill in these three steps so for
+the<00:04:36.000><c> first</c><00:04:36.240><c> part</c><00:04:36.600><c> to</c><00:04:37.020><c> validate</c><00:04:37.560><c> the</c><00:04:37.800><c> request</c>
+
+00:04:38.090 --> 00:04:38.100 align:start position:0%
+the first part to validate the request
+ 
+
+00:04:38.100 --> 00:04:40.969 align:start position:0%
+the first part to validate the request
+data<00:04:38.580><c> we</c><00:04:38.820><c> can</c><00:04:38.940><c> actually</c><00:04:39.180><c> copy</c><00:04:40.080><c> the</c><00:04:40.500><c> validator</c>
+
+00:04:40.969 --> 00:04:40.979 align:start position:0%
+data we can actually copy the validator
+ 
+
+00:04:40.979 --> 00:04:43.850 align:start position:0%
+data we can actually copy the validator
+part<00:04:41.520><c> from</c><00:04:42.060><c> the</c><00:04:42.300><c> register</c><00:04:42.660><c> method</c><00:04:43.199><c> so</c><00:04:43.440><c> we</c><00:04:43.680><c> can</c>
+
+00:04:43.850 --> 00:04:43.860 align:start position:0%
+part from the register method so we can
+ 
+
+00:04:43.860 --> 00:04:46.909 align:start position:0%
+part from the register method so we can
+maybe<00:04:44.220><c> copy</c><00:04:44.940><c> these</c><00:04:45.540><c> things</c><00:04:45.660><c> right</c><00:04:46.020><c> here</c><00:04:46.259><c> and</c>
+
+00:04:46.909 --> 00:04:46.919 align:start position:0%
+maybe copy these things right here and
+ 
+
+00:04:46.919 --> 00:04:49.670 align:start position:0%
+maybe copy these things right here and
+paste<00:04:47.340><c> it</c><00:04:47.460><c> here</c><00:04:47.759><c> and</c><00:04:48.419><c> we're</c><00:04:48.840><c> checking</c><00:04:49.500><c> the</c>
+
+00:04:49.670 --> 00:04:49.680 align:start position:0%
+paste it here and we're checking the
+ 
+
+00:04:49.680 --> 00:04:53.330 align:start position:0%
+paste it here and we're checking the
+requirement<00:04:50.220><c> on</c><00:04:50.820><c> the</c><00:04:51.060><c> email</c><00:04:51.300><c> and</c><00:04:52.259><c> password</c><00:04:52.800><c> so</c>
+
+00:04:53.330 --> 00:04:53.340 align:start position:0%
+requirement on the email and password so
+ 
+
+00:04:53.340 --> 00:04:55.969 align:start position:0%
+requirement on the email and password so
+let's<00:04:53.520><c> get</c><00:04:53.759><c> rid</c><00:04:53.940><c> of</c><00:04:54.180><c> these</c><00:04:54.960><c> and</c><00:04:55.500><c> we're</c><00:04:55.620><c> also</c>
+
+00:04:55.969 --> 00:04:55.979 align:start position:0%
+let's get rid of these and we're also
+ 
+
+00:04:55.979 --> 00:04:58.249 align:start position:0%
+let's get rid of these and we're also
+checking<00:04:56.340><c> if</c><00:04:56.639><c> the</c><00:04:56.820><c> given</c><00:04:57.180><c> email</c><00:04:57.360><c> is</c><00:04:57.780><c> a</c><00:04:57.900><c> valid</c>
+
+00:04:58.249 --> 00:04:58.259 align:start position:0%
+checking if the given email is a valid
+ 
+
+00:04:58.259 --> 00:05:01.490 align:start position:0%
+checking if the given email is a valid
+email<00:04:58.680><c> then</c><00:04:59.400><c> we</c><00:04:59.759><c> need</c><00:04:59.940><c> to</c><00:05:00.180><c> check</c><00:05:00.479><c> if</c><00:05:00.960><c> the</c><00:05:01.139><c> user</c>
+
+00:05:01.490 --> 00:05:01.500 align:start position:0%
+email then we need to check if the user
+ 
+
+00:05:01.500 --> 00:05:04.730 align:start position:0%
+email then we need to check if the user
+has<00:05:01.919><c> entered</c><00:05:02.460><c> the</c><00:05:02.940><c> valid</c><00:05:03.360><c> credentials</c><00:05:04.199><c> now</c><00:05:04.560><c> to</c>
+
+00:05:04.730 --> 00:05:04.740 align:start position:0%
+has entered the valid credentials now to
+ 
+
+00:05:04.740 --> 00:05:06.530 align:start position:0%
+has entered the valid credentials now to
+do<00:05:04.860><c> that</c><00:05:04.979><c> we</c><00:05:05.220><c> need</c><00:05:05.400><c> to</c><00:05:05.460><c> run</c><00:05:05.699><c> a</c><00:05:05.880><c> query</c><00:05:06.120><c> to</c><00:05:06.360><c> get</c>
+
+00:05:06.530 --> 00:05:06.540 align:start position:0%
+do that we need to run a query to get
+ 
+
+00:05:06.540 --> 00:05:09.170 align:start position:0%
+do that we need to run a query to get
+the<00:05:06.720><c> user</c><00:05:07.080><c> entity</c><00:05:07.440><c> so</c><00:05:07.919><c> that</c><00:05:08.220><c> we</c><00:05:08.520><c> can</c><00:05:08.639><c> get</c><00:05:08.940><c> the</c>
+
+00:05:09.170 --> 00:05:09.180 align:start position:0%
+the user entity so that we can get the
+ 
+
+00:05:09.180 --> 00:05:11.450 align:start position:0%
+the user entity so that we can get the
+user's<00:05:09.720><c> hashed</c><00:05:10.199><c> password</c><00:05:10.560><c> we</c><00:05:11.160><c> can</c><00:05:11.340><c> use</c>
+
+00:05:11.450 --> 00:05:11.460 align:start position:0%
+user's hashed password we can use
+ 
+
+00:05:11.460 --> 00:05:13.790 align:start position:0%
+user's hashed password we can use
+entitymanager<00:05:12.419><c> for</c><00:05:12.660><c> that</c><00:05:12.840><c> so</c><00:05:13.139><c> we</c><00:05:13.380><c> can</c><00:05:13.500><c> do</c>
+
+00:05:13.790 --> 00:05:13.800 align:start position:0%
+entitymanager for that so we can do
+ 
+
+00:05:13.800 --> 00:05:16.850 align:start position:0%
+entitymanager for that so we can do
+something<00:05:14.100><c> like</c><00:05:14.400><c> user</c><00:05:14.940><c> equals</c><00:05:15.600><c> this</c><00:05:16.440><c> entity</c>
+
+00:05:16.850 --> 00:05:16.860 align:start position:0%
+something like user equals this entity
+ 
+
+00:05:16.860 --> 00:05:20.450 align:start position:0%
+something like user equals this entity
+manager<00:05:17.880><c> get</c><00:05:18.479><c> repository</c><00:05:19.259><c> and</c><00:05:19.800><c> we'll</c><00:05:19.979><c> get</c><00:05:20.220><c> the</c>
+
+00:05:20.450 --> 00:05:20.460 align:start position:0%
+manager get repository and we'll get the
+ 
+
+00:05:20.460 --> 00:05:23.510 align:start position:0%
+manager get repository and we'll get the
+default<00:05:20.880><c> user</c><00:05:21.660><c> entity</c><00:05:22.080><c> repository</c><00:05:22.800><c> and</c><00:05:23.340><c> we'll</c>
+
+00:05:23.510 --> 00:05:23.520 align:start position:0%
+default user entity repository and we'll
+ 
+
+00:05:23.520 --> 00:05:26.510 align:start position:0%
+default user entity repository and we'll
+call<00:05:23.759><c> find</c><00:05:24.060><c> one</c><00:05:24.360><c> buy</c><00:05:24.660><c> and</c><00:05:25.080><c> pass</c><00:05:25.380><c> the</c><00:05:25.919><c> criteria</c>
+
+00:05:26.510 --> 00:05:26.520 align:start position:0%
+call find one buy and pass the criteria
+ 
+
+00:05:26.520 --> 00:05:29.390 align:start position:0%
+call find one buy and pass the criteria
+where<00:05:27.180><c> we'll</c><00:05:27.419><c> check</c><00:05:27.660><c> for</c><00:05:27.900><c> the</c><00:05:28.080><c> email</c><00:05:28.400><c> equals</c>
+
+00:05:29.390 --> 00:05:29.400 align:start position:0%
+where we'll check for the email equals
+ 
+
+00:05:29.400 --> 00:05:32.749 align:start position:0%
+where we'll check for the email equals
+data<00:05:30.240><c> email</c><00:05:30.720><c> then</c><00:05:31.320><c> if</c><00:05:31.620><c> the</c><00:05:31.800><c> user</c><00:05:32.100><c> is</c><00:05:32.280><c> not</c><00:05:32.460><c> found</c>
+
+00:05:32.749 --> 00:05:32.759 align:start position:0%
+data email then if the user is not found
+ 
+
+00:05:32.759 --> 00:05:35.510 align:start position:0%
+data email then if the user is not found
+by<00:05:33.180><c> the</c><00:05:33.419><c> email</c><00:05:33.600><c> we</c><00:05:34.199><c> need</c><00:05:34.380><c> to</c><00:05:34.560><c> throw</c><00:05:34.860><c> the</c>
+
+00:05:35.510 --> 00:05:35.520 align:start position:0%
+by the email we need to throw the
+ 
+
+00:05:35.520 --> 00:05:37.550 align:start position:0%
+by the email we need to throw the
+exception<00:05:36.000><c> and</c><00:05:36.360><c> we</c><00:05:36.600><c> can</c><00:05:36.720><c> pass</c><00:05:36.900><c> the</c><00:05:37.199><c> error</c>
+
+00:05:37.550 --> 00:05:37.560 align:start position:0%
+exception and we can pass the error
+ 
+
+00:05:37.560 --> 00:05:41.090 align:start position:0%
+exception and we can pass the error
+ourselves<00:05:38.340><c> you</c><00:05:38.880><c> have</c><00:05:39.180><c> entered</c><00:05:39.840><c> an</c><00:05:40.500><c> invalid</c>
+
+00:05:41.090 --> 00:05:41.100 align:start position:0%
+ourselves you have entered an invalid
+ 
+
+00:05:41.100 --> 00:05:44.330 align:start position:0%
+ourselves you have entered an invalid
+username<00:05:41.940><c> or</c><00:05:42.419><c> password</c><00:05:42.720><c> now</c><00:05:43.380><c> we</c><00:05:43.560><c> also</c><00:05:43.800><c> need</c><00:05:44.039><c> to</c>
+
+00:05:44.330 --> 00:05:44.340 align:start position:0%
+username or password now we also need to
+ 
+
+00:05:44.340 --> 00:05:47.090 align:start position:0%
+username or password now we also need to
+check<00:05:44.699><c> if</c><00:05:45.120><c> the</c><00:05:45.360><c> user's</c><00:05:45.780><c> password</c><00:05:46.020><c> matches</c><00:05:46.860><c> and</c>
+
+00:05:47.090 --> 00:05:47.100 align:start position:0%
+check if the user's password matches and
+ 
+
+00:05:47.100 --> 00:05:49.010 align:start position:0%
+check if the user's password matches and
+we<00:05:47.400><c> can</c><00:05:47.520><c> check</c><00:05:47.759><c> it</c><00:05:48.000><c> within</c><00:05:48.419><c> the</c><00:05:48.600><c> same</c><00:05:48.720><c> if</c>
+
+00:05:49.010 --> 00:05:49.020 align:start position:0%
+we can check it within the same if
+ 
+
+00:05:49.020 --> 00:05:50.629 align:start position:0%
+we can check it within the same if
+conditional<00:05:49.620><c> here</c><00:05:49.800><c> so</c><00:05:50.039><c> we</c><00:05:50.160><c> can</c><00:05:50.280><c> do</c><00:05:50.460><c> something</c>
+
+00:05:50.629 --> 00:05:50.639 align:start position:0%
+conditional here so we can do something
+ 
+
+00:05:50.639 --> 00:05:53.150 align:start position:0%
+conditional here so we can do something
+like<00:05:50.880><c> if</c><00:05:51.060><c> user</c><00:05:51.479><c> is</c><00:05:51.660><c> not</c><00:05:51.780><c> found</c><00:05:52.020><c> or</c><00:05:52.680><c> the</c>
+
+00:05:53.150 --> 00:05:53.160 align:start position:0%
+like if user is not found or the
+ 
+
+00:05:53.160 --> 00:05:55.310 align:start position:0%
+like if user is not found or the
+password<00:05:53.340><c> doesn't</c><00:05:53.880><c> match</c><00:05:54.240><c> using</c><00:05:54.960><c> password</c>
+
+00:05:55.310 --> 00:05:55.320 align:start position:0%
+password doesn't match using password
+ 
+
+00:05:55.320 --> 00:05:58.730 align:start position:0%
+password doesn't match using password
+verify<00:05:56.160><c> function</c><00:05:56.699><c> where</c><00:05:57.300><c> we</c><00:05:57.600><c> pass</c><00:05:57.900><c> plain</c><00:05:58.560><c> text</c>
+
+00:05:58.730 --> 00:05:58.740 align:start position:0%
+verify function where we pass plain text
+ 
+
+00:05:58.740 --> 00:06:02.029 align:start position:0%
+verify function where we pass plain text
+password<00:05:59.220><c> and</c><00:05:59.940><c> compare</c><00:06:00.419><c> it</c><00:06:00.600><c> with</c><00:06:01.199><c> the</c><00:06:01.440><c> user's</c>
+
+00:06:02.029 --> 00:06:02.039 align:start position:0%
+password and compare it with the user's
+ 
+
+00:06:02.039 --> 00:06:05.150 align:start position:0%
+password and compare it with the user's
+hashed<00:06:02.820><c> password</c><00:06:03.240><c> notice</c><00:06:04.199><c> that</c><00:06:04.440><c> I'm</c><00:06:04.680><c> throwing</c>
+
+00:06:05.150 --> 00:06:05.160 align:start position:0%
+hashed password notice that I'm throwing
+ 
+
+00:06:05.160 --> 00:06:07.249 align:start position:0%
+hashed password notice that I'm throwing
+a<00:06:05.400><c> very</c><00:06:05.759><c> generic</c><00:06:06.300><c> error</c><00:06:06.780><c> message</c><00:06:06.900><c> here</c>
+
+00:06:07.249 --> 00:06:07.259 align:start position:0%
+a very generic error message here
+ 
+
+00:06:07.259 --> 00:06:10.070 align:start position:0%
+a very generic error message here
+without<00:06:07.620><c> being</c><00:06:08.160><c> too</c><00:06:08.759><c> specific</c><00:06:09.240><c> we</c><00:06:09.840><c> don't</c><00:06:09.960><c> want</c>
+
+00:06:10.070 --> 00:06:10.080 align:start position:0%
+without being too specific we don't want
+ 
+
+00:06:10.080 --> 00:06:12.050 align:start position:0%
+without being too specific we don't want
+to<00:06:10.199><c> give</c><00:06:10.380><c> user</c><00:06:10.860><c> too</c><00:06:11.039><c> much</c><00:06:11.220><c> information</c><00:06:11.460><c> on</c>
+
+00:06:12.050 --> 00:06:12.060 align:start position:0%
+to give user too much information on
+ 
+
+00:06:12.060 --> 00:06:14.330 align:start position:0%
+to give user too much information on
+whether<00:06:12.360><c> their</c><00:06:12.660><c> username</c><00:06:13.199><c> was</c><00:06:13.440><c> not</c><00:06:13.680><c> found</c><00:06:13.919><c> or</c>
+
+00:06:14.330 --> 00:06:14.340 align:start position:0%
+whether their username was not found or
+ 
+
+00:06:14.340 --> 00:06:16.430 align:start position:0%
+whether their username was not found or
+their<00:06:14.580><c> password</c><00:06:14.820><c> didn't</c><00:06:15.300><c> match</c><00:06:15.600><c> and</c><00:06:16.139><c> so</c><00:06:16.259><c> on</c>
+
+00:06:16.430 --> 00:06:16.440 align:start position:0%
+their password didn't match and so on
+ 
+
+00:06:16.440 --> 00:06:18.469 align:start position:0%
+their password didn't match and so on
+that's<00:06:16.740><c> why</c><00:06:16.979><c> the</c><00:06:17.280><c> error</c><00:06:17.520><c> message</c><00:06:17.639><c> is</c><00:06:17.820><c> is</c><00:06:18.300><c> not</c>
+
+00:06:18.469 --> 00:06:18.479 align:start position:0%
+that's why the error message is is not
+ 
+
+00:06:18.479 --> 00:06:21.110 align:start position:0%
+that's why the error message is is not
+being<00:06:18.840><c> too</c><00:06:19.320><c> specific</c><00:06:19.800><c> alright</c><00:06:20.460><c> so</c><00:06:20.699><c> the</c><00:06:20.940><c> next</c>
+
+00:06:21.110 --> 00:06:21.120 align:start position:0%
+being too specific alright so the next
+ 
+
+00:06:21.120 --> 00:06:24.290 align:start position:0%
+being too specific alright so the next
+step<00:06:21.419><c> is</c><00:06:21.960><c> to</c><00:06:22.380><c> save</c><00:06:22.620><c> the</c><00:06:22.860><c> user</c><00:06:23.220><c> ID</c><00:06:23.400><c> in</c><00:06:24.000><c> session</c>
+
+00:06:24.290 --> 00:06:24.300 align:start position:0%
+step is to save the user ID in session
+ 
+
+00:06:24.300 --> 00:06:26.330 align:start position:0%
+step is to save the user ID in session
+and<00:06:24.600><c> we</c><00:06:24.840><c> can</c><00:06:24.960><c> do</c><00:06:25.139><c> that</c><00:06:25.380><c> by</c><00:06:25.800><c> simply</c><00:06:26.100><c> doing</c>
+
+00:06:26.330 --> 00:06:26.340 align:start position:0%
+and we can do that by simply doing
+ 
+
+00:06:26.340 --> 00:06:30.770 align:start position:0%
+and we can do that by simply doing
+session<00:06:26.940><c> user</c><00:06:27.840><c> equals</c><00:06:28.740><c> user</c><00:06:29.400><c> get</c><00:06:29.819><c> ID</c><00:06:30.120><c> because</c>
+
+00:06:30.770 --> 00:06:30.780 align:start position:0%
+session user equals user get ID because
+ 
+
+00:06:30.780 --> 00:06:33.770 align:start position:0%
+session user equals user get ID because
+this<00:06:31.199><c> user</c><00:06:31.620><c> is</c><00:06:32.039><c> the</c><00:06:32.280><c> user</c><00:06:32.639><c> entity</c><00:06:33.180><c> now</c><00:06:33.600><c> before</c>
+
+00:06:33.770 --> 00:06:33.780 align:start position:0%
+this user is the user entity now before
+ 
+
+00:06:33.780 --> 00:06:35.570 align:start position:0%
+this user is the user entity now before
+we<00:06:34.080><c> test</c><00:06:34.199><c> this</c><00:06:34.500><c> out</c><00:06:34.680><c> we</c><00:06:35.039><c> need</c><00:06:35.160><c> to</c><00:06:35.400><c> actually</c>
+
+00:06:35.570 --> 00:06:35.580 align:start position:0%
+we test this out we need to actually
+ 
+
+00:06:35.580 --> 00:06:39.170 align:start position:0%
+we test this out we need to actually
+modify<00:06:36.360><c> the</c><00:06:36.960><c> login</c><00:06:37.259><c> twig</c><00:06:38.039><c> template</c><00:06:38.580><c> and</c><00:06:38.880><c> add</c>
+
+00:06:39.170 --> 00:06:39.180 align:start position:0%
+modify the login twig template and add
+ 
+
+00:06:39.180 --> 00:06:41.629 align:start position:0%
+modify the login twig template and add
+some<00:06:39.419><c> validation</c><00:06:39.960><c> handling</c><00:06:40.440><c> within</c><00:06:41.039><c> our</c><00:06:41.280><c> form</c>
+
+00:06:41.629 --> 00:06:41.639 align:start position:0%
+some validation handling within our form
+ 
+
+00:06:41.639 --> 00:06:44.029 align:start position:0%
+some validation handling within our form
+so<00:06:42.060><c> first</c><00:06:42.300><c> within</c><00:06:42.720><c> the</c><00:06:42.900><c> input</c><00:06:43.139><c> we'll</c><00:06:43.440><c> put</c><00:06:43.740><c> the</c>
+
+00:06:44.029 --> 00:06:44.039 align:start position:0%
+so first within the input we'll put the
+ 
+
+00:06:44.039 --> 00:06:46.850 align:start position:0%
+so first within the input we'll put the
+old<00:06:44.340><c> email</c><00:06:44.940><c> value</c><00:06:45.479><c> when</c><00:06:46.199><c> the</c><00:06:46.380><c> user</c><00:06:46.740><c> is</c>
+
+00:06:46.850 --> 00:06:46.860 align:start position:0%
+old email value when the user is
+ 
+
+00:06:46.860 --> 00:06:49.070 align:start position:0%
+old email value when the user is
+redirected<00:06:47.460><c> back</c><00:06:47.639><c> with</c><00:06:48.060><c> errors</c><00:06:48.539><c> so</c><00:06:48.780><c> that</c><00:06:48.900><c> we</c>
+
+00:06:49.070 --> 00:06:49.080 align:start position:0%
+redirected back with errors so that we
+ 
+
+00:06:49.080 --> 00:06:51.350 align:start position:0%
+redirected back with errors so that we
+preview<00:06:49.500><c> the</c><00:06:49.979><c> email</c><00:06:50.160><c> for</c><00:06:50.520><c> them</c><00:06:50.699><c> and</c><00:06:51.060><c> then</c><00:06:51.180><c> we</c>
+
+00:06:51.350 --> 00:06:51.360 align:start position:0%
+preview the email for them and then we
+ 
+
+00:06:51.360 --> 00:06:53.090 align:start position:0%
+preview the email for them and then we
+can<00:06:51.479><c> use</c><00:06:51.720><c> the</c><00:06:52.020><c> same</c><00:06:52.199><c> thing</c><00:06:52.380><c> that</c><00:06:52.620><c> we</c><00:06:52.800><c> did</c><00:06:52.919><c> in</c>
+
+00:06:53.090 --> 00:06:53.100 align:start position:0%
+can use the same thing that we did in
+ 
+
+00:06:53.100 --> 00:06:56.029 align:start position:0%
+can use the same thing that we did in
+the<00:06:53.280><c> register</c><00:06:53.580><c> template</c><00:06:54.479><c> and</c><00:06:54.840><c> add</c><00:06:55.080><c> it</c><00:06:55.319><c> in</c><00:06:55.800><c> here</c>
+
+00:06:56.029 --> 00:06:56.039 align:start position:0%
+the register template and add it in here
+ 
+
+00:06:56.039 --> 00:06:58.730 align:start position:0%
+the register template and add it in here
+this<00:06:56.639><c> will</c><00:06:56.819><c> be</c><00:06:56.940><c> email</c><00:06:57.300><c> and</c><00:06:57.960><c> we'll</c><00:06:58.080><c> do</c><00:06:58.319><c> the</c><00:06:58.440><c> same</c>
+
+00:06:58.730 --> 00:06:58.740 align:start position:0%
+this will be email and we'll do the same
+ 
+
+00:06:58.740 --> 00:07:01.189 align:start position:0%
+this will be email and we'll do the same
+thing<00:06:59.039><c> for</c><00:06:59.460><c> the</c><00:06:59.699><c> password</c><00:07:00.000><c> and</c><00:07:00.720><c> we</c><00:07:00.840><c> need</c><00:07:01.020><c> to</c>
+
+00:07:01.189 --> 00:07:01.199 align:start position:0%
+thing for the password and we need to
+ 
+
+00:07:01.199 --> 00:07:04.070 align:start position:0%
+thing for the password and we need to
+add<00:07:01.500><c> the</c><00:07:01.860><c> necessary</c><00:07:02.280><c> divs</c><00:07:02.819><c> so</c><00:07:03.539><c> this</c><00:07:03.780><c> will</c><00:07:03.900><c> be</c>
+
+00:07:04.070 --> 00:07:04.080 align:start position:0%
+add the necessary divs so this will be
+ 
+
+00:07:04.080 --> 00:07:06.770 align:start position:0%
+add the necessary divs so this will be
+for<00:07:04.319><c> email</c><00:07:04.620><c> and</c><00:07:05.340><c> this</c><00:07:05.520><c> will</c><00:07:05.699><c> be</c><00:07:05.880><c> for</c><00:07:06.240><c> password</c>
+
+00:07:06.770 --> 00:07:06.780 align:start position:0%
+for email and this will be for password
+ 
+
+00:07:06.780 --> 00:07:09.469 align:start position:0%
+for email and this will be for password
+alright<00:07:07.560><c> so</c><00:07:07.800><c> let's</c><00:07:08.039><c> give</c><00:07:08.340><c> this</c><00:07:08.580><c> a</c><00:07:08.759><c> try</c><00:07:08.880><c> now</c><00:07:09.180><c> let</c>
+
+00:07:09.469 --> 00:07:09.479 align:start position:0%
+alright so let's give this a try now let
+ 
+
+00:07:09.479 --> 00:07:12.170 align:start position:0%
+alright so let's give this a try now let
+me<00:07:09.600><c> close</c><00:07:09.840><c> this</c><00:07:10.139><c> out</c><00:07:10.380><c> let's</c><00:07:11.100><c> open</c><00:07:11.460><c> the</c><00:07:11.759><c> browser</c>
+
+00:07:12.170 --> 00:07:12.180 align:start position:0%
+me close this out let's open the browser
+ 
+
+00:07:12.180 --> 00:07:14.870 align:start position:0%
+me close this out let's open the browser
+we<00:07:12.660><c> know</c><00:07:12.840><c> that</c><00:07:13.139><c> we</c><00:07:13.440><c> can</c><00:07:13.560><c> submit</c><00:07:14.039><c> an</c><00:07:14.280><c> empty</c><00:07:14.639><c> form</c>
+
+00:07:14.870 --> 00:07:14.880 align:start position:0%
+we know that we can submit an empty form
+ 
+
+00:07:14.880 --> 00:07:17.029 align:start position:0%
+we know that we can submit an empty form
+because<00:07:15.419><c> we</c><00:07:15.720><c> have</c><00:07:15.900><c> the</c><00:07:16.199><c> basic</c><00:07:16.500><c> client-side</c>
+
+00:07:17.029 --> 00:07:17.039 align:start position:0%
+because we have the basic client-side
+ 
+
+00:07:17.039 --> 00:07:19.730 align:start position:0%
+because we have the basic client-side
+validation<00:07:17.580><c> so</c><00:07:17.759><c> so</c><00:07:18.180><c> let's</c><00:07:18.419><c> enter</c><00:07:18.720><c> some</c><00:07:19.259><c> wrong</c>
+
+00:07:19.730 --> 00:07:19.740 align:start position:0%
+validation so so let's enter some wrong
+ 
+
+00:07:19.740 --> 00:07:22.610 align:start position:0%
+validation so so let's enter some wrong
+credentials<00:07:20.580><c> here</c><00:07:20.759><c> click</c><00:07:21.599><c> login</c><00:07:21.780><c> and</c><00:07:22.440><c> we're</c>
+
+00:07:22.610 --> 00:07:22.620 align:start position:0%
+credentials here click login and we're
+ 
+
+00:07:22.620 --> 00:07:24.950 align:start position:0%
+credentials here click login and we're
+getting<00:07:22.860><c> an</c><00:07:23.160><c> error</c><00:07:23.580><c> undefined</c><00:07:24.240><c> array</c><00:07:24.660><c> key</c>
+
+00:07:24.950 --> 00:07:24.960 align:start position:0%
+getting an error undefined array key
+ 
+
+00:07:24.960 --> 00:07:27.770 align:start position:0%
+getting an error undefined array key
+email<00:07:25.500><c> did</c><00:07:26.099><c> I</c><00:07:26.280><c> forget</c><00:07:26.400><c> to</c><00:07:26.699><c> add</c><00:07:27.000><c> the</c><00:07:27.180><c> name</c><00:07:27.479><c> to</c>
+
+00:07:27.770 --> 00:07:27.780 align:start position:0%
+email did I forget to add the name to
+ 
+
+00:07:27.780 --> 00:07:31.010 align:start position:0%
+email did I forget to add the name to
+the<00:07:27.960><c> login</c><00:07:28.139><c> template</c><00:07:28.800><c> uh</c><00:07:29.639><c> yes</c><00:07:29.819><c> I</c><00:07:30.060><c> did</c><00:07:30.180><c> so</c><00:07:30.780><c> this</c>
+
+00:07:31.010 --> 00:07:31.020 align:start position:0%
+the login template uh yes I did so this
+ 
+
+00:07:31.020 --> 00:07:34.010 align:start position:0%
+the login template uh yes I did so this
+needs<00:07:31.319><c> to</c><00:07:31.380><c> have</c><00:07:31.620><c> name</c><00:07:31.979><c> email</c><00:07:32.819><c> and</c><00:07:33.479><c> this</c><00:07:33.660><c> needs</c>
+
+00:07:34.010 --> 00:07:34.020 align:start position:0%
+needs to have name email and this needs
+ 
+
+00:07:34.020 --> 00:07:37.129 align:start position:0%
+needs to have name email and this needs
+to<00:07:34.080><c> have</c><00:07:34.380><c> name</c><00:07:34.860><c> password</c><00:07:35.580><c> let's</c><00:07:36.360><c> try</c><00:07:36.720><c> that</c><00:07:36.900><c> out</c>
+
+00:07:37.129 --> 00:07:37.139 align:start position:0%
+to have name password let's try that out
+ 
+
+00:07:37.139 --> 00:07:40.550 align:start position:0%
+to have name password let's try that out
+again<00:07:37.380><c> submit</c><00:07:38.340><c> the</c><00:07:38.699><c> wrong</c><00:07:38.960><c> credentials</c><00:07:39.960><c> and</c>
+
+00:07:40.550 --> 00:07:40.560 align:start position:0%
+again submit the wrong credentials and
+ 
+
+00:07:40.560 --> 00:07:42.830 align:start position:0%
+again submit the wrong credentials and
+sure<00:07:40.740><c> enough</c><00:07:40.919><c> we</c><00:07:41.280><c> redirect</c><00:07:41.699><c> it</c><00:07:41.940><c> back</c><00:07:42.180><c> with</c><00:07:42.660><c> the</c>
+
+00:07:42.830 --> 00:07:42.840 align:start position:0%
+sure enough we redirect it back with the
+ 
+
+00:07:42.840 --> 00:07:44.930 align:start position:0%
+sure enough we redirect it back with the
+proper<00:07:43.139><c> error</c><00:07:43.500><c> message</c><00:07:43.620><c> and</c><00:07:44.099><c> the</c><00:07:44.220><c> email</c><00:07:44.400><c> is</c>
+
+00:07:44.930 --> 00:07:44.940 align:start position:0%
+proper error message and the email is
+ 
+
+00:07:44.940 --> 00:07:47.330 align:start position:0%
+proper error message and the email is
+pre-filled<00:07:45.720><c> now</c><00:07:46.020><c> I</c><00:07:46.139><c> already</c><00:07:46.319><c> have</c><00:07:46.680><c> an</c><00:07:46.979><c> user</c>
+
+00:07:47.330 --> 00:07:47.340 align:start position:0%
+pre-filled now I already have an user
+ 
+
+00:07:47.340 --> 00:07:49.309 align:start position:0%
+pre-filled now I already have an user
+that<00:07:47.699><c> I</c><00:07:48.000><c> created</c><00:07:48.360><c> in</c><00:07:48.780><c> one</c><00:07:48.960><c> of</c><00:07:49.080><c> the</c><00:07:49.199><c> previous</c>
+
+00:07:49.309 --> 00:07:49.319 align:start position:0%
+that I created in one of the previous
+ 
+
+00:07:49.319 --> 00:07:52.550 align:start position:0%
+that I created in one of the previous
+videos<00:07:49.740><c> so</c><00:07:50.400><c> we'll</c><00:07:50.699><c> just</c><00:07:51.000><c> use</c><00:07:51.479><c> the</c><00:07:52.139><c> correct</c>
+
+00:07:52.550 --> 00:07:52.560 align:start position:0%
+videos so we'll just use the correct
+ 
+
+00:07:52.560 --> 00:07:55.850 align:start position:0%
+videos so we'll just use the correct
+user<00:07:53.520><c> and</c><00:07:54.300><c> sure</c><00:07:54.539><c> enough</c><00:07:54.720><c> we</c><00:07:55.080><c> are</c><00:07:55.259><c> redirected</c>
+
+00:07:55.850 --> 00:07:55.860 align:start position:0%
+user and sure enough we are redirected
+ 
+
+00:07:55.860 --> 00:07:58.309 align:start position:0%
+user and sure enough we are redirected
+to<00:07:56.400><c> dashboard</c><00:07:56.880><c> and</c><00:07:57.479><c> that</c><00:07:57.599><c> means</c><00:07:57.900><c> that</c><00:07:58.080><c> because</c>
+
+00:07:58.309 --> 00:07:58.319 align:start position:0%
+to dashboard and that means that because
+ 
+
+00:07:58.319 --> 00:08:00.170 align:start position:0%
+to dashboard and that means that because
+we're<00:07:58.620><c> not</c><00:07:58.860><c> being</c><00:07:59.039><c> redirected</c><00:07:59.639><c> back</c><00:07:59.880><c> to</c><00:08:00.060><c> the</c>
+
+00:08:00.170 --> 00:08:00.180 align:start position:0%
+we're not being redirected back to the
+ 
+
+00:08:00.180 --> 00:08:03.290 align:start position:0%
+we're not being redirected back to the
+login<00:08:00.360><c> page</c><00:08:00.840><c> the</c><00:08:01.500><c> user</c><00:08:01.860><c> is</c><00:08:02.280><c> actually</c><00:08:02.520><c> logged</c>
+
+00:08:03.290 --> 00:08:03.300 align:start position:0%
+login page the user is actually logged
+ 
+
+00:08:03.300 --> 00:08:06.110 align:start position:0%
+login page the user is actually logged
+in<00:08:03.360><c> let's</c><00:08:04.080><c> inspect</c><00:08:04.560><c> the</c><00:08:04.860><c> element</c><00:08:05.099><c> switch</c><00:08:05.699><c> to</c>
+
+00:08:06.110 --> 00:08:06.120 align:start position:0%
+in let's inspect the element switch to
+ 
+
+00:08:06.120 --> 00:08:08.689 align:start position:0%
+in let's inspect the element switch to
+the<00:08:06.360><c> application</c><00:08:06.960><c> Tab</c><00:08:07.500><c> and</c><00:08:07.919><c> within</c><00:08:08.460><c> the</c>
+
+00:08:08.689 --> 00:08:08.699 align:start position:0%
+the application Tab and within the
+ 
+
+00:08:08.699 --> 00:08:11.210 align:start position:0%
+the application Tab and within the
+cookie<00:08:09.180><c> section</c><00:08:09.419><c> under</c><00:08:09.960><c> localhost</c><00:08:10.560><c> we</c><00:08:11.039><c> see</c>
+
+00:08:11.210 --> 00:08:11.220 align:start position:0%
+cookie section under localhost we see
+ 
+
+00:08:11.220 --> 00:08:13.249 align:start position:0%
+cookie section under localhost we see
+that<00:08:11.460><c> the</c><00:08:11.699><c> session</c><00:08:11.819><c> ID</c><00:08:12.120><c> cookie</c><00:08:12.720><c> was</c><00:08:12.900><c> created</c>
+
+00:08:13.249 --> 00:08:13.259 align:start position:0%
+that the session ID cookie was created
+ 
+
+00:08:13.259 --> 00:08:15.409 align:start position:0%
+that the session ID cookie was created
+now<00:08:13.800><c> you</c><00:08:13.979><c> will</c><00:08:14.099><c> know</c><00:08:14.280><c> what</c><00:08:14.460><c> the</c><00:08:14.639><c> session</c><00:08:14.819><c> ID</c><00:08:15.120><c> is</c>
+
+00:08:15.409 --> 00:08:15.419 align:start position:0%
+now you will know what the session ID is
+ 
+
+00:08:15.419 --> 00:08:18.230 align:start position:0%
+now you will know what the session ID is
+if<00:08:15.780><c> you</c><00:08:15.900><c> watch</c><00:08:16.139><c> the</c><00:08:16.560><c> sessions</c><00:08:17.039><c> video</c><00:08:17.340><c> but</c><00:08:17.699><c> but</c>
+
+00:08:18.230 --> 00:08:18.240 align:start position:0%
+if you watch the sessions video but but
+ 
+
+00:08:18.240 --> 00:08:19.790 align:start position:0%
+if you watch the sessions video but but
+whenever<00:08:18.660><c> the</c><00:08:18.900><c> session</c><00:08:19.080><c> is</c><00:08:19.379><c> started</c>
+
+00:08:19.790 --> 00:08:19.800 align:start position:0%
+whenever the session is started
+ 
+
+00:08:19.800 --> 00:08:22.369 align:start position:0%
+whenever the session is started
+basically<00:08:20.340><c> generates</c><00:08:21.000><c> the</c><00:08:21.419><c> session</c><00:08:21.599><c> ID</c><00:08:21.960><c> and</c>
+
+00:08:22.369 --> 00:08:22.379 align:start position:0%
+basically generates the session ID and
+ 
+
+00:08:22.379 --> 00:08:24.950 align:start position:0%
+basically generates the session ID and
+then<00:08:22.560><c> stores</c><00:08:22.860><c> it</c><00:08:23.280><c> in</c><00:08:23.580><c> the</c><00:08:23.759><c> cookie</c><00:08:24.120><c> and</c><00:08:24.419><c> then</c><00:08:24.599><c> in</c>
+
+00:08:24.950 --> 00:08:24.960 align:start position:0%
+then stores it in the cookie and then in
+ 
+
+00:08:24.960 --> 00:08:27.230 align:start position:0%
+then stores it in the cookie and then in
+every<00:08:25.139><c> further</c><00:08:25.500><c> request</c><00:08:25.919><c> this</c><00:08:26.340><c> session</c><00:08:26.520><c> ID</c><00:08:26.879><c> is</c>
+
+00:08:27.230 --> 00:08:27.240 align:start position:0%
+every further request this session ID is
+ 
+
+00:08:27.240 --> 00:08:29.809 align:start position:0%
+every further request this session ID is
+used<00:08:27.599><c> to</c><00:08:28.080><c> look</c><00:08:28.259><c> up</c><00:08:28.500><c> the</c><00:08:28.740><c> session</c><00:08:28.919><c> within</c><00:08:29.699><c> the</c>
+
+00:08:29.809 --> 00:08:29.819 align:start position:0%
+used to look up the session within the
+ 
+
+00:08:29.819 --> 00:08:32.029 align:start position:0%
+used to look up the session within the
+server<00:08:30.120><c> if</c><00:08:30.479><c> we</c><00:08:30.660><c> delete</c><00:08:30.840><c> this</c><00:08:31.199><c> we're</c><00:08:31.680><c> going</c><00:08:31.860><c> to</c>
+
+00:08:32.029 --> 00:08:32.039 align:start position:0%
+server if we delete this we're going to
+ 
+
+00:08:32.039 --> 00:08:33.709 align:start position:0%
+server if we delete this we're going to
+be<00:08:32.159><c> logged</c><00:08:32.520><c> out</c><00:08:32.640><c> because</c><00:08:33.000><c> then</c><00:08:33.300><c> Server</c>
+
+00:08:33.709 --> 00:08:33.719 align:start position:0%
+be logged out because then Server
+ 
+
+00:08:33.719 --> 00:08:35.810 align:start position:0%
+be logged out because then Server
+doesn't<00:08:33.899><c> know</c><00:08:34.200><c> where</c><00:08:34.740><c> to</c><00:08:34.979><c> look</c><00:08:35.339><c> for</c><00:08:35.640><c> the</c>
+
+00:08:35.810 --> 00:08:35.820 align:start position:0%
+doesn't know where to look for the
+ 
+
+00:08:35.820 --> 00:08:38.029 align:start position:0%
+doesn't know where to look for the
+sessions<00:08:36.120><c> if</c><00:08:36.599><c> I</c><00:08:36.719><c> refresh</c><00:08:37.080><c> the</c><00:08:37.260><c> page</c><00:08:37.500><c> you</c><00:08:37.860><c> see</c>
+
+00:08:38.029 --> 00:08:38.039 align:start position:0%
+sessions if I refresh the page you see
+ 
+
+00:08:38.039 --> 00:08:39.889 align:start position:0%
+sessions if I refresh the page you see
+that<00:08:38.219><c> we</c><00:08:38.399><c> are</c><00:08:38.520><c> redirected</c><00:08:39.060><c> and</c><00:08:39.360><c> we</c><00:08:39.479><c> see</c><00:08:39.659><c> that</c>
+
+00:08:39.889 --> 00:08:39.899 align:start position:0%
+that we are redirected and we see that
+ 
+
+00:08:39.899 --> 00:08:41.930 align:start position:0%
+that we are redirected and we see that
+the<00:08:40.080><c> new</c><00:08:40.200><c> session</c><00:08:40.380><c> ID</c><00:08:40.680><c> was</c><00:08:41.039><c> generated</c><00:08:41.459><c> because</c>
+
+00:08:41.930 --> 00:08:41.940 align:start position:0%
+the new session ID was generated because
+ 
+
+00:08:41.940 --> 00:08:43.670 align:start position:0%
+the new session ID was generated because
+we<00:08:42.240><c> start</c><00:08:42.479><c> the</c><00:08:42.719><c> sessions</c><00:08:43.080><c> within</c><00:08:43.560><c> the</c>
+
+00:08:43.670 --> 00:08:43.680 align:start position:0%
+we start the sessions within the
+ 
+
+00:08:43.680 --> 00:08:45.290 align:start position:0%
+we start the sessions within the
+middleware<00:08:43.979><c> now</c><00:08:44.459><c> let's</c><00:08:44.640><c> authenticate</c>
+
+00:08:45.290 --> 00:08:45.300 align:start position:0%
+middleware now let's authenticate
+ 
+
+00:08:45.300 --> 00:08:47.870 align:start position:0%
+middleware now let's authenticate
+ourselves<00:08:45.779><c> again</c><00:08:46.140><c> and</c><00:08:46.620><c> keep</c><00:08:46.920><c> an</c><00:08:47.100><c> eye</c><00:08:47.279><c> on</c><00:08:47.640><c> this</c>
+
+00:08:47.870 --> 00:08:47.880 align:start position:0%
+ourselves again and keep an eye on this
+ 
+
+00:08:47.880 --> 00:08:51.949 align:start position:0%
+ourselves again and keep an eye on this
+session<00:08:48.120><c> ID</c><00:08:48.480><c> so</c><00:08:49.080><c> it</c><00:08:49.320><c> ends</c><00:08:49.680><c> with</c><00:08:50.180><c> ffc4</c><00:08:51.180><c> so</c><00:08:51.660><c> let's</c>
+
+00:08:51.949 --> 00:08:51.959 align:start position:0%
+session ID so it ends with ffc4 so let's
+ 
+
+00:08:51.959 --> 00:08:54.829 align:start position:0%
+session ID so it ends with ffc4 so let's
+log<00:08:52.560><c> in</c><00:08:52.800><c> here</c><00:08:53.160><c> and</c><00:08:53.880><c> as</c><00:08:54.060><c> you</c><00:08:54.180><c> can</c><00:08:54.300><c> see</c><00:08:54.420><c> we</c><00:08:54.720><c> are</c>
+
+00:08:54.829 --> 00:08:54.839 align:start position:0%
+log in here and as you can see we are
+ 
+
+00:08:54.839 --> 00:08:57.050 align:start position:0%
+log in here and as you can see we are
+logged<00:08:55.200><c> in</c><00:08:55.260><c> but</c><00:08:55.620><c> the</c><00:08:55.800><c> session</c><00:08:55.980><c> ID</c><00:08:56.339><c> did</c><00:08:56.880><c> not</c>
+
+00:08:57.050 --> 00:08:57.060 align:start position:0%
+logged in but the session ID did not
+ 
+
+00:08:57.060 --> 00:09:00.050 align:start position:0%
+logged in but the session ID did not
+change<00:08:57.540><c> it</c><00:08:58.080><c> remained</c><00:08:58.620><c> the</c><00:08:59.040><c> same</c><00:08:59.220><c> session</c><00:08:59.760><c> ID</c>
+
+00:09:00.050 --> 00:09:00.060 align:start position:0%
+change it remained the same session ID
+ 
+
+00:09:00.060 --> 00:09:03.889 align:start position:0%
+change it remained the same session ID
+to<00:09:00.720><c> ffc4</c><00:09:01.620><c> now</c><00:09:02.160><c> that</c><00:09:02.399><c> is</c><00:09:02.580><c> a</c><00:09:02.700><c> problem</c><00:09:02.940><c> because</c><00:09:03.480><c> it</c>
+
+00:09:03.889 --> 00:09:03.899 align:start position:0%
+to ffc4 now that is a problem because it
+ 
+
+00:09:03.899 --> 00:09:06.230 align:start position:0%
+to ffc4 now that is a problem because it
+opens<00:09:04.260><c> up</c><00:09:04.380><c> our</c><00:09:04.620><c> application</c><00:09:05.160><c> to</c><00:09:05.519><c> things</c><00:09:05.880><c> like</c>
+
+00:09:06.230 --> 00:09:06.240 align:start position:0%
+opens up our application to things like
+ 
+
+00:09:06.240 --> 00:09:08.990 align:start position:0%
+opens up our application to things like
+session<00:09:06.660><c> hijacking</c><00:09:07.440><c> and</c><00:09:07.800><c> fixation</c><00:09:08.279><c> attacks</c>
+
+00:09:08.990 --> 00:09:09.000 align:start position:0%
+session hijacking and fixation attacks
+ 
+
+00:09:09.000 --> 00:09:11.449 align:start position:0%
+session hijacking and fixation attacks
+if<00:09:09.420><c> a</c><00:09:09.540><c> hacker</c><00:09:09.899><c> somehow</c><00:09:10.260><c> gets</c><00:09:10.680><c> a</c><00:09:10.800><c> hold</c><00:09:10.980><c> of</c><00:09:11.220><c> the</c>
+
+00:09:11.449 --> 00:09:11.459 align:start position:0%
+if a hacker somehow gets a hold of the
+ 
+
+00:09:11.459 --> 00:09:13.790 align:start position:0%
+if a hacker somehow gets a hold of the
+user's<00:09:11.940><c> session</c><00:09:12.120><c> ID</c><00:09:12.420><c> they</c><00:09:12.959><c> can</c><00:09:13.140><c> impersonate</c>
+
+00:09:13.790 --> 00:09:13.800 align:start position:0%
+user's session ID they can impersonate
+ 
+
+00:09:13.800 --> 00:09:16.009 align:start position:0%
+user's session ID they can impersonate
+the<00:09:14.040><c> authenticated</c><00:09:14.640><c> user</c><00:09:15.180><c> note</c><00:09:15.540><c> that</c><00:09:15.839><c> the</c>
+
+00:09:16.009 --> 00:09:16.019 align:start position:0%
+the authenticated user note that the
+ 
+
+00:09:16.019 --> 00:09:18.050 align:start position:0%
+the authenticated user note that the
+session<00:09:16.200><c> fixation</c><00:09:16.860><c> and</c><00:09:17.279><c> the</c><00:09:17.399><c> session</c><00:09:17.640><c> and</c>
+
+00:09:18.050 --> 00:09:18.060 align:start position:0%
+session fixation and the session and
+ 
+
+00:09:18.060 --> 00:09:20.150 align:start position:0%
+session fixation and the session and
+hijacking<00:09:18.660><c> are</c><00:09:18.899><c> not</c><00:09:19.080><c> exactly</c><00:09:19.500><c> the</c><00:09:19.740><c> same</c><00:09:19.920><c> thing</c>
+
+00:09:20.150 --> 00:09:20.160 align:start position:0%
+hijacking are not exactly the same thing
+ 
+
+00:09:20.160 --> 00:09:22.430 align:start position:0%
+hijacking are not exactly the same thing
+they<00:09:20.640><c> do</c><00:09:20.820><c> have</c><00:09:21.060><c> the</c><00:09:21.300><c> same</c><00:09:21.420><c> goal</c><00:09:21.899><c> though</c><00:09:22.080><c> which</c>
+
+00:09:22.430 --> 00:09:22.440 align:start position:0%
+they do have the same goal though which
+ 
+
+00:09:22.440 --> 00:09:24.889 align:start position:0%
+they do have the same goal though which
+is<00:09:22.620><c> to</c><00:09:22.800><c> gain</c><00:09:23.040><c> access</c><00:09:23.339><c> to</c><00:09:23.880><c> the</c><00:09:24.060><c> user's</c><00:09:24.540><c> session</c>
+
+00:09:24.889 --> 00:09:24.899 align:start position:0%
+is to gain access to the user's session
+ 
+
+00:09:24.899 --> 00:09:27.110 align:start position:0%
+is to gain access to the user's session
+the<00:09:25.500><c> difference</c><00:09:25.680><c> is</c><00:09:26.279><c> actually</c><00:09:26.519><c> in</c><00:09:27.000><c> the</c>
+
+00:09:27.110 --> 00:09:27.120 align:start position:0%
+the difference is actually in the
+ 
+
+00:09:27.120 --> 00:09:30.290 align:start position:0%
+the difference is actually in the
+process<00:09:27.480><c> hijacking</c><00:09:28.440><c> entails</c><00:09:29.279><c> stealing</c><00:09:30.000><c> the</c>
+
+00:09:30.290 --> 00:09:30.300 align:start position:0%
+process hijacking entails stealing the
+ 
+
+00:09:30.300 --> 00:09:32.449 align:start position:0%
+process hijacking entails stealing the
+valid<00:09:30.720><c> session</c><00:09:30.959><c> ID</c><00:09:31.260><c> by</c><00:09:31.680><c> exploiting</c><00:09:32.220><c> other</c>
+
+00:09:32.449 --> 00:09:32.459 align:start position:0%
+valid session ID by exploiting other
+ 
+
+00:09:32.459 --> 00:09:34.430 align:start position:0%
+valid session ID by exploiting other
+vulnerabilities<00:09:33.300><c> within</c><00:09:33.839><c> the</c><00:09:34.019><c> application</c>
+
+00:09:34.430 --> 00:09:34.440 align:start position:0%
+vulnerabilities within the application
+ 
+
+00:09:34.440 --> 00:09:36.650 align:start position:0%
+vulnerabilities within the application
+it<00:09:34.920><c> can</c><00:09:35.040><c> be</c><00:09:35.220><c> done</c><00:09:35.399><c> if</c><00:09:35.700><c> the</c><00:09:35.820><c> session</c><00:09:36.000><c> IDs</c><00:09:36.540><c> are</c>
+
+00:09:36.650 --> 00:09:36.660 align:start position:0%
+it can be done if the session IDs are
+ 
+
+00:09:36.660 --> 00:09:38.389 align:start position:0%
+it can be done if the session IDs are
+maybe<00:09:36.779><c> part</c><00:09:37.080><c> of</c><00:09:37.260><c> the</c><00:09:37.440><c> request</c><00:09:37.800><c> parameters</c>
+
+00:09:38.389 --> 00:09:38.399 align:start position:0%
+maybe part of the request parameters
+ 
+
+00:09:38.399 --> 00:09:40.130 align:start position:0%
+maybe part of the request parameters
+instead<00:09:38.940><c> of</c><00:09:39.060><c> them</c><00:09:39.300><c> being</c><00:09:39.540><c> in</c><00:09:39.720><c> the</c><00:09:39.899><c> cookie</c>
+
+00:09:40.130 --> 00:09:40.140 align:start position:0%
+instead of them being in the cookie
+ 
+
+00:09:40.140 --> 00:09:42.590 align:start position:0%
+instead of them being in the cookie
+header<00:09:40.500><c> via</c><00:09:41.040><c> men</c><00:09:41.279><c> in</c><00:09:41.399><c> the</c><00:09:41.580><c> middle</c><00:09:41.700><c> attack</c><00:09:42.060><c> and</c>
+
+00:09:42.590 --> 00:09:42.600 align:start position:0%
+header via men in the middle attack and
+ 
+
+00:09:42.600 --> 00:09:44.630 align:start position:0%
+header via men in the middle attack and
+so<00:09:42.720><c> on</c><00:09:42.839><c> with</c><00:09:43.200><c> the</c><00:09:43.380><c> session</c><00:09:43.500><c> fixation</c><00:09:44.160><c> on</c><00:09:44.459><c> the</c>
+
+00:09:44.630 --> 00:09:44.640 align:start position:0%
+so on with the session fixation on the
+ 
+
+00:09:44.640 --> 00:09:46.850 align:start position:0%
+so on with the session fixation on the
+other<00:09:44.700><c> hand</c><00:09:44.940><c> hacker</c><00:09:45.600><c> attempts</c><00:09:46.080><c> to</c><00:09:46.260><c> have</c><00:09:46.500><c> the</c>
+
+00:09:46.850 --> 00:09:46.860 align:start position:0%
+other hand hacker attempts to have the
+ 
+
+00:09:46.860 --> 00:09:49.670 align:start position:0%
+other hand hacker attempts to have the
+user<00:09:47.220><c> use</c><00:09:47.640><c> the</c><00:09:47.820><c> fake</c><00:09:48.000><c> session</c><00:09:48.300><c> ID</c><00:09:48.720><c> that</c><00:09:49.500><c> the</c>
+
+00:09:49.670 --> 00:09:49.680 align:start position:0%
+user use the fake session ID that the
+ 
+
+00:09:49.680 --> 00:09:52.370 align:start position:0%
+user use the fake session ID that the
+hacker<00:09:50.100><c> already</c><00:09:50.339><c> has</c><00:09:50.820><c> access</c><00:09:51.180><c> to</c><00:09:51.540><c> before</c><00:09:52.019><c> the</c>
+
+00:09:52.370 --> 00:09:52.380 align:start position:0%
+hacker already has access to before the
+ 
+
+00:09:52.380 --> 00:09:54.350 align:start position:0%
+hacker already has access to before the
+user<00:09:52.680><c> logs</c><00:09:53.100><c> in</c><00:09:53.220><c> so</c><00:09:53.459><c> the</c><00:09:53.640><c> hacker</c><00:09:53.940><c> basically</c>
+
+00:09:54.350 --> 00:09:54.360 align:start position:0%
+user logs in so the hacker basically
+ 
+
+00:09:54.360 --> 00:09:57.350 align:start position:0%
+user logs in so the hacker basically
+attempts<00:09:54.959><c> to</c><00:09:55.200><c> plant</c><00:09:55.620><c> the</c><00:09:56.220><c> session</c><00:09:56.399><c> ID</c><00:09:56.760><c> into</c>
+
+00:09:57.350 --> 00:09:57.360 align:start position:0%
+attempts to plant the session ID into
+ 
+
+00:09:57.360 --> 00:09:59.690 align:start position:0%
+attempts to plant the session ID into
+the<00:09:57.720><c> user's</c><00:09:58.260><c> cookie</c><00:09:58.680><c> and</c><00:09:58.920><c> then</c><00:09:59.100><c> whenever</c><00:09:59.459><c> the</c>
+
+00:09:59.690 --> 00:09:59.700 align:start position:0%
+the user's cookie and then whenever the
+ 
+
+00:09:59.700 --> 00:10:02.150 align:start position:0%
+the user's cookie and then whenever the
+user<00:10:00.000><c> logs</c><00:10:00.360><c> in</c><00:10:00.480><c> if</c><00:10:00.959><c> the</c><00:10:01.140><c> session</c><00:10:01.260><c> ID</c><00:10:01.620><c> does</c><00:10:02.040><c> not</c>
+
+00:10:02.150 --> 00:10:02.160 align:start position:0%
+user logs in if the session ID does not
+ 
+
+00:10:02.160 --> 00:10:04.009 align:start position:0%
+user logs in if the session ID does not
+change<00:10:02.519><c> then</c><00:10:03.000><c> hacker</c><00:10:03.480><c> also</c><00:10:03.779><c> gets</c>
+
+00:10:04.009 --> 00:10:04.019 align:start position:0%
+change then hacker also gets
+ 
+
+00:10:04.019 --> 00:10:06.590 align:start position:0%
+change then hacker also gets
+authenticated<00:10:04.560><c> because</c><00:10:05.100><c> they</c><00:10:05.700><c> are</c><00:10:05.880><c> using</c><00:10:06.240><c> the</c>
+
+00:10:06.590 --> 00:10:06.600 align:start position:0%
+authenticated because they are using the
+ 
+
+00:10:06.600 --> 00:10:09.290 align:start position:0%
+authenticated because they are using the
+same<00:10:06.839><c> session</c><00:10:07.200><c> hacker</c><00:10:07.980><c> can</c><00:10:08.220><c> gain</c><00:10:08.519><c> access</c><00:10:08.820><c> to</c>
+
+00:10:09.290 --> 00:10:09.300 align:start position:0%
+same session hacker can gain access to
+ 
+
+00:10:09.300 --> 00:10:11.810 align:start position:0%
+same session hacker can gain access to
+the<00:10:09.540><c> user</c><00:10:09.899><c> session</c><00:10:10.260><c> and</c><00:10:10.740><c> can</c><00:10:10.980><c> manipulate</c><00:10:11.640><c> the</c>
+
+00:10:11.810 --> 00:10:11.820 align:start position:0%
+the user session and can manipulate the
+ 
+
+00:10:11.820 --> 00:10:13.610 align:start position:0%
+the user session and can manipulate the
+user's<00:10:12.240><c> cookies</c><00:10:12.420><c> through</c><00:10:13.019><c> various</c>
+
+00:10:13.610 --> 00:10:13.620 align:start position:0%
+user's cookies through various
+ 
+
+00:10:13.620 --> 00:10:15.350 align:start position:0%
+user's cookies through various
+techniques<00:10:14.279><c> for</c><00:10:14.640><c> example</c><00:10:14.880><c> if</c><00:10:15.180><c> the</c>
+
+00:10:15.350 --> 00:10:15.360 align:start position:0%
+techniques for example if the
+ 
+
+00:10:15.360 --> 00:10:17.030 align:start position:0%
+techniques for example if the
+application<00:10:15.720><c> has</c><00:10:16.019><c> other</c><00:10:16.260><c> vulnerabilities</c>
+
+00:10:17.030 --> 00:10:17.040 align:start position:0%
+application has other vulnerabilities
+ 
+
+00:10:17.040 --> 00:10:19.370 align:start position:0%
+application has other vulnerabilities
+the<00:10:17.339><c> hacker</c><00:10:17.580><c> can</c><00:10:18.180><c> exploit</c><00:10:18.600><c> those</c><00:10:18.899><c> like</c>
+
+00:10:19.370 --> 00:10:19.380 align:start position:0%
+the hacker can exploit those like
+ 
+
+00:10:19.380 --> 00:10:22.550 align:start position:0%
+the hacker can exploit those like
+cross-site<00:10:20.160><c> scripting</c><00:10:20.700><c> also</c><00:10:21.300><c> known</c><00:10:21.600><c> as</c><00:10:21.959><c> xss</c>
+
+00:10:22.550 --> 00:10:22.560 align:start position:0%
+cross-site scripting also known as xss
+ 
+
+00:10:22.560 --> 00:10:24.530 align:start position:0%
+cross-site scripting also known as xss
+which<00:10:23.160><c> we'll</c><00:10:23.339><c> talk</c><00:10:23.519><c> about</c><00:10:23.700><c> in</c><00:10:24.120><c> a</c><00:10:24.240><c> separate</c>
+
+00:10:24.530 --> 00:10:24.540 align:start position:0%
+which we'll talk about in a separate
+ 
+
+00:10:24.540 --> 00:10:26.329 align:start position:0%
+which we'll talk about in a separate
+lesson<00:10:24.899><c> hacker</c><00:10:25.440><c> may</c><00:10:25.620><c> also</c><00:10:25.920><c> just</c><00:10:26.100><c> have</c>
+
+00:10:26.329 --> 00:10:26.339 align:start position:0%
+lesson hacker may also just have
+ 
+
+00:10:26.339 --> 00:10:28.730 align:start position:0%
+lesson hacker may also just have
+temporary<00:10:26.820><c> access</c><00:10:27.180><c> to</c><00:10:27.720><c> the</c><00:10:27.899><c> user's</c><00:10:28.320><c> browser</c>
+
+00:10:28.730 --> 00:10:28.740 align:start position:0%
+temporary access to the user's browser
+ 
+
+00:10:28.740 --> 00:10:31.310 align:start position:0%
+temporary access to the user's browser
+and<00:10:29.040><c> then</c><00:10:29.160><c> can</c><00:10:29.459><c> plant</c><00:10:29.820><c> the</c><00:10:30.360><c> session</c><00:10:30.540><c> ID</c><00:10:30.899><c> there</c>
+
+00:10:31.310 --> 00:10:31.320 align:start position:0%
+and then can plant the session ID there
+ 
+
+00:10:31.320 --> 00:10:33.889 align:start position:0%
+and then can plant the session ID there
+that<00:10:31.620><c> way</c><00:10:31.800><c> and</c><00:10:32.220><c> so</c><00:10:32.399><c> on</c><00:10:32.580><c> so</c><00:10:33.060><c> basically</c><00:10:33.480><c> there</c>
+
+00:10:33.889 --> 00:10:33.899 align:start position:0%
+that way and so on so basically there
+ 
+
+00:10:33.899 --> 00:10:37.070 align:start position:0%
+that way and so on so basically there
+are<00:10:34.080><c> different</c><00:10:34.440><c> ways</c><00:10:35.160><c> of</c><00:10:35.459><c> gaining</c><00:10:36.060><c> access</c><00:10:36.360><c> to</c>
+
+00:10:37.070 --> 00:10:37.080 align:start position:0%
+are different ways of gaining access to
+ 
+
+00:10:37.080 --> 00:10:40.009 align:start position:0%
+are different ways of gaining access to
+the<00:10:37.260><c> user</c><00:10:37.680><c> session</c><00:10:38.040><c> ID</c><00:10:38.519><c> or</c><00:10:39.240><c> planting</c><00:10:39.839><c> and</c>
+
+00:10:40.009 --> 00:10:40.019 align:start position:0%
+the user session ID or planting and
+ 
+
+00:10:40.019 --> 00:10:42.889 align:start position:0%
+the user session ID or planting and
+fixating<00:10:40.500><c> the</c><00:10:40.920><c> user's</c><00:10:41.459><c> session</c><00:10:41.760><c> ID</c><00:10:42.060><c> there</c><00:10:42.720><c> are</c>
+
+00:10:42.889 --> 00:10:42.899 align:start position:0%
+fixating the user's session ID there are
+ 
+
+00:10:42.899 --> 00:10:44.810 align:start position:0%
+fixating the user's session ID there are
+a<00:10:43.019><c> few</c><00:10:43.140><c> things</c><00:10:43.380><c> that</c><00:10:43.680><c> we</c><00:10:43.860><c> can</c><00:10:43.980><c> do</c><00:10:44.160><c> to</c><00:10:44.459><c> protect</c>
+
+00:10:44.810 --> 00:10:44.820 align:start position:0%
+a few things that we can do to protect
+ 
+
+00:10:44.820 --> 00:10:48.050 align:start position:0%
+a few things that we can do to protect
+against<00:10:45.420><c> such</c><00:10:46.140><c> attacks</c><00:10:46.740><c> one</c><00:10:47.160><c> of</c><00:10:47.399><c> course</c><00:10:47.519><c> is</c><00:10:47.820><c> to</c>
+
+00:10:48.050 --> 00:10:48.060 align:start position:0%
+against such attacks one of course is to
+ 
+
+00:10:48.060 --> 00:10:50.750 align:start position:0%
+against such attacks one of course is to
+use<00:10:48.240><c> secure</c><00:10:48.660><c> connection</c><00:10:48.959><c> like</c><00:10:49.380><c> https</c><00:10:50.040><c> to</c>
+
+00:10:50.750 --> 00:10:50.760 align:start position:0%
+use secure connection like https to
+ 
+
+00:10:50.760 --> 00:10:52.910 align:start position:0%
+use secure connection like https to
+prevent<00:10:51.120><c> men</c><00:10:51.360><c> in</c><00:10:51.600><c> the</c><00:10:51.779><c> middle</c><00:10:51.899><c> attacks</c><00:10:52.500><c> which</c>
+
+00:10:52.910 --> 00:10:52.920 align:start position:0%
+prevent men in the middle attacks which
+ 
+
+00:10:52.920 --> 00:10:55.730 align:start position:0%
+prevent men in the middle attacks which
+will<00:10:53.160><c> help</c><00:10:53.459><c> avoid</c><00:10:54.060><c> session</c><00:10:54.600><c> hijacking</c><00:10:55.260><c> we</c><00:10:55.560><c> can</c>
+
+00:10:55.730 --> 00:10:55.740 align:start position:0%
+will help avoid session hijacking we can
+ 
+
+00:10:55.740 --> 00:10:58.069 align:start position:0%
+will help avoid session hijacking we can
+also<00:10:56.040><c> configure</c><00:10:56.459><c> the</c><00:10:56.700><c> cookie</c><00:10:57.060><c> options</c><00:10:57.420><c> to</c><00:10:57.779><c> set</c>
+
+00:10:58.069 --> 00:10:58.079 align:start position:0%
+also configure the cookie options to set
+ 
+
+00:10:58.079 --> 00:11:01.250 align:start position:0%
+also configure the cookie options to set
+the<00:10:58.320><c> secure</c><00:10:58.680><c> flag</c><00:10:58.920><c> and</c><00:10:59.459><c> set</c><00:10:59.640><c> the</c><00:10:59.820><c> HTTP</c><00:11:00.420><c> only</c><00:11:00.720><c> to</c>
+
+00:11:01.250 --> 00:11:01.260 align:start position:0%
+the secure flag and set the HTTP only to
+ 
+
+00:11:01.260 --> 00:11:03.170 align:start position:0%
+the secure flag and set the HTTP only to
+ensure<00:11:01.560><c> that</c><00:11:01.860><c> cookies</c><00:11:02.040><c> are</c><00:11:02.519><c> not</c><00:11:02.700><c> accessible</c>
+
+00:11:03.170 --> 00:11:03.180 align:start position:0%
+ensure that cookies are not accessible
+ 
+
+00:11:03.180 --> 00:11:05.810 align:start position:0%
+ensure that cookies are not accessible
+via<00:11:03.720><c> JavaScript</c><00:11:04.260><c> we</c><00:11:04.680><c> can</c><00:11:04.920><c> also</c><00:11:05.279><c> Implement</c>
+
+00:11:05.810 --> 00:11:05.820 align:start position:0%
+via JavaScript we can also Implement
+ 
+
+00:11:05.820 --> 00:11:07.910 align:start position:0%
+via JavaScript we can also Implement
+protection<00:11:06.360><c> against</c><00:11:06.899><c> the</c><00:11:07.380><c> cross-site</c>
+
+00:11:07.910 --> 00:11:07.920 align:start position:0%
+protection against the cross-site
+ 
+
+00:11:07.920 --> 00:11:10.009 align:start position:0%
+protection against the cross-site
+scripting<00:11:08.399><c> attacks</c><00:11:09.000><c> which</c><00:11:09.300><c> will</c><00:11:09.540><c> also</c><00:11:09.839><c> be</c>
+
+00:11:10.009 --> 00:11:10.019 align:start position:0%
+scripting attacks which will also be
+ 
+
+00:11:10.019 --> 00:11:12.050 align:start position:0%
+scripting attacks which will also be
+covered<00:11:10.440><c> in</c><00:11:10.800><c> a</c><00:11:10.920><c> separate</c><00:11:11.220><c> lesson</c><00:11:11.700><c> another</c>
+
+00:11:12.050 --> 00:11:12.060 align:start position:0%
+covered in a separate lesson another
+ 
+
+00:11:12.060 --> 00:11:14.509 align:start position:0%
+covered in a separate lesson another
+thing<00:11:12.420><c> that</c><00:11:12.660><c> we</c><00:11:12.899><c> can</c><00:11:13.079><c> and</c><00:11:13.500><c> should</c><00:11:13.980><c> do</c><00:11:14.220><c> to</c>
+
+00:11:14.509 --> 00:11:14.519 align:start position:0%
+thing that we can and should do to
+ 
+
+00:11:14.519 --> 00:11:16.790 align:start position:0%
+thing that we can and should do to
+protect<00:11:14.880><c> against</c><00:11:15.180><c> such</c><00:11:15.720><c> attacks</c><00:11:16.260><c> is</c><00:11:16.560><c> to</c>
+
+00:11:16.790 --> 00:11:16.800 align:start position:0%
+protect against such attacks is to
+ 
+
+00:11:16.800 --> 00:11:19.790 align:start position:0%
+protect against such attacks is to
+regenerate<00:11:17.339><c> this</c><00:11:17.519><c> session</c><00:11:18.000><c> ID</c><00:11:18.420><c> anytime</c><00:11:19.200><c> there</c>
+
+00:11:19.790 --> 00:11:19.800 align:start position:0%
+regenerate this session ID anytime there
+ 
+
+00:11:19.800 --> 00:11:22.610 align:start position:0%
+regenerate this session ID anytime there
+is<00:11:19.980><c> a</c><00:11:20.220><c> change</c><00:11:20.459><c> in</c><00:11:21.060><c> the</c><00:11:21.300><c> user's</c><00:11:21.899><c> authentication</c>
+
+00:11:22.610 --> 00:11:22.620 align:start position:0%
+is a change in the user's authentication
+ 
+
+00:11:22.620 --> 00:11:26.030 align:start position:0%
+is a change in the user's authentication
+State<00:11:23.040><c> user</c><00:11:23.700><c> logging</c><00:11:24.120><c> in</c><00:11:24.360><c> qualifies</c><00:11:25.140><c> as</c><00:11:25.740><c> an</c>
+
+00:11:26.030 --> 00:11:26.040 align:start position:0%
+State user logging in qualifies as an
+ 
+
+00:11:26.040 --> 00:11:28.190 align:start position:0%
+State user logging in qualifies as an
+authentication<00:11:26.640><c> State</c><00:11:27.060><c> change</c><00:11:27.480><c> so</c><00:11:27.839><c> therefore</c>
+
+00:11:28.190 --> 00:11:28.200 align:start position:0%
+authentication State change so therefore
+ 
+
+00:11:28.200 --> 00:11:30.230 align:start position:0%
+authentication State change so therefore
+we<00:11:28.500><c> should</c><00:11:28.680><c> regenerate</c><00:11:29.399><c> the</c><00:11:29.700><c> session</c><00:11:29.880><c> ID</c>
+
+00:11:30.230 --> 00:11:30.240 align:start position:0%
+we should regenerate the session ID
+ 
+
+00:11:30.240 --> 00:11:32.509 align:start position:0%
+we should regenerate the session ID
+there<00:11:30.660><c> that</c><00:11:31.019><c> would</c><00:11:31.200><c> make</c><00:11:31.440><c> the</c><00:11:31.680><c> attackers</c><00:11:32.100><c> fake</c>
+
+00:11:32.509 --> 00:11:32.519 align:start position:0%
+there that would make the attackers fake
+ 
+
+00:11:32.519 --> 00:11:34.970 align:start position:0%
+there that would make the attackers fake
+such<00:11:32.700><c> an</c><00:11:32.940><c> ID</c><00:11:33.180><c> useless</c><00:11:33.839><c> because</c><00:11:34.380><c> the</c><00:11:34.740><c> user</c>
+
+00:11:34.970 --> 00:11:34.980 align:start position:0%
+such an ID useless because the user
+ 
+
+00:11:34.980 --> 00:11:36.350 align:start position:0%
+such an ID useless because the user
+would<00:11:35.160><c> be</c><00:11:35.279><c> getting</c><00:11:35.399><c> a</c><00:11:35.700><c> new</c><00:11:35.820><c> session</c><00:11:36.000><c> ID</c>
+
+00:11:36.350 --> 00:11:36.360 align:start position:0%
+would be getting a new session ID
+ 
+
+00:11:36.360 --> 00:11:38.449 align:start position:0%
+would be getting a new session ID
+whenever<00:11:36.839><c> they</c><00:11:37.019><c> would</c><00:11:37.200><c> be</c><00:11:37.320><c> logging</c><00:11:37.680><c> in</c><00:11:37.800><c> we</c><00:11:38.279><c> can</c>
+
+00:11:38.449 --> 00:11:38.459 align:start position:0%
+whenever they would be logging in we can
+ 
+
+00:11:38.459 --> 00:11:41.930 align:start position:0%
+whenever they would be logging in we can
+use<00:11:38.700><c> PHP</c><00:11:39.360><c> session</c><00:11:39.899><c> regenerate</c><00:11:40.740><c> ID</c><00:11:41.160><c> function</c>
+
+00:11:41.930 --> 00:11:41.940 align:start position:0%
+use PHP session regenerate ID function
+ 
+
+00:11:41.940 --> 00:11:44.389 align:start position:0%
+use PHP session regenerate ID function
+to<00:11:42.300><c> do</c><00:11:42.420><c> that</c><00:11:42.600><c> so</c><00:11:43.019><c> before</c><00:11:43.200><c> we</c><00:11:43.500><c> set</c><00:11:43.740><c> the</c><00:11:43.980><c> user's</c>
+
+00:11:44.389 --> 00:11:44.399 align:start position:0%
+to do that so before we set the user's
+ 
+
+00:11:44.399 --> 00:11:46.370 align:start position:0%
+to do that so before we set the user's
+ID<00:11:44.519><c> in</c><00:11:44.820><c> the</c><00:11:45.000><c> session</c><00:11:45.180><c> we</c><00:11:45.720><c> can</c><00:11:45.839><c> call</c><00:11:46.140><c> the</c>
+
+00:11:46.370 --> 00:11:46.380 align:start position:0%
+ID in the session we can call the
+ 
+
+00:11:46.380 --> 00:11:48.829 align:start position:0%
+ID in the session we can call the
+session<00:11:46.560><c> regenerate</c><00:11:47.399><c> ID</c><00:11:47.640><c> function</c><00:11:48.180><c> now</c><00:11:48.660><c> let's</c>
+
+00:11:48.829 --> 00:11:48.839 align:start position:0%
+session regenerate ID function now let's
+ 
+
+00:11:48.839 --> 00:11:50.509 align:start position:0%
+session regenerate ID function now let's
+try<00:11:49.079><c> this</c><00:11:49.260><c> out</c><00:11:49.440><c> now</c><00:11:49.680><c> so</c><00:11:49.920><c> I'm</c><00:11:50.040><c> going</c><00:11:50.220><c> to</c><00:11:50.339><c> delete</c>
+
+00:11:50.509 --> 00:11:50.519 align:start position:0%
+try this out now so I'm going to delete
+ 
+
+00:11:50.519 --> 00:11:52.730 align:start position:0%
+try this out now so I'm going to delete
+this<00:11:50.880><c> again</c><00:11:51.120><c> we're</c><00:11:51.660><c> logged</c><00:11:52.140><c> out</c><00:11:52.200><c> the</c><00:11:52.560><c> session</c>
+
+00:11:52.730 --> 00:11:52.740 align:start position:0%
+this again we're logged out the session
+ 
+
+00:11:52.740 --> 00:11:55.250 align:start position:0%
+this again we're logged out the session
+was<00:11:53.040><c> generated</c><00:11:53.519><c> so</c><00:11:53.820><c> we</c><00:11:54.000><c> have</c><00:11:54.120><c> four</c><00:11:54.420><c> zero</c><00:11:54.839><c> C1</c>
+
+00:11:55.250 --> 00:11:55.260 align:start position:0%
+was generated so we have four zero C1
+ 
+
+00:11:55.260 --> 00:11:57.290 align:start position:0%
+was generated so we have four zero C1
+let's<00:11:55.860><c> try</c><00:11:56.100><c> to</c><00:11:56.220><c> log</c><00:11:56.459><c> in</c><00:11:56.640><c> with</c><00:11:57.000><c> the</c><00:11:57.180><c> same</c>
+
+00:11:57.290 --> 00:11:57.300 align:start position:0%
+let's try to log in with the same
+ 
+
+00:11:57.300 --> 00:11:59.389 align:start position:0%
+let's try to log in with the same
+credentials<00:11:57.959><c> now</c><00:11:58.140><c> and</c><00:11:58.620><c> as</c><00:11:58.740><c> you</c><00:11:58.920><c> can</c><00:11:59.040><c> see</c><00:11:59.100><c> the</c>
+
+00:11:59.389 --> 00:11:59.399 align:start position:0%
+credentials now and as you can see the
+ 
+
+00:11:59.399 --> 00:12:02.030 align:start position:0%
+credentials now and as you can see the
+session<00:11:59.519><c> ID</c><00:11:59.880><c> was</c><00:12:00.480><c> regenerated</c><00:12:01.140><c> so</c><00:12:01.620><c> let's</c><00:12:01.800><c> talk</c>
+
+00:12:02.030 --> 00:12:02.040 align:start position:0%
+session ID was regenerated so let's talk
+ 
+
+00:12:02.040 --> 00:12:03.949 align:start position:0%
+session ID was regenerated so let's talk
+about<00:12:02.220><c> some</c><00:12:02.640><c> of</c><00:12:02.760><c> these</c><00:12:03.000><c> cookie</c><00:12:03.360><c> options</c><00:12:03.660><c> that</c>
+
+00:12:03.949 --> 00:12:03.959 align:start position:0%
+about some of these cookie options that
+ 
+
+00:12:03.959 --> 00:12:06.650 align:start position:0%
+about some of these cookie options that
+we<00:12:04.200><c> see</c><00:12:04.320><c> here</c><00:12:04.560><c> like</c><00:12:04.800><c> HTTP</c><00:12:05.459><c> only</c><00:12:05.760><c> secure</c><00:12:06.360><c> same</c>
+
+00:12:06.650 --> 00:12:06.660 align:start position:0%
+we see here like HTTP only secure same
+ 
+
+00:12:06.660 --> 00:12:09.110 align:start position:0%
+we see here like HTTP only secure same
+site<00:12:07.019><c> and</c><00:12:07.200><c> so</c><00:12:07.380><c> on</c><00:12:07.560><c> the</c><00:12:07.980><c> domain</c><00:12:08.339><c> and</c><00:12:08.640><c> the</c><00:12:08.880><c> path</c>
+
+00:12:09.110 --> 00:12:09.120 align:start position:0%
+site and so on the domain and the path
+ 
+
+00:12:09.120 --> 00:12:12.290 align:start position:0%
+site and so on the domain and the path
+basically<00:12:09.839><c> Define</c><00:12:10.320><c> the</c><00:12:10.800><c> scope</c><00:12:11.220><c> of</c><00:12:11.760><c> the</c><00:12:12.000><c> cookie</c>
+
+00:12:12.290 --> 00:12:12.300 align:start position:0%
+basically Define the scope of the cookie
+ 
+
+00:12:12.300 --> 00:12:14.690 align:start position:0%
+basically Define the scope of the cookie
+like<00:12:12.660><c> to</c><00:12:12.839><c> which</c><00:12:13.079><c> URLs</c><00:12:13.680><c> the</c><00:12:13.980><c> cookie</c><00:12:14.339><c> should</c><00:12:14.519><c> be</c>
+
+00:12:14.690 --> 00:12:14.700 align:start position:0%
+like to which URLs the cookie should be
+ 
+
+00:12:14.700 --> 00:12:17.509 align:start position:0%
+like to which URLs the cookie should be
+sent<00:12:15.000><c> to</c><00:12:15.180><c> expires</c><00:12:16.140><c> and</c><00:12:16.320><c> max</c><00:12:16.560><c> age</c><00:12:16.860><c> is</c><00:12:17.100><c> the</c><00:12:17.279><c> life</c>
+
+00:12:17.509 --> 00:12:17.519 align:start position:0%
+sent to expires and max age is the life
+ 
+
+00:12:17.519 --> 00:12:19.850 align:start position:0%
+sent to expires and max age is the life
+time<00:12:18.120><c> of</c><00:12:18.360><c> the</c><00:12:18.480><c> cookie</c><00:12:18.899><c> session</c><00:12:19.440><c> here</c>
+
+00:12:19.850 --> 00:12:19.860 align:start position:0%
+time of the cookie session here
+ 
+
+00:12:19.860 --> 00:12:22.970 align:start position:0%
+time of the cookie session here
+indicates<00:12:20.459><c> that</c><00:12:21.000><c> this</c><00:12:21.420><c> is</c><00:12:21.600><c> a</c><00:12:22.019><c> session</c><00:12:22.260><c> cookie</c>
+
+00:12:22.970 --> 00:12:22.980 align:start position:0%
+indicates that this is a session cookie
+ 
+
+00:12:22.980 --> 00:12:25.310 align:start position:0%
+indicates that this is a session cookie
+and<00:12:23.220><c> are</c><00:12:23.459><c> usually</c><00:12:23.820><c> expired</c><00:12:24.720><c> or</c><00:12:24.899><c> deleted</c>
+
+00:12:25.310 --> 00:12:25.320 align:start position:0%
+and are usually expired or deleted
+ 
+
+00:12:25.320 --> 00:12:27.650 align:start position:0%
+and are usually expired or deleted
+whenever<00:12:25.740><c> the</c><00:12:25.980><c> browser</c><00:12:26.459><c> session</c><00:12:26.760><c> ends</c><00:12:27.360><c> like</c>
+
+00:12:27.650 --> 00:12:27.660 align:start position:0%
+whenever the browser session ends like
+ 
+
+00:12:27.660 --> 00:12:29.870 align:start position:0%
+whenever the browser session ends like
+whenever<00:12:28.079><c> the</c><00:12:28.440><c> browser</c><00:12:28.860><c> is</c><00:12:28.980><c> closed</c><00:12:29.339><c> however</c>
+
+00:12:29.870 --> 00:12:29.880 align:start position:0%
+whenever the browser is closed however
+ 
+
+00:12:29.880 --> 00:12:31.670 align:start position:0%
+whenever the browser is closed however
+some<00:12:30.180><c> browsers</c><00:12:30.600><c> like</c><00:12:30.839><c> chromium-based</c>
+
+00:12:31.670 --> 00:12:31.680 align:start position:0%
+some browsers like chromium-based
+ 
+
+00:12:31.680 --> 00:12:33.829 align:start position:0%
+some browsers like chromium-based
+browsers<00:12:32.040><c> restore</c><00:12:32.640><c> the</c><00:12:32.820><c> sessions</c><00:12:33.180><c> which</c><00:12:33.600><c> may</c>
+
+00:12:33.829 --> 00:12:33.839 align:start position:0%
+browsers restore the sessions which may
+ 
+
+00:12:33.839 --> 00:12:36.290 align:start position:0%
+browsers restore the sessions which may
+seem<00:12:34.140><c> confusing</c><00:12:34.740><c> at</c><00:12:35.220><c> first</c><00:12:35.459><c> because</c><00:12:35.880><c> if</c><00:12:36.180><c> you</c>
+
+00:12:36.290 --> 00:12:36.300 align:start position:0%
+seem confusing at first because if you
+ 
+
+00:12:36.300 --> 00:12:38.150 align:start position:0%
+seem confusing at first because if you
+close<00:12:36.480><c> the</c><00:12:36.660><c> browser</c><00:12:37.079><c> and</c><00:12:37.260><c> reopen</c><00:12:37.680><c> it</c><00:12:37.800><c> you</c>
+
+00:12:38.150 --> 00:12:38.160 align:start position:0%
+close the browser and reopen it you
+ 
+
+00:12:38.160 --> 00:12:39.470 align:start position:0%
+close the browser and reopen it you
+might<00:12:38.279><c> think</c><00:12:38.459><c> that</c><00:12:38.640><c> it</c><00:12:38.760><c> would</c><00:12:38.940><c> be</c><00:12:39.060><c> logged</c><00:12:39.420><c> out</c>
+
+00:12:39.470 --> 00:12:39.480 align:start position:0%
+might think that it would be logged out
+ 
+
+00:12:39.480 --> 00:12:41.930 align:start position:0%
+might think that it would be logged out
+but<00:12:39.779><c> you're</c><00:12:39.959><c> not</c><00:12:40.200><c> because</c><00:12:40.680><c> these</c><00:12:41.519><c> browsers</c>
+
+00:12:41.930 --> 00:12:41.940 align:start position:0%
+but you're not because these browsers
+ 
+
+00:12:41.940 --> 00:12:44.930 align:start position:0%
+but you're not because these browsers
+restore<00:12:42.779><c> the</c><00:12:43.079><c> sessions</c><00:12:43.380><c> HTTP</c><00:12:44.339><c> only</c><00:12:44.579><c> and</c>
+
+00:12:44.930 --> 00:12:44.940 align:start position:0%
+restore the sessions HTTP only and
+ 
+
+00:12:44.940 --> 00:12:47.389 align:start position:0%
+restore the sessions HTTP only and
+secure<00:12:45.300><c> if</c><00:12:45.660><c> enabled</c><00:12:46.200><c> ensure</c><00:12:46.800><c> that</c><00:12:47.160><c> cookies</c>
+
+00:12:47.389 --> 00:12:47.399 align:start position:0%
+secure if enabled ensure that cookies
+ 
+
+00:12:47.399 --> 00:12:50.150 align:start position:0%
+secure if enabled ensure that cookies
+are<00:12:47.880><c> sent</c><00:12:48.120><c> over</c><00:12:48.540><c> a</c><00:12:48.899><c> secure</c><00:12:49.200><c> connection</c><00:12:49.500><c> only</c>
+
+00:12:50.150 --> 00:12:50.160 align:start position:0%
+are sent over a secure connection only
+ 
+
+00:12:50.160 --> 00:12:52.910 align:start position:0%
+are sent over a secure connection only
+and<00:12:50.700><c> can't</c><00:12:51.000><c> be</c><00:12:51.240><c> accessed</c><00:12:51.779><c> by</c><00:12:52.200><c> client-side</c>
+
+00:12:52.910 --> 00:12:52.920 align:start position:0%
+and can't be accessed by client-side
+ 
+
+00:12:52.920 --> 00:12:54.769 align:start position:0%
+and can't be accessed by client-side
+scripts<00:12:53.399><c> like</c><00:12:53.639><c> JavaScript</c><00:12:54.180><c> so</c><00:12:54.540><c> you</c><00:12:54.660><c> can't</c>
+
+00:12:54.769 --> 00:12:54.779 align:start position:0%
+scripts like JavaScript so you can't
+ 
+
+00:12:54.779 --> 00:12:56.690 align:start position:0%
+scripts like JavaScript so you can't
+access<00:12:55.019><c> the</c><00:12:55.380><c> cookies</c><00:12:55.500><c> by</c><00:12:55.980><c> using</c><00:12:56.279><c> document</c>
+
+00:12:56.690 --> 00:12:56.700 align:start position:0%
+access the cookies by using document
+ 
+
+00:12:56.700 --> 00:12:59.210 align:start position:0%
+access the cookies by using document
+cookie<00:12:57.240><c> so</c><00:12:57.540><c> if</c><00:12:57.779><c> we</c><00:12:57.899><c> go</c><00:12:58.079><c> to</c><00:12:58.260><c> the</c><00:12:58.500><c> console</c><00:12:58.920><c> here</c>
+
+00:12:59.210 --> 00:12:59.220 align:start position:0%
+cookie so if we go to the console here
+ 
+
+00:12:59.220 --> 00:13:01.030 align:start position:0%
+cookie so if we go to the console here
+and<00:12:59.639><c> try</c><00:12:59.820><c> to</c><00:13:00.000><c> do</c>
+
+00:13:01.030 --> 00:13:01.040 align:start position:0%
+and try to do
+ 
+
+00:13:01.040 --> 00:13:03.050 align:start position:0%
+and try to do
+document.cookie<00:13:02.040><c> we</c><00:13:02.279><c> see</c><00:13:02.519><c> that</c><00:13:02.700><c> we</c><00:13:02.940><c> can</c>
+
+00:13:03.050 --> 00:13:03.060 align:start position:0%
+document.cookie we see that we can
+ 
+
+00:13:03.060 --> 00:13:06.290 align:start position:0%
+document.cookie we see that we can
+access<00:13:03.360><c> the</c><00:13:03.899><c> session</c><00:13:04.079><c> ID</c><00:13:04.440><c> this</c><00:13:04.920><c> way</c><00:13:05.100><c> but</c><00:13:05.579><c> if</c><00:13:06.060><c> I</c>
+
+00:13:06.290 --> 00:13:06.300 align:start position:0%
+access the session ID this way but if I
+ 
+
+00:13:06.300 --> 00:13:09.590 align:start position:0%
+access the session ID this way but if I
+enable<00:13:06.779><c> the</c><00:13:07.079><c> HTTP</c><00:13:07.740><c> only</c><00:13:08.040><c> and</c><00:13:08.820><c> try</c><00:13:09.060><c> to</c><00:13:09.300><c> access</c>
+
+00:13:09.590 --> 00:13:09.600 align:start position:0%
+enable the HTTP only and try to access
+ 
+
+00:13:09.600 --> 00:13:11.810 align:start position:0%
+enable the HTTP only and try to access
+it<00:13:09.959><c> again</c><00:13:10.200><c> we</c><00:13:10.800><c> see</c><00:13:10.980><c> that</c><00:13:11.160><c> it</c><00:13:11.339><c> no</c><00:13:11.579><c> longer</c>
+
+00:13:11.810 --> 00:13:11.820 align:start position:0%
+it again we see that it no longer
+ 
+
+00:13:11.820 --> 00:13:14.389 align:start position:0%
+it again we see that it no longer
+Returns<00:13:12.480><c> the</c><00:13:12.899><c> cookie</c><00:13:13.260><c> the</c><00:13:13.680><c> other</c><00:13:13.800><c> option</c><00:13:14.220><c> that</c>
+
+00:13:14.389 --> 00:13:14.399 align:start position:0%
+Returns the cookie the other option that
+ 
+
+00:13:14.399 --> 00:13:16.790 align:start position:0%
+Returns the cookie the other option that
+I<00:13:14.579><c> want</c><00:13:14.700><c> to</c><00:13:14.820><c> talk</c><00:13:15.000><c> about</c><00:13:15.180><c> is</c><00:13:15.899><c> the</c><00:13:16.260><c> same</c><00:13:16.500><c> site</c>
+
+00:13:16.790 --> 00:13:16.800 align:start position:0%
+I want to talk about is the same site
+ 
+
+00:13:16.800 --> 00:13:19.850 align:start position:0%
+I want to talk about is the same site
+this<00:13:17.160><c> option</c><00:13:17.399><c> basically</c><00:13:18.240><c> lets</c><00:13:18.720><c> us</c><00:13:18.779><c> specify</c><00:13:19.260><c> if</c>
+
+00:13:19.850 --> 00:13:19.860 align:start position:0%
+this option basically lets us specify if
+ 
+
+00:13:19.860 --> 00:13:21.769 align:start position:0%
+this option basically lets us specify if
+and<00:13:20.040><c> when</c><00:13:20.279><c> the</c><00:13:20.459><c> cookies</c><00:13:20.579><c> should</c><00:13:21.000><c> be</c><00:13:21.180><c> sent</c><00:13:21.360><c> with</c>
+
+00:13:21.769 --> 00:13:21.779 align:start position:0%
+and when the cookies should be sent with
+ 
+
+00:13:21.779 --> 00:13:24.290 align:start position:0%
+and when the cookies should be sent with
+the<00:13:21.959><c> cross</c><00:13:22.079><c> site</c><00:13:22.380><c> requests</c><00:13:23.040><c> we</c><00:13:23.639><c> can</c><00:13:23.820><c> specify</c>
+
+00:13:24.290 --> 00:13:24.300 align:start position:0%
+the cross site requests we can specify
+ 
+
+00:13:24.300 --> 00:13:27.290 align:start position:0%
+the cross site requests we can specify
+the<00:13:24.600><c> value</c><00:13:24.839><c> to</c><00:13:25.260><c> be</c><00:13:25.440><c> either</c><00:13:25.740><c> strict</c><00:13:26.220><c> lacks</c><00:13:27.000><c> or</c>
+
+00:13:27.290 --> 00:13:27.300 align:start position:0%
+the value to be either strict lacks or
+ 
+
+00:13:27.300 --> 00:13:29.509 align:start position:0%
+the value to be either strict lacks or
+none<00:13:27.600><c> none</c><00:13:28.260><c> means</c><00:13:28.620><c> that</c><00:13:28.800><c> cookies</c><00:13:28.980><c> will</c><00:13:29.399><c> be</c>
+
+00:13:29.509 --> 00:13:29.519 align:start position:0%
+none none means that cookies will be
+ 
+
+00:13:29.519 --> 00:13:31.670 align:start position:0%
+none none means that cookies will be
+sent<00:13:29.700><c> on</c><00:13:30.000><c> both</c><00:13:30.240><c> first</c><00:13:30.540><c> party</c><00:13:30.839><c> and</c><00:13:31.200><c> cross-site</c>
+
+00:13:31.670 --> 00:13:31.680 align:start position:0%
+sent on both first party and cross-site
+ 
+
+00:13:31.680 --> 00:13:34.550 align:start position:0%
+sent on both first party and cross-site
+requests<00:13:32.279><c> while</c><00:13:32.940><c> strict</c><00:13:33.480><c> and</c><00:13:33.660><c> lacks</c><00:13:34.200><c> are</c>
+
+00:13:34.550 --> 00:13:34.560 align:start position:0%
+requests while strict and lacks are
+ 
+
+00:13:34.560 --> 00:13:36.949 align:start position:0%
+requests while strict and lacks are
+similar<00:13:35.040><c> in</c><00:13:35.339><c> the</c><00:13:35.519><c> way</c><00:13:35.639><c> they</c><00:13:35.820><c> function</c><00:13:36.240><c> strict</c>
+
+00:13:36.949 --> 00:13:36.959 align:start position:0%
+similar in the way they function strict
+ 
+
+00:13:36.959 --> 00:13:39.710 align:start position:0%
+similar in the way they function strict
+means<00:13:37.380><c> that</c><00:13:37.680><c> cookie</c><00:13:38.339><c> will</c><00:13:38.519><c> be</c><00:13:38.700><c> sent</c><00:13:38.940><c> only</c><00:13:39.360><c> if</c>
+
+00:13:39.710 --> 00:13:39.720 align:start position:0%
+means that cookie will be sent only if
+ 
+
+00:13:39.720 --> 00:13:41.629 align:start position:0%
+means that cookie will be sent only if
+the<00:13:39.899><c> request</c><00:13:40.260><c> originates</c><00:13:40.920><c> on</c><00:13:41.279><c> the</c><00:13:41.459><c> first</c>
+
+00:13:41.629 --> 00:13:41.639 align:start position:0%
+the request originates on the first
+ 
+
+00:13:41.639 --> 00:13:43.790 align:start position:0%
+the request originates on the first
+party<00:13:41.880><c> domain</c><00:13:42.480><c> meaning</c><00:13:42.959><c> only</c><00:13:43.320><c> for</c><00:13:43.560><c> the</c>
+
+00:13:43.790 --> 00:13:43.800 align:start position:0%
+party domain meaning only for the
+ 
+
+00:13:43.800 --> 00:13:46.069 align:start position:0%
+party domain meaning only for the
+requests<00:13:44.339><c> that</c><00:13:44.760><c> originate</c><00:13:45.300><c> from</c><00:13:45.720><c> the</c><00:13:45.899><c> same</c>
+
+00:13:46.069 --> 00:13:46.079 align:start position:0%
+requests that originate from the same
+ 
+
+00:13:46.079 --> 00:13:48.350 align:start position:0%
+requests that originate from the same
+site<00:13:46.380><c> where</c><00:13:46.740><c> the</c><00:13:46.980><c> cookie</c><00:13:47.279><c> was</c><00:13:47.459><c> created</c><00:13:47.820><c> like</c>
+
+00:13:48.350 --> 00:13:48.360 align:start position:0%
+site where the cookie was created like
+ 
+
+00:13:48.360 --> 00:13:50.750 align:start position:0%
+site where the cookie was created like
+an<00:13:48.600><c> email</c><00:13:48.720><c> within</c><00:13:49.320><c> Gmail</c><00:13:49.560><c> for</c><00:13:50.040><c> example</c><00:13:50.279><c> if</c><00:13:50.579><c> you</c>
+
+00:13:50.750 --> 00:13:50.760 align:start position:0%
+an email within Gmail for example if you
+ 
+
+00:13:50.760 --> 00:13:52.730 align:start position:0%
+an email within Gmail for example if you
+get<00:13:50.940><c> an</c><00:13:51.120><c> email</c><00:13:51.300><c> that</c><00:13:51.660><c> contains</c><00:13:52.139><c> the</c><00:13:52.320><c> link</c><00:13:52.500><c> to</c>
+
+00:13:52.730 --> 00:13:52.740 align:start position:0%
+get an email that contains the link to
+ 
+
+00:13:52.740 --> 00:13:54.889 align:start position:0%
+get an email that contains the link to
+your<00:13:52.980><c> site</c><00:13:53.220><c> if</c><00:13:53.700><c> you</c><00:13:53.880><c> click</c><00:13:54.120><c> it</c><00:13:54.240><c> it</c><00:13:54.660><c> won't</c>
+
+00:13:54.889 --> 00:13:54.899 align:start position:0%
+your site if you click it it won't
+ 
+
+00:13:54.899 --> 00:13:57.230 align:start position:0%
+your site if you click it it won't
+include<00:13:55.380><c> the</c><00:13:55.860><c> cookie</c><00:13:56.220><c> with</c><00:13:56.459><c> a</c><00:13:56.579><c> strict</c><00:13:56.880><c> option</c>
+
+00:13:57.230 --> 00:13:57.240 align:start position:0%
+include the cookie with a strict option
+ 
+
+00:13:57.240 --> 00:13:59.509 align:start position:0%
+include the cookie with a strict option
+because<00:13:57.600><c> request</c><00:13:58.139><c> did</c><00:13:58.440><c> not</c><00:13:58.620><c> originate</c><00:13:59.220><c> on</c>
+
+00:13:59.509 --> 00:13:59.519 align:start position:0%
+because request did not originate on
+ 
+
+00:13:59.519 --> 00:14:01.790 align:start position:0%
+because request did not originate on
+your<00:13:59.700><c> site</c><00:14:00.000><c> Lux</c><00:14:00.480><c> is</c><00:14:00.720><c> a</c><00:14:00.839><c> bit</c><00:14:00.959><c> less</c><00:14:01.200><c> restrictive</c>
+
+00:14:01.790 --> 00:14:01.800 align:start position:0%
+your site Lux is a bit less restrictive
+ 
+
+00:14:01.800 --> 00:14:04.430 align:start position:0%
+your site Lux is a bit less restrictive
+where<00:14:02.279><c> it</c><00:14:02.519><c> allows</c><00:14:02.880><c> the</c><00:14:03.000><c> user</c><00:14:03.420><c> to</c><00:14:03.779><c> navigate</c><00:14:04.019><c> to</c>
+
+00:14:04.430 --> 00:14:04.440 align:start position:0%
+where it allows the user to navigate to
+ 
+
+00:14:04.440 --> 00:14:06.530 align:start position:0%
+where it allows the user to navigate to
+the<00:14:04.620><c> site</c><00:14:04.800><c> like</c><00:14:05.160><c> clicking</c><00:14:05.639><c> on</c><00:14:05.760><c> a</c><00:14:05.940><c> link</c><00:14:06.120><c> from</c>
+
+00:14:06.530 --> 00:14:06.540 align:start position:0%
+the site like clicking on a link from
+ 
+
+00:14:06.540 --> 00:14:08.750 align:start position:0%
+the site like clicking on a link from
+within<00:14:07.079><c> an</c><00:14:07.260><c> email</c><00:14:07.380><c> which</c><00:14:07.860><c> would</c><00:14:08.100><c> then</c><00:14:08.220><c> include</c>
+
+00:14:08.750 --> 00:14:08.760 align:start position:0%
+within an email which would then include
+ 
+
+00:14:08.760 --> 00:14:10.550 align:start position:0%
+within an email which would then include
+the<00:14:09.060><c> cookies</c><00:14:09.180><c> in</c><00:14:09.540><c> the</c><00:14:09.660><c> header</c><00:14:09.959><c> but</c><00:14:10.200><c> it</c><00:14:10.380><c> still</c>
+
+00:14:10.550 --> 00:14:10.560 align:start position:0%
+the cookies in the header but it still
+ 
+
+00:14:10.560 --> 00:14:12.710 align:start position:0%
+the cookies in the header but it still
+prevents<00:14:11.040><c> the</c><00:14:11.279><c> cross</c><00:14:11.459><c> site</c><00:14:11.820><c> requests</c><00:14:12.300><c> whether</c>
+
+00:14:12.710 --> 00:14:12.720 align:start position:0%
+prevents the cross site requests whether
+ 
+
+00:14:12.720 --> 00:14:15.170 align:start position:0%
+prevents the cross site requests whether
+it's<00:14:12.899><c> to</c><00:14:13.139><c> load</c><00:14:13.440><c> images</c><00:14:13.620><c> or</c><00:14:14.100><c> frames</c><00:14:14.519><c> now</c><00:14:14.880><c> we</c><00:14:15.060><c> can</c>
+
+00:14:15.170 --> 00:14:15.180 align:start position:0%
+it's to load images or frames now we can
+ 
+
+00:14:15.180 --> 00:14:17.030 align:start position:0%
+it's to load images or frames now we can
+configure<00:14:15.540><c> the</c><00:14:15.779><c> session</c><00:14:15.959><c> cookie</c><00:14:16.500><c> options</c><00:14:16.800><c> by</c>
+
+00:14:17.030 --> 00:14:17.040 align:start position:0%
+configure the session cookie options by
+ 
+
+00:14:17.040 --> 00:14:19.850 align:start position:0%
+configure the session cookie options by
+use<00:14:17.399><c> using</c><00:14:17.940><c> session</c><00:14:18.360><c> set</c><00:14:18.720><c> cookie</c><00:14:19.260><c> params</c>
+
+00:14:19.850 --> 00:14:19.860 align:start position:0%
+use using session set cookie params
+ 
+
+00:14:19.860 --> 00:14:22.370 align:start position:0%
+use using session set cookie params
+function<00:14:20.339><c> so</c><00:14:20.880><c> let's</c><00:14:21.060><c> head</c><00:14:21.240><c> over</c><00:14:21.420><c> to</c><00:14:21.779><c> the</c><00:14:21.959><c> PHP</c>
+
+00:14:22.370 --> 00:14:22.380 align:start position:0%
+function so let's head over to the PHP
+ 
+
+00:14:22.380 --> 00:14:24.170 align:start position:0%
+function so let's head over to the PHP
+documentation<00:14:23.040><c> to</c><00:14:23.459><c> see</c><00:14:23.639><c> how</c><00:14:23.880><c> we</c><00:14:24.000><c> can</c>
+
+00:14:24.170 --> 00:14:24.180 align:start position:0%
+documentation to see how we can
+ 
+
+00:14:24.180 --> 00:14:26.690 align:start position:0%
+documentation to see how we can
+configure<00:14:24.660><c> the</c><00:14:25.200><c> cookie</c><00:14:25.500><c> params</c><00:14:26.040><c> as</c><00:14:26.459><c> stated</c>
+
+00:14:26.690 --> 00:14:26.700 align:start position:0%
+configure the cookie params as stated
+ 
+
+00:14:26.700 --> 00:14:29.090 align:start position:0%
+configure the cookie params as stated
+here<00:14:27.060><c> we</c><00:14:27.420><c> need</c><00:14:27.540><c> to</c><00:14:27.720><c> call</c><00:14:27.839><c> the</c><00:14:28.139><c> function</c><00:14:28.500><c> before</c>
+
+00:14:29.090 --> 00:14:29.100 align:start position:0%
+here we need to call the function before
+ 
+
+00:14:29.100 --> 00:14:31.730 align:start position:0%
+here we need to call the function before
+the<00:14:29.820><c> session</c><00:14:30.000><c> start</c><00:14:30.420><c> is</c><00:14:30.779><c> called</c><00:14:30.959><c> so</c><00:14:31.440><c> in</c><00:14:31.560><c> our</c>
+
+00:14:31.730 --> 00:14:31.740 align:start position:0%
+the session start is called so in our
+ 
+
+00:14:31.740 --> 00:14:33.710 align:start position:0%
+the session start is called so in our
+case<00:14:31.980><c> that</c><00:14:32.220><c> would</c><00:14:32.459><c> be</c><00:14:32.579><c> before</c><00:14:32.880><c> session</c><00:14:33.420><c> start</c>
+
+00:14:33.710 --> 00:14:33.720 align:start position:0%
+case that would be before session start
+ 
+
+00:14:33.720 --> 00:14:35.930 align:start position:0%
+case that would be before session start
+within<00:14:34.260><c> the</c><00:14:34.380><c> middleware</c><00:14:34.740><c> now</c><00:14:35.279><c> this</c><00:14:35.639><c> function</c>
+
+00:14:35.930 --> 00:14:35.940 align:start position:0%
+within the middleware now this function
+ 
+
+00:14:35.940 --> 00:14:37.910 align:start position:0%
+within the middleware now this function
+has<00:14:36.300><c> two</c><00:14:36.540><c> signatures</c><00:14:37.139><c> and</c><00:14:37.440><c> we're</c><00:14:37.560><c> going</c><00:14:37.800><c> to</c>
+
+00:14:37.910 --> 00:14:37.920 align:start position:0%
+has two signatures and we're going to
+ 
+
+00:14:37.920 --> 00:14:40.250 align:start position:0%
+has two signatures and we're going to
+use<00:14:38.100><c> the</c><00:14:38.399><c> second</c><00:14:38.519><c> signature</c><00:14:39.180><c> to</c><00:14:39.540><c> pass</c><00:14:39.779><c> the</c>
+
+00:14:40.250 --> 00:14:40.260 align:start position:0%
+use the second signature to pass the
+ 
+
+00:14:40.260 --> 00:14:42.650 align:start position:0%
+use the second signature to pass the
+options<00:14:40.560><c> in</c><00:14:40.920><c> Array</c><00:14:41.279><c> format</c><00:14:41.699><c> we</c><00:14:42.120><c> want</c><00:14:42.240><c> to</c><00:14:42.360><c> set</c>
+
+00:14:42.650 --> 00:14:42.660 align:start position:0%
+options in Array format we want to set
+ 
+
+00:14:42.660 --> 00:14:45.110 align:start position:0%
+options in Array format we want to set
+the<00:14:42.899><c> secure</c><00:14:43.260><c> HTTP</c><00:14:43.920><c> only</c><00:14:44.220><c> and</c><00:14:44.579><c> the</c><00:14:44.820><c> same</c><00:14:44.940><c> site</c>
+
+00:14:45.110 --> 00:14:45.120 align:start position:0%
+the secure HTTP only and the same site
+ 
+
+00:14:45.120 --> 00:14:47.150 align:start position:0%
+the secure HTTP only and the same site
+options<00:14:45.600><c> for</c><00:14:45.839><c> now</c><00:14:46.019><c> and</c><00:14:46.380><c> you</c><00:14:46.560><c> can</c><00:14:46.680><c> read</c><00:14:46.860><c> more</c>
+
+00:14:47.150 --> 00:14:47.160 align:start position:0%
+options for now and you can read more
+ 
+
+00:14:47.160 --> 00:14:49.310 align:start position:0%
+options for now and you can read more
+about<00:14:47.399><c> these</c><00:14:47.760><c> options</c><00:14:48.060><c> if</c><00:14:48.360><c> you</c><00:14:48.480><c> want</c><00:14:48.720><c> to</c><00:14:48.839><c> in</c>
+
+00:14:49.310 --> 00:14:49.320 align:start position:0%
+about these options if you want to in
+ 
+
+00:14:49.320 --> 00:14:51.410 align:start position:0%
+about these options if you want to in
+this<00:14:49.500><c> documentation</c><00:14:50.100><c> if</c><00:14:50.639><c> you</c><00:14:50.760><c> scroll</c><00:14:51.000><c> down</c><00:14:51.240><c> a</c>
+
+00:14:51.410 --> 00:14:51.420 align:start position:0%
+this documentation if you scroll down a
+ 
+
+00:14:51.420 --> 00:14:53.629 align:start position:0%
+this documentation if you scroll down a
+little bit<00:14:51.660><c> you'll</c><00:14:52.260><c> see</c><00:14:52.440><c> links</c><00:14:53.100><c> to</c><00:14:53.339><c> the</c>
+
+00:14:53.629 --> 00:14:53.639 align:start position:0%
+little bit you'll see links to the
+ 
+
+00:14:53.639 --> 00:14:55.430 align:start position:0%
+little bit you'll see links to the
+documentation<00:14:54.180><c> to</c><00:14:54.480><c> each</c><00:14:54.660><c> of</c><00:14:54.839><c> those</c><00:14:55.019><c> options</c>
+
+00:14:55.430 --> 00:14:55.440 align:start position:0%
+documentation to each of those options
+ 
+
+00:14:55.440 --> 00:14:57.650 align:start position:0%
+documentation to each of those options
+so<00:14:55.920><c> we're</c><00:14:56.100><c> going</c><00:14:56.339><c> to</c><00:14:56.639><c> go</c><00:14:56.940><c> back</c><00:14:57.120><c> to</c><00:14:57.300><c> the</c><00:14:57.480><c> code</c>
+
+00:14:57.650 --> 00:14:57.660 align:start position:0%
+so we're going to go back to the code
+ 
+
+00:14:57.660 --> 00:15:01.009 align:start position:0%
+so we're going to go back to the code
+Open<00:14:58.380><c> start</c><00:14:59.100><c> session</c><00:14:59.579><c> middleware</c><00:15:00.180><c> and</c><00:15:00.779><c> before</c>
+
+00:15:01.009 --> 00:15:01.019 align:start position:0%
+Open start session middleware and before
+ 
+
+00:15:01.019 --> 00:15:04.189 align:start position:0%
+Open start session middleware and before
+the<00:15:01.380><c> session</c><00:15:01.620><c> start</c><00:15:01.980><c> we'll</c><00:15:02.579><c> call</c><00:15:02.880><c> session</c><00:15:03.540><c> set</c>
+
+00:15:04.189 --> 00:15:04.199 align:start position:0%
+the session start we'll call session set
+ 
+
+00:15:04.199 --> 00:15:07.790 align:start position:0%
+the session start we'll call session set
+cookie<00:15:04.740><c> params</c><00:15:05.279><c> and</c><00:15:05.760><c> we'll</c><00:15:06.000><c> pass</c><00:15:06.360><c> secure</c><00:15:07.199><c> to</c>
+
+00:15:07.790 --> 00:15:07.800 align:start position:0%
+cookie params and we'll pass secure to
+ 
+
+00:15:07.800 --> 00:15:11.569 align:start position:0%
+cookie params and we'll pass secure to
+be<00:15:08.040><c> true</c><00:15:08.279><c> HTTP</c><00:15:09.180><c> only</c><00:15:09.480><c> to</c><00:15:10.199><c> be</c><00:15:10.440><c> true</c><00:15:10.740><c> and</c><00:15:11.279><c> same</c>
+
+00:15:11.569 --> 00:15:11.579 align:start position:0%
+be true HTTP only to be true and same
+ 
+
+00:15:11.579 --> 00:15:15.050 align:start position:0%
+be true HTTP only to be true and same
+side<00:15:11.880><c> to</c><00:15:12.600><c> be</c><00:15:12.839><c> blacks</c><00:15:13.620><c> let's</c><00:15:14.160><c> open</c><00:15:14.399><c> the</c><00:15:14.639><c> browser</c>
+
+00:15:15.050 --> 00:15:15.060 align:start position:0%
+side to be blacks let's open the browser
+ 
+
+00:15:15.060 --> 00:15:18.110 align:start position:0%
+side to be blacks let's open the browser
+delete<00:15:15.959><c> this</c><00:15:16.500><c> cookie</c><00:15:16.980><c> let's</c><00:15:17.339><c> refresh</c><00:15:17.940><c> the</c>
+
+00:15:18.110 --> 00:15:18.120 align:start position:0%
+delete this cookie let's refresh the
+ 
+
+00:15:18.120 --> 00:15:20.090 align:start position:0%
+delete this cookie let's refresh the
+page<00:15:18.360><c> we're</c><00:15:18.600><c> logged</c><00:15:19.019><c> out</c><00:15:19.139><c> and</c><00:15:19.500><c> as</c><00:15:19.680><c> you</c><00:15:19.800><c> can</c><00:15:19.920><c> see</c>
+
+00:15:20.090 --> 00:15:20.100 align:start position:0%
+page we're logged out and as you can see
+ 
+
+00:15:20.100 --> 00:15:22.430 align:start position:0%
+page we're logged out and as you can see
+the<00:15:20.519><c> new</c><00:15:20.639><c> cookie</c><00:15:21.060><c> for</c><00:15:21.240><c> the</c><00:15:21.420><c> new</c><00:15:21.660><c> session</c><00:15:21.899><c> I</c><00:15:22.260><c> did</c>
+
+00:15:22.430 --> 00:15:22.440 align:start position:0%
+the new cookie for the new session I did
+ 
+
+00:15:22.440 --> 00:15:24.949 align:start position:0%
+the new cookie for the new session I did
+that<00:15:22.620><c> was</c><00:15:22.800><c> generated</c><00:15:23.220><c> now</c><00:15:23.820><c> has</c><00:15:24.060><c> HTTP</c><00:15:24.660><c> only</c>
+
+00:15:24.949 --> 00:15:24.959 align:start position:0%
+that was generated now has HTTP only
+ 
+
+00:15:24.959 --> 00:15:28.009 align:start position:0%
+that was generated now has HTTP only
+enabled<00:15:25.620><c> secure</c><00:15:26.220><c> enabled</c><00:15:26.699><c> and</c><00:15:27.060><c> same</c><00:15:27.360><c> side</c><00:15:27.600><c> set</c>
+
+00:15:28.009 --> 00:15:28.019 align:start position:0%
+enabled secure enabled and same side set
+ 
+
+00:15:28.019 --> 00:15:30.650 align:start position:0%
+enabled secure enabled and same side set
+to<00:15:28.199><c> Locks</c><00:15:28.620><c> let's</c><00:15:29.100><c> try</c><00:15:29.279><c> to</c><00:15:29.519><c> log</c><00:15:29.699><c> in</c><00:15:29.940><c> and</c><00:15:30.240><c> we</c><00:15:30.480><c> see</c>
+
+00:15:30.650 --> 00:15:30.660 align:start position:0%
+to Locks let's try to log in and we see
+ 
+
+00:15:30.660 --> 00:15:33.530 align:start position:0%
+to Locks let's try to log in and we see
+that<00:15:31.019><c> it</c><00:15:31.380><c> works</c><00:15:31.740><c> as</c><00:15:32.160><c> well</c><00:15:32.279><c> the</c><00:15:32.639><c> session</c><00:15:32.820><c> ID</c><00:15:33.180><c> was</c>
+
+00:15:33.530 --> 00:15:33.540 align:start position:0%
+that it works as well the session ID was
+ 
+
+00:15:33.540 --> 00:15:35.750 align:start position:0%
+that it works as well the session ID was
+regenerated<00:15:34.260><c> while</c><00:15:34.800><c> the</c><00:15:35.100><c> other</c><00:15:35.279><c> options</c>
+
+00:15:35.750 --> 00:15:35.760 align:start position:0%
+regenerated while the other options
+ 
+
+00:15:35.760 --> 00:15:38.329 align:start position:0%
+regenerated while the other options
+remained<00:15:36.540><c> the</c><00:15:36.899><c> same</c><00:15:37.079><c> now</c><00:15:37.500><c> before</c><00:15:37.740><c> we</c><00:15:37.980><c> wrap</c><00:15:38.160><c> up</c>
+
+00:15:38.329 --> 00:15:38.339 align:start position:0%
+remained the same now before we wrap up
+ 
+
+00:15:38.339 --> 00:15:40.670 align:start position:0%
+remained the same now before we wrap up
+for<00:15:38.519><c> today</c><00:15:38.699><c> notice</c><00:15:39.300><c> how</c><00:15:39.540><c> a</c><00:15:39.720><c> logged</c><00:15:40.079><c> in</c><00:15:40.139><c> user</c><00:15:40.560><c> is</c>
+
+00:15:40.670 --> 00:15:40.680 align:start position:0%
+for today notice how a logged in user is
+ 
+
+00:15:40.680 --> 00:15:43.430 align:start position:0%
+for today notice how a logged in user is
+able<00:15:41.100><c> to</c><00:15:41.339><c> access</c><00:15:41.699><c> the</c><00:15:42.420><c> register</c><00:15:42.779><c> and</c><00:15:43.199><c> login</c>
+
+00:15:43.430 --> 00:15:43.440 align:start position:0%
+able to access the register and login
+ 
+
+00:15:43.440 --> 00:15:46.850 align:start position:0%
+able to access the register and login
+pages<00:15:43.920><c> I</c><00:15:44.399><c> can</c><00:15:44.579><c> simply</c><00:15:44.820><c> go</c><00:15:45.180><c> to</c><00:15:45.440><c> register</c><00:15:46.440><c> page</c>
+
+00:15:46.850 --> 00:15:46.860 align:start position:0%
+pages I can simply go to register page
+ 
+
+00:15:46.860 --> 00:15:49.490 align:start position:0%
+pages I can simply go to register page
+and<00:15:47.220><c> we</c><00:15:47.399><c> can</c><00:15:47.519><c> access</c><00:15:47.760><c> it</c><00:15:48.060><c> and</c><00:15:48.420><c> go</c><00:15:48.660><c> to</c><00:15:48.839><c> login</c>
+
+00:15:49.490 --> 00:15:49.500 align:start position:0%
+and we can access it and go to login
+ 
+
+00:15:49.500 --> 00:15:51.889 align:start position:0%
+and we can access it and go to login
+page<00:15:49.920><c> and</c><00:15:50.339><c> I</c><00:15:50.459><c> can</c><00:15:50.639><c> access</c><00:15:50.820><c> it</c><00:15:51.120><c> as</c><00:15:51.240><c> well</c><00:15:51.420><c> in</c><00:15:51.779><c> the</c>
+
+00:15:51.889 --> 00:15:51.899 align:start position:0%
+page and I can access it as well in the
+ 
+
+00:15:51.899 --> 00:15:53.750 align:start position:0%
+page and I can access it as well in the
+beginning<00:15:52.019><c> I</c><00:15:52.380><c> said</c><00:15:52.620><c> that</c><00:15:52.860><c> we</c><00:15:53.279><c> want</c><00:15:53.519><c> to</c>
+
+00:15:53.750 --> 00:15:53.760 align:start position:0%
+beginning I said that we want to
+ 
+
+00:15:53.760 --> 00:15:56.389 align:start position:0%
+beginning I said that we want to
+restrict<00:15:54.300><c> it</c><00:15:54.540><c> and</c><00:15:54.899><c> only</c><00:15:55.199><c> guess</c><00:15:55.800><c> the</c><00:15:56.040><c> user</c>
+
+00:15:56.389 --> 00:15:56.399 align:start position:0%
+restrict it and only guess the user
+ 
+
+00:15:56.399 --> 00:15:58.310 align:start position:0%
+restrict it and only guess the user
+should<00:15:56.579><c> be</c><00:15:56.760><c> able</c><00:15:56.940><c> to</c><00:15:57.180><c> access</c><00:15:57.420><c> login</c><00:15:57.899><c> and</c>
+
+00:15:58.310 --> 00:15:58.320 align:start position:0%
+should be able to access login and
+ 
+
+00:15:58.320 --> 00:16:00.410 align:start position:0%
+should be able to access login and
+register<00:15:58.680><c> page</c><00:15:59.100><c> we</c><00:15:59.459><c> can</c><00:15:59.639><c> create</c><00:15:59.820><c> a</c><00:16:00.060><c> middleware</c>
+
+00:16:00.410 --> 00:16:00.420 align:start position:0%
+register page we can create a middleware
+ 
+
+00:16:00.420 --> 00:16:03.110 align:start position:0%
+register page we can create a middleware
+similar<00:16:01.079><c> to</c><00:16:01.380><c> the</c><00:16:01.560><c> auth</c><00:16:01.800><c> middleware</c><00:16:02.339><c> so</c><00:16:02.880><c> in</c>
+
+00:16:03.110 --> 00:16:03.120 align:start position:0%
+similar to the auth middleware so in
+ 
+
+00:16:03.120 --> 00:16:05.689 align:start position:0%
+similar to the auth middleware so in
+fact<00:16:03.240><c> we're</c><00:16:03.600><c> going</c><00:16:03.899><c> to</c><00:16:04.320><c> Simply</c><00:16:04.860><c> duplicate</c>
+
+00:16:05.689 --> 00:16:05.699 align:start position:0%
+fact we're going to Simply duplicate
+ 
+
+00:16:05.699 --> 00:16:09.290 align:start position:0%
+fact we're going to Simply duplicate
+this<00:16:06.060><c> and</c><00:16:06.360><c> call</c><00:16:06.600><c> this</c><00:16:07.019><c> guest</c><00:16:07.860><c> middleware</c><00:16:08.519><c> and</c>
+
+00:16:09.290 --> 00:16:09.300 align:start position:0%
+this and call this guest middleware and
+ 
+
+00:16:09.300 --> 00:16:10.970 align:start position:0%
+this and call this guest middleware and
+we're<00:16:09.420><c> just</c><00:16:09.600><c> going</c><00:16:09.779><c> to</c><00:16:09.959><c> negate</c><00:16:10.560><c> this</c><00:16:10.740><c> check</c>
+
+00:16:10.970 --> 00:16:10.980 align:start position:0%
+we're just going to negate this check
+ 
+
+00:16:10.980 --> 00:16:13.670 align:start position:0%
+we're just going to negate this check
+here<00:16:11.220><c> to</c><00:16:11.579><c> check</c><00:16:11.820><c> if</c><00:16:12.240><c> the</c><00:16:12.420><c> user</c><00:16:12.720><c> is</c><00:16:12.959><c> not</c><00:16:13.199><c> empty</c>
+
+00:16:13.670 --> 00:16:13.680 align:start position:0%
+here to check if the user is not empty
+ 
+
+00:16:13.680 --> 00:16:15.530 align:start position:0%
+here to check if the user is not empty
+in<00:16:13.980><c> the</c><00:16:14.100><c> session</c><00:16:14.279><c> which</c><00:16:14.639><c> means</c><00:16:14.880><c> the</c><00:16:15.060><c> user</c><00:16:15.360><c> is</c>
+
+00:16:15.530 --> 00:16:15.540 align:start position:0%
+in the session which means the user is
+ 
+
+00:16:15.540 --> 00:16:17.810 align:start position:0%
+in the session which means the user is
+logged<00:16:15.899><c> in</c><00:16:15.959><c> so</c><00:16:16.440><c> if</c><00:16:16.680><c> the</c><00:16:16.800><c> user</c><00:16:16.980><c> is</c><00:16:17.040><c> logged</c><00:16:17.279><c> then</c>
+
+00:16:17.810 --> 00:16:17.820 align:start position:0%
+logged in so if the user is logged then
+ 
+
+00:16:17.820 --> 00:16:19.910 align:start position:0%
+logged in so if the user is logged then
+we<00:16:18.180><c> want</c><00:16:18.300><c> to</c><00:16:18.420><c> redirect</c><00:16:18.839><c> the</c><00:16:19.139><c> user</c><00:16:19.500><c> to</c><00:16:19.800><c> the</c>
+
+00:16:19.910 --> 00:16:19.920 align:start position:0%
+we want to redirect the user to the
+ 
+
+00:16:19.920 --> 00:16:21.949 align:start position:0%
+we want to redirect the user to the
+dashboard<00:16:20.339><c> instead</c><00:16:21.000><c> of</c><00:16:21.180><c> processing</c><00:16:21.720><c> the</c>
+
+00:16:21.949 --> 00:16:21.959 align:start position:0%
+dashboard instead of processing the
+ 
+
+00:16:21.959 --> 00:16:24.290 align:start position:0%
+dashboard instead of processing the
+login<00:16:22.079><c> or</c><00:16:22.560><c> register</c><00:16:22.920><c> actions</c><00:16:23.579><c> so</c><00:16:23.880><c> let's</c><00:16:24.000><c> go</c>
+
+00:16:24.290 --> 00:16:24.300 align:start position:0%
+login or register actions so let's go
+ 
+
+00:16:24.300 --> 00:16:26.750 align:start position:0%
+login or register actions so let's go
+back<00:16:24.480><c> to</c><00:16:24.660><c> the</c><00:16:24.899><c> routes</c><00:16:25.260><c> and</c><00:16:25.740><c> let's</c><00:16:25.980><c> add</c><00:16:26.339><c> the</c>
+
+00:16:26.750 --> 00:16:26.760 align:start position:0%
+back to the routes and let's add the
+ 
+
+00:16:26.760 --> 00:16:29.090 align:start position:0%
+back to the routes and let's add the
+middlewares<00:16:27.300><c> here</c><00:16:27.540><c> call</c><00:16:28.019><c> it</c><00:16:28.260><c> guest</c>
+
+00:16:29.090 --> 00:16:29.100 align:start position:0%
+middlewares here call it guest
+ 
+
+00:16:29.100 --> 00:16:31.370 align:start position:0%
+middlewares here call it guest
+middleware<00:16:29.699><c> and</c><00:16:30.180><c> let's</c><00:16:30.360><c> add</c><00:16:30.779><c> the</c><00:16:31.139><c> guest</c>
+
+00:16:31.370 --> 00:16:31.380 align:start position:0%
+middleware and let's add the guest
+ 
+
+00:16:31.380 --> 00:16:34.430 align:start position:0%
+middleware and let's add the guest
+middleware<00:16:31.860><c> to</c><00:16:32.399><c> these</c><00:16:32.760><c> four</c><00:16:33.000><c> routes</c><00:16:33.720><c> now</c><00:16:34.139><c> if</c><00:16:34.320><c> I</c>
+
+00:16:34.430 --> 00:16:34.440 align:start position:0%
+middleware to these four routes now if I
+ 
+
+00:16:34.440 --> 00:16:37.370 align:start position:0%
+middleware to these four routes now if I
+go<00:16:34.620><c> back</c><00:16:34.800><c> to</c><00:16:35.040><c> the</c><00:16:35.220><c> page</c><00:16:35.459><c> and</c><00:16:36.060><c> refresh</c><00:16:36.600><c> we</c><00:16:37.139><c> see</c>
+
+00:16:37.370 --> 00:16:37.380 align:start position:0%
+go back to the page and refresh we see
+ 
+
+00:16:37.380 --> 00:16:39.769 align:start position:0%
+go back to the page and refresh we see
+that<00:16:37.740><c> we</c><00:16:37.920><c> redirected</c><00:16:38.639><c> back</c><00:16:39.120><c> to</c><00:16:39.300><c> the</c><00:16:39.480><c> dashboard</c>
+
+00:16:39.769 --> 00:16:39.779 align:start position:0%
+that we redirected back to the dashboard
+ 
+
+00:16:39.779 --> 00:16:42.829 align:start position:0%
+that we redirected back to the dashboard
+if<00:16:40.259><c> I</c><00:16:40.500><c> try</c><00:16:40.620><c> to</c><00:16:40.740><c> go</c><00:16:40.920><c> to</c><00:16:41.100><c> register</c><00:16:41.519><c> we</c><00:16:42.120><c> redirected</c>
+
+00:16:42.829 --> 00:16:42.839 align:start position:0%
+if I try to go to register we redirected
+ 
+
+00:16:42.839 --> 00:16:45.410 align:start position:0%
+if I try to go to register we redirected
+back<00:16:43.380><c> to</c><00:16:43.560><c> the</c><00:16:43.680><c> dashboard</c><00:16:43.980><c> let's</c><00:16:44.519><c> delete</c><00:16:45.120><c> the</c>
+
+00:16:45.410 --> 00:16:45.420 align:start position:0%
+back to the dashboard let's delete the
+ 
+
+00:16:45.420 --> 00:16:47.569 align:start position:0%
+back to the dashboard let's delete the
+cookie<00:16:45.720><c> so</c><00:16:45.899><c> we're</c><00:16:46.079><c> logged</c><00:16:46.500><c> out</c><00:16:46.620><c> refresh</c><00:16:47.399><c> the</c>
+
+00:16:47.569 --> 00:16:47.579 align:start position:0%
+cookie so we're logged out refresh the
+ 
+
+00:16:47.579 --> 00:16:50.389 align:start position:0%
+cookie so we're logged out refresh the
+page<00:16:47.880><c> and</c><00:16:48.180><c> now</c><00:16:48.360><c> we</c><00:16:48.540><c> can</c><00:16:48.720><c> access</c><00:16:48.959><c> the</c><00:16:49.500><c> login</c><00:16:49.680><c> and</c>
+
+00:16:50.389 --> 00:16:50.399 align:start position:0%
+page and now we can access the login and
+ 
+
+00:16:50.399 --> 00:16:53.090 align:start position:0%
+page and now we can access the login and
+register<00:16:50.699><c> Pages</c><00:16:51.120><c> alright</c><00:16:51.899><c> so</c><00:16:52.259><c> later</c><00:16:52.500><c> on</c><00:16:52.800><c> we're</c>
+
+00:16:53.090 --> 00:16:53.100 align:start position:0%
+register Pages alright so later on we're
+ 
+
+00:16:53.100 --> 00:16:54.949 align:start position:0%
+register Pages alright so later on we're
+going<00:16:53.279><c> to</c><00:16:53.399><c> do</c><00:16:53.579><c> some</c><00:16:53.759><c> refactoring</c><00:16:54.480><c> and</c><00:16:54.720><c> move</c>
+
+00:16:54.949 --> 00:16:54.959 align:start position:0%
+going to do some refactoring and move
+ 
+
+00:16:54.959 --> 00:16:56.749 align:start position:0%
+going to do some refactoring and move
+the<00:16:55.139><c> session</c><00:16:55.380><c> configuration</c><00:16:56.100><c> into</c><00:16:56.459><c> the</c>
+
+00:16:56.749 --> 00:16:56.759 align:start position:0%
+the session configuration into the
+ 
+
+00:16:56.759 --> 00:16:59.329 align:start position:0%
+the session configuration into the
+config<00:16:57.120><c> file</c><00:16:57.480><c> and</c><00:16:58.019><c> clean</c><00:16:58.259><c> up</c><00:16:58.500><c> our</c><00:16:58.740><c> code</c><00:16:59.040><c> a</c>
+
+00:16:59.329 --> 00:16:59.339 align:start position:0%
+config file and clean up our code a
+ 
+
+00:16:59.339 --> 00:17:01.069 align:start position:0%
+config file and clean up our code a
+little<00:16:59.459><c> bit</c><00:16:59.639><c> so</c><00:17:00.120><c> don't</c><00:17:00.300><c> worry</c><00:17:00.480><c> if</c><00:17:00.720><c> the</c><00:17:00.899><c> code</c>
+
+00:17:01.069 --> 00:17:01.079 align:start position:0%
+little bit so don't worry if the code
+ 
+
+00:17:01.079 --> 00:17:03.230 align:start position:0%
+little bit so don't worry if the code
+that<00:17:01.380><c> we're</c><00:17:01.500><c> writing</c><00:17:01.920><c> now</c><00:17:02.160><c> sort</c><00:17:02.519><c> of</c><00:17:02.639><c> starts</c><00:17:03.120><c> to</c>
+
+00:17:03.230 --> 00:17:03.240 align:start position:0%
+that we're writing now sort of starts to
+ 
+
+00:17:03.240 --> 00:17:05.990 align:start position:0%
+that we're writing now sort of starts to
+smell<00:17:03.480><c> get</c><00:17:04.020><c> used</c><00:17:04.199><c> to</c><00:17:04.380><c> it</c><00:17:04.559><c> because</c><00:17:04.980><c> smelly</c><00:17:05.819><c> code</c>
+
+00:17:05.990 --> 00:17:06.000 align:start position:0%
+smell get used to it because smelly code
+ 
+
+00:17:06.000 --> 00:17:08.329 align:start position:0%
+smell get used to it because smelly code
+will<00:17:06.360><c> always</c><00:17:06.540><c> be</c><00:17:06.839><c> around</c><00:17:07.079><c> and</c><00:17:07.500><c> it's</c><00:17:07.679><c> our</c><00:17:07.980><c> job</c>
+
+00:17:08.329 --> 00:17:08.339 align:start position:0%
+will always be around and it's our job
+ 
+
+00:17:08.339 --> 00:17:10.610 align:start position:0%
+will always be around and it's our job
+to<00:17:08.880><c> fix</c><00:17:09.059><c> it</c><00:17:09.240><c> now</c><00:17:09.600><c> we're</c><00:17:09.780><c> just</c><00:17:10.020><c> trying</c><00:17:10.199><c> to</c><00:17:10.380><c> get</c>
+
+00:17:10.610 --> 00:17:10.620 align:start position:0%
+to fix it now we're just trying to get
+ 
+
+00:17:10.620 --> 00:17:12.710 align:start position:0%
+to fix it now we're just trying to get
+the<00:17:10.799><c> authentication</c><00:17:11.339><c> working</c><00:17:11.819><c> properly</c><00:17:12.360><c> we</c>
+
+00:17:12.710 --> 00:17:12.720 align:start position:0%
+the authentication working properly we
+ 
+
+00:17:12.720 --> 00:17:14.990 align:start position:0%
+the authentication working properly we
+can<00:17:12.900><c> endure</c><00:17:13.380><c> some</c><00:17:13.919><c> code</c><00:17:14.100><c> smells</c><00:17:14.699><c> in</c><00:17:14.939><c> the</c>
+
+00:17:14.990 --> 00:17:15.000 align:start position:0%
+can endure some code smells in the
+ 
+
+00:17:15.000 --> 00:17:17.210 align:start position:0%
+can endure some code smells in the
+meantime<00:17:15.360><c> we'll</c><00:17:15.900><c> do</c><00:17:16.079><c> some</c><00:17:16.260><c> refactoring</c><00:17:16.980><c> later</c>
+
+00:17:17.210 --> 00:17:17.220 align:start position:0%
+meantime we'll do some refactoring later
+ 
+
+00:17:17.220 --> 00:17:19.610 align:start position:0%
+meantime we'll do some refactoring later
+so<00:17:17.819><c> this</c><00:17:18.059><c> is</c><00:17:18.179><c> it</c><00:17:18.299><c> for</c><00:17:18.480><c> this</c><00:17:18.720><c> video</c><00:17:18.900><c> we'll</c><00:17:19.319><c> see</c>
+
+00:17:19.610 --> 00:17:19.620 align:start position:0%
+so this is it for this video we'll see
+ 
+
+00:17:19.620 --> 00:17:21.829 align:start position:0%
+so this is it for this video we'll see
+how<00:17:19.860><c> we</c><00:17:20.040><c> can</c><00:17:20.160><c> access</c><00:17:20.459><c> the</c><00:17:20.819><c> authenticated</c><00:17:21.299><c> user</c>
+
+00:17:21.829 --> 00:17:21.839 align:start position:0%
+how we can access the authenticated user
+ 
+
+00:17:21.839 --> 00:17:24.110 align:start position:0%
+how we can access the authenticated user
+object<00:17:22.199><c> so</c><00:17:22.559><c> that</c><00:17:22.740><c> we</c><00:17:22.980><c> can</c><00:17:23.100><c> display</c><00:17:23.339><c> the</c><00:17:23.760><c> logged</c>
+
+00:17:24.110 --> 00:17:24.120 align:start position:0%
+object so that we can display the logged
+ 
+
+00:17:24.120 --> 00:17:26.689 align:start position:0%
+object so that we can display the logged
+in<00:17:24.179><c> user's</c><00:17:24.720><c> name</c><00:17:24.839><c> and</c><00:17:25.319><c> build</c><00:17:25.679><c> the</c><00:17:26.160><c> logout</c>
+
+00:17:26.689 --> 00:17:26.699 align:start position:0%
+in user's name and build the logout
+ 
+
+00:17:26.699 --> 00:17:29.030 align:start position:0%
+in user's name and build the logout
+functionality<00:17:27.419><c> in</c><00:17:27.839><c> the</c><00:17:27.959><c> next</c><00:17:28.140><c> video</c><00:17:28.559><c> thank</c>
+
+00:17:29.030 --> 00:17:29.040 align:start position:0%
+functionality in the next video thank
+ 
+
+00:17:29.040 --> 00:17:30.830 align:start position:0%
+functionality in the next video thank
+you<00:17:29.160><c> so</c><00:17:29.280><c> much</c><00:17:29.460><c> for</c><00:17:29.760><c> watching</c><00:17:30.120><c> please</c><00:17:30.480><c> smash</c>
+
+00:17:30.830 --> 00:17:30.840 align:start position:0%
+you so much for watching please smash
+ 
+
+00:17:30.840 --> 00:17:32.450 align:start position:0%
+you so much for watching please smash
+the<00:17:31.020><c> like</c><00:17:31.140><c> button</c><00:17:31.500><c> if</c><00:17:31.620><c> you</c><00:17:31.799><c> enjoyed</c><00:17:32.100><c> it</c><00:17:32.220><c> and</c>
+
+00:17:32.450 --> 00:17:32.460 align:start position:0%
+the like button if you enjoyed it and
+ 
+
+00:17:32.460 --> 00:17:34.070 align:start position:0%
+the like button if you enjoyed it and
+subscribe<00:17:32.880><c> to</c><00:17:33.059><c> the</c><00:17:33.240><c> channel</c><00:17:33.419><c> if</c><00:17:33.840><c> you</c><00:17:33.960><c> haven't</c>
+
+00:17:34.070 --> 00:17:34.080 align:start position:0%
+subscribe to the channel if you haven't
+ 
+
+00:17:34.080 --> 00:17:36.289 align:start position:0%
+subscribe to the channel if you haven't
+already<00:17:34.500><c> done</c><00:17:34.919><c> so</c><00:17:35.100><c> I'll</c><00:17:35.580><c> see</c><00:17:35.760><c> you</c><00:17:35.880><c> in</c><00:17:36.059><c> the</c><00:17:36.179><c> next</c>
+
+00:17:36.289 --> 00:17:36.299 align:start position:0%
+already done so I'll see you in the next
+ 
+
+00:17:36.299 --> 00:17:38.480 align:start position:0%
+already done so I'll see you in the next
+one
+

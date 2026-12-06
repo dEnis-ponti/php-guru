@@ -1,0 +1,3472 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:02.619 --> 00:00:05.490 align:start position:0%
+ 
+[music]
+
+00:00:05.490 --> 00:00:05.500 align:start position:0%
+ 
+ 
+
+00:00:05.500 --> 00:00:07.589 align:start position:0%
+ 
+It's<00:00:05.699><c> time</c><00:00:06.000><c> for</c><00:00:06.199><c> us</c><00:00:06.400><c> to</c><00:00:06.599><c> learn</c><00:00:07.000><c> how</c><00:00:07.099><c> to</c><00:00:07.199><c> send</c>
+
+00:00:07.589 --> 00:00:07.599 align:start position:0%
+It's time for us to learn how to send
+ 
+
+00:00:07.599 --> 00:00:10.790 align:start position:0%
+It's time for us to learn how to send
+emails<00:00:08.300><c> the</c><00:00:08.399><c> right</c><00:00:08.800><c> way</c><00:00:09.199><c> in</c><00:00:09.399><c> PHP.</c><00:00:10.199><c> So</c><00:00:10.399><c> in</c><00:00:10.500><c> this</c>
+
+00:00:10.790 --> 00:00:10.800 align:start position:0%
+emails the right way in PHP. So in this
+ 
+
+00:00:10.800 --> 00:00:12.689 align:start position:0%
+emails the right way in PHP. So in this
+lesson,<00:00:11.199><c> we'll</c><00:00:11.300><c> learn</c><00:00:11.600><c> how</c><00:00:11.800><c> to</c><00:00:11.899><c> send</c><00:00:12.199><c> emails,</c>
+
+00:00:12.689 --> 00:00:12.699 align:start position:0%
+lesson, we'll learn how to send emails,
+ 
+
+00:00:12.699 --> 00:00:14.689 align:start position:0%
+lesson, we'll learn how to send emails,
+a<00:00:12.800><c> little</c><00:00:13.000><c> bit</c><00:00:13.199><c> about</c><00:00:13.600><c> email</c><00:00:13.899><c> protocols,</c>
+
+00:00:14.689 --> 00:00:14.699 align:start position:0%
+a little bit about email protocols,
+ 
+
+00:00:14.699 --> 00:00:16.990 align:start position:0%
+a little bit about email protocols,
+setting<00:00:15.100><c> up</c><00:00:15.300><c> local</c><00:00:15.699><c> mailbox</c><00:00:16.399><c> for</c><00:00:16.500><c> testing</c>
+
+00:00:16.990 --> 00:00:17.000 align:start position:0%
+setting up local mailbox for testing
+ 
+
+00:00:17.000 --> 00:00:19.289 align:start position:0%
+setting up local mailbox for testing
+emails,<00:00:17.500><c> and</c><00:00:17.799><c> so</c><00:00:18.000><c> on.</c><00:00:18.399><c> Please</c><00:00:18.600><c> drop</c><00:00:18.799><c> a</c><00:00:18.899><c> like</c>
+
+00:00:19.289 --> 00:00:19.299 align:start position:0%
+emails, and so on. Please drop a like
+ 
+
+00:00:19.299 --> 00:00:20.889 align:start position:0%
+emails, and so on. Please drop a like
+and<00:00:19.500><c> subscribe</c><00:00:20.000><c> to</c><00:00:20.100><c> the</c><00:00:20.200><c> channel</c><00:00:20.600><c> if</c><00:00:20.799><c> you</c>
+
+00:00:20.889 --> 00:00:20.899 align:start position:0%
+and subscribe to the channel if you
+ 
+
+00:00:20.899 --> 00:00:22.789 align:start position:0%
+and subscribe to the channel if you
+enjoy<00:00:21.299><c> my</c><00:00:21.399><c> content.</c><00:00:22.000><c> It</c><00:00:22.200><c> really</c><00:00:22.399><c> helps</c>
+
+00:00:22.789 --> 00:00:22.799 align:start position:0%
+enjoy my content. It really helps
+ 
+
+00:00:22.799 --> 00:00:24.990 align:start position:0%
+enjoy my content. It really helps
+YouTube's<00:00:23.299><c> algorithm</c><00:00:23.799><c> recommend</c><00:00:24.299><c> my</c><00:00:24.500><c> videos</c>
+
+00:00:24.990 --> 00:00:25.000 align:start position:0%
+YouTube's algorithm recommend my videos
+ 
+
+00:00:25.000 --> 00:00:27.090 align:start position:0%
+YouTube's algorithm recommend my videos
+to<00:00:25.100><c> more</c><00:00:25.299><c> developers</c><00:00:25.899><c> like</c><00:00:26.200><c> you.</c><00:00:26.600><c> So</c><00:00:26.799><c> how</c><00:00:26.899><c> do</c>
+
+00:00:27.090 --> 00:00:27.100 align:start position:0%
+to more developers like you. So how do
+ 
+
+00:00:27.100 --> 00:00:29.590 align:start position:0%
+to more developers like you. So how do
+we<00:00:27.200><c> send</c><00:00:27.500><c> emails</c><00:00:28.100><c> in</c><00:00:28.299><c> PHP?</c><00:00:29.000><c> There</c><00:00:29.299><c> is</c><00:00:29.399><c> of</c>
+
+00:00:29.590 --> 00:00:29.600 align:start position:0%
+we send emails in PHP? There is of
+ 
+
+00:00:29.600 --> 00:00:32.089 align:start position:0%
+we send emails in PHP? There is of
+course<00:00:30.000><c> the</c><00:00:30.200><c> native</c><00:00:30.600><c> way</c><00:00:31.000><c> using</c><00:00:31.500><c> the</c><00:00:31.600><c> built-in</c>
+
+00:00:32.089 --> 00:00:32.099 align:start position:0%
+course the native way using the built-in
+ 
+
+00:00:32.099 --> 00:00:34.490 align:start position:0%
+course the native way using the built-in
+function<00:00:32.799><c> called</c><00:00:33.299><c> mail,</c><00:00:33.799><c> but</c><00:00:34.099><c> we</c><00:00:34.200><c> are</c><00:00:34.299><c> not</c>
+
+00:00:34.490 --> 00:00:34.500 align:start position:0%
+function called mail, but we are not
+ 
+
+00:00:34.500 --> 00:00:36.589 align:start position:0%
+function called mail, but we are not
+going<00:00:34.799><c> to</c><00:00:34.900><c> be</c><00:00:35.000><c> learning</c><00:00:35.400><c> that</c><00:00:35.900><c> due</c><00:00:36.099><c> to</c><00:00:36.400><c> its</c>
+
+00:00:36.589 --> 00:00:36.599 align:start position:0%
+going to be learning that due to its
+ 
+
+00:00:36.599 --> 00:00:38.789 align:start position:0%
+going to be learning that due to its
+limited<00:00:37.000><c> functionality</c><00:00:37.799><c> with</c><00:00:38.099><c> attachments,</c>
+
+00:00:38.789 --> 00:00:38.799 align:start position:0%
+limited functionality with attachments,
+ 
+
+00:00:38.799 --> 00:00:41.190 align:start position:0%
+limited functionality with attachments,
+deliverability,<00:00:39.900><c> and</c><00:00:40.200><c> so</c><00:00:40.400><c> on.</c><00:00:40.700><c> Another</c><00:00:41.000><c> way</c>
+
+00:00:41.190 --> 00:00:41.200 align:start position:0%
+deliverability, and so on. Another way
+ 
+
+00:00:41.200 --> 00:00:43.490 align:start position:0%
+deliverability, and so on. Another way
+to<00:00:41.400><c> send</c><00:00:41.700><c> emails</c><00:00:42.200><c> is</c><00:00:42.400><c> to</c><00:00:42.500><c> use</c><00:00:42.799><c> a</c><00:00:42.900><c> third-party</c>
+
+00:00:43.490 --> 00:00:43.500 align:start position:0%
+to send emails is to use a third-party
+ 
+
+00:00:43.500 --> 00:00:45.789 align:start position:0%
+to send emails is to use a third-party
+package.<00:00:44.099><c> Swift</c><00:00:44.500><c> Mailer</c><00:00:44.900><c> was</c><00:00:45.099><c> a</c><00:00:45.099><c> good</c><00:00:45.400><c> option</c>
+
+00:00:45.789 --> 00:00:45.799 align:start position:0%
+package. Swift Mailer was a good option
+ 
+
+00:00:45.799 --> 00:00:48.190 align:start position:0%
+package. Swift Mailer was a good option
+until<00:00:46.099><c> it</c><00:00:46.299><c> was</c><00:00:46.500><c> retired,</c><00:00:47.099><c> so</c><00:00:47.299><c> Symfony</c><00:00:47.799><c> Mailer</c>
+
+00:00:48.190 --> 00:00:48.200 align:start position:0%
+until it was retired, so Symfony Mailer
+ 
+
+00:00:48.200 --> 00:00:50.190 align:start position:0%
+until it was retired, so Symfony Mailer
+is<00:00:48.400><c> the</c><00:00:48.500><c> one</c><00:00:48.799><c> that</c><00:00:48.900><c> we'll</c><00:00:49.099><c> be</c><00:00:49.200><c> covering</c><00:00:49.700><c> today.</c>
+
+00:00:50.190 --> 00:00:50.200 align:start position:0%
+is the one that we'll be covering today.
+ 
+
+00:00:50.200 --> 00:00:52.289 align:start position:0%
+is the one that we'll be covering today.
+Before<00:00:50.500><c> we</c><00:00:50.700><c> actually</c><00:00:51.200><c> install</c><00:00:51.700><c> the</c><00:00:51.799><c> Symfony</c>
+
+00:00:52.289 --> 00:00:52.299 align:start position:0%
+Before we actually install the Symfony
+ 
+
+00:00:52.299 --> 00:00:54.190 align:start position:0%
+Before we actually install the Symfony
+Mailer,<00:00:52.799><c> we</c><00:00:53.000><c> need</c><00:00:53.200><c> to</c><00:00:53.299><c> know</c><00:00:53.599><c> a</c><00:00:53.700><c> little</c><00:00:53.900><c> bit</c>
+
+00:00:54.190 --> 00:00:54.200 align:start position:0%
+Mailer, we need to know a little bit
+ 
+
+00:00:54.200 --> 00:00:57.789 align:start position:0%
+Mailer, we need to know a little bit
+about<00:00:54.799><c> email</c><00:00:55.200><c> protocols</c><00:00:55.900><c> like</c><00:00:56.200><c> SMTP,</c><00:00:57.000><c> POP</c><00:00:57.400><c> 3,</c>
+
+00:00:57.789 --> 00:00:57.799 align:start position:0%
+about email protocols like SMTP, POP 3,
+ 
+
+00:00:57.799 --> 00:01:01.089 align:start position:0%
+about email protocols like SMTP, POP 3,
+and<00:00:58.099><c> IMAP.</c><00:00:58.799><c> SMTP</c><00:00:59.500><c> stands</c><00:01:00.000><c> for</c><00:01:00.200><c> Simple</c><00:01:00.799><c> Mail</c>
+
+00:01:01.089 --> 00:01:01.099 align:start position:0%
+and IMAP. SMTP stands for Simple Mail
+ 
+
+00:01:01.099 --> 00:01:03.990 align:start position:0%
+and IMAP. SMTP stands for Simple Mail
+Transfer<00:01:01.700><c> Protocol</c><00:01:02.400><c> and</c><00:01:02.599><c> is</c><00:01:02.799><c> used</c><00:01:03.299><c> to</c><00:01:03.500><c> deliver</c>
+
+00:01:03.990 --> 00:01:04.000 align:start position:0%
+Transfer Protocol and is used to deliver
+ 
+
+00:01:04.000 --> 00:01:06.890 align:start position:0%
+Transfer Protocol and is used to deliver
+email<00:01:04.500><c> from</c><00:01:04.800><c> email</c><00:01:05.099><c> client</c><00:01:05.699><c> like</c><00:01:06.000><c> Outlook</c><00:01:06.599><c> to</c>
+
+00:01:06.890 --> 00:01:06.900 align:start position:0%
+email from email client like Outlook to
+ 
+
+00:01:06.900 --> 00:01:09.490 align:start position:0%
+email from email client like Outlook to
+email<00:01:07.300><c> server</c><00:01:07.900><c> or</c><00:01:08.000><c> from</c><00:01:08.300><c> one</c><00:01:08.599><c> email</c><00:01:08.900><c> server</c><00:01:09.300><c> to</c>
+
+00:01:09.490 --> 00:01:09.500 align:start position:0%
+email server or from one email server to
+ 
+
+00:01:09.500 --> 00:01:11.490 align:start position:0%
+email server or from one email server to
+another<00:01:09.800><c> email</c><00:01:10.199><c> server.</c><00:01:10.699><c> So</c><00:01:10.900><c> when</c><00:01:11.000><c> you</c><00:01:11.199><c> type</c>
+
+00:01:11.490 --> 00:01:11.500 align:start position:0%
+another email server. So when you type
+ 
+
+00:01:11.500 --> 00:01:13.689 align:start position:0%
+another email server. So when you type
+up<00:01:11.599><c> email</c><00:01:12.099><c> and</c><00:01:12.400><c> hit</c><00:01:12.699><c> the</c><00:01:12.800><c> send</c><00:01:13.099><c> button,</c><00:01:13.500><c> what</c>
+
+00:01:13.689 --> 00:01:13.699 align:start position:0%
+up email and hit the send button, what
+ 
+
+00:01:13.699 --> 00:01:16.390 align:start position:0%
+up email and hit the send button, what
+typically<00:01:14.099><c> happens</c><00:01:14.699><c> when</c><00:01:14.900><c> using</c><00:01:15.300><c> SMTP</c><00:01:16.099><c> is</c>
+
+00:01:16.390 --> 00:01:16.400 align:start position:0%
+typically happens when using SMTP is
+ 
+
+00:01:16.400 --> 00:01:19.790 align:start position:0%
+typically happens when using SMTP is
+that<00:01:16.699><c> client</c><00:01:17.300><c> or</c><00:01:17.400><c> the</c><00:01:17.599><c> sender</c><00:01:18.199><c> opens</c><00:01:18.699><c> up</c><00:01:18.900><c> a</c><00:01:19.099><c> TCP</c>
+
+00:01:19.790 --> 00:01:19.800 align:start position:0%
+that client or the sender opens up a TCP
+ 
+
+00:01:19.800 --> 00:01:22.589 align:start position:0%
+that client or the sender opens up a TCP
+connection<00:01:20.400><c> to</c><00:01:20.599><c> the</c><00:01:20.699><c> SMTP</c><00:01:21.300><c> server</c><00:01:21.900><c> and</c><00:01:22.099><c> uses</c>
+
+00:01:22.589 --> 00:01:22.599 align:start position:0%
+connection to the SMTP server and uses
+ 
+
+00:01:22.599 --> 00:01:24.490 align:start position:0%
+connection to the SMTP server and uses
+some<00:01:22.800><c> commands</c><00:01:23.300><c> to</c><00:01:23.400><c> communicate.</c><00:01:24.099><c> The</c><00:01:24.199><c> email</c>
+
+00:01:24.490 --> 00:01:24.500 align:start position:0%
+some commands to communicate. The email
+ 
+
+00:01:24.500 --> 00:01:26.589 align:start position:0%
+some commands to communicate. The email
+server<00:01:24.900><c> does</c><00:01:25.199><c> bunch</c><00:01:25.500><c> of</c><00:01:25.599><c> stuff</c><00:01:26.099><c> and</c><00:01:26.300><c> then</c>
+
+00:01:26.589 --> 00:01:26.599 align:start position:0%
+server does bunch of stuff and then
+ 
+
+00:01:26.599 --> 00:01:28.790 align:start position:0%
+server does bunch of stuff and then
+sends<00:01:26.900><c> the</c><00:01:27.000><c> message</c><00:01:27.500><c> to</c><00:01:27.699><c> the</c><00:01:27.800><c> recipient's</c><00:01:28.699><c> or</c>
+
+00:01:28.790 --> 00:01:28.800 align:start position:0%
+sends the message to the recipient's or
+ 
+
+00:01:28.800 --> 00:01:31.290 align:start position:0%
+sends the message to the recipient's or
+target's<00:01:29.500><c> email</c><00:01:29.900><c> server.</c><00:01:30.500><c> The</c><00:01:30.599><c> recipient's</c>
+
+00:01:31.290 --> 00:01:31.300 align:start position:0%
+target's email server. The recipient's
+ 
+
+00:01:31.300 --> 00:01:34.089 align:start position:0%
+target's email server. The recipient's
+email<00:01:31.599><c> server</c><00:01:32.099><c> will</c><00:01:32.400><c> hold</c><00:01:32.900><c> the</c><00:01:33.099><c> email</c><00:01:33.599><c> until</c>
+
+00:01:34.089 --> 00:01:34.099 align:start position:0%
+email server will hold the email until
+ 
+
+00:01:34.099 --> 00:01:36.790 align:start position:0%
+email server will hold the email until
+the<00:01:34.300><c> user</c><00:01:34.800><c> or</c><00:01:35.000><c> the</c><00:01:35.099><c> recipient</c><00:01:35.900><c> opens</c><00:01:36.300><c> up</c><00:01:36.599><c> the</c>
+
+00:01:36.790 --> 00:01:36.800 align:start position:0%
+the user or the recipient opens up the
+ 
+
+00:01:36.800 --> 00:01:39.490 align:start position:0%
+the user or the recipient opens up the
+inbox<00:01:37.300><c> to</c><00:01:37.400><c> check</c><00:01:37.699><c> the</c><00:01:37.800><c> email.</c><00:01:38.300><c> Now</c><00:01:38.500><c> SMTP</c><00:01:39.199><c> is</c>
+
+00:01:39.490 --> 00:01:39.500 align:start position:0%
+inbox to check the email. Now SMTP is
+ 
+
+00:01:39.500 --> 00:01:42.089 align:start position:0%
+inbox to check the email. Now SMTP is
+used<00:01:39.900><c> along</c><00:01:40.400><c> with</c><00:01:40.699><c> other</c><00:01:41.000><c> protocols</c><00:01:41.699><c> because</c>
+
+00:01:42.089 --> 00:01:42.099 align:start position:0%
+used along with other protocols because
+ 
+
+00:01:42.099 --> 00:01:45.390 align:start position:0%
+used along with other protocols because
+SMTP<00:01:42.800><c> is</c><00:01:42.900><c> for</c><00:01:43.099><c> sending</c><00:01:43.800><c> or</c><00:01:44.000><c> delivering</c><00:01:44.900><c> email.</c>
+
+00:01:45.390 --> 00:01:45.400 align:start position:0%
+SMTP is for sending or delivering email.
+ 
+
+00:01:45.400 --> 00:01:48.390 align:start position:0%
+SMTP is for sending or delivering email.
+IMAP<00:01:46.000><c> or</c><00:01:46.300><c> POP</c><00:01:46.699><c> 3</c><00:01:47.199><c> are</c><00:01:47.400><c> protocols</c><00:01:48.099><c> that</c><00:01:48.300><c> are</c>
+
+00:01:48.390 --> 00:01:48.400 align:start position:0%
+IMAP or POP 3 are protocols that are
+ 
+
+00:01:48.400 --> 00:01:51.290 align:start position:0%
+IMAP or POP 3 are protocols that are
+used<00:01:48.900><c> for</c><00:01:49.099><c> retrieving</c><00:01:49.800><c> or</c><00:01:50.000><c> receiving</c><00:01:50.599><c> emails.</c>
+
+00:01:51.290 --> 00:01:51.300 align:start position:0%
+used for retrieving or receiving emails.
+ 
+
+00:01:51.300 --> 00:01:53.890 align:start position:0%
+used for retrieving or receiving emails.
+POP<00:01:51.599><c> 3</c><00:01:51.900><c> stands</c><00:01:52.400><c> for</c><00:01:52.699><c> Post</c><00:01:53.099><c> Office</c><00:01:53.400><c> Protocol</c>
+
+00:01:53.890 --> 00:01:53.900 align:start position:0%
+POP 3 stands for Post Office Protocol
+ 
+
+00:01:53.900 --> 00:01:56.990 align:start position:0%
+POP 3 stands for Post Office Protocol
+version<00:01:54.400><c> 3</c><00:01:54.900><c> and</c><00:01:55.199><c> IMAP</c><00:01:55.699><c> stands</c><00:01:56.199><c> for</c><00:01:56.500><c> Internet</c>
+
+00:01:56.990 --> 00:01:57.000 align:start position:0%
+version 3 and IMAP stands for Internet
+ 
+
+00:01:57.000 --> 00:01:59.390 align:start position:0%
+version 3 and IMAP stands for Internet
+Message<00:01:57.500><c> Access</c><00:01:58.000><c> Protocol.</c><00:01:58.699><c> The</c><00:01:58.800><c> difference</c>
+
+00:01:59.390 --> 00:01:59.400 align:start position:0%
+Message Access Protocol. The difference
+ 
+
+00:01:59.400 --> 00:02:00.482 align:start position:0%
+Message Access Protocol. The difference
+is<00:01:59.599><c> that</c>
+
+00:02:00.482 --> 00:02:00.492 align:start position:0%
+is that
+ 
+
+00:02:00.492 --> 00:02:02.882 align:start position:0%
+is that
+offers<00:02:00.892><c> more</c><00:02:01.192><c> features</c><00:02:01.692><c> than</c><00:02:01.992><c> POP3.</c><00:02:02.692><c> For</c>
+
+00:02:02.882 --> 00:02:02.892 align:start position:0%
+offers more features than POP3. For
+ 
+
+00:02:02.892 --> 00:02:05.682 align:start position:0%
+offers more features than POP3. For
+example,<00:02:03.392><c> POP3</c><00:02:04.092><c> by</c><00:02:04.292><c> default</c><00:02:04.992><c> deletes</c><00:02:05.492><c> the</c>
+
+00:02:05.682 --> 00:02:05.692 align:start position:0%
+example, POP3 by default deletes the
+ 
+
+00:02:05.692 --> 00:02:08.081 align:start position:0%
+example, POP3 by default deletes the
+email<00:02:06.092><c> from</c><00:02:06.392><c> the</c><00:02:06.492><c> server</c><00:02:07.092><c> after</c><00:02:07.492><c> it</c><00:02:07.692><c> retrieves</c>
+
+00:02:08.081 --> 00:02:08.091 align:start position:0%
+email from the server after it retrieves
+ 
+
+00:02:08.091 --> 00:02:10.682 align:start position:0%
+email from the server after it retrieves
+it,<00:02:08.492><c> while</c><00:02:08.892><c> IMAP</c><00:02:09.492><c> on</c><00:02:09.692><c> the</c><00:02:09.892><c> other</c><00:02:10.091><c> hand</c><00:02:10.492><c> does</c>
+
+00:02:10.682 --> 00:02:10.692 align:start position:0%
+it, while IMAP on the other hand does
+ 
+
+00:02:10.692 --> 00:02:12.982 align:start position:0%
+it, while IMAP on the other hand does
+not<00:02:10.992><c> delete</c><00:02:11.392><c> the</c><00:02:11.492><c> email</c><00:02:11.892><c> on</c><00:02:11.992><c> the</c><00:02:12.192><c> server</c><00:02:12.792><c> and</c>
+
+00:02:12.982 --> 00:02:12.992 align:start position:0%
+not delete the email on the server and
+ 
+
+00:02:12.992 --> 00:02:15.382 align:start position:0%
+not delete the email on the server and
+allows<00:02:13.492><c> it</c><00:02:13.692><c> to</c><00:02:13.892><c> be</c><00:02:13.992><c> synced</c><00:02:14.492><c> across</c><00:02:14.992><c> multiple</c>
+
+00:02:15.382 --> 00:02:15.392 align:start position:0%
+allows it to be synced across multiple
+ 
+
+00:02:15.392 --> 00:02:17.782 align:start position:0%
+allows it to be synced across multiple
+clients.<00:02:15.892><c> So</c><00:02:16.092><c> the</c><00:02:16.192><c> emails</c><00:02:16.692><c> with</c><00:02:16.992><c> IMAP</c><00:02:17.592><c> are</c>
+
+00:02:17.782 --> 00:02:17.792 align:start position:0%
+clients. So the emails with IMAP are
+ 
+
+00:02:17.792 --> 00:02:20.282 align:start position:0%
+clients. So the emails with IMAP are
+stored<00:02:18.392><c> on</c><00:02:18.492><c> the</c><00:02:18.592><c> server.</c><00:02:19.292><c> There</c><00:02:19.492><c> are</c><00:02:19.692><c> ways</c><00:02:20.092><c> to</c>
+
+00:02:20.282 --> 00:02:20.292 align:start position:0%
+stored on the server. There are ways to
+ 
+
+00:02:20.292 --> 00:02:22.882 align:start position:0%
+stored on the server. There are ways to
+configure<00:02:20.892><c> POP3</c><00:02:21.392><c> to</c><00:02:21.592><c> keep</c><00:02:21.892><c> copy</c><00:02:22.292><c> of</c><00:02:22.392><c> the</c><00:02:22.492><c> email</c>
+
+00:02:22.882 --> 00:02:22.892 align:start position:0%
+configure POP3 to keep copy of the email
+ 
+
+00:02:22.892 --> 00:02:25.282 align:start position:0%
+configure POP3 to keep copy of the email
+on<00:02:22.992><c> the</c><00:02:23.092><c> server</c><00:02:23.592><c> as</c><00:02:23.792><c> well,</c><00:02:24.092><c> but</c><00:02:24.392><c> IMAP</c><00:02:24.892><c> still</c>
+
+00:02:25.282 --> 00:02:25.292 align:start position:0%
+on the server as well, but IMAP still
+ 
+
+00:02:25.292 --> 00:02:27.482 align:start position:0%
+on the server as well, but IMAP still
+offers<00:02:25.792><c> more</c><00:02:25.992><c> features.</c><00:02:26.692><c> We're</c><00:02:26.892><c> not</c><00:02:27.092><c> going</c><00:02:27.392><c> to</c>
+
+00:02:27.482 --> 00:02:27.492 align:start position:0%
+offers more features. We're not going to
+ 
+
+00:02:27.492 --> 00:02:29.382 align:start position:0%
+offers more features. We're not going to
+go<00:02:27.692><c> in</c><00:02:27.792><c> a</c><00:02:27.892><c> lot</c><00:02:28.092><c> of</c><00:02:28.192><c> detail</c><00:02:28.492><c> about</c><00:02:28.892><c> this,</c><00:02:29.192><c> but</c>
+
+00:02:29.382 --> 00:02:29.392 align:start position:0%
+go in a lot of detail about this, but
+ 
+
+00:02:29.392 --> 00:02:31.282 align:start position:0%
+go in a lot of detail about this, but
+you<00:02:29.492><c> can</c><00:02:29.692><c> read</c><00:02:29.892><c> up</c><00:02:30.092><c> on</c><00:02:30.292><c> them</c><00:02:30.492><c> on</c><00:02:30.692><c> your</c><00:02:30.892><c> own</c><00:02:31.192><c> if</c>
+
+00:02:31.282 --> 00:02:31.292 align:start position:0%
+you can read up on them on your own if
+ 
+
+00:02:31.292 --> 00:02:33.182 align:start position:0%
+you can read up on them on your own if
+you<00:02:31.492><c> want</c><00:02:31.692><c> to</c><00:02:31.792><c> know</c><00:02:31.992><c> more.</c><00:02:32.392><c> I</c><00:02:32.492><c> just</c><00:02:32.692><c> wanted</c><00:02:32.992><c> to</c>
+
+00:02:33.182 --> 00:02:33.192 align:start position:0%
+you want to know more. I just wanted to
+ 
+
+00:02:33.192 --> 00:02:35.782 align:start position:0%
+you want to know more. I just wanted to
+cover<00:02:33.492><c> the</c><00:02:33.692><c> basics</c><00:02:34.492><c> in</c><00:02:34.592><c> this</c><00:02:34.892><c> lesson.</c><00:02:35.592><c> So</c>
+
+00:02:35.782 --> 00:02:35.792 align:start position:0%
+cover the basics in this lesson. So
+ 
+
+00:02:35.792 --> 00:02:37.482 align:start position:0%
+cover the basics in this lesson. So
+let's<00:02:35.992><c> go</c><00:02:36.092><c> back</c><00:02:36.392><c> to</c><00:02:36.492><c> the</c><00:02:36.592><c> Symfony</c><00:02:36.992><c> Mailer.</c><00:02:37.392><c> I</c>
+
+00:02:37.482 --> 00:02:37.492 align:start position:0%
+let's go back to the Symfony Mailer. I
+ 
+
+00:02:37.492 --> 00:02:39.482 align:start position:0%
+let's go back to the Symfony Mailer. I
+have<00:02:37.692><c> the</c><00:02:37.892><c> Symfony</c><00:02:38.292><c> Mailer</c><00:02:38.692><c> documentation</c>
+
+00:02:39.482 --> 00:02:39.492 align:start position:0%
+have the Symfony Mailer documentation
+ 
+
+00:02:39.492 --> 00:02:41.682 align:start position:0%
+have the Symfony Mailer documentation
+open<00:02:39.792><c> here</c><00:02:40.092><c> at</c><00:02:40.292><c> the</c><00:02:40.392><c> installation</c><00:02:40.992><c> step.</c><00:02:41.492><c> So</c>
+
+00:02:41.682 --> 00:02:41.692 align:start position:0%
+open here at the installation step. So
+ 
+
+00:02:41.692 --> 00:02:43.382 align:start position:0%
+open here at the installation step. So
+we're<00:02:41.892><c> going</c><00:02:42.092><c> to</c><00:02:42.292><c> copy</c><00:02:42.592><c> this</c><00:02:42.792><c> composer</c>
+
+00:02:43.382 --> 00:02:43.392 align:start position:0%
+we're going to copy this composer
+ 
+
+00:02:43.392 --> 00:02:45.682 align:start position:0%
+we're going to copy this composer
+require<00:02:43.892><c> command</c><00:02:44.692><c> and</c><00:02:44.892><c> run</c><00:02:45.092><c> it</c><00:02:45.292><c> in</c><00:02:45.392><c> our</c>
+
+00:02:45.682 --> 00:02:45.692 align:start position:0%
+require command and run it in our
+ 
+
+00:02:45.692 --> 00:02:47.782 align:start position:0%
+require command and run it in our
+terminal.<00:02:46.192><c> So</c><00:02:46.392><c> we'll</c><00:02:46.592><c> open</c><00:02:46.792><c> the</c><00:02:46.892><c> code,</c><00:02:47.592><c> we'll</c>
+
+00:02:47.782 --> 00:02:47.792 align:start position:0%
+terminal. So we'll open the code, we'll
+ 
+
+00:02:47.792 --> 00:02:50.282 align:start position:0%
+terminal. So we'll open the code, we'll
+open<00:02:47.992><c> the</c><00:02:48.092><c> terminal,</c><00:02:48.892><c> run</c><00:02:49.192><c> composer</c><00:02:49.692><c> require,</c>
+
+00:02:50.282 --> 00:02:50.292 align:start position:0%
+open the terminal, run composer require,
+ 
+
+00:02:50.292 --> 00:02:51.882 align:start position:0%
+open the terminal, run composer require,
+and<00:02:50.492><c> it's</c><00:02:50.592><c> going</c><00:02:50.892><c> to</c><00:02:50.992><c> pull</c><00:02:51.292><c> in</c><00:02:51.592><c> all</c><00:02:51.792><c> the</c>
+
+00:02:51.882 --> 00:02:51.892 align:start position:0%
+and it's going to pull in all the
+ 
+
+00:02:51.892 --> 00:02:54.482 align:start position:0%
+and it's going to pull in all the
+necessary<00:02:52.392><c> packages</c><00:02:53.092><c> including</c><00:02:53.992><c> the</c><00:02:54.092><c> Symfony</c>
+
+00:02:54.482 --> 00:02:54.492 align:start position:0%
+necessary packages including the Symfony
+ 
+
+00:02:54.492 --> 00:02:56.582 align:start position:0%
+necessary packages including the Symfony
+Mailer<00:02:54.892><c> itself.</c><00:02:55.492><c> Now</c><00:02:55.592><c> while</c><00:02:55.892><c> it's</c><00:02:56.092><c> doing</c><00:02:56.392><c> its</c>
+
+00:02:56.582 --> 00:02:56.592 align:start position:0%
+Mailer itself. Now while it's doing its
+ 
+
+00:02:56.592 --> 00:02:58.582 align:start position:0%
+Mailer itself. Now while it's doing its
+own<00:02:56.792><c> thing,</c><00:02:57.192><c> I'm</c><00:02:57.292><c> going</c><00:02:57.592><c> to</c><00:02:57.792><c> close</c><00:02:58.192><c> out</c><00:02:58.392><c> the</c>
+
+00:02:58.582 --> 00:02:58.592 align:start position:0%
+own thing, I'm going to close out the
+ 
+
+00:02:58.592 --> 00:03:00.782 align:start position:0%
+own thing, I'm going to close out the
+terminal<00:02:59.192><c> and</c><00:02:59.292><c> explain</c><00:02:59.792><c> what</c><00:02:59.992><c> I</c><00:03:00.092><c> have</c><00:03:00.292><c> set</c><00:03:00.592><c> up</c>
+
+00:03:00.782 --> 00:03:00.792 align:start position:0%
+terminal and explain what I have set up
+ 
+
+00:03:00.792 --> 00:03:03.082 align:start position:0%
+terminal and explain what I have set up
+here.<00:03:01.092><c> I</c><00:03:01.192><c> have</c><00:03:01.392><c> the</c><00:03:01.492><c> user</c><00:03:01.892><c> controller</c><00:03:02.692><c> with</c>
+
+00:03:03.082 --> 00:03:03.092 align:start position:0%
+here. I have the user controller with
+ 
+
+00:03:03.092 --> 00:03:06.082 align:start position:0%
+here. I have the user controller with
+two<00:03:03.592><c> routes</c><00:03:04.092><c> or</c><00:03:04.292><c> two</c><00:03:04.492><c> methods</c><00:03:05.092><c> where</c><00:03:05.492><c> one</c><00:03:05.892><c> is</c>
+
+00:03:06.082 --> 00:03:06.092 align:start position:0%
+two routes or two methods where one is
+ 
+
+00:03:06.092 --> 00:03:08.382 align:start position:0%
+two routes or two methods where one is
+to<00:03:06.192><c> create</c><00:03:06.792><c> the</c><00:03:07.092><c> user,</c><00:03:07.592><c> which</c><00:03:07.792><c> is</c><00:03:07.892><c> the</c><00:03:08.092><c> user</c>
+
+00:03:08.382 --> 00:03:08.392 align:start position:0%
+to create the user, which is the user
+ 
+
+00:03:08.392 --> 00:03:10.682 align:start position:0%
+to create the user, which is the user
+registration<00:03:09.192><c> route,</c><00:03:09.492><c> which</c><00:03:09.792><c> simply</c><00:03:10.192><c> renders</c>
+
+00:03:10.682 --> 00:03:10.692 align:start position:0%
+registration route, which simply renders
+ 
+
+00:03:10.692 --> 00:03:13.082 align:start position:0%
+registration route, which simply renders
+the<00:03:11.092><c> register</c><00:03:11.692><c> form.</c><00:03:12.292><c> And</c><00:03:12.492><c> then</c><00:03:12.692><c> we</c><00:03:12.792><c> have</c><00:03:13.092><c> a</c>
+
+00:03:13.082 --> 00:03:13.092 align:start position:0%
+the register form. And then we have a
+ 
+
+00:03:13.092 --> 00:03:15.082 align:start position:0%
+the register form. And then we have a
+register<00:03:13.492><c> method,</c><00:03:13.892><c> which</c><00:03:14.092><c> is</c><00:03:14.192><c> a</c><00:03:14.292><c> post</c><00:03:14.592><c> request</c>
+
+00:03:15.082 --> 00:03:15.092 align:start position:0%
+register method, which is a post request
+ 
+
+00:03:15.092 --> 00:03:17.182 align:start position:0%
+register method, which is a post request
+to<00:03:15.192><c> the</c><00:03:15.292><c> user's</c><00:03:15.792><c> endpoint,</c><00:03:16.492><c> which</c><00:03:16.692><c> supposed</c>
+
+00:03:17.182 --> 00:03:17.192 align:start position:0%
+to the user's endpoint, which supposed
+ 
+
+00:03:17.192 --> 00:03:18.982 align:start position:0%
+to the user's endpoint, which supposed
+to<00:03:17.292><c> register</c><00:03:17.792><c> the</c><00:03:17.892><c> user.</c><00:03:18.392><c> Now</c><00:03:18.492><c> we're</c><00:03:18.692><c> not</c>
+
+00:03:18.982 --> 00:03:18.992 align:start position:0%
+to register the user. Now we're not
+ 
+
+00:03:18.992 --> 00:03:21.082 align:start position:0%
+to register the user. Now we're not
+actually<00:03:19.392><c> going</c><00:03:19.692><c> to</c><00:03:19.892><c> register</c><00:03:20.292><c> the</c><00:03:20.492><c> user,</c>
+
+00:03:21.082 --> 00:03:21.092 align:start position:0%
+actually going to register the user,
+ 
+
+00:03:21.092 --> 00:03:23.782 align:start position:0%
+actually going to register the user,
+we're<00:03:21.292><c> just</c><00:03:21.592><c> going</c><00:03:21.892><c> to</c><00:03:22.092><c> send</c><00:03:22.692><c> a</c><00:03:22.692><c> welcome</c><00:03:23.292><c> email</c>
+
+00:03:23.782 --> 00:03:23.792 align:start position:0%
+we're just going to send a welcome email
+ 
+
+00:03:23.792 --> 00:03:26.082 align:start position:0%
+we're just going to send a welcome email
+and<00:03:23.992><c> assume</c><00:03:24.392><c> that</c><00:03:24.592><c> user</c><00:03:24.992><c> was</c><00:03:25.292><c> registered.</c><00:03:25.992><c> To</c>
+
+00:03:26.082 --> 00:03:26.092 align:start position:0%
+and assume that user was registered. To
+ 
+
+00:03:26.092 --> 00:03:28.082 align:start position:0%
+and assume that user was registered. To
+send<00:03:26.292><c> an</c><00:03:26.392><c> email</c><00:03:26.792><c> using</c><00:03:27.092><c> Symfony</c><00:03:27.492><c> Mailer,</c><00:03:27.992><c> we</c>
+
+00:03:28.082 --> 00:03:28.092 align:start position:0%
+send an email using Symfony Mailer, we
+ 
+
+00:03:28.092 --> 00:03:30.082 align:start position:0%
+send an email using Symfony Mailer, we
+need<00:03:28.292><c> a</c><00:03:28.392><c> few</c><00:03:28.592><c> things.</c><00:03:29.092><c> We</c><00:03:29.192><c> need</c><00:03:29.392><c> the</c><00:03:29.492><c> transport</c>
+
+00:03:30.082 --> 00:03:30.092 align:start position:0%
+need a few things. We need the transport
+ 
+
+00:03:30.092 --> 00:03:32.782 align:start position:0%
+need a few things. We need the transport
+or<00:03:30.292><c> transporter</c><00:03:30.892><c> object,</c><00:03:31.592><c> a</c><00:03:31.692><c> mailer</c><00:03:32.092><c> service,</c>
+
+00:03:32.782 --> 00:03:32.792 align:start position:0%
+or transporter object, a mailer service,
+ 
+
+00:03:32.792 --> 00:03:34.882 align:start position:0%
+or transporter object, a mailer service,
+and<00:03:32.892><c> the</c><00:03:33.092><c> actual</c><00:03:33.492><c> email</c><00:03:33.892><c> message</c><00:03:34.292><c> object.</c>
+
+00:03:34.882 --> 00:03:34.892 align:start position:0%
+and the actual email message object.
+ 
+
+00:03:34.892 --> 00:03:36.782 align:start position:0%
+and the actual email message object.
+Let's<00:03:35.092><c> create</c><00:03:35.492><c> the</c><00:03:35.592><c> email</c><00:03:35.892><c> message</c><00:03:36.292><c> object</c>
+
+00:03:36.782 --> 00:03:36.792 align:start position:0%
+Let's create the email message object
+ 
+
+00:03:36.792 --> 00:03:39.182 align:start position:0%
+Let's create the email message object
+first.<00:03:37.292><c> So</c><00:03:37.492><c> we'll</c><00:03:37.592><c> create</c><00:03:38.092><c> email</c><00:03:38.392><c> object</c><00:03:38.892><c> here</c>
+
+00:03:39.182 --> 00:03:39.192 align:start position:0%
+first. So we'll create email object here
+ 
+
+00:03:39.192 --> 00:03:41.982 align:start position:0%
+first. So we'll create email object here
+and<00:03:39.392><c> we'll</c><00:03:39.692><c> set</c><00:03:39.992><c> that</c><00:03:40.292><c> to</c><00:03:40.592><c> new</c><00:03:41.192><c> email</c><00:03:41.692><c> from</c><00:03:41.892><c> the</c>
+
+00:03:41.982 --> 00:03:41.992 align:start position:0%
+and we'll set that to new email from the
+ 
+
+00:03:41.992 --> 00:03:44.282 align:start position:0%
+and we'll set that to new email from the
+Symfony<00:03:42.392><c> component</c><00:03:42.992><c> mime</c><00:03:43.392><c> package,</c><00:03:43.892><c> which</c><00:03:44.192><c> is</c>
+
+00:03:44.282 --> 00:03:44.292 align:start position:0%
+Symfony component mime package, which is
+ 
+
+00:03:44.292 --> 00:03:46.482 align:start position:0%
+Symfony component mime package, which is
+a<00:03:44.392><c> dependency</c><00:03:45.192><c> to</c><00:03:45.292><c> the</c><00:03:45.492><c> Symfony</c><00:03:45.892><c> Mailer.</c><00:03:46.392><c> We</c>
+
+00:03:46.482 --> 00:03:46.492 align:start position:0%
+a dependency to the Symfony Mailer. We
+ 
+
+00:03:46.492 --> 00:03:48.882 align:start position:0%
+a dependency to the Symfony Mailer. We
+can<00:03:46.692><c> use</c><00:03:46.892><c> this</c><00:03:47.092><c> class</c><00:03:47.492><c> to</c><00:03:47.692><c> build</c><00:03:47.992><c> up</c><00:03:48.292><c> an</c><00:03:48.492><c> email</c>
+
+00:03:48.882 --> 00:03:48.892 align:start position:0%
+can use this class to build up an email
+ 
+
+00:03:48.892 --> 00:03:50.982 align:start position:0%
+can use this class to build up an email
+by<00:03:49.092><c> chaining</c><00:03:49.492><c> the</c><00:03:49.692><c> method</c><00:03:50.092><c> calls.</c><00:03:50.492><c> So</c><00:03:50.692><c> we</c><00:03:50.792><c> need</c>
+
+00:03:50.982 --> 00:03:50.992 align:start position:0%
+by chaining the method calls. So we need
+ 
+
+00:03:50.992 --> 00:03:53.782 align:start position:0%
+by chaining the method calls. So we need
+to<00:03:51.192><c> set</c><00:03:51.392><c> the</c><00:03:51.492><c> from</c><00:03:51.892><c> email,</c><00:03:52.592><c> we</c><00:03:52.692><c> can</c><00:03:52.992><c> set</c><00:03:53.292><c> the</c><00:03:53.392><c> to</c>
+
+00:03:53.782 --> 00:03:53.792 align:start position:0%
+to set the from email, we can set the to
+ 
+
+00:03:53.792 --> 00:03:56.282 align:start position:0%
+to set the from email, we can set the to
+email<00:03:54.292><c> where</c><00:03:54.592><c> the</c><00:03:54.792><c> email</c><00:03:55.292><c> is</c><00:03:55.492><c> being</c><00:03:55.692><c> delivered</c>
+
+00:03:56.282 --> 00:03:56.292 align:start position:0%
+email where the email is being delivered
+ 
+
+00:03:56.292 --> 00:03:58.882 align:start position:0%
+email where the email is being delivered
+to,<00:03:56.692><c> and</c><00:03:56.992><c> we</c><00:03:57.192><c> can</c><00:03:57.392><c> use</c><00:03:57.592><c> the</c><00:03:57.692><c> email</c><00:03:58.092><c> that</c><00:03:58.292><c> we</c><00:03:58.492><c> get</c>
+
+00:03:58.882 --> 00:03:58.892 align:start position:0%
+to, and we can use the email that we get
+ 
+
+00:03:58.892 --> 00:04:01.082 align:start position:0%
+to, and we can use the email that we get
+from<00:03:59.092><c> the</c><00:03:59.292><c> form.</c><00:03:59.992><c> So</c><00:04:00.192><c> we'll</c><00:04:00.392><c> set</c><00:04:00.692><c> that</c><00:04:00.892><c> to</c>
+
+00:04:01.082 --> 00:04:01.092 align:start position:0%
+from the form. So we'll set that to
+ 
+
+00:04:01.092 --> 00:04:04.484 align:start position:0%
+from the form. So we'll set that to
+email,<00:04:01.592><c> we'll</c><00:04:01.994><c> the</c><00:04:02.094><c> subject</c><00:04:02.894><c> to</c><00:04:03.494><c> welcome,</c><00:04:04.294><c> and</c>
+
+00:04:04.484 --> 00:04:04.494 align:start position:0%
+email, we'll the subject to welcome, and
+ 
+
+00:04:04.494 --> 00:04:08.084 align:start position:0%
+email, we'll the subject to welcome, and
+we'll<00:04:04.694><c> set</c><00:04:05.094><c> text</c><00:04:05.694><c> to</c><00:04:06.194><c> the</c><00:04:06.894><c> email</c><00:04:07.294><c> body</c><00:04:07.694><c> text</c>
+
+00:04:08.084 --> 00:04:08.094 align:start position:0%
+we'll set text to the email body text
+ 
+
+00:04:08.094 --> 00:04:10.284 align:start position:0%
+we'll set text to the email body text
+that<00:04:08.294><c> I</c><00:04:08.394><c> have</c><00:04:08.594><c> created</c><00:04:09.094><c> here.</c><00:04:09.494><c> This</c><00:04:09.694><c> is</c><00:04:09.794><c> a</c><00:04:09.894><c> very</c>
+
+00:04:10.284 --> 00:04:10.294 align:start position:0%
+that I have created here. This is a very
+ 
+
+00:04:10.294 --> 00:04:12.584 align:start position:0%
+that I have created here. This is a very
+simple<00:04:10.894><c> email</c><00:04:11.394><c> object.</c><00:04:11.994><c> There</c><00:04:12.194><c> are,</c><00:04:12.394><c> of</c>
+
+00:04:12.584 --> 00:04:12.594 align:start position:0%
+simple email object. There are, of
+ 
+
+00:04:12.594 --> 00:04:14.584 align:start position:0%
+simple email object. There are, of
+course,<00:04:12.994><c> more</c><00:04:13.194><c> methods</c><00:04:13.794><c> available</c><00:04:14.294><c> on</c><00:04:14.494><c> the</c>
+
+00:04:14.584 --> 00:04:14.594 align:start position:0%
+course, more methods available on the
+ 
+
+00:04:14.594 --> 00:04:16.483 align:start position:0%
+course, more methods available on the
+email<00:04:14.994><c> object,</c><00:04:15.494><c> but</c><00:04:15.694><c> I'm</c><00:04:15.894><c> going</c><00:04:16.094><c> to</c><00:04:16.194><c> leave</c>
+
+00:04:16.483 --> 00:04:16.493 align:start position:0%
+email object, but I'm going to leave
+ 
+
+00:04:16.493 --> 00:04:19.084 align:start position:0%
+email object, but I'm going to leave
+that<00:04:16.794><c> for</c><00:04:16.993><c> you</c><00:04:17.194><c> to</c><00:04:17.294><c> explore</c><00:04:17.993><c> and</c><00:04:18.194><c> experiment.</c>
+
+00:04:19.084 --> 00:04:19.094 align:start position:0%
+that for you to explore and experiment.
+ 
+
+00:04:19.094 --> 00:04:21.284 align:start position:0%
+that for you to explore and experiment.
+Now<00:04:19.394><c> that</c><00:04:19.493><c> we</c><00:04:19.694><c> got</c><00:04:19.993><c> the</c><00:04:20.194><c> email</c><00:04:20.594><c> object,</c><00:04:21.194><c> we</c>
+
+00:04:21.284 --> 00:04:21.294 align:start position:0%
+Now that we got the email object, we
+ 
+
+00:04:21.294 --> 00:04:23.684 align:start position:0%
+Now that we got the email object, we
+need<00:04:21.493><c> to</c><00:04:21.594><c> send</c><00:04:21.894><c> this</c><00:04:22.194><c> out</c><00:04:22.494><c> using</c><00:04:23.094><c> the</c><00:04:23.294><c> mailer</c>
+
+00:04:23.684 --> 00:04:23.694 align:start position:0%
+need to send this out using the mailer
+ 
+
+00:04:23.694 --> 00:04:26.084 align:start position:0%
+need to send this out using the mailer
+service.<00:04:24.494><c> We</c><00:04:24.594><c> can</c><00:04:24.794><c> create</c><00:04:25.194><c> the</c><00:04:25.294><c> mailer</c><00:04:25.694><c> object</c>
+
+00:04:26.084 --> 00:04:26.094 align:start position:0%
+service. We can create the mailer object
+ 
+
+00:04:26.094 --> 00:04:28.684 align:start position:0%
+service. We can create the mailer object
+using<00:04:26.594><c> the</c><00:04:26.694><c> mailer</c><00:04:27.194><c> class.</c><00:04:27.794><c> If</c><00:04:27.994><c> we</c><00:04:28.094><c> click</c><00:04:28.494><c> into</c>
+
+00:04:28.684 --> 00:04:28.694 align:start position:0%
+using the mailer class. If we click into
+ 
+
+00:04:28.694 --> 00:04:30.584 align:start position:0%
+using the mailer class. If we click into
+the<00:04:28.794><c> mailer</c><00:04:29.194><c> class,</c><00:04:29.594><c> we</c><00:04:29.794><c> see</c><00:04:29.994><c> that</c><00:04:30.294><c> it</c><00:04:30.394><c> just</c>
+
+00:04:30.584 --> 00:04:30.594 align:start position:0%
+the mailer class, we see that it just
+ 
+
+00:04:30.594 --> 00:04:32.884 align:start position:0%
+the mailer class, we see that it just
+has<00:04:30.894><c> a</c><00:04:30.894><c> single</c><00:04:31.294><c> method</c><00:04:31.794><c> called</c><00:04:32.294><c> send,</c><00:04:32.694><c> which</c>
+
+00:04:32.884 --> 00:04:32.894 align:start position:0%
+has a single method called send, which
+ 
+
+00:04:32.894 --> 00:04:35.884 align:start position:0%
+has a single method called send, which
+accepts<00:04:33.694><c> a</c><00:04:33.794><c> message</c><00:04:34.494><c> as</c><00:04:34.694><c> an</c><00:04:34.794><c> argument.</c><00:04:35.594><c> So,</c><00:04:35.794><c> we</c>
+
+00:04:35.884 --> 00:04:35.894 align:start position:0%
+accepts a message as an argument. So, we
+ 
+
+00:04:35.894 --> 00:04:37.584 align:start position:0%
+accepts a message as an argument. So, we
+just<00:04:35.994><c> need</c><00:04:36.194><c> to</c><00:04:36.294><c> call</c><00:04:36.594><c> the</c><00:04:36.694><c> send</c><00:04:36.994><c> method</c><00:04:37.394><c> and</c>
+
+00:04:37.584 --> 00:04:37.594 align:start position:0%
+just need to call the send method and
+ 
+
+00:04:37.594 --> 00:04:40.084 align:start position:0%
+just need to call the send method and
+pass<00:04:38.094><c> the</c><00:04:38.294><c> message</c><00:04:38.994><c> as</c><00:04:39.194><c> an</c><00:04:39.294><c> argument.</c><00:04:39.894><c> So,</c>
+
+00:04:40.084 --> 00:04:40.094 align:start position:0%
+pass the message as an argument. So,
+ 
+
+00:04:40.094 --> 00:04:41.784 align:start position:0%
+pass the message as an argument. So,
+we'll<00:04:40.194><c> go</c><00:04:40.394><c> back</c><00:04:40.594><c> to</c><00:04:40.694><c> the</c><00:04:40.794><c> controller</c><00:04:41.594><c> and</c>
+
+00:04:41.784 --> 00:04:41.794 align:start position:0%
+we'll go back to the controller and
+ 
+
+00:04:41.794 --> 00:04:45.484 align:start position:0%
+we'll go back to the controller and
+we'll<00:04:41.894><c> simply</c><00:04:42.494><c> do</c><00:04:42.994><c> mailer</c><00:04:43.894><c> send</c><00:04:44.594><c> email.</c><00:04:45.294><c> As</c>
+
+00:04:45.484 --> 00:04:45.494 align:start position:0%
+we'll simply do mailer send email. As
+ 
+
+00:04:45.494 --> 00:04:47.684 align:start position:0%
+we'll simply do mailer send email. As
+you<00:04:45.594><c> probably</c><00:04:46.094><c> noticed,</c><00:04:46.694><c> the</c><00:04:46.894><c> mailer</c><00:04:47.294><c> class</c>
+
+00:04:47.684 --> 00:04:47.694 align:start position:0%
+you probably noticed, the mailer class
+ 
+
+00:04:47.694 --> 00:04:50.284 align:start position:0%
+you probably noticed, the mailer class
+has<00:04:47.994><c> a</c><00:04:48.094><c> required</c><00:04:48.694><c> constructor</c><00:04:49.494><c> parameter,</c>
+
+00:04:50.284 --> 00:04:50.294 align:start position:0%
+has a required constructor parameter,
+ 
+
+00:04:50.294 --> 00:04:52.184 align:start position:0%
+has a required constructor parameter,
+which<00:04:50.494><c> we</c><00:04:50.594><c> are</c><00:04:50.694><c> not</c><00:04:51.094><c> passing,</c><00:04:51.694><c> and</c><00:04:51.894><c> that</c><00:04:52.094><c> is</c>
+
+00:04:52.184 --> 00:04:52.194 align:start position:0%
+which we are not passing, and that is
+ 
+
+00:04:52.194 --> 00:04:54.884 align:start position:0%
+which we are not passing, and that is
+the<00:04:52.394><c> transport</c><00:04:53.094><c> object</c><00:04:53.894><c> which</c><00:04:54.094><c> implements</c><00:04:54.794><c> a</c>
+
+00:04:54.884 --> 00:04:54.894 align:start position:0%
+the transport object which implements a
+ 
+
+00:04:54.894 --> 00:04:57.584 align:start position:0%
+the transport object which implements a
+transport<00:04:55.494><c> interface.</c><00:04:56.194><c> The</c><00:04:56.394><c> transporter</c><00:04:57.194><c> is</c>
+
+00:04:57.584 --> 00:04:57.594 align:start position:0%
+transport interface. The transporter is
+ 
+
+00:04:57.594 --> 00:04:59.784 align:start position:0%
+transport interface. The transporter is
+actually<00:04:57.994><c> responsible</c><00:04:58.794><c> for</c><00:04:59.094><c> sending</c><00:04:59.594><c> the</c>
+
+00:04:59.784 --> 00:04:59.794 align:start position:0%
+actually responsible for sending the
+ 
+
+00:04:59.794 --> 00:05:02.384 align:start position:0%
+actually responsible for sending the
+email<00:05:00.194><c> message</c><00:05:00.694><c> using</c><00:05:01.194><c> a</c><00:05:01.194><c> protocol.</c><00:05:01.994><c> Hence</c>
+
+00:05:02.384 --> 00:05:02.394 align:start position:0%
+email message using a protocol. Hence
+ 
+
+00:05:02.394 --> 00:05:05.084 align:start position:0%
+email message using a protocol. Hence
+why<00:05:02.694><c> we</c><00:05:02.894><c> talked</c><00:05:03.194><c> about</c><00:05:03.594><c> SMTP</c><00:05:04.294><c> and</c><00:05:04.494><c> other</c><00:05:04.794><c> email</c>
+
+00:05:05.084 --> 00:05:05.094 align:start position:0%
+why we talked about SMTP and other email
+ 
+
+00:05:05.094 --> 00:05:07.884 align:start position:0%
+why we talked about SMTP and other email
+protocols.<00:05:05.894><c> So,</c><00:05:05.994><c> if</c><00:05:06.094><c> we</c><00:05:06.294><c> inspect</c><00:05:06.894><c> into</c><00:05:07.394><c> this</c>
+
+00:05:07.884 --> 00:05:07.894 align:start position:0%
+protocols. So, if we inspect into this
+ 
+
+00:05:07.894 --> 00:05:09.484 align:start position:0%
+protocols. So, if we inspect into this
+interface,<00:05:08.494><c> we</c><00:05:08.694><c> see</c><00:05:08.794><c> that</c><00:05:08.994><c> it</c><00:05:09.094><c> just</c><00:05:09.294><c> has</c><00:05:09.494><c> a</c>
+
+00:05:09.484 --> 00:05:09.494 align:start position:0%
+interface, we see that it just has a
+ 
+
+00:05:09.494 --> 00:05:12.084 align:start position:0%
+interface, we see that it just has a
+single<00:05:09.894><c> method</c><00:05:10.294><c> send.</c><00:05:10.994><c> If</c><00:05:11.194><c> we</c><00:05:11.494><c> check</c><00:05:11.794><c> the</c><00:05:11.894><c> send</c>
+
+00:05:12.084 --> 00:05:12.094 align:start position:0%
+single method send. If we check the send
+ 
+
+00:05:12.094 --> 00:05:13.984 align:start position:0%
+single method send. If we check the send
+method<00:05:12.494><c> on</c><00:05:12.594><c> the</c><00:05:12.694><c> mailer</c><00:05:13.094><c> class,</c><00:05:13.394><c> we</c><00:05:13.594><c> see</c><00:05:13.694><c> that</c>
+
+00:05:13.984 --> 00:05:13.994 align:start position:0%
+method on the mailer class, we see that
+ 
+
+00:05:13.994 --> 00:05:15.884 align:start position:0%
+method on the mailer class, we see that
+it<00:05:14.094><c> just</c><00:05:14.294><c> calls</c><00:05:14.694><c> the</c><00:05:14.794><c> send</c><00:05:15.094><c> method</c><00:05:15.494><c> on</c><00:05:15.694><c> the</c>
+
+00:05:15.884 --> 00:05:15.894 align:start position:0%
+it just calls the send method on the
+ 
+
+00:05:15.894 --> 00:05:18.084 align:start position:0%
+it just calls the send method on the
+transport<00:05:16.494><c> object.</c><00:05:17.194><c> The</c><00:05:17.294><c> reason</c><00:05:17.594><c> this</c><00:05:17.794><c> is</c><00:05:17.894><c> an</c>
+
+00:05:18.084 --> 00:05:18.094 align:start position:0%
+transport object. The reason this is an
+ 
+
+00:05:18.094 --> 00:05:20.284 align:start position:0%
+transport object. The reason this is an
+interface<00:05:18.794><c> is</c><00:05:18.994><c> because</c><00:05:19.594><c> there</c><00:05:19.794><c> are</c><00:05:19.994><c> many</c>
+
+00:05:20.284 --> 00:05:20.294 align:start position:0%
+interface is because there are many
+ 
+
+00:05:20.294 --> 00:05:23.084 align:start position:0%
+interface is because there are many
+transports<00:05:21.194><c> that</c><00:05:21.594><c> can</c><00:05:21.794><c> be</c><00:05:21.894><c> used</c><00:05:22.494><c> to</c><00:05:22.594><c> send</c><00:05:22.894><c> an</c>
+
+00:05:23.084 --> 00:05:23.094 align:start position:0%
+transports that can be used to send an
+ 
+
+00:05:23.094 --> 00:05:25.184 align:start position:0%
+transports that can be used to send an
+email.<00:05:23.594><c> If</c><00:05:23.694><c> we</c><00:05:23.794><c> open</c><00:05:24.094><c> up</c><00:05:24.194><c> the</c><00:05:24.294><c> documentation</c>
+
+00:05:25.184 --> 00:05:25.194 align:start position:0%
+email. If we open up the documentation
+ 
+
+00:05:25.194 --> 00:05:26.884 align:start position:0%
+email. If we open up the documentation
+and<00:05:25.394><c> scroll</c><00:05:25.794><c> down</c><00:05:26.094><c> here</c><00:05:26.494><c> within</c><00:05:26.794><c> the</c>
+
+00:05:26.884 --> 00:05:26.894 align:start position:0%
+and scroll down here within the
+ 
+
+00:05:26.894 --> 00:05:29.384 align:start position:0%
+and scroll down here within the
+transport<00:05:27.594><c> setup,</c><00:05:28.294><c> we</c><00:05:28.394><c> see</c><00:05:28.694><c> that</c><00:05:28.894><c> there</c><00:05:29.094><c> are</c><00:05:29.294><c> a</c>
+
+00:05:29.384 --> 00:05:29.394 align:start position:0%
+transport setup, we see that there are a
+ 
+
+00:05:29.394 --> 00:05:31.584 align:start position:0%
+transport setup, we see that there are a
+bunch<00:05:29.794><c> of</c><00:05:29.994><c> other</c><00:05:30.294><c> transports</c><00:05:31.094><c> that</c><00:05:31.194><c> we</c><00:05:31.394><c> could</c>
+
+00:05:31.584 --> 00:05:31.594 align:start position:0%
+bunch of other transports that we could
+ 
+
+00:05:31.594 --> 00:05:33.484 align:start position:0%
+bunch of other transports that we could
+use,<00:05:31.894><c> like</c><00:05:32.194><c> native</c><00:05:32.594><c> transports</c><00:05:33.294><c> or</c><00:05:33.494><c> a</c>
+
+00:05:33.484 --> 00:05:33.494 align:start position:0%
+use, like native transports or a
+ 
+
+00:05:33.494 --> 00:05:35.684 align:start position:0%
+use, like native transports or a
+third-party<00:05:34.094><c> transports</c><00:05:34.894><c> like</c><00:05:35.194><c> Gmail,</c>
+
+00:05:35.684 --> 00:05:35.694 align:start position:0%
+third-party transports like Gmail,
+ 
+
+00:05:35.694 --> 00:05:38.284 align:start position:0%
+third-party transports like Gmail,
+Mailchimp,<00:05:36.594><c> Postmark,</c><00:05:37.294><c> SendGrid,</c><00:05:37.894><c> and</c><00:05:38.094><c> so</c>
+
+00:05:38.284 --> 00:05:38.294 align:start position:0%
+Mailchimp, Postmark, SendGrid, and so
+ 
+
+00:05:38.294 --> 00:05:40.384 align:start position:0%
+Mailchimp, Postmark, SendGrid, and so
+on.<00:05:38.694><c> If</c><00:05:38.894><c> we</c><00:05:38.894><c> scroll</c><00:05:39.294><c> up</c><00:05:39.494><c> a</c><00:05:39.494><c> little</c><00:05:39.794><c> bit</c><00:05:39.994><c> here,</c>
+
+00:05:40.384 --> 00:05:40.394 align:start position:0%
+on. If we scroll up a little bit here,
+ 
+
+00:05:40.394 --> 00:05:41.984 align:start position:0%
+on. If we scroll up a little bit here,
+we<00:05:40.494><c> see</c><00:05:40.594><c> that</c><00:05:40.794><c> there</c><00:05:40.894><c> are</c><00:05:41.194><c> three</c><00:05:41.494><c> built-in</c>
+
+00:05:41.984 --> 00:05:41.994 align:start position:0%
+we see that there are three built-in
+ 
+
+00:05:41.994 --> 00:05:44.784 align:start position:0%
+we see that there are three built-in
+transports.<00:05:42.794><c> We</c><00:05:42.894><c> have</c><00:05:43.094><c> SMTP,</c><00:05:43.794><c> SendGrid,</c><00:05:44.494><c> and</c>
+
+00:05:44.784 --> 00:05:44.794 align:start position:0%
+transports. We have SMTP, SendGrid, and
+ 
+
+00:05:44.794 --> 00:05:47.484 align:start position:0%
+transports. We have SMTP, SendGrid, and
+native.<00:05:45.394><c> We're</c><00:05:45.594><c> going</c><00:05:45.794><c> to</c><00:05:45.894><c> be</c><00:05:46.094><c> using</c><00:05:46.594><c> the</c><00:05:46.694><c> SMTP</c>
+
+00:05:47.484 --> 00:05:47.494 align:start position:0%
+native. We're going to be using the SMTP
+ 
+
+00:05:47.494 --> 00:05:49.584 align:start position:0%
+native. We're going to be using the SMTP
+for<00:05:47.694><c> this</c><00:05:47.894><c> lesson.</c><00:05:48.594><c> So,</c><00:05:48.894><c> we</c><00:05:48.994><c> need</c><00:05:49.094><c> to</c><00:05:49.194><c> create</c><00:05:49.494><c> a</c>
+
+00:05:49.584 --> 00:05:49.594 align:start position:0%
+for this lesson. So, we need to create a
+ 
+
+00:05:49.594 --> 00:05:51.884 align:start position:0%
+for this lesson. So, we need to create a
+transport<00:05:50.094><c> object</c><00:05:50.594><c> and</c><00:05:50.794><c> pass</c><00:05:51.194><c> it</c><00:05:51.394><c> into</c><00:05:51.694><c> the</c>
+
+00:05:51.884 --> 00:05:51.894 align:start position:0%
+transport object and pass it into the
+ 
+
+00:05:51.894 --> 00:05:54.184 align:start position:0%
+transport object and pass it into the
+constructor<00:05:52.694><c> of</c><00:05:52.894><c> the</c><00:05:52.994><c> mailer</c><00:05:53.394><c> class.</c><00:05:54.094><c> There</c>
+
+00:05:54.184 --> 00:05:54.194 align:start position:0%
+constructor of the mailer class. There
+ 
+
+00:05:54.194 --> 00:05:56.284 align:start position:0%
+constructor of the mailer class. There
+is<00:05:54.394><c> a</c><00:05:54.494><c> transport</c><00:05:55.094><c> class</c><00:05:55.394><c> that</c><00:05:55.594><c> we</c><00:05:55.694><c> can</c><00:05:55.994><c> use</c>
+
+00:05:56.284 --> 00:05:56.294 align:start position:0%
+is a transport class that we can use
+ 
+
+00:05:56.294 --> 00:05:58.484 align:start position:0%
+is a transport class that we can use
+which<00:05:56.494><c> has</c><00:05:56.694><c> a</c><00:05:56.794><c> static</c><00:05:57.194><c> method</c><00:05:57.694><c> called</c><00:05:58.094><c> from</c>
+
+00:05:58.484 --> 00:05:58.494 align:start position:0%
+which has a static method called from
+ 
+
+00:05:58.494 --> 00:06:01.584 align:start position:0%
+which has a static method called from
+DSN<00:05:59.194><c> that</c><00:05:59.394><c> can</c><00:05:59.594><c> create</c><00:06:00.294><c> a</c><00:06:00.394><c> transport</c><00:06:00.994><c> object</c>
+
+00:06:01.584 --> 00:06:01.594 align:start position:0%
+DSN that can create a transport object
+ 
+
+00:06:01.594 --> 00:06:04.184 align:start position:0%
+DSN that can create a transport object
+for<00:06:01.894><c> us,</c><00:06:02.194><c> and</c><00:06:02.394><c> we</c><00:06:02.494><c> need</c><00:06:02.694><c> to</c><00:06:02.894><c> pass</c><00:06:03.494><c> some</c><00:06:03.694><c> kind</c><00:06:03.994><c> of</c>
+
+00:06:04.184 --> 00:06:04.194 align:start position:0%
+for us, and we need to pass some kind of
+ 
+
+00:06:04.194 --> 00:06:06.485 align:start position:0%
+for us, and we need to pass some kind of
+DSN<00:06:04.894><c> in</c><00:06:05.094><c> here.</c><00:06:05.495><c> And</c><00:06:05.595><c> then</c><00:06:05.795><c> we'll</c><00:06:05.995><c> take</c><00:06:06.295><c> this</c>
+
+00:06:06.485 --> 00:06:06.495 align:start position:0%
+DSN in here. And then we'll take this
+ 
+
+00:06:06.495 --> 00:06:08.685 align:start position:0%
+DSN in here. And then we'll take this
+transport<00:06:06.995><c> object</c><00:06:07.495><c> and</c><00:06:07.695><c> pass</c><00:06:08.095><c> it</c><00:06:08.295><c> into</c><00:06:08.595><c> the</c>
+
+00:06:08.685 --> 00:06:08.695 align:start position:0%
+transport object and pass it into the
+ 
+
+00:06:08.695 --> 00:06:11.185 align:start position:0%
+transport object and pass it into the
+mailer.<00:06:09.295><c> Let'</c><00:06:09.495><c> inspect</c><00:06:10.095><c> the</c><00:06:10.195><c> transport</c><00:06:10.795><c> class</c>
+
+00:06:11.185 --> 00:06:11.195 align:start position:0%
+mailer. Let' inspect the transport class
+ 
+
+00:06:11.195 --> 00:06:13.185 align:start position:0%
+mailer. Let' inspect the transport class
+here.<00:06:11.495><c> So</c><00:06:11.695><c> now</c><00:06:11.895><c> we</c><00:06:11.995><c> need</c><00:06:12.295><c> the</c><00:06:12.295><c> proper</c><00:06:12.695><c> DSN</c>
+
+00:06:13.185 --> 00:06:13.195 align:start position:0%
+here. So now we need the proper DSN
+ 
+
+00:06:13.195 --> 00:06:15.485 align:start position:0%
+here. So now we need the proper DSN
+string<00:06:13.595><c> to</c><00:06:13.695><c> create</c><00:06:14.195><c> the</c><00:06:14.295><c> proper</c><00:06:14.895><c> transport</c>
+
+00:06:15.485 --> 00:06:15.495 align:start position:0%
+string to create the proper transport
+ 
+
+00:06:15.495 --> 00:06:18.585 align:start position:0%
+string to create the proper transport
+object.<00:06:16.195><c> DSN</c><00:06:16.695><c> stands</c><00:06:17.095><c> for</c><00:06:17.395><c> data</c><00:06:17.695><c> source</c><00:06:18.095><c> name.</c>
+
+00:06:18.585 --> 00:06:18.595 align:start position:0%
+object. DSN stands for data source name.
+ 
+
+00:06:18.595 --> 00:06:20.385 align:start position:0%
+object. DSN stands for data source name.
+It<00:06:18.795><c> is</c><00:06:18.895><c> a</c><00:06:18.995><c> string</c><00:06:19.395><c> that</c><00:06:19.595><c> represents</c><00:06:20.195><c> the</c>
+
+00:06:20.385 --> 00:06:20.395 align:start position:0%
+It is a string that represents the
+ 
+
+00:06:20.395 --> 00:06:22.285 align:start position:0%
+It is a string that represents the
+location<00:06:21.195><c> whether</c><00:06:21.495><c> it's</c><00:06:21.695><c> a</c><00:06:21.795><c> database</c>
+
+00:06:22.285 --> 00:06:22.295 align:start position:0%
+location whether it's a database
+ 
+
+00:06:22.295 --> 00:06:24.585 align:start position:0%
+location whether it's a database
+connection,<00:06:22.895><c> file</c><00:06:23.195><c> system</c><00:06:23.595><c> location,</c><00:06:24.295><c> or</c><00:06:24.495><c> in</c>
+
+00:06:24.585 --> 00:06:24.595 align:start position:0%
+connection, file system location, or in
+ 
+
+00:06:24.595 --> 00:06:27.185 align:start position:0%
+connection, file system location, or in
+this<00:06:24.795><c> case</c><00:06:25.295><c> email</c><00:06:25.595><c> transport</c><00:06:26.295><c> information.</c>
+
+00:06:27.185 --> 00:06:27.195 align:start position:0%
+this case email transport information.
+ 
+
+00:06:27.195 --> 00:06:29.785 align:start position:0%
+this case email transport information.
+We<00:06:27.295><c> can</c><00:06:27.495><c> see</c><00:06:27.695><c> the</c><00:06:27.795><c> various</c><00:06:28.295><c> DSNs</c><00:06:28.995><c> in</c><00:06:29.295><c> the</c>
+
+00:06:29.785 --> 00:06:29.795 align:start position:0%
+We can see the various DSNs in the
+ 
+
+00:06:29.795 --> 00:06:31.685 align:start position:0%
+We can see the various DSNs in the
+Symfony<00:06:30.195><c> mailer</c><00:06:30.595><c> documentation.</c><00:06:31.495><c> For</c>
+
+00:06:31.685 --> 00:06:31.695 align:start position:0%
+Symfony mailer documentation. For
+ 
+
+00:06:31.695 --> 00:06:34.185 align:start position:0%
+Symfony mailer documentation. For
+example,<00:06:32.295><c> this</c><00:06:32.495><c> is</c><00:06:32.595><c> a</c><00:06:32.695><c> DSN</c><00:06:33.095><c> for</c><00:06:33.295><c> the</c><00:06:33.395><c> SMTP.</c>
+
+00:06:34.185 --> 00:06:34.195 align:start position:0%
+example, this is a DSN for the SMTP.
+ 
+
+00:06:34.195 --> 00:06:36.285 align:start position:0%
+example, this is a DSN for the SMTP.
+This<00:06:34.395><c> is</c><00:06:34.495><c> a</c><00:06:34.595><c> DSN</c><00:06:35.095><c> for</c><00:06:35.195><c> sendmail.</c><00:06:35.895><c> This</c><00:06:36.095><c> is</c><00:06:36.195><c> a</c>
+
+00:06:36.285 --> 00:06:36.295 align:start position:0%
+This is a DSN for sendmail. This is a
+ 
+
+00:06:36.295 --> 00:06:38.585 align:start position:0%
+This is a DSN for sendmail. This is a
+DSN<00:06:36.795><c> for</c><00:06:36.995><c> native.</c><00:06:37.495><c> And</c><00:06:37.695><c> if</c><00:06:37.795><c> we</c><00:06:37.895><c> keep</c><00:06:38.195><c> scrolling</c>
+
+00:06:38.585 --> 00:06:38.595 align:start position:0%
+DSN for native. And if we keep scrolling
+ 
+
+00:06:38.595 --> 00:06:41.285 align:start position:0%
+DSN for native. And if we keep scrolling
+down,<00:06:38.995><c> we'll</c><00:06:39.295><c> see</c><00:06:39.495><c> DSNs</c><00:06:40.095><c> for</c><00:06:40.295><c> the</c><00:06:40.795><c> third-party</c>
+
+00:06:41.285 --> 00:06:41.295 align:start position:0%
+down, we'll see DSNs for the third-party
+ 
+
+00:06:41.295 --> 00:06:43.885 align:start position:0%
+down, we'll see DSNs for the third-party
+packages<00:06:41.895><c> like</c><00:06:42.195><c> Gmail</c><00:06:42.895><c> and</c><00:06:43.095><c> so</c><00:06:43.295><c> on.</c><00:06:43.495><c> Now,</c><00:06:43.795><c> of</c>
+
+00:06:43.885 --> 00:06:43.895 align:start position:0%
+packages like Gmail and so on. Now, of
+ 
+
+00:06:43.895 --> 00:06:46.385 align:start position:0%
+packages like Gmail and so on. Now, of
+course,<00:06:44.195><c> we</c><00:06:44.295><c> could</c><00:06:44.495><c> use</c><00:06:44.795><c> Gmail</c><00:06:45.195><c> SMTP</c><00:06:45.895><c> to</c><00:06:45.995><c> send</c>
+
+00:06:46.385 --> 00:06:46.395 align:start position:0%
+course, we could use Gmail SMTP to send
+ 
+
+00:06:46.395 --> 00:06:48.185 align:start position:0%
+course, we could use Gmail SMTP to send
+our<00:06:46.595><c> emails,</c><00:06:47.095><c> but</c><00:06:47.395><c> we</c><00:06:47.495><c> don't</c><00:06:47.695><c> actually</c><00:06:47.995><c> want</c>
+
+00:06:48.185 --> 00:06:48.195 align:start position:0%
+our emails, but we don't actually want
+ 
+
+00:06:48.195 --> 00:06:49.785 align:start position:0%
+our emails, but we don't actually want
+to<00:06:48.295><c> send</c><00:06:48.595><c> emails</c><00:06:48.995><c> from</c><00:06:49.295><c> our</c><00:06:49.495><c> local</c>
+
+00:06:49.785 --> 00:06:49.795 align:start position:0%
+to send emails from our local
+ 
+
+00:06:49.795 --> 00:06:52.085 align:start position:0%
+to send emails from our local
+environment.<00:06:50.495><c> We</c><00:06:50.595><c> want</c><00:06:50.795><c> to</c><00:06:50.895><c> test</c><00:06:51.295><c> our</c><00:06:51.495><c> emails</c>
+
+00:06:52.085 --> 00:06:52.095 align:start position:0%
+environment. We want to test our emails
+ 
+
+00:06:52.095 --> 00:06:53.685 align:start position:0%
+environment. We want to test our emails
+that<00:06:52.295><c> they're</c><00:06:52.495><c> being</c><00:06:52.895><c> sent,</c><00:06:53.295><c> but</c><00:06:53.495><c> we</c><00:06:53.595><c> don't</c>
+
+00:06:53.685 --> 00:06:53.695 align:start position:0%
+that they're being sent, but we don't
+ 
+
+00:06:53.695 --> 00:06:55.885 align:start position:0%
+that they're being sent, but we don't
+want<00:06:53.895><c> to</c><00:06:53.995><c> deliver</c><00:06:54.495><c> them</c><00:06:54.795><c> to</c><00:06:55.095><c> actual</c><00:06:55.495><c> email</c>
+
+00:06:55.885 --> 00:06:55.895 align:start position:0%
+want to deliver them to actual email
+ 
+
+00:06:55.895 --> 00:06:58.485 align:start position:0%
+want to deliver them to actual email
+inboxes.<00:06:56.695><c> So</c><00:06:56.895><c> we're</c><00:06:56.995><c> not</c><00:06:57.195><c> going</c><00:06:57.495><c> to</c><00:06:57.595><c> use</c><00:06:57.995><c> Gmail</c>
+
+00:06:58.485 --> 00:06:58.495 align:start position:0%
+inboxes. So we're not going to use Gmail
+ 
+
+00:06:58.495 --> 00:07:02.285 align:start position:0%
+inboxes. So we're not going to use Gmail
+SMTP.<00:06:59.195><c> We</c><00:06:59.395><c> need</c><00:06:59.695><c> our</c><00:06:59.995><c> own</c><00:07:00.595><c> local</c><00:07:01.095><c> SMTP</c><00:07:01.595><c> server.</c>
+
+00:07:02.285 --> 00:07:02.295 align:start position:0%
+SMTP. We need our own local SMTP server.
+ 
+
+00:07:02.295 --> 00:07:04.985 align:start position:0%
+SMTP. We need our own local SMTP server.
+So<00:07:02.495><c> our</c><00:07:02.695><c> DSN</c><00:07:03.395><c> will</c><00:07:03.695><c> be</c><00:07:03.995><c> something</c><00:07:04.395><c> like</c><00:07:04.595><c> this.</c>
+
+00:07:04.985 --> 00:07:04.995 align:start position:0%
+So our DSN will be something like this.
+ 
+
+00:07:04.995 --> 00:07:07.085 align:start position:0%
+So our DSN will be something like this.
+So<00:07:05.095><c> we're</c><00:07:05.295><c> going</c><00:07:05.495><c> to</c><00:07:05.895><c> copy</c><00:07:06.295><c> this</c><00:07:06.795><c> and</c><00:07:06.995><c> we're</c>
+
+00:07:07.085 --> 00:07:07.095 align:start position:0%
+So we're going to copy this and we're
+ 
+
+00:07:07.095 --> 00:07:10.385 align:start position:0%
+So we're going to copy this and we're
+going<00:07:07.595><c> to</c><00:07:08.095><c> create</c><00:07:08.795><c> a</c><00:07:08.895><c> DSN</c><00:07:09.395><c> variable</c><00:07:09.795><c> here</c><00:07:10.295><c> and</c>
+
+00:07:10.385 --> 00:07:10.395 align:start position:0%
+going to create a DSN variable here and
+ 
+
+00:07:10.395 --> 00:07:12.585 align:start position:0%
+going to create a DSN variable here and
+put<00:07:10.595><c> that</c><00:07:10.795><c> in.</c><00:07:11.095><c> So</c><00:07:11.295><c> now</c><00:07:11.595><c> we</c><00:07:11.695><c> need</c><00:07:11.895><c> an</c><00:07:12.095><c> SMTP</c>
+
+00:07:12.585 --> 00:07:12.595 align:start position:0%
+put that in. So now we need an SMTP
+ 
+
+00:07:12.595 --> 00:07:15.185 align:start position:0%
+put that in. So now we need an SMTP
+server,<00:07:13.095><c> username,</c><00:07:13.595><c> password,</c><00:07:14.395><c> and</c><00:07:14.595><c> the</c><00:07:14.695><c> port</c>
+
+00:07:15.185 --> 00:07:15.195 align:start position:0%
+server, username, password, and the port
+ 
+
+00:07:15.195 --> 00:07:16.885 align:start position:0%
+server, username, password, and the port
+because<00:07:15.495><c> this</c><00:07:15.695><c> would</c><00:07:15.895><c> not</c><00:07:16.095><c> work</c><00:07:16.495><c> since</c><00:07:16.695><c> this</c>
+
+00:07:16.885 --> 00:07:16.895 align:start position:0%
+because this would not work since this
+ 
+
+00:07:16.895 --> 00:07:19.285 align:start position:0%
+because this would not work since this
+is<00:07:16.995><c> not</c><00:07:17.295><c> a</c><00:07:17.395><c> valid</c><00:07:17.795><c> SMTP</c><00:07:18.295><c> server.</c><00:07:18.995><c> Now,</c><00:07:19.095><c> as</c><00:07:19.295><c> I</c>
+
+00:07:19.285 --> 00:07:19.295 align:start position:0%
+is not a valid SMTP server. Now, as I
+ 
+
+00:07:19.295 --> 00:07:21.085 align:start position:0%
+is not a valid SMTP server. Now, as I
+mentioned<00:07:19.695><c> before,</c><00:07:19.995><c> for</c><00:07:20.195><c> SMTP</c><00:07:20.595><c> server,</c><00:07:20.995><c> we</c>
+
+00:07:21.085 --> 00:07:21.095 align:start position:0%
+mentioned before, for SMTP server, we
+ 
+
+00:07:21.095 --> 00:07:24.385 align:start position:0%
+mentioned before, for SMTP server, we
+could<00:07:21.295><c> of</c><00:07:21.395><c> course</c><00:07:21.695><c> use</c><00:07:21.995><c> our</c><00:07:22.295><c> own</c><00:07:22.595><c> Gmail</c><00:07:23.395><c> SMTP,</c>
+
+00:07:24.385 --> 00:07:24.395 align:start position:0%
+could of course use our own Gmail SMTP,
+ 
+
+00:07:24.395 --> 00:07:26.085 align:start position:0%
+could of course use our own Gmail SMTP,
+but<00:07:24.695><c> we're</c><00:07:24.895><c> not</c><00:07:25.095><c> going</c><00:07:25.295><c> to</c><00:07:25.495><c> be</c><00:07:25.595><c> doing</c><00:07:25.795><c> that</c>
+
+00:07:26.085 --> 00:07:26.095 align:start position:0%
+but we're not going to be doing that
+ 
+
+00:07:26.095 --> 00:07:27.985 align:start position:0%
+but we're not going to be doing that
+because<00:07:26.495><c> we</c><00:07:26.695><c> don't</c><00:07:26.895><c> want</c><00:07:27.095><c> to</c><00:07:27.195><c> send</c><00:07:27.595><c> actual</c>
+
+00:07:27.985 --> 00:07:27.995 align:start position:0%
+because we don't want to send actual
+ 
+
+00:07:27.995 --> 00:07:29.985 align:start position:0%
+because we don't want to send actual
+emails<00:07:28.495><c> from</c><00:07:28.795><c> our</c><00:07:28.895><c> local</c><00:07:29.295><c> environment.</c><00:07:29.895><c> We</c>
+
+00:07:29.985 --> 00:07:29.995 align:start position:0%
+emails from our local environment. We
+ 
+
+00:07:29.995 --> 00:07:32.285 align:start position:0%
+emails from our local environment. We
+need<00:07:30.195><c> some</c><00:07:30.395><c> sort</c><00:07:30.695><c> of</c><00:07:30.795><c> local</c><00:07:31.295><c> inbox.</c><00:07:31.895><c> There</c><00:07:32.095><c> are</c>
+
+00:07:32.285 --> 00:07:32.295 align:start position:0%
+need some sort of local inbox. There are
+ 
+
+00:07:32.295 --> 00:07:34.785 align:start position:0%
+need some sort of local inbox. There are
+some<00:07:32.595><c> free</c><00:07:33.095><c> and</c><00:07:33.295><c> some</c><00:07:33.495><c> paid</c><00:07:33.895><c> services</c><00:07:34.595><c> for</c>
+
+00:07:34.785 --> 00:07:34.795 align:start position:0%
+some free and some paid services for
+ 
+
+00:07:34.795 --> 00:07:37.685 align:start position:0%
+some free and some paid services for
+that<00:07:35.095><c> like</c><00:07:35.495><c> Mailtrap,</c><00:07:36.395><c> but</c><00:07:36.695><c> there</c><00:07:36.895><c> are</c><00:07:37.095><c> also</c>
+
+00:07:37.685 --> 00:07:37.695 align:start position:0%
+that like Mailtrap, but there are also
+ 
+
+00:07:37.695 --> 00:07:40.285 align:start position:0%
+that like Mailtrap, but there are also
+open<00:07:37.995><c> source</c><00:07:38.395><c> packages</c><00:07:39.095><c> like</c><00:07:39.395><c> MailHog.</c><00:07:40.195><c> We're</c>
+
+00:07:40.285 --> 00:07:40.295 align:start position:0%
+open source packages like MailHog. We're
+ 
+
+00:07:40.295 --> 00:07:42.785 align:start position:0%
+open source packages like MailHog. We're
+going<00:07:40.595><c> to</c><00:07:40.795><c> use</c><00:07:41.095><c> MailHog</c><00:07:41.695><c> and</c><00:07:41.895><c> install</c><00:07:42.295><c> it</c><00:07:42.495><c> via</c>
+
+00:07:42.785 --> 00:07:42.795 align:start position:0%
+going to use MailHog and install it via
+ 
+
+00:07:42.795 --> 00:07:44.985 align:start position:0%
+going to use MailHog and install it via
+Docker<00:07:43.295><c> for</c><00:07:43.595><c> our</c><00:07:43.695><c> local</c><00:07:44.095><c> environment</c><00:07:44.795><c> and</c>
+
+00:07:44.985 --> 00:07:44.995 align:start position:0%
+Docker for our local environment and
+ 
+
+00:07:44.995 --> 00:07:46.685 align:start position:0%
+Docker for our local environment and
+configure<00:07:45.495><c> it.</c><00:07:45.795><c> So</c><00:07:45.895><c> I'm</c><00:07:45.995><c> going</c><00:07:46.195><c> to</c><00:07:46.295><c> open</c><00:07:46.595><c> the</c>
+
+00:07:46.685 --> 00:07:46.695 align:start position:0%
+configure it. So I'm going to open the
+ 
+
+00:07:46.695 --> 00:07:48.885 align:start position:0%
+configure it. So I'm going to open the
+Docker<00:07:46.995><c> Compose</c><00:07:47.495><c> YAML</c><00:07:47.995><c> file</c><00:07:48.495><c> and</c><00:07:48.695><c> I</c><00:07:48.695><c> have</c>
+
+00:07:48.885 --> 00:07:48.895 align:start position:0%
+Docker Compose YAML file and I have
+ 
+
+00:07:48.895 --> 00:07:51.085 align:start position:0%
+Docker Compose YAML file and I have
+already<00:07:49.295><c> pasted</c><00:07:49.795><c> in</c><00:07:49.895><c> this</c><00:07:50.095><c> snippet</c><00:07:50.495><c> here</c><00:07:50.895><c> for</c>
+
+00:07:51.085 --> 00:07:51.095 align:start position:0%
+already pasted in this snippet here for
+ 
+
+00:07:51.095 --> 00:07:52.885 align:start position:0%
+already pasted in this snippet here for
+the<00:07:51.195><c> MailHog</c><00:07:51.795><c> container.</c><00:07:52.495><c> We</c><00:07:52.695><c> have</c><00:07:52.795><c> the</c>
+
+00:07:52.885 --> 00:07:52.895 align:start position:0%
+the MailHog container. We have the
+ 
+
+00:07:52.895 --> 00:07:55.685 align:start position:0%
+the MailHog container. We have the
+container<00:07:53.495><c> name.</c><00:07:54.095><c> The</c><00:07:54.295><c> image</c><00:07:54.795><c> is</c><00:07:55.095><c> MailHog</c>
+
+00:07:55.685 --> 00:07:55.695 align:start position:0%
+container name. The image is MailHog
+ 
+
+00:07:55.695 --> 00:07:57.985 align:start position:0%
+container name. The image is MailHog
+MailHog<00:07:56.395><c> and</c><00:07:56.595><c> we're</c><00:07:56.695><c> exposing</c><00:07:57.295><c> two</c><00:07:57.495><c> ports.</c>
+
+00:07:57.985 --> 00:07:57.995 align:start position:0%
+MailHog and we're exposing two ports.
+ 
+
+00:07:57.995 --> 00:08:00.585 align:start position:0%
+MailHog and we're exposing two ports.
+8025<00:07:58.895><c> is</c><00:07:59.095><c> for</c><00:07:59.295><c> the</c><00:07:59.395><c> web</c><00:07:59.695><c> UI</c><00:07:59.995><c> where</c><00:08:00.195><c> we</c><00:08:00.295><c> can</c>
+
+00:08:00.585 --> 00:08:00.595 align:start position:0%
+8025 is for the web UI where we can
+ 
+
+00:08:00.595 --> 00:08:03.385 align:start position:0%
+8025 is for the web UI where we can
+access<00:08:00.995><c> our</c><00:08:01.295><c> inbox</c><00:08:01.795><c> and</c><00:08:01.995><c> 1025</c><00:08:02.895><c> is</c><00:08:02.995><c> for</c><00:08:03.195><c> the</c>
+
+00:08:03.385 --> 00:08:03.395 align:start position:0%
+access our inbox and 1025 is for the
+ 
+
+00:08:03.395 --> 00:08:05.585 align:start position:0%
+access our inbox and 1025 is for the
+SMTP<00:08:03.995><c> server.</c><00:08:04.495><c> So</c><00:08:04.695><c> let's</c><00:08:04.895><c> exit</c><00:08:05.195><c> out</c><00:08:05.395><c> of</c><00:08:05.495><c> the</c>
+
+00:08:05.585 --> 00:08:05.595 align:start position:0%
+SMTP server. So let's exit out of the
+ 
+
+00:08:05.595 --> 00:08:07.887 align:start position:0%
+SMTP server. So let's exit out of the
+container<00:08:06.195><c> here.</c><00:08:06.595><c> Let's</c><00:08:06.795><c> CD</c><00:08:07.197><c> into</c><00:08:07.397><c> the</c><00:08:07.497><c> Docker</c>
+
+00:08:07.887 --> 00:08:07.897 align:start position:0%
+container here. Let's CD into the Docker
+ 
+
+00:08:07.897 --> 00:08:11.287 align:start position:0%
+container here. Let's CD into the Docker
+directory<00:08:08.697><c> and</c><00:08:08.897><c> run</c><00:08:09.197><c> Docker</c><00:08:09.597><c> compose</c><00:08:10.397><c> up</c><00:08:10.697><c> -d</c>
+
+00:08:11.287 --> 00:08:11.297 align:start position:0%
+directory and run Docker compose up -d
+ 
+
+00:08:11.297 --> 00:08:13.987 align:start position:0%
+directory and run Docker compose up -d
+--<00:08:11.697><c> build</c><00:08:12.397><c> and</c><00:08:12.597><c> we</c><00:08:12.697><c> wait</c><00:08:12.997><c> for</c><00:08:13.197><c> it</c><00:08:13.297><c> to</c><00:08:13.397><c> build</c><00:08:13.797><c> our</c>
+
+00:08:13.987 --> 00:08:13.997 align:start position:0%
+-- build and we wait for it to build our
+ 
+
+00:08:13.997 --> 00:08:15.987 align:start position:0%
+-- build and we wait for it to build our
+Mailhog<00:08:14.697><c> container.</c><00:08:15.297><c> Now</c><00:08:15.497><c> while</c><00:08:15.697><c> that's</c>
+
+00:08:15.987 --> 00:08:15.997 align:start position:0%
+Mailhog container. Now while that's
+ 
+
+00:08:15.997 --> 00:08:18.087 align:start position:0%
+Mailhog container. Now while that's
+installing<00:08:16.597><c> Mailhog,</c><00:08:17.197><c> what</c><00:08:17.297><c> we</c><00:08:17.397><c> need</c><00:08:17.597><c> to</c><00:08:17.797><c> do</c>
+
+00:08:18.087 --> 00:08:18.097 align:start position:0%
+installing Mailhog, what we need to do
+ 
+
+00:08:18.097 --> 00:08:20.987 align:start position:0%
+installing Mailhog, what we need to do
+is<00:08:18.397><c> that</c><00:08:18.797><c> we</c><00:08:18.897><c> need</c><00:08:19.097><c> to</c><00:08:19.197><c> update</c><00:08:19.597><c> our</c><00:08:19.897><c> SMTP</c><00:08:20.497><c> DSN</c>
+
+00:08:20.987 --> 00:08:20.997 align:start position:0%
+is that we need to update our SMTP DSN
+ 
+
+00:08:20.997 --> 00:08:22.487 align:start position:0%
+is that we need to update our SMTP DSN
+here.<00:08:21.497><c> So</c><00:08:21.697><c> we</c><00:08:21.797><c> don't</c><00:08:21.997><c> really</c><00:08:22.197><c> need</c><00:08:22.397><c> the</c>
+
+00:08:22.487 --> 00:08:22.497 align:start position:0%
+here. So we don't really need the
+ 
+
+00:08:22.497 --> 00:08:25.087 align:start position:0%
+here. So we don't really need the
+username<00:08:23.097><c> password</c><00:08:23.597><c> here,</c><00:08:23.997><c> but</c><00:08:24.197><c> our</c><00:08:24.497><c> SMTP</c>
+
+00:08:25.087 --> 00:08:25.097 align:start position:0%
+username password here, but our SMTP
+ 
+
+00:08:25.097 --> 00:08:27.987 align:start position:0%
+username password here, but our SMTP
+server<00:08:25.497><c> host</c><00:08:26.097><c> is</c><00:08:26.497><c> the</c><00:08:26.997><c> Mailhog</c><00:08:27.697><c> because</c>
+
+00:08:27.987 --> 00:08:27.997 align:start position:0%
+server host is the Mailhog because
+ 
+
+00:08:27.997 --> 00:08:29.887 align:start position:0%
+server host is the Mailhog because
+that's<00:08:28.097><c> the</c><00:08:28.297><c> container</c><00:08:28.897><c> the</c><00:08:29.097><c> Mailhog</c><00:08:29.597><c> will</c><00:08:29.797><c> be</c>
+
+00:08:29.887 --> 00:08:29.897 align:start position:0%
+that's the container the Mailhog will be
+ 
+
+00:08:29.897 --> 00:08:32.087 align:start position:0%
+that's the container the Mailhog will be
+running<00:08:30.297><c> on.</c><00:08:30.497><c> So</c><00:08:30.697><c> we'll</c><00:08:30.897><c> do</c><00:08:31.097><c> Mailhog</c><00:08:31.897><c> and</c><00:08:31.997><c> the</c>
+
+00:08:32.087 --> 00:08:32.097 align:start position:0%
+running on. So we'll do Mailhog and the
+ 
+
+00:08:32.097 --> 00:08:34.487 align:start position:0%
+running on. So we'll do Mailhog and the
+port<00:08:32.396><c> will</c><00:08:32.597><c> be</c><00:08:32.797><c> 1025.</c><00:08:33.697><c> Now</c><00:08:33.896><c> we'll</c><00:08:33.997><c> pass</c><00:08:34.297><c> in</c><00:08:34.396><c> the</c>
+
+00:08:34.487 --> 00:08:34.497 align:start position:0%
+port will be 1025. Now we'll pass in the
+ 
+
+00:08:34.497 --> 00:08:36.687 align:start position:0%
+port will be 1025. Now we'll pass in the
+DSN<00:08:34.997><c> variable</c><00:08:35.497><c> here</c><00:08:35.797><c> and</c><00:08:35.997><c> we</c><00:08:36.097><c> should</c><00:08:36.297><c> be</c><00:08:36.497><c> good</c>
+
+00:08:36.687 --> 00:08:36.697 align:start position:0%
+DSN variable here and we should be good
+ 
+
+00:08:36.697 --> 00:08:38.787 align:start position:0%
+DSN variable here and we should be good
+to<00:08:36.797><c> go.</c><00:08:37.197><c> Let's</c><00:08:37.396><c> open</c><00:08:37.697><c> up</c><00:08:37.896><c> the</c><00:08:37.997><c> browser</c><00:08:38.396><c> here</c>
+
+00:08:38.787 --> 00:08:38.797 align:start position:0%
+to go. Let's open up the browser here
+ 
+
+00:08:38.797 --> 00:08:42.386 align:start position:0%
+to go. Let's open up the browser here
+and<00:08:38.997><c> we'll</c><00:08:39.197><c> go</c><00:08:39.497><c> to</c><00:08:39.797><c> localhost</c><00:08:40.697><c> port</c><00:08:41.396><c> 8025</c>
+
+00:08:42.386 --> 00:08:42.396 align:start position:0%
+and we'll go to localhost port 8025
+ 
+
+00:08:42.396 --> 00:08:44.587 align:start position:0%
+and we'll go to localhost port 8025
+because<00:08:42.697><c> that's</c><00:08:42.997><c> where</c><00:08:43.197><c> the</c><00:08:43.497><c> web</c><00:08:43.697><c> UI</c><00:08:44.097><c> runs.</c>
+
+00:08:44.587 --> 00:08:44.597 align:start position:0%
+because that's where the web UI runs.
+ 
+
+00:08:44.597 --> 00:08:46.687 align:start position:0%
+because that's where the web UI runs.
+And<00:08:44.797><c> as</c><00:08:44.897><c> you</c><00:08:44.997><c> can</c><00:08:45.197><c> see,</c><00:08:45.497><c> it</c><00:08:45.697><c> opened</c><00:08:46.197><c> Mailhog</c>
+
+00:08:46.687 --> 00:08:46.697 align:start position:0%
+And as you can see, it opened Mailhog
+ 
+
+00:08:46.697 --> 00:08:49.087 align:start position:0%
+And as you can see, it opened Mailhog
+here<00:08:47.097><c> and</c><00:08:47.297><c> we</c><00:08:47.397><c> have</c><00:08:47.697><c> our</c><00:08:47.897><c> inbox</c><00:08:48.497><c> which</c><00:08:48.697><c> has</c><00:08:48.897><c> no</c>
+
+00:08:49.087 --> 00:08:49.097 align:start position:0%
+here and we have our inbox which has no
+ 
+
+00:08:49.097 --> 00:08:51.187 align:start position:0%
+here and we have our inbox which has no
+emails<00:08:49.597><c> at</c><00:08:49.797><c> the</c><00:08:49.897><c> moment.</c><00:08:50.397><c> So</c><00:08:50.497><c> let's</c><00:08:50.697><c> test</c><00:08:50.997><c> this</c>
+
+00:08:51.187 --> 00:08:51.197 align:start position:0%
+emails at the moment. So let's test this
+ 
+
+00:08:51.197 --> 00:08:53.187 align:start position:0%
+emails at the moment. So let's test this
+out<00:08:51.597><c> and</c><00:08:51.797><c> send</c><00:08:52.097><c> some</c><00:08:52.297><c> email.</c><00:08:52.897><c> We</c><00:08:52.997><c> hit</c>
+
+00:08:53.187 --> 00:08:53.197 align:start position:0%
+out and send some email. We hit
+ 
+
+00:08:53.197 --> 00:08:55.887 align:start position:0%
+out and send some email. We hit
+register.<00:08:53.997><c> It</c><00:08:54.097><c> takes</c><00:08:54.497><c> a</c><00:08:54.497><c> second</c><00:08:55.297><c> and</c><00:08:55.497><c> we</c><00:08:55.697><c> get</c><00:08:55.797><c> a</c>
+
+00:08:55.887 --> 00:08:55.897 align:start position:0%
+register. It takes a second and we get a
+ 
+
+00:08:55.897 --> 00:08:57.587 align:start position:0%
+register. It takes a second and we get a
+blank<00:08:56.297><c> page</c><00:08:56.597><c> which</c><00:08:56.797><c> means</c><00:08:56.997><c> that</c><00:08:57.197><c> the</c><00:08:57.297><c> email</c>
+
+00:08:57.587 --> 00:08:57.597 align:start position:0%
+blank page which means that the email
+ 
+
+00:08:57.597 --> 00:08:59.487 align:start position:0%
+blank page which means that the email
+should<00:08:57.797><c> have</c><00:08:57.897><c> been</c><00:08:58.197><c> sent</c><00:08:58.797><c> and</c><00:08:59.097><c> we</c><00:08:59.097><c> don't</c><00:08:59.297><c> get</c>
+
+00:08:59.487 --> 00:08:59.497 align:start position:0%
+should have been sent and we don't get
+ 
+
+00:08:59.497 --> 00:09:01.487 align:start position:0%
+should have been sent and we don't get
+any<00:08:59.697><c> errors.</c><00:09:00.097><c> So</c><00:09:00.297><c> that's</c><00:09:00.597><c> a</c><00:09:00.697><c> good</c><00:09:00.897><c> news.</c><00:09:01.297><c> If</c>
+
+00:09:01.487 --> 00:09:01.497 align:start position:0%
+any errors. So that's a good news. If
+ 
+
+00:09:01.497 --> 00:09:03.887 align:start position:0%
+any errors. So that's a good news. If
+you<00:09:01.597><c> open</c><00:09:01.897><c> the</c><00:09:01.997><c> Mailhog</c><00:09:02.497><c> here</c><00:09:02.797><c> and</c><00:09:03.297><c> refresh</c>
+
+00:09:03.887 --> 00:09:03.897 align:start position:0%
+you open the Mailhog here and refresh
+ 
+
+00:09:03.897 --> 00:09:06.087 align:start position:0%
+you open the Mailhog here and refresh
+inbox,<00:09:04.497><c> we</c><00:09:04.597><c> see</c><00:09:04.797><c> that</c><00:09:05.097><c> email</c><00:09:05.597><c> has</c><00:09:05.897><c> been</c>
+
+00:09:06.087 --> 00:09:06.097 align:start position:0%
+inbox, we see that email has been
+ 
+
+00:09:06.097 --> 00:09:08.087 align:start position:0%
+inbox, we see that email has been
+received.<00:09:06.697><c> So</c><00:09:06.897><c> everything</c><00:09:07.297><c> looks</c><00:09:07.597><c> good.</c><00:09:07.897><c> Now</c>
+
+00:09:08.087 --> 00:09:08.097 align:start position:0%
+received. So everything looks good. Now
+ 
+
+00:09:08.097 --> 00:09:10.087 align:start position:0%
+received. So everything looks good. Now
+in<00:09:08.197><c> addition</c><00:09:08.497><c> to</c><00:09:08.697><c> sending</c><00:09:09.097><c> email</c><00:09:09.497><c> as</c><00:09:09.597><c> a</c><00:09:09.697><c> text</c>
+
+00:09:10.087 --> 00:09:10.097 align:start position:0%
+in addition to sending email as a text
+ 
+
+00:09:10.097 --> 00:09:12.787 align:start position:0%
+in addition to sending email as a text
+format,<00:09:10.597><c> we</c><00:09:10.797><c> can</c><00:09:10.997><c> send</c><00:09:11.297><c> HTML</c><00:09:11.997><c> as</c><00:09:12.197><c> well</c><00:09:12.497><c> because</c>
+
+00:09:12.787 --> 00:09:12.797 align:start position:0%
+format, we can send HTML as well because
+ 
+
+00:09:12.797 --> 00:09:14.887 align:start position:0%
+format, we can send HTML as well because
+we<00:09:12.897><c> don't</c><00:09:12.997><c> want</c><00:09:13.197><c> to</c><00:09:13.197><c> just</c><00:09:13.497><c> send</c><00:09:14.097><c> plain</c><00:09:14.397><c> text</c>
+
+00:09:14.887 --> 00:09:14.897 align:start position:0%
+we don't want to just send plain text
+ 
+
+00:09:14.897 --> 00:09:16.887 align:start position:0%
+we don't want to just send plain text
+like<00:09:15.097><c> that.</c><00:09:15.397><c> We</c><00:09:15.597><c> might</c><00:09:15.897><c> want</c><00:09:16.097><c> to</c><00:09:16.197><c> use</c><00:09:16.497><c> HTML</c>
+
+00:09:16.887 --> 00:09:16.897 align:start position:0%
+like that. We might want to use HTML
+ 
+
+00:09:16.897 --> 00:09:19.187 align:start position:0%
+like that. We might want to use HTML
+templates<00:09:17.597><c> and</c><00:09:17.697><c> so</c><00:09:17.997><c> on.</c><00:09:18.297><c> So</c><00:09:18.497><c> let's</c><00:09:18.597><c> create</c><00:09:19.097><c> the</c>
+
+00:09:19.187 --> 00:09:19.197 align:start position:0%
+templates and so on. So let's create the
+ 
+
+00:09:19.197 --> 00:09:21.887 align:start position:0%
+templates and so on. So let's create the
+HTML<00:09:19.697><c> version</c><00:09:20.197><c> of</c><00:09:20.497><c> this</c><00:09:20.697><c> text.</c><00:09:21.197><c> We'll</c><00:09:21.397><c> copy</c>
+
+00:09:21.887 --> 00:09:21.897 align:start position:0%
+HTML version of this text. We'll copy
+ 
+
+00:09:21.897 --> 00:09:24.387 align:start position:0%
+HTML version of this text. We'll copy
+the<00:09:21.997><c> same</c><00:09:22.297><c> text</c><00:09:22.697><c> here</c><00:09:23.097><c> and</c><00:09:23.297><c> maybe</c><00:09:23.697><c> we</c><00:09:23.797><c> want</c><00:09:24.097><c> to</c>
+
+00:09:24.387 --> 00:09:24.397 align:start position:0%
+the same text here and maybe we want to
+ 
+
+00:09:24.397 --> 00:09:26.787 align:start position:0%
+the same text here and maybe we want to
+add<00:09:24.697><c> some</c><00:09:24.897><c> kind</c><00:09:25.197><c> of</c><00:09:25.397><c> welcome</c><00:09:25.797><c> message</c><00:09:26.497><c> right</c>
+
+00:09:26.787 --> 00:09:26.797 align:start position:0%
+add some kind of welcome message right
+ 
+
+00:09:26.797 --> 00:09:29.587 align:start position:0%
+add some kind of welcome message right
+before<00:09:27.397><c> in</c><00:09:27.797><c> blue</c><00:09:28.097><c> color</c><00:09:28.597><c> and</c><00:09:28.897><c> center</c><00:09:29.297><c> it.</c><00:09:29.397><c> We</c>
+
+00:09:29.587 --> 00:09:29.597 align:start position:0%
+before in blue color and center it. We
+ 
+
+00:09:29.597 --> 00:09:31.687 align:start position:0%
+before in blue color and center it. We
+want<00:09:29.797><c> to</c><00:09:29.997><c> add</c><00:09:30.097><c> a</c><00:09:30.197><c> break</c><00:09:30.597><c> line</c><00:09:30.897><c> here</c><00:09:31.297><c> and</c><00:09:31.497><c> that</c>
+
+00:09:31.687 --> 00:09:31.697 align:start position:0%
+want to add a break line here and that
+ 
+
+00:09:31.697 --> 00:09:33.287 align:start position:0%
+want to add a break line here and that
+should<00:09:31.797><c> be</c><00:09:31.897><c> good</c><00:09:32.097><c> enough.</c><00:09:32.397><c> Then</c><00:09:32.697><c> we'll</c><00:09:32.897><c> chain</c>
+
+00:09:33.287 --> 00:09:33.297 align:start position:0%
+should be good enough. Then we'll chain
+ 
+
+00:09:33.297 --> 00:09:35.987 align:start position:0%
+should be good enough. Then we'll chain
+another<00:09:33.597><c> method</c><00:09:33.897><c> here</c><00:09:34.197><c> called</c><00:09:34.597><c> HTML</c><00:09:35.397><c> and</c><00:09:35.597><c> pass</c>
+
+00:09:35.987 --> 00:09:35.997 align:start position:0%
+another method here called HTML and pass
+ 
+
+00:09:35.997 --> 00:09:38.587 align:start position:0%
+another method here called HTML and pass
+in<00:09:36.097><c> the</c><00:09:36.297><c> HTML</c><00:09:36.897><c> body.</c><00:09:37.397><c> Let's</c><00:09:37.697><c> test</c><00:09:37.997><c> this</c><00:09:38.297><c> out.</c>
+
+00:09:38.587 --> 00:09:38.597 align:start position:0%
+in the HTML body. Let's test this out.
+ 
+
+00:09:38.597 --> 00:09:40.387 align:start position:0%
+in the HTML body. Let's test this out.
+I'm<00:09:38.697><c> going</c><00:09:38.897><c> to</c><00:09:39.097><c> refresh</c><00:09:39.497><c> this</c><00:09:39.697><c> page</c><00:09:40.097><c> and</c><00:09:40.197><c> it's</c>
+
+00:09:40.387 --> 00:09:40.397 align:start position:0%
+I'm going to refresh this page and it's
+ 
+
+00:09:40.397 --> 00:09:42.587 align:start position:0%
+I'm going to refresh this page and it's
+just<00:09:40.597><c> going</c><00:09:40.897><c> to</c><00:09:40.997><c> resubmit</c><00:09:41.697><c> the</c><00:09:41.797><c> same</c><00:09:42.097><c> form</c><00:09:42.497><c> we</c>
+
+00:09:42.587 --> 00:09:42.597 align:start position:0%
+just going to resubmit the same form we
+ 
+
+00:09:42.597 --> 00:09:44.187 align:start position:0%
+just going to resubmit the same form we
+submitted<00:09:43.097><c> before</c><00:09:43.597><c> with</c><00:09:43.697><c> the</c><00:09:43.797><c> same</c>
+
+00:09:44.187 --> 00:09:44.197 align:start position:0%
+submitted before with the same
+ 
+
+00:09:44.197 --> 00:09:46.087 align:start position:0%
+submitted before with the same
+information.<00:09:44.897><c> So</c><00:09:44.997><c> it's</c><00:09:45.097><c> just</c><00:09:45.297><c> going</c><00:09:45.497><c> to</c><00:09:45.797><c> send</c>
+
+00:09:46.087 --> 00:09:46.097 align:start position:0%
+information. So it's just going to send
+ 
+
+00:09:46.097 --> 00:09:47.987 align:start position:0%
+information. So it's just going to send
+the email<00:09:46.397><c> to</c><00:09:46.597><c> the</c><00:09:46.697><c> same</c><00:09:46.897><c> user.</c><00:09:47.397><c> So</c><00:09:47.497><c> if</c><00:09:47.697><c> we</c>
+
+00:09:47.987 --> 00:09:47.997 align:start position:0%
+the email to the same user. So if we
+ 
+
+00:09:47.997 --> 00:09:50.287 align:start position:0%
+the email to the same user. So if we
+refresh<00:09:48.397><c> the</c><00:09:48.497><c> inbox,</c><00:09:49.097><c> we</c><00:09:49.297><c> got</c><00:09:49.497><c> the</c><00:09:49.597><c> email</c><00:09:50.197><c> and</c>
+
+00:09:50.287 --> 00:09:50.297 align:start position:0%
+refresh the inbox, we got the email and
+ 
+
+00:09:50.297 --> 00:09:52.287 align:start position:0%
+refresh the inbox, we got the email and
+if<00:09:50.497><c> we</c><00:09:50.597><c> open</c><00:09:50.997><c> it</c><00:09:51.097><c> up,</c><00:09:51.497><c> we</c><00:09:51.697><c> see</c><00:09:51.897><c> that</c><00:09:51.997><c> now</c><00:09:52.197><c> we</c>
+
+00:09:52.287 --> 00:09:52.297 align:start position:0%
+if we open it up, we see that now we
+ 
+
+00:09:52.297 --> 00:09:54.787 align:start position:0%
+if we open it up, we see that now we
+have<00:09:52.497><c> a</c><00:09:52.597><c> new</c><00:09:52.797><c> tab</c><00:09:53.097><c> here</c><00:09:53.397><c> called</c><00:09:53.697><c> HTML</c><00:09:54.497><c> and</c><00:09:54.697><c> we</c>
+
+00:09:54.787 --> 00:09:54.797 align:start position:0%
+have a new tab here called HTML and we
+ 
+
+00:09:54.797 --> 00:09:57.087 align:start position:0%
+have a new tab here called HTML and we
+get<00:09:54.997><c> the</c><00:09:55.097><c> HTML</c><00:09:55.697><c> email</c><00:09:55.997><c> message.</c><00:09:56.497><c> If</c><00:09:56.697><c> we</c><00:09:56.797><c> switch</c>
+
+00:09:57.087 --> 00:09:57.097 align:start position:0%
+get the HTML email message. If we switch
+ 
+
+00:09:57.097 --> 00:09:59.187 align:start position:0%
+get the HTML email message. If we switch
+over<00:09:57.297><c> to</c><00:09:57.397><c> the</c><00:09:57.497><c> plain</c><00:09:57.897><c> text,</c><00:09:58.497><c> we</c><00:09:58.597><c> still</c><00:09:58.897><c> have</c>
+
+00:09:59.187 --> 00:09:59.197 align:start position:0%
+over to the plain text, we still have
+ 
+
+00:09:59.197 --> 00:10:01.287 align:start position:0%
+over to the plain text, we still have
+the<00:09:59.297><c> plain</c><00:09:59.697><c> text</c><00:09:59.997><c> available.</c><00:10:00.697><c> The</c><00:10:00.797><c> reason</c><00:10:01.097><c> why</c>
+
+00:10:01.287 --> 00:10:01.297 align:start position:0%
+the plain text available. The reason why
+ 
+
+00:10:01.297 --> 00:10:03.787 align:start position:0%
+the plain text available. The reason why
+we<00:10:01.497><c> are</c><00:10:01.597><c> using</c><00:10:01.997><c> both</c><00:10:02.297><c> HTML</c><00:10:02.897><c> and</c><00:10:02.997><c> text</c><00:10:03.297><c> version</c>
+
+00:10:03.787 --> 00:10:03.797 align:start position:0%
+we are using both HTML and text version
+ 
+
+00:10:03.797 --> 00:10:06.287 align:start position:0%
+we are using both HTML and text version
+in<00:10:03.897><c> code</c><00:10:04.397><c> is</c><00:10:04.697><c> that</c><00:10:04.897><c> if</c><00:10:05.097><c> an</c><00:10:05.197><c> email</c><00:10:05.497><c> client</c><00:10:06.097><c> does</c>
+
+00:10:06.287 --> 00:10:06.297 align:start position:0%
+in code is that if an email client does
+ 
+
+00:10:06.297 --> 00:10:09.087 align:start position:0%
+in code is that if an email client does
+not<00:10:06.597><c> support</c><00:10:07.097><c> HTML</c><00:10:07.797><c> for</c><00:10:08.097><c> whatever</c><00:10:08.397><c> reason,</c><00:10:08.897><c> it</c>
+
+00:10:09.087 --> 00:10:09.097 align:start position:0%
+not support HTML for whatever reason, it
+ 
+
+00:10:09.097 --> 00:10:11.388 align:start position:0%
+not support HTML for whatever reason, it
+will<00:10:09.297><c> fall</c><00:10:09.597><c> back</c><00:10:09.997><c> to</c><00:10:10.098><c> the</c><00:10:10.198><c> text</c><00:10:10.698><c> version.</c><00:10:11.298><c> We</c>
+
+00:10:11.388 --> 00:10:11.398 align:start position:0%
+will fall back to the text version. We
+ 
+
+00:10:11.398 --> 00:10:13.688 align:start position:0%
+will fall back to the text version. We
+could<00:10:11.598><c> also</c><00:10:11.998><c> move</c><00:10:12.298><c> this</c><00:10:12.598><c> into</c><00:10:12.998><c> a</c><00:10:13.098><c> view</c><00:10:13.398><c> file,</c>
+
+00:10:13.688 --> 00:10:13.698 align:start position:0%
+could also move this into a view file,
+ 
+
+00:10:13.698 --> 00:10:15.088 align:start position:0%
+could also move this into a view file,
+of<00:10:13.898><c> course,</c><00:10:14.198><c> because</c><00:10:14.498><c> we</c><00:10:14.698><c> don't</c><00:10:14.898><c> want</c><00:10:15.098><c> to</c>
+
+00:10:15.088 --> 00:10:15.098 align:start position:0%
+of course, because we don't want to
+ 
+
+00:10:15.098 --> 00:10:17.988 align:start position:0%
+of course, because we don't want to
+clutter<00:10:15.698><c> our</c><00:10:16.198><c> controllers</c><00:10:16.998><c> with</c><00:10:17.398><c> these</c><00:10:17.698><c> kind</c>
+
+00:10:17.988 --> 00:10:17.998 align:start position:0%
+clutter our controllers with these kind
+ 
+
+00:10:17.998 --> 00:10:20.088 align:start position:0%
+clutter our controllers with these kind
+of<00:10:18.098><c> data</c><00:10:18.498><c> here.</c><00:10:18.898><c> We</c><00:10:18.998><c> don't</c><00:10:19.098><c> want</c><00:10:19.298><c> HTML</c><00:10:19.798><c> in</c><00:10:19.998><c> our</c>
+
+00:10:20.088 --> 00:10:20.098 align:start position:0%
+of data here. We don't want HTML in our
+ 
+
+00:10:20.098 --> 00:10:22.488 align:start position:0%
+of data here. We don't want HTML in our
+controllers,<00:10:20.898><c> so</c><00:10:21.298><c> proper</c><00:10:21.698><c> way</c><00:10:21.898><c> would</c><00:10:22.098><c> be</c><00:10:22.298><c> to</c>
+
+00:10:22.488 --> 00:10:22.498 align:start position:0%
+controllers, so proper way would be to
+ 
+
+00:10:22.498 --> 00:10:25.088 align:start position:0%
+controllers, so proper way would be to
+move<00:10:22.798><c> this</c><00:10:23.098><c> into</c><00:10:23.598><c> view</c><00:10:23.898><c> and</c><00:10:24.098><c> then</c><00:10:24.398><c> render</c><00:10:24.898><c> it</c>
+
+00:10:25.088 --> 00:10:25.098 align:start position:0%
+move this into view and then render it
+ 
+
+00:10:25.098 --> 00:10:27.488 align:start position:0%
+move this into view and then render it
+into<00:10:25.398><c> a</c><00:10:25.498><c> string</c><00:10:25.998><c> and</c><00:10:26.198><c> pass</c><00:10:26.498><c> that</c><00:10:26.698><c> string</c><00:10:27.298><c> as</c>
+
+00:10:27.488 --> 00:10:27.498 align:start position:0%
+into a string and pass that string as
+ 
+
+00:10:27.498 --> 00:10:29.788 align:start position:0%
+into a string and pass that string as
+the<00:10:27.598><c> HTML.</c><00:10:28.298><c> You</c><00:10:28.398><c> could</c><00:10:28.598><c> have</c><00:10:28.898><c> two</c><00:10:29.098><c> view</c><00:10:29.398><c> files,</c>
+
+00:10:29.788 --> 00:10:29.798 align:start position:0%
+the HTML. You could have two view files,
+ 
+
+00:10:29.798 --> 00:10:31.788 align:start position:0%
+the HTML. You could have two view files,
+one<00:10:30.098><c> for</c><00:10:30.298><c> the</c><00:10:30.398><c> text</c><00:10:30.698><c> version</c><00:10:31.098><c> of</c><00:10:31.298><c> the</c><00:10:31.398><c> email</c>
+
+00:10:31.788 --> 00:10:31.798 align:start position:0%
+one for the text version of the email
+ 
+
+00:10:31.798 --> 00:10:33.688 align:start position:0%
+one for the text version of the email
+and<00:10:31.898><c> one</c><00:10:32.198><c> for</c><00:10:32.398><c> the</c><00:10:32.498><c> HTML</c><00:10:33.098><c> version,</c><00:10:33.498><c> so</c><00:10:33.598><c> you</c>
+
+00:10:33.688 --> 00:10:33.698 align:start position:0%
+and one for the HTML version, so you
+ 
+
+00:10:33.698 --> 00:10:35.588 align:start position:0%
+and one for the HTML version, so you
+could<00:10:33.898><c> send</c><00:10:34.198><c> both</c><00:10:34.698><c> or</c><00:10:34.798><c> you</c><00:10:34.898><c> could</c><00:10:35.198><c> simply</c>
+
+00:10:35.588 --> 00:10:35.598 align:start position:0%
+could send both or you could simply
+ 
+
+00:10:35.598 --> 00:10:38.288 align:start position:0%
+could send both or you could simply
+parse<00:10:35.998><c> the</c><00:10:36.098><c> HTML</c><00:10:36.598><c> version</c><00:10:37.098><c> and</c><00:10:37.298><c> extract</c><00:10:37.998><c> only</c>
+
+00:10:38.288 --> 00:10:38.298 align:start position:0%
+parse the HTML version and extract only
+ 
+
+00:10:38.298 --> 00:10:40.588 align:start position:0%
+parse the HTML version and extract only
+the<00:10:38.498><c> text</c><00:10:38.898><c> out</c><00:10:38.998><c> of</c><00:10:39.098><c> it</c><00:10:39.398><c> and</c><00:10:39.598><c> then</c><00:10:39.698><c> send</c><00:10:40.098><c> that.</c>
+
+00:10:40.588 --> 00:10:40.598 align:start position:0%
+the text out of it and then send that.
+ 
+
+00:10:40.598 --> 00:10:42.488 align:start position:0%
+the text out of it and then send that.
+We<00:10:40.698><c> haven't</c><00:10:40.998><c> covered</c><00:10:41.398><c> templating</c><00:10:41.998><c> engines</c>
+
+00:10:42.488 --> 00:10:42.498 align:start position:0%
+We haven't covered templating engines
+ 
+
+00:10:42.498 --> 00:10:44.488 align:start position:0%
+We haven't covered templating engines
+and<00:10:42.798><c> Twig</c><00:10:43.098><c> here,</c><00:10:43.398><c> so</c><00:10:43.698><c> I'm</c><00:10:43.798><c> not</c><00:10:43.998><c> going</c><00:10:44.198><c> to</c><00:10:44.298><c> be</c>
+
+00:10:44.488 --> 00:10:44.498 align:start position:0%
+and Twig here, so I'm not going to be
+ 
+
+00:10:44.498 --> 00:10:46.488 align:start position:0%
+and Twig here, so I'm not going to be
+covering<00:10:44.898><c> templated</c><00:10:45.598><c> email,</c><00:10:46.098><c> but</c><00:10:46.298><c> it</c><00:10:46.298><c> could</c>
+
+00:10:46.488 --> 00:10:46.498 align:start position:0%
+covering templated email, but it could
+ 
+
+00:10:46.498 --> 00:10:48.388 align:start position:0%
+covering templated email, but it could
+be<00:10:46.598><c> a</c><00:10:46.698><c> good</c><00:10:46.898><c> exercise</c><00:10:47.398><c> for</c><00:10:47.598><c> you</c><00:10:47.698><c> to</c><00:10:47.898><c> look</c><00:10:48.098><c> into</c>
+
+00:10:48.388 --> 00:10:48.398 align:start position:0%
+be a good exercise for you to look into
+ 
+
+00:10:48.398 --> 00:10:50.788 align:start position:0%
+be a good exercise for you to look into
+sending<00:10:48.898><c> templated</c><00:10:49.398><c> emails</c><00:10:49.898><c> and</c><00:10:50.198><c> what</c><00:10:50.398><c> Twig</c>
+
+00:10:50.788 --> 00:10:50.798 align:start position:0%
+sending templated emails and what Twig
+ 
+
+00:10:50.798 --> 00:10:52.888 align:start position:0%
+sending templated emails and what Twig
+is<00:10:51.098><c> and</c><00:10:51.298><c> what</c><00:10:51.498><c> the</c><00:10:51.598><c> templating</c><00:10:52.198><c> engines</c><00:10:52.698><c> are</c>
+
+00:10:52.888 --> 00:10:52.898 align:start position:0%
+is and what the templating engines are
+ 
+
+00:10:52.898 --> 00:10:54.488 align:start position:0%
+is and what the templating engines are
+and<00:10:53.098><c> so</c><00:10:53.298><c> on.</c><00:10:53.598><c> We</c><00:10:53.698><c> might</c><00:10:53.998><c> cover</c><00:10:54.298><c> some</c>
+
+00:10:54.488 --> 00:10:54.498 align:start position:0%
+and so on. We might cover some
+ 
+
+00:10:54.498 --> 00:10:56.988 align:start position:0%
+and so on. We might cover some
+templating<00:10:55.098><c> engines</c><00:10:55.698><c> like</c><00:10:55.898><c> Blade</c><00:10:56.498><c> in</c><00:10:56.698><c> this</c>
+
+00:10:56.988 --> 00:10:56.998 align:start position:0%
+templating engines like Blade in this
+ 
+
+00:10:56.998 --> 00:10:59.088 align:start position:0%
+templating engines like Blade in this
+series<00:10:57.598><c> later</c><00:10:57.898><c> in</c><00:10:57.998><c> the</c><00:10:58.098><c> course.</c><00:10:58.698><c> So</c><00:10:58.898><c> we'll</c>
+
+00:10:59.088 --> 00:10:59.098 align:start position:0%
+series later in the course. So we'll
+ 
+
+00:10:59.098 --> 00:11:01.388 align:start position:0%
+series later in the course. So we'll
+leave<00:10:59.298><c> this</c><00:10:59.598><c> as</c><00:10:59.798><c> is</c><00:11:00.198><c> for</c><00:11:00.298><c> now.</c><00:11:00.798><c> We</c><00:11:00.898><c> could</c><00:11:01.098><c> send</c>
+
+00:11:01.388 --> 00:11:01.398 align:start position:0%
+leave this as is for now. We could send
+ 
+
+00:11:01.398 --> 00:11:03.288 align:start position:0%
+leave this as is for now. We could send
+emails<00:11:01.898><c> with</c><00:11:01.998><c> attachments</c><00:11:02.698><c> as</c><00:11:02.998><c> well.</c><00:11:03.198><c> We</c>
+
+00:11:03.288 --> 00:11:03.298 align:start position:0%
+emails with attachments as well. We
+ 
+
+00:11:03.298 --> 00:11:05.988 align:start position:0%
+emails with attachments as well. We
+could<00:11:03.498><c> attach</c><00:11:03.898><c> content</c><00:11:04.698><c> or</c><00:11:04.898><c> attach</c><00:11:05.498><c> files</c>
+
+00:11:05.988 --> 00:11:05.998 align:start position:0%
+could attach content or attach files
+ 
+
+00:11:05.998 --> 00:11:07.888 align:start position:0%
+could attach content or attach files
+from<00:11:06.298><c> a</c><00:11:06.298><c> given</c><00:11:06.698><c> path.</c><00:11:07.298><c> We</c><00:11:07.498><c> could</c><00:11:07.598><c> chain</c>
+
+00:11:07.888 --> 00:11:07.898 align:start position:0%
+from a given path. We could chain
+ 
+
+00:11:07.898 --> 00:11:10.188 align:start position:0%
+from a given path. We could chain
+another<00:11:08.198><c> method</c><00:11:08.598><c> here</c><00:11:08.898><c> called</c><00:11:09.198><c> attach</c><00:11:09.898><c> and</c><00:11:10.098><c> as</c>
+
+00:11:10.188 --> 00:11:10.198 align:start position:0%
+another method here called attach and as
+ 
+
+00:11:10.198 --> 00:11:12.488 align:start position:0%
+another method here called attach and as
+you<00:11:10.298><c> can</c><00:11:10.498><c> see,</c><00:11:10.698><c> we</c><00:11:10.798><c> can</c><00:11:10.998><c> attach</c><00:11:11.498><c> from</c><00:11:11.798><c> path</c><00:11:12.298><c> and</c>
+
+00:11:12.488 --> 00:11:12.498 align:start position:0%
+you can see, we can attach from path and
+ 
+
+00:11:12.498 --> 00:11:14.588 align:start position:0%
+you can see, we can attach from path and
+we<00:11:12.598><c> can</c><00:11:12.798><c> attach</c><00:11:13.198><c> part</c><00:11:13.698><c> or</c><00:11:13.798><c> we</c><00:11:13.898><c> can</c><00:11:14.098><c> simply</c><00:11:14.398><c> just</c>
+
+00:11:14.588 --> 00:11:14.598 align:start position:0%
+we can attach part or we can simply just
+ 
+
+00:11:14.598 --> 00:11:17.388 align:start position:0%
+we can attach part or we can simply just
+attach<00:11:15.298><c> from</c><00:11:15.598><c> a</c><00:11:15.698><c> resource</c><00:11:16.398><c> or</c><00:11:16.498><c> a</c><00:11:16.598><c> content.</c><00:11:17.298><c> In</c>
+
+00:11:17.388 --> 00:11:17.398 align:start position:0%
+attach from a resource or a content. In
+ 
+
+00:11:17.398 --> 00:11:18.788 align:start position:0%
+attach from a resource or a content. In
+this<00:11:17.498><c> case,</c><00:11:17.798><c> we'll</c><00:11:17.898><c> just</c><00:11:18.098><c> attach</c><00:11:18.498><c> some</c><00:11:18.698><c> kind</c>
+
+00:11:18.788 --> 00:11:18.798 align:start position:0%
+this case, we'll just attach some kind
+ 
+
+00:11:18.798 --> 00:11:21.588 align:start position:0%
+this case, we'll just attach some kind
+of<00:11:18.898><c> content,</c><00:11:19.498><c> so</c><00:11:19.598><c> we'll</c><00:11:19.798><c> say</c><00:11:20.298><c> hello</c><00:11:20.798><c> world</c><00:11:21.498><c> and</c>
+
+00:11:21.588 --> 00:11:21.598 align:start position:0%
+of content, so we'll say hello world and
+ 
+
+00:11:21.598 --> 00:11:24.188 align:start position:0%
+of content, so we'll say hello world and
+we'll<00:11:21.798><c> call</c><00:11:22.198><c> it</c><00:11:22.498><c> welcome.txt</c>
+
+00:11:24.188 --> 00:11:24.198 align:start position:0%
+we'll call it welcome.txt
+ 
+
+00:11:24.198 --> 00:11:26.088 align:start position:0%
+we'll call it welcome.txt
+and<00:11:24.298><c> let's</c><00:11:24.598><c> test</c><00:11:24.798><c> this</c><00:11:24.998><c> out</c><00:11:25.198><c> quick.</c><00:11:25.898><c> We'll</c>
+
+00:11:26.088 --> 00:11:26.098 align:start position:0%
+and let's test this out quick. We'll
+ 
+
+00:11:26.098 --> 00:11:27.888 align:start position:0%
+and let's test this out quick. We'll
+refresh<00:11:26.598><c> the</c><00:11:26.698><c> page</c><00:11:27.098><c> again.</c><00:11:27.398><c> It's</c><00:11:27.598><c> going</c><00:11:27.798><c> to</c>
+
+00:11:27.888 --> 00:11:27.898 align:start position:0%
+refresh the page again. It's going to
+ 
+
+00:11:27.898 --> 00:11:30.088 align:start position:0%
+refresh the page again. It's going to
+resubmit<00:11:28.498><c> the</c><00:11:28.598><c> same</c><00:11:28.998><c> form</c><00:11:29.598><c> with</c><00:11:29.698><c> the</c><00:11:29.798><c> same</c>
+
+00:11:30.088 --> 00:11:30.098 align:start position:0%
+resubmit the same form with the same
+ 
+
+00:11:30.098 --> 00:11:32.688 align:start position:0%
+resubmit the same form with the same
+values.<00:11:30.898><c> We</c><00:11:31.098><c> go</c><00:11:31.298><c> here,</c><00:11:31.598><c> refresh</c><00:11:31.998><c> the</c><00:11:32.098><c> inbox,</c>
+
+00:11:32.688 --> 00:11:32.698 align:start position:0%
+values. We go here, refresh the inbox,
+ 
+
+00:11:32.698 --> 00:11:34.888 align:start position:0%
+values. We go here, refresh the inbox,
+we<00:11:32.898><c> got</c><00:11:33.098><c> the</c><00:11:33.298><c> email</c><00:11:33.898><c> and</c><00:11:33.998><c> if</c><00:11:34.198><c> we</c><00:11:34.298><c> switch</c><00:11:34.698><c> over</c>
+
+00:11:34.888 --> 00:11:34.898 align:start position:0%
+we got the email and if we switch over
+ 
+
+00:11:34.898 --> 00:11:37.288 align:start position:0%
+we got the email and if we switch over
+to<00:11:34.998><c> the</c><00:11:35.098><c> mime,</c><00:11:35.598><c> we</c><00:11:35.798><c> have</c><00:11:36.098><c> that</c><00:11:36.398><c> attachment</c>
+
+00:11:37.288 --> 00:11:37.298 align:start position:0%
+to the mime, we have that attachment
+ 
+
+00:11:37.298 --> 00:11:39.288 align:start position:0%
+to the mime, we have that attachment
+right<00:11:37.498><c> here.</c><00:11:38.098><c> Now</c><00:11:38.398><c> let's</c><00:11:38.598><c> clean</c><00:11:38.898><c> this</c><00:11:39.098><c> up</c><00:11:39.298><c> a</c>
+
+00:11:39.288 --> 00:11:39.298 align:start position:0%
+right here. Now let's clean this up a
+ 
+
+00:11:39.298 --> 00:11:41.188 align:start position:0%
+right here. Now let's clean this up a
+little<00:11:39.598><c> bit.</c><00:11:39.798><c> As</c><00:11:39.898><c> I</c><00:11:39.998><c> mentioned,</c><00:11:40.798><c> the</c><00:11:40.898><c> proper</c>
+
+00:11:41.188 --> 00:11:41.198 align:start position:0%
+little bit. As I mentioned, the proper
+ 
+
+00:11:41.198 --> 00:11:43.088 align:start position:0%
+little bit. As I mentioned, the proper
+way<00:11:41.398><c> would</c><00:11:41.598><c> be</c><00:11:41.698><c> to</c><00:11:41.898><c> move</c><00:11:42.198><c> this</c><00:11:42.498><c> into</c><00:11:42.698><c> the</c><00:11:42.898><c> view</c>
+
+00:11:43.088 --> 00:11:43.098 align:start position:0%
+way would be to move this into the view
+ 
+
+00:11:43.098 --> 00:11:45.388 align:start position:0%
+way would be to move this into the view
+files<00:11:43.798><c> and</c><00:11:44.098><c> then</c><00:11:44.298><c> render</c><00:11:44.698><c> the</c><00:11:44.798><c> view</c><00:11:45.098><c> files</c>
+
+00:11:45.388 --> 00:11:45.398 align:start position:0%
+files and then render the view files
+ 
+
+00:11:45.398 --> 00:11:47.988 align:start position:0%
+files and then render the view files
+into<00:11:45.698><c> strings</c><00:11:46.398><c> and</c><00:11:46.598><c> use</c><00:11:46.798><c> that</c><00:11:47.298><c> to</c><00:11:47.498><c> pass</c><00:11:47.798><c> in</c>
+
+00:11:47.988 --> 00:11:47.998 align:start position:0%
+into strings and use that to pass in
+ 
+
+00:11:47.998 --> 00:11:49.788 align:start position:0%
+into strings and use that to pass in
+here.<00:11:48.498><c> Now</c><00:11:48.598><c> I'm</c><00:11:48.698><c> not</c><00:11:48.898><c> going</c><00:11:49.098><c> to</c><00:11:49.198><c> do</c><00:11:49.498><c> that</c><00:11:49.698><c> in</c>
+
+00:11:49.788 --> 00:11:49.798 align:start position:0%
+here. Now I'm not going to do that in
+ 
+
+00:11:49.798 --> 00:11:51.988 align:start position:0%
+here. Now I'm not going to do that in
+this<00:11:49.998><c> lesson,</c><00:11:50.698><c> but</c><00:11:50.798><c> you</c><00:11:50.898><c> can</c><00:11:51.098><c> do</c><00:11:51.298><c> that</c><00:11:51.698><c> as</c><00:11:51.898><c> an</c>
+
+00:11:51.988 --> 00:11:51.998 align:start position:0%
+this lesson, but you can do that as an
+ 
+
+00:11:51.998 --> 00:11:54.088 align:start position:0%
+this lesson, but you can do that as an
+exercise<00:11:52.698><c> if</c><00:11:52.798><c> you</c><00:11:52.898><c> want</c><00:11:53.098><c> to.</c><00:11:53.398><c> What</c><00:11:53.598><c> I</c><00:11:53.698><c> want</c><00:11:53.998><c> to</c>
+
+00:11:54.088 --> 00:11:54.098 align:start position:0%
+exercise if you want to. What I want to
+ 
+
+00:11:54.098 --> 00:11:56.688 align:start position:0%
+exercise if you want to. What I want to
+clean<00:11:54.498><c> up</c><00:11:54.798><c> is</c><00:11:55.198><c> this</c><00:11:55.398><c> part</c><00:11:55.898><c> right</c><00:11:56.098><c> here.</c><00:11:56.498><c> We're</c>
+
+00:11:56.688 --> 00:11:56.698 align:start position:0%
+clean up is this part right here. We're
+ 
+
+00:11:56.698 --> 00:11:59.388 align:start position:0%
+clean up is this part right here. We're
+hard<00:11:56.898><c> coding</c><00:11:57.398><c> the</c><00:11:57.498><c> DSN</c><00:11:58.098><c> string</c><00:11:58.698><c> in</c><00:11:58.798><c> here</c><00:11:59.298><c> and</c>
+
+00:11:59.388 --> 00:11:59.398 align:start position:0%
+hard coding the DSN string in here and
+ 
+
+00:11:59.398 --> 00:12:01.488 align:start position:0%
+hard coding the DSN string in here and
+that's<00:11:59.598><c> not</c><00:11:59.798><c> the</c><00:11:59.898><c> right</c><00:12:00.198><c> way.</c><00:12:00.698><c> We</c><00:12:00.798><c> want</c><00:12:00.998><c> to</c><00:12:01.198><c> get</c>
+
+00:12:01.488 --> 00:12:01.498 align:start position:0%
+that's not the right way. We want to get
+ 
+
+00:12:01.498 --> 00:12:03.288 align:start position:0%
+that's not the right way. We want to get
+that<00:12:01.798><c> from</c><00:12:01.898><c> the</c><00:12:02.098><c> environment</c><00:12:02.598><c> variable.</c><00:12:03.198><c> We</c>
+
+00:12:03.288 --> 00:12:03.298 align:start position:0%
+that from the environment variable. We
+ 
+
+00:12:03.298 --> 00:12:05.788 align:start position:0%
+that from the environment variable. We
+need<00:12:03.498><c> to</c><00:12:03.598><c> take</c><00:12:03.998><c> this</c><00:12:04.398><c> and</c><00:12:04.598><c> put</c><00:12:04.898><c> it</c><00:12:05.198><c> into</c><00:12:05.698><c> an</c>
+
+00:12:05.788 --> 00:12:05.798 align:start position:0%
+need to take this and put it into an
+ 
+
+00:12:05.798 --> 00:12:08.388 align:start position:0%
+need to take this and put it into an
+environment<00:12:06.298><c> variable</c><00:12:06.798><c> in</c><00:12:06.998><c> our</c><00:12:07.298><c> ENV</c><00:12:07.698><c> file.</c><00:12:08.298><c> So</c>
+
+00:12:08.388 --> 00:12:08.398 align:start position:0%
+environment variable in our ENV file. So
+ 
+
+00:12:08.398 --> 00:12:10.988 align:start position:0%
+environment variable in our ENV file. So
+we'll<00:12:08.598><c> open</c><00:12:08.898><c> the</c><00:12:08.998><c> ENV</c><00:12:09.398><c> file</c><00:12:09.898><c> and</c><00:12:10.098><c> we'll</c><00:12:10.198><c> create</c>
+
+00:12:10.988 --> 00:12:10.998 align:start position:0%
+we'll open the ENV file and we'll create
+ 
+
+00:12:10.998 --> 00:12:14.189 align:start position:0%
+we'll open the ENV file and we'll create
+mailer<00:12:11.598><c> DSN</c><00:12:12.298><c> and</c><00:12:12.498><c> set</c><00:12:12.698><c> that</c><00:12:13.298><c> to</c><00:12:13.398><c> that</c><00:12:13.599><c> value.</c>
+
+00:12:14.189 --> 00:12:14.199 align:start position:0%
+mailer DSN and set that to that value.
+ 
+
+00:12:14.199 --> 00:12:17.189 align:start position:0%
+mailer DSN and set that to that value.
+So<00:12:14.299><c> then</c><00:12:14.599><c> we</c><00:12:14.699><c> can</c><00:12:14.999><c> load</c><00:12:15.299><c> the</c><00:12:15.399><c> mailer</c><00:12:15.999><c> DSN</c><00:12:16.899><c> from</c>
+
+00:12:17.189 --> 00:12:17.199 align:start position:0%
+So then we can load the mailer DSN from
+ 
+
+00:12:17.199 --> 00:12:19.789 align:start position:0%
+So then we can load the mailer DSN from
+the<00:12:17.499><c> ENV</c><00:12:18.099><c> super</c><00:12:18.399><c> global,</c><00:12:18.799><c> right?</c><00:12:19.099><c> So</c><00:12:19.299><c> we'll</c><00:12:19.399><c> do</c>
+
+00:12:19.789 --> 00:12:19.799 align:start position:0%
+the ENV super global, right? So we'll do
+ 
+
+00:12:19.799 --> 00:12:23.089 align:start position:0%
+the ENV super global, right? So we'll do
+ENV<00:12:20.499><c> mailer</c><00:12:21.299><c> DSN</c><00:12:22.099><c> and</c><00:12:22.299><c> we</c><00:12:22.399><c> can</c><00:12:22.599><c> get</c><00:12:22.799><c> rid</c><00:12:22.999><c> of</c>
+
+00:12:23.089 --> 00:12:23.099 align:start position:0%
+ENV mailer DSN and we can get rid of
+ 
+
+00:12:23.099 --> 00:12:24.789 align:start position:0%
+ENV mailer DSN and we can get rid of
+that<00:12:23.499><c> and</c><00:12:23.599><c> let's</c><00:12:23.799><c> make</c><00:12:23.999><c> sure</c><00:12:24.199><c> that</c><00:12:24.399><c> everything</c>
+
+00:12:24.789 --> 00:12:24.799 align:start position:0%
+that and let's make sure that everything
+ 
+
+00:12:24.799 --> 00:12:26.989 align:start position:0%
+that and let's make sure that everything
+still<00:12:25.099><c> works.</c><00:12:25.599><c> So</c><00:12:25.899><c> we'll</c><00:12:26.099><c> refresh</c><00:12:26.499><c> the</c><00:12:26.599><c> page</c>
+
+00:12:26.989 --> 00:12:26.999 align:start position:0%
+still works. So we'll refresh the page
+ 
+
+00:12:26.999 --> 00:12:29.389 align:start position:0%
+still works. So we'll refresh the page
+here,<00:12:27.499><c> resubmitting</c><00:12:28.099><c> the</c><00:12:28.199><c> same</c><00:12:28.499><c> form</c><00:12:28.999><c> and</c><00:12:29.199><c> we</c>
+
+00:12:29.389 --> 00:12:29.399 align:start position:0%
+here, resubmitting the same form and we
+ 
+
+00:12:29.399 --> 00:12:31.089 align:start position:0%
+here, resubmitting the same form and we
+got<00:12:29.599><c> the</c><00:12:29.699><c> email.</c><00:12:30.299><c> Everything</c><00:12:30.699><c> is</c><00:12:30.899><c> looking</c>
+
+00:12:31.089 --> 00:12:31.099 align:start position:0%
+got the email. Everything is looking
+ 
+
+00:12:31.099 --> 00:12:33.089 align:start position:0%
+got the email. Everything is looking
+good.<00:12:31.699><c> Uh</c><00:12:31.799><c> that</c><00:12:31.999><c> one</c><00:12:32.199><c> thing</c><00:12:32.399><c> that</c><00:12:32.499><c> is</c><00:12:32.699><c> annoying</c>
+
+00:12:33.089 --> 00:12:33.099 align:start position:0%
+good. Uh that one thing that is annoying
+ 
+
+00:12:33.099 --> 00:12:35.189 align:start position:0%
+good. Uh that one thing that is annoying
+me,<00:12:33.299><c> it's</c><00:12:33.499><c> missing</c><00:12:33.899><c> a</c><00:12:34.099><c> space</c><00:12:34.499><c> here.</c><00:12:34.799><c> So</c><00:12:34.899><c> let's</c>
+
+00:12:35.189 --> 00:12:35.199 align:start position:0%
+me, it's missing a space here. So let's
+ 
+
+00:12:35.199 --> 00:12:37.789 align:start position:0%
+me, it's missing a space here. So let's
+do<00:12:35.399><c> that</c><00:12:35.599><c> quick.</c><00:12:36.199><c> Refresh</c><00:12:36.599><c> the</c><00:12:36.699><c> page</c><00:12:37.599><c> and</c>
+
+00:12:37.789 --> 00:12:37.799 align:start position:0%
+do that quick. Refresh the page and
+ 
+
+00:12:37.799 --> 00:12:39.489 align:start position:0%
+do that quick. Refresh the page and
+looks<00:12:37.999><c> much</c><00:12:38.199><c> better.</c><00:12:38.499><c> The</c><00:12:38.599><c> next</c><00:12:38.899><c> improvement</c>
+
+00:12:39.489 --> 00:12:39.499 align:start position:0%
+looks much better. The next improvement
+ 
+
+00:12:39.499 --> 00:12:42.089 align:start position:0%
+looks much better. The next improvement
+that<00:12:39.699><c> I</c><00:12:39.799><c> want</c><00:12:40.099><c> to</c><00:12:40.199><c> do</c><00:12:40.499><c> is</c><00:12:40.899><c> that</c><00:12:41.299><c> this</c><00:12:41.499><c> transport</c>
+
+00:12:42.089 --> 00:12:42.099 align:start position:0%
+that I want to do is that this transport
+ 
+
+00:12:42.099 --> 00:12:44.789 align:start position:0%
+that I want to do is that this transport
+object<00:12:42.499><c> here</c><00:12:42.999><c> and</c><00:12:43.199><c> the</c><00:12:43.299><c> mailer</c><00:12:43.699><c> service</c><00:12:44.199><c> class</c>
+
+00:12:44.789 --> 00:12:44.799 align:start position:0%
+object here and the mailer service class
+ 
+
+00:12:44.799 --> 00:12:46.689 align:start position:0%
+object here and the mailer service class
+kind<00:12:44.999><c> of</c><00:12:45.099><c> looks</c><00:12:45.399><c> out</c><00:12:45.499><c> of</c><00:12:45.699><c> place.</c><00:12:46.299><c> We</c><00:12:46.399><c> talked</c>
+
+00:12:46.689 --> 00:12:46.699 align:start position:0%
+kind of looks out of place. We talked
+ 
+
+00:12:46.699 --> 00:12:48.689 align:start position:0%
+kind of looks out of place. We talked
+about<00:12:47.099><c> the</c><00:12:47.199><c> dependency</c><00:12:47.899><c> injection</c><00:12:48.599><c> and</c>
+
+00:12:48.689 --> 00:12:48.699 align:start position:0%
+about the dependency injection and
+ 
+
+00:12:48.699 --> 00:12:50.689 align:start position:0%
+about the dependency injection and
+dependency<00:12:49.199><c> injection</c><00:12:49.699><c> containers</c><00:12:50.399><c> in</c><00:12:50.499><c> this</c>
+
+00:12:50.689 --> 00:12:50.699 align:start position:0%
+dependency injection containers in this
+ 
+
+00:12:50.699 --> 00:12:52.889 align:start position:0%
+dependency injection containers in this
+series<00:12:51.399><c> and</c><00:12:51.499><c> this</c><00:12:51.599><c> kind</c><00:12:51.899><c> of</c><00:12:51.999><c> doesn't</c><00:12:52.399><c> follow</c>
+
+00:12:52.889 --> 00:12:52.899 align:start position:0%
+series and this kind of doesn't follow
+ 
+
+00:12:52.899 --> 00:12:54.689 align:start position:0%
+series and this kind of doesn't follow
+that.<00:12:53.299><c> Wouldn't</c><00:12:53.599><c> it</c><00:12:53.599><c> be</c><00:12:53.799><c> awesome</c><00:12:54.199><c> if</c><00:12:54.299><c> we</c><00:12:54.399><c> were</c>
+
+00:12:54.689 --> 00:12:54.699 align:start position:0%
+that. Wouldn't it be awesome if we were
+ 
+
+00:12:54.699 --> 00:12:57.189 align:start position:0%
+that. Wouldn't it be awesome if we were
+able<00:12:54.999><c> to</c><00:12:55.199><c> get</c><00:12:55.399><c> rid</c><00:12:55.599><c> of</c><00:12:55.699><c> this</c><00:12:56.299><c> and</c><00:12:56.499><c> instead</c><00:12:56.999><c> do</c>
+
+00:12:57.189 --> 00:12:57.199 align:start position:0%
+able to get rid of this and instead do
+ 
+
+00:12:57.199 --> 00:13:00.289 align:start position:0%
+able to get rid of this and instead do
+something<00:12:57.599><c> like</c><00:12:58.399><c> this</c><00:12:58.799><c> mailer</c><00:12:59.599><c> send</c><00:13:00.099><c> and</c>
+
+00:13:00.289 --> 00:13:00.299 align:start position:0%
+something like this mailer send and
+ 
+
+00:13:00.299 --> 00:13:02.389 align:start position:0%
+something like this mailer send and
+accept<00:13:00.799><c> the</c><00:13:00.899><c> mailer</c><00:13:01.399><c> object</c><00:13:01.999><c> or</c><00:13:02.099><c> mailer</c>
+
+00:13:02.389 --> 00:13:02.399 align:start position:0%
+accept the mailer object or mailer
+ 
+
+00:13:02.399 --> 00:13:04.689 align:start position:0%
+accept the mailer object or mailer
+service<00:13:03.399><c> through</c><00:13:03.599><c> constructor.</c><00:13:04.599><c> So</c>
+
+00:13:04.689 --> 00:13:04.699 align:start position:0%
+service through constructor. So
+ 
+
+00:13:04.699 --> 00:13:06.889 align:start position:0%
+service through constructor. So
+something<00:13:05.099><c> like</c><00:13:05.299><c> construct</c><00:13:06.199><c> and</c><00:13:06.299><c> accept</c><00:13:06.799><c> the</c>
+
+00:13:06.889 --> 00:13:06.899 align:start position:0%
+something like construct and accept the
+ 
+
+00:13:06.899 --> 00:13:08.989 align:start position:0%
+something like construct and accept the
+mailer<00:13:07.499><c> object</c><00:13:07.999><c> here.</c><00:13:08.499><c> If</c><00:13:08.699><c> you</c><00:13:08.799><c> need</c><00:13:08.899><c> a</c>
+
+00:13:08.989 --> 00:13:08.999 align:start position:0%
+mailer object here. If you need a
+ 
+
+00:13:08.999 --> 00:13:10.989 align:start position:0%
+mailer object here. If you need a
+refresher<00:13:09.599><c> on</c><00:13:09.799><c> the</c><00:13:09.999><c> dependency</c><00:13:10.499><c> injection</c>
+
+00:13:10.989 --> 00:13:10.999 align:start position:0%
+refresher on the dependency injection
+ 
+
+00:13:10.999 --> 00:13:13.089 align:start position:0%
+refresher on the dependency injection
+and<00:13:11.099><c> dependency</c><00:13:11.599><c> injection</c><00:13:11.999><c> containers,</c><00:13:12.999><c> I'm</c>
+
+00:13:13.089 --> 00:13:13.099 align:start position:0%
+and dependency injection containers, I'm
+ 
+
+00:13:13.099 --> 00:13:14.289 align:start position:0%
+and dependency injection containers, I'm
+going<00:13:13.299><c> to</c><00:13:13.399><c> leave</c><00:13:13.599><c> the</c><00:13:13.799><c> links</c><00:13:14.199><c> in</c><00:13:14.299><c> the</c>
+
+00:13:14.289 --> 00:13:14.299 align:start position:0%
+going to leave the links in the
+ 
+
+00:13:14.299 --> 00:13:16.189 align:start position:0%
+going to leave the links in the
+description<00:13:14.899><c> to</c><00:13:15.099><c> those</c><00:13:15.399><c> lessons</c><00:13:15.899><c> that</c><00:13:15.999><c> you</c>
+
+00:13:16.189 --> 00:13:16.199 align:start position:0%
+description to those lessons that you
+ 
+
+00:13:16.199 --> 00:13:18.289 align:start position:0%
+description to those lessons that you
+can<00:13:16.399><c> watch</c><00:13:16.999><c> which</c><00:13:17.299><c> we</c><00:13:17.399><c> covered</c><00:13:17.899><c> in</c><00:13:18.099><c> this</c>
+
+00:13:18.289 --> 00:13:18.299 align:start position:0%
+can watch which we covered in this
+ 
+
+00:13:18.299 --> 00:13:20.489 align:start position:0%
+can watch which we covered in this
+series.<00:13:18.999><c> Now</c><00:13:19.199><c> if</c><00:13:19.299><c> we</c><00:13:19.399><c> inspect</c><00:13:19.899><c> the</c><00:13:19.999><c> mailer</c>
+
+00:13:20.489 --> 00:13:20.499 align:start position:0%
+series. Now if we inspect the mailer
+ 
+
+00:13:20.499 --> 00:13:22.389 align:start position:0%
+series. Now if we inspect the mailer
+class,<00:13:20.799><c> we</c><00:13:20.999><c> see</c><00:13:21.099><c> that</c><00:13:21.299><c> it</c><00:13:21.399><c> implements</c><00:13:22.099><c> mailer</c>
+
+00:13:22.389 --> 00:13:22.399 align:start position:0%
+class, we see that it implements mailer
+ 
+
+00:13:22.399 --> 00:13:23.989 align:start position:0%
+class, we see that it implements mailer
+interface.<00:13:23.099><c> So</c><00:13:23.299><c> we</c><00:13:23.399><c> don't</c><00:13:23.599><c> need</c><00:13:23.699><c> to</c><00:13:23.799><c> be</c>
+
+00:13:23.989 --> 00:13:23.999 align:start position:0%
+interface. So we don't need to be
+ 
+
+00:13:23.999 --> 00:13:26.089 align:start position:0%
+interface. So we don't need to be
+specific<00:13:24.699><c> here</c><00:13:24.899><c> and</c><00:13:25.099><c> we</c><00:13:25.199><c> don't</c><00:13:25.299><c> need</c><00:13:25.499><c> to</c><00:13:25.699><c> use</c><00:13:25.999><c> a</c>
+
+00:13:26.089 --> 00:13:26.099 align:start position:0%
+specific here and we don't need to use a
+ 
+
+00:13:26.099 --> 00:13:28.489 align:start position:0%
+specific here and we don't need to use a
+concrete<00:13:26.699><c> class.</c><00:13:27.099><c> We</c><00:13:27.199><c> can</c><00:13:27.399><c> simply</c><00:13:27.899><c> expect</c>
+
+00:13:28.489 --> 00:13:28.499 align:start position:0%
+concrete class. We can simply expect
+ 
+
+00:13:28.499 --> 00:13:30.789 align:start position:0%
+concrete class. We can simply expect
+some<00:13:28.799><c> sort</c><00:13:29.099><c> of</c><00:13:29.299><c> implementation</c><00:13:30.299><c> of</c><00:13:30.499><c> mailer</c>
+
+00:13:30.789 --> 00:13:30.799 align:start position:0%
+some sort of implementation of mailer
+ 
+
+00:13:30.799 --> 00:13:32.789 align:start position:0%
+some sort of implementation of mailer
+interface<00:13:31.499><c> and</c><00:13:31.599><c> we</c><00:13:31.699><c> covered</c><00:13:32.099><c> that</c><00:13:32.299><c> as</c><00:13:32.499><c> well</c><00:13:32.699><c> in</c>
+
+00:13:32.789 --> 00:13:32.799 align:start position:0%
+interface and we covered that as well in
+ 
+
+00:13:32.799 --> 00:13:34.389 align:start position:0%
+interface and we covered that as well in
+this<00:13:32.999><c> series.</c><00:13:33.399><c> So</c><00:13:33.499><c> if</c><00:13:33.599><c> you've</c><00:13:33.799><c> been</c><00:13:33.899><c> following</c>
+
+00:13:34.389 --> 00:13:34.399 align:start position:0%
+this series. So if you've been following
+ 
+
+00:13:34.399 --> 00:13:36.489 align:start position:0%
+this series. So if you've been following
+along,<00:13:34.899><c> this</c><00:13:35.099><c> should</c><00:13:35.299><c> be</c><00:13:35.399><c> familiar.</c><00:13:36.099><c> Now</c><00:13:36.299><c> this</c>
+
+00:13:36.489 --> 00:13:36.499 align:start position:0%
+along, this should be familiar. Now this
+ 
+
+00:13:36.499 --> 00:13:38.989 align:start position:0%
+along, this should be familiar. Now this
+of<00:13:36.699><c> course</c><00:13:37.099><c> is</c><00:13:37.299><c> not</c><00:13:37.499><c> going</c><00:13:37.799><c> to</c><00:13:37.899><c> work</c><00:13:38.399><c> because</c>
+
+00:13:38.989 --> 00:13:38.999 align:start position:0%
+of course is not going to work because
+ 
+
+00:13:38.999 --> 00:13:41.689 align:start position:0%
+of course is not going to work because
+we<00:13:39.099><c> haven't</c><00:13:39.499><c> told</c><00:13:39.899><c> our</c><00:13:40.199><c> app</c><00:13:40.499><c> how</c><00:13:40.799><c> to</c><00:13:40.999><c> resolve</c>
+
+00:13:41.689 --> 00:13:41.699 align:start position:0%
+we haven't told our app how to resolve
+ 
+
+00:13:41.699 --> 00:13:44.189 align:start position:0%
+we haven't told our app how to resolve
+mailer<00:13:42.199><c> interface.</c><00:13:42.899><c> We</c><00:13:42.999><c> need</c><00:13:43.199><c> to</c><00:13:43.299><c> bind</c><00:13:43.799><c> it</c><00:13:43.999><c> to</c>
+
+00:13:44.189 --> 00:13:44.199 align:start position:0%
+mailer interface. We need to bind it to
+ 
+
+00:13:44.199 --> 00:13:46.589 align:start position:0%
+mailer interface. We need to bind it to
+a<00:13:44.299><c> concrete</c><00:13:44.799><c> implementation.</c><00:13:45.899><c> So</c><00:13:46.099><c> if</c><00:13:46.199><c> we</c><00:13:46.299><c> open</c>
+
+00:13:46.589 --> 00:13:46.599 align:start position:0%
+a concrete implementation. So if we open
+ 
+
+00:13:46.599 --> 00:13:49.489 align:start position:0%
+a concrete implementation. So if we open
+the<00:13:46.799><c> app.php</c><00:13:47.799><c> class</c><00:13:48.099><c> here,</c><00:13:48.599><c> we</c><00:13:48.699><c> see</c><00:13:48.899><c> that</c><00:13:49.299><c> we</c>
+
+00:13:49.489 --> 00:13:49.499 align:start position:0%
+the app.php class here, we see that we
+ 
+
+00:13:49.499 --> 00:13:51.489 align:start position:0%
+the app.php class here, we see that we
+are<00:13:49.599><c> binding</c><00:13:50.299><c> a</c><00:13:50.299><c> payment</c><00:13:50.699><c> gateway</c><00:13:51.099><c> service</c>
+
+00:13:51.489 --> 00:13:51.499 align:start position:0%
+are binding a payment gateway service
+ 
+
+00:13:51.499 --> 00:13:53.789 align:start position:0%
+are binding a payment gateway service
+interface<00:13:52.099><c> to</c><00:13:52.299><c> a</c><00:13:52.399><c> concrete</c><00:13:52.999><c> payment</c><00:13:53.399><c> gateway</c>
+
+00:13:53.789 --> 00:13:53.799 align:start position:0%
+interface to a concrete payment gateway
+ 
+
+00:13:53.799 --> 00:13:55.889 align:start position:0%
+interface to a concrete payment gateway
+service<00:13:54.199><c> class.</c><00:13:54.699><c> So</c><00:13:54.899><c> we</c><00:13:54.999><c> need</c><00:13:55.099><c> to</c><00:13:55.199><c> do</c><00:13:55.299><c> the</c><00:13:55.499><c> same</c>
+
+00:13:55.889 --> 00:13:55.899 align:start position:0%
+service class. So we need to do the same
+ 
+
+00:13:55.899 --> 00:13:58.089 align:start position:0%
+service class. So we need to do the same
+but<00:13:56.099><c> for</c><00:13:56.299><c> the</c><00:13:56.399><c> mailer</c><00:13:57.099><c> interface</c><00:13:57.799><c> and</c><00:13:57.899><c> we'll</c>
+
+00:13:58.089 --> 00:13:58.099 align:start position:0%
+but for the mailer interface and we'll
+ 
+
+00:13:58.099 --> 00:14:00.889 align:start position:0%
+but for the mailer interface and we'll
+bind<00:13:58.499><c> it</c><00:13:58.599><c> to</c><00:13:58.799><c> some</c><00:13:58.999><c> kind</c><00:13:59.199><c> of</c><00:13:59.299><c> custom</c><00:14:00.199><c> mailer</c>
+
+00:14:00.889 --> 00:14:00.899 align:start position:0%
+bind it to some kind of custom mailer
+ 
+
+00:14:00.899 --> 00:14:03.289 align:start position:0%
+bind it to some kind of custom mailer
+class.<00:14:01.399><c> Let's</c><00:14:01.599><c> create</c><00:14:02.099><c> this</c><00:14:02.299><c> class</c><00:14:02.999><c> and</c><00:14:03.199><c> we</c>
+
+00:14:03.289 --> 00:14:03.299 align:start position:0%
+class. Let's create this class and we
+ 
+
+00:14:03.299 --> 00:14:06.089 align:start position:0%
+class. Let's create this class and we
+need<00:14:03.499><c> to</c><00:14:03.699><c> implement</c><00:14:04.599><c> the</c><00:14:04.699><c> mailer</c><00:14:05.199><c> interface</c>
+
+00:14:06.089 --> 00:14:06.099 align:start position:0%
+need to implement the mailer interface
+ 
+
+00:14:06.099 --> 00:14:08.289 align:start position:0%
+need to implement the mailer interface
+and<00:14:06.199><c> mailer</c><00:14:06.599><c> interface</c><00:14:07.099><c> provides</c><00:14:07.799><c> a</c><00:14:07.899><c> single</c>
+
+00:14:08.289 --> 00:14:08.299 align:start position:0%
+and mailer interface provides a single
+ 
+
+00:14:08.299 --> 00:14:10.189 align:start position:0%
+and mailer interface provides a single
+send<00:14:08.599><c> method.</c><00:14:09.099><c> So</c><00:14:09.299><c> we</c><00:14:09.399><c> need</c><00:14:09.499><c> to</c><00:14:09.699><c> provide</c><00:14:10.099><c> the</c>
+
+00:14:10.189 --> 00:14:10.199 align:start position:0%
+send method. So we need to provide the
+ 
+
+00:14:10.199 --> 00:14:12.489 align:start position:0%
+send method. So we need to provide the
+implementation<00:14:11.099><c> for</c><00:14:11.399><c> that</c><00:14:11.599><c> method.</c><00:14:12.199><c> Now</c><00:14:12.399><c> in</c>
+
+00:14:12.489 --> 00:14:12.499 align:start position:0%
+implementation for that method. Now in
+ 
+
+00:14:12.499 --> 00:14:15.289 align:start position:0%
+implementation for that method. Now in
+the<00:14:12.599><c> constructor,</c><00:14:13.199><c> we</c><00:14:13.399><c> can</c><00:14:13.499><c> accept</c><00:14:14.399><c> the</c><00:14:14.499><c> DSN</c>
+
+00:14:15.289 --> 00:14:15.299 align:start position:0%
+the constructor, we can accept the DSN
+ 
+
+00:14:15.299 --> 00:14:17.691 align:start position:0%
+the constructor, we can accept the DSN
+and<00:14:15.399><c> we'll</c><00:14:15.601><c> promote</c><00:14:16.101><c> this</c><00:14:16.501><c> to</c><00:14:16.601><c> a</c><00:14:16.701><c> property</c><00:14:17.501><c> and</c>
+
+00:14:17.691 --> 00:14:17.701 align:start position:0%
+and we'll promote this to a property and
+ 
+
+00:14:17.701 --> 00:14:20.291 align:start position:0%
+and we'll promote this to a property and
+within<00:14:18.001><c> the</c><00:14:18.101><c> constructor,</c><00:14:19.201><c> we</c><00:14:19.301><c> can</c><00:14:19.501><c> create</c>
+
+00:14:20.291 --> 00:14:20.301 align:start position:0%
+within the constructor, we can create
+ 
+
+00:14:20.301 --> 00:14:22.691 align:start position:0%
+within the constructor, we can create
+the transport<00:14:21.201><c> object.</c><00:14:21.701><c> So</c><00:14:21.801><c> we'll</c><00:14:22.001><c> paste</c><00:14:22.501><c> in</c>
+
+00:14:22.691 --> 00:14:22.701 align:start position:0%
+the transport object. So we'll paste in
+ 
+
+00:14:22.701 --> 00:14:24.791 align:start position:0%
+the transport object. So we'll paste in
+the<00:14:22.801><c> code</c><00:14:23.101><c> that</c><00:14:23.301><c> we</c><00:14:23.401><c> copied</c><00:14:23.801><c> before</c><00:14:24.501><c> and</c><00:14:24.701><c> we'll</c>
+
+00:14:24.791 --> 00:14:24.801 align:start position:0%
+the code that we copied before and we'll
+ 
+
+00:14:24.801 --> 00:14:27.691 align:start position:0%
+the code that we copied before and we'll
+simply<00:14:25.601><c> create</c><00:14:26.401><c> the</c><00:14:26.501><c> transport</c><00:14:27.201><c> using</c><00:14:27.601><c> the</c>
+
+00:14:27.691 --> 00:14:27.701 align:start position:0%
+simply create the transport using the
+ 
+
+00:14:27.701 --> 00:14:29.891 align:start position:0%
+simply create the transport using the
+from<00:14:27.901><c> DSN</c><00:14:28.301><c> method</c><00:14:28.701><c> and</c><00:14:28.901><c> instead</c><00:14:29.101><c> of</c><00:14:29.201><c> using</c><00:14:29.701><c> the</c>
+
+00:14:29.891 --> 00:14:29.901 align:start position:0%
+from DSN method and instead of using the
+ 
+
+00:14:29.901 --> 00:14:31.891 align:start position:0%
+from DSN method and instead of using the
+environment<00:14:30.501><c> super</c><00:14:30.801><c> global,</c><00:14:31.301><c> we'll</c><00:14:31.501><c> pass</c><00:14:31.801><c> the</c>
+
+00:14:31.891 --> 00:14:31.901 align:start position:0%
+environment super global, we'll pass the
+ 
+
+00:14:31.901 --> 00:14:33.491 align:start position:0%
+environment super global, we'll pass the
+DSN<00:14:32.301><c> string</c><00:14:32.601><c> that</c><00:14:32.801><c> we</c><00:14:32.901><c> get</c><00:14:33.301><c> from</c><00:14:33.401><c> the</c>
+
+00:14:33.491 --> 00:14:33.501 align:start position:0%
+DSN string that we get from the
+ 
+
+00:14:33.501 --> 00:14:35.591 align:start position:0%
+DSN string that we get from the
+constructor.<00:14:34.401><c> We</c><00:14:34.501><c> can</c><00:14:34.801><c> set</c><00:14:35.101><c> this</c><00:14:35.301><c> to</c><00:14:35.501><c> a</c>
+
+00:14:35.591 --> 00:14:35.601 align:start position:0%
+constructor. We can set this to a
+ 
+
+00:14:35.601 --> 00:14:37.491 align:start position:0%
+constructor. We can set this to a
+property<00:14:36.101><c> as</c><00:14:36.301><c> well</c>
+
+00:14:37.491 --> 00:14:37.501 align:start position:0%
+property as well
+ 
+
+00:14:37.501 --> 00:14:39.291 align:start position:0%
+property as well
+and<00:14:37.701><c> within</c><00:14:38.001><c> the</c><00:14:38.101><c> send</c><00:14:38.401><c> method,</c><00:14:38.801><c> we</c><00:14:38.901><c> can</c><00:14:39.101><c> just</c>
+
+00:14:39.291 --> 00:14:39.301 align:start position:0%
+and within the send method, we can just
+ 
+
+00:14:39.301 --> 00:14:41.791 align:start position:0%
+and within the send method, we can just
+call<00:14:39.701><c> the</c><00:14:39.801><c> send</c><00:14:40.101><c> method</c><00:14:40.501><c> on</c><00:14:40.701><c> the</c><00:14:40.901><c> transport</c>
+
+00:14:41.791 --> 00:14:41.801 align:start position:0%
+call the send method on the transport
+ 
+
+00:14:41.801 --> 00:14:44.091 align:start position:0%
+call the send method on the transport
+object<00:14:42.401><c> and</c><00:14:42.601><c> pass</c><00:14:42.901><c> the</c><00:14:43.001><c> message.</c><00:14:43.701><c> So</c><00:14:43.901><c> we're</c>
+
+00:14:44.091 --> 00:14:44.101 align:start position:0%
+object and pass the message. So we're
+ 
+
+00:14:44.101 --> 00:14:45.791 align:start position:0%
+object and pass the message. So we're
+pretty<00:14:44.301><c> much</c><00:14:44.601><c> doing</c><00:14:44.901><c> the</c><00:14:45.001><c> same</c><00:14:45.301><c> thing</c><00:14:45.601><c> that</c>
+
+00:14:45.791 --> 00:14:45.801 align:start position:0%
+pretty much doing the same thing that
+ 
+
+00:14:45.801 --> 00:14:47.991 align:start position:0%
+pretty much doing the same thing that
+the<00:14:46.001><c> other</c><00:14:46.301><c> mailer</c><00:14:46.801><c> class</c><00:14:47.201><c> was</c><00:14:47.401><c> doing.</c><00:14:47.701><c> If</c><00:14:47.901><c> we</c>
+
+00:14:47.991 --> 00:14:48.001 align:start position:0%
+the other mailer class was doing. If we
+ 
+
+00:14:48.001 --> 00:14:49.891 align:start position:0%
+the other mailer class was doing. If we
+go<00:14:48.101><c> back</c><00:14:48.401><c> to</c><00:14:48.501><c> the</c><00:14:48.601><c> mailer</c><00:14:49.001><c> class</c><00:14:49.301><c> here,</c><00:14:49.601><c> we</c><00:14:49.701><c> see</c>
+
+00:14:49.891 --> 00:14:49.901 align:start position:0%
+go back to the mailer class here, we see
+ 
+
+00:14:49.901 --> 00:14:51.391 align:start position:0%
+go back to the mailer class here, we see
+that<00:14:50.101><c> we're</c><00:14:50.301><c> pretty</c><00:14:50.601><c> much</c><00:14:50.801><c> doing</c><00:14:51.001><c> the</c><00:14:51.101><c> same</c>
+
+00:14:51.391 --> 00:14:51.401 align:start position:0%
+that we're pretty much doing the same
+ 
+
+00:14:51.401 --> 00:14:53.991 align:start position:0%
+that we're pretty much doing the same
+thing<00:14:51.801><c> that</c><00:14:52.201><c> this</c><00:14:52.401><c> class</c><00:14:52.701><c> was</c><00:14:52.901><c> doing,</c><00:14:53.501><c> except</c>
+
+00:14:53.991 --> 00:14:54.001 align:start position:0%
+thing that this class was doing, except
+ 
+
+00:14:54.001 --> 00:14:55.891 align:start position:0%
+thing that this class was doing, except
+that<00:14:54.301><c> we're</c><00:14:54.501><c> not</c><00:14:54.701><c> doing</c><00:14:55.001><c> any</c><00:14:55.301><c> of</c><00:14:55.401><c> the</c><00:14:55.601><c> event</c>
+
+00:14:55.891 --> 00:14:55.901 align:start position:0%
+that we're not doing any of the event
+ 
+
+00:14:55.901 --> 00:14:57.791 align:start position:0%
+that we're not doing any of the event
+dispatching<00:14:56.601><c> and</c><00:14:56.801><c> things</c><00:14:57.001><c> like</c><00:14:57.201><c> that.</c><00:14:57.701><c> The</c>
+
+00:14:57.791 --> 00:14:57.801 align:start position:0%
+dispatching and things like that. The
+ 
+
+00:14:57.801 --> 00:14:59.991 align:start position:0%
+dispatching and things like that. The
+point<00:14:58.101><c> I'm</c><00:14:58.201><c> trying</c><00:14:58.501><c> to</c><00:14:58.701><c> make</c><00:14:59.101><c> is</c><00:14:59.301><c> that</c><00:14:59.801><c> it's</c>
+
+00:14:59.991 --> 00:15:00.001 align:start position:0%
+point I'm trying to make is that it's
+ 
+
+00:15:00.001 --> 00:15:02.791 align:start position:0%
+point I'm trying to make is that it's
+that<00:15:00.401><c> easy</c><00:15:00.901><c> to</c><00:15:01.001><c> swap</c><00:15:01.501><c> out</c><00:15:01.701><c> the</c><00:15:01.801><c> implementation</c>
+
+00:15:02.791 --> 00:15:02.801 align:start position:0%
+that easy to swap out the implementation
+ 
+
+00:15:02.801 --> 00:15:05.891 align:start position:0%
+that easy to swap out the implementation
+and<00:15:03.101><c> roll</c><00:15:03.401><c> your</c><00:15:03.701><c> own</c><00:15:04.201><c> custom</c><00:15:04.801><c> mailer</c><00:15:05.301><c> class.</c>
+
+00:15:05.891 --> 00:15:05.901 align:start position:0%
+and roll your own custom mailer class.
+ 
+
+00:15:05.901 --> 00:15:07.991 align:start position:0%
+and roll your own custom mailer class.
+We<00:15:06.001><c> can</c><00:15:06.201><c> add</c><00:15:06.401><c> some</c><00:15:06.701><c> other</c><00:15:06.901><c> logic</c><00:15:07.401><c> here,</c><00:15:07.801><c> do</c>
+
+00:15:07.991 --> 00:15:08.001 align:start position:0%
+We can add some other logic here, do
+ 
+
+00:15:08.001 --> 00:15:10.291 align:start position:0%
+We can add some other logic here, do
+some<00:15:08.301><c> checks,</c><00:15:08.901><c> do</c><00:15:09.101><c> some</c><00:15:09.301><c> logic</c><00:15:09.801><c> before</c><00:15:10.201><c> the</c>
+
+00:15:10.291 --> 00:15:10.301 align:start position:0%
+some checks, do some logic before the
+ 
+
+00:15:10.301 --> 00:15:12.791 align:start position:0%
+some checks, do some logic before the
+send,<00:15:10.801><c> do</c><00:15:11.001><c> some</c><00:15:11.201><c> logic</c><00:15:11.701><c> after</c><00:15:12.001><c> the</c><00:15:12.101><c> send,</c><00:15:12.601><c> and</c>
+
+00:15:12.791 --> 00:15:12.801 align:start position:0%
+send, do some logic after the send, and
+ 
+
+00:15:12.801 --> 00:15:15.091 align:start position:0%
+send, do some logic after the send, and
+so<00:15:13.001><c> on.</c><00:15:13.301><c> Basically,</c><00:15:13.901><c> there</c><00:15:14.101><c> are</c><00:15:14.301><c> many</c><00:15:14.601><c> ways</c><00:15:15.001><c> of</c>
+
+00:15:15.091 --> 00:15:15.101 align:start position:0%
+so on. Basically, there are many ways of
+ 
+
+00:15:15.101 --> 00:15:17.291 align:start position:0%
+so on. Basically, there are many ways of
+implementing<00:15:15.801><c> and</c><00:15:16.001><c> structuring</c><00:15:16.701><c> this</c><00:15:17.001><c> and</c>
+
+00:15:17.291 --> 00:15:17.301 align:start position:0%
+implementing and structuring this and
+ 
+
+00:15:17.301 --> 00:15:19.691 align:start position:0%
+implementing and structuring this and
+this<00:15:17.501><c> is</c><00:15:17.701><c> not</c><00:15:18.001><c> the</c><00:15:18.101><c> only</c><00:15:18.501><c> way.</c><00:15:18.901><c> Now</c><00:15:19.201><c> we</c><00:15:19.401><c> also</c>
+
+00:15:19.691 --> 00:15:19.701 align:start position:0%
+this is not the only way. Now we also
+ 
+
+00:15:19.701 --> 00:15:21.991 align:start position:0%
+this is not the only way. Now we also
+need<00:15:19.901><c> to</c><00:15:20.001><c> edit</c><00:15:20.301><c> our</c><00:15:20.601><c> config</c><00:15:21.201><c> class</c><00:15:21.601><c> because</c><00:15:21.801><c> if</c>
+
+00:15:21.991 --> 00:15:22.001 align:start position:0%
+need to edit our config class because if
+ 
+
+00:15:22.001 --> 00:15:24.691 align:start position:0%
+need to edit our config class because if
+we go<00:15:22.201><c> back</c><00:15:22.501><c> to</c><00:15:22.601><c> the</c><00:15:22.801><c> app.php</c><00:15:24.001><c> here,</c><00:15:24.501><c> this</c>
+
+00:15:24.691 --> 00:15:24.701 align:start position:0%
+we go back to the app.php here, this
+ 
+
+00:15:24.701 --> 00:15:26.891 align:start position:0%
+we go back to the app.php here, this
+will<00:15:24.901><c> not</c><00:15:25.201><c> simply</c><00:15:25.601><c> work</c><00:15:25.901><c> because</c><00:15:26.501><c> custom</c>
+
+00:15:26.891 --> 00:15:26.901 align:start position:0%
+will not simply work because custom
+ 
+
+00:15:26.901 --> 00:15:29.791 align:start position:0%
+will not simply work because custom
+mailer<00:15:27.401><c> expects</c><00:15:28.001><c> a</c><00:15:28.001><c> DSN</c><00:15:28.801><c> string</c><00:15:29.401><c> as</c><00:15:29.601><c> an</c>
+
+00:15:29.791 --> 00:15:29.801 align:start position:0%
+mailer expects a DSN string as an
+ 
+
+00:15:29.801 --> 00:15:31.691 align:start position:0%
+mailer expects a DSN string as an
+argument.<00:15:30.401><c> So</c><00:15:30.501><c> instead</c><00:15:30.801><c> of</c><00:15:30.901><c> doing</c><00:15:31.201><c> this,</c><00:15:31.501><c> we</c>
+
+00:15:31.691 --> 00:15:31.701 align:start position:0%
+argument. So instead of doing this, we
+ 
+
+00:15:31.701 --> 00:15:34.891 align:start position:0%
+argument. So instead of doing this, we
+can<00:15:32.201><c> bind</c><00:15:32.501><c> it</c><00:15:32.701><c> to</c><00:15:32.901><c> a</c><00:15:32.901><c> closure</c><00:15:33.801><c> and</c><00:15:33.901><c> instantiate</c>
+
+00:15:34.891 --> 00:15:34.901 align:start position:0%
+can bind it to a closure and instantiate
+ 
+
+00:15:34.901 --> 00:15:37.491 align:start position:0%
+can bind it to a closure and instantiate
+the<00:15:35.001><c> custom</c><00:15:35.501><c> mailer</c><00:15:35.901><c> here</c><00:15:36.401><c> and</c><00:15:36.501><c> pass</c><00:15:37.001><c> in</c><00:15:37.401><c> the</c>
+
+00:15:37.491 --> 00:15:37.501 align:start position:0%
+the custom mailer here and pass in the
+ 
+
+00:15:37.501 --> 00:15:40.191 align:start position:0%
+the custom mailer here and pass in the
+DSN<00:15:38.101><c> from</c><00:15:38.401><c> the</c><00:15:38.501><c> config</c><00:15:39.201><c> class.</c><00:15:39.801><c> So</c><00:15:39.901><c> we'll</c><00:15:40.101><c> do</c>
+
+00:15:40.191 --> 00:15:40.201 align:start position:0%
+DSN from the config class. So we'll do
+ 
+
+00:15:40.201 --> 00:15:43.591 align:start position:0%
+DSN from the config class. So we'll do
+config<00:15:41.001><c> mailer</c><00:15:41.801><c> DSN.</c><00:15:42.401><c> We</c><00:15:42.501><c> need</c><00:15:42.701><c> to</c><00:15:42.901><c> add</c><00:15:43.201><c> the</c>
+
+00:15:43.591 --> 00:15:43.601 align:start position:0%
+config mailer DSN. We need to add the
+ 
+
+00:15:43.601 --> 00:15:46.591 align:start position:0%
+config mailer DSN. We need to add the
+ability<00:15:44.101><c> to</c><00:15:44.301><c> pull</c><00:15:44.701><c> the</c><00:15:44.801><c> mailer</c><00:15:45.501><c> DSN</c><00:15:46.001><c> config</c>
+
+00:15:46.591 --> 00:15:46.601 align:start position:0%
+ability to pull the mailer DSN config
+ 
+
+00:15:46.601 --> 00:15:48.791 align:start position:0%
+ability to pull the mailer DSN config
+from<00:15:46.801><c> the</c><00:15:46.901><c> config</c><00:15:47.501><c> class.</c><00:15:48.101><c> If</c><00:15:48.201><c> we</c><00:15:48.301><c> open</c><00:15:48.701><c> the</c>
+
+00:15:48.791 --> 00:15:48.801 align:start position:0%
+from the config class. If we open the
+ 
+
+00:15:48.801 --> 00:15:50.991 align:start position:0%
+from the config class. If we open the
+config<00:15:49.201><c> class,</c><00:15:49.501><c> we</c><00:15:49.701><c> see</c><00:15:49.801><c> that</c><00:15:50.101><c> we</c><00:15:50.201><c> only</c><00:15:50.501><c> have</c>
+
+00:15:50.991 --> 00:15:51.001 align:start position:0%
+config class, we see that we only have
+ 
+
+00:15:51.001 --> 00:15:52.991 align:start position:0%
+config class, we see that we only have
+the<00:15:51.101><c> DB</c><00:15:51.601><c> option</c><00:15:52.001><c> here.</c><00:15:52.501><c> We</c><00:15:52.601><c> just</c><00:15:52.801><c> need</c><00:15:52.901><c> to</c>
+
+00:15:52.991 --> 00:15:53.001 align:start position:0%
+the DB option here. We just need to
+ 
+
+00:15:53.001 --> 00:15:55.091 align:start position:0%
+the DB option here. We just need to
+create<00:15:53.401><c> the</c><00:15:53.601><c> entry</c><00:15:53.901><c> here</c><00:15:54.201><c> for</c><00:15:54.301><c> the</c><00:15:54.401><c> mailer</c><00:15:54.901><c> and</c>
+
+00:15:55.091 --> 00:15:55.101 align:start position:0%
+create the entry here for the mailer and
+ 
+
+00:15:55.101 --> 00:15:57.091 align:start position:0%
+create the entry here for the mailer and
+we'll<00:15:55.301><c> set</c><00:15:55.601><c> this</c><00:15:56.101><c> to</c><00:15:56.301><c> an</c><00:15:56.401><c> array</c><00:15:56.801><c> and</c><00:15:56.901><c> then</c>
+
+00:15:57.091 --> 00:15:57.101 align:start position:0%
+we'll set this to an array and then
+ 
+
+00:15:57.101 --> 00:15:59.291 align:start position:0%
+we'll set this to an array and then
+within<00:15:57.301><c> that</c><00:15:57.501><c> array,</c><00:15:57.801><c> we'll</c><00:15:58.001><c> set</c><00:15:58.201><c> it</c><00:15:58.301><c> to</c><00:15:58.501><c> DSN</c>
+
+00:15:59.291 --> 00:15:59.301 align:start position:0%
+within that array, we'll set it to DSN
+ 
+
+00:15:59.301 --> 00:16:00.791 align:start position:0%
+within that array, we'll set it to DSN
+and<00:15:59.401><c> we'll</c><00:15:59.601><c> get</c><00:15:59.901><c> that</c><00:16:00.101><c> from</c><00:16:00.301><c> the</c><00:16:00.401><c> environment</c>
+
+00:16:00.791 --> 00:16:00.801 align:start position:0%
+and we'll get that from the environment
+ 
+
+00:16:00.801 --> 00:16:02.391 align:start position:0%
+and we'll get that from the environment
+variables<00:16:01.301><c> array</c><00:16:01.601><c> that</c><00:16:01.801><c> we</c><00:16:02.001><c> get</c><00:16:02.301><c> in</c><00:16:02.301><c> the</c>
+
+00:16:02.391 --> 00:16:02.401 align:start position:0%
+variables array that we get in the
+ 
+
+00:16:02.401 --> 00:16:04.891 align:start position:0%
+variables array that we get in the
+constructor.<00:16:03.201><c> So</c><00:16:03.401><c> let's</c><00:16:03.601><c> close</c><00:16:03.901><c> this</c><00:16:04.101><c> out</c><00:16:04.601><c> and</c>
+
+00:16:04.891 --> 00:16:04.901 align:start position:0%
+constructor. So let's close this out and
+ 
+
+00:16:04.901 --> 00:16:06.491 align:start position:0%
+constructor. So let's close this out and
+the<00:16:05.001><c> reason</c><00:16:05.301><c> it's</c><00:16:05.501><c> underlining</c><00:16:06.101><c> it</c><00:16:06.201><c> here</c>
+
+00:16:06.491 --> 00:16:06.501 align:start position:0%
+the reason it's underlining it here
+ 
+
+00:16:06.501 --> 00:16:09.191 align:start position:0%
+the reason it's underlining it here
+because<00:16:07.301><c> we</c><00:16:07.601><c> haven't</c><00:16:08.201><c> added</c><00:16:08.501><c> the</c><00:16:08.601><c> property</c>
+
+00:16:09.191 --> 00:16:09.201 align:start position:0%
+because we haven't added the property
+ 
+
+00:16:09.201 --> 00:16:12.291 align:start position:0%
+because we haven't added the property
+read<00:16:09.901><c> PHP</c><00:16:10.301><c> doc</c><00:16:10.601><c> here.</c><00:16:11.301><c> Let's</c><00:16:11.501><c> close</c><00:16:11.801><c> that</c><00:16:12.001><c> out</c>
+
+00:16:12.291 --> 00:16:12.301 align:start position:0%
+read PHP doc here. Let's close that out
+ 
+
+00:16:12.301 --> 00:16:14.191 align:start position:0%
+read PHP doc here. Let's close that out
+and<00:16:12.501><c> let's</c><00:16:12.701><c> test</c><00:16:13.001><c> it</c><00:16:13.101><c> out</c><00:16:13.301><c> to</c><00:16:13.401><c> make</c><00:16:13.601><c> sure</c><00:16:13.901><c> that</c>
+
+00:16:14.191 --> 00:16:14.201 align:start position:0%
+and let's test it out to make sure that
+ 
+
+00:16:14.201 --> 00:16:16.191 align:start position:0%
+and let's test it out to make sure that
+everything<00:16:14.701><c> still</c><00:16:15.001><c> works.</c><00:16:15.601><c> We'll</c><00:16:15.801><c> open</c><00:16:16.101><c> the</c>
+
+00:16:16.191 --> 00:16:16.201 align:start position:0%
+everything still works. We'll open the
+ 
+
+00:16:16.201 --> 00:16:18.792 align:start position:0%
+everything still works. We'll open the
+browser,<00:16:17.001><c> resubmit</c><00:16:17.501><c> the</c><00:16:17.701><c> form</c><00:16:18.102><c> again</c><00:16:18.602><c> with</c>
+
+00:16:18.792 --> 00:16:18.802 align:start position:0%
+browser, resubmit the form again with
+ 
+
+00:16:18.802 --> 00:16:21.592 align:start position:0%
+browser, resubmit the form again with
+the<00:16:18.902><c> same</c><00:16:19.202><c> values.</c><00:16:20.102><c> No</c><00:16:20.402><c> errors,</c><00:16:21.102><c> so</c><00:16:21.202><c> that's</c><00:16:21.502><c> a</c>
+
+00:16:21.592 --> 00:16:21.602 align:start position:0%
+the same values. No errors, so that's a
+ 
+
+00:16:21.602 --> 00:16:24.292 align:start position:0%
+the same values. No errors, so that's a
+good<00:16:21.802><c> sign.</c><00:16:22.502><c> We</c><00:16:22.602><c> refresh</c><00:16:23.102><c> the</c><00:16:23.202><c> inbox</c><00:16:24.002><c> and</c><00:16:24.102><c> we</c>
+
+00:16:24.292 --> 00:16:24.302 align:start position:0%
+good sign. We refresh the inbox and we
+ 
+
+00:16:24.302 --> 00:16:26.692 align:start position:0%
+good sign. We refresh the inbox and we
+got<00:16:24.502><c> the</c><00:16:24.602><c> email</c><00:16:25.202><c> right</c><00:16:25.402><c> here.</c><00:16:25.902><c> So</c><00:16:26.202><c> this</c><00:16:26.402><c> is</c><00:16:26.502><c> it</c>
+
+00:16:26.692 --> 00:16:26.702 align:start position:0%
+got the email right here. So this is it
+ 
+
+00:16:26.702 --> 00:16:28.092 align:start position:0%
+got the email right here. So this is it
+for<00:16:26.802><c> this</c><00:16:26.902><c> video.</c><00:16:27.302><c> Thank</c><00:16:27.502><c> you</c><00:16:27.602><c> so</c><00:16:27.802><c> much</c><00:16:28.002><c> for</c>
+
+00:16:28.092 --> 00:16:28.102 align:start position:0%
+for this video. Thank you so much for
+ 
+
+00:16:28.102 --> 00:16:29.992 align:start position:0%
+for this video. Thank you so much for
+watching.<00:16:28.602><c> Smash</c><00:16:29.002><c> the</c><00:16:29.102><c> like</c><00:16:29.302><c> button</c><00:16:29.702><c> if</c><00:16:29.802><c> you</c>
+
+00:16:29.992 --> 00:16:30.002 align:start position:0%
+watching. Smash the like button if you
+ 
+
+00:16:30.002 --> 00:16:31.992 align:start position:0%
+watching. Smash the like button if you
+enjoyed<00:16:30.402><c> the</c><00:16:30.502><c> video</c><00:16:31.002><c> and</c><00:16:31.202><c> subscribe</c><00:16:31.702><c> to</c><00:16:31.802><c> the</c>
+
+00:16:31.992 --> 00:16:32.002 align:start position:0%
+enjoyed the video and subscribe to the
+ 
+
+00:16:32.002 --> 00:16:34.092 align:start position:0%
+enjoyed the video and subscribe to the
+channel<00:16:32.402><c> if</c><00:16:32.602><c> you</c><00:16:32.702><c> haven't</c><00:16:33.102><c> already</c><00:16:33.502><c> done</c><00:16:33.702><c> so.</c>
+
+00:16:34.092 --> 00:16:34.102 align:start position:0%
+channel if you haven't already done so.
+ 
+
+00:16:34.102 --> 00:16:35.792 align:start position:0%
+channel if you haven't already done so.
+Stay<00:16:34.302><c> tuned</c><00:16:34.702><c> for</c><00:16:34.802><c> the</c><00:16:34.902><c> next</c><00:16:35.202><c> lesson</c><00:16:35.602><c> since</c>
+
+00:16:35.792 --> 00:16:35.802 align:start position:0%
+Stay tuned for the next lesson since
+ 
+
+00:16:35.802 --> 00:16:37.692 align:start position:0%
+Stay tuned for the next lesson since
+we'll<00:16:36.002><c> be</c><00:16:36.102><c> covering</c><00:16:36.602><c> cron</c><00:16:36.902><c> jobs</c><00:16:37.302><c> and</c><00:16:37.402><c> how</c><00:16:37.602><c> to</c>
+
+00:16:37.692 --> 00:16:37.702 align:start position:0%
+we'll be covering cron jobs and how to
+ 
+
+00:16:37.702 --> 00:16:39.892 align:start position:0%
+we'll be covering cron jobs and how to
+queue<00:16:38.102><c> the</c><00:16:38.302><c> emails.</c><00:16:39.002><c> Thanks</c><00:16:39.302><c> again</c><00:16:39.602><c> and</c><00:16:39.802><c> I'll</c>
+
+00:16:39.892 --> 00:16:39.902 align:start position:0%
+queue the emails. Thanks again and I'll
+ 
+
+00:16:39.902 --> 00:16:42.702 align:start position:0%
+queue the emails. Thanks again and I'll
+see<00:16:40.102><c> you</c><00:16:40.102><c> next</c><00:16:40.402><c> time.</c>
+

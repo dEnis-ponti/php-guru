@@ -1,0 +1,1496 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.359 --> 00:00:07.349 align:start position:0%
+ 
+variable<00:00:05.839><c> scope</c><00:00:06.240><c> simply</c><00:00:06.640><c> indicates</c><00:00:07.200><c> the</c>
+
+00:00:07.349 --> 00:00:07.359 align:start position:0%
+variable scope simply indicates the
+ 
+
+00:00:07.359 --> 00:00:09.190 align:start position:0%
+variable scope simply indicates the
+boundary<00:00:08.000><c> where</c><00:00:08.240><c> the</c><00:00:08.400><c> variable</c><00:00:08.800><c> can</c><00:00:09.040><c> be</c>
+
+00:00:09.190 --> 00:00:09.200 align:start position:0%
+boundary where the variable can be
+ 
+
+00:00:09.200 --> 00:00:10.950 align:start position:0%
+boundary where the variable can be
+accessed<00:00:09.679><c> we</c><00:00:09.840><c> have</c><00:00:10.000><c> the</c><00:00:10.160><c> global</c><00:00:10.639><c> and</c><00:00:10.800><c> the</c>
+
+00:00:10.950 --> 00:00:10.960 align:start position:0%
+accessed we have the global and the
+ 
+
+00:00:10.960 --> 00:00:11.749 align:start position:0%
+accessed we have the global and the
+local<00:00:11.360><c> scope</c>
+
+00:00:11.749 --> 00:00:11.759 align:start position:0%
+local scope
+ 
+
+00:00:11.759 --> 00:00:13.830 align:start position:0%
+local scope
+for<00:00:11.920><c> the</c><00:00:12.000><c> most</c><00:00:12.240><c> part</c><00:00:12.480><c> variables</c><00:00:12.960><c> in</c><00:00:13.040><c> php</c><00:00:13.599><c> only</c>
+
+00:00:13.830 --> 00:00:13.840 align:start position:0%
+for the most part variables in php only
+ 
+
+00:00:13.840 --> 00:00:15.910 align:start position:0%
+for the most part variables in php only
+have<00:00:14.000><c> a</c><00:00:14.080><c> single</c><00:00:14.480><c> scope</c><00:00:14.799><c> and</c><00:00:14.960><c> it</c><00:00:15.120><c> spans</c><00:00:15.519><c> within</c>
+
+00:00:15.910 --> 00:00:15.920 align:start position:0%
+have a single scope and it spans within
+ 
+
+00:00:15.920 --> 00:00:18.390 align:start position:0%
+have a single scope and it spans within
+the<00:00:16.160><c> included</c><00:00:16.800><c> and</c><00:00:16.960><c> required</c><00:00:17.600><c> files</c><00:00:18.000><c> as</c><00:00:18.080><c> well</c>
+
+00:00:18.390 --> 00:00:18.400 align:start position:0%
+the included and required files as well
+ 
+
+00:00:18.400 --> 00:00:20.310 align:start position:0%
+the included and required files as well
+we'll<00:00:18.560><c> talk</c><00:00:18.800><c> more</c><00:00:19.039><c> about</c><00:00:19.279><c> the</c><00:00:19.439><c> scopes</c><00:00:19.920><c> once</c><00:00:20.160><c> we</c>
+
+00:00:20.310 --> 00:00:20.320 align:start position:0%
+we'll talk more about the scopes once we
+ 
+
+00:00:20.320 --> 00:00:22.630 align:start position:0%
+we'll talk more about the scopes once we
+get<00:00:20.560><c> to</c><00:00:20.640><c> the</c><00:00:20.800><c> object-oriented</c><00:00:21.680><c> php</c><00:00:22.320><c> but</c><00:00:22.480><c> when</c>
+
+00:00:22.630 --> 00:00:22.640 align:start position:0%
+get to the object-oriented php but when
+ 
+
+00:00:22.640 --> 00:00:24.550 align:start position:0%
+get to the object-oriented php but when
+you<00:00:22.800><c> define</c><00:00:23.279><c> a</c><00:00:23.359><c> variable</c><00:00:23.840><c> like</c><00:00:24.080><c> this</c><00:00:24.320><c> for</c>
+
+00:00:24.550 --> 00:00:24.560 align:start position:0%
+you define a variable like this for
+ 
+
+00:00:24.560 --> 00:00:25.189 align:start position:0%
+you define a variable like this for
+example
+
+00:00:25.189 --> 00:00:25.199 align:start position:0%
+example
+ 
+
+00:00:25.199 --> 00:00:27.109 align:start position:0%
+example
+it<00:00:25.439><c> is</c><00:00:25.519><c> in</c><00:00:25.680><c> a</c><00:00:25.760><c> global</c><00:00:26.160><c> scope</c><00:00:26.560><c> meaning</c><00:00:26.880><c> that</c>
+
+00:00:27.109 --> 00:00:27.119 align:start position:0%
+it is in a global scope meaning that
+ 
+
+00:00:27.119 --> 00:00:29.189 align:start position:0%
+it is in a global scope meaning that
+it's<00:00:27.359><c> available</c><00:00:28.000><c> throughout</c><00:00:28.400><c> the</c><00:00:28.640><c> script</c><00:00:29.039><c> it</c>
+
+00:00:29.189 --> 00:00:29.199 align:start position:0%
+it's available throughout the script it
+ 
+
+00:00:29.199 --> 00:00:30.870 align:start position:0%
+it's available throughout the script it
+will<00:00:29.359><c> also</c><00:00:29.599><c> be</c><00:00:29.760><c> available</c><00:00:30.240><c> to</c><00:00:30.400><c> the</c><00:00:30.480><c> scripts</c>
+
+00:00:30.870 --> 00:00:30.880 align:start position:0%
+will also be available to the scripts
+ 
+
+00:00:30.880 --> 00:00:32.630 align:start position:0%
+will also be available to the scripts
+that<00:00:31.039><c> are</c><00:00:31.199><c> included</c><00:00:31.679><c> after</c><00:00:32.079><c> using</c><00:00:32.399><c> the</c>
+
+00:00:32.630 --> 00:00:32.640 align:start position:0%
+that are included after using the
+ 
+
+00:00:32.640 --> 00:00:34.389 align:start position:0%
+that are included after using the
+include<00:00:32.960><c> or</c><00:00:33.120><c> require</c><00:00:33.680><c> statement</c><00:00:34.079><c> so</c><00:00:34.239><c> for</c>
+
+00:00:34.389 --> 00:00:34.399 align:start position:0%
+include or require statement so for
+ 
+
+00:00:34.399 --> 00:00:34.870 align:start position:0%
+include or require statement so for
+example
+
+00:00:34.870 --> 00:00:34.880 align:start position:0%
+example
+ 
+
+00:00:34.880 --> 00:00:38.229 align:start position:0%
+example
+if<00:00:35.040><c> i</c><00:00:35.120><c> did</c><00:00:35.440><c> include</c><00:00:36.079><c> script1</c><00:00:37.200><c> dot</c><00:00:37.440><c> php</c>
+
+00:00:38.229 --> 00:00:38.239 align:start position:0%
+if i did include script1 dot php
+ 
+
+00:00:38.239 --> 00:00:40.630 align:start position:0%
+if i did include script1 dot php
+the<00:00:38.399><c> variable</c><00:00:38.960><c> x</c><00:00:39.280><c> will</c><00:00:39.440><c> be</c><00:00:39.600><c> available</c><00:00:40.239><c> within</c>
+
+00:00:40.630 --> 00:00:40.640 align:start position:0%
+the variable x will be available within
+ 
+
+00:00:40.640 --> 00:00:42.790 align:start position:0%
+the variable x will be available within
+that<00:00:40.960><c> file</c><00:00:41.280><c> and</c><00:00:41.440><c> i</c><00:00:41.520><c> will</c><00:00:41.680><c> be</c><00:00:41.840><c> able</c><00:00:42.079><c> to</c><00:00:42.239><c> use</c><00:00:42.559><c> that</c>
+
+00:00:42.790 --> 00:00:42.800 align:start position:0%
+that file and i will be able to use that
+ 
+
+00:00:42.800 --> 00:00:44.549 align:start position:0%
+that file and i will be able to use that
+so<00:00:42.960><c> let</c><00:00:43.120><c> me</c><00:00:43.200><c> do</c><00:00:43.360><c> that</c><00:00:43.600><c> quick</c><00:00:43.840><c> let</c><00:00:44.000><c> me</c><00:00:44.160><c> create</c>
+
+00:00:44.549 --> 00:00:44.559 align:start position:0%
+so let me do that quick let me create
+ 
+
+00:00:44.559 --> 00:00:45.350 align:start position:0%
+so let me do that quick let me create
+this<00:00:44.800><c> file</c>
+
+00:00:45.350 --> 00:00:45.360 align:start position:0%
+this file
+ 
+
+00:00:45.360 --> 00:00:47.510 align:start position:0%
+this file
+and<00:00:45.520><c> let's</c><00:00:45.760><c> i</c><00:00:45.920><c> call</c><00:00:46.239><c> x</c><00:00:46.559><c> from</c><00:00:46.800><c> here</c><00:00:47.039><c> now</c><00:00:47.280><c> if</c><00:00:47.440><c> we</c>
+
+00:00:47.510 --> 00:00:47.520 align:start position:0%
+and let's i call x from here now if we
+ 
+
+00:00:47.520 --> 00:00:48.630 align:start position:0%
+and let's i call x from here now if we
+refresh<00:00:47.920><c> the</c><00:00:48.079><c> page</c>
+
+00:00:48.630 --> 00:00:48.640 align:start position:0%
+refresh the page
+ 
+
+00:00:48.640 --> 00:00:50.790 align:start position:0%
+refresh the page
+it<00:00:48.879><c> prints</c><00:00:49.200><c> it</c><00:00:49.360><c> just</c><00:00:49.680><c> fine</c><00:00:50.000><c> if</c><00:00:50.160><c> we</c><00:00:50.320><c> try</c><00:00:50.559><c> to</c>
+
+00:00:50.790 --> 00:00:50.800 align:start position:0%
+it prints it just fine if we try to
+ 
+
+00:00:50.800 --> 00:00:53.270 align:start position:0%
+it prints it just fine if we try to
+change<00:00:51.199><c> the</c><00:00:51.440><c> x</c><00:00:51.840><c> here</c><00:00:52.160><c> to</c><00:00:52.480><c> say</c><00:00:52.800><c> 10</c>
+
+00:00:53.270 --> 00:00:53.280 align:start position:0%
+change the x here to say 10
+ 
+
+00:00:53.280 --> 00:00:55.670 align:start position:0%
+change the x here to say 10
+and<00:00:53.440><c> we</c><00:00:53.600><c> go</c><00:00:53.840><c> back</c><00:00:54.079><c> to</c><00:00:54.160><c> the</c><00:00:54.399><c> index</c><00:00:54.800><c> page</c><00:00:55.360><c> and</c><00:00:55.520><c> we</c>
+
+00:00:55.670 --> 00:00:55.680 align:start position:0%
+and we go back to the index page and we
+ 
+
+00:00:55.680 --> 00:00:57.430 align:start position:0%
+and we go back to the index page and we
+try<00:00:55.920><c> to</c><00:00:56.160><c> echo</c><00:00:56.559><c> it</c><00:00:56.719><c> out</c><00:00:57.039><c> here</c>
+
+00:00:57.430 --> 00:00:57.440 align:start position:0%
+try to echo it out here
+ 
+
+00:00:57.440 --> 00:00:59.510 align:start position:0%
+try to echo it out here
+we<00:00:57.680><c> refresh</c><00:00:58.079><c> the</c><00:00:58.239><c> page</c><00:00:58.640><c> we're</c><00:00:58.879><c> going</c><00:00:59.120><c> to</c><00:00:59.280><c> get</c>
+
+00:00:59.510 --> 00:00:59.520 align:start position:0%
+we refresh the page we're going to get
+ 
+
+00:00:59.520 --> 00:01:01.510 align:start position:0%
+we refresh the page we're going to get
+10.<00:00:59.840><c> on</c><00:00:59.920><c> the</c><00:01:00.079><c> other</c><00:01:00.320><c> hand</c><00:01:00.559><c> when</c><00:01:00.719><c> you</c><00:01:00.960><c> define</c><00:01:01.359><c> a</c>
+
+00:01:01.510 --> 00:01:01.520 align:start position:0%
+10. on the other hand when you define a
+ 
+
+00:01:01.520 --> 00:01:02.069 align:start position:0%
+10. on the other hand when you define a
+function
+
+00:01:02.069 --> 00:01:02.079 align:start position:0%
+function
+ 
+
+00:01:02.079 --> 00:01:03.990 align:start position:0%
+function
+variables<00:01:02.640><c> within</c><00:01:02.960><c> that</c><00:01:03.280><c> function</c><00:01:03.760><c> have</c>
+
+00:01:03.990 --> 00:01:04.000 align:start position:0%
+variables within that function have
+ 
+
+00:01:04.000 --> 00:01:06.230 align:start position:0%
+variables within that function have
+local<00:01:04.400><c> scope</c><00:01:04.799><c> and</c><00:01:04.960><c> are</c><00:01:05.119><c> limited</c><00:01:05.519><c> to</c><00:01:05.680><c> the</c><00:01:05.840><c> local</c>
+
+00:01:06.230 --> 00:01:06.240 align:start position:0%
+local scope and are limited to the local
+ 
+
+00:01:06.240 --> 00:01:08.630 align:start position:0%
+local scope and are limited to the local
+function<00:01:06.720><c> scope</c><00:01:07.119><c> for</c><00:01:07.280><c> example</c><00:01:07.760><c> if</c><00:01:07.920><c> i</c><00:01:08.080><c> define</c><00:01:08.479><c> a</c>
+
+00:01:08.630 --> 00:01:08.640 align:start position:0%
+function scope for example if i define a
+ 
+
+00:01:08.640 --> 00:01:09.990 align:start position:0%
+function scope for example if i define a
+function<00:01:09.200><c> full</c><00:01:09.520><c> here</c>
+
+00:01:09.990 --> 00:01:10.000 align:start position:0%
+function full here
+ 
+
+00:01:10.000 --> 00:01:12.950 align:start position:0%
+function full here
+and<00:01:10.159><c> i</c><00:01:10.320><c> try</c><00:01:10.560><c> to</c><00:01:10.799><c> echo</c><00:01:11.200><c> out</c><00:01:11.680><c> x</c><00:01:12.000><c> from</c><00:01:12.320><c> here</c><00:01:12.799><c> and</c>
+
+00:01:12.950 --> 00:01:12.960 align:start position:0%
+and i try to echo out x from here and
+ 
+
+00:01:12.960 --> 00:01:14.550 align:start position:0%
+and i try to echo out x from here and
+let<00:01:13.119><c> me</c><00:01:13.360><c> comment</c><00:01:13.760><c> these</c><00:01:14.159><c> out</c>
+
+00:01:14.550 --> 00:01:14.560 align:start position:0%
+let me comment these out
+ 
+
+00:01:14.560 --> 00:01:16.390 align:start position:0%
+let me comment these out
+and<00:01:14.720><c> i'm</c><00:01:14.880><c> going</c><00:01:15.040><c> to</c><00:01:15.280><c> call</c><00:01:15.520><c> the</c><00:01:15.920><c> function</c>
+
+00:01:16.390 --> 00:01:16.400 align:start position:0%
+and i'm going to call the function
+ 
+
+00:01:16.400 --> 00:01:18.390 align:start position:0%
+and i'm going to call the function
+through<00:01:16.720><c> here</c><00:01:17.200><c> and</c><00:01:17.360><c> we</c><00:01:17.520><c> refresh</c><00:01:17.920><c> the</c><00:01:18.080><c> page</c>
+
+00:01:18.390 --> 00:01:18.400 align:start position:0%
+through here and we refresh the page
+ 
+
+00:01:18.400 --> 00:01:20.550 align:start position:0%
+through here and we refresh the page
+we're<00:01:18.640><c> going</c><00:01:18.880><c> to</c><00:01:19.040><c> get</c><00:01:19.280><c> the</c><00:01:19.520><c> warning</c><00:01:20.000><c> undefined</c>
+
+00:01:20.550 --> 00:01:20.560 align:start position:0%
+we're going to get the warning undefined
+ 
+
+00:01:20.560 --> 00:01:21.429 align:start position:0%
+we're going to get the warning undefined
+variable<00:01:21.040><c> x</c>
+
+00:01:21.429 --> 00:01:21.439 align:start position:0%
+variable x
+ 
+
+00:01:21.439 --> 00:01:23.030 align:start position:0%
+variable x
+and<00:01:21.600><c> that's</c><00:01:21.840><c> because</c><00:01:22.159><c> every</c><00:01:22.400><c> variable</c><00:01:22.799><c> within</c>
+
+00:01:23.030 --> 00:01:23.040 align:start position:0%
+and that's because every variable within
+ 
+
+00:01:23.040 --> 00:01:24.789 align:start position:0%
+and that's because every variable within
+the<00:01:23.200><c> function</c><00:01:23.600><c> has</c><00:01:23.920><c> local</c><00:01:24.240><c> scope</c><00:01:24.560><c> for</c>
+
+00:01:24.789 --> 00:01:24.799 align:start position:0%
+the function has local scope for
+ 
+
+00:01:24.799 --> 00:01:27.109 align:start position:0%
+the function has local scope for
+variable<00:01:25.280><c> x</c><00:01:25.520><c> to</c><00:01:25.759><c> exist</c><00:01:26.159><c> here</c><00:01:26.400><c> we</c><00:01:26.560><c> have</c><00:01:26.799><c> three</c>
+
+00:01:27.109 --> 00:01:27.119 align:start position:0%
+variable x to exist here we have three
+ 
+
+00:01:27.119 --> 00:01:27.749 align:start position:0%
+variable x to exist here we have three
+options
+
+00:01:27.749 --> 00:01:27.759 align:start position:0%
+options
+ 
+
+00:01:27.759 --> 00:01:29.749 align:start position:0%
+options
+one<00:01:28.080><c> is</c><00:01:28.240><c> we</c><00:01:28.400><c> define</c><00:01:28.799><c> the</c><00:01:28.960><c> variable</c><00:01:29.360><c> within</c>
+
+00:01:29.749 --> 00:01:29.759 align:start position:0%
+one is we define the variable within
+ 
+
+00:01:29.759 --> 00:01:32.149 align:start position:0%
+one is we define the variable within
+here<00:01:30.240><c> something</c><00:01:30.640><c> like</c><00:01:30.880><c> that</c><00:01:31.200><c> and</c><00:01:31.360><c> now</c><00:01:31.680><c> x</c><00:01:31.920><c> will</c>
+
+00:01:32.149 --> 00:01:32.159 align:start position:0%
+here something like that and now x will
+ 
+
+00:01:32.159 --> 00:01:33.030 align:start position:0%
+here something like that and now x will
+equal<00:01:32.400><c> to</c><00:01:32.640><c> one</c>
+
+00:01:33.030 --> 00:01:33.040 align:start position:0%
+equal to one
+ 
+
+00:01:33.040 --> 00:01:35.030 align:start position:0%
+equal to one
+another<00:01:33.439><c> option</c><00:01:33.840><c> is</c><00:01:33.920><c> that</c><00:01:34.079><c> we</c><00:01:34.240><c> define</c><00:01:34.640><c> that</c><00:01:34.880><c> as</c>
+
+00:01:35.030 --> 00:01:35.040 align:start position:0%
+another option is that we define that as
+ 
+
+00:01:35.040 --> 00:01:36.950 align:start position:0%
+another option is that we define that as
+a<00:01:35.119><c> parameter</c><00:01:35.759><c> and</c><00:01:35.920><c> we</c><00:01:36.159><c> pass</c><00:01:36.400><c> that</c><00:01:36.640><c> in</c>
+
+00:01:36.950 --> 00:01:36.960 align:start position:0%
+a parameter and we pass that in
+ 
+
+00:01:36.960 --> 00:01:39.109 align:start position:0%
+a parameter and we pass that in
+as<00:01:37.119><c> an</c><00:01:37.280><c> argument</c><00:01:38.000><c> like</c><00:01:38.240><c> this</c><00:01:38.640><c> and</c><00:01:38.799><c> now</c><00:01:38.960><c> we</c>
+
+00:01:39.109 --> 00:01:39.119 align:start position:0%
+as an argument like this and now we
+ 
+
+00:01:39.119 --> 00:01:40.149 align:start position:0%
+as an argument like this and now we
+refresh<00:01:39.520><c> the</c><00:01:39.680><c> page</c>
+
+00:01:40.149 --> 00:01:40.159 align:start position:0%
+refresh the page
+ 
+
+00:01:40.159 --> 00:01:42.230 align:start position:0%
+refresh the page
+and<00:01:40.320><c> it</c><00:01:40.400><c> works</c><00:01:40.880><c> the</c><00:01:41.040><c> third</c><00:01:41.360><c> option</c><00:01:41.680><c> is</c><00:01:41.920><c> using</c>
+
+00:01:42.230 --> 00:01:42.240 align:start position:0%
+and it works the third option is using
+ 
+
+00:01:42.240 --> 00:01:43.910 align:start position:0%
+and it works the third option is using
+the<00:01:42.399><c> global</c><00:01:42.720><c> keywords</c><00:01:43.280><c> to</c><00:01:43.439><c> access</c><00:01:43.759><c> the</c>
+
+00:01:43.910 --> 00:01:43.920 align:start position:0%
+the global keywords to access the
+ 
+
+00:01:43.920 --> 00:01:45.350 align:start position:0%
+the global keywords to access the
+variables<00:01:44.320><c> in</c><00:01:44.399><c> the</c><00:01:44.560><c> global</c><00:01:44.880><c> scope</c>
+
+00:01:45.350 --> 00:01:45.360 align:start position:0%
+variables in the global scope
+ 
+
+00:01:45.360 --> 00:01:47.190 align:start position:0%
+variables in the global scope
+so<00:01:45.520><c> to</c><00:01:45.759><c> access</c><00:01:46.079><c> the</c><00:01:46.240><c> variables</c><00:01:46.640><c> in</c><00:01:46.799><c> the</c><00:01:46.880><c> global</c>
+
+00:01:47.190 --> 00:01:47.200 align:start position:0%
+so to access the variables in the global
+ 
+
+00:01:47.200 --> 00:01:49.590 align:start position:0%
+so to access the variables in the global
+scope<00:01:47.600><c> you</c><00:01:47.759><c> simply</c><00:01:48.320><c> add</c><00:01:48.560><c> the</c><00:01:48.640><c> global</c><00:01:49.119><c> keyword</c>
+
+00:01:49.590 --> 00:01:49.600 align:start position:0%
+scope you simply add the global keyword
+ 
+
+00:01:49.600 --> 00:01:51.109 align:start position:0%
+scope you simply add the global keyword
+to<00:01:49.759><c> the</c><00:01:49.840><c> variable</c><00:01:50.320><c> so</c><00:01:50.560><c> like</c><00:01:50.799><c> this</c>
+
+00:01:51.109 --> 00:01:51.119 align:start position:0%
+to the variable so like this
+ 
+
+00:01:51.119 --> 00:01:53.749 align:start position:0%
+to the variable so like this
+global<00:01:51.680><c> and</c><00:01:52.000><c> x</c><00:01:52.560><c> and</c><00:01:52.720><c> now</c><00:01:53.200><c> x</c><00:01:53.439><c> will</c><00:01:53.600><c> be</c>
+
+00:01:53.749 --> 00:01:53.759 align:start position:0%
+global and x and now x will be
+ 
+
+00:01:53.759 --> 00:01:55.429 align:start position:0%
+global and x and now x will be
+accessible<00:01:54.399><c> within</c><00:01:54.720><c> the</c><00:01:54.960><c> function</c>
+
+00:01:55.429 --> 00:01:55.439 align:start position:0%
+accessible within the function
+ 
+
+00:01:55.439 --> 00:01:57.190 align:start position:0%
+accessible within the function
+if<00:01:55.520><c> we</c><00:01:55.680><c> refresh</c><00:01:56.079><c> the</c><00:01:56.240><c> page</c><00:01:56.640><c> we're</c><00:01:56.880><c> going</c><00:01:57.119><c> to</c>
+
+00:01:57.190 --> 00:01:57.200 align:start position:0%
+if we refresh the page we're going to
+ 
+
+00:01:57.200 --> 00:01:59.830 align:start position:0%
+if we refresh the page we're going to
+get<00:01:57.439><c> 5.</c><00:01:57.759><c> you're</c><00:01:58.079><c> also</c><00:01:58.479><c> able</c><00:01:58.799><c> to</c><00:01:59.040><c> change</c><00:01:59.439><c> it</c><00:01:59.680><c> so</c>
+
+00:01:59.830 --> 00:01:59.840 align:start position:0%
+get 5. you're also able to change it so
+ 
+
+00:01:59.840 --> 00:02:00.630 align:start position:0%
+get 5. you're also able to change it so
+if<00:02:00.000><c> you</c><00:02:00.159><c> change</c>
+
+00:02:00.630 --> 00:02:00.640 align:start position:0%
+if you change
+ 
+
+00:02:00.640 --> 00:02:03.429 align:start position:0%
+if you change
+x<00:02:00.960><c> to</c><00:02:01.200><c> 10</c><00:02:01.680><c> now</c><00:02:01.840><c> i</c><00:02:01.920><c> will</c><00:02:02.159><c> print</c><00:02:02.560><c> 10</c><00:02:02.880><c> but</c><00:02:03.119><c> this</c>
+
+00:02:03.429 --> 00:02:03.439 align:start position:0%
+x to 10 now i will print 10 but this
+ 
+
+00:02:03.439 --> 00:02:05.830 align:start position:0%
+x to 10 now i will print 10 but this
+actually<00:02:03.920><c> is</c><00:02:04.159><c> a</c><00:02:04.240><c> reference</c><00:02:04.880><c> to</c><00:02:05.040><c> the</c><00:02:05.280><c> original</c>
+
+00:02:05.830 --> 00:02:05.840 align:start position:0%
+actually is a reference to the original
+ 
+
+00:02:05.840 --> 00:02:07.190 align:start position:0%
+actually is a reference to the original
+variable<00:02:06.320><c> so</c><00:02:06.560><c> if</c><00:02:06.719><c> we</c><00:02:06.880><c> go</c>
+
+00:02:07.190 --> 00:02:07.200 align:start position:0%
+variable so if we go
+ 
+
+00:02:07.200 --> 00:02:10.229 align:start position:0%
+variable so if we go
+here<00:02:07.680><c> and</c><00:02:08.239><c> echo</c><00:02:08.640><c> out</c><00:02:08.959><c> the</c><00:02:09.119><c> x</c><00:02:09.599><c> we're</c><00:02:09.840><c> going</c><00:02:10.080><c> to</c>
+
+00:02:10.229 --> 00:02:10.239 align:start position:0%
+here and echo out the x we're going to
+ 
+
+00:02:10.239 --> 00:02:10.949 align:start position:0%
+here and echo out the x we're going to
+get<00:02:10.560><c> 10</c>
+
+00:02:10.949 --> 00:02:10.959 align:start position:0%
+get 10
+ 
+
+00:02:10.959 --> 00:02:13.510 align:start position:0%
+get 10
+as<00:02:11.120><c> well</c><00:02:11.360><c> and</c><00:02:11.520><c> not</c><00:02:11.760><c> the</c><00:02:11.920><c> 5.</c><00:02:12.319><c> php</c><00:02:12.800><c> stores</c><00:02:13.120><c> global</c>
+
+00:02:13.510 --> 00:02:13.520 align:start position:0%
+as well and not the 5. php stores global
+ 
+
+00:02:13.520 --> 00:02:15.589 align:start position:0%
+as well and not the 5. php stores global
+variables<00:02:14.000><c> in</c><00:02:14.160><c> an</c><00:02:14.239><c> associative</c><00:02:14.879><c> array</c><00:02:15.280><c> called</c>
+
+00:02:15.589 --> 00:02:15.599 align:start position:0%
+variables in an associative array called
+ 
+
+00:02:15.599 --> 00:02:16.309 align:start position:0%
+variables in an associative array called
+globals
+
+00:02:16.309 --> 00:02:16.319 align:start position:0%
+globals
+ 
+
+00:02:16.319 --> 00:02:18.470 align:start position:0%
+globals
+where<00:02:16.640><c> the</c><00:02:16.879><c> key</c><00:02:17.200><c> is</c><00:02:17.360><c> the</c><00:02:17.520><c> variable</c><00:02:18.000><c> name</c><00:02:18.319><c> and</c>
+
+00:02:18.470 --> 00:02:18.480 align:start position:0%
+where the key is the variable name and
+ 
+
+00:02:18.480 --> 00:02:20.790 align:start position:0%
+where the key is the variable name and
+the<00:02:18.640><c> value</c><00:02:19.200><c> is</c><00:02:19.280><c> the</c><00:02:19.440><c> variable</c><00:02:19.920><c> value</c><00:02:20.400><c> so</c><00:02:20.640><c> you</c>
+
+00:02:20.790 --> 00:02:20.800 align:start position:0%
+the value is the variable value so you
+ 
+
+00:02:20.800 --> 00:02:22.150 align:start position:0%
+the value is the variable value so you
+could<00:02:21.040><c> access</c><00:02:21.360><c> them</c><00:02:21.599><c> that</c><00:02:21.840><c> way</c>
+
+00:02:22.150 --> 00:02:22.160 align:start position:0%
+could access them that way
+ 
+
+00:02:22.160 --> 00:02:24.070 align:start position:0%
+could access them that way
+instead<00:02:22.480><c> of</c><00:02:22.560><c> using</c><00:02:22.879><c> the</c><00:02:23.040><c> global</c><00:02:23.440><c> keywords</c><00:02:23.840><c> so</c>
+
+00:02:24.070 --> 00:02:24.080 align:start position:0%
+instead of using the global keywords so
+ 
+
+00:02:24.080 --> 00:02:25.589 align:start position:0%
+instead of using the global keywords so
+for<00:02:24.239><c> example</c><00:02:24.720><c> we</c><00:02:24.879><c> could</c><00:02:25.120><c> here</c>
+
+00:02:25.589 --> 00:02:25.599 align:start position:0%
+for example we could here
+ 
+
+00:02:25.599 --> 00:02:28.550 align:start position:0%
+for example we could here
+instead<00:02:26.080><c> say</c><00:02:26.400><c> globalx</c><00:02:27.440><c> and</c><00:02:27.680><c> echo</c><00:02:28.000><c> that</c><00:02:28.239><c> out</c>
+
+00:02:28.550 --> 00:02:28.560 align:start position:0%
+instead say globalx and echo that out
+ 
+
+00:02:28.560 --> 00:02:29.910 align:start position:0%
+instead say globalx and echo that out
+and<00:02:28.720><c> remove</c><00:02:29.040><c> this</c><00:02:29.280><c> from</c><00:02:29.520><c> here</c>
+
+00:02:29.910 --> 00:02:29.920 align:start position:0%
+and remove this from here
+ 
+
+00:02:29.920 --> 00:02:31.589 align:start position:0%
+and remove this from here
+we<00:02:30.080><c> refresh</c><00:02:30.720><c> and</c><00:02:30.800><c> as</c><00:02:30.959><c> you</c><00:02:31.120><c> can</c><00:02:31.200><c> see</c><00:02:31.360><c> we're</c>
+
+00:02:31.589 --> 00:02:31.599 align:start position:0%
+we refresh and as you can see we're
+ 
+
+00:02:31.599 --> 00:02:33.110 align:start position:0%
+we refresh and as you can see we're
+getting<00:02:31.920><c> five</c><00:02:32.239><c> now</c><00:02:32.400><c> you</c><00:02:32.560><c> could</c><00:02:32.720><c> also</c>
+
+00:02:33.110 --> 00:02:33.120 align:start position:0%
+getting five now you could also
+ 
+
+00:02:33.120 --> 00:02:35.509 align:start position:0%
+getting five now you could also
+change<00:02:33.440><c> that</c><00:02:33.920><c> the</c><00:02:34.080><c> same</c><00:02:34.400><c> way</c><00:02:34.800><c> so</c><00:02:34.959><c> we</c><00:02:35.120><c> could</c><00:02:35.360><c> set</c>
+
+00:02:35.509 --> 00:02:35.519 align:start position:0%
+change that the same way so we could set
+ 
+
+00:02:35.519 --> 00:02:36.550 align:start position:0%
+change that the same way so we could set
+this<00:02:35.760><c> to</c><00:02:36.000><c> 10</c>
+
+00:02:36.550 --> 00:02:36.560 align:start position:0%
+this to 10
+ 
+
+00:02:36.560 --> 00:02:38.949 align:start position:0%
+this to 10
+we<00:02:36.720><c> refresh</c><00:02:37.440><c> and</c><00:02:37.599><c> it</c><00:02:37.760><c> prints</c><00:02:38.080><c> 10</c><00:02:38.400><c> from</c><00:02:38.640><c> both</c>
+
+00:02:38.949 --> 00:02:38.959 align:start position:0%
+we refresh and it prints 10 from both
+ 
+
+00:02:38.959 --> 00:02:41.030 align:start position:0%
+we refresh and it prints 10 from both
+places<00:02:39.519><c> the</c><00:02:39.680><c> global</c><00:02:40.080><c> variable</c><00:02:40.560><c> here</c><00:02:40.879><c> is</c>
+
+00:02:41.030 --> 00:02:41.040 align:start position:0%
+places the global variable here is
+ 
+
+00:02:41.040 --> 00:02:43.190 align:start position:0%
+places the global variable here is
+what's<00:02:41.360><c> called</c><00:02:41.680><c> the</c><00:02:41.760><c> super</c><00:02:42.160><c> global</c><00:02:42.560><c> and</c><00:02:42.720><c> php</c>
+
+00:02:43.190 --> 00:02:43.200 align:start position:0%
+what's called the super global and php
+ 
+
+00:02:43.200 --> 00:02:45.270 align:start position:0%
+what's called the super global and php
+offers<00:02:43.519><c> some</c><00:02:43.760><c> more</c><00:02:44.000><c> super</c><00:02:44.400><c> globals</c><00:02:44.959><c> that</c><00:02:45.120><c> you</c>
+
+00:02:45.270 --> 00:02:45.280 align:start position:0%
+offers some more super globals that you
+ 
+
+00:02:45.280 --> 00:02:45.910 align:start position:0%
+offers some more super globals that you
+could<00:02:45.519><c> use</c>
+
+00:02:45.910 --> 00:02:45.920 align:start position:0%
+could use
+ 
+
+00:02:45.920 --> 00:02:47.589 align:start position:0%
+could use
+this<00:02:46.160><c> super</c><00:02:46.480><c> global</c><00:02:46.959><c> and</c><00:02:47.040><c> the</c><00:02:47.200><c> global</c>
+
+00:02:47.589 --> 00:02:47.599 align:start position:0%
+this super global and the global
+ 
+
+00:02:47.599 --> 00:02:48.949 align:start position:0%
+this super global and the global
+variables<00:02:48.160><c> in</c><00:02:48.319><c> general</c>
+
+00:02:48.949 --> 00:02:48.959 align:start position:0%
+variables in general
+ 
+
+00:02:48.959 --> 00:02:50.710 align:start position:0%
+variables in general
+are<00:02:49.120><c> something</c><00:02:49.519><c> that</c><00:02:49.680><c> you</c><00:02:49.840><c> should</c><00:02:50.080><c> avoid</c><00:02:50.480><c> at</c>
+
+00:02:50.710 --> 00:02:50.720 align:start position:0%
+are something that you should avoid at
+ 
+
+00:02:50.720 --> 00:02:53.110 align:start position:0%
+are something that you should avoid at
+all<00:02:50.879><c> costs</c><00:02:51.440><c> it</c><00:02:51.599><c> makes</c><00:02:51.920><c> code</c><00:02:52.319><c> harder</c><00:02:52.640><c> to</c><00:02:52.800><c> read</c>
+
+00:02:53.110 --> 00:02:53.120 align:start position:0%
+all costs it makes code harder to read
+ 
+
+00:02:53.120 --> 00:02:55.270 align:start position:0%
+all costs it makes code harder to read
+harder<00:02:53.519><c> to</c><00:02:53.680><c> maintain</c><00:02:54.239><c> and</c><00:02:54.400><c> a</c><00:02:54.480><c> lot</c><00:02:54.720><c> easier</c><00:02:55.120><c> to</c>
+
+00:02:55.270 --> 00:02:55.280 align:start position:0%
+harder to maintain and a lot easier to
+ 
+
+00:02:55.280 --> 00:02:57.270 align:start position:0%
+harder to maintain and a lot easier to
+introduce<00:02:55.840><c> bugs</c><00:02:56.239><c> instead</c><00:02:56.560><c> of</c><00:02:56.640><c> doing</c><00:02:56.959><c> it</c><00:02:57.040><c> like</c>
+
+00:02:57.270 --> 00:02:57.280 align:start position:0%
+introduce bugs instead of doing it like
+ 
+
+00:02:57.280 --> 00:02:58.710 align:start position:0%
+introduce bugs instead of doing it like
+this<00:02:57.519><c> you</c><00:02:57.680><c> should</c><00:02:57.920><c> use</c><00:02:58.080><c> the</c><00:02:58.239><c> function</c>
+
+00:02:58.710 --> 00:02:58.720 align:start position:0%
+this you should use the function
+ 
+
+00:02:58.720 --> 00:03:00.869 align:start position:0%
+this you should use the function
+parameters<00:02:59.360><c> and</c><00:02:59.599><c> function</c><00:03:00.000><c> returns</c><00:03:00.560><c> to</c><00:03:00.720><c> get</c>
+
+00:03:00.869 --> 00:03:00.879 align:start position:0%
+parameters and function returns to get
+ 
+
+00:03:00.879 --> 00:03:02.710 align:start position:0%
+parameters and function returns to get
+the<00:03:01.040><c> data</c><00:03:01.440><c> in</c><00:03:01.680><c> and</c><00:03:01.840><c> out</c><00:03:02.000><c> of</c><00:03:02.080><c> the</c><00:03:02.239><c> function</c>
+
+00:03:02.710 --> 00:03:02.720 align:start position:0%
+the data in and out of the function
+ 
+
+00:03:02.720 --> 00:03:04.550 align:start position:0%
+the data in and out of the function
+we<00:03:02.879><c> will</c><00:03:03.040><c> talk</c><00:03:03.280><c> more</c><00:03:03.519><c> about</c><00:03:03.760><c> the</c><00:03:04.000><c> other</c><00:03:04.239><c> super</c>
+
+00:03:04.550 --> 00:03:04.560 align:start position:0%
+we will talk more about the other super
+ 
+
+00:03:04.560 --> 00:03:06.070 align:start position:0%
+we will talk more about the other super
+globals<00:03:05.040><c> which</c><00:03:05.360><c> are</c><00:03:05.519><c> useful</c>
+
+00:03:06.070 --> 00:03:06.080 align:start position:0%
+globals which are useful
+ 
+
+00:03:06.080 --> 00:03:08.869 align:start position:0%
+globals which are useful
+like<00:03:06.400><c> sessions</c><00:03:06.879><c> cookies</c><00:03:07.519><c> requests</c><00:03:08.159><c> and</c><00:03:08.319><c> so</c><00:03:08.560><c> on</c>
+
+00:03:08.869 --> 00:03:08.879 align:start position:0%
+like sessions cookies requests and so on
+ 
+
+00:03:08.879 --> 00:03:10.790 align:start position:0%
+like sessions cookies requests and so on
+later<00:03:09.280><c> in</c><00:03:09.360><c> the</c><00:03:09.519><c> course</c><00:03:09.920><c> so</c><00:03:10.080><c> let's</c><00:03:10.319><c> move</c><00:03:10.480><c> on</c><00:03:10.640><c> to</c>
+
+00:03:10.790 --> 00:03:10.800 align:start position:0%
+later in the course so let's move on to
+ 
+
+00:03:10.800 --> 00:03:12.949 align:start position:0%
+later in the course so let's move on to
+another<00:03:11.280><c> topic</c><00:03:11.680><c> which</c><00:03:11.920><c> is</c><00:03:12.000><c> static</c><00:03:12.400><c> variables</c>
+
+00:03:12.949 --> 00:03:12.959 align:start position:0%
+another topic which is static variables
+ 
+
+00:03:12.959 --> 00:03:14.790 align:start position:0%
+another topic which is static variables
+a<00:03:13.120><c> static</c><00:03:13.519><c> variable</c><00:03:14.000><c> is</c><00:03:14.080><c> just</c><00:03:14.319><c> a</c><00:03:14.400><c> regular</c>
+
+00:03:14.790 --> 00:03:14.800 align:start position:0%
+a static variable is just a regular
+ 
+
+00:03:14.800 --> 00:03:16.309 align:start position:0%
+a static variable is just a regular
+variable<00:03:15.280><c> with</c><00:03:15.440><c> the</c><00:03:15.519><c> local</c><00:03:15.840><c> scope</c><00:03:16.239><c> the</c>
+
+00:03:16.309 --> 00:03:16.319 align:start position:0%
+variable with the local scope the
+ 
+
+00:03:16.319 --> 00:03:18.070 align:start position:0%
+variable with the local scope the
+difference<00:03:16.800><c> is</c><00:03:16.959><c> that</c><00:03:17.040><c> the</c><00:03:17.200><c> regular</c><00:03:17.599><c> variable</c>
+
+00:03:18.070 --> 00:03:18.080 align:start position:0%
+difference is that the regular variable
+ 
+
+00:03:18.080 --> 00:03:19.830 align:start position:0%
+difference is that the regular variable
+gets<00:03:18.239><c> destroyed</c><00:03:18.800><c> outside</c><00:03:19.200><c> of</c><00:03:19.280><c> the</c><00:03:19.440><c> scope</c>
+
+00:03:19.830 --> 00:03:19.840 align:start position:0%
+gets destroyed outside of the scope
+ 
+
+00:03:19.840 --> 00:03:21.830 align:start position:0%
+gets destroyed outside of the scope
+boundary<00:03:20.400><c> while</c><00:03:20.640><c> the</c><00:03:20.800><c> static</c><00:03:21.120><c> variable</c><00:03:21.599><c> does</c>
+
+00:03:21.830 --> 00:03:21.840 align:start position:0%
+boundary while the static variable does
+ 
+
+00:03:21.840 --> 00:03:23.670 align:start position:0%
+boundary while the static variable does
+not<00:03:22.000><c> get</c><00:03:22.239><c> destroyed</c><00:03:22.720><c> and</c><00:03:22.879><c> it</c><00:03:22.959><c> retains</c><00:03:23.440><c> its</c>
+
+00:03:23.670 --> 00:03:23.680 align:start position:0%
+not get destroyed and it retains its
+ 
+
+00:03:23.680 --> 00:03:24.229 align:start position:0%
+not get destroyed and it retains its
+value
+
+00:03:24.229 --> 00:03:24.239 align:start position:0%
+value
+ 
+
+00:03:24.239 --> 00:03:26.309 align:start position:0%
+value
+for<00:03:24.400><c> example</c><00:03:24.879><c> i</c><00:03:25.040><c> created</c><00:03:25.440><c> a</c><00:03:25.519><c> function</c><00:03:25.920><c> here</c>
+
+00:03:26.309 --> 00:03:26.319 align:start position:0%
+for example i created a function here
+ 
+
+00:03:26.319 --> 00:03:28.789 align:start position:0%
+for example i created a function here
+called<00:03:26.720><c> get</c><00:03:26.959><c> value</c><00:03:27.519><c> which</c><00:03:27.840><c> does</c><00:03:28.080><c> some</c><00:03:28.319><c> kind</c><00:03:28.560><c> of</c>
+
+00:03:28.789 --> 00:03:28.799 align:start position:0%
+called get value which does some kind of
+ 
+
+00:03:28.799 --> 00:03:31.190 align:start position:0%
+called get value which does some kind of
+processing<00:03:29.440><c> and</c><00:03:29.680><c> it</c><00:03:29.840><c> gets</c><00:03:30.080><c> the</c><00:03:30.319><c> value</c><00:03:30.799><c> from</c><00:03:31.040><c> a</c>
+
+00:03:31.190 --> 00:03:31.200 align:start position:0%
+processing and it gets the value from a
+ 
+
+00:03:31.200 --> 00:03:32.229 align:start position:0%
+processing and it gets the value from a
+very<00:03:31.519><c> expensive</c>
+
+00:03:32.229 --> 00:03:32.239 align:start position:0%
+very expensive
+ 
+
+00:03:32.239 --> 00:03:34.550 align:start position:0%
+very expensive
+function<00:03:32.879><c> but</c><00:03:33.040><c> before</c><00:03:33.440><c> returning</c><00:03:33.920><c> the</c><00:03:34.080><c> value</c>
+
+00:03:34.550 --> 00:03:34.560 align:start position:0%
+function but before returning the value
+ 
+
+00:03:34.560 --> 00:03:36.390 align:start position:0%
+function but before returning the value
+you<00:03:34.720><c> might</c><00:03:34.959><c> do</c><00:03:35.200><c> some</c><00:03:35.440><c> kind</c><00:03:35.680><c> of</c><00:03:35.840><c> processing</c>
+
+00:03:36.390 --> 00:03:36.400 align:start position:0%
+you might do some kind of processing
+ 
+
+00:03:36.400 --> 00:03:37.350 align:start position:0%
+you might do some kind of processing
+with<00:03:36.640><c> that</c><00:03:36.879><c> value</c>
+
+00:03:37.350 --> 00:03:37.360 align:start position:0%
+with that value
+ 
+
+00:03:37.360 --> 00:03:39.030 align:start position:0%
+with that value
+and<00:03:37.440><c> then</c><00:03:37.760><c> return</c><00:03:38.159><c> it</c><00:03:38.400><c> because</c><00:03:38.640><c> in</c><00:03:38.799><c> real</c>
+
+00:03:39.030 --> 00:03:39.040 align:start position:0%
+and then return it because in real
+ 
+
+00:03:39.040 --> 00:03:40.710 align:start position:0%
+and then return it because in real
+application<00:03:39.599><c> you</c><00:03:39.680><c> would</c><00:03:39.920><c> probably</c><00:03:40.319><c> do</c><00:03:40.480><c> some</c>
+
+00:03:40.710 --> 00:03:40.720 align:start position:0%
+application you would probably do some
+ 
+
+00:03:40.720 --> 00:03:42.550 align:start position:0%
+application you would probably do some
+sort<00:03:40.959><c> of</c><00:03:41.120><c> processing</c><00:03:41.599><c> with</c><00:03:41.840><c> the</c><00:03:41.920><c> value</c><00:03:42.400><c> and</c>
+
+00:03:42.550 --> 00:03:42.560 align:start position:0%
+sort of processing with the value and
+ 
+
+00:03:42.560 --> 00:03:44.550 align:start position:0%
+sort of processing with the value and
+then<00:03:42.720><c> you</c><00:03:42.879><c> would</c><00:03:43.040><c> return</c><00:03:43.519><c> it</c><00:03:43.680><c> so</c><00:03:43.920><c> let's</c><00:03:44.159><c> assume</c>
+
+00:03:44.550 --> 00:03:44.560 align:start position:0%
+then you would return it so let's assume
+ 
+
+00:03:44.560 --> 00:03:46.070 align:start position:0%
+then you would return it so let's assume
+that<00:03:44.799><c> for</c><00:03:45.040><c> now</c><00:03:45.280><c> let's</c><00:03:45.599><c> implement</c>
+
+00:03:46.070 --> 00:03:46.080 align:start position:0%
+that for now let's implement
+ 
+
+00:03:46.080 --> 00:03:48.070 align:start position:0%
+that for now let's implement
+a<00:03:46.239><c> very</c><00:03:46.560><c> expensive</c><00:03:47.120><c> function</c><00:03:47.519><c> here</c><00:03:47.760><c> and</c><00:03:47.920><c> we</c>
+
+00:03:48.070 --> 00:03:48.080 align:start position:0%
+a very expensive function here and we
+ 
+
+00:03:48.080 --> 00:03:50.149 align:start position:0%
+a very expensive function here and we
+can<00:03:48.319><c> simulate</c><00:03:48.879><c> that</c><00:03:49.040><c> by</c><00:03:49.280><c> using</c><00:03:49.599><c> the</c><00:03:49.840><c> sleep</c>
+
+00:03:50.149 --> 00:03:50.159 align:start position:0%
+can simulate that by using the sleep
+ 
+
+00:03:50.159 --> 00:03:51.990 align:start position:0%
+can simulate that by using the sleep
+function<00:03:50.560><c> to</c><00:03:50.799><c> have</c><00:03:50.959><c> the</c><00:03:51.120><c> script</c><00:03:51.519><c> sleep</c>
+
+00:03:51.990 --> 00:03:52.000 align:start position:0%
+function to have the script sleep
+ 
+
+00:03:52.000 --> 00:03:54.470 align:start position:0%
+function to have the script sleep
+for<00:03:52.239><c> a</c><00:03:52.319><c> few</c><00:03:52.560><c> seconds</c><00:03:53.280><c> now</c><00:03:53.599><c> here</c><00:03:53.840><c> we</c><00:03:54.000><c> can</c><00:03:54.239><c> do</c>
+
+00:03:54.470 --> 00:03:54.480 align:start position:0%
+for a few seconds now here we can do
+ 
+
+00:03:54.480 --> 00:03:55.110 align:start position:0%
+for a few seconds now here we can do
+echo
+
+00:03:55.110 --> 00:03:55.120 align:start position:0%
+echo
+ 
+
+00:03:55.120 --> 00:03:57.509 align:start position:0%
+echo
+get<00:03:55.439><c> value</c><00:03:56.080><c> and</c><00:03:56.239><c> let's</c><00:03:56.480><c> add</c><00:03:56.720><c> a</c><00:03:56.799><c> break</c><00:03:57.120><c> line</c><00:03:57.439><c> and</c>
+
+00:03:57.509 --> 00:03:57.519 align:start position:0%
+get value and let's add a break line and
+ 
+
+00:03:57.519 --> 00:03:59.350 align:start position:0%
+get value and let's add a break line and
+we<00:03:57.680><c> refresh</c><00:03:58.080><c> the</c><00:03:58.239><c> page</c><00:03:58.560><c> it's</c><00:03:58.799><c> going</c><00:03:58.959><c> to</c><00:03:59.120><c> wait</c>
+
+00:03:59.350 --> 00:03:59.360 align:start position:0%
+we refresh the page it's going to wait
+ 
+
+00:03:59.360 --> 00:04:00.309 align:start position:0%
+we refresh the page it's going to wait
+for<00:03:59.599><c> two</c><00:03:59.760><c> seconds</c>
+
+00:04:00.309 --> 00:04:00.319 align:start position:0%
+for two seconds
+ 
+
+00:04:00.319 --> 00:04:02.070 align:start position:0%
+for two seconds
+and<00:04:00.480><c> it's</c><00:04:00.640><c> going</c><00:04:00.799><c> to</c><00:04:00.959><c> print</c><00:04:01.280><c> 10.</c><00:04:01.599><c> now</c><00:04:01.760><c> what</c><00:04:01.920><c> if</c>
+
+00:04:02.070 --> 00:04:02.080 align:start position:0%
+and it's going to print 10. now what if
+ 
+
+00:04:02.080 --> 00:04:03.670 align:start position:0%
+and it's going to print 10. now what if
+you<00:04:02.239><c> needed</c><00:04:02.480><c> to</c><00:04:02.720><c> call</c><00:04:02.959><c> this</c><00:04:03.200><c> function</c>
+
+00:04:03.670 --> 00:04:03.680 align:start position:0%
+you needed to call this function
+ 
+
+00:04:03.680 --> 00:04:05.429 align:start position:0%
+you needed to call this function
+multiple<00:04:04.239><c> times</c><00:04:04.560><c> because</c><00:04:04.879><c> you</c><00:04:04.959><c> might</c><00:04:05.120><c> want</c><00:04:05.280><c> to</c>
+
+00:04:05.429 --> 00:04:05.439 align:start position:0%
+multiple times because you might want to
+ 
+
+00:04:05.439 --> 00:04:07.429 align:start position:0%
+multiple times because you might want to
+get<00:04:05.680><c> that</c><00:04:05.920><c> value</c><00:04:06.319><c> from</c><00:04:06.480><c> multiple</c><00:04:06.959><c> places</c>
+
+00:04:07.429 --> 00:04:07.439 align:start position:0%
+get that value from multiple places
+ 
+
+00:04:07.439 --> 00:04:07.830 align:start position:0%
+get that value from multiple places
+right
+
+00:04:07.830 --> 00:04:07.840 align:start position:0%
+right
+ 
+
+00:04:07.840 --> 00:04:09.429 align:start position:0%
+right
+i'm<00:04:08.000><c> just</c><00:04:08.159><c> going</c><00:04:08.319><c> to</c><00:04:08.400><c> duplicate</c><00:04:08.959><c> it</c><00:04:09.040><c> this</c><00:04:09.200><c> way</c>
+
+00:04:09.429 --> 00:04:09.439 align:start position:0%
+i'm just going to duplicate it this way
+ 
+
+00:04:09.439 --> 00:04:11.670 align:start position:0%
+i'm just going to duplicate it this way
+just<00:04:09.599><c> to</c><00:04:09.840><c> showcase</c><00:04:10.560><c> how</c><00:04:10.799><c> it</c><00:04:10.879><c> would</c><00:04:11.120><c> work</c><00:04:11.439><c> but</c>
+
+00:04:11.670 --> 00:04:11.680 align:start position:0%
+just to showcase how it would work but
+ 
+
+00:04:11.680 --> 00:04:13.350 align:start position:0%
+just to showcase how it would work but
+in<00:04:11.840><c> real</c><00:04:12.080><c> application</c><00:04:12.640><c> you</c><00:04:12.720><c> would</c><00:04:12.959><c> probably</c>
+
+00:04:13.350 --> 00:04:13.360 align:start position:0%
+in real application you would probably
+ 
+
+00:04:13.360 --> 00:04:13.990 align:start position:0%
+in real application you would probably
+call<00:04:13.519><c> this</c><00:04:13.760><c> from</c>
+
+00:04:13.990 --> 00:04:14.000 align:start position:0%
+call this from
+ 
+
+00:04:14.000 --> 00:04:15.750 align:start position:0%
+call this from
+different<00:04:14.480><c> parts</c><00:04:14.799><c> of</c><00:04:14.879><c> your</c><00:04:15.040><c> code</c><00:04:15.360><c> but</c><00:04:15.519><c> the</c>
+
+00:04:15.750 --> 00:04:15.760 align:start position:0%
+different parts of your code but the
+ 
+
+00:04:15.760 --> 00:04:18.150 align:start position:0%
+different parts of your code but the
+idea<00:04:16.160><c> is</c><00:04:16.320><c> same</c><00:04:16.639><c> if</c><00:04:16.799><c> i</c><00:04:16.959><c> refresh</c><00:04:17.440><c> now</c><00:04:17.759><c> it's</c><00:04:17.919><c> going</c>
+
+00:04:18.150 --> 00:04:18.160 align:start position:0%
+idea is same if i refresh now it's going
+ 
+
+00:04:18.160 --> 00:04:20.390 align:start position:0%
+idea is same if i refresh now it's going
+to<00:04:18.400><c> sleep</c><00:04:18.799><c> for</c><00:04:19.120><c> six</c><00:04:19.440><c> seconds</c><00:04:19.919><c> because</c><00:04:20.160><c> we're</c>
+
+00:04:20.390 --> 00:04:20.400 align:start position:0%
+to sleep for six seconds because we're
+ 
+
+00:04:20.400 --> 00:04:22.230 align:start position:0%
+to sleep for six seconds because we're
+calling<00:04:20.720><c> it</c><00:04:20.880><c> three</c><00:04:21.120><c> times</c><00:04:21.519><c> and</c><00:04:21.759><c> each</c><00:04:21.919><c> time</c>
+
+00:04:22.230 --> 00:04:22.240 align:start position:0%
+calling it three times and each time
+ 
+
+00:04:22.240 --> 00:04:23.990 align:start position:0%
+calling it three times and each time
+it's<00:04:22.400><c> calling</c><00:04:22.720><c> this</c><00:04:22.960><c> some</c><00:04:23.199><c> very</c><00:04:23.440><c> expensive</c>
+
+00:04:23.990 --> 00:04:24.000 align:start position:0%
+it's calling this some very expensive
+ 
+
+00:04:24.000 --> 00:04:24.550 align:start position:0%
+it's calling this some very expensive
+function
+
+00:04:24.550 --> 00:04:24.560 align:start position:0%
+function
+ 
+
+00:04:24.560 --> 00:04:26.469 align:start position:0%
+function
+that<00:04:24.720><c> does</c><00:04:24.960><c> some</c><00:04:25.199><c> calculation</c><00:04:25.840><c> and</c><00:04:26.000><c> returns</c>
+
+00:04:26.469 --> 00:04:26.479 align:start position:0%
+that does some calculation and returns
+ 
+
+00:04:26.479 --> 00:04:28.629 align:start position:0%
+that does some calculation and returns
+the<00:04:26.639><c> value</c><00:04:27.040><c> now</c><00:04:27.199><c> this</c><00:04:27.440><c> value</c><00:04:27.840><c> does</c><00:04:28.080><c> not</c><00:04:28.240><c> really</c>
+
+00:04:28.629 --> 00:04:28.639 align:start position:0%
+the value now this value does not really
+ 
+
+00:04:28.639 --> 00:04:29.110 align:start position:0%
+the value now this value does not really
+change
+
+00:04:29.110 --> 00:04:29.120 align:start position:0%
+change
+ 
+
+00:04:29.120 --> 00:04:30.629 align:start position:0%
+change
+right<00:04:29.360><c> because</c><00:04:29.600><c> we're</c><00:04:29.759><c> not</c><00:04:30.000><c> passing</c><00:04:30.400><c> any</c>
+
+00:04:30.629 --> 00:04:30.639 align:start position:0%
+right because we're not passing any
+ 
+
+00:04:30.639 --> 00:04:32.390 align:start position:0%
+right because we're not passing any
+arguments<00:04:31.120><c> here</c><00:04:31.360><c> and</c><00:04:31.520><c> we're</c><00:04:31.680><c> not</c><00:04:31.840><c> passing</c><00:04:32.240><c> any</c>
+
+00:04:32.390 --> 00:04:32.400 align:start position:0%
+arguments here and we're not passing any
+ 
+
+00:04:32.400 --> 00:04:34.390 align:start position:0%
+arguments here and we're not passing any
+arguments<00:04:32.880><c> here</c><00:04:33.120><c> you</c><00:04:33.280><c> just</c><00:04:33.440><c> return</c><00:04:33.919><c> some</c><00:04:34.160><c> kind</c>
+
+00:04:34.390 --> 00:04:34.400 align:start position:0%
+arguments here you just return some kind
+ 
+
+00:04:34.400 --> 00:04:34.790 align:start position:0%
+arguments here you just return some kind
+of
+
+00:04:34.790 --> 00:04:34.800 align:start position:0%
+of
+ 
+
+00:04:34.800 --> 00:04:36.710 align:start position:0%
+of
+data<00:04:35.280><c> after</c><00:04:35.600><c> doing</c><00:04:35.919><c> some</c><00:04:36.160><c> expensive</c>
+
+00:04:36.710 --> 00:04:36.720 align:start position:0%
+data after doing some expensive
+ 
+
+00:04:36.720 --> 00:04:38.070 align:start position:0%
+data after doing some expensive
+processing<00:04:37.280><c> you</c><00:04:37.440><c> could</c><00:04:37.600><c> use</c><00:04:37.759><c> static</c>
+
+00:04:38.070 --> 00:04:38.080 align:start position:0%
+processing you could use static
+ 
+
+00:04:38.080 --> 00:04:39.990 align:start position:0%
+processing you could use static
+variables<00:04:38.560><c> here</c><00:04:38.880><c> to</c><00:04:39.120><c> cache</c><00:04:39.440><c> this</c><00:04:39.680><c> and</c><00:04:39.840><c> you</c>
+
+00:04:39.990 --> 00:04:40.000 align:start position:0%
+variables here to cache this and you
+ 
+
+00:04:40.000 --> 00:04:41.430 align:start position:0%
+variables here to cache this and you
+would<00:04:40.160><c> do</c><00:04:40.320><c> that</c><00:04:40.479><c> by</c><00:04:40.639><c> using</c><00:04:40.960><c> the</c><00:04:41.120><c> static</c>
+
+00:04:41.430 --> 00:04:41.440 align:start position:0%
+would do that by using the static
+ 
+
+00:04:41.440 --> 00:04:42.070 align:start position:0%
+would do that by using the static
+keyword
+
+00:04:42.070 --> 00:04:42.080 align:start position:0%
+keyword
+ 
+
+00:04:42.080 --> 00:04:43.990 align:start position:0%
+keyword
+so<00:04:42.240><c> you</c><00:04:42.320><c> would</c><00:04:42.479><c> add</c><00:04:42.639><c> static</c><00:04:43.120><c> value</c><00:04:43.680><c> and</c><00:04:43.840><c> set</c>
+
+00:04:43.990 --> 00:04:44.000 align:start position:0%
+so you would add static value and set
+ 
+
+00:04:44.000 --> 00:04:45.510 align:start position:0%
+so you would add static value and set
+the<00:04:44.240><c> default</c><00:04:44.880><c> to</c><00:04:45.120><c> null</c>
+
+00:04:45.510 --> 00:04:45.520 align:start position:0%
+the default to null
+ 
+
+00:04:45.520 --> 00:04:47.510 align:start position:0%
+the default to null
+and<00:04:45.600><c> then</c><00:04:45.840><c> here</c><00:04:46.240><c> you</c><00:04:46.400><c> would</c><00:04:46.639><c> check</c><00:04:47.040><c> if</c><00:04:47.280><c> the</c>
+
+00:04:47.510 --> 00:04:47.520 align:start position:0%
+and then here you would check if the
+ 
+
+00:04:47.520 --> 00:04:49.030 align:start position:0%
+and then here you would check if the
+value<00:04:48.240><c> is</c><00:04:48.479><c> null</c>
+
+00:04:49.030 --> 00:04:49.040 align:start position:0%
+value is null
+ 
+
+00:04:49.040 --> 00:04:51.830 align:start position:0%
+value is null
+then<00:04:49.360><c> you</c><00:04:49.680><c> set</c><00:04:49.840><c> the</c><00:04:50.080><c> value</c><00:04:50.639><c> to</c><00:04:51.199><c> whatever</c><00:04:51.600><c> this</c>
+
+00:04:51.830 --> 00:04:51.840 align:start position:0%
+then you set the value to whatever this
+ 
+
+00:04:51.840 --> 00:04:53.110 align:start position:0%
+then you set the value to whatever this
+function<00:04:52.160><c> evaluates</c><00:04:52.800><c> to</c>
+
+00:04:53.110 --> 00:04:53.120 align:start position:0%
+function evaluates to
+ 
+
+00:04:53.120 --> 00:04:55.030 align:start position:0%
+function evaluates to
+and<00:04:53.199><c> then</c><00:04:53.440><c> otherwise</c><00:04:54.000><c> you</c><00:04:54.240><c> just</c><00:04:54.479><c> return</c><00:04:54.880><c> the</c>
+
+00:04:55.030 --> 00:04:55.040 align:start position:0%
+and then otherwise you just return the
+ 
+
+00:04:55.040 --> 00:04:57.350 align:start position:0%
+and then otherwise you just return the
+value<00:04:55.520><c> so</c><00:04:55.680><c> now</c><00:04:55.919><c> if</c><00:04:56.080><c> we</c><00:04:56.160><c> refresh</c><00:04:56.560><c> the</c><00:04:56.720><c> page</c><00:04:57.120><c> it's</c>
+
+00:04:57.350 --> 00:04:57.360 align:start position:0%
+value so now if we refresh the page it's
+ 
+
+00:04:57.360 --> 00:04:59.350 align:start position:0%
+value so now if we refresh the page it's
+only<00:04:57.680><c> going</c><00:04:58.000><c> to</c><00:04:58.160><c> sleep</c><00:04:58.560><c> two</c><00:04:58.800><c> seconds</c>
+
+00:04:59.350 --> 00:04:59.360 align:start position:0%
+only going to sleep two seconds
+ 
+
+00:04:59.360 --> 00:05:01.350 align:start position:0%
+only going to sleep two seconds
+and<00:04:59.440><c> it's</c><00:04:59.600><c> still</c><00:04:59.840><c> going</c><00:05:00.080><c> to</c><00:05:00.320><c> print</c><00:05:00.639><c> 10</c><00:05:01.039><c> three</c>
+
+00:05:01.350 --> 00:05:01.360 align:start position:0%
+and it's still going to print 10 three
+ 
+
+00:05:01.360 --> 00:05:03.270 align:start position:0%
+and it's still going to print 10 three
+times<00:05:01.759><c> because</c><00:05:02.000><c> we're</c><00:05:02.240><c> returning</c><00:05:02.800><c> it</c><00:05:02.960><c> here</c>
+
+00:05:03.270 --> 00:05:03.280 align:start position:0%
+times because we're returning it here
+ 
+
+00:05:03.280 --> 00:05:05.510 align:start position:0%
+times because we're returning it here
+but<00:05:03.520><c> if</c><00:05:03.680><c> i</c><00:05:03.840><c> were</c><00:05:04.080><c> to</c><00:05:04.320><c> add</c><00:05:04.720><c> echo</c><00:05:05.039><c> statement</c>
+
+00:05:05.510 --> 00:05:05.520 align:start position:0%
+but if i were to add echo statement
+ 
+
+00:05:05.520 --> 00:05:06.469 align:start position:0%
+but if i were to add echo statement
+within<00:05:05.919><c> here</c>
+
+00:05:06.469 --> 00:05:06.479 align:start position:0%
+within here
+ 
+
+00:05:06.479 --> 00:05:08.469 align:start position:0%
+within here
+this<00:05:06.720><c> is</c><00:05:06.880><c> going</c><00:05:07.120><c> to</c><00:05:07.199><c> be</c><00:05:07.440><c> printed</c><00:05:07.919><c> only</c><00:05:08.160><c> one</c>
+
+00:05:08.469 --> 00:05:08.479 align:start position:0%
+this is going to be printed only one
+ 
+
+00:05:08.479 --> 00:05:09.749 align:start position:0%
+this is going to be printed only one
+time<00:05:08.800><c> if</c><00:05:08.960><c> i</c><00:05:09.120><c> refresh</c>
+
+00:05:09.749 --> 00:05:09.759 align:start position:0%
+time if i refresh
+ 
+
+00:05:09.759 --> 00:05:12.150 align:start position:0%
+time if i refresh
+it's<00:05:10.080><c> only</c><00:05:10.320><c> printing</c><00:05:10.800><c> the</c><00:05:10.960><c> first</c><00:05:11.360><c> time</c><00:05:11.759><c> if</c><00:05:12.000><c> i</c>
+
+00:05:12.150 --> 00:05:12.160 align:start position:0%
+it's only printing the first time if i
+ 
+
+00:05:12.160 --> 00:05:14.070 align:start position:0%
+it's only printing the first time if i
+remove<00:05:12.400><c> the</c><00:05:12.639><c> static</c><00:05:13.039><c> keyword</c><00:05:13.600><c> here</c>
+
+00:05:14.070 --> 00:05:14.080 align:start position:0%
+remove the static keyword here
+ 
+
+00:05:14.080 --> 00:05:16.150 align:start position:0%
+remove the static keyword here
+and<00:05:14.240><c> i</c><00:05:14.400><c> refresh</c><00:05:15.039><c> it's</c><00:05:15.199><c> going</c><00:05:15.360><c> to</c><00:05:15.520><c> be</c><00:05:15.759><c> printed</c>
+
+00:05:16.150 --> 00:05:16.160 align:start position:0%
+and i refresh it's going to be printed
+ 
+
+00:05:16.160 --> 00:05:17.670 align:start position:0%
+and i refresh it's going to be printed
+three<00:05:16.479><c> times</c><00:05:17.039><c> and</c><00:05:17.199><c> it</c><00:05:17.360><c> is</c>
+
+00:05:17.670 --> 00:05:17.680 align:start position:0%
+three times and it is
+ 
+
+00:05:17.680 --> 00:05:19.270 align:start position:0%
+three times and it is
+so<00:05:17.840><c> as</c><00:05:17.919><c> you</c><00:05:18.080><c> can</c><00:05:18.160><c> see</c><00:05:18.320><c> static</c><00:05:18.720><c> variables</c><00:05:19.120><c> can</c>
+
+00:05:19.270 --> 00:05:19.280 align:start position:0%
+so as you can see static variables can
+ 
+
+00:05:19.280 --> 00:05:21.510 align:start position:0%
+so as you can see static variables can
+be<00:05:19.440><c> useful</c><00:05:20.000><c> to</c><00:05:20.240><c> cache</c><00:05:20.639><c> things</c><00:05:20.960><c> like</c><00:05:21.199><c> this</c>
+
+00:05:21.510 --> 00:05:21.520 align:start position:0%
+be useful to cache things like this
+ 
+
+00:05:21.520 --> 00:05:23.350 align:start position:0%
+be useful to cache things like this
+now<00:05:21.680><c> this</c><00:05:21.919><c> is</c><00:05:22.080><c> just</c><00:05:22.240><c> a</c><00:05:22.400><c> simple</c><00:05:22.800><c> example</c><00:05:23.199><c> and</c>
+
+00:05:23.350 --> 00:05:23.360 align:start position:0%
+now this is just a simple example and
+ 
+
+00:05:23.360 --> 00:05:25.189 align:start position:0%
+now this is just a simple example and
+use<00:05:23.600><c> case</c><00:05:23.919><c> of</c><00:05:24.000><c> the</c><00:05:24.160><c> static</c><00:05:24.560><c> keyword</c><00:05:24.960><c> there</c><00:05:25.120><c> are</c>
+
+00:05:25.189 --> 00:05:25.199 align:start position:0%
+use case of the static keyword there are
+ 
+
+00:05:25.199 --> 00:05:27.189 align:start position:0%
+use case of the static keyword there are
+more<00:05:25.440><c> use</c><00:05:25.680><c> cases</c><00:05:26.160><c> and</c><00:05:26.320><c> more</c><00:05:26.560><c> things</c><00:05:26.800><c> to</c><00:05:26.960><c> know</c>
+
+00:05:27.189 --> 00:05:27.199 align:start position:0%
+more use cases and more things to know
+ 
+
+00:05:27.199 --> 00:05:28.870 align:start position:0%
+more use cases and more things to know
+about<00:05:27.600><c> it</c><00:05:27.759><c> and</c><00:05:27.840><c> we'll</c><00:05:28.080><c> cover</c><00:05:28.400><c> more</c><00:05:28.639><c> things</c>
+
+00:05:28.870 --> 00:05:28.880 align:start position:0%
+about it and we'll cover more things
+ 
+
+00:05:28.880 --> 00:05:30.629 align:start position:0%
+about it and we'll cover more things
+with<00:05:29.039><c> the</c><00:05:29.199><c> static</c><00:05:29.520><c> keyword</c><00:05:30.000><c> once</c><00:05:30.240><c> we</c><00:05:30.400><c> get</c><00:05:30.560><c> to</c>
+
+00:05:30.629 --> 00:05:30.639 align:start position:0%
+with the static keyword once we get to
+ 
+
+00:05:30.639 --> 00:05:32.469 align:start position:0%
+with the static keyword once we get to
+the<00:05:30.800><c> object-oriented</c><00:05:31.680><c> programming</c><00:05:32.160><c> this</c><00:05:32.320><c> is</c>
+
+00:05:32.469 --> 00:05:32.479 align:start position:0%
+the object-oriented programming this is
+ 
+
+00:05:32.479 --> 00:05:34.230 align:start position:0%
+the object-oriented programming this is
+it<00:05:32.560><c> for</c><00:05:32.800><c> this</c><00:05:32.960><c> lesson</c><00:05:33.360><c> thank</c><00:05:33.520><c> you</c><00:05:33.680><c> so</c><00:05:33.840><c> much</c><00:05:34.080><c> for</c>
+
+00:05:34.230 --> 00:05:34.240 align:start position:0%
+it for this lesson thank you so much for
+ 
+
+00:05:34.240 --> 00:05:35.990 align:start position:0%
+it for this lesson thank you so much for
+watching<00:05:34.639><c> if</c><00:05:34.800><c> you</c><00:05:34.960><c> like</c><00:05:35.199><c> this</c><00:05:35.440><c> lesson</c><00:05:35.840><c> and</c>
+
+00:05:35.990 --> 00:05:36.000 align:start position:0%
+watching if you like this lesson and
+ 
+
+00:05:36.000 --> 00:05:37.830 align:start position:0%
+watching if you like this lesson and
+want<00:05:36.240><c> to</c><00:05:36.320><c> see</c><00:05:36.560><c> more</c><00:05:36.880><c> please</c><00:05:37.039><c> give</c><00:05:37.280><c> it</c><00:05:37.440><c> a</c><00:05:37.520><c> thumbs</c>
+
+00:05:37.830 --> 00:05:37.840 align:start position:0%
+want to see more please give it a thumbs
+ 
+
+00:05:37.840 --> 00:05:39.590 align:start position:0%
+want to see more please give it a thumbs
+up<00:05:37.919><c> to</c><00:05:38.080><c> help</c><00:05:38.320><c> with</c><00:05:38.479><c> the</c><00:05:38.639><c> youtube's</c><00:05:39.039><c> algorithm</c>
+
+00:05:39.590 --> 00:05:39.600 align:start position:0%
+up to help with the youtube's algorithm
+ 
+
+00:05:39.600 --> 00:05:42.800 align:start position:0%
+up to help with the youtube's algorithm
+and<00:05:39.680><c> i'll</c><00:05:39.840><c> see</c><00:05:40.000><c> you</c><00:05:40.080><c> in</c><00:05:40.160><c> the</c><00:05:40.320><c> next</c><00:05:40.560><c> lesson</c>
+

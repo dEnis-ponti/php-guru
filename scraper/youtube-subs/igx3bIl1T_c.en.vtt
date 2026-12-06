@@ -1,0 +1,1448 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.750 --> 00:00:05.430 align:start position:0%
+ 
+[Music]
+
+00:00:05.430 --> 00:00:05.440 align:start position:0%
+ 
+ 
+
+00:00:05.440 --> 00:00:07.670 align:start position:0%
+ 
+in<00:00:05.520><c> the</c><00:00:05.680><c> last</c><00:00:06.000><c> couple</c><00:00:06.319><c> of</c><00:00:06.480><c> videos</c><00:00:07.040><c> we</c><00:00:07.200><c> covered</c>
+
+00:00:07.670 --> 00:00:07.680 align:start position:0%
+in the last couple of videos we covered
+ 
+
+00:00:07.680 --> 00:00:10.230 align:start position:0%
+in the last couple of videos we covered
+basics<00:00:08.160><c> of</c><00:00:08.320><c> testing</c><00:00:08.880><c> php</c><00:00:09.440><c> unit</c><00:00:09.760><c> and</c><00:00:10.000><c> wrote</c>
+
+00:00:10.230 --> 00:00:10.240 align:start position:0%
+basics of testing php unit and wrote
+ 
+
+00:00:10.240 --> 00:00:12.629 align:start position:0%
+basics of testing php unit and wrote
+some<00:00:10.559><c> unit</c><00:00:10.880><c> tests</c><00:00:11.599><c> we</c><00:00:11.840><c> also</c><00:00:12.080><c> did</c><00:00:12.240><c> a</c><00:00:12.320><c> bit</c><00:00:12.559><c> of</c>
+
+00:00:12.629 --> 00:00:12.639 align:start position:0%
+some unit tests we also did a bit of
+ 
+
+00:00:12.639 --> 00:00:15.030 align:start position:0%
+some unit tests we also did a bit of
+refactoring<00:00:13.440><c> where</c><00:00:13.599><c> we</c><00:00:13.840><c> used</c><00:00:14.240><c> dependency</c>
+
+00:00:15.030 --> 00:00:15.040 align:start position:0%
+refactoring where we used dependency
+ 
+
+00:00:15.040 --> 00:00:16.630 align:start position:0%
+refactoring where we used dependency
+injection<00:00:15.599><c> instead</c><00:00:15.920><c> of</c><00:00:16.000><c> hard-coded</c>
+
+00:00:16.630 --> 00:00:16.640 align:start position:0%
+injection instead of hard-coded
+ 
+
+00:00:16.640 --> 00:00:19.029 align:start position:0%
+injection instead of hard-coded
+dependencies<00:00:17.440><c> to</c><00:00:17.600><c> make</c><00:00:17.920><c> testing</c><00:00:18.400><c> easier</c><00:00:18.880><c> in</c>
+
+00:00:19.029 --> 00:00:19.039 align:start position:0%
+dependencies to make testing easier in
+ 
+
+00:00:19.039 --> 00:00:21.109 align:start position:0%
+dependencies to make testing easier in
+this<00:00:19.279><c> video</c><00:00:19.680><c> and</c><00:00:19.840><c> the</c><00:00:20.000><c> next</c><00:00:20.240><c> couple</c><00:00:20.560><c> of</c><00:00:20.640><c> videos</c>
+
+00:00:21.109 --> 00:00:21.119 align:start position:0%
+this video and the next couple of videos
+ 
+
+00:00:21.119 --> 00:00:22.950 align:start position:0%
+this video and the next couple of videos
+we're<00:00:21.359><c> going</c><00:00:21.600><c> to</c><00:00:21.840><c> cover</c><00:00:22.160><c> dependency</c>
+
+00:00:22.950 --> 00:00:22.960 align:start position:0%
+we're going to cover dependency
+ 
+
+00:00:22.960 --> 00:00:25.109 align:start position:0%
+we're going to cover dependency
+injection<00:00:23.519><c> in</c><00:00:23.680><c> more</c><00:00:23.920><c> detail</c><00:00:24.480><c> along</c><00:00:24.880><c> with</c>
+
+00:00:25.109 --> 00:00:25.119 align:start position:0%
+injection in more detail along with
+ 
+
+00:00:25.119 --> 00:00:27.429 align:start position:0%
+injection in more detail along with
+dependency<00:00:25.920><c> injection</c><00:00:26.480><c> containers</c><00:00:27.199><c> auto</c>
+
+00:00:27.429 --> 00:00:27.439 align:start position:0%
+dependency injection containers auto
+ 
+
+00:00:27.439 --> 00:00:29.910 align:start position:0%
+dependency injection containers auto
+wiring<00:00:28.000><c> and</c><00:00:28.160><c> reflection</c><00:00:28.800><c> api</c><00:00:29.359><c> so</c><00:00:29.519><c> what</c><00:00:29.760><c> is</c>
+
+00:00:29.910 --> 00:00:29.920 align:start position:0%
+wiring and reflection api so what is
+ 
+
+00:00:29.920 --> 00:00:31.669 align:start position:0%
+wiring and reflection api so what is
+dependency<00:00:30.640><c> injection</c><00:00:31.199><c> the</c><00:00:31.359><c> formal</c>
+
+00:00:31.669 --> 00:00:31.679 align:start position:0%
+dependency injection the formal
+ 
+
+00:00:31.679 --> 00:00:33.910 align:start position:0%
+dependency injection the formal
+definition<00:00:32.320><c> from</c><00:00:32.480><c> the</c><00:00:32.640><c> wikipedia</c><00:00:33.440><c> states</c>
+
+00:00:33.910 --> 00:00:33.920 align:start position:0%
+definition from the wikipedia states
+ 
+
+00:00:33.920 --> 00:00:36.229 align:start position:0%
+definition from the wikipedia states
+that<00:00:34.160><c> in</c><00:00:34.320><c> software</c><00:00:34.800><c> engineering</c><00:00:35.520><c> dependency</c>
+
+00:00:36.229 --> 00:00:36.239 align:start position:0%
+that in software engineering dependency
+ 
+
+00:00:36.239 --> 00:00:38.310 align:start position:0%
+that in software engineering dependency
+injection<00:00:36.880><c> is</c><00:00:37.040><c> a</c><00:00:37.120><c> technique</c><00:00:37.680><c> in</c><00:00:37.840><c> which</c><00:00:38.160><c> an</c>
+
+00:00:38.310 --> 00:00:38.320 align:start position:0%
+injection is a technique in which an
+ 
+
+00:00:38.320 --> 00:00:40.310 align:start position:0%
+injection is a technique in which an
+object<00:00:38.719><c> receives</c><00:00:39.280><c> other</c><00:00:39.600><c> objects</c><00:00:40.000><c> that</c><00:00:40.239><c> it</c>
+
+00:00:40.310 --> 00:00:40.320 align:start position:0%
+object receives other objects that it
+ 
+
+00:00:40.320 --> 00:00:42.790 align:start position:0%
+object receives other objects that it
+depends<00:00:40.800><c> on</c><00:00:41.200><c> called</c><00:00:41.600><c> dependencies</c><00:00:42.559><c> that</c>
+
+00:00:42.790 --> 00:00:42.800 align:start position:0%
+depends on called dependencies that
+ 
+
+00:00:42.800 --> 00:00:44.709 align:start position:0%
+depends on called dependencies that
+sounds<00:00:43.200><c> about</c><00:00:43.520><c> right</c><00:00:43.920><c> so</c><00:00:44.160><c> let's</c><00:00:44.320><c> see</c><00:00:44.559><c> the</c>
+
+00:00:44.709 --> 00:00:44.719 align:start position:0%
+sounds about right so let's see the
+ 
+
+00:00:44.719 --> 00:00:46.950 align:start position:0%
+sounds about right so let's see the
+problem<00:00:45.200><c> and</c><00:00:45.440><c> how</c><00:00:45.680><c> dependency</c><00:00:46.399><c> injection</c>
+
+00:00:46.950 --> 00:00:46.960 align:start position:0%
+problem and how dependency injection
+ 
+
+00:00:46.960 --> 00:00:49.029 align:start position:0%
+problem and how dependency injection
+solves<00:00:47.360><c> that</c><00:00:47.600><c> problem</c><00:00:48.079><c> as</c><00:00:48.239><c> you</c><00:00:48.320><c> can</c><00:00:48.559><c> see</c><00:00:48.800><c> in</c>
+
+00:00:49.029 --> 00:00:49.039 align:start position:0%
+solves that problem as you can see in
+ 
+
+00:00:49.039 --> 00:00:51.430 align:start position:0%
+solves that problem as you can see in
+here<00:00:49.440><c> we're</c><00:00:49.760><c> hard</c><00:00:50.000><c> coding</c><00:00:50.480><c> these</c><00:00:50.800><c> classes</c><00:00:51.360><c> in</c>
+
+00:00:51.430 --> 00:00:51.440 align:start position:0%
+here we're hard coding these classes in
+ 
+
+00:00:51.440 --> 00:00:53.750 align:start position:0%
+here we're hard coding these classes in
+the<00:00:51.600><c> constructor</c><00:00:52.559><c> where</c><00:00:52.879><c> invoice</c><00:00:53.280><c> service</c>
+
+00:00:53.750 --> 00:00:53.760 align:start position:0%
+the constructor where invoice service
+ 
+
+00:00:53.760 --> 00:00:55.910 align:start position:0%
+the constructor where invoice service
+class<00:00:54.079><c> is</c><00:00:54.239><c> responsible</c><00:00:54.960><c> for</c><00:00:55.199><c> creating</c><00:00:55.760><c> the</c>
+
+00:00:55.910 --> 00:00:55.920 align:start position:0%
+class is responsible for creating the
+ 
+
+00:00:55.920 --> 00:00:58.470 align:start position:0%
+class is responsible for creating the
+dependencies<00:00:56.879><c> this</c><00:00:57.120><c> creates</c><00:00:57.600><c> tight</c><00:00:57.920><c> coupling</c>
+
+00:00:58.470 --> 00:00:58.480 align:start position:0%
+dependencies this creates tight coupling
+ 
+
+00:00:58.480 --> 00:01:01.189 align:start position:0%
+dependencies this creates tight coupling
+makes<00:00:58.879><c> code</c><00:00:59.199><c> harder</c><00:00:59.600><c> to</c><00:00:59.760><c> maintain</c><00:01:00.559><c> and</c><00:01:00.800><c> harder</c>
+
+00:01:01.189 --> 00:01:01.199 align:start position:0%
+makes code harder to maintain and harder
+ 
+
+00:01:01.199 --> 00:01:03.670 align:start position:0%
+makes code harder to maintain and harder
+to<00:01:01.440><c> test</c><00:01:01.840><c> instead</c><00:01:02.160><c> of</c><00:01:02.399><c> invoice</c><00:01:02.800><c> service</c><00:01:03.280><c> class</c>
+
+00:01:03.670 --> 00:01:03.680 align:start position:0%
+to test instead of invoice service class
+ 
+
+00:01:03.680 --> 00:01:05.990 align:start position:0%
+to test instead of invoice service class
+being<00:01:03.920><c> responsible</c><00:01:04.720><c> for</c><00:01:04.960><c> creating</c><00:01:05.519><c> its</c><00:01:05.760><c> own</c>
+
+00:01:05.990 --> 00:01:06.000 align:start position:0%
+being responsible for creating its own
+ 
+
+00:01:06.000 --> 00:01:08.310 align:start position:0%
+being responsible for creating its own
+dependencies<00:01:06.960><c> we</c><00:01:07.119><c> can</c><00:01:07.360><c> invert</c><00:01:07.680><c> the</c><00:01:07.840><c> flow</c><00:01:08.159><c> of</c>
+
+00:01:08.310 --> 00:01:08.320 align:start position:0%
+dependencies we can invert the flow of
+ 
+
+00:01:08.320 --> 00:01:10.789 align:start position:0%
+dependencies we can invert the flow of
+control<00:01:08.960><c> and</c><00:01:09.119><c> pass</c><00:01:09.439><c> the</c><00:01:09.600><c> dependencies</c><00:01:10.479><c> by</c><00:01:10.720><c> a</c>
+
+00:01:10.789 --> 00:01:10.799 align:start position:0%
+control and pass the dependencies by a
+ 
+
+00:01:10.799 --> 00:01:12.870 align:start position:0%
+control and pass the dependencies by a
+constructor<00:01:11.520><c> dependency</c><00:01:12.320><c> injection</c>
+
+00:01:12.870 --> 00:01:12.880 align:start position:0%
+constructor dependency injection
+ 
+
+00:01:12.880 --> 00:01:14.870 align:start position:0%
+constructor dependency injection
+basically<00:01:13.439><c> is</c><00:01:13.600><c> a</c><00:01:13.760><c> form</c><00:01:14.000><c> of</c><00:01:14.159><c> inversion</c><00:01:14.720><c> of</c>
+
+00:01:14.870 --> 00:01:14.880 align:start position:0%
+basically is a form of inversion of
+ 
+
+00:01:14.880 --> 00:01:18.469 align:start position:0%
+basically is a form of inversion of
+control<00:01:15.439><c> or</c><00:01:15.600><c> in</c><00:01:15.840><c> short</c><00:01:16.240><c> ioc</c><00:01:17.040><c> ioc</c><00:01:17.759><c> is</c><00:01:17.920><c> a</c><00:01:18.000><c> general</c>
+
+00:01:18.469 --> 00:01:18.479 align:start position:0%
+control or in short ioc ioc is a general
+ 
+
+00:01:18.479 --> 00:01:20.710 align:start position:0%
+control or in short ioc ioc is a general
+principle<00:01:19.040><c> and</c><00:01:19.280><c> can</c><00:01:19.439><c> be</c><00:01:19.680><c> applied</c><00:01:20.240><c> to</c><00:01:20.400><c> many</c>
+
+00:01:20.710 --> 00:01:20.720 align:start position:0%
+principle and can be applied to many
+ 
+
+00:01:20.720 --> 00:01:23.350 align:start position:0%
+principle and can be applied to many
+things<00:01:21.119><c> and</c><00:01:21.280><c> not</c><00:01:21.600><c> just</c><00:01:21.920><c> dependency</c><00:01:22.720><c> injection</c>
+
+00:01:23.350 --> 00:01:23.360 align:start position:0%
+things and not just dependency injection
+ 
+
+00:01:23.360 --> 00:01:25.590 align:start position:0%
+things and not just dependency injection
+with<00:01:23.680><c> ioc</c><00:01:24.240><c> the</c><00:01:24.400><c> flow</c><00:01:24.640><c> of</c><00:01:24.720><c> the</c><00:01:24.880><c> control</c><00:01:25.439><c> is</c>
+
+00:01:25.590 --> 00:01:25.600 align:start position:0%
+with ioc the flow of the control is
+ 
+
+00:01:25.600 --> 00:01:27.510 align:start position:0%
+with ioc the flow of the control is
+basically<00:01:26.159><c> inverted</c><00:01:26.720><c> where</c><00:01:26.960><c> instead</c><00:01:27.360><c> of</c>
+
+00:01:27.510 --> 00:01:27.520 align:start position:0%
+basically inverted where instead of
+ 
+
+00:01:27.520 --> 00:01:29.670 align:start position:0%
+basically inverted where instead of
+class<00:01:27.840><c> numbing</c><00:01:28.240><c> up</c><00:01:28.400><c> its</c><00:01:28.560><c> own</c><00:01:28.720><c> dependencies</c>
+
+00:01:29.670 --> 00:01:29.680 align:start position:0%
+class numbing up its own dependencies
+ 
+
+00:01:29.680 --> 00:01:32.149 align:start position:0%
+class numbing up its own dependencies
+and<00:01:29.920><c> creating</c><00:01:30.400><c> objects</c><00:01:31.040><c> it's</c><00:01:31.280><c> inverted</c><00:01:31.920><c> so</c>
+
+00:01:32.149 --> 00:01:32.159 align:start position:0%
+and creating objects it's inverted so
+ 
+
+00:01:32.159 --> 00:01:34.390 align:start position:0%
+and creating objects it's inverted so
+that<00:01:32.320><c> the</c><00:01:32.560><c> outer</c><00:01:32.960><c> code</c><00:01:33.360><c> is</c><00:01:33.520><c> responsible</c><00:01:34.240><c> to</c>
+
+00:01:34.390 --> 00:01:34.400 align:start position:0%
+that the outer code is responsible to
+ 
+
+00:01:34.400 --> 00:01:36.630 align:start position:0%
+that the outer code is responsible to
+provide<00:01:34.799><c> the</c><00:01:34.960><c> dependencies</c><00:01:35.759><c> to</c><00:01:35.920><c> the</c><00:01:36.079><c> class</c>
+
+00:01:36.630 --> 00:01:36.640 align:start position:0%
+provide the dependencies to the class
+ 
+
+00:01:36.640 --> 00:01:38.630 align:start position:0%
+provide the dependencies to the class
+there<00:01:36.799><c> is</c><00:01:36.960><c> a</c><00:01:37.119><c> great</c><00:01:37.360><c> article</c><00:01:37.840><c> about</c><00:01:38.159><c> inversion</c>
+
+00:01:38.630 --> 00:01:38.640 align:start position:0%
+there is a great article about inversion
+ 
+
+00:01:38.640 --> 00:01:40.390 align:start position:0%
+there is a great article about inversion
+of<00:01:38.799><c> control</c><00:01:39.280><c> that</c><00:01:39.439><c> i'll</c><00:01:39.600><c> leave</c><00:01:39.759><c> the</c><00:01:40.000><c> link</c><00:01:40.320><c> in</c>
+
+00:01:40.390 --> 00:01:40.400 align:start position:0%
+of control that i'll leave the link in
+ 
+
+00:01:40.400 --> 00:01:42.230 align:start position:0%
+of control that i'll leave the link in
+the<00:01:40.479><c> description</c><00:01:41.119><c> so</c><00:01:41.360><c> check</c><00:01:41.600><c> it</c><00:01:41.759><c> out</c><00:01:41.920><c> if</c><00:01:42.079><c> you</c>
+
+00:01:42.230 --> 00:01:42.240 align:start position:0%
+the description so check it out if you
+ 
+
+00:01:42.240 --> 00:01:44.149 align:start position:0%
+the description so check it out if you
+want<00:01:42.399><c> to</c><00:01:42.560><c> read</c><00:01:42.799><c> more</c><00:01:43.040><c> about</c><00:01:43.360><c> it</c><00:01:43.680><c> there</c><00:01:43.920><c> are</c>
+
+00:01:44.149 --> 00:01:44.159 align:start position:0%
+want to read more about it there are
+ 
+
+00:01:44.159 --> 00:01:46.630 align:start position:0%
+want to read more about it there are
+different<00:01:44.640><c> types</c><00:01:44.960><c> of</c><00:01:45.119><c> dependency</c><00:01:45.920><c> injections</c>
+
+00:01:46.630 --> 00:01:46.640 align:start position:0%
+different types of dependency injections
+ 
+
+00:01:46.640 --> 00:01:49.270 align:start position:0%
+different types of dependency injections
+like<00:01:46.960><c> setter</c><00:01:47.439><c> injection</c><00:01:48.159><c> method</c><00:01:48.640><c> injection</c>
+
+00:01:49.270 --> 00:01:49.280 align:start position:0%
+like setter injection method injection
+ 
+
+00:01:49.280 --> 00:01:51.670 align:start position:0%
+like setter injection method injection
+and<00:01:49.520><c> so</c><00:01:49.680><c> on</c><00:01:50.000><c> this</c><00:01:50.240><c> one</c><00:01:50.399><c> is</c><00:01:50.560><c> called</c><00:01:50.880><c> constructor</c>
+
+00:01:51.670 --> 00:01:51.680 align:start position:0%
+and so on this one is called constructor
+ 
+
+00:01:51.680 --> 00:01:53.350 align:start position:0%
+and so on this one is called constructor
+injection<00:01:52.320><c> and</c><00:01:52.479><c> that</c><00:01:52.720><c> is</c><00:01:52.880><c> what</c><00:01:53.040><c> we'll</c><00:01:53.200><c> be</c>
+
+00:01:53.350 --> 00:01:53.360 align:start position:0%
+injection and that is what we'll be
+ 
+
+00:01:53.360 --> 00:01:55.590 align:start position:0%
+injection and that is what we'll be
+focusing<00:01:54.000><c> in</c><00:01:54.079><c> this</c><00:01:54.320><c> lesson</c><00:01:54.799><c> as</c><00:01:55.040><c> i</c><00:01:55.119><c> mentioned</c>
+
+00:01:55.590 --> 00:01:55.600 align:start position:0%
+focusing in this lesson as i mentioned
+ 
+
+00:01:55.600 --> 00:01:57.990 align:start position:0%
+focusing in this lesson as i mentioned
+before<00:01:56.079><c> dependency</c><00:01:56.799><c> injection</c><00:01:57.439><c> along</c><00:01:57.759><c> with</c>
+
+00:01:57.990 --> 00:01:58.000 align:start position:0%
+before dependency injection along with
+ 
+
+00:01:58.000 --> 00:02:00.230 align:start position:0%
+before dependency injection along with
+many<00:01:58.240><c> other</c><00:01:58.479><c> benefits</c><00:01:59.119><c> makes</c><00:01:59.439><c> it</c><00:01:59.600><c> easier</c><00:02:00.000><c> to</c>
+
+00:02:00.230 --> 00:02:00.240 align:start position:0%
+many other benefits makes it easier to
+ 
+
+00:02:00.240 --> 00:02:02.389 align:start position:0%
+many other benefits makes it easier to
+write<00:02:00.560><c> tests</c><00:02:01.119><c> for</c><00:02:01.360><c> example</c><00:02:01.840><c> in</c><00:02:01.920><c> the</c><00:02:02.079><c> last</c>
+
+00:02:02.389 --> 00:02:02.399 align:start position:0%
+write tests for example in the last
+ 
+
+00:02:02.399 --> 00:02:04.550 align:start position:0%
+write tests for example in the last
+lesson<00:02:02.880><c> we</c><00:02:03.040><c> were</c><00:02:03.280><c> able</c><00:02:03.520><c> to</c><00:02:03.759><c> create</c><00:02:04.240><c> test</c>
+
+00:02:04.550 --> 00:02:04.560 align:start position:0%
+lesson we were able to create test
+ 
+
+00:02:04.560 --> 00:02:07.270 align:start position:0%
+lesson we were able to create test
+doubles<00:02:05.040><c> and</c><00:02:05.280><c> pass</c><00:02:05.600><c> those</c><00:02:06.079><c> as</c><00:02:06.320><c> dependencies</c>
+
+00:02:07.270 --> 00:02:07.280 align:start position:0%
+doubles and pass those as dependencies
+ 
+
+00:02:07.280 --> 00:02:09.270 align:start position:0%
+doubles and pass those as dependencies
+instead<00:02:07.600><c> of</c><00:02:07.680><c> the</c><00:02:07.920><c> original</c><00:02:08.399><c> classes</c><00:02:09.039><c> which</c>
+
+00:02:09.270 --> 00:02:09.280 align:start position:0%
+instead of the original classes which
+ 
+
+00:02:09.280 --> 00:02:11.350 align:start position:0%
+instead of the original classes which
+made<00:02:09.599><c> testing</c><00:02:10.000><c> much</c><00:02:10.319><c> easier</c><00:02:10.800><c> we</c><00:02:10.959><c> could</c><00:02:11.120><c> also</c>
+
+00:02:11.350 --> 00:02:11.360 align:start position:0%
+made testing much easier we could also
+ 
+
+00:02:11.360 --> 00:02:13.430 align:start position:0%
+made testing much easier we could also
+make<00:02:11.599><c> use</c><00:02:11.920><c> of</c><00:02:12.080><c> interfaces</c><00:02:12.800><c> and</c><00:02:12.959><c> instead</c><00:02:13.280><c> of</c>
+
+00:02:13.430 --> 00:02:13.440 align:start position:0%
+make use of interfaces and instead of
+ 
+
+00:02:13.440 --> 00:02:15.190 align:start position:0%
+make use of interfaces and instead of
+accepting<00:02:14.080><c> concrete</c><00:02:14.560><c> classes</c><00:02:15.040><c> as</c>
+
+00:02:15.190 --> 00:02:15.200 align:start position:0%
+accepting concrete classes as
+ 
+
+00:02:15.200 --> 00:02:17.110 align:start position:0%
+accepting concrete classes as
+dependencies<00:02:16.000><c> we</c><00:02:16.239><c> could</c><00:02:16.480><c> accept</c><00:02:16.879><c> some</c>
+
+00:02:17.110 --> 00:02:17.120 align:start position:0%
+dependencies we could accept some
+ 
+
+00:02:17.120 --> 00:02:19.110 align:start position:0%
+dependencies we could accept some
+implementation<00:02:18.080><c> of</c><00:02:18.160><c> an</c><00:02:18.400><c> interface</c><00:02:18.959><c> which</c>
+
+00:02:19.110 --> 00:02:19.120 align:start position:0%
+implementation of an interface which
+ 
+
+00:02:19.120 --> 00:02:20.710 align:start position:0%
+implementation of an interface which
+would<00:02:19.360><c> allow</c><00:02:19.760><c> us</c><00:02:19.840><c> to</c><00:02:20.000><c> swap</c><00:02:20.400><c> out</c><00:02:20.560><c> the</c>
+
+00:02:20.710 --> 00:02:20.720 align:start position:0%
+would allow us to swap out the
+ 
+
+00:02:20.720 --> 00:02:23.350 align:start position:0%
+would allow us to swap out the
+implementations<00:02:21.760><c> easily</c><00:02:22.319><c> as</c><00:02:22.560><c> needed</c><00:02:22.959><c> during</c>
+
+00:02:23.350 --> 00:02:23.360 align:start position:0%
+implementations easily as needed during
+ 
+
+00:02:23.360 --> 00:02:25.589 align:start position:0%
+implementations easily as needed during
+runtime<00:02:24.080><c> okay</c><00:02:24.400><c> now</c><00:02:24.640><c> that</c><00:02:24.800><c> we</c><00:02:25.040><c> understand</c>
+
+00:02:25.589 --> 00:02:25.599 align:start position:0%
+runtime okay now that we understand
+ 
+
+00:02:25.599 --> 00:02:27.830 align:start position:0%
+runtime okay now that we understand
+dependency<00:02:26.319><c> injection</c><00:02:26.959><c> let's</c><00:02:27.120><c> see</c><00:02:27.360><c> what</c><00:02:27.599><c> role</c>
+
+00:02:27.830 --> 00:02:27.840 align:start position:0%
+dependency injection let's see what role
+ 
+
+00:02:27.840 --> 00:02:30.229 align:start position:0%
+dependency injection let's see what role
+dependency<00:02:28.560><c> injection</c><00:02:29.120><c> containers</c><00:02:29.760><c> play</c>
+
+00:02:30.229 --> 00:02:30.239 align:start position:0%
+dependency injection containers play
+ 
+
+00:02:30.239 --> 00:02:32.229 align:start position:0%
+dependency injection containers play
+let's<00:02:30.480><c> zoom</c><00:02:30.800><c> out</c><00:02:31.040><c> of</c><00:02:31.200><c> the</c><00:02:31.360><c> invoice</c><00:02:31.840><c> service</c>
+
+00:02:32.229 --> 00:02:32.239 align:start position:0%
+let's zoom out of the invoice service
+ 
+
+00:02:32.239 --> 00:02:34.550 align:start position:0%
+let's zoom out of the invoice service
+class<00:02:32.640><c> and</c><00:02:32.800><c> move</c><00:02:33.120><c> one</c><00:02:33.360><c> level</c><00:02:33.760><c> up</c><00:02:34.080><c> where</c><00:02:34.400><c> we</c>
+
+00:02:34.550 --> 00:02:34.560 align:start position:0%
+class and move one level up where we
+ 
+
+00:02:34.560 --> 00:02:36.470 align:start position:0%
+class and move one level up where we
+need<00:02:34.800><c> the</c><00:02:34.959><c> invoice</c><00:02:35.280><c> service</c><00:02:35.680><c> class</c><00:02:36.080><c> itself</c>
+
+00:02:36.470 --> 00:02:36.480 align:start position:0%
+need the invoice service class itself
+ 
+
+00:02:36.480 --> 00:02:38.710 align:start position:0%
+need the invoice service class itself
+this<00:02:36.720><c> can</c><00:02:36.959><c> be</c><00:02:37.120><c> a</c><00:02:37.280><c> controller</c><00:02:38.000><c> or</c><00:02:38.160><c> any</c><00:02:38.400><c> other</c>
+
+00:02:38.710 --> 00:02:38.720 align:start position:0%
+this can be a controller or any other
+ 
+
+00:02:38.720 --> 00:02:40.790 align:start position:0%
+this can be a controller or any other
+class<00:02:39.040><c> that</c><00:02:39.280><c> needs</c><00:02:39.599><c> an</c><00:02:39.760><c> object</c><00:02:40.239><c> of</c><00:02:40.400><c> invoice</c>
+
+00:02:40.790 --> 00:02:40.800 align:start position:0%
+class that needs an object of invoice
+ 
+
+00:02:40.800 --> 00:02:42.790 align:start position:0%
+class that needs an object of invoice
+service<00:02:41.200><c> class</c><00:02:41.760><c> let's</c><00:02:41.920><c> say</c><00:02:42.160><c> that</c><00:02:42.319><c> we</c><00:02:42.480><c> have</c><00:02:42.640><c> an</c>
+
+00:02:42.790 --> 00:02:42.800 align:start position:0%
+service class let's say that we have an
+ 
+
+00:02:42.800 --> 00:02:44.869 align:start position:0%
+service class let's say that we have an
+invoice<00:02:43.280><c> controller</c><00:02:43.840><c> with</c><00:02:44.000><c> a</c><00:02:44.160><c> store</c><00:02:44.480><c> method</c>
+
+00:02:44.869 --> 00:02:44.879 align:start position:0%
+invoice controller with a store method
+ 
+
+00:02:44.879 --> 00:02:47.030 align:start position:0%
+invoice controller with a store method
+that<00:02:45.120><c> processes</c><00:02:45.760><c> invoice</c><00:02:46.319><c> after</c><00:02:46.640><c> user</c>
+
+00:02:47.030 --> 00:02:47.040 align:start position:0%
+that processes invoice after user
+ 
+
+00:02:47.040 --> 00:02:49.350 align:start position:0%
+that processes invoice after user
+submits<00:02:47.440><c> a</c><00:02:47.599><c> form</c><00:02:48.000><c> so</c><00:02:48.160><c> basically</c><00:02:48.720><c> user</c><00:02:49.040><c> fills</c>
+
+00:02:49.350 --> 00:02:49.360 align:start position:0%
+submits a form so basically user fills
+ 
+
+00:02:49.360 --> 00:02:51.430 align:start position:0%
+submits a form so basically user fills
+out<00:02:49.599><c> a</c><00:02:49.760><c> form</c><00:02:50.080><c> with</c><00:02:50.319><c> some</c><00:02:50.480><c> information</c><00:02:51.280><c> and</c>
+
+00:02:51.430 --> 00:02:51.440 align:start position:0%
+out a form with some information and
+ 
+
+00:02:51.440 --> 00:02:53.270 align:start position:0%
+out a form with some information and
+we're<00:02:51.680><c> just</c><00:02:51.840><c> keeping</c><00:02:52.239><c> this</c><00:02:52.480><c> example</c><00:02:52.879><c> super</c>
+
+00:02:53.270 --> 00:02:53.280 align:start position:0%
+we're just keeping this example super
+ 
+
+00:02:53.280 --> 00:02:55.110 align:start position:0%
+we're just keeping this example super
+simple<00:02:53.760><c> and</c><00:02:53.920><c> are</c><00:02:54.080><c> just</c><00:02:54.319><c> using</c><00:02:54.720><c> name</c><00:02:54.959><c> and</c>
+
+00:02:55.110 --> 00:02:55.120 align:start position:0%
+simple and are just using name and
+ 
+
+00:02:55.120 --> 00:02:57.270 align:start position:0%
+simple and are just using name and
+amount<00:02:55.599><c> fields</c><00:02:56.080><c> but</c><00:02:56.319><c> of</c><00:02:56.480><c> course</c><00:02:56.800><c> in</c><00:02:56.959><c> a</c><00:02:57.040><c> real</c>
+
+00:02:57.270 --> 00:02:57.280 align:start position:0%
+amount fields but of course in a real
+ 
+
+00:02:57.280 --> 00:02:58.949 align:start position:0%
+amount fields but of course in a real
+application<00:02:57.920><c> it</c><00:02:58.080><c> would</c><00:02:58.239><c> be</c><00:02:58.400><c> a</c><00:02:58.480><c> lot</c><00:02:58.720><c> more</c>
+
+00:02:58.949 --> 00:02:58.959 align:start position:0%
+application it would be a lot more
+ 
+
+00:02:58.959 --> 00:03:00.949 align:start position:0%
+application it would be a lot more
+fields<00:02:59.440><c> like</c><00:02:59.680><c> credit</c><00:02:59.920><c> card</c><00:03:00.239><c> number</c><00:03:00.560><c> billing</c>
+
+00:03:00.949 --> 00:03:00.959 align:start position:0%
+fields like credit card number billing
+ 
+
+00:03:00.959 --> 00:03:03.110 align:start position:0%
+fields like credit card number billing
+address<00:03:01.440><c> and</c><00:03:01.599><c> so</c><00:03:01.760><c> on</c><00:03:02.000><c> but</c><00:03:02.159><c> that's</c><00:03:02.480><c> besides</c><00:03:02.959><c> the</c>
+
+00:03:03.110 --> 00:03:03.120 align:start position:0%
+address and so on but that's besides the
+ 
+
+00:03:03.120 --> 00:03:05.190 align:start position:0%
+address and so on but that's besides the
+point<00:03:03.519><c> the</c><00:03:03.680><c> store</c><00:03:04.000><c> method</c><00:03:04.400><c> is</c><00:03:04.560><c> where</c><00:03:04.800><c> we</c><00:03:04.959><c> need</c>
+
+00:03:05.190 --> 00:03:05.200 align:start position:0%
+point the store method is where we need
+ 
+
+00:03:05.200 --> 00:03:07.350 align:start position:0%
+point the store method is where we need
+the<00:03:05.440><c> object</c><00:03:05.920><c> of</c><00:03:06.080><c> the</c><00:03:06.239><c> invoice</c><00:03:06.640><c> service</c><00:03:07.040><c> class</c>
+
+00:03:07.350 --> 00:03:07.360 align:start position:0%
+the object of the invoice service class
+ 
+
+00:03:07.360 --> 00:03:09.350 align:start position:0%
+the object of the invoice service class
+because<00:03:07.680><c> we</c><00:03:07.840><c> need</c><00:03:08.000><c> to</c><00:03:08.159><c> process</c><00:03:08.640><c> the</c><00:03:08.800><c> invoice</c>
+
+00:03:09.350 --> 00:03:09.360 align:start position:0%
+because we need to process the invoice
+ 
+
+00:03:09.360 --> 00:03:11.270 align:start position:0%
+because we need to process the invoice
+so<00:03:09.599><c> we're</c><00:03:09.920><c> creating</c><00:03:10.319><c> a</c><00:03:10.480><c> new</c><00:03:10.720><c> object</c><00:03:11.120><c> of</c>
+
+00:03:11.270 --> 00:03:11.280 align:start position:0%
+so we're creating a new object of
+ 
+
+00:03:11.280 --> 00:03:13.430 align:start position:0%
+so we're creating a new object of
+invoice<00:03:11.680><c> service</c><00:03:12.080><c> class</c><00:03:12.400><c> here</c><00:03:12.800><c> but</c><00:03:13.040><c> because</c>
+
+00:03:13.430 --> 00:03:13.440 align:start position:0%
+invoice service class here but because
+ 
+
+00:03:13.440 --> 00:03:15.670 align:start position:0%
+invoice service class here but because
+we<00:03:13.680><c> have</c><00:03:13.840><c> to</c><00:03:14.080><c> pass</c><00:03:14.400><c> down</c><00:03:14.640><c> the</c><00:03:14.800><c> dependencies</c>
+
+00:03:15.670 --> 00:03:15.680 align:start position:0%
+we have to pass down the dependencies
+ 
+
+00:03:15.680 --> 00:03:17.670 align:start position:0%
+we have to pass down the dependencies
+manually<00:03:16.400><c> we're</c><00:03:16.640><c> also</c><00:03:17.040><c> creating</c><00:03:17.440><c> these</c>
+
+00:03:17.670 --> 00:03:17.680 align:start position:0%
+manually we're also creating these
+ 
+
+00:03:17.680 --> 00:03:19.990 align:start position:0%
+manually we're also creating these
+dependencies<00:03:18.640><c> and</c><00:03:18.879><c> are</c><00:03:19.040><c> passing</c><00:03:19.360><c> them</c><00:03:19.599><c> down</c>
+
+00:03:19.990 --> 00:03:20.000 align:start position:0%
+dependencies and are passing them down
+ 
+
+00:03:20.000 --> 00:03:21.910 align:start position:0%
+dependencies and are passing them down
+so<00:03:20.239><c> do</c><00:03:20.400><c> you</c><00:03:20.560><c> see</c><00:03:20.720><c> the</c><00:03:20.879><c> problem</c><00:03:21.280><c> here</c><00:03:21.680><c> while</c>
+
+00:03:21.910 --> 00:03:21.920 align:start position:0%
+so do you see the problem here while
+ 
+
+00:03:21.920 --> 00:03:24.390 align:start position:0%
+so do you see the problem here while
+invoice<00:03:22.319><c> service</c><00:03:22.720><c> class</c><00:03:23.120><c> is</c><00:03:23.280><c> loosely</c><00:03:23.840><c> coupled</c>
+
+00:03:24.390 --> 00:03:24.400 align:start position:0%
+invoice service class is loosely coupled
+ 
+
+00:03:24.400 --> 00:03:26.630 align:start position:0%
+invoice service class is loosely coupled
+and<00:03:24.560><c> uses</c><00:03:24.959><c> dependency</c><00:03:25.760><c> injection</c><00:03:26.400><c> the</c>
+
+00:03:26.630 --> 00:03:26.640 align:start position:0%
+and uses dependency injection the
+ 
+
+00:03:26.640 --> 00:03:28.949 align:start position:0%
+and uses dependency injection the
+controller<00:03:27.360><c> is</c><00:03:27.519><c> tightly</c><00:03:28.000><c> coupled</c><00:03:28.560><c> and</c><00:03:28.720><c> we're</c>
+
+00:03:28.949 --> 00:03:28.959 align:start position:0%
+controller is tightly coupled and we're
+ 
+
+00:03:28.959 --> 00:03:31.110 align:start position:0%
+controller is tightly coupled and we're
+still<00:03:29.280><c> hard</c><00:03:29.519><c> coding</c><00:03:29.920><c> the</c><00:03:30.080><c> dependencies</c><00:03:30.959><c> but</c>
+
+00:03:31.110 --> 00:03:31.120 align:start position:0%
+still hard coding the dependencies but
+ 
+
+00:03:31.120 --> 00:03:32.869 align:start position:0%
+still hard coding the dependencies but
+now<00:03:31.360><c> in</c><00:03:31.519><c> addition</c><00:03:31.840><c> to</c><00:03:32.000><c> hard</c><00:03:32.319><c> coding</c><00:03:32.640><c> these</c>
+
+00:03:32.869 --> 00:03:32.879 align:start position:0%
+now in addition to hard coding these
+ 
+
+00:03:32.879 --> 00:03:34.789 align:start position:0%
+now in addition to hard coding these
+three<00:03:33.120><c> dependencies</c><00:03:33.920><c> we're</c><00:03:34.239><c> also</c><00:03:34.560><c> hard</c>
+
+00:03:34.789 --> 00:03:34.799 align:start position:0%
+three dependencies we're also hard
+ 
+
+00:03:34.799 --> 00:03:36.869 align:start position:0%
+three dependencies we're also hard
+coding<00:03:35.200><c> the</c><00:03:35.360><c> invoice</c><00:03:35.840><c> service</c><00:03:36.239><c> class</c><00:03:36.640><c> as</c><00:03:36.799><c> a</c>
+
+00:03:36.869 --> 00:03:36.879 align:start position:0%
+coding the invoice service class as a
+ 
+
+00:03:36.879 --> 00:03:39.270 align:start position:0%
+coding the invoice service class as a
+dependency<00:03:37.599><c> itself</c><00:03:38.159><c> also</c><00:03:38.480><c> what</c><00:03:38.720><c> if</c><00:03:38.879><c> payment</c>
+
+00:03:39.270 --> 00:03:39.280 align:start position:0%
+dependency itself also what if payment
+ 
+
+00:03:39.280 --> 00:03:41.990 align:start position:0%
+dependency itself also what if payment
+gateway<00:03:39.760><c> service</c><00:03:40.159><c> had</c><00:03:40.560><c> its</c><00:03:40.879><c> own</c><00:03:41.120><c> dependencies</c>
+
+00:03:41.990 --> 00:03:42.000 align:start position:0%
+gateway service had its own dependencies
+ 
+
+00:03:42.000 --> 00:03:44.550 align:start position:0%
+gateway service had its own dependencies
+like<00:03:42.239><c> a</c><00:03:42.400><c> logger</c><00:03:42.959><c> of</c><00:03:43.120><c> some</c><00:03:43.360><c> sort</c><00:03:43.760><c> or</c><00:03:44.000><c> maybe</c><00:03:44.400><c> an</c>
+
+00:03:44.550 --> 00:03:44.560 align:start position:0%
+like a logger of some sort or maybe an
+ 
+
+00:03:44.560 --> 00:03:47.030 align:start position:0%
+like a logger of some sort or maybe an
+api<00:03:45.040><c> obstruction</c><00:03:45.840><c> and</c><00:03:46.000><c> so</c><00:03:46.159><c> on</c><00:03:46.480><c> we</c><00:03:46.560><c> would</c><00:03:46.799><c> need</c>
+
+00:03:47.030 --> 00:03:47.040 align:start position:0%
+api obstruction and so on we would need
+ 
+
+00:03:47.040 --> 00:03:49.589 align:start position:0%
+api obstruction and so on we would need
+to<00:03:47.200><c> create</c><00:03:47.680><c> these</c><00:03:47.920><c> dependencies</c><00:03:48.879><c> as</c><00:03:49.040><c> well</c><00:03:49.360><c> and</c>
+
+00:03:49.589 --> 00:03:49.599 align:start position:0%
+to create these dependencies as well and
+ 
+
+00:03:49.599 --> 00:03:51.750 align:start position:0%
+to create these dependencies as well and
+pass<00:03:49.920><c> them</c><00:03:50.080><c> down</c><00:03:50.480><c> so</c><00:03:50.640><c> we</c><00:03:50.799><c> would</c><00:03:51.040><c> end</c><00:03:51.280><c> up</c><00:03:51.519><c> with</c>
+
+00:03:51.750 --> 00:03:51.760 align:start position:0%
+pass them down so we would end up with
+ 
+
+00:03:51.760 --> 00:03:53.670 align:start position:0%
+pass them down so we would end up with
+something<00:03:52.239><c> like</c><00:03:52.480><c> this</c><00:03:52.799><c> which</c><00:03:53.040><c> looks</c><00:03:53.360><c> even</c>
+
+00:03:53.670 --> 00:03:53.680 align:start position:0%
+something like this which looks even
+ 
+
+00:03:53.680 --> 00:03:56.229 align:start position:0%
+something like this which looks even
+worse<00:03:54.239><c> and</c><00:03:54.400><c> to</c><00:03:54.560><c> be</c><00:03:54.799><c> honest</c><00:03:55.280><c> this</c><00:03:55.599><c> is</c><00:03:55.760><c> not</c><00:03:56.000><c> that</c>
+
+00:03:56.229 --> 00:03:56.239 align:start position:0%
+worse and to be honest this is not that
+ 
+
+00:03:56.239 --> 00:03:58.710 align:start position:0%
+worse and to be honest this is not that
+bad<00:03:56.720><c> in</c><00:03:56.879><c> most</c><00:03:57.200><c> applications</c><00:03:58.000><c> you</c><00:03:58.159><c> will</c><00:03:58.400><c> have</c>
+
+00:03:58.710 --> 00:03:58.720 align:start position:0%
+bad in most applications you will have
+ 
+
+00:03:58.720 --> 00:04:00.949 align:start position:0%
+bad in most applications you will have
+classes<00:03:59.280><c> that</c><00:03:59.439><c> have</c><00:03:59.680><c> dependencies</c><00:04:00.560><c> that</c><00:04:00.720><c> have</c>
+
+00:04:00.949 --> 00:04:00.959 align:start position:0%
+classes that have dependencies that have
+ 
+
+00:04:00.959 --> 00:04:03.350 align:start position:0%
+classes that have dependencies that have
+dependencies<00:04:01.840><c> with</c><00:04:02.080><c> its</c><00:04:02.239><c> own</c><00:04:02.480><c> dependencies</c>
+
+00:04:03.350 --> 00:04:03.360 align:start position:0%
+dependencies with its own dependencies
+ 
+
+00:04:03.360 --> 00:04:05.509 align:start position:0%
+dependencies with its own dependencies
+and<00:04:03.519><c> so</c><00:04:03.680><c> on</c><00:04:04.000><c> the</c><00:04:04.159><c> nesting</c><00:04:04.560><c> of</c><00:04:04.640><c> dependencies</c>
+
+00:04:05.509 --> 00:04:05.519 align:start position:0%
+and so on the nesting of dependencies
+ 
+
+00:04:05.519 --> 00:04:07.750 align:start position:0%
+and so on the nesting of dependencies
+can<00:04:05.680><c> be</c><00:04:05.920><c> pretty</c><00:04:06.239><c> deep</c><00:04:06.799><c> okay</c><00:04:07.040><c> so</c><00:04:07.280><c> let's</c><00:04:07.519><c> fix</c>
+
+00:04:07.750 --> 00:04:07.760 align:start position:0%
+can be pretty deep okay so let's fix
+ 
+
+00:04:07.760 --> 00:04:09.830 align:start position:0%
+can be pretty deep okay so let's fix
+this<00:04:08.000><c> problem</c><00:04:08.480><c> and</c><00:04:08.720><c> use</c><00:04:08.879><c> the</c><00:04:09.040><c> dependency</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+this problem and use the dependency
+ 
+
+00:04:09.840 --> 00:04:11.990 align:start position:0%
+this problem and use the dependency
+injection<00:04:10.400><c> in</c><00:04:10.560><c> the</c><00:04:10.640><c> controller</c><00:04:11.280><c> as</c><00:04:11.439><c> well</c><00:04:11.840><c> so</c>
+
+00:04:11.990 --> 00:04:12.000 align:start position:0%
+injection in the controller as well so
+ 
+
+00:04:12.000 --> 00:04:14.149 align:start position:0%
+injection in the controller as well so
+now<00:04:12.239><c> we</c><00:04:12.480><c> are</c><00:04:12.640><c> accepting</c><00:04:13.120><c> the</c><00:04:13.360><c> invoice</c><00:04:13.760><c> service</c>
+
+00:04:14.149 --> 00:04:14.159 align:start position:0%
+now we are accepting the invoice service
+ 
+
+00:04:14.159 --> 00:04:16.229 align:start position:0%
+now we are accepting the invoice service
+class<00:04:14.400><c> in</c><00:04:14.480><c> the</c><00:04:14.640><c> constructor</c><00:04:15.439><c> and</c><00:04:15.599><c> our</c><00:04:15.840><c> store</c>
+
+00:04:16.229 --> 00:04:16.239 align:start position:0%
+class in the constructor and our store
+ 
+
+00:04:16.239 --> 00:04:18.550 align:start position:0%
+class in the constructor and our store
+method<00:04:16.720><c> looks</c><00:04:17.040><c> a</c><00:04:17.120><c> lot</c><00:04:17.359><c> cleaner</c><00:04:17.919><c> but</c><00:04:18.079><c> now</c><00:04:18.320><c> the</c>
+
+00:04:18.550 --> 00:04:18.560 align:start position:0%
+method looks a lot cleaner but now the
+ 
+
+00:04:18.560 --> 00:04:20.469 align:start position:0%
+method looks a lot cleaner but now the
+question<00:04:19.040><c> is</c><00:04:19.359><c> how</c><00:04:19.519><c> the</c><00:04:19.680><c> controller</c><00:04:20.320><c> is</c>
+
+00:04:20.469 --> 00:04:20.479 align:start position:0%
+question is how the controller is
+ 
+
+00:04:20.479 --> 00:04:22.390 align:start position:0%
+question is how the controller is
+instantiated<00:04:21.359><c> we</c><00:04:21.600><c> surely</c><00:04:22.000><c> need</c><00:04:22.160><c> to</c>
+
+00:04:22.390 --> 00:04:22.400 align:start position:0%
+instantiated we surely need to
+ 
+
+00:04:22.400 --> 00:04:25.030 align:start position:0%
+instantiated we surely need to
+instantiate<00:04:23.120><c> this</c><00:04:23.440><c> object</c><00:04:23.919><c> somewhere</c><00:04:24.639><c> higher</c>
+
+00:04:25.030 --> 00:04:25.040 align:start position:0%
+instantiate this object somewhere higher
+ 
+
+00:04:25.040 --> 00:04:26.870 align:start position:0%
+instantiate this object somewhere higher
+up<00:04:25.280><c> in</c><00:04:25.360><c> the</c><00:04:25.600><c> tree</c><00:04:25.919><c> right</c><00:04:26.320><c> because</c><00:04:26.639><c> with</c>
+
+00:04:26.870 --> 00:04:26.880 align:start position:0%
+up in the tree right because with
+ 
+
+00:04:26.880 --> 00:04:29.110 align:start position:0%
+up in the tree right because with
+dependency<00:04:27.680><c> injection</c><00:04:28.240><c> at</c><00:04:28.400><c> some</c><00:04:28.720><c> point</c>
+
+00:04:29.110 --> 00:04:29.120 align:start position:0%
+dependency injection at some point
+ 
+
+00:04:29.120 --> 00:04:31.670 align:start position:0%
+dependency injection at some point
+somewhere<00:04:29.759><c> higher</c><00:04:30.240><c> in</c><00:04:30.320><c> the</c><00:04:30.560><c> tree</c><00:04:31.040><c> we</c><00:04:31.280><c> have</c><00:04:31.440><c> to</c>
+
+00:04:31.670 --> 00:04:31.680 align:start position:0%
+somewhere higher in the tree we have to
+ 
+
+00:04:31.680 --> 00:04:34.150 align:start position:0%
+somewhere higher in the tree we have to
+new<00:04:32.000><c> up</c><00:04:32.160><c> these</c><00:04:32.479><c> objects</c><00:04:33.040><c> and</c><00:04:33.199><c> pass</c><00:04:33.520><c> them</c><00:04:33.759><c> down</c>
+
+00:04:34.150 --> 00:04:34.160 align:start position:0%
+new up these objects and pass them down
+ 
+
+00:04:34.160 --> 00:04:36.469 align:start position:0%
+new up these objects and pass them down
+properly<00:04:34.800><c> it</c><00:04:35.040><c> won't</c><00:04:35.280><c> just</c><00:04:35.600><c> magically</c><00:04:36.160><c> work</c>
+
+00:04:36.469 --> 00:04:36.479 align:start position:0%
+properly it won't just magically work
+ 
+
+00:04:36.479 --> 00:04:37.909 align:start position:0%
+properly it won't just magically work
+unless<00:04:36.880><c> of</c><00:04:36.960><c> course</c><00:04:37.280><c> you're</c><00:04:37.520><c> using</c><00:04:37.840><c> a</c>
+
+00:04:37.909 --> 00:04:37.919 align:start position:0%
+unless of course you're using a
+ 
+
+00:04:37.919 --> 00:04:39.830 align:start position:0%
+unless of course you're using a
+framework<00:04:38.479><c> like</c><00:04:38.720><c> laravel</c><00:04:39.280><c> and</c><00:04:39.440><c> we'll</c><00:04:39.600><c> talk</c>
+
+00:04:39.830 --> 00:04:39.840 align:start position:0%
+framework like laravel and we'll talk
+ 
+
+00:04:39.840 --> 00:04:42.070 align:start position:0%
+framework like laravel and we'll talk
+about<00:04:40.080><c> that</c><00:04:40.320><c> magic</c><00:04:40.800><c> later</c><00:04:41.360><c> so</c><00:04:41.520><c> we</c><00:04:41.680><c> need</c><00:04:41.840><c> to</c>
+
+00:04:42.070 --> 00:04:42.080 align:start position:0%
+about that magic later so we need to
+ 
+
+00:04:42.080 --> 00:04:44.310 align:start position:0%
+about that magic later so we need to
+zoom<00:04:42.400><c> out</c><00:04:42.639><c> again</c><00:04:42.960><c> one</c><00:04:43.199><c> more</c><00:04:43.440><c> level</c><00:04:43.840><c> to</c><00:04:44.080><c> see</c>
+
+00:04:44.310 --> 00:04:44.320 align:start position:0%
+zoom out again one more level to see
+ 
+
+00:04:44.320 --> 00:04:46.710 align:start position:0%
+zoom out again one more level to see
+where<00:04:44.560><c> the</c><00:04:44.720><c> controller</c><00:04:45.360><c> instance</c><00:04:45.840><c> is</c><00:04:46.080><c> created</c>
+
+00:04:46.710 --> 00:04:46.720 align:start position:0%
+where the controller instance is created
+ 
+
+00:04:46.720 --> 00:04:49.110 align:start position:0%
+where the controller instance is created
+so<00:04:46.960><c> let's</c><00:04:47.280><c> do</c><00:04:47.440><c> that</c><00:04:47.759><c> and</c><00:04:47.919><c> if</c><00:04:48.080><c> you</c><00:04:48.240><c> remember</c><00:04:48.880><c> we</c>
+
+00:04:49.110 --> 00:04:49.120 align:start position:0%
+so let's do that and if you remember we
+ 
+
+00:04:49.120 --> 00:04:51.350 align:start position:0%
+so let's do that and if you remember we
+created<00:04:49.680><c> a</c><00:04:49.759><c> basic</c><00:04:50.240><c> router</c><00:04:50.720><c> class</c><00:04:51.120><c> that</c>
+
+00:04:51.350 --> 00:04:51.360 align:start position:0%
+created a basic router class that
+ 
+
+00:04:51.360 --> 00:04:53.510 align:start position:0%
+created a basic router class that
+handles<00:04:51.759><c> the</c><00:04:51.919><c> controller</c><00:04:52.560><c> resolving</c><00:04:53.199><c> part</c>
+
+00:04:53.510 --> 00:04:53.520 align:start position:0%
+handles the controller resolving part
+ 
+
+00:04:53.520 --> 00:04:56.150 align:start position:0%
+handles the controller resolving part
+which<00:04:53.840><c> maps</c><00:04:54.240><c> routes</c><00:04:54.800><c> to</c><00:04:54.960><c> controller</c><00:04:55.600><c> actions</c>
+
+00:04:56.150 --> 00:04:56.160 align:start position:0%
+which maps routes to controller actions
+ 
+
+00:04:56.160 --> 00:04:57.990 align:start position:0%
+which maps routes to controller actions
+so<00:04:56.320><c> this</c><00:04:56.560><c> is</c><00:04:56.639><c> where</c><00:04:56.880><c> technically</c><00:04:57.440><c> controller</c>
+
+00:04:57.990 --> 00:04:58.000 align:start position:0%
+so this is where technically controller
+ 
+
+00:04:58.000 --> 00:05:00.310 align:start position:0%
+so this is where technically controller
+instance<00:04:58.479><c> is</c><00:04:58.720><c> created</c><00:04:59.360><c> and</c><00:04:59.520><c> we</c><00:04:59.680><c> can't</c><00:05:00.000><c> really</c>
+
+00:05:00.310 --> 00:05:00.320 align:start position:0%
+instance is created and we can't really
+ 
+
+00:05:00.320 --> 00:05:02.550 align:start position:0%
+instance is created and we can't really
+pass<00:05:00.639><c> the</c><00:05:00.800><c> hard-coded</c><00:05:01.440><c> dependencies</c><00:05:02.240><c> here</c>
+
+00:05:02.550 --> 00:05:02.560 align:start position:0%
+pass the hard-coded dependencies here
+ 
+
+00:05:02.560 --> 00:05:03.990 align:start position:0%
+pass the hard-coded dependencies here
+because<00:05:02.880><c> other</c><00:05:03.120><c> controllers</c><00:05:03.680><c> may</c><00:05:03.840><c> have</c>
+
+00:05:03.990 --> 00:05:04.000 align:start position:0%
+because other controllers may have
+ 
+
+00:05:04.000 --> 00:05:06.150 align:start position:0%
+because other controllers may have
+different<00:05:04.400><c> dependencies</c><00:05:05.199><c> or</c><00:05:05.520><c> may</c><00:05:05.759><c> have</c><00:05:05.919><c> no</c>
+
+00:05:06.150 --> 00:05:06.160 align:start position:0%
+different dependencies or may have no
+ 
+
+00:05:06.160 --> 00:05:07.990 align:start position:0%
+different dependencies or may have no
+dependencies<00:05:06.960><c> at</c><00:05:07.120><c> all</c><00:05:07.280><c> but</c><00:05:07.440><c> let's</c><00:05:07.680><c> forget</c>
+
+00:05:07.990 --> 00:05:08.000 align:start position:0%
+dependencies at all but let's forget
+ 
+
+00:05:08.000 --> 00:05:10.150 align:start position:0%
+dependencies at all but let's forget
+about<00:05:08.240><c> the</c><00:05:08.400><c> controller</c><00:05:09.039><c> or</c><00:05:09.280><c> the</c><00:05:09.440><c> router</c><00:05:09.840><c> for</c><00:05:10.080><c> a</c>
+
+00:05:10.150 --> 00:05:10.160 align:start position:0%
+about the controller or the router for a
+ 
+
+00:05:10.160 --> 00:05:12.629 align:start position:0%
+about the controller or the router for a
+second<00:05:10.639><c> even</c><00:05:10.880><c> if</c><00:05:11.039><c> we</c><00:05:11.199><c> had</c><00:05:11.360><c> a</c><00:05:11.520><c> way</c><00:05:11.759><c> to</c><00:05:12.000><c> pass</c><00:05:12.320><c> down</c>
+
+00:05:12.629 --> 00:05:12.639 align:start position:0%
+second even if we had a way to pass down
+ 
+
+00:05:12.639 --> 00:05:14.629 align:start position:0%
+second even if we had a way to pass down
+dependencies<00:05:13.440><c> the</c><00:05:13.680><c> issue</c><00:05:14.000><c> would</c><00:05:14.240><c> still</c><00:05:14.479><c> be</c>
+
+00:05:14.629 --> 00:05:14.639 align:start position:0%
+dependencies the issue would still be
+ 
+
+00:05:14.639 --> 00:05:16.629 align:start position:0%
+dependencies the issue would still be
+the<00:05:14.800><c> same</c><00:05:15.280><c> where</c><00:05:15.520><c> we</c><00:05:15.680><c> would</c><00:05:15.919><c> be</c><00:05:16.080><c> manually</c>
+
+00:05:16.629 --> 00:05:16.639 align:start position:0%
+the same where we would be manually
+ 
+
+00:05:16.639 --> 00:05:18.550 align:start position:0%
+the same where we would be manually
+creating<00:05:17.199><c> all</c><00:05:17.360><c> these</c><00:05:17.600><c> dependencies</c><00:05:18.400><c> and</c>
+
+00:05:18.550 --> 00:05:18.560 align:start position:0%
+creating all these dependencies and
+ 
+
+00:05:18.560 --> 00:05:21.189 align:start position:0%
+creating all these dependencies and
+passing<00:05:18.960><c> them</c><00:05:19.360><c> down</c><00:05:19.759><c> manually</c><00:05:20.639><c> somewhere</c>
+
+00:05:21.189 --> 00:05:21.199 align:start position:0%
+passing them down manually somewhere
+ 
+
+00:05:21.199 --> 00:05:23.510 align:start position:0%
+passing them down manually somewhere
+higher<00:05:21.600><c> up</c><00:05:22.000><c> in</c><00:05:22.240><c> the</c><00:05:22.400><c> tree</c><00:05:22.880><c> so</c><00:05:23.039><c> now</c><00:05:23.199><c> you</c><00:05:23.360><c> might</c>
+
+00:05:23.510 --> 00:05:23.520 align:start position:0%
+higher up in the tree so now you might
+ 
+
+00:05:23.520 --> 00:05:25.909 align:start position:0%
+higher up in the tree so now you might
+be<00:05:23.759><c> screaming</c><00:05:24.320><c> what</c><00:05:24.560><c> is</c><00:05:24.720><c> the</c><00:05:24.880><c> solution</c><00:05:25.520><c> get</c><00:05:25.759><c> to</c>
+
+00:05:25.909 --> 00:05:25.919 align:start position:0%
+be screaming what is the solution get to
+ 
+
+00:05:25.919 --> 00:05:28.070 align:start position:0%
+be screaming what is the solution get to
+the<00:05:26.080><c> point</c><00:05:26.560><c> the</c><00:05:26.720><c> point</c><00:05:27.120><c> is</c><00:05:27.360><c> this</c><00:05:27.600><c> is</c><00:05:27.759><c> where</c>
+
+00:05:28.070 --> 00:05:28.080 align:start position:0%
+the point the point is this is where
+ 
+
+00:05:28.080 --> 00:05:30.390 align:start position:0%
+the point the point is this is where
+dependency<00:05:28.880><c> injection</c><00:05:29.440><c> containers</c><00:05:30.160><c> come</c>
+
+00:05:30.390 --> 00:05:30.400 align:start position:0%
+dependency injection containers come
+ 
+
+00:05:30.400 --> 00:05:32.950 align:start position:0%
+dependency injection containers come
+into<00:05:30.639><c> play</c><00:05:31.039><c> dependency</c><00:05:31.840><c> injection</c><00:05:32.320><c> container</c>
+
+00:05:32.950 --> 00:05:32.960 align:start position:0%
+into play dependency injection container
+ 
+
+00:05:32.960 --> 00:05:35.189 align:start position:0%
+into play dependency injection container
+simply<00:05:33.440><c> put</c><00:05:33.759><c> is</c><00:05:34.000><c> just</c><00:05:34.240><c> a</c><00:05:34.400><c> class</c><00:05:34.800><c> that</c><00:05:34.960><c> has</c>
+
+00:05:35.189 --> 00:05:35.199 align:start position:0%
+simply put is just a class that has
+ 
+
+00:05:35.199 --> 00:05:37.430 align:start position:0%
+simply put is just a class that has
+information<00:05:35.919><c> about</c><00:05:36.240><c> other</c><00:05:36.560><c> classes</c><00:05:37.199><c> which</c>
+
+00:05:37.430 --> 00:05:37.440 align:start position:0%
+information about other classes which
+ 
+
+00:05:37.440 --> 00:05:40.230 align:start position:0%
+information about other classes which
+allows<00:05:37.919><c> us</c><00:05:38.000><c> to</c><00:05:38.240><c> replace</c><00:05:38.720><c> this</c><00:05:39.360><c> with</c><00:05:39.600><c> this</c><00:05:40.080><c> so</c>
+
+00:05:40.230 --> 00:05:40.240 align:start position:0%
+allows us to replace this with this so
+ 
+
+00:05:40.240 --> 00:05:42.230 align:start position:0%
+allows us to replace this with this so
+if<00:05:40.400><c> we</c><00:05:40.560><c> need</c><00:05:40.720><c> an</c><00:05:40.960><c> object</c><00:05:41.360><c> of</c><00:05:41.520><c> invoice</c><00:05:41.840><c> service</c>
+
+00:05:42.230 --> 00:05:42.240 align:start position:0%
+if we need an object of invoice service
+ 
+
+00:05:42.240 --> 00:05:44.390 align:start position:0%
+if we need an object of invoice service
+class<00:05:42.560><c> we</c><00:05:42.720><c> simply</c><00:05:43.199><c> ask</c><00:05:43.440><c> the</c><00:05:43.600><c> container</c><00:05:44.240><c> to</c>
+
+00:05:44.390 --> 00:05:44.400 align:start position:0%
+class we simply ask the container to
+ 
+
+00:05:44.400 --> 00:05:46.150 align:start position:0%
+class we simply ask the container to
+give<00:05:44.639><c> us</c><00:05:44.800><c> that</c><00:05:45.120><c> object</c><00:05:45.600><c> and</c><00:05:45.759><c> have</c><00:05:45.919><c> the</c>
+
+00:05:46.150 --> 00:05:46.160 align:start position:0%
+give us that object and have the
+ 
+
+00:05:46.160 --> 00:05:48.390 align:start position:0%
+give us that object and have the
+container<00:05:46.800><c> figure</c><00:05:47.120><c> out</c><00:05:47.440><c> how</c><00:05:47.600><c> to</c><00:05:47.759><c> resolve</c><00:05:48.240><c> the</c>
+
+00:05:48.390 --> 00:05:48.400 align:start position:0%
+container figure out how to resolve the
+ 
+
+00:05:48.400 --> 00:05:50.150 align:start position:0%
+container figure out how to resolve the
+dependencies<00:05:49.280><c> properly</c><00:05:49.840><c> there</c><00:05:50.000><c> are</c>
+
+00:05:50.150 --> 00:05:50.160 align:start position:0%
+dependencies properly there are
+ 
+
+00:05:50.160 --> 00:05:51.590 align:start position:0%
+dependencies properly there are
+different<00:05:50.560><c> methods</c><00:05:50.960><c> and</c><00:05:51.120><c> ways</c><00:05:51.360><c> of</c>
+
+00:05:51.590 --> 00:05:51.600 align:start position:0%
+different methods and ways of
+ 
+
+00:05:51.600 --> 00:05:53.430 align:start position:0%
+different methods and ways of
+implementing<00:05:52.160><c> dependency</c><00:05:52.960><c> injection</c>
+
+00:05:53.430 --> 00:05:53.440 align:start position:0%
+implementing dependency injection
+ 
+
+00:05:53.440 --> 00:05:56.070 align:start position:0%
+implementing dependency injection
+containers<00:05:54.080><c> but</c><00:05:54.320><c> there</c><00:05:54.479><c> is</c><00:05:54.720><c> psr</c><00:05:55.280><c> 11</c><00:05:55.680><c> which</c><00:05:55.919><c> is</c>
+
+00:05:56.070 --> 00:05:56.080 align:start position:0%
+containers but there is psr 11 which is
+ 
+
+00:05:56.080 --> 00:05:58.469 align:start position:0%
+containers but there is psr 11 which is
+designed<00:05:56.639><c> to</c><00:05:56.880><c> provide</c><00:05:57.440><c> a</c><00:05:57.520><c> guideline</c><00:05:58.240><c> or</c><00:05:58.400><c> a</c>
+
+00:05:58.469 --> 00:05:58.479 align:start position:0%
+designed to provide a guideline or a
+ 
+
+00:05:58.479 --> 00:06:00.710 align:start position:0%
+designed to provide a guideline or a
+common<00:05:58.960><c> interface</c><00:05:59.520><c> that</c><00:05:59.680><c> can</c><00:05:59.919><c> be</c><00:06:00.080><c> implemented</c>
+
+00:06:00.710 --> 00:06:00.720 align:start position:0%
+common interface that can be implemented
+ 
+
+00:06:00.720 --> 00:06:03.430 align:start position:0%
+common interface that can be implemented
+into<00:06:01.039><c> frameworks</c><00:06:01.759><c> libraries</c><00:06:02.479><c> and</c><00:06:02.720><c> code</c><00:06:02.960><c> bases</c>
+
+00:06:03.430 --> 00:06:03.440 align:start position:0%
+into frameworks libraries and code bases
+ 
+
+00:06:03.440 --> 00:06:05.670 align:start position:0%
+into frameworks libraries and code bases
+so<00:06:03.600><c> we'll</c><00:06:03.919><c> do</c><00:06:04.160><c> that</c><00:06:04.400><c> in</c><00:06:04.560><c> the</c><00:06:04.720><c> next</c><00:06:05.039><c> lesson</c><00:06:05.440><c> and</c>
+
+00:06:05.670 --> 00:06:05.680 align:start position:0%
+so we'll do that in the next lesson and
+ 
+
+00:06:05.680 --> 00:06:07.590 align:start position:0%
+so we'll do that in the next lesson and
+implement<00:06:06.160><c> the</c><00:06:06.319><c> simple</c><00:06:06.720><c> container</c><00:06:07.360><c> in</c><00:06:07.520><c> the</c>
+
+00:06:07.590 --> 00:06:07.600 align:start position:0%
+implement the simple container in the
+ 
+
+00:06:07.600 --> 00:06:09.670 align:start position:0%
+implement the simple container in the
+next<00:06:07.919><c> lesson</c><00:06:08.319><c> we'll</c><00:06:08.560><c> see</c><00:06:08.880><c> how</c><00:06:09.120><c> container</c>
+
+00:06:09.670 --> 00:06:09.680 align:start position:0%
+next lesson we'll see how container
+ 
+
+00:06:09.680 --> 00:06:11.670 align:start position:0%
+next lesson we'll see how container
+works<00:06:10.080><c> how</c><00:06:10.400><c> to</c><00:06:10.639><c> implement</c><00:06:11.120><c> the</c><00:06:11.280><c> simple</c>
+
+00:06:11.670 --> 00:06:11.680 align:start position:0%
+works how to implement the simple
+ 
+
+00:06:11.680 --> 00:06:14.070 align:start position:0%
+works how to implement the simple
+version<00:06:12.080><c> of</c><00:06:12.240><c> it</c><00:06:12.400><c> and</c><00:06:12.560><c> so</c><00:06:12.720><c> on</c><00:06:13.120><c> we'll</c><00:06:13.360><c> also</c><00:06:13.680><c> cover</c>
+
+00:06:14.070 --> 00:06:14.080 align:start position:0%
+version of it and so on we'll also cover
+ 
+
+00:06:14.080 --> 00:06:16.790 align:start position:0%
+version of it and so on we'll also cover
+things<00:06:14.400><c> like</c><00:06:14.639><c> auto</c><00:06:14.960><c> wiring</c><00:06:15.600><c> reflection</c><00:06:16.240><c> api</c>
+
+00:06:16.790 --> 00:06:16.800 align:start position:0%
+things like auto wiring reflection api
+ 
+
+00:06:16.800 --> 00:06:19.510 align:start position:0%
+things like auto wiring reflection api
+and<00:06:16.960><c> how</c><00:06:17.280><c> ioc</c><00:06:17.919><c> container</c><00:06:18.479><c> works</c><00:06:18.800><c> in</c><00:06:18.960><c> laravel</c>
+
+00:06:19.510 --> 00:06:19.520 align:start position:0%
+and how ioc container works in laravel
+ 
+
+00:06:19.520 --> 00:06:21.909 align:start position:0%
+and how ioc container works in laravel
+as<00:06:19.680><c> an</c><00:06:19.840><c> example</c><00:06:20.479><c> so</c><00:06:20.639><c> stay</c><00:06:20.960><c> tuned</c><00:06:21.360><c> because</c><00:06:21.680><c> lots</c>
+
+00:06:21.909 --> 00:06:21.919 align:start position:0%
+as an example so stay tuned because lots
+ 
+
+00:06:21.919 --> 00:06:23.990 align:start position:0%
+as an example so stay tuned because lots
+of<00:06:22.080><c> interesting</c><00:06:22.639><c> and</c><00:06:22.800><c> fun</c><00:06:23.039><c> topics</c><00:06:23.600><c> are</c><00:06:23.759><c> on</c><00:06:23.840><c> the</c>
+
+00:06:23.990 --> 00:06:24.000 align:start position:0%
+of interesting and fun topics are on the
+ 
+
+00:06:24.000 --> 00:06:26.070 align:start position:0%
+of interesting and fun topics are on the
+way<00:06:24.400><c> thank</c><00:06:24.560><c> you</c><00:06:24.800><c> so</c><00:06:24.960><c> much</c><00:06:25.199><c> for</c><00:06:25.440><c> watching</c><00:06:25.840><c> this</c>
+
+00:06:26.070 --> 00:06:26.080 align:start position:0%
+way thank you so much for watching this
+ 
+
+00:06:26.080 --> 00:06:28.070 align:start position:0%
+way thank you so much for watching this
+video<00:06:26.479><c> if</c><00:06:26.639><c> you</c><00:06:26.800><c> enjoyed</c><00:06:27.199><c> it</c><00:06:27.360><c> please</c><00:06:27.600><c> give</c><00:06:27.840><c> it</c><00:06:28.000><c> a</c>
+
+00:06:28.070 --> 00:06:28.080 align:start position:0%
+video if you enjoyed it please give it a
+ 
+
+00:06:28.080 --> 00:06:29.909 align:start position:0%
+video if you enjoyed it please give it a
+like<00:06:28.400><c> it</c><00:06:28.560><c> really</c><00:06:28.880><c> helps</c><00:06:29.199><c> me</c><00:06:29.360><c> out</c><00:06:29.600><c> with</c><00:06:29.840><c> the</c>
+
+00:06:29.909 --> 00:06:29.919 align:start position:0%
+like it really helps me out with the
+ 
+
+00:06:29.919 --> 00:06:31.830 align:start position:0%
+like it really helps me out with the
+youtube's<00:06:30.400><c> algorithm</c><00:06:31.039><c> also</c><00:06:31.360><c> consider</c>
+
+00:06:31.830 --> 00:06:31.840 align:start position:0%
+youtube's algorithm also consider
+ 
+
+00:06:31.840 --> 00:06:33.590 align:start position:0%
+youtube's algorithm also consider
+subscribing<00:06:32.479><c> if</c><00:06:32.560><c> you're</c><00:06:32.800><c> new</c><00:06:32.960><c> to</c><00:06:33.120><c> the</c><00:06:33.280><c> channel</c>
+
+00:06:33.590 --> 00:06:33.600 align:start position:0%
+subscribing if you're new to the channel
+ 
+
+00:06:33.600 --> 00:06:35.270 align:start position:0%
+subscribing if you're new to the channel
+to<00:06:33.759><c> make</c><00:06:34.000><c> sure</c><00:06:34.160><c> that</c><00:06:34.400><c> you</c><00:06:34.479><c> don't</c><00:06:34.720><c> miss</c><00:06:34.960><c> any</c><00:06:35.120><c> of</c>
+
+00:06:35.270 --> 00:06:35.280 align:start position:0%
+to make sure that you don't miss any of
+ 
+
+00:06:35.280 --> 00:06:37.270 align:start position:0%
+to make sure that you don't miss any of
+the<00:06:35.360><c> future</c><00:06:35.840><c> videos</c><00:06:36.319><c> thanks</c><00:06:36.639><c> again</c><00:06:37.039><c> and</c><00:06:37.120><c> i'll</c>
+
+00:06:37.270 --> 00:06:37.280 align:start position:0%
+the future videos thanks again and i'll
+ 
+
+00:06:37.280 --> 00:06:40.840 align:start position:0%
+the future videos thanks again and i'll
+see<00:06:37.440><c> you</c><00:06:37.600><c> next</c><00:06:37.840><c> time</c>
+

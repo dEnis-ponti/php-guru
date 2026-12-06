@@ -1,0 +1,3848 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.299 --> 00:00:05.769 align:start position:0%
+ 
+foreign
+
+00:00:05.769 --> 00:00:05.779 align:start position:0%
+ 
+ 
+
+00:00:05.779 --> 00:00:08.390 align:start position:0%
+ 
+today's<00:00:06.779><c> lesson</c><00:00:07.259><c> will</c><00:00:07.500><c> be</c><00:00:07.740><c> a</c><00:00:07.919><c> little</c><00:00:08.040><c> bit</c><00:00:08.160><c> more</c>
+
+00:00:08.390 --> 00:00:08.400 align:start position:0%
+today's lesson will be a little bit more
+ 
+
+00:00:08.400 --> 00:00:10.549 align:start position:0%
+today's lesson will be a little bit more
+JavaScript<00:00:08.880><c> oriented</c><00:00:09.540><c> because</c><00:00:09.900><c> I</c><00:00:10.260><c> want</c><00:00:10.440><c> to</c>
+
+00:00:10.549 --> 00:00:10.559 align:start position:0%
+JavaScript oriented because I want to
+ 
+
+00:00:10.559 --> 00:00:12.770 align:start position:0%
+JavaScript oriented because I want to
+show<00:00:10.800><c> you</c><00:00:10.920><c> how</c><00:00:11.280><c> we</c><00:00:11.460><c> can</c><00:00:11.639><c> show</c><00:00:12.059><c> the</c><00:00:12.300><c> validation</c>
+
+00:00:12.770 --> 00:00:12.780 align:start position:0%
+show you how we can show the validation
+ 
+
+00:00:12.780 --> 00:00:15.289 align:start position:0%
+show you how we can show the validation
+errors<00:00:13.320><c> on</c><00:00:13.620><c> the</c><00:00:13.799><c> front</c><00:00:13.920><c> end</c><00:00:14.160><c> right</c><00:00:14.700><c> now</c><00:00:14.880><c> if</c><00:00:15.120><c> we</c>
+
+00:00:15.289 --> 00:00:15.299 align:start position:0%
+errors on the front end right now if we
+ 
+
+00:00:15.299 --> 00:00:17.710 align:start position:0%
+errors on the front end right now if we
+try<00:00:15.480><c> to</c><00:00:15.660><c> save</c><00:00:15.839><c> an</c><00:00:16.080><c> empty</c><00:00:16.379><c> category</c><00:00:16.800><c> we</c><00:00:17.220><c> get</c><00:00:17.400><c> a</c>
+
+00:00:17.710 --> 00:00:17.720 align:start position:0%
+try to save an empty category we get a
+ 
+
+00:00:17.720 --> 00:00:21.170 align:start position:0%
+try to save an empty category we get a
+422<00:00:18.720><c> status</c><00:00:19.080><c> so</c><00:00:19.619><c> if</c><00:00:19.859><c> we</c><00:00:19.980><c> open</c><00:00:20.160><c> the</c><00:00:20.460><c> dev</c><00:00:20.699><c> tools</c>
+
+00:00:21.170 --> 00:00:21.180 align:start position:0%
+422 status so if we open the dev tools
+ 
+
+00:00:21.180 --> 00:00:24.290 align:start position:0%
+422 status so if we open the dev tools
+here<00:00:21.359><c> and</c><00:00:21.900><c> try</c><00:00:22.140><c> to</c><00:00:22.320><c> save</c><00:00:22.560><c> this</c><00:00:22.800><c> we</c><00:00:23.340><c> get</c><00:00:23.520><c> 422</c>
+
+00:00:24.290 --> 00:00:24.300 align:start position:0%
+here and try to save this we get 422
+ 
+
+00:00:24.300 --> 00:00:26.750 align:start position:0%
+here and try to save this we get 422
+status<00:00:24.600><c> and</c><00:00:25.140><c> the</c><00:00:25.320><c> response</c><00:00:25.800><c> body</c><00:00:25.920><c> contains</c>
+
+00:00:26.750 --> 00:00:26.760 align:start position:0%
+status and the response body contains
+ 
+
+00:00:26.760 --> 00:00:29.509 align:start position:0%
+status and the response body contains
+the<00:00:27.119><c> validation</c><00:00:27.599><c> errors</c><00:00:28.140><c> I</c><00:00:28.680><c> want</c><00:00:28.800><c> to</c><00:00:28.980><c> add</c><00:00:29.220><c> some</c>
+
+00:00:29.509 --> 00:00:29.519 align:start position:0%
+the validation errors I want to add some
+ 
+
+00:00:29.519 --> 00:00:32.150 align:start position:0%
+the validation errors I want to add some
+sort<00:00:29.699><c> of</c><00:00:29.820><c> field</c><00:00:30.119><c> validation</c><00:00:30.779><c> UI</c><00:00:31.380><c> here</c><00:00:31.619><c> a</c>
+
+00:00:32.150 --> 00:00:32.160 align:start position:0%
+sort of field validation UI here a
+ 
+
+00:00:32.160 --> 00:00:34.010 align:start position:0%
+sort of field validation UI here a
+similar<00:00:32.520><c> way</c><00:00:32.700><c> to</c><00:00:32.940><c> what</c><00:00:33.180><c> we</c><00:00:33.360><c> have</c><00:00:33.540><c> on</c><00:00:33.899><c> the</c>
+
+00:00:34.010 --> 00:00:34.020 align:start position:0%
+similar way to what we have on the
+ 
+
+00:00:34.020 --> 00:00:36.530 align:start position:0%
+similar way to what we have on the
+registration<00:00:34.559><c> page</c><00:00:34.980><c> where</c><00:00:35.340><c> validations</c><00:00:35.940><c> are</c>
+
+00:00:36.530 --> 00:00:36.540 align:start position:0%
+registration page where validations are
+ 
+
+00:00:36.540 --> 00:00:39.110 align:start position:0%
+registration page where validations are
+shown<00:00:36.899><c> below</c><00:00:37.500><c> the</c><00:00:37.680><c> fields</c><00:00:38.160><c> and</c><00:00:38.520><c> the</c><00:00:38.760><c> fields</c>
+
+00:00:39.110 --> 00:00:39.120 align:start position:0%
+shown below the fields and the fields
+ 
+
+00:00:39.120 --> 00:00:41.630 align:start position:0%
+shown below the fields and the fields
+have<00:00:39.300><c> the</c><00:00:39.600><c> red</c><00:00:39.719><c> border</c><00:00:40.260><c> around</c><00:00:40.620><c> them</c><00:00:40.920><c> if</c><00:00:41.460><c> we</c>
+
+00:00:41.630 --> 00:00:41.640 align:start position:0%
+have the red border around them if we
+ 
+
+00:00:41.640 --> 00:00:44.150 align:start position:0%
+have the red border around them if we
+open<00:00:41.820><c> the</c><00:00:42.120><c> register</c><00:00:42.420><c> tweak</c><00:00:42.960><c> template</c><00:00:43.379><c> here</c><00:00:43.680><c> we</c>
+
+00:00:44.150 --> 00:00:44.160 align:start position:0%
+open the register tweak template here we
+ 
+
+00:00:44.160 --> 00:00:46.010 align:start position:0%
+open the register tweak template here we
+see<00:00:44.340><c> that</c><00:00:44.579><c> we</c><00:00:44.760><c> are</c><00:00:44.879><c> adding</c><00:00:45.180><c> easy</c><00:00:45.420><c> invalid</c>
+
+00:00:46.010 --> 00:00:46.020 align:start position:0%
+see that we are adding easy invalid
+ 
+
+00:00:46.020 --> 00:00:48.350 align:start position:0%
+see that we are adding easy invalid
+class<00:00:46.379><c> conditionally</c><00:00:47.160><c> to</c><00:00:47.700><c> these</c><00:00:48.059><c> input</c>
+
+00:00:48.350 --> 00:00:48.360 align:start position:0%
+class conditionally to these input
+ 
+
+00:00:48.360 --> 00:00:51.410 align:start position:0%
+class conditionally to these input
+Fields<00:00:48.840><c> whether</c><00:00:49.559><c> or</c><00:00:49.739><c> not</c><00:00:49.920><c> that</c><00:00:50.520><c> field</c><00:00:50.760><c> has</c><00:00:51.239><c> a</c>
+
+00:00:51.410 --> 00:00:51.420 align:start position:0%
+Fields whether or not that field has a
+ 
+
+00:00:51.420 --> 00:00:53.389 align:start position:0%
+Fields whether or not that field has a
+validation<00:00:51.840><c> error</c><00:00:52.440><c> and</c><00:00:52.739><c> we're</c><00:00:52.980><c> also</c>
+
+00:00:53.389 --> 00:00:53.399 align:start position:0%
+validation error and we're also
+ 
+
+00:00:53.399 --> 00:00:55.970 align:start position:0%
+validation error and we're also
+rendering<00:00:53.940><c> the</c><00:00:54.300><c> div</c><00:00:54.480><c> element</c><00:00:54.780><c> with</c><00:00:55.320><c> invalid</c>
+
+00:00:55.970 --> 00:00:55.980 align:start position:0%
+rendering the div element with invalid
+ 
+
+00:00:55.980 --> 00:00:58.130 align:start position:0%
+rendering the div element with invalid
+feedback<00:00:56.460><c> class</c><00:00:56.940><c> where</c><00:00:57.360><c> we're</c><00:00:57.780><c> actually</c>
+
+00:00:58.130 --> 00:00:58.140 align:start position:0%
+feedback class where we're actually
+ 
+
+00:00:58.140 --> 00:01:00.889 align:start position:0%
+feedback class where we're actually
+displaying<00:00:58.980><c> the</c><00:00:59.460><c> first</c><00:00:59.640><c> validation</c><00:01:00.300><c> error</c>
+
+00:01:00.889 --> 00:01:00.899 align:start position:0%
+displaying the first validation error
+ 
+
+00:01:00.899 --> 00:01:03.470 align:start position:0%
+displaying the first validation error
+for<00:01:01.320><c> that</c><00:01:01.559><c> field</c><00:01:01.800><c> so</c><00:01:02.399><c> I</c><00:01:02.640><c> want</c><00:01:02.760><c> to</c><00:01:02.879><c> do</c><00:01:03.180><c> something</c>
+
+00:01:03.470 --> 00:01:03.480 align:start position:0%
+for that field so I want to do something
+ 
+
+00:01:03.480 --> 00:01:06.410 align:start position:0%
+for that field so I want to do something
+similar<00:01:04.080><c> on</c><00:01:04.619><c> the</c><00:01:04.739><c> JavaScript</c><00:01:05.220><c> side</c><00:01:05.760><c> when</c><00:01:06.180><c> we</c>
+
+00:01:06.410 --> 00:01:06.420 align:start position:0%
+similar on the JavaScript side when we
+ 
+
+00:01:06.420 --> 00:01:09.050 align:start position:0%
+similar on the JavaScript side when we
+make<00:01:06.659><c> Ajax</c><00:01:07.260><c> requests</c><00:01:07.920><c> there</c><00:01:08.580><c> are</c><00:01:08.760><c> of</c><00:01:08.939><c> course</c>
+
+00:01:09.050 --> 00:01:09.060 align:start position:0%
+make Ajax requests there are of course
+ 
+
+00:01:09.060 --> 00:01:10.969 align:start position:0%
+make Ajax requests there are of course
+different<00:01:09.420><c> ways</c><00:01:09.900><c> we</c><00:01:10.080><c> could</c><00:01:10.200><c> do</c><00:01:10.380><c> this</c><00:01:10.560><c> we</c><00:01:10.860><c> could</c>
+
+00:01:10.969 --> 00:01:10.979 align:start position:0%
+different ways we could do this we could
+ 
+
+00:01:10.979 --> 00:01:13.250 align:start position:0%
+different ways we could do this we could
+use<00:01:11.220><c> validation</c><00:01:11.760><c> JavaScript</c><00:01:12.420><c> libraries</c><00:01:12.960><c> we</c>
+
+00:01:13.250 --> 00:01:13.260 align:start position:0%
+use validation JavaScript libraries we
+ 
+
+00:01:13.260 --> 00:01:15.170 align:start position:0%
+use validation JavaScript libraries we
+could<00:01:13.439><c> show</c><00:01:13.619><c> pop-up</c><00:01:14.040><c> notifications</c><00:01:14.700><c> or</c>
+
+00:01:15.170 --> 00:01:15.180 align:start position:0%
+could show pop-up notifications or
+ 
+
+00:01:15.180 --> 00:01:17.630 align:start position:0%
+could show pop-up notifications or
+alerts<00:01:15.659><c> but</c><00:01:15.840><c> I</c><00:01:16.080><c> want</c><00:01:16.200><c> to</c><00:01:16.320><c> be</c><00:01:16.500><c> consistent</c><00:01:17.100><c> and</c>
+
+00:01:17.630 --> 00:01:17.640 align:start position:0%
+alerts but I want to be consistent and
+ 
+
+00:01:17.640 --> 00:01:20.030 align:start position:0%
+alerts but I want to be consistent and
+use<00:01:17.880><c> whatever</c><00:01:18.180><c> is</c><00:01:18.600><c> already</c><00:01:18.900><c> provided</c><00:01:19.619><c> to</c><00:01:19.860><c> us</c>
+
+00:01:20.030 --> 00:01:20.040 align:start position:0%
+use whatever is already provided to us
+ 
+
+00:01:20.040 --> 00:01:22.609 align:start position:0%
+use whatever is already provided to us
+by<00:01:20.340><c> bootstrap</c><00:01:21.000><c> so</c><00:01:21.299><c> basically</c><00:01:21.659><c> we</c><00:01:21.960><c> need</c><00:01:22.140><c> to</c><00:01:22.320><c> add</c>
+
+00:01:22.609 --> 00:01:22.619 align:start position:0%
+by bootstrap so basically we need to add
+ 
+
+00:01:22.619 --> 00:01:25.249 align:start position:0%
+by bootstrap so basically we need to add
+this<00:01:23.040><c> class</c><00:01:23.280><c> to</c><00:01:24.000><c> the</c><00:01:24.420><c> input</c><00:01:24.780><c> Fields</c>
+
+00:01:25.249 --> 00:01:25.259 align:start position:0%
+this class to the input Fields
+ 
+
+00:01:25.259 --> 00:01:27.350 align:start position:0%
+this class to the input Fields
+dynamically<00:01:25.860><c> and</c><00:01:26.220><c> we</c><00:01:26.400><c> also</c><00:01:26.640><c> need</c><00:01:26.820><c> to</c><00:01:27.000><c> create</c>
+
+00:01:27.350 --> 00:01:27.360 align:start position:0%
+dynamically and we also need to create
+ 
+
+00:01:27.360 --> 00:01:30.230 align:start position:0%
+dynamically and we also need to create
+this<00:01:28.020><c> div</c><00:01:28.259><c> element</c><00:01:28.580><c> dynamically</c><00:01:29.580><c> and</c><00:01:30.060><c> display</c>
+
+00:01:30.230 --> 00:01:30.240 align:start position:0%
+this div element dynamically and display
+ 
+
+00:01:30.240 --> 00:01:32.870 align:start position:0%
+this div element dynamically and display
+the<00:01:30.600><c> error</c><00:01:30.960><c> message</c><00:01:31.140><c> properly</c><00:01:31.979><c> so</c><00:01:32.400><c> let's</c><00:01:32.580><c> open</c>
+
+00:01:32.870 --> 00:01:32.880 align:start position:0%
+the error message properly so let's open
+ 
+
+00:01:32.880 --> 00:01:35.690 align:start position:0%
+the error message properly so let's open
+the<00:01:33.299><c> categories</c><00:01:33.960><c> JS</c><00:01:34.439><c> file</c><00:01:34.799><c> and</c><00:01:35.220><c> this</c><00:01:35.340><c> is</c><00:01:35.460><c> the</c>
+
+00:01:35.690 --> 00:01:35.700 align:start position:0%
+the categories JS file and this is the
+ 
+
+00:01:35.700 --> 00:01:37.969 align:start position:0%
+the categories JS file and this is the
+post<00:01:35.880><c> request</c><00:01:36.360><c> that</c><00:01:36.720><c> we</c><00:01:36.840><c> are</c><00:01:37.020><c> making</c><00:01:37.200><c> whenever</c>
+
+00:01:37.969 --> 00:01:37.979 align:start position:0%
+post request that we are making whenever
+ 
+
+00:01:37.979 --> 00:01:40.550 align:start position:0%
+post request that we are making whenever
+the<00:01:38.340><c> update</c><00:01:38.820><c> or</c><00:01:39.060><c> save</c><00:01:39.299><c> category</c><00:01:39.900><c> button</c><00:01:40.380><c> is</c>
+
+00:01:40.550 --> 00:01:40.560 align:start position:0%
+the update or save category button is
+ 
+
+00:01:40.560 --> 00:01:42.350 align:start position:0%
+the update or save category button is
+clicked<00:01:41.040><c> and</c><00:01:41.400><c> the</c><00:01:41.579><c> response</c><00:01:42.060><c> in</c><00:01:42.119><c> here</c>
+
+00:01:42.350 --> 00:01:42.360 align:start position:0%
+clicked and the response in here
+ 
+
+00:01:42.360 --> 00:01:45.710 align:start position:0%
+clicked and the response in here
+contains<00:01:43.200><c> the</c><00:01:43.500><c> formatted</c><00:01:44.100><c> Json</c><00:01:44.579><c> data</c><00:01:45.119><c> now</c><00:01:45.479><c> I</c>
+
+00:01:45.710 --> 00:01:45.720 align:start position:0%
+contains the formatted Json data now I
+ 
+
+00:01:45.720 --> 00:01:47.990 align:start position:0%
+contains the formatted Json data now I
+don't<00:01:45.780><c> want</c><00:01:45.960><c> to</c><00:01:46.200><c> add</c><00:01:46.500><c> validation</c><00:01:47.040><c> handling</c><00:01:47.579><c> in</c>
+
+00:01:47.990 --> 00:01:48.000 align:start position:0%
+don't want to add validation handling in
+ 
+
+00:01:48.000 --> 00:01:50.149 align:start position:0%
+don't want to add validation handling in
+here<00:01:48.240><c> because</c><00:01:48.600><c> then</c><00:01:48.960><c> we'll</c><00:01:49.259><c> have</c><00:01:49.439><c> to</c><00:01:49.619><c> do</c><00:01:49.920><c> the</c>
+
+00:01:50.149 --> 00:01:50.159 align:start position:0%
+here because then we'll have to do the
+ 
+
+00:01:50.159 --> 00:01:52.429 align:start position:0%
+here because then we'll have to do the
+same<00:01:50.399><c> thing</c><00:01:50.640><c> in</c><00:01:51.060><c> every</c><00:01:51.299><c> other</c><00:01:51.600><c> post</c><00:01:51.960><c> request</c>
+
+00:01:52.429 --> 00:01:52.439 align:start position:0%
+same thing in every other post request
+ 
+
+00:01:52.439 --> 00:01:54.950 align:start position:0%
+same thing in every other post request
+that<00:01:52.920><c> we'll</c><00:01:53.100><c> make</c><00:01:53.340><c> instead</c><00:01:54.119><c> I</c><00:01:54.420><c> want</c><00:01:54.540><c> to</c><00:01:54.659><c> add</c>
+
+00:01:54.950 --> 00:01:54.960 align:start position:0%
+that we'll make instead I want to add
+ 
+
+00:01:54.960 --> 00:01:57.170 align:start position:0%
+that we'll make instead I want to add
+the<00:01:55.200><c> default</c><00:01:55.500><c> validation</c><00:01:56.040><c> handling</c><00:01:56.579><c> within</c>
+
+00:01:57.170 --> 00:01:57.180 align:start position:0%
+the default validation handling within
+ 
+
+00:01:57.180 --> 00:01:59.630 align:start position:0%
+the default validation handling within
+the<00:01:57.360><c> main</c><00:01:57.600><c> Ajax</c><00:01:58.259><c> function</c><00:01:58.740><c> that</c><00:01:59.159><c> this</c><00:01:59.399><c> post</c>
+
+00:01:59.630 --> 00:01:59.640 align:start position:0%
+the main Ajax function that this post
+ 
+
+00:01:59.640 --> 00:02:02.030 align:start position:0%
+the main Ajax function that this post
+function<00:02:00.060><c> calls</c><00:02:00.600><c> so</c><00:02:00.960><c> if</c><00:02:01.079><c> validation</c><00:02:01.560><c> errors</c>
+
+00:02:02.030 --> 00:02:02.040 align:start position:0%
+function calls so if validation errors
+ 
+
+00:02:02.040 --> 00:02:03.950 align:start position:0%
+function calls so if validation errors
+are<00:02:02.220><c> returned</c><00:02:02.640><c> from</c><00:02:02.880><c> it</c><00:02:03.060><c> it</c><00:02:03.360><c> is</c><00:02:03.600><c> handled</c>
+
+00:02:03.950 --> 00:02:03.960 align:start position:0%
+are returned from it it is handled
+ 
+
+00:02:03.960 --> 00:02:06.889 align:start position:0%
+are returned from it it is handled
+behind<00:02:04.619><c> the</c><00:02:04.799><c> scenes</c><00:02:05.159><c> in</c><00:02:05.700><c> here</c><00:02:05.939><c> we</c><00:02:06.299><c> can</c><00:02:06.479><c> simply</c>
+
+00:02:06.889 --> 00:02:06.899 align:start position:0%
+behind the scenes in here we can simply
+ 
+
+00:02:06.899 --> 00:02:09.050 align:start position:0%
+behind the scenes in here we can simply
+instead<00:02:07.439><c> of</c><00:02:07.560><c> logging</c><00:02:08.099><c> the</c><00:02:08.280><c> response</c><00:02:08.819><c> maybe</c>
+
+00:02:09.050 --> 00:02:09.060 align:start position:0%
+instead of logging the response maybe
+ 
+
+00:02:09.060 --> 00:02:12.050 align:start position:0%
+instead of logging the response maybe
+close<00:02:09.720><c> the</c><00:02:10.140><c> category</c><00:02:10.800><c> model</c><00:02:11.099><c> so</c><00:02:11.520><c> we</c><00:02:11.640><c> can</c><00:02:11.819><c> call</c>
+
+00:02:12.050 --> 00:02:12.060 align:start position:0%
+close the category model so we can call
+ 
+
+00:02:12.060 --> 00:02:14.089 align:start position:0%
+close the category model so we can call
+hide<00:02:12.420><c> function</c><00:02:12.900><c> and</c><00:02:13.379><c> then</c><00:02:13.500><c> let's</c><00:02:13.680><c> head</c><00:02:13.920><c> over</c>
+
+00:02:14.089 --> 00:02:14.099 align:start position:0%
+hide function and then let's head over
+ 
+
+00:02:14.099 --> 00:02:17.390 align:start position:0%
+hide function and then let's head over
+to<00:02:14.400><c> the</c><00:02:14.840><c> ajax.js</c><00:02:15.840><c> file</c><00:02:16.260><c> let's</c><00:02:16.620><c> scroll</c><00:02:16.980><c> up</c><00:02:17.160><c> here</c>
+
+00:02:17.390 --> 00:02:17.400 align:start position:0%
+to the ajax.js file let's scroll up here
+ 
+
+00:02:17.400 --> 00:02:19.850 align:start position:0%
+to the ajax.js file let's scroll up here
+the<00:02:17.700><c> post</c><00:02:17.879><c> function</c><00:02:18.360><c> calls</c><00:02:18.900><c> the</c><00:02:19.080><c> Ajax</c><00:02:19.500><c> so</c>
+
+00:02:19.850 --> 00:02:19.860 align:start position:0%
+the post function calls the Ajax so
+ 
+
+00:02:19.860 --> 00:02:22.729 align:start position:0%
+the post function calls the Ajax so
+we'll<00:02:20.099><c> need</c><00:02:20.340><c> to</c><00:02:20.580><c> adjust</c><00:02:21.000><c> this</c><00:02:21.900><c> function</c><00:02:22.319><c> in</c>
+
+00:02:22.729 --> 00:02:22.739 align:start position:0%
+we'll need to adjust this function in
+ 
+
+00:02:22.739 --> 00:02:24.650 align:start position:0%
+we'll need to adjust this function in
+here<00:02:22.920><c> so</c><00:02:23.340><c> instead</c><00:02:23.700><c> of</c><00:02:23.760><c> returning</c><00:02:24.420><c> the</c>
+
+00:02:24.650 --> 00:02:24.660 align:start position:0%
+here so instead of returning the
+ 
+
+00:02:24.660 --> 00:02:27.410 align:start position:0%
+here so instead of returning the
+response<00:02:25.200><c> with</c><00:02:25.440><c> parsed</c><00:02:26.099><c> Json</c><00:02:26.459><c> let's</c><00:02:26.940><c> simply</c>
+
+00:02:27.410 --> 00:02:27.420 align:start position:0%
+response with parsed Json let's simply
+ 
+
+00:02:27.420 --> 00:02:30.110 align:start position:0%
+response with parsed Json let's simply
+log<00:02:28.140><c> the</c><00:02:28.739><c> response</c><00:02:29.280><c> to</c><00:02:29.520><c> see</c><00:02:29.700><c> what</c><00:02:30.000><c> the</c>
+
+00:02:30.110 --> 00:02:30.120 align:start position:0%
+log the response to see what the
+ 
+
+00:02:30.120 --> 00:02:32.630 align:start position:0%
+log the response to see what the
+response<00:02:30.599><c> object</c><00:02:30.959><c> actually</c><00:02:31.379><c> contains</c><00:02:32.040><c> and</c><00:02:32.400><c> we</c>
+
+00:02:32.630 --> 00:02:32.640 align:start position:0%
+response object actually contains and we
+ 
+
+00:02:32.640 --> 00:02:34.729 align:start position:0%
+response object actually contains and we
+can<00:02:32.760><c> see</c><00:02:33.000><c> which</c><00:02:33.420><c> fields</c><00:02:33.900><c> or</c><00:02:34.020><c> properties</c><00:02:34.440><c> of</c>
+
+00:02:34.729 --> 00:02:34.739 align:start position:0%
+can see which fields or properties of
+ 
+
+00:02:34.739 --> 00:02:37.190 align:start position:0%
+can see which fields or properties of
+that<00:02:34.920><c> object</c><00:02:35.220><c> we</c><00:02:35.580><c> can</c><00:02:35.700><c> use</c><00:02:35.940><c> to</c><00:02:36.300><c> determine</c><00:02:36.780><c> if</c>
+
+00:02:37.190 --> 00:02:37.200 align:start position:0%
+that object we can use to determine if
+ 
+
+00:02:37.200 --> 00:02:39.470 align:start position:0%
+that object we can use to determine if
+the<00:02:37.379><c> request</c><00:02:37.680><c> was</c><00:02:38.040><c> successful</c><00:02:38.520><c> or</c><00:02:39.000><c> maybe</c><00:02:39.180><c> it</c>
+
+00:02:39.470 --> 00:02:39.480 align:start position:0%
+the request was successful or maybe it
+ 
+
+00:02:39.480 --> 00:02:41.930 align:start position:0%
+the request was successful or maybe it
+failed<00:02:39.900><c> what</c><00:02:40.319><c> the</c><00:02:40.560><c> status</c><00:02:40.739><c> of</c><00:02:41.099><c> the</c><00:02:41.280><c> response</c>
+
+00:02:41.930 --> 00:02:41.940 align:start position:0%
+failed what the status of the response
+ 
+
+00:02:41.940 --> 00:02:44.830 align:start position:0%
+failed what the status of the response
+is<00:02:42.060><c> and</c><00:02:42.480><c> so</c><00:02:42.599><c> on</c><00:02:42.780><c> so</c><00:02:43.140><c> let's</c><00:02:43.440><c> still</c><00:02:43.800><c> return</c><00:02:44.220><c> the</c>
+
+00:02:44.830 --> 00:02:44.840 align:start position:0%
+is and so on so let's still return the
+ 
+
+00:02:44.840 --> 00:02:47.089 align:start position:0%
+is and so on so let's still return the
+response.json<00:02:45.840><c> here</c><00:02:46.140><c> let's</c><00:02:46.560><c> open</c><00:02:46.800><c> the</c>
+
+00:02:47.089 --> 00:02:47.099 align:start position:0%
+response.json here let's open the
+ 
+
+00:02:47.099 --> 00:02:49.729 align:start position:0%
+response.json here let's open the
+browser<00:02:47.519><c> refresh</c><00:02:48.239><c> the</c><00:02:48.480><c> page</c><00:02:48.780><c> let's</c><00:02:49.319><c> try</c><00:02:49.620><c> to</c>
+
+00:02:49.729 --> 00:02:49.739 align:start position:0%
+browser refresh the page let's try to
+ 
+
+00:02:49.739 --> 00:02:52.790 align:start position:0%
+browser refresh the page let's try to
+save<00:02:50.040><c> an</c><00:02:50.400><c> empty</c><00:02:50.879><c> category</c><00:02:51.540><c> the</c><00:02:52.140><c> model</c><00:02:52.319><c> was</c>
+
+00:02:52.790 --> 00:02:52.800 align:start position:0%
+save an empty category the model was
+ 
+
+00:02:52.800 --> 00:02:55.790 align:start position:0%
+save an empty category the model was
+closed<00:02:53.340><c> and</c><00:02:53.819><c> within</c><00:02:54.420><c> the</c><00:02:54.599><c> console</c><00:02:55.140><c> we</c><00:02:55.620><c> see</c>
+
+00:02:55.790 --> 00:02:55.800 align:start position:0%
+closed and within the console we see
+ 
+
+00:02:55.800 --> 00:02:58.130 align:start position:0%
+closed and within the console we see
+that<00:02:55.980><c> we</c><00:02:56.220><c> have</c><00:02:56.400><c> two</c><00:02:56.700><c> response</c><00:02:57.420><c> objects</c><00:02:57.959><c> low</c>
+
+00:02:58.130 --> 00:02:58.140 align:start position:0%
+that we have two response objects low
+ 
+
+00:02:58.140 --> 00:03:00.290 align:start position:0%
+that we have two response objects low
+the<00:02:58.560><c> first</c><00:02:58.680><c> one</c><00:02:58.860><c> is</c><00:02:59.040><c> the</c><00:02:59.220><c> get</c><00:02:59.400><c> request</c><00:02:59.819><c> where</c>
+
+00:03:00.290 --> 00:03:00.300 align:start position:0%
+the first one is the get request where
+ 
+
+00:03:00.300 --> 00:03:02.330 align:start position:0%
+the first one is the get request where
+we<00:03:00.599><c> fetch</c><00:03:00.959><c> the</c><00:03:01.140><c> category</c><00:03:01.500><c> information</c><00:03:01.800><c> when</c>
+
+00:03:02.330 --> 00:03:02.340 align:start position:0%
+we fetch the category information when
+ 
+
+00:03:02.340 --> 00:03:04.610 align:start position:0%
+we fetch the category information when
+we<00:03:02.580><c> clicked</c><00:03:03.000><c> on</c><00:03:03.300><c> the</c><00:03:03.480><c> edit</c><00:03:03.780><c> button</c><00:03:04.080><c> and</c><00:03:04.379><c> second</c>
+
+00:03:04.610 --> 00:03:04.620 align:start position:0%
+we clicked on the edit button and second
+ 
+
+00:03:04.620 --> 00:03:07.430 align:start position:0%
+we clicked on the edit button and second
+one<00:03:04.800><c> is</c><00:03:05.099><c> for</c><00:03:05.760><c> the</c><00:03:06.000><c> Post</c><00:03:06.360><c> request</c><00:03:06.840><c> so</c><00:03:07.080><c> if</c><00:03:07.319><c> we</c>
+
+00:03:07.430 --> 00:03:07.440 align:start position:0%
+one is for the Post request so if we
+ 
+
+00:03:07.440 --> 00:03:09.770 align:start position:0%
+one is for the Post request so if we
+open<00:03:07.620><c> both</c><00:03:08.040><c> we</c><00:03:08.700><c> see</c><00:03:08.879><c> that</c><00:03:09.120><c> the</c><00:03:09.239><c> get</c><00:03:09.420><c> request</c>
+
+00:03:09.770 --> 00:03:09.780 align:start position:0%
+open both we see that the get request
+ 
+
+00:03:09.780 --> 00:03:12.530 align:start position:0%
+open both we see that the get request
+was<00:03:10.200><c> successful</c><00:03:10.680><c> because</c><00:03:10.980><c> OK</c><00:03:11.340><c> is</c><00:03:11.819><c> set</c><00:03:12.120><c> to</c><00:03:12.300><c> true</c>
+
+00:03:12.530 --> 00:03:12.540 align:start position:0%
+was successful because OK is set to true
+ 
+
+00:03:12.540 --> 00:03:15.229 align:start position:0%
+was successful because OK is set to true
+the<00:03:13.019><c> status</c><00:03:13.200><c> is</c><00:03:13.500><c> 200</c><00:03:13.920><c> and</c><00:03:14.400><c> the</c><00:03:14.640><c> post</c><00:03:14.760><c> request</c>
+
+00:03:15.229 --> 00:03:15.239 align:start position:0%
+the status is 200 and the post request
+ 
+
+00:03:15.239 --> 00:03:17.990 align:start position:0%
+the status is 200 and the post request
+failed<00:03:15.780><c> because</c><00:03:16.080><c> OK</c><00:03:16.500><c> is</c><00:03:16.980><c> set</c><00:03:17.220><c> to</c><00:03:17.400><c> false</c><00:03:17.819><c> and</c>
+
+00:03:17.990 --> 00:03:18.000 align:start position:0%
+failed because OK is set to false and
+ 
+
+00:03:18.000 --> 00:03:21.229 align:start position:0%
+failed because OK is set to false and
+the<00:03:18.239><c> status</c><00:03:18.420><c> is</c><00:03:18.980><c> 422.</c><00:03:19.980><c> so</c><00:03:20.280><c> basically</c><00:03:20.760><c> we</c><00:03:21.120><c> can</c>
+
+00:03:21.229 --> 00:03:21.239 align:start position:0%
+the status is 422. so basically we can
+ 
+
+00:03:21.239 --> 00:03:23.330 align:start position:0%
+the status is 422. so basically we can
+check<00:03:21.480><c> if</c><00:03:21.720><c> the</c><00:03:21.900><c> response</c><00:03:22.319><c> was</c><00:03:22.440><c> successful</c><00:03:22.980><c> by</c>
+
+00:03:23.330 --> 00:03:23.340 align:start position:0%
+check if the response was successful by
+ 
+
+00:03:23.340 --> 00:03:25.490 align:start position:0%
+check if the response was successful by
+checking<00:03:23.760><c> the</c><00:03:24.000><c> OK</c><00:03:24.120><c> properties</c><00:03:24.840><c> so</c><00:03:25.200><c> if</c>
+
+00:03:25.490 --> 00:03:25.500 align:start position:0%
+checking the OK properties so if
+ 
+
+00:03:25.500 --> 00:03:28.790 align:start position:0%
+checking the OK properties so if
+response<00:03:26.220><c> is</c><00:03:26.580><c> not</c><00:03:26.879><c> successful</c><00:03:27.540><c> then</c><00:03:28.260><c> we</c><00:03:28.620><c> can</c>
+
+00:03:28.790 --> 00:03:28.800 align:start position:0%
+response is not successful then we can
+ 
+
+00:03:28.800 --> 00:03:31.190 align:start position:0%
+response is not successful then we can
+do<00:03:29.159><c> some</c><00:03:29.459><c> validation</c><00:03:30.000><c> handling</c><00:03:30.540><c> in</c><00:03:31.019><c> this</c>
+
+00:03:31.190 --> 00:03:31.200 align:start position:0%
+do some validation handling in this
+ 
+
+00:03:31.200 --> 00:03:33.350 align:start position:0%
+do some validation handling in this
+block<00:03:31.379><c> within</c><00:03:32.099><c> this</c><00:03:32.280><c> block</c><00:03:32.459><c> we</c><00:03:32.879><c> can</c><00:03:33.000><c> also</c>
+
+00:03:33.350 --> 00:03:33.360 align:start position:0%
+block within this block we can also
+ 
+
+00:03:33.360 --> 00:03:35.809 align:start position:0%
+block within this block we can also
+check<00:03:33.659><c> for</c><00:03:34.019><c> the</c><00:03:34.319><c> specific</c><00:03:34.739><c> status</c><00:03:35.220><c> of</c><00:03:35.640><c> the</c>
+
+00:03:35.809 --> 00:03:35.819 align:start position:0%
+check for the specific status of the
+ 
+
+00:03:35.819 --> 00:03:37.610 align:start position:0%
+check for the specific status of the
+response<00:03:36.300><c> because</c><00:03:36.540><c> we</c><00:03:36.900><c> want</c><00:03:37.019><c> to</c><00:03:37.200><c> do</c><00:03:37.379><c> the</c>
+
+00:03:37.610 --> 00:03:37.620 align:start position:0%
+response because we want to do the
+ 
+
+00:03:37.620 --> 00:03:39.770 align:start position:0%
+response because we want to do the
+validation<00:03:38.040><c> handling</c><00:03:38.580><c> only</c><00:03:39.060><c> if</c><00:03:39.420><c> the</c><00:03:39.599><c> status</c>
+
+00:03:39.770 --> 00:03:39.780 align:start position:0%
+validation handling only if the status
+ 
+
+00:03:39.780 --> 00:03:43.130 align:start position:0%
+validation handling only if the status
+is<00:03:40.519><c> 422.</c><00:03:41.519><c> we</c><00:03:41.760><c> could</c><00:03:41.940><c> add</c><00:03:42.120><c> handling</c><00:03:42.540><c> for</c><00:03:42.900><c> other</c>
+
+00:03:43.130 --> 00:03:43.140 align:start position:0%
+is 422. we could add handling for other
+ 
+
+00:03:43.140 --> 00:03:45.710 align:start position:0%
+is 422. we could add handling for other
+statuses<00:03:43.739><c> later</c><00:03:44.040><c> if</c><00:03:44.519><c> we</c><00:03:44.700><c> wanted</c><00:03:44.879><c> to</c><00:03:45.180><c> but</c><00:03:45.480><c> for</c>
+
+00:03:45.710 --> 00:03:45.720 align:start position:0%
+statuses later if we wanted to but for
+ 
+
+00:03:45.720 --> 00:03:48.949 align:start position:0%
+statuses later if we wanted to but for
+now<00:03:45.900><c> all</c><00:03:46.200><c> we</c><00:03:46.440><c> care</c><00:03:46.620><c> about</c><00:03:46.860><c> is</c><00:03:47.400><c> the</c><00:03:47.760><c> 422</c><00:03:48.720><c> status</c>
+
+00:03:48.949 --> 00:03:48.959 align:start position:0%
+now all we care about is the 422 status
+ 
+
+00:03:48.959 --> 00:03:52.190 align:start position:0%
+now all we care about is the 422 status
+code<00:03:49.260><c> now</c><00:03:49.799><c> I</c><00:03:50.159><c> also</c><00:03:50.400><c> want</c><00:03:50.640><c> to</c><00:03:50.819><c> return</c><00:03:51.180><c> the</c><00:03:51.900><c> raw</c>
+
+00:03:52.190 --> 00:03:52.200 align:start position:0%
+code now I also want to return the raw
+ 
+
+00:03:52.200 --> 00:03:54.710 align:start position:0%
+code now I also want to return the raw
+response<00:03:52.739><c> object</c><00:03:53.099><c> here</c><00:03:53.400><c> instead</c><00:03:54.000><c> of</c><00:03:54.120><c> parsing</c>
+
+00:03:54.710 --> 00:03:54.720 align:start position:0%
+response object here instead of parsing
+ 
+
+00:03:54.720 --> 00:03:57.289 align:start position:0%
+response object here instead of parsing
+it<00:03:54.900><c> to</c><00:03:55.379><c> Json</c><00:03:55.739><c> by</c><00:03:56.159><c> default</c><00:03:56.519><c> so</c><00:03:56.940><c> we'll</c><00:03:57.060><c> remove</c>
+
+00:03:57.289 --> 00:03:57.299 align:start position:0%
+it to Json by default so we'll remove
+ 
+
+00:03:57.299 --> 00:03:59.930 align:start position:0%
+it to Json by default so we'll remove
+this<00:03:57.720><c> and</c><00:03:58.080><c> we'll</c><00:03:58.260><c> return</c><00:03:58.560><c> the</c><00:03:59.159><c> raw</c><00:03:59.459><c> response</c>
+
+00:03:59.930 --> 00:03:59.940 align:start position:0%
+this and we'll return the raw response
+ 
+
+00:03:59.940 --> 00:04:01.970 align:start position:0%
+this and we'll return the raw response
+object<00:04:00.239><c> I</c><00:04:00.720><c> know</c><00:04:00.840><c> in</c><00:04:01.080><c> the</c><00:04:01.200><c> last</c><00:04:01.379><c> lesson</c><00:04:01.739><c> we</c>
+
+00:04:01.970 --> 00:04:01.980 align:start position:0%
+object I know in the last lesson we
+ 
+
+00:04:01.980 --> 00:04:04.309 align:start position:0%
+object I know in the last lesson we
+added<00:04:02.280><c> this</c><00:04:02.459><c> default</c><00:04:02.879><c> Json</c><00:04:03.360><c> parsing</c><00:04:03.900><c> within</c>
+
+00:04:04.309 --> 00:04:04.319 align:start position:0%
+added this default Json parsing within
+ 
+
+00:04:04.319 --> 00:04:06.649 align:start position:0%
+added this default Json parsing within
+here<00:04:04.560><c> but</c><00:04:04.739><c> now</c><00:04:05.040><c> that</c><00:04:05.519><c> I</c><00:04:05.700><c> think</c><00:04:05.819><c> about</c><00:04:06.000><c> it</c><00:04:06.299><c> I</c>
+
+00:04:06.649 --> 00:04:06.659 align:start position:0%
+here but now that I think about it I
+ 
+
+00:04:06.659 --> 00:04:08.990 align:start position:0%
+here but now that I think about it I
+think<00:04:06.780><c> it's</c><00:04:07.019><c> more</c><00:04:07.319><c> flexible</c><00:04:07.739><c> and</c><00:04:08.220><c> better</c><00:04:08.400><c> to</c>
+
+00:04:08.990 --> 00:04:09.000 align:start position:0%
+think it's more flexible and better to
+ 
+
+00:04:09.000 --> 00:04:11.750 align:start position:0%
+think it's more flexible and better to
+parse<00:04:09.360><c> response</c><00:04:09.900><c> to</c><00:04:10.200><c> Json</c><00:04:10.620><c> only</c><00:04:11.040><c> when</c><00:04:11.340><c> needed</c>
+
+00:04:11.750 --> 00:04:11.760 align:start position:0%
+parse response to Json only when needed
+ 
+
+00:04:11.760 --> 00:04:13.850 align:start position:0%
+parse response to Json only when needed
+on<00:04:12.239><c> the</c><00:04:12.360><c> calling</c><00:04:12.780><c> side</c><00:04:12.959><c> which</c><00:04:13.319><c> is</c><00:04:13.439><c> on</c><00:04:13.680><c> the</c>
+
+00:04:13.850 --> 00:04:13.860 align:start position:0%
+on the calling side which is on the
+ 
+
+00:04:13.860 --> 00:04:16.490 align:start position:0%
+on the calling side which is on the
+categories<00:04:14.280><c> that</c><00:04:14.519><c> JSI</c><00:04:15.060><c> for</c><00:04:15.420><c> this</c><00:04:15.599><c> example</c><00:04:16.079><c> so</c>
+
+00:04:16.490 --> 00:04:16.500 align:start position:0%
+categories that JSI for this example so
+ 
+
+00:04:16.500 --> 00:04:18.530 align:start position:0%
+categories that JSI for this example so
+before<00:04:16.739><c> we</c><00:04:17.040><c> test</c><00:04:17.280><c> this</c><00:04:17.519><c> out</c><00:04:17.699><c> we</c><00:04:18.060><c> need</c><00:04:18.180><c> to</c><00:04:18.299><c> go</c>
+
+00:04:18.530 --> 00:04:18.540 align:start position:0%
+before we test this out we need to go
+ 
+
+00:04:18.540 --> 00:04:20.990 align:start position:0%
+before we test this out we need to go
+back<00:04:18.720><c> to</c><00:04:18.979><c> categories.js</c><00:04:19.979><c> and</c><00:04:20.220><c> we</c><00:04:20.459><c> have</c><00:04:20.639><c> this</c>
+
+00:04:20.990 --> 00:04:21.000 align:start position:0%
+back to categories.js and we have this
+ 
+
+00:04:21.000 --> 00:04:23.930 align:start position:0%
+back to categories.js and we have this
+get<00:04:21.299><c> Ajax</c><00:04:21.780><c> call</c><00:04:22.079><c> we</c><00:04:22.440><c> need</c><00:04:22.620><c> to</c><00:04:22.800><c> parse</c><00:04:23.759><c> the</c>
+
+00:04:23.930 --> 00:04:23.940 align:start position:0%
+get Ajax call we need to parse the
+ 
+
+00:04:23.940 --> 00:04:27.170 align:start position:0%
+get Ajax call we need to parse the
+response<00:04:24.600><c> to</c><00:04:24.780><c> Json</c><00:04:25.139><c> in</c><00:04:25.620><c> here</c><00:04:25.860><c> before</c><00:04:26.340><c> passing</c>
+
+00:04:27.170 --> 00:04:27.180 align:start position:0%
+response to Json in here before passing
+ 
+
+00:04:27.180 --> 00:04:29.810 align:start position:0%
+response to Json in here before passing
+it<00:04:27.360><c> to</c><00:04:27.600><c> the</c><00:04:27.780><c> open</c><00:04:27.960><c> edit</c><00:04:28.500><c> category</c><00:04:28.979><c> model</c><00:04:29.220><c> so</c><00:04:29.580><c> we</c>
+
+00:04:29.810 --> 00:04:29.820 align:start position:0%
+it to the open edit category model so we
+ 
+
+00:04:29.820 --> 00:04:33.070 align:start position:0%
+it to the open edit category model so we
+can<00:04:29.940><c> add</c><00:04:30.300><c> then</c><00:04:31.280><c> response</c>
+
+00:04:33.070 --> 00:04:33.080 align:start position:0%
+can add then response
+ 
+
+00:04:33.080 --> 00:04:35.570 align:start position:0%
+can add then response
+response.json<00:04:34.080><c> now</c><00:04:34.680><c> let's</c><00:04:34.919><c> test</c><00:04:35.160><c> this</c><00:04:35.400><c> out</c>
+
+00:04:35.570 --> 00:04:35.580 align:start position:0%
+response.json now let's test this out
+ 
+
+00:04:35.580 --> 00:04:38.090 align:start position:0%
+response.json now let's test this out
+quick<00:04:35.820><c> let's</c><00:04:36.120><c> open</c><00:04:36.300><c> the</c><00:04:36.600><c> browser</c><00:04:37.080><c> refresh</c><00:04:37.919><c> the</c>
+
+00:04:38.090 --> 00:04:38.100 align:start position:0%
+quick let's open the browser refresh the
+ 
+
+00:04:38.100 --> 00:04:41.510 align:start position:0%
+quick let's open the browser refresh the
+page<00:04:38.400><c> let's</c><00:04:39.120><c> try</c><00:04:39.419><c> to</c><00:04:39.780><c> save</c><00:04:40.080><c> an</c><00:04:40.620><c> empty</c><00:04:40.979><c> category</c>
+
+00:04:41.510 --> 00:04:41.520 align:start position:0%
+page let's try to save an empty category
+ 
+
+00:04:41.520 --> 00:04:44.210 align:start position:0%
+page let's try to save an empty category
+and<00:04:42.240><c> sure</c><00:04:42.479><c> enough</c><00:04:42.660><c> we</c><00:04:43.259><c> get</c><00:04:43.440><c> the</c><00:04:43.740><c> validation</c>
+
+00:04:44.210 --> 00:04:44.220 align:start position:0%
+and sure enough we get the validation
+ 
+
+00:04:44.220 --> 00:04:46.909 align:start position:0%
+and sure enough we get the validation
+error<00:04:44.759><c> being</c><00:04:45.240><c> logged</c><00:04:45.720><c> in</c><00:04:46.020><c> the</c><00:04:46.199><c> console</c><00:04:46.560><c> now</c>
+
+00:04:46.909 --> 00:04:46.919 align:start position:0%
+error being logged in the console now
+ 
+
+00:04:46.919 --> 00:04:49.010 align:start position:0%
+error being logged in the console now
+the<00:04:47.160><c> issue</c><00:04:47.460><c> here</c><00:04:47.639><c> is</c><00:04:47.940><c> that</c><00:04:48.180><c> the</c><00:04:48.419><c> model</c><00:04:48.600><c> was</c>
+
+00:04:49.010 --> 00:04:49.020 align:start position:0%
+the issue here is that the model was
+ 
+
+00:04:49.020 --> 00:04:51.230 align:start position:0%
+the issue here is that the model was
+closed<00:04:49.560><c> even</c><00:04:49.979><c> though</c><00:04:50.400><c> there</c><00:04:50.880><c> are</c><00:04:51.000><c> some</c>
+
+00:04:51.230 --> 00:04:51.240 align:start position:0%
+closed even though there are some
+ 
+
+00:04:51.240 --> 00:04:52.969 align:start position:0%
+closed even though there are some
+validation<00:04:51.780><c> errors</c><00:04:52.259><c> right</c><00:04:52.500><c> I</c><00:04:52.740><c> don't</c><00:04:52.860><c> want</c>
+
+00:04:52.969 --> 00:04:52.979 align:start position:0%
+validation errors right I don't want
+ 
+
+00:04:52.979 --> 00:04:55.370 align:start position:0%
+validation errors right I don't want
+model<00:04:53.280><c> to</c><00:04:53.639><c> close</c><00:04:54.000><c> when</c><00:04:54.660><c> there</c><00:04:54.960><c> are</c><00:04:55.080><c> some</c>
+
+00:04:55.370 --> 00:04:55.380 align:start position:0%
+model to close when there are some
+ 
+
+00:04:55.380 --> 00:04:57.590 align:start position:0%
+model to close when there are some
+errors<00:04:55.740><c> so</c><00:04:55.919><c> if</c><00:04:56.100><c> we</c><00:04:56.220><c> go</c><00:04:56.460><c> back</c><00:04:56.699><c> here</c><00:04:57.000><c> we</c><00:04:57.479><c> can</c>
+
+00:04:57.590 --> 00:04:57.600 align:start position:0%
+errors so if we go back here we can
+ 
+
+00:04:57.600 --> 00:05:00.710 align:start position:0%
+errors so if we go back here we can
+actually<00:04:57.900><c> check</c><00:04:58.680><c> if</c><00:04:59.160><c> the</c><00:04:59.400><c> response</c><00:05:00.000><c> is</c><00:05:00.479><c> okay</c>
+
+00:05:00.710 --> 00:05:00.720 align:start position:0%
+actually check if the response is okay
+ 
+
+00:05:00.720 --> 00:05:03.830 align:start position:0%
+actually check if the response is okay
+and<00:05:01.259><c> only</c><00:05:01.500><c> then</c><00:05:01.979><c> hide</c><00:05:02.639><c> the</c><00:05:03.000><c> edit</c><00:05:03.360><c> category</c>
+
+00:05:03.830 --> 00:05:03.840 align:start position:0%
+and only then hide the edit category
+ 
+
+00:05:03.840 --> 00:05:06.230 align:start position:0%
+and only then hide the edit category
+model<00:05:04.139><c> because</c><00:05:04.560><c> remember</c><00:05:04.979><c> the</c><00:05:05.520><c> response</c><00:05:06.060><c> now</c>
+
+00:05:06.230 --> 00:05:06.240 align:start position:0%
+model because remember the response now
+ 
+
+00:05:06.240 --> 00:05:09.170 align:start position:0%
+model because remember the response now
+is<00:05:06.720><c> a</c><00:05:06.960><c> raw</c><00:05:07.199><c> response</c><00:05:07.740><c> object</c><00:05:08.340><c> and</c><00:05:08.759><c> not</c><00:05:09.000><c> the</c>
+
+00:05:09.170 --> 00:05:09.180 align:start position:0%
+is a raw response object and not the
+ 
+
+00:05:09.180 --> 00:05:11.390 align:start position:0%
+is a raw response object and not the
+parsed<00:05:09.720><c> Json</c><00:05:10.080><c> now</c><00:05:10.500><c> if</c><00:05:10.680><c> we</c><00:05:10.800><c> go</c><00:05:10.979><c> back</c><00:05:11.100><c> to</c><00:05:11.280><c> the</c>
+
+00:05:11.390 --> 00:05:11.400 align:start position:0%
+parsed Json now if we go back to the
+ 
+
+00:05:11.400 --> 00:05:13.790 align:start position:0%
+parsed Json now if we go back to the
+browser<00:05:11.759><c> refresh</c><00:05:12.419><c> the</c><00:05:12.600><c> page</c><00:05:12.900><c> let's</c><00:05:13.380><c> try</c><00:05:13.680><c> to</c>
+
+00:05:13.790 --> 00:05:13.800 align:start position:0%
+browser refresh the page let's try to
+ 
+
+00:05:13.800 --> 00:05:16.070 align:start position:0%
+browser refresh the page let's try to
+save<00:05:13.979><c> an</c><00:05:14.220><c> empty</c><00:05:14.580><c> category</c><00:05:14.940><c> the</c><00:05:15.419><c> model</c><00:05:15.540><c> is</c><00:05:15.900><c> no</c>
+
+00:05:16.070 --> 00:05:16.080 align:start position:0%
+save an empty category the model is no
+ 
+
+00:05:16.080 --> 00:05:17.629 align:start position:0%
+save an empty category the model is no
+longer<00:05:16.380><c> closed</c><00:05:16.860><c> we</c><00:05:17.100><c> still</c><00:05:17.280><c> get</c><00:05:17.460><c> the</c>
+
+00:05:17.629 --> 00:05:17.639 align:start position:0%
+longer closed we still get the
+ 
+
+00:05:17.639 --> 00:05:19.790 align:start position:0%
+longer closed we still get the
+validation<00:05:18.060><c> errors</c><00:05:18.540><c> logged</c><00:05:18.960><c> if</c><00:05:19.320><c> we</c><00:05:19.440><c> try</c><00:05:19.680><c> to</c>
+
+00:05:19.790 --> 00:05:19.800 align:start position:0%
+validation errors logged if we try to
+ 
+
+00:05:19.800 --> 00:05:22.610 align:start position:0%
+validation errors logged if we try to
+save<00:05:20.100><c> a</c><00:05:20.400><c> valid</c><00:05:20.820><c> category</c><00:05:21.419><c> name</c><00:05:21.780><c> we</c><00:05:22.199><c> see</c><00:05:22.440><c> that</c>
+
+00:05:22.610 --> 00:05:22.620 align:start position:0%
+save a valid category name we see that
+ 
+
+00:05:22.620 --> 00:05:24.890 align:start position:0%
+save a valid category name we see that
+the<00:05:22.800><c> model</c><00:05:22.979><c> gets</c><00:05:23.580><c> closed</c><00:05:23.940><c> and</c><00:05:24.240><c> no</c><00:05:24.419><c> validation</c>
+
+00:05:24.890 --> 00:05:24.900 align:start position:0%
+the model gets closed and no validation
+ 
+
+00:05:24.900 --> 00:05:27.650 align:start position:0%
+the model gets closed and no validation
+error<00:05:25.440><c> is</c><00:05:25.680><c> being</c><00:05:25.919><c> locked</c><00:05:26.340><c> great</c><00:05:26.820><c> so</c><00:05:27.180><c> now</c><00:05:27.419><c> let's</c>
+
+00:05:27.650 --> 00:05:27.660 align:start position:0%
+error is being locked great so now let's
+ 
+
+00:05:27.660 --> 00:05:30.290 align:start position:0%
+error is being locked great so now let's
+figure<00:05:27.900><c> out</c><00:05:28.199><c> how</c><00:05:28.680><c> to</c><00:05:28.860><c> actually</c><00:05:29.160><c> show</c><00:05:29.759><c> the</c>
+
+00:05:30.290 --> 00:05:30.300 align:start position:0%
+figure out how to actually show the
+ 
+
+00:05:30.300 --> 00:05:32.749 align:start position:0%
+figure out how to actually show the
+validation<00:05:30.720><c> errors</c><00:05:31.380><c> under</c><00:05:31.919><c> the</c><00:05:32.280><c> necessary</c>
+
+00:05:32.749 --> 00:05:32.759 align:start position:0%
+validation errors under the necessary
+ 
+
+00:05:32.759 --> 00:05:36.110 align:start position:0%
+validation errors under the necessary
+Fields<00:05:33.240><c> so</c><00:05:33.900><c> let's</c><00:05:34.080><c> go</c><00:05:34.320><c> back</c><00:05:34.500><c> to</c><00:05:34.740><c> the</c><00:05:35.120><c> ajax.js</c>
+
+00:05:36.110 --> 00:05:36.120 align:start position:0%
+Fields so let's go back to the ajax.js
+ 
+
+00:05:36.120 --> 00:05:38.090 align:start position:0%
+Fields so let's go back to the ajax.js
+and<00:05:36.419><c> instead</c><00:05:36.840><c> of</c><00:05:36.900><c> logging</c><00:05:37.320><c> some</c><00:05:37.620><c> text</c><00:05:37.800><c> here</c>
+
+00:05:38.090 --> 00:05:38.100 align:start position:0%
+and instead of logging some text here
+ 
+
+00:05:38.100 --> 00:05:40.610 align:start position:0%
+and instead of logging some text here
+let's<00:05:38.400><c> try</c><00:05:38.759><c> to</c><00:05:38.940><c> actually</c><00:05:39.360><c> access</c><00:05:39.960><c> the</c>
+
+00:05:40.610 --> 00:05:40.620 align:start position:0%
+let's try to actually access the
+ 
+
+00:05:40.620 --> 00:05:42.710 align:start position:0%
+let's try to actually access the
+validation<00:05:41.100><c> errors</c><00:05:41.639><c> and</c><00:05:41.820><c> log</c><00:05:42.060><c> that</c><00:05:42.300><c> now</c>
+
+00:05:42.710 --> 00:05:42.720 align:start position:0%
+validation errors and log that now
+ 
+
+00:05:42.720 --> 00:05:44.570 align:start position:0%
+validation errors and log that now
+remember<00:05:42.960><c> that</c><00:05:43.320><c> errors</c><00:05:43.740><c> are</c><00:05:43.979><c> part</c><00:05:44.220><c> of</c><00:05:44.340><c> the</c>
+
+00:05:44.570 --> 00:05:44.580 align:start position:0%
+remember that errors are part of the
+ 
+
+00:05:44.580 --> 00:05:46.550 align:start position:0%
+remember that errors are part of the
+body<00:05:44.759><c> of</c><00:05:45.000><c> the</c><00:05:45.180><c> response</c><00:05:45.720><c> so</c><00:05:45.960><c> we'll</c><00:05:46.139><c> need</c><00:05:46.320><c> to</c>
+
+00:05:46.550 --> 00:05:46.560 align:start position:0%
+body of the response so we'll need to
+ 
+
+00:05:46.560 --> 00:05:49.550 align:start position:0%
+body of the response so we'll need to
+call<00:05:46.860><c> Json</c><00:05:47.520><c> function</c><00:05:48.240><c> on</c><00:05:48.660><c> the</c><00:05:48.840><c> response</c><00:05:49.320><c> to</c>
+
+00:05:49.550 --> 00:05:49.560 align:start position:0%
+call Json function on the response to
+ 
+
+00:05:49.560 --> 00:05:51.710 align:start position:0%
+call Json function on the response to
+parse<00:05:50.039><c> the</c><00:05:50.220><c> body</c><00:05:50.340><c> and</c><00:05:50.820><c> then</c><00:05:50.940><c> access</c><00:05:51.240><c> those</c>
+
+00:05:51.710 --> 00:05:51.720 align:start position:0%
+parse the body and then access those
+ 
+
+00:05:51.720 --> 00:05:53.749 align:start position:0%
+parse the body and then access those
+validation<00:05:52.259><c> errors</c><00:05:52.800><c> so</c><00:05:53.100><c> let's</c><00:05:53.280><c> open</c><00:05:53.460><c> the</c>
+
+00:05:53.749 --> 00:05:53.759 align:start position:0%
+validation errors so let's open the
+ 
+
+00:05:53.759 --> 00:05:55.969 align:start position:0%
+validation errors so let's open the
+browser<00:05:54.180><c> and</c><00:05:54.539><c> see</c><00:05:54.720><c> what</c><00:05:54.960><c> gets</c><00:05:55.259><c> logged</c><00:05:55.620><c> when</c><00:05:55.800><c> we</c>
+
+00:05:55.969 --> 00:05:55.979 align:start position:0%
+browser and see what gets logged when we
+ 
+
+00:05:55.979 --> 00:05:58.670 align:start position:0%
+browser and see what gets logged when we
+try<00:05:56.160><c> to</c><00:05:56.400><c> save</c><00:05:56.639><c> an</c><00:05:57.120><c> empty</c><00:05:57.479><c> category</c><00:05:57.840><c> as</c><00:05:58.380><c> you</c><00:05:58.560><c> can</c>
+
+00:05:58.670 --> 00:05:58.680 align:start position:0%
+try to save an empty category as you can
+ 
+
+00:05:58.680 --> 00:06:01.430 align:start position:0%
+try to save an empty category as you can
+see<00:05:58.860><c> the</c><00:05:59.340><c> logged</c><00:05:59.759><c> errors</c><00:06:00.180><c> isn't</c><00:06:00.660><c> really</c><00:06:00.960><c> a</c>
+
+00:06:01.430 --> 00:06:01.440 align:start position:0%
+see the logged errors isn't really a
+ 
+
+00:06:01.440 --> 00:06:03.830 align:start position:0%
+see the logged errors isn't really a
+Json<00:06:01.800><c> object</c><00:06:02.280><c> but</c><00:06:02.580><c> it's</c><00:06:02.759><c> a</c><00:06:03.000><c> promise</c><00:06:03.360><c> which</c>
+
+00:06:03.830 --> 00:06:03.840 align:start position:0%
+Json object but it's a promise which
+ 
+
+00:06:03.840 --> 00:06:06.529 align:start position:0%
+Json object but it's a promise which
+means<00:06:04.139><c> that</c><00:06:04.380><c> we</c><00:06:04.560><c> need</c><00:06:04.680><c> to</c><00:06:04.919><c> head</c><00:06:05.639><c> and</c><00:06:06.120><c> then</c><00:06:06.300><c> call</c>
+
+00:06:06.529 --> 00:06:06.539 align:start position:0%
+means that we need to head and then call
+ 
+
+00:06:06.539 --> 00:06:08.810 align:start position:0%
+means that we need to head and then call
+back<00:06:06.840><c> which</c><00:06:07.320><c> will</c><00:06:07.500><c> be</c><00:06:07.680><c> called</c><00:06:07.860><c> whenever</c><00:06:08.460><c> This</c>
+
+00:06:08.810 --> 00:06:08.820 align:start position:0%
+back which will be called whenever This
+ 
+
+00:06:08.820 --> 00:06:11.090 align:start position:0%
+back which will be called whenever This
+Promise<00:06:09.240><c> is</c><00:06:09.600><c> fulfilled</c><00:06:10.080><c> and</c><00:06:10.320><c> therefore</c><00:06:10.740><c> will</c>
+
+00:06:11.090 --> 00:06:11.100 align:start position:0%
+Promise is fulfilled and therefore will
+ 
+
+00:06:11.100 --> 00:06:13.670 align:start position:0%
+Promise is fulfilled and therefore will
+pass<00:06:11.400><c> down</c><00:06:11.699><c> the</c><00:06:12.180><c> parsed</c><00:06:12.660><c> Json</c><00:06:13.080><c> to</c><00:06:13.500><c> that</c>
+
+00:06:13.670 --> 00:06:13.680 align:start position:0%
+pass down the parsed Json to that
+ 
+
+00:06:13.680 --> 00:06:16.010 align:start position:0%
+pass down the parsed Json to that
+callback<00:06:14.160><c> so</c><00:06:14.460><c> in</c><00:06:14.699><c> order</c><00:06:14.820><c> to</c><00:06:15.180><c> access</c><00:06:15.419><c> the</c>
+
+00:06:16.010 --> 00:06:16.020 align:start position:0%
+callback so in order to access the
+ 
+
+00:06:16.020 --> 00:06:18.469 align:start position:0%
+callback so in order to access the
+actual<00:06:16.380><c> validation</c><00:06:17.340><c> errors</c><00:06:17.880><c> what</c><00:06:18.120><c> we</c><00:06:18.240><c> need</c><00:06:18.360><c> to</c>
+
+00:06:18.469 --> 00:06:18.479 align:start position:0%
+actual validation errors what we need to
+ 
+
+00:06:18.479 --> 00:06:20.930 align:start position:0%
+actual validation errors what we need to
+do<00:06:18.660><c> is</c><00:06:19.020><c> that</c><00:06:19.259><c> we</c><00:06:19.560><c> need</c><00:06:19.740><c> to</c><00:06:19.979><c> chain</c><00:06:20.280><c> then</c>
+
+00:06:20.930 --> 00:06:20.940 align:start position:0%
+do is that we need to chain then
+ 
+
+00:06:20.940 --> 00:06:23.450 align:start position:0%
+do is that we need to chain then
+function<00:06:21.360><c> call</c><00:06:21.600><c> here</c><00:06:21.960><c> and</c><00:06:22.380><c> then</c><00:06:22.560><c> add</c><00:06:22.979><c> the</c>
+
+00:06:23.450 --> 00:06:23.460 align:start position:0%
+function call here and then add the
+ 
+
+00:06:23.460 --> 00:06:26.210 align:start position:0%
+function call here and then add the
+Callback<00:06:23.880><c> here</c><00:06:24.120><c> where</c><00:06:24.479><c> we</c><00:06:24.660><c> get</c><00:06:24.900><c> the</c><00:06:25.199><c> errors</c>
+
+00:06:26.210 --> 00:06:26.220 align:start position:0%
+Callback here where we get the errors
+ 
+
+00:06:26.220 --> 00:06:29.689 align:start position:0%
+Callback here where we get the errors
+and<00:06:26.819><c> do</c><00:06:27.060><c> console</c><00:06:27.660><c> log</c><00:06:27.840><c> errors</c><00:06:28.740><c> and</c><00:06:29.220><c> now</c><00:06:29.460><c> we</c>
+
+00:06:29.689 --> 00:06:29.699 align:start position:0%
+and do console log errors and now we
+ 
+
+00:06:29.699 --> 00:06:31.370 align:start position:0%
+and do console log errors and now we
+should<00:06:29.880><c> have</c><00:06:30.060><c> access</c><00:06:30.419><c> to</c><00:06:30.960><c> the</c><00:06:31.080><c> actual</c>
+
+00:06:31.370 --> 00:06:31.380 align:start position:0%
+should have access to the actual
+ 
+
+00:06:31.380 --> 00:06:33.770 align:start position:0%
+should have access to the actual
+validation<00:06:31.979><c> errors</c><00:06:32.460><c> let's</c><00:06:32.819><c> refresh</c><00:06:33.300><c> the</c><00:06:33.479><c> page</c>
+
+00:06:33.770 --> 00:06:33.780 align:start position:0%
+validation errors let's refresh the page
+ 
+
+00:06:33.780 --> 00:06:35.930 align:start position:0%
+validation errors let's refresh the page
+let's<00:06:34.199><c> try</c><00:06:34.440><c> to</c><00:06:34.620><c> save</c><00:06:34.800><c> an</c><00:06:35.039><c> empty</c><00:06:35.340><c> category</c><00:06:35.699><c> now</c>
+
+00:06:35.930 --> 00:06:35.940 align:start position:0%
+let's try to save an empty category now
+ 
+
+00:06:35.940 --> 00:06:37.850 align:start position:0%
+let's try to save an empty category now
+and<00:06:36.360><c> sure</c><00:06:36.539><c> enough</c><00:06:36.780><c> now</c><00:06:37.139><c> the</c><00:06:37.440><c> validation</c>
+
+00:06:37.850 --> 00:06:37.860 align:start position:0%
+and sure enough now the validation
+ 
+
+00:06:37.860 --> 00:06:40.129 align:start position:0%
+and sure enough now the validation
+errors<00:06:38.340><c> are</c><00:06:38.639><c> being</c><00:06:38.819><c> logged</c><00:06:39.240><c> so</c><00:06:39.539><c> let's</c><00:06:39.720><c> go</c><00:06:39.960><c> back</c>
+
+00:06:40.129 --> 00:06:40.139 align:start position:0%
+errors are being logged so let's go back
+ 
+
+00:06:40.139 --> 00:06:42.110 align:start position:0%
+errors are being logged so let's go back
+to<00:06:40.319><c> the</c><00:06:40.560><c> code</c><00:06:40.740><c> and</c><00:06:41.039><c> instead</c><00:06:41.400><c> of</c><00:06:41.520><c> logging</c><00:06:42.000><c> the</c>
+
+00:06:42.110 --> 00:06:42.120 align:start position:0%
+to the code and instead of logging the
+ 
+
+00:06:42.120 --> 00:06:44.450 align:start position:0%
+to the code and instead of logging the
+errors<00:06:42.539><c> let's</c><00:06:42.780><c> maybe</c><00:06:43.020><c> call</c><00:06:43.560><c> some</c><00:06:44.039><c> kind</c><00:06:44.280><c> of</c>
+
+00:06:44.450 --> 00:06:44.460 align:start position:0%
+errors let's maybe call some kind of
+ 
+
+00:06:44.460 --> 00:06:47.150 align:start position:0%
+errors let's maybe call some kind of
+validation<00:06:45.060><c> Handler</c><00:06:45.720><c> function</c><00:06:46.199><c> and</c><00:06:46.860><c> pass</c>
+
+00:06:47.150 --> 00:06:47.160 align:start position:0%
+validation Handler function and pass
+ 
+
+00:06:47.160 --> 00:06:49.610 align:start position:0%
+validation Handler function and pass
+these<00:06:47.699><c> errors</c><00:06:48.120><c> as</c><00:06:48.539><c> an</c><00:06:48.720><c> argument</c><00:06:49.020><c> to</c><00:06:49.380><c> that</c>
+
+00:06:49.610 --> 00:06:49.620 align:start position:0%
+these errors as an argument to that
+ 
+
+00:06:49.620 --> 00:06:52.490 align:start position:0%
+these errors as an argument to that
+function<00:06:49.919><c> that</c><00:06:50.340><c> way</c><00:06:50.520><c> we</c><00:06:51.000><c> don't</c><00:06:51.180><c> bloat</c><00:06:51.900><c> this</c>
+
+00:06:52.490 --> 00:06:52.500 align:start position:0%
+function that way we don't bloat this
+ 
+
+00:06:52.500 --> 00:06:55.850 align:start position:0%
+function that way we don't bloat this
+Ajax<00:06:53.100><c> function</c><00:06:53.580><c> anymore</c><00:06:54.060><c> we</c><00:06:54.720><c> can</c><00:06:54.900><c> extract</c><00:06:55.440><c> the</c>
+
+00:06:55.850 --> 00:06:55.860 align:start position:0%
+Ajax function anymore we can extract the
+ 
+
+00:06:55.860 --> 00:06:58.010 align:start position:0%
+Ajax function anymore we can extract the
+validation<00:06:56.400><c> error</c><00:06:56.940><c> handling</c><00:06:57.240><c> in</c><00:06:57.660><c> its</c><00:06:57.960><c> own</c>
+
+00:06:58.010 --> 00:06:58.020 align:start position:0%
+validation error handling in its own
+ 
+
+00:06:58.020 --> 00:07:00.110 align:start position:0%
+validation error handling in its own
+function<00:06:58.440><c> we</c><00:06:58.919><c> can</c><00:06:59.100><c> call</c><00:06:59.340><c> it</c><00:06:59.520><c> something</c><00:06:59.819><c> like</c>
+
+00:07:00.110 --> 00:07:00.120 align:start position:0%
+function we can call it something like
+ 
+
+00:07:00.120 --> 00:07:03.650 align:start position:0%
+function we can call it something like
+handle<00:07:00.660><c> validation</c><00:07:01.580><c> errors</c><00:07:02.580><c> and</c><00:07:03.060><c> pass</c><00:07:03.360><c> down</c>
+
+00:07:03.650 --> 00:07:03.660 align:start position:0%
+handle validation errors and pass down
+ 
+
+00:07:03.660 --> 00:07:06.409 align:start position:0%
+handle validation errors and pass down
+the<00:07:04.319><c> errors</c><00:07:04.680><c> here</c><00:07:04.979><c> let's</c><00:07:05.580><c> create</c><00:07:05.940><c> this</c>
+
+00:07:06.409 --> 00:07:06.419 align:start position:0%
+the errors here let's create this
+ 
+
+00:07:06.419 --> 00:07:08.809 align:start position:0%
+the errors here let's create this
+function<00:07:06.720><c> we</c><00:07:07.199><c> can</c><00:07:07.319><c> create</c><00:07:07.620><c> it</c><00:07:07.979><c> somewhere</c><00:07:08.520><c> here</c>
+
+00:07:08.809 --> 00:07:08.819 align:start position:0%
+function we can create it somewhere here
+ 
+
+00:07:08.819 --> 00:07:13.129 align:start position:0%
+function we can create it somewhere here
+so<00:07:09.120><c> function</c><00:07:09.680><c> handle</c><00:07:10.680><c> validation</c><00:07:11.460><c> errors</c><00:07:12.360><c> and</c>
+
+00:07:13.129 --> 00:07:13.139 align:start position:0%
+so function handle validation errors and
+ 
+
+00:07:13.139 --> 00:07:15.770 align:start position:0%
+so function handle validation errors and
+this<00:07:13.319><c> takes</c><00:07:13.560><c> in</c><00:07:13.919><c> errors</c><00:07:14.520><c> as</c><00:07:14.699><c> an</c><00:07:14.880><c> argument</c><00:07:15.180><c> and</c>
+
+00:07:15.770 --> 00:07:15.780 align:start position:0%
+this takes in errors as an argument and
+ 
+
+00:07:15.780 --> 00:07:18.350 align:start position:0%
+this takes in errors as an argument and
+we<00:07:16.020><c> know</c><00:07:16.139><c> that</c><00:07:16.440><c> errors</c><00:07:16.979><c> at</c><00:07:17.280><c> this</c><00:07:17.400><c> point</c><00:07:17.580><c> is</c><00:07:18.120><c> a</c>
+
+00:07:18.350 --> 00:07:18.360 align:start position:0%
+we know that errors at this point is a
+ 
+
+00:07:18.360 --> 00:07:20.450 align:start position:0%
+we know that errors at this point is a
+Json<00:07:18.720><c> object</c><00:07:19.139><c> so</c><00:07:19.380><c> we</c><00:07:19.620><c> need</c><00:07:19.740><c> to</c><00:07:19.979><c> Loop</c><00:07:20.280><c> through</c>
+
+00:07:20.450 --> 00:07:20.460 align:start position:0%
+Json object so we need to Loop through
+ 
+
+00:07:20.460 --> 00:07:22.550 align:start position:0%
+Json object so we need to Loop through
+each<00:07:20.699><c> validation</c><00:07:21.300><c> error</c><00:07:21.780><c> so</c><00:07:21.960><c> that</c><00:07:22.139><c> we</c><00:07:22.380><c> can</c>
+
+00:07:22.550 --> 00:07:22.560 align:start position:0%
+each validation error so that we can
+ 
+
+00:07:22.560 --> 00:07:25.070 align:start position:0%
+each validation error so that we can
+then<00:07:22.919><c> find</c><00:07:23.460><c> the</c><00:07:23.940><c> corresponding</c><00:07:24.599><c> input</c>
+
+00:07:25.070 --> 00:07:25.080 align:start position:0%
+then find the corresponding input
+ 
+
+00:07:25.080 --> 00:07:27.710 align:start position:0%
+then find the corresponding input
+element<00:07:25.380><c> to</c><00:07:25.800><c> then</c><00:07:26.099><c> programmatically</c><00:07:27.060><c> add</c><00:07:27.479><c> the</c>
+
+00:07:27.710 --> 00:07:27.720 align:start position:0%
+element to then programmatically add the
+ 
+
+00:07:27.720 --> 00:07:30.290 align:start position:0%
+element to then programmatically add the
+necessary<00:07:28.199><c> class</c><00:07:28.500><c> to</c><00:07:28.800><c> it</c><00:07:28.919><c> we</c><00:07:29.400><c> can</c><00:07:29.580><c> use</c><00:07:29.819><c> the</c>
+
+00:07:30.290 --> 00:07:30.300 align:start position:0%
+necessary class to it we can use the
+ 
+
+00:07:30.300 --> 00:07:33.170 align:start position:0%
+necessary class to it we can use the
+four<00:07:30.780><c> in</c><00:07:31.080><c> Loop</c><00:07:31.680><c> here</c><00:07:31.860><c> to</c><00:07:32.160><c> iterate</c><00:07:32.580><c> over</c><00:07:32.819><c> the</c>
+
+00:07:33.170 --> 00:07:33.180 align:start position:0%
+four in Loop here to iterate over the
+ 
+
+00:07:33.180 --> 00:07:35.210 align:start position:0%
+four in Loop here to iterate over the
+object<00:07:33.539><c> properties</c><00:07:34.080><c> because</c><00:07:34.440><c> the</c><00:07:34.860><c> properties</c>
+
+00:07:35.210 --> 00:07:35.220 align:start position:0%
+object properties because the properties
+ 
+
+00:07:35.220 --> 00:07:37.490 align:start position:0%
+object properties because the properties
+of<00:07:35.580><c> this</c><00:07:35.880><c> errors</c><00:07:36.300><c> object</c><00:07:36.660><c> are</c><00:07:37.080><c> the</c><00:07:37.259><c> field</c>
+
+00:07:37.490 --> 00:07:37.500 align:start position:0%
+of this errors object are the field
+ 
+
+00:07:37.500 --> 00:07:39.770 align:start position:0%
+of this errors object are the field
+names<00:07:37.800><c> and</c><00:07:38.220><c> then</c><00:07:38.340><c> we</c><00:07:38.580><c> can</c><00:07:38.759><c> use</c><00:07:39.000><c> the</c><00:07:39.300><c> field</c><00:07:39.479><c> name</c>
+
+00:07:39.770 --> 00:07:39.780 align:start position:0%
+names and then we can use the field name
+ 
+
+00:07:39.780 --> 00:07:43.129 align:start position:0%
+names and then we can use the field name
+to<00:07:40.259><c> find</c><00:07:40.560><c> the</c><00:07:41.160><c> correct</c><00:07:41.520><c> input</c><00:07:42.000><c> field</c><00:07:42.240><c> and</c><00:07:42.900><c> yes</c>
+
+00:07:43.129 --> 00:07:43.139 align:start position:0%
+to find the correct input field and yes
+ 
+
+00:07:43.139 --> 00:07:45.350 align:start position:0%
+to find the correct input field and yes
+we<00:07:43.500><c> are</c><00:07:43.680><c> only</c><00:07:43.800><c> doing</c><00:07:44.160><c> the</c><00:07:44.460><c> input</c><00:07:44.759><c> fields</c><00:07:45.180><c> for</c>
+
+00:07:45.350 --> 00:07:45.360 align:start position:0%
+we are only doing the input fields for
+ 
+
+00:07:45.360 --> 00:07:47.570 align:start position:0%
+we are only doing the input fields for
+now<00:07:45.539><c> and</c><00:07:45.960><c> this</c><00:07:46.199><c> would</c><00:07:46.380><c> not</c><00:07:46.500><c> work</c><00:07:46.800><c> for</c><00:07:47.099><c> select</c>
+
+00:07:47.570 --> 00:07:47.580 align:start position:0%
+now and this would not work for select
+ 
+
+00:07:47.580 --> 00:07:49.850 align:start position:0%
+now and this would not work for select
+or<00:07:47.759><c> any</c><00:07:48.000><c> other</c><00:07:48.240><c> type</c><00:07:48.539><c> of</c><00:07:48.720><c> inputs</c><00:07:49.199><c> but</c><00:07:49.500><c> for</c><00:07:49.680><c> now</c>
+
+00:07:49.850 --> 00:07:49.860 align:start position:0%
+or any other type of inputs but for now
+ 
+
+00:07:49.860 --> 00:07:51.770 align:start position:0%
+or any other type of inputs but for now
+this<00:07:50.160><c> is</c><00:07:50.280><c> all</c><00:07:50.400><c> we</c><00:07:50.580><c> care</c><00:07:50.759><c> about</c><00:07:50.940><c> and</c><00:07:51.419><c> we</c><00:07:51.660><c> can</c>
+
+00:07:51.770 --> 00:07:51.780 align:start position:0%
+this is all we care about and we can
+ 
+
+00:07:51.780 --> 00:07:54.110 align:start position:0%
+this is all we care about and we can
+always<00:07:51.960><c> adjust</c><00:07:52.380><c> it</c><00:07:52.740><c> later</c><00:07:52.979><c> when</c><00:07:53.520><c> we</c><00:07:53.759><c> need</c><00:07:53.880><c> to</c>
+
+00:07:54.110 --> 00:07:54.120 align:start position:0%
+always adjust it later when we need to
+ 
+
+00:07:54.120 --> 00:07:57.290 align:start position:0%
+always adjust it later when we need to
+support<00:07:54.360><c> more</c><00:07:54.840><c> Fields</c><00:07:55.319><c> now</c><00:07:55.979><c> once</c><00:07:56.340><c> we</c><00:07:56.520><c> find</c><00:07:56.819><c> the</c>
+
+00:07:57.290 --> 00:07:57.300 align:start position:0%
+support more Fields now once we find the
+ 
+
+00:07:57.300 --> 00:07:59.450 align:start position:0%
+support more Fields now once we find the
+correct<00:07:57.599><c> element</c><00:07:57.960><c> with</c><00:07:58.440><c> that</c><00:07:58.620><c> name</c><00:07:58.860><c> we</c><00:07:59.280><c> need</c>
+
+00:07:59.450 --> 00:07:59.460 align:start position:0%
+correct element with that name we need
+ 
+
+00:07:59.460 --> 00:08:03.110 align:start position:0%
+correct element with that name we need
+to<00:07:59.699><c> add</c><00:08:00.060><c> the</c><00:08:00.720><c> is</c><00:08:00.960><c> invalid</c><00:08:01.680><c> class</c><00:08:02.160><c> this</c><00:08:02.819><c> class</c>
+
+00:08:03.110 --> 00:08:03.120 align:start position:0%
+to add the is invalid class this class
+ 
+
+00:08:03.120 --> 00:08:05.990 align:start position:0%
+to add the is invalid class this class
+to<00:08:03.599><c> that</c><00:08:03.780><c> input</c><00:08:04.199><c> field</c><00:08:04.380><c> so</c><00:08:05.039><c> let's</c><00:08:05.220><c> copy</c><00:08:05.759><c> this</c>
+
+00:08:05.990 --> 00:08:06.000 align:start position:0%
+to that input field so let's copy this
+ 
+
+00:08:06.000 --> 00:08:09.050 align:start position:0%
+to that input field so let's copy this
+and<00:08:06.539><c> we</c><00:08:06.720><c> can</c><00:08:06.900><c> add</c><00:08:07.259><c> the</c><00:08:07.680><c> new</c><00:08:07.919><c> class</c><00:08:08.160><c> by</c><00:08:08.759><c> doing</c>
+
+00:08:09.050 --> 00:08:09.060 align:start position:0%
+and we can add the new class by doing
+ 
+
+00:08:09.060 --> 00:08:13.309 align:start position:0%
+and we can add the new class by doing
+element<00:08:09.620><c> class</c><00:08:10.620><c> list</c><00:08:10.979><c> add</c><00:08:11.819><c> is</c><00:08:12.300><c> invalid</c><00:08:12.840><c> let's</c>
+
+00:08:13.309 --> 00:08:13.319 align:start position:0%
+element class list add is invalid let's
+ 
+
+00:08:13.319 --> 00:08:15.589 align:start position:0%
+element class list add is invalid let's
+also<00:08:13.680><c> log</c><00:08:13.979><c> the</c><00:08:14.280><c> errors</c><00:08:14.639><c> for</c><00:08:14.940><c> this</c><00:08:15.180><c> specific</c>
+
+00:08:15.589 --> 00:08:15.599 align:start position:0%
+also log the errors for this specific
+ 
+
+00:08:15.599 --> 00:08:18.650 align:start position:0%
+also log the errors for this specific
+field<00:08:15.960><c> let's</c><00:08:16.680><c> open</c><00:08:16.979><c> the</c><00:08:17.280><c> browser</c><00:08:17.699><c> refresh</c><00:08:18.479><c> the</c>
+
+00:08:18.650 --> 00:08:18.660 align:start position:0%
+field let's open the browser refresh the
+ 
+
+00:08:18.660 --> 00:08:21.230 align:start position:0%
+field let's open the browser refresh the
+page<00:08:18.960><c> let's</c><00:08:19.620><c> try</c><00:08:19.919><c> to</c><00:08:20.099><c> save</c><00:08:20.280><c> an</c><00:08:20.520><c> empty</c><00:08:20.819><c> category</c>
+
+00:08:21.230 --> 00:08:21.240 align:start position:0%
+page let's try to save an empty category
+ 
+
+00:08:21.240 --> 00:08:23.330 align:start position:0%
+page let's try to save an empty category
+and<00:08:21.780><c> it</c><00:08:21.960><c> doesn't</c><00:08:22.139><c> seem</c><00:08:22.560><c> to</c><00:08:22.680><c> have</c><00:08:22.979><c> worked</c>
+
+00:08:23.330 --> 00:08:23.340 align:start position:0%
+and it doesn't seem to have worked
+ 
+
+00:08:23.340 --> 00:08:25.670 align:start position:0%
+and it doesn't seem to have worked
+because<00:08:23.639><c> the</c><00:08:23.940><c> category</c><00:08:24.360><c> name</c><00:08:24.660><c> input</c><00:08:25.139><c> does</c><00:08:25.500><c> not</c>
+
+00:08:25.670 --> 00:08:25.680 align:start position:0%
+because the category name input does not
+ 
+
+00:08:25.680 --> 00:08:28.790 align:start position:0%
+because the category name input does not
+have<00:08:26.039><c> the</c><00:08:26.759><c> red</c><00:08:26.940><c> border</c><00:08:27.479><c> around</c><00:08:27.660><c> it</c><00:08:27.900><c> however</c><00:08:28.319><c> we</c>
+
+00:08:28.790 --> 00:08:28.800 align:start position:0%
+have the red border around it however we
+ 
+
+00:08:28.800 --> 00:08:31.129 align:start position:0%
+have the red border around it however we
+do<00:08:28.919><c> see</c><00:08:29.160><c> that</c><00:08:29.460><c> the</c><00:08:29.699><c> validation</c><00:08:30.180><c> errors</c><00:08:30.780><c> have</c>
+
+00:08:31.129 --> 00:08:31.139 align:start position:0%
+do see that the validation errors have
+ 
+
+00:08:31.139 --> 00:08:33.350 align:start position:0%
+do see that the validation errors have
+been<00:08:31.319><c> logged</c><00:08:31.800><c> now</c><00:08:32.159><c> the</c><00:08:32.339><c> reason</c><00:08:32.459><c> the</c><00:08:32.820><c> class</c><00:08:33.000><c> was</c>
+
+00:08:33.350 --> 00:08:33.360 align:start position:0%
+been logged now the reason the class was
+ 
+
+00:08:33.360 --> 00:08:35.990 align:start position:0%
+been logged now the reason the class was
+not<00:08:33.539><c> applied</c><00:08:33.899><c> to</c><00:08:34.080><c> this</c><00:08:34.440><c> field</c><00:08:34.620><c> is</c><00:08:35.159><c> because</c><00:08:35.459><c> the</c>
+
+00:08:35.990 --> 00:08:36.000 align:start position:0%
+not applied to this field is because the
+ 
+
+00:08:36.000 --> 00:08:38.690 align:start position:0%
+not applied to this field is because the
+query<00:08:36.300><c> selector</c><00:08:36.719><c> in</c><00:08:37.140><c> here</c><00:08:37.380><c> is</c><00:08:37.860><c> returning</c><00:08:38.399><c> the</c>
+
+00:08:38.690 --> 00:08:38.700 align:start position:0%
+query selector in here is returning the
+ 
+
+00:08:38.700 --> 00:08:41.209 align:start position:0%
+query selector in here is returning the
+first<00:08:38.880><c> matching</c><00:08:39.360><c> element</c><00:08:39.599><c> to</c><00:08:40.140><c> this</c><00:08:40.440><c> query</c><00:08:40.860><c> and</c>
+
+00:08:41.209 --> 00:08:41.219 align:start position:0%
+first matching element to this query and
+ 
+
+00:08:41.219 --> 00:08:43.790 align:start position:0%
+first matching element to this query and
+edit<00:08:41.640><c> category</c><00:08:42.120><c> model</c><00:08:42.419><c> isn't</c><00:08:43.020><c> the</c><00:08:43.200><c> only</c><00:08:43.380><c> place</c>
+
+00:08:43.790 --> 00:08:43.800 align:start position:0%
+edit category model isn't the only place
+ 
+
+00:08:43.800 --> 00:08:46.370 align:start position:0%
+edit category model isn't the only place
+where<00:08:44.219><c> we</c><00:08:44.459><c> have</c><00:08:44.700><c> the</c><00:08:45.000><c> input</c><00:08:45.360><c> with</c><00:08:45.959><c> the</c><00:08:46.200><c> name</c>
+
+00:08:46.370 --> 00:08:46.380 align:start position:0%
+where we have the input with the name
+ 
+
+00:08:46.380 --> 00:08:48.889 align:start position:0%
+where we have the input with the name
+name<00:08:46.920><c> because</c><00:08:47.399><c> remember</c><00:08:47.760><c> this</c><00:08:48.300><c> name</c><00:08:48.480><c> actually</c>
+
+00:08:48.889 --> 00:08:48.899 align:start position:0%
+name because remember this name actually
+ 
+
+00:08:48.899 --> 00:08:51.590 align:start position:0%
+name because remember this name actually
+equals<00:08:49.500><c> to</c><00:08:49.680><c> the</c><00:08:49.860><c> name</c><00:08:50.040><c> of</c><00:08:50.519><c> the</c><00:08:50.760><c> input</c><00:08:51.060><c> and</c><00:08:51.360><c> in</c>
+
+00:08:51.590 --> 00:08:51.600 align:start position:0%
+equals to the name of the input and in
+ 
+
+00:08:51.600 --> 00:08:53.389 align:start position:0%
+equals to the name of the input and in
+this<00:08:51.720><c> specific</c><00:08:52.019><c> case</c><00:08:52.320><c> the</c><00:08:52.680><c> name</c><00:08:52.860><c> is</c><00:08:53.160><c> actually</c>
+
+00:08:53.389 --> 00:08:53.399 align:start position:0%
+this specific case the name is actually
+ 
+
+00:08:53.399 --> 00:08:55.790 align:start position:0%
+this specific case the name is actually
+equal<00:08:53.940><c> to</c><00:08:54.180><c> name</c><00:08:54.480><c> as</c><00:08:54.779><c> the</c><00:08:55.019><c> value</c><00:08:55.140><c> I</c><00:08:55.440><c> know</c><00:08:55.560><c> that</c>
+
+00:08:55.790 --> 00:08:55.800 align:start position:0%
+equal to name as the value I know that
+ 
+
+00:08:55.800 --> 00:08:57.410 align:start position:0%
+equal to name as the value I know that
+might<00:08:55.980><c> sound</c><00:08:56.220><c> a</c><00:08:56.459><c> little</c><00:08:56.519><c> bit</c><00:08:56.700><c> confusing</c><00:08:57.120><c> but</c>
+
+00:08:57.410 --> 00:08:57.420 align:start position:0%
+might sound a little bit confusing but
+ 
+
+00:08:57.420 --> 00:09:00.110 align:start position:0%
+might sound a little bit confusing but
+if<00:08:57.600><c> we</c><00:08:57.720><c> log</c><00:08:58.019><c> this</c><00:08:58.260><c> name</c><00:08:58.560><c> in</c><00:08:58.800><c> here</c><00:08:58.980><c> and</c><00:08:59.640><c> refresh</c>
+
+00:09:00.110 --> 00:09:00.120 align:start position:0%
+if we log this name in here and refresh
+ 
+
+00:09:00.120 --> 00:09:02.389 align:start position:0%
+if we log this name in here and refresh
+the<00:09:00.300><c> page</c><00:09:00.660><c> let's</c><00:09:01.200><c> try</c><00:09:01.500><c> to</c><00:09:01.680><c> save</c><00:09:01.860><c> an</c><00:09:02.040><c> empty</c>
+
+00:09:02.389 --> 00:09:02.399 align:start position:0%
+the page let's try to save an empty
+ 
+
+00:09:02.399 --> 00:09:04.130 align:start position:0%
+the page let's try to save an empty
+category<00:09:02.760><c> we</c><00:09:03.120><c> see</c><00:09:03.300><c> that</c><00:09:03.540><c> that's</c><00:09:03.779><c> the</c><00:09:04.019><c> name</c>
+
+00:09:04.130 --> 00:09:04.140 align:start position:0%
+category we see that that's the name
+ 
+
+00:09:04.140 --> 00:09:06.710 align:start position:0%
+category we see that that's the name
+that's<00:09:04.500><c> the</c><00:09:04.740><c> actual</c><00:09:05.040><c> input</c><00:09:05.640><c> name</c><00:09:06.120><c> and</c><00:09:06.600><c> we're</c>
+
+00:09:06.710 --> 00:09:06.720 align:start position:0%
+that's the actual input name and we're
+ 
+
+00:09:06.720 --> 00:09:08.630 align:start position:0%
+that's the actual input name and we're
+trying<00:09:06.959><c> to</c><00:09:07.140><c> look</c><00:09:07.260><c> up</c><00:09:07.500><c> this</c><00:09:07.740><c> input</c><00:09:08.040><c> field</c><00:09:08.220><c> by</c>
+
+00:09:08.630 --> 00:09:08.640 align:start position:0%
+trying to look up this input field by
+ 
+
+00:09:08.640 --> 00:09:11.150 align:start position:0%
+trying to look up this input field by
+this<00:09:08.880><c> name</c><00:09:09.120><c> but</c><00:09:09.600><c> we</c><00:09:09.959><c> have</c><00:09:10.140><c> a</c><00:09:10.440><c> second</c><00:09:10.620><c> field</c>
+
+00:09:11.150 --> 00:09:11.160 align:start position:0%
+this name but we have a second field
+ 
+
+00:09:11.160 --> 00:09:13.370 align:start position:0%
+this name but we have a second field
+with<00:09:11.640><c> the</c><00:09:11.820><c> same</c><00:09:12.000><c> name</c><00:09:12.240><c> within</c><00:09:13.019><c> the</c><00:09:13.200><c> new</c>
+
+00:09:13.370 --> 00:09:13.380 align:start position:0%
+with the same name within the new
+ 
+
+00:09:13.380 --> 00:09:15.410 align:start position:0%
+with the same name within the new
+category<00:09:13.860><c> so</c><00:09:14.100><c> if</c><00:09:14.279><c> we</c><00:09:14.399><c> click</c><00:09:14.700><c> the</c><00:09:14.820><c> new</c><00:09:15.000><c> category</c>
+
+00:09:15.410 --> 00:09:15.420 align:start position:0%
+category so if we click the new category
+ 
+
+00:09:15.420 --> 00:09:17.750 align:start position:0%
+category so if we click the new category
+here<00:09:15.720><c> we</c><00:09:16.200><c> see</c><00:09:16.380><c> that</c><00:09:16.680><c> this</c><00:09:16.920><c> is</c><00:09:17.100><c> the</c><00:09:17.279><c> input</c><00:09:17.519><c> field</c>
+
+00:09:17.750 --> 00:09:17.760 align:start position:0%
+here we see that this is the input field
+ 
+
+00:09:17.760 --> 00:09:20.090 align:start position:0%
+here we see that this is the input field
+that<00:09:18.180><c> gets</c><00:09:18.480><c> the</c><00:09:18.720><c> red</c><00:09:18.899><c> border</c><00:09:19.380><c> because</c><00:09:19.560><c> this</c><00:09:19.920><c> is</c>
+
+00:09:20.090 --> 00:09:20.100 align:start position:0%
+that gets the red border because this is
+ 
+
+00:09:20.100 --> 00:09:22.310 align:start position:0%
+that gets the red border because this is
+the<00:09:20.279><c> first</c><00:09:20.519><c> input</c><00:09:20.940><c> field</c><00:09:21.180><c> that</c><00:09:21.720><c> was</c><00:09:21.899><c> selected</c>
+
+00:09:22.310 --> 00:09:22.320 align:start position:0%
+the first input field that was selected
+ 
+
+00:09:22.320 --> 00:09:23.470 align:start position:0%
+the first input field that was selected
+by<00:09:22.620><c> the</c>
+
+00:09:23.470 --> 00:09:23.480 align:start position:0%
+by the
+ 
+
+00:09:23.480 --> 00:09:25.430 align:start position:0%
+by the
+document.queryselector<00:09:24.480><c> and</c><00:09:24.899><c> therefore</c><00:09:25.200><c> the</c>
+
+00:09:25.430 --> 00:09:25.440 align:start position:0%
+document.queryselector and therefore the
+ 
+
+00:09:25.440 --> 00:09:27.769 align:start position:0%
+document.queryselector and therefore the
+class<00:09:25.560><c> was</c><00:09:25.740><c> added</c><00:09:25.980><c> it</c><00:09:26.519><c> to</c><00:09:26.760><c> this</c><00:09:27.000><c> field</c><00:09:27.180><c> to</c><00:09:27.600><c> fix</c>
+
+00:09:27.769 --> 00:09:27.779 align:start position:0%
+class was added it to this field to fix
+ 
+
+00:09:27.779 --> 00:09:30.590 align:start position:0%
+class was added it to this field to fix
+this<00:09:28.019><c> we</c><00:09:28.320><c> need</c><00:09:28.440><c> to</c><00:09:28.560><c> find</c><00:09:28.860><c> the</c><00:09:29.160><c> field</c><00:09:29.399><c> within</c><00:09:30.240><c> a</c>
+
+00:09:30.590 --> 00:09:30.600 align:start position:0%
+this we need to find the field within a
+ 
+
+00:09:30.600 --> 00:09:32.930 align:start position:0%
+this we need to find the field within a
+specific<00:09:31.080><c> container</c><00:09:31.860><c> and</c><00:09:32.100><c> in</c><00:09:32.279><c> this</c><00:09:32.459><c> case</c><00:09:32.580><c> that</c>
+
+00:09:32.930 --> 00:09:32.940 align:start position:0%
+specific container and in this case that
+ 
+
+00:09:32.940 --> 00:09:35.210 align:start position:0%
+specific container and in this case that
+container<00:09:33.420><c> would</c><00:09:33.720><c> be</c><00:09:33.899><c> the</c><00:09:34.380><c> edit</c><00:09:34.740><c> category</c>
+
+00:09:35.210 --> 00:09:35.220 align:start position:0%
+container would be the edit category
+ 
+
+00:09:35.220 --> 00:09:37.430 align:start position:0%
+container would be the edit category
+model<00:09:35.519><c> now</c><00:09:36.000><c> we</c><00:09:36.180><c> don't</c><00:09:36.300><c> want</c><00:09:36.420><c> to</c><00:09:36.600><c> hard</c><00:09:36.899><c> code</c><00:09:37.080><c> the</c>
+
+00:09:37.430 --> 00:09:37.440 align:start position:0%
+model now we don't want to hard code the
+ 
+
+00:09:37.440 --> 00:09:40.009 align:start position:0%
+model now we don't want to hard code the
+edit<00:09:37.740><c> category</c><00:09:38.220><c> model</c><00:09:38.519><c> in</c><00:09:39.060><c> here</c><00:09:39.360><c> instead</c>
+
+00:09:40.009 --> 00:09:40.019 align:start position:0%
+edit category model in here instead
+ 
+
+00:09:40.019 --> 00:09:42.530 align:start position:0%
+edit category model in here instead
+maybe<00:09:40.380><c> we</c><00:09:40.740><c> should</c><00:09:40.920><c> accept</c><00:09:41.240><c> some</c><00:09:42.240><c> kind</c><00:09:42.420><c> of</c>
+
+00:09:42.530 --> 00:09:42.540 align:start position:0%
+maybe we should accept some kind of
+ 
+
+00:09:42.540 --> 00:09:44.630 align:start position:0%
+maybe we should accept some kind of
+container<00:09:43.200><c> as</c><00:09:43.500><c> an</c><00:09:43.740><c> argument</c><00:09:44.040><c> in</c><00:09:44.459><c> this</c>
+
+00:09:44.630 --> 00:09:44.640 align:start position:0%
+container as an argument in this
+ 
+
+00:09:44.640 --> 00:09:47.509 align:start position:0%
+container as an argument in this
+function<00:09:44.940><c> something</c><00:09:45.300><c> like</c><00:09:45.720><c> Dom</c><00:09:46.560><c> element</c><00:09:46.920><c> or</c>
+
+00:09:47.509 --> 00:09:47.519 align:start position:0%
+function something like Dom element or
+ 
+
+00:09:47.519 --> 00:09:49.610 align:start position:0%
+function something like Dom element or
+maybe<00:09:47.700><c> dump</c><00:09:48.120><c> container</c><00:09:48.779><c> or</c><00:09:49.140><c> something</c><00:09:49.260><c> like</c>
+
+00:09:49.610 --> 00:09:49.620 align:start position:0%
+maybe dump container or something like
+ 
+
+00:09:49.620 --> 00:09:51.410 align:start position:0%
+maybe dump container or something like
+that<00:09:49.740><c> and</c><00:09:50.100><c> then</c><00:09:50.279><c> we</c><00:09:50.580><c> can</c><00:09:50.700><c> replace</c><00:09:51.000><c> the</c>
+
+00:09:51.410 --> 00:09:51.420 align:start position:0%
+that and then we can replace the
+ 
+
+00:09:51.420 --> 00:09:53.930 align:start position:0%
+that and then we can replace the
+document<00:09:51.839><c> with</c><00:09:52.440><c> this</c><00:09:52.620><c> now</c><00:09:53.040><c> we</c><00:09:53.279><c> need</c><00:09:53.459><c> to</c><00:09:53.640><c> pass</c>
+
+00:09:53.930 --> 00:09:53.940 align:start position:0%
+document with this now we need to pass
+ 
+
+00:09:53.940 --> 00:09:56.329 align:start position:0%
+document with this now we need to pass
+the<00:09:54.240><c> Dom</c><00:09:54.420><c> element</c><00:09:54.720><c> to</c><00:09:55.260><c> this</c><00:09:55.440><c> function</c><00:09:55.860><c> so</c>
+
+00:09:56.329 --> 00:09:56.339 align:start position:0%
+the Dom element to this function so
+ 
+
+00:09:56.339 --> 00:09:58.850 align:start position:0%
+the Dom element to this function so
+we'll<00:09:56.640><c> pass</c><00:09:57.060><c> it</c><00:09:57.300><c> in</c><00:09:57.540><c> here</c><00:09:57.779><c> and</c><00:09:58.320><c> we</c><00:09:58.500><c> need</c><00:09:58.620><c> to</c>
+
+00:09:58.850 --> 00:09:58.860 align:start position:0%
+we'll pass it in here and we need to
+ 
+
+00:09:58.860 --> 00:10:01.190 align:start position:0%
+we'll pass it in here and we need to
+have<00:09:59.100><c> access</c><00:09:59.399><c> to</c><00:09:59.820><c> the</c><00:09:59.940><c> Dom</c><00:10:00.060><c> element</c><00:10:00.420><c> within</c>
+
+00:10:01.190 --> 00:10:01.200 align:start position:0%
+have access to the Dom element within
+ 
+
+00:10:01.200 --> 00:10:04.070 align:start position:0%
+have access to the Dom element within
+the<00:10:01.620><c> Ajax</c><00:10:01.980><c> function</c><00:10:02.519><c> now</c><00:10:03.000><c> we</c><00:10:03.240><c> also</c><00:10:03.540><c> need</c><00:10:03.779><c> to</c>
+
+00:10:04.070 --> 00:10:04.080 align:start position:0%
+the Ajax function now we also need to
+ 
+
+00:10:04.080 --> 00:10:06.590 align:start position:0%
+the Ajax function now we also need to
+accept<00:10:04.380><c> the</c><00:10:04.800><c> Dom</c><00:10:05.040><c> element</c><00:10:05.339><c> within</c><00:10:06.000><c> the</c><00:10:06.180><c> Ajax</c>
+
+00:10:06.590 --> 00:10:06.600 align:start position:0%
+accept the Dom element within the Ajax
+ 
+
+00:10:06.600 --> 00:10:09.050 align:start position:0%
+accept the Dom element within the Ajax
+function<00:10:07.140><c> as</c><00:10:07.620><c> well</c><00:10:07.800><c> so</c><00:10:08.100><c> we</c><00:10:08.279><c> can</c><00:10:08.399><c> add</c><00:10:08.640><c> the</c><00:10:08.820><c> dump</c>
+
+00:10:09.050 --> 00:10:09.060 align:start position:0%
+function as well so we can add the dump
+ 
+
+00:10:09.060 --> 00:10:11.630 align:start position:0%
+function as well so we can add the dump
+element<00:10:09.300><c> here</c><00:10:09.720><c> as</c><00:10:10.080><c> a</c><00:10:10.320><c> parameter</c><00:10:10.860><c> and</c><00:10:11.220><c> set</c><00:10:11.399><c> it</c>
+
+00:10:11.630 --> 00:10:11.640 align:start position:0%
+element here as a parameter and set it
+ 
+
+00:10:11.640 --> 00:10:14.389 align:start position:0%
+element here as a parameter and set it
+to<00:10:11.820><c> null</c><00:10:12.240><c> by</c><00:10:12.540><c> default</c><00:10:12.959><c> and</c><00:10:13.500><c> then</c><00:10:13.680><c> within</c><00:10:14.220><c> the</c>
+
+00:10:14.389 --> 00:10:14.399 align:start position:0%
+to null by default and then within the
+ 
+
+00:10:14.399 --> 00:10:16.730 align:start position:0%
+to null by default and then within the
+get<00:10:14.640><c> and</c><00:10:15.000><c> post</c><00:10:15.300><c> we</c><00:10:15.660><c> only</c><00:10:15.839><c> need</c><00:10:16.080><c> it</c><00:10:16.260><c> for</c><00:10:16.500><c> the</c>
+
+00:10:16.730 --> 00:10:16.740 align:start position:0%
+get and post we only need it for the
+ 
+
+00:10:16.740 --> 00:10:18.769 align:start position:0%
+get and post we only need it for the
+Post<00:10:16.920><c> function</c><00:10:17.339><c> so</c><00:10:17.700><c> we'll</c><00:10:17.880><c> accept</c><00:10:18.120><c> it</c><00:10:18.480><c> here</c>
+
+00:10:18.769 --> 00:10:18.779 align:start position:0%
+Post function so we'll accept it here
+ 
+
+00:10:18.779 --> 00:10:21.170 align:start position:0%
+Post function so we'll accept it here
+and<00:10:19.260><c> we'll</c><00:10:19.440><c> pass</c><00:10:19.680><c> it</c><00:10:19.920><c> down</c><00:10:20.220><c> in</c><00:10:20.580><c> here</c><00:10:20.760><c> and</c>
+
+00:10:21.170 --> 00:10:21.180 align:start position:0%
+and we'll pass it down in here and
+ 
+
+00:10:21.180 --> 00:10:22.970 align:start position:0%
+and we'll pass it down in here and
+wherever<00:10:21.540><c> we're</c><00:10:21.779><c> calling</c><00:10:22.200><c> the</c><00:10:22.380><c> post</c><00:10:22.560><c> function</c>
+
+00:10:22.970 --> 00:10:22.980 align:start position:0%
+wherever we're calling the post function
+ 
+
+00:10:22.980 --> 00:10:25.790 align:start position:0%
+wherever we're calling the post function
+from<00:10:23.279><c> from</c><00:10:23.640><c> within</c><00:10:24.180><c> the</c><00:10:24.560><c> categories.js</c><00:10:25.560><c> we</c>
+
+00:10:25.790 --> 00:10:25.800 align:start position:0%
+from from within the categories.js we
+ 
+
+00:10:25.800 --> 00:10:28.910 align:start position:0%
+from from within the categories.js we
+can<00:10:25.920><c> can</c><00:10:26.519><c> pass</c><00:10:26.940><c> that</c><00:10:27.420><c> dumb</c><00:10:27.839><c> element</c><00:10:28.080><c> right</c>
+
+00:10:28.910 --> 00:10:28.920 align:start position:0%
+can can pass that dumb element right
+ 
+
+00:10:28.920 --> 00:10:31.610 align:start position:0%
+can can pass that dumb element right
+here<00:10:29.160><c> and</c><00:10:29.459><c> the</c><00:10:29.640><c> Dom</c><00:10:29.820><c> element</c><00:10:30.060><c> is</c><00:10:30.899><c> edit</c>
+
+00:10:31.610 --> 00:10:31.620 align:start position:0%
+here and the Dom element is edit
+ 
+
+00:10:31.620 --> 00:10:35.389 align:start position:0%
+here and the Dom element is edit
+category<00:10:32.339><c> model</c><00:10:32.660><c> dot</c><00:10:33.660><c> underscore</c><00:10:34.200><c> element</c><00:10:34.680><c> as</c>
+
+00:10:35.389 --> 00:10:35.399 align:start position:0%
+category model dot underscore element as
+ 
+
+00:10:35.399 --> 00:10:37.009 align:start position:0%
+category model dot underscore element as
+I<00:10:35.519><c> mentioned</c><00:10:35.820><c> before</c><00:10:36.060><c> there</c><00:10:36.540><c> are</c><00:10:36.720><c> different</c>
+
+00:10:37.009 --> 00:10:37.019 align:start position:0%
+I mentioned before there are different
+ 
+
+00:10:37.019 --> 00:10:39.170 align:start position:0%
+I mentioned before there are different
+and<00:10:37.440><c> probably</c><00:10:37.620><c> better</c><00:10:38.040><c> ways</c><00:10:38.519><c> of</c><00:10:38.640><c> doing</c><00:10:38.880><c> this</c>
+
+00:10:39.170 --> 00:10:39.180 align:start position:0%
+and probably better ways of doing this
+ 
+
+00:10:39.180 --> 00:10:41.449 align:start position:0%
+and probably better ways of doing this
+and<00:10:39.480><c> you</c><00:10:39.720><c> can</c><00:10:39.839><c> decide</c><00:10:40.260><c> which</c><00:10:40.620><c> way</c><00:10:40.800><c> you</c><00:10:41.160><c> want</c><00:10:41.339><c> to</c>
+
+00:10:41.449 --> 00:10:41.459 align:start position:0%
+and you can decide which way you want to
+ 
+
+00:10:41.459 --> 00:10:43.550 align:start position:0%
+and you can decide which way you want to
+do<00:10:41.640><c> it</c><00:10:41.760><c> it</c><00:10:42.000><c> is</c><00:10:42.180><c> up</c><00:10:42.360><c> to</c><00:10:42.540><c> you</c><00:10:42.660><c> how</c><00:10:43.019><c> you</c><00:10:43.200><c> want</c><00:10:43.380><c> to</c>
+
+00:10:43.550 --> 00:10:43.560 align:start position:0%
+do it it is up to you how you want to
+ 
+
+00:10:43.560 --> 00:10:45.530 align:start position:0%
+do it it is up to you how you want to
+parse<00:10:43.980><c> the</c><00:10:44.160><c> validation</c><00:10:44.579><c> errors</c><00:10:45.120><c> and</c><00:10:45.360><c> display</c>
+
+00:10:45.530 --> 00:10:45.540 align:start position:0%
+parse the validation errors and display
+ 
+
+00:10:45.540 --> 00:10:47.810 align:start position:0%
+parse the validation errors and display
+them<00:10:45.959><c> on</c><00:10:46.320><c> the</c><00:10:46.440><c> front</c><00:10:46.560><c> end</c><00:10:46.740><c> alright</c><00:10:47.399><c> so</c><00:10:47.640><c> let's</c>
+
+00:10:47.810 --> 00:10:47.820 align:start position:0%
+them on the front end alright so let's
+ 
+
+00:10:47.820 --> 00:10:50.090 align:start position:0%
+them on the front end alright so let's
+test<00:10:48.060><c> this</c><00:10:48.360><c> out</c><00:10:48.540><c> now</c><00:10:48.779><c> let's</c><00:10:49.079><c> refresh</c><00:10:49.560><c> the</c><00:10:49.800><c> page</c>
+
+00:10:50.090 --> 00:10:50.100 align:start position:0%
+test this out now let's refresh the page
+ 
+
+00:10:50.100 --> 00:10:53.509 align:start position:0%
+test this out now let's refresh the page
+let's<00:10:50.760><c> try</c><00:10:51.120><c> to</c><00:10:51.360><c> save</c><00:10:51.779><c> an</c><00:10:52.200><c> empty</c><00:10:52.500><c> category</c><00:10:52.980><c> and</c>
+
+00:10:53.509 --> 00:10:53.519 align:start position:0%
+let's try to save an empty category and
+ 
+
+00:10:53.519 --> 00:10:55.790 align:start position:0%
+let's try to save an empty category and
+as<00:10:53.700><c> you</c><00:10:53.820><c> can</c><00:10:53.940><c> see</c><00:10:54.120><c> now</c><00:10:54.600><c> the</c><00:10:54.899><c> correct</c><00:10:55.200><c> field</c><00:10:55.440><c> is</c>
+
+00:10:55.790 --> 00:10:55.800 align:start position:0%
+as you can see now the correct field is
+ 
+
+00:10:55.800 --> 00:10:58.790 align:start position:0%
+as you can see now the correct field is
+marked<00:10:56.220><c> as</c><00:10:56.579><c> invalid</c><00:10:57.180><c> great</c><00:10:57.660><c> so</c><00:10:58.140><c> now</c><00:10:58.380><c> we</c><00:10:58.680><c> need</c>
+
+00:10:58.790 --> 00:10:58.800 align:start position:0%
+marked as invalid great so now we need
+ 
+
+00:10:58.800 --> 00:11:01.370 align:start position:0%
+marked as invalid great so now we need
+to<00:10:59.100><c> create</c><00:10:59.459><c> the</c><00:11:00.060><c> new</c><00:11:00.240><c> div</c><00:11:00.480><c> element</c><00:11:00.779><c> to</c>
+
+00:11:01.370 --> 00:11:01.380 align:start position:0%
+to create the new div element to
+ 
+
+00:11:01.380 --> 00:11:03.710 align:start position:0%
+to create the new div element to
+actually<00:11:01.620><c> display</c><00:11:02.160><c> the</c><00:11:02.820><c> error</c><00:11:03.180><c> message</c><00:11:03.300><c> or</c>
+
+00:11:03.710 --> 00:11:03.720 align:start position:0%
+actually display the error message or
+ 
+
+00:11:03.720 --> 00:11:05.930 align:start position:0%
+actually display the error message or
+error<00:11:04.140><c> messages</c><00:11:04.260><c> because</c><00:11:04.980><c> the</c><00:11:05.339><c> structure</c><00:11:05.760><c> of</c>
+
+00:11:05.930 --> 00:11:05.940 align:start position:0%
+error messages because the structure of
+ 
+
+00:11:05.940 --> 00:11:08.389 align:start position:0%
+error messages because the structure of
+Errors<00:11:06.360><c> is</c><00:11:06.779><c> actually</c><00:11:07.019><c> an</c><00:11:07.320><c> array</c><00:11:07.680><c> right</c><00:11:07.980><c> if</c><00:11:08.220><c> we</c>
+
+00:11:08.389 --> 00:11:08.399 align:start position:0%
+Errors is actually an array right if we
+ 
+
+00:11:08.399 --> 00:11:10.370 align:start position:0%
+Errors is actually an array right if we
+switch<00:11:08.579><c> to</c><00:11:08.760><c> the</c><00:11:08.940><c> console</c><00:11:09.300><c> here</c><00:11:09.540><c> we</c><00:11:09.959><c> see</c><00:11:10.140><c> that</c>
+
+00:11:10.370 --> 00:11:10.380 align:start position:0%
+switch to the console here we see that
+ 
+
+00:11:10.380 --> 00:11:12.530 align:start position:0%
+switch to the console here we see that
+this<00:11:10.620><c> contains</c><00:11:11.100><c> an</c><00:11:11.399><c> array</c><00:11:11.760><c> and</c><00:11:12.120><c> even</c><00:11:12.300><c> though</c>
+
+00:11:12.530 --> 00:11:12.540 align:start position:0%
+this contains an array and even though
+ 
+
+00:11:12.540 --> 00:11:14.870 align:start position:0%
+this contains an array and even though
+it<00:11:12.899><c> only</c><00:11:13.079><c> contains</c><00:11:13.620><c> one</c><00:11:13.920><c> validation</c><00:11:14.399><c> error</c>
+
+00:11:14.870 --> 00:11:14.880 align:start position:0%
+it only contains one validation error
+ 
+
+00:11:14.880 --> 00:11:16.970 align:start position:0%
+it only contains one validation error
+it's<00:11:15.180><c> still</c><00:11:15.480><c> an</c><00:11:15.779><c> array</c><00:11:16.140><c> and</c><00:11:16.320><c> it</c><00:11:16.500><c> could</c><00:11:16.620><c> contain</c>
+
+00:11:16.970 --> 00:11:16.980 align:start position:0%
+it's still an array and it could contain
+ 
+
+00:11:16.980 --> 00:11:19.190 align:start position:0%
+it's still an array and it could contain
+more<00:11:17.279><c> than</c><00:11:17.399><c> one</c><00:11:17.579><c> validation</c><00:11:18.120><c> errors</c><00:11:18.600><c> so</c><00:11:19.019><c> let's</c>
+
+00:11:19.190 --> 00:11:19.200 align:start position:0%
+more than one validation errors so let's
+ 
+
+00:11:19.200 --> 00:11:21.769 align:start position:0%
+more than one validation errors so let's
+create<00:11:19.440><c> a</c><00:11:19.800><c> div</c><00:11:19.920><c> element</c><00:11:20.220><c> for</c><00:11:20.760><c> each</c><00:11:21.060><c> validation</c>
+
+00:11:21.769 --> 00:11:21.779 align:start position:0%
+create a div element for each validation
+ 
+
+00:11:21.779 --> 00:11:23.930 align:start position:0%
+create a div element for each validation
+errors<00:11:22.260><c> again</c><00:11:22.560><c> this</c><00:11:22.920><c> is</c><00:11:23.040><c> up</c><00:11:23.220><c> to</c><00:11:23.339><c> you</c><00:11:23.459><c> you</c><00:11:23.760><c> may</c>
+
+00:11:23.930 --> 00:11:23.940 align:start position:0%
+errors again this is up to you you may
+ 
+
+00:11:23.940 --> 00:11:25.430 align:start position:0%
+errors again this is up to you you may
+choose<00:11:24.240><c> to</c><00:11:24.420><c> only</c><00:11:24.600><c> display</c><00:11:24.899><c> the</c><00:11:25.260><c> first</c>
+
+00:11:25.430 --> 00:11:25.440 align:start position:0%
+choose to only display the first
+ 
+
+00:11:25.440 --> 00:11:27.650 align:start position:0%
+choose to only display the first
+validation<00:11:25.860><c> error</c><00:11:26.760><c> like</c><00:11:27.000><c> we</c><00:11:27.120><c> did</c><00:11:27.240><c> for</c><00:11:27.540><c> the</c>
+
+00:11:27.650 --> 00:11:27.660 align:start position:0%
+validation error like we did for the
+ 
+
+00:11:27.660 --> 00:11:30.170 align:start position:0%
+validation error like we did for the
+registration<00:11:28.260><c> template</c><00:11:29.160><c> but</c><00:11:29.519><c> for</c><00:11:29.640><c> the</c><00:11:29.820><c> Ajax</c>
+
+00:11:30.170 --> 00:11:30.180 align:start position:0%
+registration template but for the Ajax
+ 
+
+00:11:30.180 --> 00:11:32.269 align:start position:0%
+registration template but for the Ajax
+site<00:11:30.540><c> I'm</c><00:11:30.720><c> going</c><00:11:30.899><c> to</c><00:11:31.019><c> display</c><00:11:31.320><c> all</c><00:11:32.100><c> the</c>
+
+00:11:32.269 --> 00:11:32.279 align:start position:0%
+site I'm going to display all the
+ 
+
+00:11:32.279 --> 00:11:34.550 align:start position:0%
+site I'm going to display all the
+validation<00:11:32.700><c> errors</c><00:11:33.180><c> for</c><00:11:33.540><c> each</c><00:11:33.779><c> field</c><00:11:34.019><c> so</c>
+
+00:11:34.550 --> 00:11:34.560 align:start position:0%
+validation errors for each field so
+ 
+
+00:11:34.560 --> 00:11:36.350 align:start position:0%
+validation errors for each field so
+let's<00:11:34.680><c> go</c><00:11:34.920><c> back</c><00:11:35.100><c> to</c><00:11:35.399><c> the</c><00:11:35.519><c> handle</c><00:11:35.880><c> validation</c>
+
+00:11:36.350 --> 00:11:36.360 align:start position:0%
+let's go back to the handle validation
+ 
+
+00:11:36.360 --> 00:11:38.449 align:start position:0%
+let's go back to the handle validation
+errors<00:11:36.899><c> function</c><00:11:37.260><c> and</c><00:11:37.740><c> let's</c><00:11:37.860><c> Loop</c><00:11:38.220><c> through</c>
+
+00:11:38.449 --> 00:11:38.459 align:start position:0%
+errors function and let's Loop through
+ 
+
+00:11:38.459 --> 00:11:40.970 align:start position:0%
+errors function and let's Loop through
+all<00:11:38.880><c> the</c><00:11:39.060><c> errors</c><00:11:39.420><c> of</c><00:11:39.720><c> the</c><00:11:39.899><c> specific</c><00:11:40.200><c> field</c><00:11:40.500><c> we</c>
+
+00:11:40.970 --> 00:11:40.980 align:start position:0%
+all the errors of the specific field we
+ 
+
+00:11:40.980 --> 00:11:44.210 align:start position:0%
+all the errors of the specific field we
+can<00:11:41.160><c> use</c><00:11:41.459><c> four</c><00:11:42.360><c> of</c><00:11:42.600><c> loop</c><00:11:43.079><c> to</c><00:11:43.380><c> Loop</c><00:11:43.740><c> over</c><00:11:43.920><c> the</c>
+
+00:11:44.210 --> 00:11:44.220 align:start position:0%
+can use four of loop to Loop over the
+ 
+
+00:11:44.220 --> 00:11:47.810 align:start position:0%
+can use four of loop to Loop over the
+array<00:11:44.640><c> values</c><00:11:45.360><c> so</c><00:11:45.779><c> we'll</c><00:11:45.959><c> do</c><00:11:46.140><c> four</c><00:11:46.560><c> each</c><00:11:47.279><c> error</c>
+
+00:11:47.810 --> 00:11:47.820 align:start position:0%
+array values so we'll do four each error
+ 
+
+00:11:47.820 --> 00:11:51.170 align:start position:0%
+array values so we'll do four each error
+of<00:11:48.300><c> the</c><00:11:48.720><c> errors</c><00:11:49.200><c> of</c><00:11:49.680><c> this</c><00:11:49.980><c> field</c><00:11:50.160><c> then</c><00:11:50.760><c> we</c><00:11:51.060><c> need</c>
+
+00:11:51.170 --> 00:11:51.180 align:start position:0%
+of the errors of this field then we need
+ 
+
+00:11:51.180 --> 00:11:53.389 align:start position:0%
+of the errors of this field then we need
+to<00:11:51.360><c> create</c><00:11:51.540><c> a</c><00:11:51.959><c> new</c><00:11:52.019><c> div</c><00:11:52.200><c> element</c><00:11:52.560><c> with</c><00:11:53.160><c> the</c>
+
+00:11:53.389 --> 00:11:53.399 align:start position:0%
+to create a new div element with the
+ 
+
+00:11:53.399 --> 00:11:55.670 align:start position:0%
+to create a new div element with the
+invalid<00:11:53.940><c> feedback</c><00:11:54.420><c> class</c><00:11:54.779><c> and</c><00:11:55.200><c> we</c><00:11:55.380><c> need</c><00:11:55.500><c> to</c>
+
+00:11:55.670 --> 00:11:55.680 align:start position:0%
+invalid feedback class and we need to
+ 
+
+00:11:55.680 --> 00:11:58.250 align:start position:0%
+invalid feedback class and we need to
+set<00:11:55.920><c> the</c><00:11:56.100><c> text</c><00:11:56.279><c> content</c><00:11:56.820><c> of</c><00:11:57.180><c> it</c><00:11:57.420><c> to</c><00:11:57.660><c> the</c><00:11:57.899><c> actual</c>
+
+00:11:58.250 --> 00:11:58.260 align:start position:0%
+set the text content of it to the actual
+ 
+
+00:11:58.260 --> 00:12:01.190 align:start position:0%
+set the text content of it to the actual
+error<00:11:58.740><c> message</c><00:11:58.920><c> so</c><00:11:59.820><c> we'll</c><00:12:00.060><c> create</c><00:12:00.360><c> the</c><00:12:00.779><c> error</c>
+
+00:12:01.190 --> 00:12:01.200 align:start position:0%
+error message so we'll create the error
+ 
+
+00:12:01.200 --> 00:12:04.009 align:start position:0%
+error message so we'll create the error
+div<00:12:01.500><c> here</c><00:12:01.860><c> which</c><00:12:02.459><c> will</c><00:12:02.640><c> be</c><00:12:02.820><c> document</c><00:12:03.360><c> create</c>
+
+00:12:04.009 --> 00:12:04.019 align:start position:0%
+div here which will be document create
+ 
+
+00:12:04.019 --> 00:12:07.850 align:start position:0%
+div here which will be document create
+element<00:12:04.760><c> div</c><00:12:05.760><c> then</c><00:12:06.660><c> we'll</c><00:12:06.839><c> do</c><00:12:07.079><c> error</c><00:12:07.680><c> div</c>
+
+00:12:07.850 --> 00:12:07.860 align:start position:0%
+element div then we'll do error div
+ 
+
+00:12:07.860 --> 00:12:12.110 align:start position:0%
+element div then we'll do error div
+class<00:12:08.700><c> list</c><00:12:09.120><c> add</c><00:12:09.860><c> invalid</c><00:12:10.860><c> feedback</c><00:12:11.339><c> and</c>
+
+00:12:12.110 --> 00:12:12.120 align:start position:0%
+class list add invalid feedback and
+ 
+
+00:12:12.120 --> 00:12:15.769 align:start position:0%
+class list add invalid feedback and
+error<00:12:12.600><c> div</c><00:12:12.860><c> text</c><00:12:13.860><c> content</c><00:12:14.579><c> and</c><00:12:15.180><c> we'll</c><00:12:15.300><c> set</c><00:12:15.600><c> it</c>
+
+00:12:15.769 --> 00:12:15.779 align:start position:0%
+error div text content and we'll set it
+ 
+
+00:12:15.779 --> 00:12:18.769 align:start position:0%
+error div text content and we'll set it
+to<00:12:16.019><c> the</c><00:12:16.260><c> actual</c><00:12:16.560><c> error</c><00:12:17.279><c> message</c><00:12:17.459><c> finally</c><00:12:18.420><c> we</c>
+
+00:12:18.769 --> 00:12:18.779 align:start position:0%
+to the actual error message finally we
+ 
+
+00:12:18.779 --> 00:12:21.470 align:start position:0%
+to the actual error message finally we
+need<00:12:18.899><c> to</c><00:12:19.140><c> append</c><00:12:19.620><c> this</c><00:12:20.160><c> div</c><00:12:20.399><c> element</c><00:12:20.640><c> to</c><00:12:21.240><c> the</c>
+
+00:12:21.470 --> 00:12:21.480 align:start position:0%
+need to append this div element to the
+ 
+
+00:12:21.480 --> 00:12:24.050 align:start position:0%
+need to append this div element to the
+parent<00:12:21.660><c> of</c><00:12:22.260><c> the</c><00:12:22.500><c> input</c><00:12:22.800><c> element</c><00:12:23.040><c> so</c><00:12:23.579><c> it</c><00:12:23.880><c> sort</c>
+
+00:12:24.050 --> 00:12:24.060 align:start position:0%
+parent of the input element so it sort
+ 
+
+00:12:24.060 --> 00:12:26.509 align:start position:0%
+parent of the input element so it sort
+of<00:12:24.120><c> gets</c><00:12:24.480><c> added</c><00:12:24.839><c> as</c><00:12:25.019><c> a</c><00:12:25.200><c> sibling</c><00:12:25.500><c> to</c><00:12:25.800><c> to</c><00:12:26.279><c> this</c>
+
+00:12:26.509 --> 00:12:26.519 align:start position:0%
+of gets added as a sibling to to this
+ 
+
+00:12:26.519 --> 00:12:29.090 align:start position:0%
+of gets added as a sibling to to this
+input<00:12:26.880><c> element</c><00:12:27.060><c> so</c><00:12:27.480><c> we'll</c><00:12:27.660><c> do</c><00:12:27.899><c> element</c><00:12:28.140><c> parent</c>
+
+00:12:29.090 --> 00:12:29.100 align:start position:0%
+input element so we'll do element parent
+ 
+
+00:12:29.100 --> 00:12:33.170 align:start position:0%
+input element so we'll do element parent
+node<00:12:30.060><c> append</c><00:12:30.899><c> error</c><00:12:31.860><c> div</c><00:12:32.040><c> I</c><00:12:32.579><c> know</c><00:12:32.700><c> that</c><00:12:32.940><c> this</c>
+
+00:12:33.170 --> 00:12:33.180 align:start position:0%
+node append error div I know that this
+ 
+
+00:12:33.180 --> 00:12:35.750 align:start position:0%
+node append error div I know that this
+may<00:12:33.360><c> not</c><00:12:33.540><c> work</c><00:12:33.779><c> or</c><00:12:34.079><c> look</c><00:12:34.320><c> bad</c><00:12:34.560><c> if</c><00:12:34.980><c> the</c><00:12:35.160><c> input</c><00:12:35.519><c> is</c>
+
+00:12:35.750 --> 00:12:35.760 align:start position:0%
+may not work or look bad if the input is
+ 
+
+00:12:35.760 --> 00:12:38.269 align:start position:0%
+may not work or look bad if the input is
+not<00:12:36.000><c> within</c><00:12:36.420><c> a</c><00:12:36.600><c> div</c><00:12:36.779><c> itself</c><00:12:37.200><c> but</c><00:12:37.740><c> we</c><00:12:38.040><c> are</c>
+
+00:12:38.269 --> 00:12:38.279 align:start position:0%
+not within a div itself but we are
+ 
+
+00:12:38.279 --> 00:12:40.310 align:start position:0%
+not within a div itself but we are
+assuming<00:12:38.640><c> a</c><00:12:38.880><c> standard</c><00:12:39.180><c> bootstrap</c><00:12:39.779><c> form</c><00:12:40.019><c> and</c>
+
+00:12:40.310 --> 00:12:40.320 align:start position:0%
+assuming a standard bootstrap form and
+ 
+
+00:12:40.320 --> 00:12:42.410 align:start position:0%
+assuming a standard bootstrap form and
+field<00:12:40.560><c> structure</c><00:12:41.220><c> of</c><00:12:41.519><c> course</c><00:12:41.700><c> you</c><00:12:42.120><c> can</c><00:12:42.240><c> adjust</c>
+
+00:12:42.410 --> 00:12:42.420 align:start position:0%
+field structure of course you can adjust
+ 
+
+00:12:42.420 --> 00:12:44.690 align:start position:0%
+field structure of course you can adjust
+it<00:12:42.839><c> to</c><00:12:42.959><c> your</c><00:12:43.139><c> needs</c><00:12:43.500><c> or</c><00:12:43.680><c> make</c><00:12:43.860><c> it</c><00:12:44.100><c> as</c><00:12:44.220><c> flexible</c>
+
+00:12:44.690 --> 00:12:44.700 align:start position:0%
+it to your needs or make it as flexible
+ 
+
+00:12:44.700 --> 00:12:47.210 align:start position:0%
+it to your needs or make it as flexible
+as<00:12:45.240><c> you</c><00:12:45.420><c> need</c><00:12:45.600><c> Let's</c><00:12:46.200><c> test</c><00:12:46.500><c> this</c><00:12:46.740><c> out</c><00:12:46.920><c> quick</c>
+
+00:12:47.210 --> 00:12:47.220 align:start position:0%
+as you need Let's test this out quick
+ 
+
+00:12:47.220 --> 00:12:49.490 align:start position:0%
+as you need Let's test this out quick
+let's<00:12:47.579><c> open</c><00:12:47.820><c> the</c><00:12:48.060><c> browser</c><00:12:48.420><c> refresh</c><00:12:48.959><c> the</c><00:12:49.139><c> page</c>
+
+00:12:49.490 --> 00:12:49.500 align:start position:0%
+let's open the browser refresh the page
+ 
+
+00:12:49.500 --> 00:12:52.009 align:start position:0%
+let's open the browser refresh the page
+let's<00:12:49.980><c> try</c><00:12:50.220><c> to</c><00:12:50.399><c> save</c><00:12:50.579><c> an</c><00:12:50.760><c> empty</c><00:12:51.120><c> category</c><00:12:51.540><c> and</c>
+
+00:12:52.009 --> 00:12:52.019 align:start position:0%
+let's try to save an empty category and
+ 
+
+00:12:52.019 --> 00:12:54.350 align:start position:0%
+let's try to save an empty category and
+as<00:12:52.200><c> you</c><00:12:52.380><c> can</c><00:12:52.560><c> see</c><00:12:52.680><c> the</c><00:12:53.160><c> error</c><00:12:53.519><c> message</c><00:12:53.700><c> is</c>
+
+00:12:54.350 --> 00:12:54.360 align:start position:0%
+as you can see the error message is
+ 
+
+00:12:54.360 --> 00:12:57.050 align:start position:0%
+as you can see the error message is
+appended<00:12:54.899><c> let's</c><00:12:55.320><c> click</c><00:12:55.680><c> the</c><00:12:55.860><c> save</c><00:12:56.040><c> again</c><00:12:56.519><c> and</c>
+
+00:12:57.050 --> 00:12:57.060 align:start position:0%
+appended let's click the save again and
+ 
+
+00:12:57.060 --> 00:12:59.269 align:start position:0%
+appended let's click the save again and
+it<00:12:57.300><c> adds</c><00:12:57.600><c> another</c><00:12:57.779><c> div</c><00:12:58.200><c> with</c><00:12:58.800><c> the</c><00:12:59.040><c> same</c>
+
+00:12:59.269 --> 00:12:59.279 align:start position:0%
+it adds another div with the same
+ 
+
+00:12:59.279 --> 00:13:01.430 align:start position:0%
+it adds another div with the same
+validation<00:13:00.060><c> error</c><00:13:00.480><c> message</c><00:13:00.660><c> which</c><00:13:01.079><c> is</c><00:13:01.200><c> not</c>
+
+00:13:01.430 --> 00:13:01.440 align:start position:0%
+validation error message which is not
+ 
+
+00:13:01.440 --> 00:13:04.250 align:start position:0%
+validation error message which is not
+that<00:13:01.680><c> great</c><00:13:01.920><c> also</c><00:13:02.760><c> what</c><00:13:03.000><c> if</c><00:13:03.120><c> user</c><00:13:03.600><c> fixes</c><00:13:04.079><c> the</c>
+
+00:13:04.250 --> 00:13:04.260 align:start position:0%
+that great also what if user fixes the
+ 
+
+00:13:04.260 --> 00:13:06.470 align:start position:0%
+that great also what if user fixes the
+mistake<00:13:04.620><c> and</c><00:13:04.920><c> clicks</c><00:13:05.279><c> the</c><00:13:05.459><c> button</c><00:13:05.880><c> currently</c>
+
+00:13:06.470 --> 00:13:06.480 align:start position:0%
+mistake and clicks the button currently
+ 
+
+00:13:06.480 --> 00:13:08.870 align:start position:0%
+mistake and clicks the button currently
+we<00:13:07.019><c> are</c><00:13:07.200><c> not</c><00:13:07.380><c> clearing</c><00:13:07.980><c> any</c><00:13:08.279><c> validation</c>
+
+00:13:08.870 --> 00:13:08.880 align:start position:0%
+we are not clearing any validation
+ 
+
+00:13:08.880 --> 00:13:10.970 align:start position:0%
+we are not clearing any validation
+errors<00:13:09.420><c> so</c><00:13:09.660><c> for</c><00:13:09.839><c> example</c><00:13:10.079><c> if</c><00:13:10.320><c> I</c><00:13:10.500><c> put</c><00:13:10.620><c> in</c><00:13:10.800><c> the</c>
+
+00:13:10.970 --> 00:13:10.980 align:start position:0%
+errors so for example if I put in the
+ 
+
+00:13:10.980 --> 00:13:13.550 align:start position:0%
+errors so for example if I put in the
+name<00:13:11.100><c> of</c><00:13:11.339><c> the</c><00:13:11.459><c> category</c><00:13:11.880><c> and</c><00:13:12.300><c> click</c><00:13:12.720><c> save</c><00:13:12.959><c> the</c>
+
+00:13:13.550 --> 00:13:13.560 align:start position:0%
+name of the category and click save the
+ 
+
+00:13:13.560 --> 00:13:16.550 align:start position:0%
+name of the category and click save the
+model<00:13:13.680><c> is</c><00:13:14.040><c> closed</c><00:13:14.579><c> but</c><00:13:15.060><c> if</c><00:13:15.360><c> we</c><00:13:15.480><c> reopen</c><00:13:16.019><c> it</c><00:13:16.139><c> it</c>
+
+00:13:16.550 --> 00:13:16.560 align:start position:0%
+model is closed but if we reopen it it
+ 
+
+00:13:16.560 --> 00:13:18.829 align:start position:0%
+model is closed but if we reopen it it
+still<00:13:16.800><c> has</c><00:13:17.160><c> that</c><00:13:17.519><c> red</c><00:13:17.760><c> border</c><00:13:18.240><c> and</c><00:13:18.600><c> still</c>
+
+00:13:18.829 --> 00:13:18.839 align:start position:0%
+still has that red border and still
+ 
+
+00:13:18.839 --> 00:13:20.870 align:start position:0%
+still has that red border and still
+contains<00:13:19.380><c> the</c><00:13:19.560><c> validation</c><00:13:20.040><c> errors</c><00:13:20.459><c> so</c><00:13:20.760><c> we</c>
+
+00:13:20.870 --> 00:13:20.880 align:start position:0%
+contains the validation errors so we
+ 
+
+00:13:20.880 --> 00:13:23.030 align:start position:0%
+contains the validation errors so we
+need<00:13:21.060><c> to</c><00:13:21.180><c> clear</c><00:13:21.360><c> the</c><00:13:21.720><c> validation</c><00:13:22.200><c> errors</c><00:13:22.680><c> we</c>
+
+00:13:23.030 --> 00:13:23.040 align:start position:0%
+need to clear the validation errors we
+ 
+
+00:13:23.040 --> 00:13:25.370 align:start position:0%
+need to clear the validation errors we
+can<00:13:23.220><c> create</c><00:13:23.459><c> a</c><00:13:23.940><c> new</c><00:13:24.060><c> function</c><00:13:24.480><c> called</c><00:13:25.079><c> clear</c>
+
+00:13:25.370 --> 00:13:25.380 align:start position:0%
+can create a new function called clear
+ 
+
+00:13:25.380 --> 00:13:27.829 align:start position:0%
+can create a new function called clear
+value<00:13:25.740><c> Foundation</c><00:13:26.279><c> errors</c><00:13:26.880><c> here</c><00:13:27.120><c> so</c><00:13:27.360><c> let's</c><00:13:27.600><c> do</c>
+
+00:13:27.829 --> 00:13:27.839 align:start position:0%
+value Foundation errors here so let's do
+ 
+
+00:13:27.839 --> 00:13:31.850 align:start position:0%
+value Foundation errors here so let's do
+function<00:13:28.440><c> clear</c><00:13:29.300><c> validation</c><00:13:30.320><c> errors</c><00:13:31.320><c> and</c>
+
+00:13:31.850 --> 00:13:31.860 align:start position:0%
+function clear validation errors and
+ 
+
+00:13:31.860 --> 00:13:34.610 align:start position:0%
+function clear validation errors and
+this<00:13:31.980><c> will</c><00:13:32.160><c> accept</c><00:13:32.399><c> the</c><00:13:32.940><c> Dom</c><00:13:33.180><c> element</c><00:13:33.540><c> as</c><00:13:34.320><c> an</c>
+
+00:13:34.610 --> 00:13:34.620 align:start position:0%
+this will accept the Dom element as an
+ 
+
+00:13:34.620 --> 00:13:36.829 align:start position:0%
+this will accept the Dom element as an
+argument<00:13:34.920><c> because</c><00:13:35.459><c> we</c><00:13:35.820><c> can</c><00:13:35.940><c> use</c><00:13:36.240><c> that</c><00:13:36.540><c> element</c>
+
+00:13:36.829 --> 00:13:36.839 align:start position:0%
+argument because we can use that element
+ 
+
+00:13:36.839 --> 00:13:39.949 align:start position:0%
+argument because we can use that element
+to<00:13:37.440><c> find</c><00:13:37.620><c> all</c><00:13:38.100><c> the</c><00:13:38.279><c> elements</c><00:13:38.760><c> that</c><00:13:39.180><c> contain</c><00:13:39.600><c> is</c>
+
+00:13:39.949 --> 00:13:39.959 align:start position:0%
+to find all the elements that contain is
+ 
+
+00:13:39.959 --> 00:13:42.410 align:start position:0%
+to find all the elements that contain is
+valid<00:13:40.440><c> class</c><00:13:40.800><c> and</c><00:13:41.339><c> all</c><00:13:41.519><c> the</c><00:13:41.700><c> elements</c><00:13:42.120><c> that</c>
+
+00:13:42.410 --> 00:13:42.420 align:start position:0%
+valid class and all the elements that
+ 
+
+00:13:42.420 --> 00:13:45.170 align:start position:0%
+valid class and all the elements that
+have<00:13:42.600><c> invalid</c><00:13:43.260><c> feedback</c><00:13:43.800><c> class</c><00:13:44.160><c> so</c><00:13:44.639><c> we</c><00:13:44.760><c> can</c><00:13:44.940><c> do</c>
+
+00:13:45.170 --> 00:13:45.180 align:start position:0%
+have invalid feedback class so we can do
+ 
+
+00:13:45.180 --> 00:13:49.069 align:start position:0%
+have invalid feedback class so we can do
+Dom<00:13:45.600><c> element</c><00:13:46.160><c> query</c><00:13:47.160><c> selector</c><00:13:47.700><c> is</c><00:13:48.360><c> invalid</c>
+
+00:13:49.069 --> 00:13:49.079 align:start position:0%
+Dom element query selector is invalid
+ 
+
+00:13:49.079 --> 00:13:52.490 align:start position:0%
+Dom element query selector is invalid
+and<00:13:49.680><c> we'll</c><00:13:49.800><c> do</c><00:13:50.040><c> for</c><00:13:50.459><c> each</c><00:13:50.880><c> function</c><00:13:51.839><c> element</c>
+
+00:13:52.490 --> 00:13:52.500 align:start position:0%
+and we'll do for each function element
+ 
+
+00:13:52.500 --> 00:13:55.310 align:start position:0%
+and we'll do for each function element
+and<00:13:53.220><c> for</c><00:13:53.459><c> each</c><00:13:53.639><c> element</c><00:13:53.880><c> we</c><00:13:54.360><c> can</c><00:13:54.480><c> remove</c><00:13:54.779><c> the</c>
+
+00:13:55.310 --> 00:13:55.320 align:start position:0%
+and for each element we can remove the
+ 
+
+00:13:55.320 --> 00:13:57.889 align:start position:0%
+and for each element we can remove the
+easy<00:13:55.500><c> invalid</c><00:13:56.160><c> class</c><00:13:56.459><c> then</c><00:13:57.060><c> we</c><00:13:57.300><c> also</c><00:13:57.480><c> need</c><00:13:57.660><c> to</c>
+
+00:13:57.889 --> 00:13:57.899 align:start position:0%
+easy invalid class then we also need to
+ 
+
+00:13:57.899 --> 00:14:00.110 align:start position:0%
+easy invalid class then we also need to
+remove<00:13:58.079><c> the</c><00:13:58.500><c> invalid</c><00:13:58.980><c> feedback</c><00:13:59.459><c> Elements</c>
+
+00:14:00.110 --> 00:14:00.120 align:start position:0%
+remove the invalid feedback Elements
+ 
+
+00:14:00.120 --> 00:14:01.970 align:start position:0%
+remove the invalid feedback Elements
+which<00:14:00.360><c> contain</c><00:14:00.779><c> the</c><00:14:01.079><c> validation</c><00:14:01.560><c> error</c>
+
+00:14:01.970 --> 00:14:01.980 align:start position:0%
+which contain the validation error
+ 
+
+00:14:01.980 --> 00:14:03.889 align:start position:0%
+which contain the validation error
+messages<00:14:02.100><c> so</c><00:14:02.579><c> we</c><00:14:02.760><c> can</c><00:14:02.880><c> do</c><00:14:03.060><c> element</c><00:14:03.300><c> parent</c>
+
+00:14:03.889 --> 00:14:03.899 align:start position:0%
+messages so we can do element parent
+ 
+
+00:14:03.899 --> 00:14:07.490 align:start position:0%
+messages so we can do element parent
+node<00:14:04.519><c> query</c><00:14:05.519><c> selector</c><00:14:06.000><c> all</c><00:14:06.420><c> and</c><00:14:07.260><c> actually</c>
+
+00:14:07.490 --> 00:14:07.500 align:start position:0%
+node query selector all and actually
+ 
+
+00:14:07.500 --> 00:14:09.710 align:start position:0%
+node query selector all and actually
+this<00:14:07.920><c> should</c><00:14:08.160><c> be</c><00:14:08.279><c> query</c><00:14:08.760><c> selector</c><00:14:09.180><c> all</c><00:14:09.480><c> as</c>
+
+00:14:09.710 --> 00:14:09.720 align:start position:0%
+this should be query selector all as
+ 
+
+00:14:09.720 --> 00:14:11.449 align:start position:0%
+this should be query selector all as
+well<00:14:09.839><c> because</c><00:14:10.139><c> query</c><00:14:10.560><c> selector</c><00:14:10.980><c> will</c><00:14:11.279><c> just</c>
+
+00:14:11.449 --> 00:14:11.459 align:start position:0%
+well because query selector will just
+ 
+
+00:14:11.459 --> 00:14:14.030 align:start position:0%
+well because query selector will just
+select<00:14:11.880><c> the</c><00:14:12.300><c> first</c><00:14:12.480><c> one</c><00:14:12.720><c> and</c><00:14:13.320><c> we'll</c><00:14:13.500><c> look</c><00:14:13.740><c> for</c>
+
+00:14:14.030 --> 00:14:14.040 align:start position:0%
+select the first one and we'll look for
+ 
+
+00:14:14.040 --> 00:14:16.430 align:start position:0%
+select the first one and we'll look for
+the<00:14:14.339><c> elements</c><00:14:14.760><c> with</c><00:14:15.000><c> invalid</c><00:14:15.600><c> feedback</c><00:14:16.079><c> class</c>
+
+00:14:16.430 --> 00:14:16.440 align:start position:0%
+the elements with invalid feedback class
+ 
+
+00:14:16.440 --> 00:14:18.650 align:start position:0%
+the elements with invalid feedback class
+and<00:14:17.040><c> then</c><00:14:17.160><c> for</c><00:14:17.399><c> each</c><00:14:17.700><c> element</c><00:14:17.940><c> that</c><00:14:18.480><c> we'll</c>
+
+00:14:18.650 --> 00:14:18.660 align:start position:0%
+and then for each element that we'll
+ 
+
+00:14:18.660 --> 00:14:21.350 align:start position:0%
+and then for each element that we'll
+look<00:14:18.899><c> through</c><00:14:19.139><c> we'll</c><00:14:19.680><c> simply</c><00:14:20.100><c> call</c><00:14:20.639><c> the</c>
+
+00:14:21.350 --> 00:14:21.360 align:start position:0%
+look through we'll simply call the
+ 
+
+00:14:21.360 --> 00:14:23.629 align:start position:0%
+look through we'll simply call the
+remove<00:14:21.600><c> function</c><00:14:22.380><c> on</c><00:14:22.620><c> it</c><00:14:22.800><c> to</c><00:14:23.100><c> remove</c><00:14:23.279><c> that</c>
+
+00:14:23.629 --> 00:14:23.639 align:start position:0%
+remove function on it to remove that
+ 
+
+00:14:23.639 --> 00:14:25.670 align:start position:0%
+remove function on it to remove that
+element<00:14:23.820><c> then</c><00:14:24.660><c> let's</c><00:14:24.839><c> call</c><00:14:25.139><c> this</c><00:14:25.380><c> function</c>
+
+00:14:25.670 --> 00:14:25.680 align:start position:0%
+element then let's call this function
+ 
+
+00:14:25.680 --> 00:14:28.490 align:start position:0%
+element then let's call this function
+and<00:14:26.100><c> right</c><00:14:26.399><c> on</c><00:14:26.639><c> top</c><00:14:26.820><c> here</c><00:14:27.180><c> and</c><00:14:27.660><c> before</c><00:14:27.899><c> we</c><00:14:28.200><c> call</c>
+
+00:14:28.490 --> 00:14:28.500 align:start position:0%
+and right on top here and before we call
+ 
+
+00:14:28.500 --> 00:14:30.829 align:start position:0%
+and right on top here and before we call
+it<00:14:28.680><c> we</c><00:14:29.160><c> need</c><00:14:29.279><c> to</c><00:14:29.519><c> check</c><00:14:29.760><c> if</c><00:14:30.180><c> the</c><00:14:30.360><c> Dom</c><00:14:30.480><c> element</c>
+
+00:14:30.829 --> 00:14:30.839 align:start position:0%
+it we need to check if the Dom element
+ 
+
+00:14:30.839 --> 00:14:33.170 align:start position:0%
+it we need to check if the Dom element
+is<00:14:31.260><c> actually</c><00:14:31.560><c> set</c><00:14:31.860><c> because</c><00:14:32.279><c> remember</c><00:14:32.700><c> by</c>
+
+00:14:33.170 --> 00:14:33.180 align:start position:0%
+is actually set because remember by
+ 
+
+00:14:33.180 --> 00:14:35.509 align:start position:0%
+is actually set because remember by
+default<00:14:33.540><c> it's</c><00:14:33.839><c> set</c><00:14:34.139><c> to</c><00:14:34.380><c> null</c><00:14:34.800><c> so</c><00:14:35.040><c> we</c><00:14:35.279><c> need</c><00:14:35.399><c> to</c>
+
+00:14:35.509 --> 00:14:35.519 align:start position:0%
+default it's set to null so we need to
+ 
+
+00:14:35.519 --> 00:14:37.129 align:start position:0%
+default it's set to null so we need to
+make<00:14:35.639><c> sure</c><00:14:35.820><c> that</c><00:14:36.180><c> we</c><00:14:36.420><c> actually</c><00:14:36.600><c> have</c>
+
+00:14:37.129 --> 00:14:37.139 align:start position:0%
+make sure that we actually have
+ 
+
+00:14:37.139 --> 00:14:39.170 align:start position:0%
+make sure that we actually have
+something<00:14:37.560><c> in</c><00:14:37.980><c> this</c><00:14:38.100><c> variable</c><00:14:38.459><c> before</c><00:14:38.940><c> we</c>
+
+00:14:39.170 --> 00:14:39.180 align:start position:0%
+something in this variable before we
+ 
+
+00:14:39.180 --> 00:14:41.210 align:start position:0%
+something in this variable before we
+call<00:14:39.480><c> this</c><00:14:39.720><c> function</c><00:14:40.139><c> Let's</c><00:14:40.500><c> test</c><00:14:40.800><c> this</c><00:14:41.040><c> out</c>
+
+00:14:41.210 --> 00:14:41.220 align:start position:0%
+call this function Let's test this out
+ 
+
+00:14:41.220 --> 00:14:43.610 align:start position:0%
+call this function Let's test this out
+quick<00:14:41.519><c> let's</c><00:14:41.820><c> refresh</c><00:14:42.360><c> the</c><00:14:42.540><c> page</c><00:14:42.839><c> let's</c><00:14:43.320><c> try</c>
+
+00:14:43.610 --> 00:14:43.620 align:start position:0%
+quick let's refresh the page let's try
+ 
+
+00:14:43.620 --> 00:14:46.310 align:start position:0%
+quick let's refresh the page let's try
+to<00:14:43.800><c> save</c><00:14:44.160><c> an</c><00:14:44.459><c> empty</c><00:14:44.760><c> category</c><00:14:45.300><c> let's</c><00:14:45.899><c> try</c><00:14:46.139><c> to</c>
+
+00:14:46.310 --> 00:14:46.320 align:start position:0%
+to save an empty category let's try to
+ 
+
+00:14:46.320 --> 00:14:48.650 align:start position:0%
+to save an empty category let's try to
+save<00:14:46.500><c> it</c><00:14:46.740><c> again</c><00:14:46.920><c> multiple</c><00:14:47.639><c> times</c><00:14:47.880><c> and</c><00:14:48.360><c> as</c><00:14:48.480><c> you</c>
+
+00:14:48.650 --> 00:14:48.660 align:start position:0%
+save it again multiple times and as you
+ 
+
+00:14:48.660 --> 00:14:50.629 align:start position:0%
+save it again multiple times and as you
+can<00:14:48.779><c> see</c><00:14:48.899><c> only</c><00:14:49.199><c> one</c><00:14:49.500><c> instance</c><00:14:49.920><c> of</c><00:14:50.160><c> the</c><00:14:50.339><c> error</c>
+
+00:14:50.629 --> 00:14:50.639 align:start position:0%
+can see only one instance of the error
+ 
+
+00:14:50.639 --> 00:14:52.730 align:start position:0%
+can see only one instance of the error
+messages<00:14:50.760><c> are</c><00:14:51.300><c> displayed</c><00:14:51.720><c> let's</c><00:14:52.079><c> try</c><00:14:52.380><c> to</c><00:14:52.500><c> save</c>
+
+00:14:52.730 --> 00:14:52.740 align:start position:0%
+messages are displayed let's try to save
+ 
+
+00:14:52.740 --> 00:14:55.069 align:start position:0%
+messages are displayed let's try to save
+a<00:14:52.980><c> valid</c><00:14:53.279><c> category</c><00:14:53.760><c> name</c><00:14:54.060><c> here</c><00:14:54.420><c> and</c><00:14:54.899><c> then</c>
+
+00:14:55.069 --> 00:14:55.079 align:start position:0%
+a valid category name here and then
+ 
+
+00:14:55.079 --> 00:14:57.530 align:start position:0%
+a valid category name here and then
+reopen<00:14:55.680><c> it</c><00:14:55.800><c> and</c><00:14:56.040><c> as</c><00:14:56.220><c> you</c><00:14:56.339><c> can</c><00:14:56.519><c> see</c><00:14:56.699><c> the</c><00:14:57.180><c> errors</c>
+
+00:14:57.530 --> 00:14:57.540 align:start position:0%
+reopen it and as you can see the errors
+ 
+
+00:14:57.540 --> 00:15:00.110 align:start position:0%
+reopen it and as you can see the errors
+are<00:14:57.899><c> gone</c><00:14:58.139><c> alright</c><00:14:58.860><c> so</c><00:14:59.160><c> before</c><00:14:59.339><c> we</c><00:14:59.639><c> wrap</c><00:14:59.940><c> this</c>
+
+00:15:00.110 --> 00:15:00.120 align:start position:0%
+are gone alright so before we wrap this
+ 
+
+00:15:00.120 --> 00:15:02.389 align:start position:0%
+are gone alright so before we wrap this
+up<00:15:00.240><c> I</c><00:15:00.600><c> want</c><00:15:00.720><c> to</c><00:15:00.899><c> convert</c><00:15:01.440><c> the</c><00:15:01.620><c> delete</c><00:15:01.800><c> action</c>
+
+00:15:02.389 --> 00:15:02.399 align:start position:0%
+up I want to convert the delete action
+ 
+
+00:15:02.399 --> 00:15:05.509 align:start position:0%
+up I want to convert the delete action
+to<00:15:02.760><c> use</c><00:15:03.000><c> Ajax</c><00:15:03.660><c> as</c><00:15:04.139><c> well</c><00:15:04.260><c> because</c><00:15:04.680><c> right</c><00:15:05.040><c> now</c><00:15:05.220><c> it</c>
+
+00:15:05.509 --> 00:15:05.519 align:start position:0%
+to use Ajax as well because right now it
+ 
+
+00:15:05.519 --> 00:15:08.569 align:start position:0%
+to use Ajax as well because right now it
+submits<00:15:06.120><c> the</c><00:15:06.360><c> form</c><00:15:06.540><c> if</c><00:15:07.199><c> we</c><00:15:07.380><c> open</c><00:15:07.560><c> the</c><00:15:07.980><c> index</c>
+
+00:15:08.569 --> 00:15:08.579 align:start position:0%
+submits the form if we open the index
+ 
+
+00:15:08.579 --> 00:15:11.329 align:start position:0%
+submits the form if we open the index
+template<00:15:09.060><c> of</c><00:15:09.300><c> the</c><00:15:09.600><c> categories</c><00:15:10.199><c> page</c><00:15:10.680><c> we</c><00:15:11.160><c> see</c>
+
+00:15:11.329 --> 00:15:11.339 align:start position:0%
+template of the categories page we see
+ 
+
+00:15:11.339 --> 00:15:13.910 align:start position:0%
+template of the categories page we see
+that<00:15:11.579><c> we</c><00:15:11.820><c> have</c><00:15:12.060><c> this</c><00:15:12.420><c> form</c><00:15:12.720><c> with</c><00:15:13.380><c> the</c><00:15:13.560><c> submit</c>
+
+00:15:13.910 --> 00:15:13.920 align:start position:0%
+that we have this form with the submit
+ 
+
+00:15:13.920 --> 00:15:16.189 align:start position:0%
+that we have this form with the submit
+button<00:15:14.339><c> so</c><00:15:14.699><c> instead</c><00:15:15.060><c> of</c><00:15:15.180><c> this</c><00:15:15.420><c> I'm</c><00:15:15.839><c> simply</c>
+
+00:15:16.189 --> 00:15:16.199 align:start position:0%
+button so instead of this I'm simply
+ 
+
+00:15:16.199 --> 00:15:18.590 align:start position:0%
+button so instead of this I'm simply
+going<00:15:16.380><c> to</c><00:15:16.620><c> duplicate</c><00:15:17.220><c> this</c><00:15:17.639><c> right</c><00:15:17.880><c> here</c><00:15:18.180><c> and</c>
+
+00:15:18.590 --> 00:15:18.600 align:start position:0%
+going to duplicate this right here and
+ 
+
+00:15:18.600 --> 00:15:20.750 align:start position:0%
+going to duplicate this right here and
+we'll<00:15:18.779><c> change</c><00:15:19.079><c> this</c><00:15:19.440><c> to</c><00:15:19.680><c> delete</c><00:15:19.980><c> category</c>
+
+00:15:20.750 --> 00:15:20.760 align:start position:0%
+we'll change this to delete category
+ 
+
+00:15:20.760 --> 00:15:24.350 align:start position:0%
+we'll change this to delete category
+button<00:15:21.240><c> and</c><00:15:21.720><c> we'll</c><00:15:21.959><c> change</c><00:15:22.380><c> the</c><00:15:22.980><c> icon</c><00:15:23.639><c> to</c><00:15:24.060><c> this</c>
+
+00:15:24.350 --> 00:15:24.360 align:start position:0%
+button and we'll change the icon to this
+ 
+
+00:15:24.360 --> 00:15:26.870 align:start position:0%
+button and we'll change the icon to this
+and<00:15:24.779><c> we</c><00:15:24.959><c> can</c><00:15:25.079><c> get</c><00:15:25.260><c> rid</c><00:15:25.380><c> of</c><00:15:25.620><c> this</c><00:15:26.100><c> form</c><00:15:26.399><c> then</c>
+
+00:15:26.870 --> 00:15:26.880 align:start position:0%
+and we can get rid of this form then
+ 
+
+00:15:26.880 --> 00:15:29.329 align:start position:0%
+and we can get rid of this form then
+within<00:15:27.360><c> the</c><00:15:27.620><c> categories.js</c><00:15:28.620><c> file</c><00:15:28.980><c> let's</c>
+
+00:15:29.329 --> 00:15:29.339 align:start position:0%
+within the categories.js file let's
+ 
+
+00:15:29.339 --> 00:15:31.910 align:start position:0%
+within the categories.js file let's
+duplicate<00:15:30.000><c> this</c><00:15:30.540><c> event</c><00:15:30.779><c> listener</c><00:15:31.380><c> change</c>
+
+00:15:31.910 --> 00:15:31.920 align:start position:0%
+duplicate this event listener change
+ 
+
+00:15:31.920 --> 00:15:35.030 align:start position:0%
+duplicate this event listener change
+this<00:15:32.279><c> to</c><00:15:32.579><c> delete</c><00:15:32.959><c> category</c><00:15:33.959><c> button</c><00:15:34.440><c> and</c>
+
+00:15:35.030 --> 00:15:35.040 align:start position:0%
+this to delete category button and
+ 
+
+00:15:35.040 --> 00:15:37.790 align:start position:0%
+this to delete category button and
+instead<00:15:35.399><c> of</c><00:15:35.459><c> passing</c><00:15:36.060><c> the</c><00:15:36.420><c> name</c><00:15:36.660><c> as</c><00:15:37.199><c> the</c><00:15:37.440><c> data</c>
+
+00:15:37.790 --> 00:15:37.800 align:start position:0%
+instead of passing the name as the data
+ 
+
+00:15:37.800 --> 00:15:40.610 align:start position:0%
+instead of passing the name as the data
+we<00:15:38.040><c> need</c><00:15:38.160><c> to</c><00:15:38.399><c> pass</c><00:15:38.699><c> the</c><00:15:39.240><c> method</c><00:15:39.720><c> to</c><00:15:40.199><c> indicate</c>
+
+00:15:40.610 --> 00:15:40.620 align:start position:0%
+we need to pass the method to indicate
+ 
+
+00:15:40.620 --> 00:15:42.829 align:start position:0%
+we need to pass the method to indicate
+that<00:15:40.980><c> it's</c><00:15:41.100><c> a</c><00:15:41.220><c> delayed</c><00:15:41.639><c> request</c><00:15:42.000><c> the</c><00:15:42.540><c> thing</c><00:15:42.720><c> is</c>
+
+00:15:42.829 --> 00:15:42.839 align:start position:0%
+that it's a delayed request the thing is
+ 
+
+00:15:42.839 --> 00:15:44.629 align:start position:0%
+that it's a delayed request the thing is
+I<00:15:43.139><c> don't</c><00:15:43.260><c> want</c><00:15:43.380><c> to</c><00:15:43.500><c> do</c><00:15:43.680><c> this</c><00:15:43.920><c> every</c><00:15:44.279><c> single</c>
+
+00:15:44.629 --> 00:15:44.639 align:start position:0%
+I don't want to do this every single
+ 
+
+00:15:44.639 --> 00:15:46.970 align:start position:0%
+I don't want to do this every single
+time<00:15:44.880><c> I</c><00:15:45.180><c> want</c><00:15:45.300><c> to</c><00:15:45.480><c> have</c><00:15:45.660><c> a</c><00:15:45.839><c> delete</c><00:15:46.019><c> request</c><00:15:46.560><c> so</c>
+
+00:15:46.970 --> 00:15:46.980 align:start position:0%
+time I want to have a delete request so
+ 
+
+00:15:46.980 --> 00:15:49.670 align:start position:0%
+time I want to have a delete request so
+why<00:15:47.279><c> don't</c><00:15:47.519><c> we</c><00:15:47.699><c> have</c><00:15:48.120><c> this</c><00:15:48.420><c> handling</c><00:15:48.839><c> within</c>
+
+00:15:49.670 --> 00:15:49.680 align:start position:0%
+why don't we have this handling within
+ 
+
+00:15:49.680 --> 00:15:52.370 align:start position:0%
+why don't we have this handling within
+the<00:15:50.060><c> ajax.js</c><00:15:51.060><c> file</c><00:15:51.420><c> and</c><00:15:51.660><c> instead</c><00:15:52.019><c> why</c><00:15:52.199><c> don't</c>
+
+00:15:52.370 --> 00:15:52.380 align:start position:0%
+the ajax.js file and instead why don't
+ 
+
+00:15:52.380 --> 00:15:53.990 align:start position:0%
+the ajax.js file and instead why don't
+we<00:15:52.560><c> just</c><00:15:52.680><c> have</c><00:15:52.920><c> another</c><00:15:53.160><c> function</c><00:15:53.699><c> here</c>
+
+00:15:53.990 --> 00:15:54.000 align:start position:0%
+we just have another function here
+ 
+
+00:15:54.000 --> 00:15:55.970 align:start position:0%
+we just have another function here
+instead<00:15:54.480><c> of</c><00:15:54.600><c> post</c><00:15:54.839><c> maybe</c><00:15:55.139><c> I</c><00:15:55.440><c> have</c><00:15:55.620><c> a</c><00:15:55.860><c> delete</c>
+
+00:15:55.970 --> 00:15:55.980 align:start position:0%
+instead of post maybe I have a delete
+ 
+
+00:15:55.980 --> 00:15:58.790 align:start position:0%
+instead of post maybe I have a delete
+function<00:15:56.519><c> now</c><00:15:57.000><c> the</c><00:15:57.240><c> delete</c><00:15:57.360><c> is</c><00:15:57.959><c> a</c><00:15:58.199><c> reserved</c>
+
+00:15:58.790 --> 00:15:58.800 align:start position:0%
+function now the delete is a reserved
+ 
+
+00:15:58.800 --> 00:16:00.829 align:start position:0%
+function now the delete is a reserved
+keyword<00:15:59.160><c> so</c><00:15:59.459><c> we'll</c><00:15:59.639><c> just</c><00:15:59.880><c> use</c><00:16:00.120><c> the</c><00:16:00.360><c> short</c><00:16:00.540><c> name</c>
+
+00:16:00.829 --> 00:16:00.839 align:start position:0%
+keyword so we'll just use the short name
+ 
+
+00:16:00.839 --> 00:16:03.290 align:start position:0%
+keyword so we'll just use the short name
+for<00:16:01.260><c> the</c><00:16:01.440><c> delete</c><00:16:01.620><c> let's</c><00:16:02.399><c> get</c><00:16:02.639><c> rid</c><00:16:02.820><c> of</c><00:16:03.000><c> this</c>
+
+00:16:03.290 --> 00:16:03.300 align:start position:0%
+for the delete let's get rid of this
+ 
+
+00:16:03.300 --> 00:16:05.810 align:start position:0%
+for the delete let's get rid of this
+because<00:16:03.540><c> this</c><00:16:04.019><c> will</c><00:16:04.139><c> be</c><00:16:04.320><c> handled</c><00:16:04.740><c> by</c><00:16:05.220><c> the</c><00:16:05.399><c> Ajax</c>
+
+00:16:05.810 --> 00:16:05.820 align:start position:0%
+because this will be handled by the Ajax
+ 
+
+00:16:05.820 --> 00:16:08.629 align:start position:0%
+because this will be handled by the Ajax
+function<00:16:06.300><c> and</c><00:16:06.839><c> we</c><00:16:07.139><c> also</c><00:16:07.440><c> don't</c><00:16:07.680><c> need</c><00:16:08.040><c> this</c>
+
+00:16:08.629 --> 00:16:08.639 align:start position:0%
+function and we also don't need this
+ 
+
+00:16:08.639 --> 00:16:10.670 align:start position:0%
+function and we also don't need this
+specific<00:16:09.000><c> element</c><00:16:09.420><c> and</c><00:16:10.019><c> I</c><00:16:10.199><c> don't</c><00:16:10.320><c> think</c><00:16:10.500><c> we</c>
+
+00:16:10.670 --> 00:16:10.680 align:start position:0%
+specific element and I don't think we
+ 
+
+00:16:10.680 --> 00:16:12.949 align:start position:0%
+specific element and I don't think we
+need<00:16:10.860><c> this</c><00:16:11.160><c> then</c><00:16:11.459><c> call</c><00:16:11.760><c> here</c><00:16:12.120><c> as</c><00:16:12.300><c> well</c><00:16:12.480><c> so</c><00:16:12.779><c> we</c>
+
+00:16:12.949 --> 00:16:12.959 align:start position:0%
+need this then call here as well so we
+ 
+
+00:16:12.959 --> 00:16:15.170 align:start position:0%
+need this then call here as well so we
+can<00:16:13.079><c> get</c><00:16:13.260><c> rid</c><00:16:13.440><c> of</c><00:16:13.620><c> that</c><00:16:13.800><c> now</c><00:16:14.339><c> we</c><00:16:14.579><c> can</c><00:16:14.699><c> also</c><00:16:14.940><c> add</c>
+
+00:16:15.170 --> 00:16:15.180 align:start position:0%
+can get rid of that now we can also add
+ 
+
+00:16:15.180 --> 00:16:18.050 align:start position:0%
+can get rid of that now we can also add
+some<00:16:15.420><c> kind</c><00:16:15.540><c> of</c><00:16:15.660><c> confirmation</c><00:16:16.260><c> to</c><00:16:16.800><c> ask</c><00:16:17.040><c> user</c><00:16:17.699><c> if</c>
+
+00:16:18.050 --> 00:16:18.060 align:start position:0%
+some kind of confirmation to ask user if
+ 
+
+00:16:18.060 --> 00:16:19.730 align:start position:0%
+some kind of confirmation to ask user if
+they're<00:16:18.240><c> sure</c><00:16:18.600><c> that</c><00:16:19.019><c> they</c><00:16:19.199><c> want</c><00:16:19.380><c> to</c><00:16:19.500><c> delete</c>
+
+00:16:19.730 --> 00:16:19.740 align:start position:0%
+they're sure that they want to delete
+ 
+
+00:16:19.740 --> 00:16:21.650 align:start position:0%
+they're sure that they want to delete
+this<00:16:20.339><c> category</c><00:16:20.760><c> so</c><00:16:21.000><c> we</c><00:16:21.180><c> can</c><00:16:21.300><c> do</c><00:16:21.480><c> something</c>
+
+00:16:21.650 --> 00:16:21.660 align:start position:0%
+this category so we can do something
+ 
+
+00:16:21.660 --> 00:16:25.009 align:start position:0%
+this category so we can do something
+like<00:16:21.959><c> confirm</c><00:16:22.620><c> are</c><00:16:23.459><c> you</c><00:16:23.639><c> sure</c><00:16:23.940><c> you</c><00:16:24.600><c> want</c><00:16:24.899><c> to</c>
+
+00:16:25.009 --> 00:16:25.019 align:start position:0%
+like confirm are you sure you want to
+ 
+
+00:16:25.019 --> 00:16:28.069 align:start position:0%
+like confirm are you sure you want to
+delete<00:16:25.740><c> this</c><00:16:26.399><c> category</c><00:16:26.940><c> and</c><00:16:27.420><c> if</c><00:16:27.600><c> they</c><00:16:27.779><c> click</c>
+
+00:16:28.069 --> 00:16:28.079 align:start position:0%
+delete this category and if they click
+ 
+
+00:16:28.079 --> 00:16:30.590 align:start position:0%
+delete this category and if they click
+yes<00:16:28.260><c> only</c><00:16:28.920><c> then</c><00:16:29.399><c> we'll</c><00:16:29.820><c> make</c><00:16:30.060><c> the</c><00:16:30.420><c> delete</c>
+
+00:16:30.590 --> 00:16:30.600 align:start position:0%
+yes only then we'll make the delete
+ 
+
+00:16:30.600 --> 00:16:32.930 align:start position:0%
+yes only then we'll make the delete
+request<00:16:31.199><c> now</c><00:16:31.500><c> we</c><00:16:31.800><c> need</c><00:16:31.920><c> to</c><00:16:32.160><c> import</c><00:16:32.399><c> this</c>
+
+00:16:32.930 --> 00:16:32.940 align:start position:0%
+request now we need to import this
+ 
+
+00:16:32.940 --> 00:16:35.689 align:start position:0%
+request now we need to import this
+delete<00:16:33.180><c> in</c><00:16:33.959><c> here</c><00:16:34.260><c> the</c><00:16:34.680><c> same</c><00:16:34.860><c> way</c><00:16:34.980><c> we</c><00:16:35.220><c> imported</c>
+
+00:16:35.689 --> 00:16:35.699 align:start position:0%
+delete in here the same way we imported
+ 
+
+00:16:35.699 --> 00:16:38.569 align:start position:0%
+delete in here the same way we imported
+get<00:16:36.180><c> and</c><00:16:36.420><c> post</c><00:16:36.660><c> and</c><00:16:37.139><c> we</c><00:16:37.380><c> need</c><00:16:37.500><c> to</c><00:16:37.740><c> create</c><00:16:38.040><c> this</c>
+
+00:16:38.569 --> 00:16:38.579 align:start position:0%
+get and post and we need to create this
+ 
+
+00:16:38.579 --> 00:16:40.850 align:start position:0%
+get and post and we need to create this
+function<00:16:38.880><c> so</c><00:16:39.120><c> let's</c><00:16:39.300><c> go</c><00:16:39.540><c> to</c><00:16:39.600><c> ajax.js</c><00:16:40.560><c> Let's</c>
+
+00:16:40.850 --> 00:16:40.860 align:start position:0%
+function so let's go to ajax.js Let's
+ 
+
+00:16:40.860 --> 00:16:43.069 align:start position:0%
+function so let's go to ajax.js Let's
+duplicate<00:16:41.519><c> the</c><00:16:41.759><c> post</c><00:16:41.940><c> we'll</c><00:16:42.540><c> call</c><00:16:42.779><c> this</c>
+
+00:16:43.069 --> 00:16:43.079 align:start position:0%
+duplicate the post we'll call this
+ 
+
+00:16:43.079 --> 00:16:45.889 align:start position:0%
+duplicate the post we'll call this
+delete<00:16:43.440><c> we</c><00:16:44.040><c> don't</c><00:16:44.220><c> need</c><00:16:44.399><c> the</c><00:16:44.579><c> Dom</c><00:16:44.820><c> element</c><00:16:45.120><c> and</c>
+
+00:16:45.889 --> 00:16:45.899 align:start position:0%
+delete we don't need the Dom element and
+ 
+
+00:16:45.899 --> 00:16:48.470 align:start position:0%
+delete we don't need the Dom element and
+we'll<00:16:46.019><c> change</c><00:16:46.259><c> the</c><00:16:46.560><c> method</c><00:16:46.860><c> to</c><00:16:47.279><c> delete</c><00:16:47.519><c> now</c><00:16:48.240><c> we</c>
+
+00:16:48.470 --> 00:16:48.480 align:start position:0%
+we'll change the method to delete now we
+ 
+
+00:16:48.480 --> 00:16:50.749 align:start position:0%
+we'll change the method to delete now we
+also<00:16:48.660><c> need</c><00:16:48.839><c> to</c><00:16:49.079><c> adjust</c><00:16:49.380><c> the</c><00:16:49.920><c> Ajax</c><00:16:50.339><c> function</c>
+
+00:16:50.749 --> 00:16:50.759 align:start position:0%
+also need to adjust the Ajax function
+ 
+
+00:16:50.759 --> 00:16:53.090 align:start position:0%
+also need to adjust the Ajax function
+here<00:16:51.120><c> and</c><00:16:51.600><c> we</c><00:16:51.839><c> need</c><00:16:52.019><c> to</c><00:16:52.139><c> check</c><00:16:52.380><c> within</c><00:16:52.920><c> this</c>
+
+00:16:53.090 --> 00:16:53.100 align:start position:0%
+here and we need to check within this
+ 
+
+00:16:53.100 --> 00:16:55.370 align:start position:0%
+here and we need to check within this
+block<00:16:53.339><c> here</c><00:16:53.759><c> where</c><00:16:54.240><c> we</c><00:16:54.420><c> have</c><00:16:54.600><c> the</c><00:16:54.779><c> csrf</c>
+
+00:16:55.370 --> 00:16:55.380 align:start position:0%
+block here where we have the csrf
+ 
+
+00:16:55.380 --> 00:16:58.610 align:start position:0%
+block here where we have the csrf
+methods<00:16:55.860><c> if</c><00:16:56.279><c> the</c><00:16:56.459><c> request</c><00:16:56.820><c> method</c><00:16:57.480><c> is</c><00:16:58.139><c> not</c>
+
+00:16:58.610 --> 00:16:58.620 align:start position:0%
+methods if the request method is not
+ 
+
+00:16:58.620 --> 00:17:01.310 align:start position:0%
+methods if the request method is not
+post<00:16:59.040><c> then</c><00:16:59.579><c> we</c><00:16:59.820><c> need</c><00:17:00.000><c> to</c><00:17:00.240><c> pass</c><00:17:00.540><c> the</c><00:17:00.839><c> underscore</c>
+
+00:17:01.310 --> 00:17:01.320 align:start position:0%
+post then we need to pass the underscore
+ 
+
+00:17:01.320 --> 00:17:04.309 align:start position:0%
+post then we need to pass the underscore
+method<00:17:01.800><c> as</c><00:17:02.220><c> an</c><00:17:02.459><c> additional</c><00:17:03.020><c> parameter</c><00:17:04.020><c> or</c>
+
+00:17:04.309 --> 00:17:04.319 align:start position:0%
+method as an additional parameter or
+ 
+
+00:17:04.319 --> 00:17:06.650 align:start position:0%
+method as an additional parameter or
+variable<00:17:04.740><c> to</c><00:17:05.100><c> the</c><00:17:05.280><c> body</c><00:17:05.520><c> we</c><00:17:06.120><c> also</c><00:17:06.299><c> need</c><00:17:06.480><c> to</c>
+
+00:17:06.650 --> 00:17:06.660 align:start position:0%
+variable to the body we also need to
+ 
+
+00:17:06.660 --> 00:17:09.350 align:start position:0%
+variable to the body we also need to
+change<00:17:06.959><c> the</c><00:17:07.380><c> actual</c><00:17:07.740><c> method</c><00:17:08.339><c> on</c><00:17:08.819><c> the</c><00:17:09.000><c> options</c>
+
+00:17:09.350 --> 00:17:09.360 align:start position:0%
+change the actual method on the options
+ 
+
+00:17:09.360 --> 00:17:11.390 align:start position:0%
+change the actual method on the options
+because<00:17:09.600><c> right</c><00:17:10.020><c> here</c><00:17:10.199><c> the</c><00:17:10.500><c> options</c><00:17:10.860><c> we</c><00:17:11.220><c> are</c>
+
+00:17:11.390 --> 00:17:11.400 align:start position:0%
+because right here the options we are
+ 
+
+00:17:11.400 --> 00:17:13.189 align:start position:0%
+because right here the options we are
+passing<00:17:11.760><c> the</c><00:17:11.939><c> method</c><00:17:12.240><c> in</c><00:17:12.419><c> here</c><00:17:12.600><c> and</c><00:17:12.839><c> this</c><00:17:13.079><c> will</c>
+
+00:17:13.189 --> 00:17:13.199 align:start position:0%
+passing the method in here and this will
+ 
+
+00:17:13.199 --> 00:17:15.590 align:start position:0%
+passing the method in here and this will
+be<00:17:13.380><c> set</c><00:17:13.559><c> to</c><00:17:13.799><c> delete</c><00:17:14.160><c> and</c><00:17:14.640><c> we</c><00:17:14.760><c> need</c><00:17:14.939><c> to</c><00:17:15.059><c> reset</c>
+
+00:17:15.590 --> 00:17:15.600 align:start position:0%
+be set to delete and we need to reset
+ 
+
+00:17:15.600 --> 00:17:17.929 align:start position:0%
+be set to delete and we need to reset
+this<00:17:15.900><c> to</c><00:17:16.140><c> post</c><00:17:16.439><c> in</c><00:17:16.919><c> the</c><00:17:17.100><c> case</c><00:17:17.280><c> where</c><00:17:17.699><c> the</c>
+
+00:17:17.929 --> 00:17:17.939 align:start position:0%
+this to post in the case where the
+ 
+
+00:17:17.939 --> 00:17:20.210 align:start position:0%
+this to post in the case where the
+method<00:17:18.240><c> is</c><00:17:18.419><c> not</c><00:17:18.600><c> set</c><00:17:18.839><c> to</c><00:17:19.020><c> post</c><00:17:19.260><c> so</c><00:17:19.740><c> we'll</c><00:17:19.980><c> do</c>
+
+00:17:20.210 --> 00:17:20.220 align:start position:0%
+method is not set to post so we'll do
+ 
+
+00:17:20.220 --> 00:17:23.449 align:start position:0%
+method is not set to post so we'll do
+options<00:17:21.000><c> method</c><00:17:21.839><c> equals</c><00:17:22.559><c> to</c><00:17:22.919><c> post</c><00:17:23.160><c> so</c>
+
+00:17:23.449 --> 00:17:23.459 align:start position:0%
+options method equals to post so
+ 
+
+00:17:23.459 --> 00:17:25.189 align:start position:0%
+options method equals to post so
+whenever<00:17:23.819><c> the</c><00:17:24.059><c> method</c><00:17:24.360><c> is</c><00:17:24.480><c> equal</c><00:17:24.660><c> to</c><00:17:24.900><c> delete</c>
+
+00:17:25.189 --> 00:17:25.199 align:start position:0%
+whenever the method is equal to delete
+ 
+
+00:17:25.199 --> 00:17:27.710 align:start position:0%
+whenever the method is equal to delete
+we<00:17:25.500><c> are</c><00:17:25.679><c> resetting</c><00:17:26.459><c> the</c><00:17:26.579><c> method</c><00:17:26.880><c> to</c><00:17:27.120><c> post</c><00:17:27.299><c> and</c>
+
+00:17:27.710 --> 00:17:27.720 align:start position:0%
+we are resetting the method to post and
+ 
+
+00:17:27.720 --> 00:17:30.770 align:start position:0%
+we are resetting the method to post and
+we're<00:17:27.900><c> passing</c><00:17:28.500><c> the</c><00:17:28.860><c> delete</c><00:17:29.100><c> uppercase</c><00:17:30.000><c> as</c><00:17:30.540><c> an</c>
+
+00:17:30.770 --> 00:17:30.780 align:start position:0%
+we're passing the delete uppercase as an
+ 
+
+00:17:30.780 --> 00:17:33.530 align:start position:0%
+we're passing the delete uppercase as an
+additional<00:17:31.200><c> argument</c><00:17:32.040><c> or</c><00:17:32.460><c> variable</c><00:17:32.940><c> to</c><00:17:33.360><c> the</c>
+
+00:17:33.530 --> 00:17:33.540 align:start position:0%
+additional argument or variable to the
+ 
+
+00:17:33.540 --> 00:17:35.150 align:start position:0%
+additional argument or variable to the
+body<00:17:33.660><c> and</c><00:17:34.080><c> this</c><00:17:34.200><c> should</c><00:17:34.440><c> be</c><00:17:34.559><c> good</c><00:17:34.679><c> enough</c><00:17:34.860><c> I</c>
+
+00:17:35.150 --> 00:17:35.160 align:start position:0%
+body and this should be good enough I
+ 
+
+00:17:35.160 --> 00:17:37.549 align:start position:0%
+body and this should be good enough I
+think<00:17:35.340><c> the</c><00:17:35.640><c> CSR</c><00:17:36.059><c> fields</c><00:17:36.600><c> are</c><00:17:36.840><c> already</c><00:17:37.020><c> taken</c>
+
+00:17:37.549 --> 00:17:37.559 align:start position:0%
+think the CSR fields are already taken
+ 
+
+00:17:37.559 --> 00:17:40.190 align:start position:0%
+think the CSR fields are already taken
+care<00:17:37.799><c> of</c><00:17:37.919><c> here</c><00:17:38.220><c> and</c><00:17:38.820><c> finally</c><00:17:39.179><c> I</c><00:17:39.660><c> think</c><00:17:39.780><c> we</c><00:17:40.020><c> need</c>
+
+00:17:40.190 --> 00:17:40.200 align:start position:0%
+care of here and finally I think we need
+ 
+
+00:17:40.200 --> 00:17:43.190 align:start position:0%
+care of here and finally I think we need
+to<00:17:40.380><c> export</c><00:17:40.919><c> the</c><00:17:41.400><c> delete</c><00:17:41.640><c> here</c><00:17:42.059><c> and</c><00:17:42.780><c> we</c><00:17:43.020><c> should</c>
+
+00:17:43.190 --> 00:17:43.200 align:start position:0%
+to export the delete here and we should
+ 
+
+00:17:43.200 --> 00:17:45.289 align:start position:0%
+to export the delete here and we should
+be<00:17:43.380><c> good</c><00:17:43.559><c> let's</c><00:17:43.980><c> go</c><00:17:44.400><c> back</c><00:17:44.580><c> to</c><00:17:44.760><c> the</c><00:17:44.940><c> browser</c>
+
+00:17:45.289 --> 00:17:45.299 align:start position:0%
+be good let's go back to the browser
+ 
+
+00:17:45.299 --> 00:17:47.930 align:start position:0%
+be good let's go back to the browser
+refresh<00:17:46.080><c> the</c><00:17:46.260><c> page</c><00:17:46.559><c> let's</c><00:17:47.160><c> try</c><00:17:47.460><c> to</c><00:17:47.640><c> delete</c>
+
+00:17:47.930 --> 00:17:47.940 align:start position:0%
+refresh the page let's try to delete
+ 
+
+00:17:47.940 --> 00:17:50.150 align:start position:0%
+refresh the page let's try to delete
+this<00:17:48.360><c> and</c><00:17:48.780><c> as</c><00:17:48.900><c> you</c><00:17:49.020><c> can</c><00:17:49.140><c> see</c><00:17:49.260><c> we</c><00:17:49.559><c> are</c><00:17:49.740><c> getting</c><00:17:49.860><c> a</c>
+
+00:17:50.150 --> 00:17:50.160 align:start position:0%
+this and as you can see we are getting a
+ 
+
+00:17:50.160 --> 00:17:52.850 align:start position:0%
+this and as you can see we are getting a
+pop-up<00:17:50.520><c> confirmation</c><00:17:51.179><c> let's</c><00:17:51.600><c> click</c><00:17:52.020><c> OK</c><00:17:52.200><c> let's</c>
+
+00:17:52.850 --> 00:17:52.860 align:start position:0%
+pop-up confirmation let's click OK let's
+ 
+
+00:17:52.860 --> 00:17:55.190 align:start position:0%
+pop-up confirmation let's click OK let's
+switch<00:17:53.160><c> to</c><00:17:53.400><c> the</c><00:17:53.640><c> network</c><00:17:53.760><c> Tab</c><00:17:54.299><c> and</c><00:17:54.720><c> seems</c><00:17:55.080><c> like</c>
+
+00:17:55.190 --> 00:17:55.200 align:start position:0%
+switch to the network Tab and seems like
+ 
+
+00:17:55.200 --> 00:17:57.409 align:start position:0%
+switch to the network Tab and seems like
+it<00:17:55.440><c> worked</c><00:17:55.799><c> but</c><00:17:56.160><c> it</c><00:17:56.460><c> is</c><00:17:56.580><c> trying</c><00:17:56.760><c> to</c><00:17:56.940><c> redirect</c>
+
+00:17:57.409 --> 00:17:57.419 align:start position:0%
+it worked but it is trying to redirect
+ 
+
+00:17:57.419 --> 00:18:00.049 align:start position:0%
+it worked but it is trying to redirect
+us<00:17:57.780><c> to</c><00:17:58.200><c> the</c><00:17:58.440><c> categories</c><00:17:59.039><c> page</c><00:17:59.580><c> because</c><00:17:59.820><c> we're</c>
+
+00:18:00.049 --> 00:18:00.059 align:start position:0%
+us to the categories page because we're
+ 
+
+00:18:00.059 --> 00:18:02.690 align:start position:0%
+us to the categories page because we're
+getting<00:18:00.299><c> the</c><00:18:00.600><c> 302</c><00:18:01.260><c> status</c><00:18:01.679><c> code</c><00:18:02.039><c> right</c><00:18:02.460><c> here</c>
+
+00:18:02.690 --> 00:18:02.700 align:start position:0%
+getting the 302 status code right here
+ 
+
+00:18:02.700 --> 00:18:05.630 align:start position:0%
+getting the 302 status code right here
+but<00:18:03.240><c> if</c><00:18:03.480><c> I</c><00:18:03.660><c> refresh</c><00:18:04.080><c> the</c><00:18:04.260><c> page</c><00:18:04.500><c> we</c><00:18:05.039><c> see</c><00:18:05.280><c> that</c>
+
+00:18:05.630 --> 00:18:05.640 align:start position:0%
+but if I refresh the page we see that
+ 
+
+00:18:05.640 --> 00:18:08.330 align:start position:0%
+but if I refresh the page we see that
+that<00:18:05.880><c> category</c><00:18:06.360><c> is</c><00:18:06.900><c> actually</c><00:18:07.140><c> gone</c><00:18:07.500><c> now</c><00:18:08.100><c> the</c>
+
+00:18:08.330 --> 00:18:08.340 align:start position:0%
+that category is actually gone now the
+ 
+
+00:18:08.340 --> 00:18:09.890 align:start position:0%
+that category is actually gone now the
+reason<00:18:08.460><c> it's</c><00:18:08.700><c> redirecting</c><00:18:09.299><c> us</c><00:18:09.480><c> is</c><00:18:09.720><c> because</c>
+
+00:18:09.890 --> 00:18:09.900 align:start position:0%
+reason it's redirecting us is because
+ 
+
+00:18:09.900 --> 00:18:12.350 align:start position:0%
+reason it's redirecting us is because
+within<00:18:10.500><c> the</c><00:18:10.620><c> categories</c><00:18:11.100><c> controller</c><00:18:11.700><c> within</c>
+
+00:18:12.350 --> 00:18:12.360 align:start position:0%
+within the categories controller within
+ 
+
+00:18:12.360 --> 00:18:14.750 align:start position:0%
+within the categories controller within
+the<00:18:12.539><c> delete</c><00:18:12.720><c> method</c><00:18:13.380><c> we</c><00:18:13.860><c> have</c><00:18:14.039><c> this</c><00:18:14.340><c> redirect</c>
+
+00:18:14.750 --> 00:18:14.760 align:start position:0%
+the delete method we have this redirect
+ 
+
+00:18:14.760 --> 00:18:18.049 align:start position:0%
+the delete method we have this redirect
+to<00:18:15.299><c> the</c><00:18:15.480><c> categories</c><00:18:16.020><c> page</c><00:18:16.440><c> with</c><00:18:16.860><c> status</c><00:18:17.160><c> 302</c>
+
+00:18:18.049 --> 00:18:18.059 align:start position:0%
+to the categories page with status 302
+ 
+
+00:18:18.059 --> 00:18:20.450 align:start position:0%
+to the categories page with status 302
+so<00:18:18.360><c> we</c><00:18:18.600><c> can</c><00:18:18.720><c> simply</c><00:18:19.020><c> get</c><00:18:19.440><c> rid</c><00:18:19.620><c> of</c><00:18:19.740><c> this</c><00:18:19.919><c> to</c><00:18:20.220><c> not</c>
+
+00:18:20.450 --> 00:18:20.460 align:start position:0%
+so we can simply get rid of this to not
+ 
+
+00:18:20.460 --> 00:18:22.549 align:start position:0%
+so we can simply get rid of this to not
+do<00:18:20.640><c> any</c><00:18:20.880><c> redirects</c><00:18:21.539><c> and</c><00:18:21.900><c> that</c><00:18:22.140><c> should</c><00:18:22.320><c> work</c>
+
+00:18:22.549 --> 00:18:22.559 align:start position:0%
+do any redirects and that should work
+ 
+
+00:18:22.559 --> 00:18:24.770 align:start position:0%
+do any redirects and that should work
+let's<00:18:22.980><c> go</c><00:18:23.220><c> back</c><00:18:23.400><c> here</c><00:18:23.700><c> let's</c><00:18:24.059><c> try</c><00:18:24.419><c> to</c><00:18:24.539><c> delete</c>
+
+00:18:24.770 --> 00:18:24.780 align:start position:0%
+let's go back here let's try to delete
+ 
+
+00:18:24.780 --> 00:18:27.770 align:start position:0%
+let's go back here let's try to delete
+category<00:18:25.440><c> 4</c><00:18:25.620><c> 4</c><00:18:26.220><c> seems</c><00:18:26.760><c> like</c><00:18:26.880><c> that</c><00:18:27.120><c> worked</c><00:18:27.480><c> we</c>
+
+00:18:27.770 --> 00:18:27.780 align:start position:0%
+category 4 4 seems like that worked we
+ 
+
+00:18:27.780 --> 00:18:30.409 align:start position:0%
+category 4 4 seems like that worked we
+get<00:18:27.960><c> status</c><00:18:28.200><c> 200</c><00:18:28.919><c> if</c><00:18:29.460><c> we</c><00:18:29.640><c> refresh</c><00:18:30.000><c> the</c><00:18:30.179><c> page</c>
+
+00:18:30.409 --> 00:18:30.419 align:start position:0%
+get status 200 if we refresh the page
+ 
+
+00:18:30.419 --> 00:18:32.930 align:start position:0%
+get status 200 if we refresh the page
+that<00:18:30.900><c> category</c><00:18:31.320><c> is</c><00:18:31.559><c> gone</c><00:18:31.740><c> notice</c><00:18:32.460><c> that</c><00:18:32.640><c> we</c>
+
+00:18:32.930 --> 00:18:32.940 align:start position:0%
+that category is gone notice that we
+ 
+
+00:18:32.940 --> 00:18:35.510 align:start position:0%
+that category is gone notice that we
+need<00:18:33.059><c> to</c><00:18:33.240><c> do</c><00:18:33.480><c> page</c><00:18:33.900><c> refresh</c><00:18:34.380><c> to</c><00:18:34.980><c> see</c><00:18:35.160><c> the</c>
+
+00:18:35.510 --> 00:18:35.520 align:start position:0%
+need to do page refresh to see the
+ 
+
+00:18:35.520 --> 00:18:38.090 align:start position:0%
+need to do page refresh to see the
+category<00:18:35.940><c> be</c><00:18:36.240><c> removed</c><00:18:36.780><c> from</c><00:18:37.080><c> the</c><00:18:37.260><c> table</c><00:18:37.500><c> same</c>
+
+00:18:38.090 --> 00:18:38.100 align:start position:0%
+category be removed from the table same
+ 
+
+00:18:38.100 --> 00:18:40.789 align:start position:0%
+category be removed from the table same
+goes<00:18:38.520><c> when</c><00:18:38.760><c> we</c><00:18:39.000><c> make</c><00:18:39.240><c> the</c><00:18:39.600><c> update</c><00:18:40.080><c> to</c><00:18:40.559><c> the</c>
+
+00:18:40.789 --> 00:18:40.799 align:start position:0%
+goes when we make the update to the
+ 
+
+00:18:40.799 --> 00:18:42.770 align:start position:0%
+goes when we make the update to the
+category<00:18:41.220><c> name</c><00:18:41.460><c> so</c><00:18:41.760><c> if</c><00:18:42.059><c> we</c><00:18:42.179><c> change</c><00:18:42.480><c> the</c>
+
+00:18:42.770 --> 00:18:42.780 align:start position:0%
+category name so if we change the
+ 
+
+00:18:42.780 --> 00:18:44.810 align:start position:0%
+category name so if we change the
+category<00:18:43.200><c> name</c><00:18:43.440><c> to</c><00:18:43.740><c> something</c><00:18:43.919><c> like</c><00:18:44.220><c> category</c>
+
+00:18:44.810 --> 00:18:44.820 align:start position:0%
+category name to something like category
+ 
+
+00:18:44.820 --> 00:18:47.630 align:start position:0%
+category name to something like category
+10<00:18:45.480><c> and</c><00:18:46.140><c> then</c><00:18:46.320><c> save</c><00:18:46.559><c> it</c><00:18:46.799><c> we</c><00:18:47.039><c> see</c><00:18:47.280><c> that</c><00:18:47.460><c> it</c>
+
+00:18:47.630 --> 00:18:47.640 align:start position:0%
+10 and then save it we see that it
+ 
+
+00:18:47.640 --> 00:18:50.390 align:start position:0%
+10 and then save it we see that it
+closes<00:18:48.059><c> the</c><00:18:48.240><c> model</c><00:18:48.419><c> but</c><00:18:49.200><c> it</c><00:18:49.500><c> does</c><00:18:49.620><c> not</c><00:18:49.799><c> update</c>
+
+00:18:50.390 --> 00:18:50.400 align:start position:0%
+closes the model but it does not update
+ 
+
+00:18:50.400 --> 00:18:53.210 align:start position:0%
+closes the model but it does not update
+this<00:18:50.880><c> table</c><00:18:51.179><c> right</c><00:18:51.780><c> away</c><00:18:51.960><c> we</c><00:18:52.440><c> have</c><00:18:52.620><c> to</c><00:18:52.799><c> refresh</c>
+
+00:18:53.210 --> 00:18:53.220 align:start position:0%
+this table right away we have to refresh
+ 
+
+00:18:53.220 --> 00:18:55.310 align:start position:0%
+this table right away we have to refresh
+the<00:18:53.400><c> page</c><00:18:53.700><c> to</c><00:18:54.179><c> actually</c><00:18:54.299><c> see</c><00:18:54.720><c> that</c><00:18:54.960><c> update</c>
+
+00:18:55.310 --> 00:18:55.320 align:start position:0%
+the page to actually see that update
+ 
+
+00:18:55.320 --> 00:18:57.529 align:start position:0%
+the page to actually see that update
+that's<00:18:55.919><c> something</c><00:18:56.160><c> that</c><00:18:56.640><c> we're</c><00:18:56.820><c> going</c><00:18:57.059><c> to</c><00:18:57.240><c> fix</c>
+
+00:18:57.529 --> 00:18:57.539 align:start position:0%
+that's something that we're going to fix
+ 
+
+00:18:57.539 --> 00:18:59.990 align:start position:0%
+that's something that we're going to fix
+in<00:18:58.080><c> the</c><00:18:58.200><c> next</c><00:18:58.380><c> video</c><00:18:58.679><c> where</c><00:18:59.160><c> we'll</c><00:18:59.400><c> introduce</c>
+
+00:18:59.990 --> 00:19:00.000 align:start position:0%
+in the next video where we'll introduce
+ 
+
+00:19:00.000 --> 00:19:02.570 align:start position:0%
+in the next video where we'll introduce
+something<00:19:00.480><c> called</c><00:19:00.840><c> pagination</c><00:19:01.679><c> and</c><00:19:02.100><c> data</c>
+
+00:19:02.570 --> 00:19:02.580 align:start position:0%
+something called pagination and data
+ 
+
+00:19:02.580 --> 00:19:04.610 align:start position:0%
+something called pagination and data
+tables<00:19:03.000><c> I</c><00:19:03.480><c> know</c><00:19:03.600><c> that</c><00:19:03.840><c> this</c><00:19:04.140><c> was</c><00:19:04.320><c> more</c>
+
+00:19:04.610 --> 00:19:04.620 align:start position:0%
+tables I know that this was more
+ 
+
+00:19:04.620 --> 00:19:06.590 align:start position:0%
+tables I know that this was more
+JavaScript<00:19:05.160><c> centered</c><00:19:05.700><c> lesson</c><00:19:06.179><c> and</c><00:19:06.419><c> I</c>
+
+00:19:06.590 --> 00:19:06.600 align:start position:0%
+JavaScript centered lesson and I
+ 
+
+00:19:06.600 --> 00:19:08.690 align:start position:0%
+JavaScript centered lesson and I
+apologize<00:19:07.020><c> if</c><00:19:07.380><c> you're</c><00:19:07.559><c> a</c><00:19:07.799><c> bit</c><00:19:07.980><c> overwhelmed</c>
+
+00:19:08.690 --> 00:19:08.700 align:start position:0%
+apologize if you're a bit overwhelmed
+ 
+
+00:19:08.700 --> 00:19:10.909 align:start position:0%
+apologize if you're a bit overwhelmed
+with<00:19:09.120><c> JavaScript</c><00:19:09.600><c> notice</c><00:19:10.260><c> that</c><00:19:10.440><c> JavaScript</c>
+
+00:19:10.909 --> 00:19:10.919 align:start position:0%
+with JavaScript notice that JavaScript
+ 
+
+00:19:10.919 --> 00:19:12.950 align:start position:0%
+with JavaScript notice that JavaScript
+is<00:19:11.220><c> not</c><00:19:11.520><c> a</c><00:19:11.700><c> requirement</c><00:19:12.120><c> for</c><00:19:12.539><c> this</c><00:19:12.780><c> project</c>
+
+00:19:12.950 --> 00:19:12.960 align:start position:0%
+is not a requirement for this project
+ 
+
+00:19:12.960 --> 00:19:15.110 align:start position:0%
+is not a requirement for this project
+it's<00:19:13.440><c> just</c><00:19:13.679><c> an</c><00:19:13.860><c> extra</c><00:19:13.980><c> thing</c><00:19:14.460><c> that</c><00:19:14.760><c> I</c><00:19:14.940><c> wanted</c>
+
+00:19:15.110 --> 00:19:15.120 align:start position:0%
+it's just an extra thing that I wanted
+ 
+
+00:19:15.120 --> 00:19:17.450 align:start position:0%
+it's just an extra thing that I wanted
+to<00:19:15.600><c> cover</c><00:19:15.900><c> because</c><00:19:16.380><c> I</c><00:19:16.679><c> think</c><00:19:16.799><c> it's</c><00:19:17.039><c> important</c>
+
+00:19:17.450 --> 00:19:17.460 align:start position:0%
+to cover because I think it's important
+ 
+
+00:19:17.460 --> 00:19:19.370 align:start position:0%
+to cover because I think it's important
+if<00:19:17.760><c> you</c><00:19:17.940><c> want</c><00:19:18.120><c> to</c><00:19:18.240><c> build</c><00:19:18.539><c> modern</c><00:19:18.960><c> web</c>
+
+00:19:19.370 --> 00:19:19.380 align:start position:0%
+if you want to build modern web
+ 
+
+00:19:19.380 --> 00:19:21.710 align:start position:0%
+if you want to build modern web
+applications<00:19:19.980><c> that</c><00:19:20.580><c> is</c><00:19:20.700><c> why</c><00:19:21.000><c> I'm</c><00:19:21.240><c> covering</c>
+
+00:19:21.710 --> 00:19:21.720 align:start position:0%
+applications that is why I'm covering
+ 
+
+00:19:21.720 --> 00:19:24.169 align:start position:0%
+applications that is why I'm covering
+and<00:19:21.960><c> showing</c><00:19:22.380><c> you</c><00:19:22.500><c> how</c><00:19:22.919><c> you</c><00:19:23.039><c> can</c><00:19:23.280><c> hook</c><00:19:23.700><c> up</c><00:19:23.880><c> your</c>
+
+00:19:24.169 --> 00:19:24.179 align:start position:0%
+and showing you how you can hook up your
+ 
+
+00:19:24.179 --> 00:19:27.169 align:start position:0%
+and showing you how you can hook up your
+PHP<00:19:24.840><c> with</c><00:19:25.200><c> the</c><00:19:25.320><c> front</c><00:19:25.559><c> content</c><00:19:26.039><c> you</c><00:19:26.640><c> could</c><00:19:26.760><c> use</c>
+
+00:19:27.169 --> 00:19:27.179 align:start position:0%
+PHP with the front content you could use
+ 
+
+00:19:27.179 --> 00:19:29.570 align:start position:0%
+PHP with the front content you could use
+as<00:19:27.480><c> little</c><00:19:27.660><c> or</c><00:19:28.020><c> as</c><00:19:28.260><c> much</c><00:19:28.440><c> of</c><00:19:28.620><c> JavaScript</c><00:19:29.100><c> as</c>
+
+00:19:29.570 --> 00:19:29.580 align:start position:0%
+as little or as much of JavaScript as
+ 
+
+00:19:29.580 --> 00:19:31.430 align:start position:0%
+as little or as much of JavaScript as
+you<00:19:29.760><c> want</c><00:19:29.940><c> you</c><00:19:30.419><c> could</c><00:19:30.480><c> ditch</c><00:19:30.780><c> the</c><00:19:31.020><c> JavaScript</c>
+
+00:19:31.430 --> 00:19:31.440 align:start position:0%
+you want you could ditch the JavaScript
+ 
+
+00:19:31.440 --> 00:19:34.010 align:start position:0%
+you want you could ditch the JavaScript
+that<00:19:31.620><c> Ajax</c><00:19:32.039><c> requests</c><00:19:32.640><c> entirely</c><00:19:33.299><c> and</c><00:19:33.660><c> just</c><00:19:33.780><c> do</c>
+
+00:19:34.010 --> 00:19:34.020 align:start position:0%
+that Ajax requests entirely and just do
+ 
+
+00:19:34.020 --> 00:19:36.350 align:start position:0%
+that Ajax requests entirely and just do
+full<00:19:34.200><c> page</c><00:19:34.440><c> reloads</c><00:19:34.980><c> for</c><00:19:35.220><c> every</c><00:19:35.460><c> action</c><00:19:35.820><c> if</c>
+
+00:19:36.350 --> 00:19:36.360 align:start position:0%
+full page reloads for every action if
+ 
+
+00:19:36.360 --> 00:19:38.570 align:start position:0%
+full page reloads for every action if
+you<00:19:36.480><c> wanted</c><00:19:36.720><c> to</c><00:19:36.960><c> so</c><00:19:37.320><c> if</c><00:19:37.500><c> you</c><00:19:37.620><c> feel</c><00:19:37.860><c> overwhelmed</c>
+
+00:19:38.570 --> 00:19:38.580 align:start position:0%
+you wanted to so if you feel overwhelmed
+ 
+
+00:19:38.580 --> 00:19:40.669 align:start position:0%
+you wanted to so if you feel overwhelmed
+by<00:19:38.880><c> JavaScript</c><00:19:39.419><c> and</c><00:19:39.720><c> don't</c><00:19:39.960><c> know</c><00:19:40.140><c> JavaScript</c>
+
+00:19:40.669 --> 00:19:40.679 align:start position:0%
+by JavaScript and don't know JavaScript
+ 
+
+00:19:40.679 --> 00:19:43.010 align:start position:0%
+by JavaScript and don't know JavaScript
+and<00:19:41.039><c> don't</c><00:19:41.280><c> want</c><00:19:41.520><c> to</c><00:19:41.640><c> learn</c><00:19:41.940><c> it</c><00:19:42.120><c> stick</c><00:19:42.600><c> to</c><00:19:42.780><c> full</c>
+
+00:19:43.010 --> 00:19:43.020 align:start position:0%
+and don't want to learn it stick to full
+ 
+
+00:19:43.020 --> 00:19:45.770 align:start position:0%
+and don't want to learn it stick to full
+page<00:19:43.200><c> reloads</c><00:19:43.799><c> and</c><00:19:43.919><c> regular</c><00:19:44.280><c> HTML</c><00:19:45.059><c> forms</c><00:19:45.600><c> like</c>
+
+00:19:45.770 --> 00:19:45.780 align:start position:0%
+page reloads and regular HTML forms like
+ 
+
+00:19:45.780 --> 00:19:48.590 align:start position:0%
+page reloads and regular HTML forms like
+we<00:19:46.080><c> had</c><00:19:46.260><c> for</c><00:19:46.559><c> the</c><00:19:46.799><c> delete</c><00:19:46.980><c> action</c><00:19:47.700><c> so</c><00:19:48.360><c> this</c><00:19:48.539><c> is</c>
+
+00:19:48.590 --> 00:19:48.600 align:start position:0%
+we had for the delete action so this is
+ 
+
+00:19:48.600 --> 00:19:50.150 align:start position:0%
+we had for the delete action so this is
+it<00:19:48.780><c> for</c><00:19:48.960><c> this</c><00:19:49.080><c> video</c><00:19:49.260><c> thank</c><00:19:49.559><c> you</c><00:19:49.679><c> so</c><00:19:49.799><c> much</c><00:19:49.919><c> for</c>
+
+00:19:50.150 --> 00:19:50.160 align:start position:0%
+it for this video thank you so much for
+ 
+
+00:19:50.160 --> 00:19:51.890 align:start position:0%
+it for this video thank you so much for
+watching<00:19:50.460><c> smash</c><00:19:50.880><c> the</c><00:19:51.059><c> like</c><00:19:51.240><c> button</c><00:19:51.600><c> if</c><00:19:51.780><c> you</c>
+
+00:19:51.890 --> 00:19:51.900 align:start position:0%
+watching smash the like button if you
+ 
+
+00:19:51.900 --> 00:19:53.570 align:start position:0%
+watching smash the like button if you
+enjoyed<00:19:52.200><c> it</c><00:19:52.380><c> and</c><00:19:52.620><c> subscribe</c><00:19:53.039><c> to</c><00:19:53.220><c> the</c><00:19:53.400><c> channel</c>
+
+00:19:53.570 --> 00:19:53.580 align:start position:0%
+enjoyed it and subscribe to the channel
+ 
+
+00:19:53.580 --> 00:19:55.789 align:start position:0%
+enjoyed it and subscribe to the channel
+if<00:19:53.880><c> you</c><00:19:54.059><c> haven't</c><00:19:54.240><c> already</c><00:19:54.600><c> done</c><00:19:55.020><c> so</c><00:19:55.200><c> I'll</c><00:19:55.620><c> see</c>
+
+00:19:55.789 --> 00:19:55.799 align:start position:0%
+if you haven't already done so I'll see
+ 
+
+00:19:55.799 --> 00:19:58.520 align:start position:0%
+if you haven't already done so I'll see
+you<00:19:55.919><c> in</c><00:19:56.039><c> the</c><00:19:56.160><c> next</c><00:19:56.340><c> one</c>
+

@@ -1,0 +1,4008 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.750 --> 00:00:05.349 align:start position:0%
+ 
+[Music]
+
+00:00:05.349 --> 00:00:05.359 align:start position:0%
+ 
+ 
+
+00:00:05.359 --> 00:00:07.030 align:start position:0%
+ 
+In<00:00:05.600><c> the</c><00:00:05.759><c> last</c><00:00:06.000><c> couple</c><00:00:06.240><c> of</c><00:00:06.400><c> lessons,</c><00:00:06.799><c> you</c>
+
+00:00:07.030 --> 00:00:07.040 align:start position:0%
+In the last couple of lessons, you
+ 
+
+00:00:07.040 --> 00:00:09.350 align:start position:0%
+In the last couple of lessons, you
+learned<00:00:07.440><c> basics</c><00:00:07.759><c> of</c><00:00:07.919><c> MySQL,</c><00:00:08.720><c> how</c><00:00:08.960><c> to</c><00:00:09.040><c> connect</c>
+
+00:00:09.350 --> 00:00:09.360 align:start position:0%
+learned basics of MySQL, how to connect
+ 
+
+00:00:09.360 --> 00:00:11.990 align:start position:0%
+learned basics of MySQL, how to connect
+PHP<00:00:09.840><c> to</c><00:00:10.080><c> database</c><00:00:10.639><c> using</c><00:00:11.040><c> PDIO.</c><00:00:11.599><c> You</c><00:00:11.759><c> learned</c>
+
+00:00:11.990 --> 00:00:12.000 align:start position:0%
+PHP to database using PDIO. You learned
+ 
+
+00:00:12.000 --> 00:00:14.629 align:start position:0%
+PHP to database using PDIO. You learned
+about<00:00:12.320><c> SQL</c><00:00:12.800><c> injection</c><00:00:13.440><c> and</c><00:00:13.679><c> so</c><00:00:13.840><c> on.</c><00:00:14.240><c> In</c><00:00:14.400><c> this</c>
+
+00:00:14.629 --> 00:00:14.639 align:start position:0%
+about SQL injection and so on. In this
+ 
+
+00:00:14.639 --> 00:00:16.470 align:start position:0%
+about SQL injection and so on. In this
+video,<00:00:14.880><c> let's</c><00:00:15.120><c> dive</c><00:00:15.440><c> a</c><00:00:15.599><c> bit</c><00:00:15.759><c> deeper</c><00:00:16.160><c> and</c>
+
+00:00:16.470 --> 00:00:16.480 align:start position:0%
+video, let's dive a bit deeper and
+ 
+
+00:00:16.480 --> 00:00:18.550 align:start position:0%
+video, let's dive a bit deeper and
+explore<00:00:16.960><c> other</c><00:00:17.279><c> things</c><00:00:17.600><c> related</c><00:00:18.000><c> to</c><00:00:18.240><c> working</c>
+
+00:00:18.550 --> 00:00:18.560 align:start position:0%
+explore other things related to working
+ 
+
+00:00:18.560 --> 00:00:20.230 align:start position:0%
+explore other things related to working
+with<00:00:18.800><c> databases</c><00:00:19.520><c> like</c><00:00:19.760><c> database</c>
+
+00:00:20.230 --> 00:00:20.240 align:start position:0%
+with databases like database
+ 
+
+00:00:20.240 --> 00:00:22.630 align:start position:0%
+with databases like database
+transactions,<00:00:21.039><c> how</c><00:00:21.199><c> to</c><00:00:21.359><c> use</c><00:00:21.680><c> config</c><00:00:22.160><c> file</c><00:00:22.400><c> or</c>
+
+00:00:22.630 --> 00:00:22.640 align:start position:0%
+transactions, how to use config file or
+ 
+
+00:00:22.640 --> 00:00:24.710 align:start position:0%
+transactions, how to use config file or
+EMV<00:00:23.199><c> files</c><00:00:23.519><c> instead</c><00:00:23.840><c> of</c><00:00:24.000><c> hard-coding</c>
+
+00:00:24.710 --> 00:00:24.720 align:start position:0%
+EMV files instead of hard-coding
+ 
+
+00:00:24.720 --> 00:00:26.790 align:start position:0%
+EMV files instead of hard-coding
+database<00:00:25.119><c> credentials</c><00:00:25.840><c> and</c><00:00:26.000><c> so</c><00:00:26.160><c> on.</c><00:00:26.480><c> Before</c>
+
+00:00:26.790 --> 00:00:26.800 align:start position:0%
+database credentials and so on. Before
+ 
+
+00:00:26.800 --> 00:00:28.550 align:start position:0%
+database credentials and so on. Before
+we<00:00:26.960><c> get</c><00:00:27.119><c> started</c><00:00:27.519><c> though,</c><00:00:27.760><c> I</c><00:00:28.000><c> want</c><00:00:28.080><c> to</c><00:00:28.320><c> address</c>
+
+00:00:28.550 --> 00:00:28.560 align:start position:0%
+we get started though, I want to address
+ 
+
+00:00:28.560 --> 00:00:30.150 align:start position:0%
+we get started though, I want to address
+a<00:00:28.880><c> couple</c><00:00:28.960><c> of</c><00:00:29.199><c> things</c><00:00:29.359><c> that</c><00:00:29.599><c> were</c><00:00:29.840><c> brought</c><00:00:30.000><c> up</c>
+
+00:00:30.150 --> 00:00:30.160 align:start position:0%
+a couple of things that were brought up
+ 
+
+00:00:30.160 --> 00:00:32.150 align:start position:0%
+a couple of things that were brought up
+to<00:00:30.400><c> my</c><00:00:30.560><c> attention</c><00:00:31.119><c> related</c><00:00:31.439><c> to</c><00:00:31.679><c> the</c><00:00:31.840><c> previous</c>
+
+00:00:32.150 --> 00:00:32.160 align:start position:0%
+to my attention related to the previous
+ 
+
+00:00:32.160 --> 00:00:34.549 align:start position:0%
+to my attention related to the previous
+PDO<00:00:32.559><c> lesson.</c><00:00:33.040><c> The</c><00:00:33.200><c> first</c><00:00:33.440><c> concern</c><00:00:33.920><c> was</c><00:00:34.160><c> that</c><00:00:34.320><c> I</c>
+
+00:00:34.549 --> 00:00:34.559 align:start position:0%
+PDO lesson. The first concern was that I
+ 
+
+00:00:34.559 --> 00:00:36.229 align:start position:0%
+PDO lesson. The first concern was that I
+passed<00:00:34.800><c> the</c><00:00:35.040><c> variable</c><00:00:35.440><c> directly</c><00:00:35.840><c> in</c><00:00:36.079><c> the</c>
+
+00:00:36.229 --> 00:00:36.239 align:start position:0%
+passed the variable directly in the
+ 
+
+00:00:36.239 --> 00:00:38.150 align:start position:0%
+passed the variable directly in the
+query<00:00:36.640><c> right</c><00:00:36.960><c> here</c><00:00:37.200><c> instead</c><00:00:37.600><c> of</c><00:00:37.760><c> using</c>
+
+00:00:38.150 --> 00:00:38.160 align:start position:0%
+query right here instead of using
+ 
+
+00:00:38.160 --> 00:00:40.069 align:start position:0%
+query right here instead of using
+prepared<00:00:38.559><c> statements.</c><00:00:39.120><c> Let</c><00:00:39.280><c> me</c><00:00:39.440><c> clarify</c><00:00:39.840><c> what</c>
+
+00:00:40.069 --> 00:00:40.079 align:start position:0%
+prepared statements. Let me clarify what
+ 
+
+00:00:40.079 --> 00:00:42.069 align:start position:0%
+prepared statements. Let me clarify what
+I<00:00:40.239><c> meant</c><00:00:40.480><c> because</c><00:00:40.719><c> I</c><00:00:40.879><c> did</c><00:00:41.040><c> cut</c><00:00:41.280><c> out</c><00:00:41.520><c> some</c><00:00:41.760><c> parts</c>
+
+00:00:42.069 --> 00:00:42.079 align:start position:0%
+I meant because I did cut out some parts
+ 
+
+00:00:42.079 --> 00:00:43.990 align:start position:0%
+I meant because I did cut out some parts
+from<00:00:42.320><c> that</c><00:00:42.559><c> last</c><00:00:42.800><c> video</c><00:00:43.120><c> while</c><00:00:43.520><c> editing</c>
+
+00:00:43.990 --> 00:00:44.000 align:start position:0%
+from that last video while editing
+ 
+
+00:00:44.000 --> 00:00:45.910 align:start position:0%
+from that last video while editing
+related<00:00:44.399><c> to</c><00:00:44.640><c> this</c><00:00:44.879><c> exact</c><00:00:45.200><c> thing</c><00:00:45.600><c> simply</c>
+
+00:00:45.910 --> 00:00:45.920 align:start position:0%
+related to this exact thing simply
+ 
+
+00:00:45.920 --> 00:00:47.430 align:start position:0%
+related to this exact thing simply
+because<00:00:46.160><c> I</c><00:00:46.399><c> didn't</c><00:00:46.640><c> think</c><00:00:46.800><c> it</c><00:00:47.039><c> was</c><00:00:47.120><c> that</c>
+
+00:00:47.430 --> 00:00:47.440 align:start position:0%
+because I didn't think it was that
+ 
+
+00:00:47.440 --> 00:00:49.270 align:start position:0%
+because I didn't think it was that
+important.<00:00:48.000><c> But</c><00:00:48.079><c> now</c><00:00:48.320><c> I</c><00:00:48.480><c> see</c><00:00:48.719><c> that</c><00:00:48.879><c> I</c><00:00:49.120><c> should</c>
+
+00:00:49.270 --> 00:00:49.280 align:start position:0%
+important. But now I see that I should
+ 
+
+00:00:49.280 --> 00:00:51.029 align:start position:0%
+important. But now I see that I should
+have<00:00:49.440><c> probably</c><00:00:49.760><c> kept</c><00:00:50.000><c> it</c><00:00:50.239><c> and</c><00:00:50.399><c> you</c><00:00:50.559><c> would</c><00:00:50.719><c> have</c>
+
+00:00:51.029 --> 00:00:51.039 align:start position:0%
+have probably kept it and you would have
+ 
+
+00:00:51.039 --> 00:00:52.790 align:start position:0%
+have probably kept it and you would have
+addressed<00:00:51.360><c> this</c><00:00:51.680><c> concern.</c><00:00:52.239><c> First,</c><00:00:52.480><c> let</c><00:00:52.719><c> me</c>
+
+00:00:52.790 --> 00:00:52.800 align:start position:0%
+addressed this concern. First, let me
+ 
+
+00:00:52.800 --> 00:00:54.549 align:start position:0%
+addressed this concern. First, let me
+say<00:00:52.960><c> that</c><00:00:53.199><c> I</c><00:00:53.360><c> do</c><00:00:53.600><c> completely</c><00:00:54.000><c> agree</c><00:00:54.320><c> and</c>
+
+00:00:54.549 --> 00:00:54.559 align:start position:0%
+say that I do completely agree and
+ 
+
+00:00:54.559 --> 00:00:56.310 align:start position:0%
+say that I do completely agree and
+encourage<00:00:55.039><c> that</c><00:00:55.280><c> you</c><00:00:55.520><c> should</c><00:00:55.680><c> always</c><00:00:56.000><c> use</c>
+
+00:00:56.310 --> 00:00:56.320 align:start position:0%
+encourage that you should always use
+ 
+
+00:00:56.320 --> 00:00:58.150 align:start position:0%
+encourage that you should always use
+prepared<00:00:56.800><c> statements</c><00:00:57.199><c> whenever</c><00:00:57.600><c> you</c><00:00:57.760><c> can.</c>
+
+00:00:58.150 --> 00:00:58.160 align:start position:0%
+prepared statements whenever you can.
+ 
+
+00:00:58.160 --> 00:00:59.910 align:start position:0%
+prepared statements whenever you can.
+There<00:00:58.320><c> is</c><00:00:58.480><c> no</c><00:00:58.640><c> reason</c><00:00:58.879><c> to</c><00:00:59.039><c> inject</c><00:00:59.440><c> variables</c>
+
+00:00:59.910 --> 00:00:59.920 align:start position:0%
+There is no reason to inject variables
+ 
+
+00:00:59.920 --> 00:01:01.910 align:start position:0%
+There is no reason to inject variables
+into<00:01:00.160><c> queries</c><00:01:00.640><c> directly</c><00:01:01.120><c> like</c><00:01:01.359><c> this</c><00:01:01.680><c> even</c>
+
+00:01:01.910 --> 00:01:01.920 align:start position:0%
+into queries directly like this even
+ 
+
+00:01:01.920 --> 00:01:03.910 align:start position:0%
+into queries directly like this even
+when<00:01:02.239><c> data</c><00:01:02.559><c> is</c><00:01:02.800><c> internal.</c><00:01:03.359><c> Unless,</c><00:01:03.760><c> of</c>
+
+00:01:03.910 --> 00:01:03.920 align:start position:0%
+when data is internal. Unless, of
+ 
+
+00:01:03.920 --> 00:01:05.670 align:start position:0%
+when data is internal. Unless, of
+course,<00:01:04.159><c> the</c><00:01:04.400><c> place</c><00:01:04.640><c> you're</c><00:01:04.879><c> injecting</c><00:01:05.360><c> to</c>
+
+00:01:05.670 --> 00:01:05.680 align:start position:0%
+course, the place you're injecting to
+ 
+
+00:01:05.680 --> 00:01:07.670 align:start position:0%
+course, the place you're injecting to
+doesn't<00:01:06.080><c> support</c><00:01:06.479><c> placeholders</c><00:01:07.119><c> or</c><00:01:07.280><c> named</c>
+
+00:01:07.670 --> 00:01:07.680 align:start position:0%
+doesn't support placeholders or named
+ 
+
+00:01:07.680 --> 00:01:09.429 align:start position:0%
+doesn't support placeholders or named
+parameters,<00:01:08.320><c> in</c><00:01:08.479><c> which</c><00:01:08.720><c> case</c><00:01:08.880><c> you</c><00:01:09.040><c> would</c><00:01:09.200><c> take</c>
+
+00:01:09.429 --> 00:01:09.439 align:start position:0%
+parameters, in which case you would take
+ 
+
+00:01:09.439 --> 00:01:11.109 align:start position:0%
+parameters, in which case you would take
+other<00:01:09.680><c> measures</c><00:01:10.080><c> like</c><00:01:10.320><c> whitelisting,</c><00:01:11.119><c> for</c>
+
+00:01:11.109 --> 00:01:11.119 align:start position:0%
+other measures like whitelisting, for
+ 
+
+00:01:11.119 --> 00:01:13.270 align:start position:0%
+other measures like whitelisting, for
+example,<00:01:11.680><c> to</c><00:01:11.920><c> ensure</c><00:01:12.320><c> the</c><00:01:12.560><c> safety</c><00:01:12.880><c> of</c><00:01:13.119><c> your</c>
+
+00:01:13.270 --> 00:01:13.280 align:start position:0%
+example, to ensure the safety of your
+ 
+
+00:01:13.280 --> 00:01:15.190 align:start position:0%
+example, to ensure the safety of your
+data<00:01:13.600><c> and</c><00:01:13.920><c> queries.</c><00:01:14.479><c> That</c><00:01:14.720><c> being</c><00:01:14.960><c> said</c>
+
+00:01:15.190 --> 00:01:15.200 align:start position:0%
+data and queries. That being said
+ 
+
+00:01:15.200 --> 00:01:17.270 align:start position:0%
+data and queries. That being said
+though,<00:01:15.439><c> the</c><00:01:15.760><c> context</c><00:01:16.159><c> and</c><00:01:16.400><c> intent</c><00:01:16.799><c> matters.</c>
+
+00:01:17.270 --> 00:01:17.280 align:start position:0%
+though, the context and intent matters.
+ 
+
+00:01:17.280 --> 00:01:19.190 align:start position:0%
+though, the context and intent matters.
+The<00:01:17.520><c> only</c><00:01:17.680><c> reason</c><00:01:17.840><c> I</c><00:01:18.080><c> even</c><00:01:18.240><c> had</c><00:01:18.479><c> this</c><00:01:18.640><c> query</c><00:01:18.960><c> to</c>
+
+00:01:19.190 --> 00:01:19.200 align:start position:0%
+The only reason I even had this query to
+ 
+
+00:01:19.200 --> 00:01:21.429 align:start position:0%
+The only reason I even had this query to
+begin<00:01:19.439><c> with</c><00:01:19.680><c> was</c><00:01:19.920><c> to</c><00:01:20.240><c> simply</c><00:01:20.560><c> avoid</c><00:01:20.960><c> jumping</c>
+
+00:01:21.429 --> 00:01:21.439 align:start position:0%
+begin with was to simply avoid jumping
+ 
+
+00:01:21.439 --> 00:01:23.749 align:start position:0%
+begin with was to simply avoid jumping
+back<00:01:21.600><c> and</c><00:01:21.840><c> forth</c><00:01:22.159><c> with</c><00:01:22.320><c> MySQL</c><00:01:22.960><c> workbench</c><00:01:23.520><c> to</c>
+
+00:01:23.749 --> 00:01:23.759 align:start position:0%
+back and forth with MySQL workbench to
+ 
+
+00:01:23.759 --> 00:01:25.830 align:start position:0%
+back and forth with MySQL workbench to
+confirm<00:01:24.080><c> that</c><00:01:24.320><c> user</c><00:01:24.640><c> was</c><00:01:24.880><c> created</c><00:01:25.280><c> on</c><00:01:25.520><c> every</c>
+
+00:01:25.830 --> 00:01:25.840 align:start position:0%
+confirm that user was created on every
+ 
+
+00:01:25.840 --> 00:01:28.149 align:start position:0%
+confirm that user was created on every
+page<00:01:26.080><c> refresh,</c><00:01:26.640><c> wasting</c><00:01:27.119><c> both</c><00:01:27.360><c> your</c><00:01:27.680><c> and</c><00:01:27.920><c> my</c>
+
+00:01:28.149 --> 00:01:28.159 align:start position:0%
+page refresh, wasting both your and my
+ 
+
+00:01:28.159 --> 00:01:30.230 align:start position:0%
+page refresh, wasting both your and my
+time.<00:01:28.640><c> It</c><00:01:28.799><c> was</c><00:01:28.960><c> simpler</c><00:01:29.280><c> to</c><00:01:29.439><c> just</c><00:01:29.680><c> query</c><00:01:30.000><c> the</c>
+
+00:01:30.230 --> 00:01:30.240 align:start position:0%
+time. It was simpler to just query the
+ 
+
+00:01:30.240 --> 00:01:32.069 align:start position:0%
+time. It was simpler to just query the
+data<00:01:30.479><c> and</c><00:01:30.720><c> display</c><00:01:31.040><c> it</c><00:01:31.280><c> right</c><00:01:31.520><c> here</c><00:01:31.759><c> on</c><00:01:31.920><c> the</c>
+
+00:01:32.069 --> 00:01:32.079 align:start position:0%
+data and display it right here on the
+ 
+
+00:01:32.079 --> 00:01:33.910 align:start position:0%
+data and display it right here on the
+screen.<00:01:32.479><c> This</c><00:01:32.720><c> query</c><00:01:33.040><c> served</c><00:01:33.360><c> no</c><00:01:33.600><c> other</c>
+
+00:01:33.910 --> 00:01:33.920 align:start position:0%
+screen. This query served no other
+ 
+
+00:01:33.920 --> 00:01:35.429 align:start position:0%
+screen. This query served no other
+purpose<00:01:34.240><c> and</c><00:01:34.479><c> you</c><00:01:34.640><c> will</c><00:01:34.799><c> see</c><00:01:34.880><c> that</c><00:01:35.119><c> in</c><00:01:35.280><c> the</c>
+
+00:01:35.429 --> 00:01:35.439 align:start position:0%
+purpose and you will see that in the
+ 
+
+00:01:35.439 --> 00:01:37.270 align:start position:0%
+purpose and you will see that in the
+follow-up<00:01:35.920><c> video</c><00:01:36.240><c> because</c><00:01:36.400><c> I</c><00:01:36.640><c> don't</c><00:01:36.799><c> even</c><00:01:37.040><c> use</c>
+
+00:01:37.270 --> 00:01:37.280 align:start position:0%
+follow-up video because I don't even use
+ 
+
+00:01:37.280 --> 00:01:39.109 align:start position:0%
+follow-up video because I don't even use
+and<00:01:37.600><c> have</c><00:01:37.759><c> that</c><00:01:38.000><c> query</c><00:01:38.320><c> at</c><00:01:38.479><c> all.</c><00:01:38.799><c> But</c><00:01:38.880><c> still</c>
+
+00:01:39.109 --> 00:01:39.119 align:start position:0%
+and have that query at all. But still
+ 
+
+00:01:39.119 --> 00:01:40.789 align:start position:0%
+and have that query at all. But still
+though,<00:01:39.439><c> I</c><00:01:39.600><c> could</c><00:01:39.759><c> have</c><00:01:39.920><c> probably</c><00:01:40.320><c> phrased</c><00:01:40.640><c> it</c>
+
+00:01:40.789 --> 00:01:40.799 align:start position:0%
+though, I could have probably phrased it
+ 
+
+00:01:40.799 --> 00:01:42.789 align:start position:0%
+though, I could have probably phrased it
+a<00:01:40.960><c> bit</c><00:01:41.119><c> differently</c><00:01:41.600><c> or</c><00:01:41.840><c> even</c><00:01:42.079><c> used</c><00:01:42.400><c> prepare</c>
+
+00:01:42.789 --> 00:01:42.799 align:start position:0%
+a bit differently or even used prepare
+ 
+
+00:01:42.799 --> 00:01:44.630 align:start position:0%
+a bit differently or even used prepare
+statements<00:01:43.200><c> to</c><00:01:43.439><c> avoid</c><00:01:43.759><c> confusion.</c><00:01:44.400><c> You</c><00:01:44.560><c> can</c>
+
+00:01:44.630 --> 00:01:44.640 align:start position:0%
+statements to avoid confusion. You can
+ 
+
+00:01:44.640 --> 00:01:46.149 align:start position:0%
+statements to avoid confusion. You can
+think<00:01:44.799><c> of</c><00:01:44.960><c> this</c><00:01:45.119><c> query</c><00:01:45.439><c> as</c><00:01:45.600><c> a</c><00:01:45.759><c> debug</c>
+
+00:01:46.149 --> 00:01:46.159 align:start position:0%
+think of this query as a debug
+ 
+
+00:01:46.159 --> 00:01:48.149 align:start position:0%
+think of this query as a debug
+statement.<00:01:46.720><c> it</c><00:01:46.880><c> was</c><00:01:47.040><c> simpler</c><00:01:47.360><c> and</c><00:01:47.680><c> one</c><00:01:47.920><c> less</c>
+
+00:01:48.149 --> 00:01:48.159 align:start position:0%
+statement. it was simpler and one less
+ 
+
+00:01:48.159 --> 00:01:50.310 align:start position:0%
+statement. it was simpler and one less
+line<00:01:48.399><c> of</c><00:01:48.640><c> code</c><00:01:48.880><c> to</c><00:01:49.119><c> use</c><00:01:49.360><c> query</c><00:01:49.680><c> method</c><00:01:50.000><c> instead</c>
+
+00:01:50.310 --> 00:01:50.320 align:start position:0%
+line of code to use query method instead
+ 
+
+00:01:50.320 --> 00:01:52.149 align:start position:0%
+line of code to use query method instead
+of<00:01:50.479><c> preparing</c><00:01:50.880><c> it</c><00:01:51.040><c> and</c><00:01:51.280><c> then</c><00:01:51.439><c> executing</c><00:01:52.000><c> the</c>
+
+00:01:52.149 --> 00:01:52.159 align:start position:0%
+of preparing it and then executing the
+ 
+
+00:01:52.159 --> 00:01:54.069 align:start position:0%
+of preparing it and then executing the
+query.<00:01:52.640><c> Yeah,</c><00:01:52.880><c> there</c><00:01:53.040><c> is</c><00:01:53.200><c> that</c><00:01:53.360><c> second</c><00:01:53.680><c> order</c>
+
+00:01:54.069 --> 00:01:54.079 align:start position:0%
+query. Yeah, there is that second order
+ 
+
+00:01:54.079 --> 00:01:56.149 align:start position:0%
+query. Yeah, there is that second order
+SQL<00:01:54.479><c> injection</c><00:01:54.960><c> case,</c><00:01:55.360><c> but</c><00:01:55.600><c> we</c><00:01:55.840><c> are</c><00:01:56.000><c> not</c>
+
+00:01:56.149 --> 00:01:56.159 align:start position:0%
+SQL injection case, but we are not
+ 
+
+00:01:56.159 --> 00:01:58.389 align:start position:0%
+SQL injection case, but we are not
+storing<00:01:56.479><c> any</c><00:01:56.799><c> data</c><00:01:57.040><c> or</c><00:01:57.360><c> selecting</c><00:01:57.840><c> any</c><00:01:58.079><c> data</c>
+
+00:01:58.389 --> 00:01:58.399 align:start position:0%
+storing any data or selecting any data
+ 
+
+00:01:58.399 --> 00:02:00.389 align:start position:0%
+storing any data or selecting any data
+that<00:01:58.640><c> we</c><00:01:58.880><c> are</c><00:01:58.960><c> injecting</c><00:01:59.520><c> into</c><00:01:59.759><c> the</c><00:02:00.000><c> query.</c>
+
+00:02:00.389 --> 00:02:00.399 align:start position:0%
+that we are injecting into the query.
+ 
+
+00:02:00.399 --> 00:02:02.310 align:start position:0%
+that we are injecting into the query.
+We're<00:02:00.640><c> simply</c><00:02:00.960><c> casting</c><00:02:01.360><c> an</c><00:02:01.600><c> ID</c><00:02:01.920><c> into</c><00:02:02.079><c> an</c>
+
+00:02:02.310 --> 00:02:02.320 align:start position:0%
+We're simply casting an ID into an
+ 
+
+00:02:02.320 --> 00:02:04.149 align:start position:0%
+We're simply casting an ID into an
+integer<00:02:02.640><c> and</c><00:02:02.880><c> passing</c><00:02:03.200><c> the</c><00:02:03.360><c> integer</c><00:02:03.759><c> into</c><00:02:04.000><c> the</c>
+
+00:02:04.149 --> 00:02:04.159 align:start position:0%
+integer and passing the integer into the
+ 
+
+00:02:04.159 --> 00:02:05.910 align:start position:0%
+integer and passing the integer into the
+query.<00:02:04.560><c> But</c><00:02:04.719><c> I</c><00:02:04.880><c> should</c><00:02:04.960><c> have</c><00:02:05.119><c> clarified</c><00:02:05.680><c> and</c>
+
+00:02:05.910 --> 00:02:05.920 align:start position:0%
+query. But I should have clarified and
+ 
+
+00:02:05.920 --> 00:02:07.910 align:start position:0%
+query. But I should have clarified and
+phrased<00:02:06.240><c> it</c><00:02:06.399><c> a</c><00:02:06.640><c> bit</c><00:02:06.719><c> better</c><00:02:07.119><c> or</c><00:02:07.360><c> not</c><00:02:07.520><c> cut</c><00:02:07.759><c> out</c>
+
+00:02:07.910 --> 00:02:07.920 align:start position:0%
+phrased it a bit better or not cut out
+ 
+
+00:02:07.920 --> 00:02:09.830 align:start position:0%
+phrased it a bit better or not cut out
+the<00:02:08.160><c> part</c><00:02:08.319><c> that</c><00:02:08.560><c> I</c><00:02:08.720><c> left</c><00:02:08.959><c> out</c><00:02:09.200><c> from</c><00:02:09.440><c> the</c><00:02:09.599><c> last</c>
+
+00:02:09.830 --> 00:02:09.840 align:start position:0%
+the part that I left out from the last
+ 
+
+00:02:09.840 --> 00:02:11.350 align:start position:0%
+the part that I left out from the last
+lesson,<00:02:10.239><c> which</c><00:02:10.479><c> would</c><00:02:10.720><c> have</c><00:02:10.879><c> made</c><00:02:11.120><c> more</c>
+
+00:02:11.350 --> 00:02:11.360 align:start position:0%
+lesson, which would have made more
+ 
+
+00:02:11.360 --> 00:02:13.430 align:start position:0%
+lesson, which would have made more
+sense.<00:02:11.760><c> Also</c><00:02:12.080><c> note</c><00:02:12.319><c> that</c><00:02:12.480><c> some</c><00:02:12.800><c> videos</c><00:02:13.120><c> have</c>
+
+00:02:13.430 --> 00:02:13.440 align:start position:0%
+sense. Also note that some videos have
+ 
+
+00:02:13.440 --> 00:02:15.270 align:start position:0%
+sense. Also note that some videos have
+follow-up<00:02:13.920><c> videos</c><00:02:14.239><c> and</c><00:02:14.480><c> some</c><00:02:14.720><c> videos</c><00:02:15.040><c> are</c>
+
+00:02:15.270 --> 00:02:15.280 align:start position:0%
+follow-up videos and some videos are
+ 
+
+00:02:15.280 --> 00:02:17.430 align:start position:0%
+follow-up videos and some videos are
+split<00:02:15.599><c> into</c><00:02:15.840><c> multiple</c><00:02:16.239><c> parts</c><00:02:16.640><c> like</c><00:02:16.800><c> the</c><00:02:17.040><c> PDO</c>
+
+00:02:17.430 --> 00:02:17.440 align:start position:0%
+split into multiple parts like the PDO
+ 
+
+00:02:17.440 --> 00:02:19.589 align:start position:0%
+split into multiple parts like the PDO
+lesson.<00:02:17.920><c> This</c><00:02:18.080><c> is</c><00:02:18.160><c> the</c><00:02:18.319><c> part</c><00:02:18.640><c> two.</c><00:02:18.959><c> So</c><00:02:19.200><c> judging</c>
+
+00:02:19.589 --> 00:02:19.599 align:start position:0%
+lesson. This is the part two. So judging
+ 
+
+00:02:19.599 --> 00:02:21.350 align:start position:0%
+lesson. This is the part two. So judging
+something<00:02:19.920><c> from</c><00:02:20.160><c> a</c><00:02:20.400><c> single</c><00:02:20.720><c> video</c><00:02:21.040><c> is</c>
+
+00:02:21.350 --> 00:02:21.360 align:start position:0%
+something from a single video is
+ 
+
+00:02:21.360 --> 00:02:23.270 align:start position:0%
+something from a single video is
+pointless<00:02:21.840><c> since</c><00:02:22.160><c> it</c><00:02:22.319><c> may</c><00:02:22.560><c> have</c><00:02:22.720><c> already</c><00:02:23.040><c> been</c>
+
+00:02:23.270 --> 00:02:23.280 align:start position:0%
+pointless since it may have already been
+ 
+
+00:02:23.280 --> 00:02:24.949 align:start position:0%
+pointless since it may have already been
+addressed<00:02:23.680><c> in</c><00:02:23.920><c> the</c><00:02:24.160><c> next</c><00:02:24.400><c> video.</c><00:02:24.800><c> Which</c>
+
+00:02:24.949 --> 00:02:24.959 align:start position:0%
+addressed in the next video. Which
+ 
+
+00:02:24.959 --> 00:02:26.790 align:start position:0%
+addressed in the next video. Which
+brings<00:02:25.200><c> me</c><00:02:25.440><c> to</c><00:02:25.599><c> the</c><00:02:25.760><c> next</c><00:02:26.000><c> concern</c><00:02:26.400><c> that</c><00:02:26.640><c> was</c>
+
+00:02:26.790 --> 00:02:26.800 align:start position:0%
+brings me to the next concern that was
+ 
+
+00:02:26.800 --> 00:02:28.710 align:start position:0%
+brings me to the next concern that was
+brought<00:02:27.040><c> up.</c><00:02:27.440><c> Concern</c><00:02:27.840><c> was</c><00:02:28.080><c> that</c><00:02:28.319><c> I</c><00:02:28.560><c> should</c>
+
+00:02:28.710 --> 00:02:28.720 align:start position:0%
+brought up. Concern was that I should
+ 
+
+00:02:28.720 --> 00:02:30.949 align:start position:0%
+brought up. Concern was that I should
+only<00:02:28.959><c> have</c><00:02:29.120><c> the</c><00:02:29.360><c> PDO</c><00:02:29.840><c> connection</c><00:02:30.319><c> part</c><00:02:30.640><c> within</c>
+
+00:02:30.949 --> 00:02:30.959 align:start position:0%
+only have the PDO connection part within
+ 
+
+00:02:30.959 --> 00:02:33.030 align:start position:0%
+only have the PDO connection part within
+the<00:02:31.120><c> try</c><00:02:31.440><c> catch</c><00:02:31.760><c> block</c><00:02:32.000><c> and</c><00:02:32.239><c> not</c><00:02:32.400><c> include</c><00:02:32.800><c> all</c>
+
+00:02:33.030 --> 00:02:33.040 align:start position:0%
+the try catch block and not include all
+ 
+
+00:02:33.040 --> 00:02:34.949 align:start position:0%
+the try catch block and not include all
+of<00:02:33.200><c> this</c><00:02:33.360><c> other</c><00:02:33.680><c> code</c><00:02:33.920><c> within</c><00:02:34.239><c> it.</c><00:02:34.560><c> Because</c><00:02:34.720><c> if</c>
+
+00:02:34.949 --> 00:02:34.959 align:start position:0%
+of this other code within it. Because if
+ 
+
+00:02:34.959 --> 00:02:36.869 align:start position:0%
+of this other code within it. Because if
+one<00:02:35.120><c> of</c><00:02:35.200><c> these</c><00:02:35.440><c> queries</c><00:02:35.840><c> threw</c><00:02:36.080><c> an</c><00:02:36.319><c> exception,</c>
+
+00:02:36.869 --> 00:02:36.879 align:start position:0%
+one of these queries threw an exception,
+ 
+
+00:02:36.879 --> 00:02:38.710 align:start position:0%
+one of these queries threw an exception,
+we<00:02:37.120><c> caught</c><00:02:37.360><c> it</c><00:02:37.519><c> and</c><00:02:37.760><c> then</c><00:02:37.920><c> we</c><00:02:38.080><c> would</c><00:02:38.319><c> rethrow</c>
+
+00:02:38.710 --> 00:02:38.720 align:start position:0%
+we caught it and then we would rethrow
+ 
+
+00:02:38.720 --> 00:02:40.309 align:start position:0%
+we caught it and then we would rethrow
+the<00:02:38.959><c> exception</c><00:02:39.440><c> again</c><00:02:39.760><c> which</c><00:02:40.080><c> would</c><00:02:40.239><c> be</c>
+
+00:02:40.309 --> 00:02:40.319 align:start position:0%
+the exception again which would be
+ 
+
+00:02:40.319 --> 00:02:42.710 align:start position:0%
+the exception again which would be
+pointless.<00:02:40.879><c> And</c><00:02:41.120><c> I</c><00:02:41.280><c> 100%</c><00:02:42.000><c> agree</c><00:02:42.319><c> with</c><00:02:42.480><c> that.</c>
+
+00:02:42.710 --> 00:02:42.720 align:start position:0%
+pointless. And I 100% agree with that.
+ 
+
+00:02:42.720 --> 00:02:44.470 align:start position:0%
+pointless. And I 100% agree with that.
+And<00:02:42.959><c> in</c><00:02:43.120><c> fact,</c><00:02:43.360><c> in</c><00:02:43.519><c> the</c><00:02:43.680><c> follow-up</c><00:02:44.160><c> video,</c>
+
+00:02:44.470 --> 00:02:44.480 align:start position:0%
+And in fact, in the follow-up video,
+ 
+
+00:02:44.480 --> 00:02:46.390 align:start position:0%
+And in fact, in the follow-up video,
+which<00:02:44.720><c> is</c><00:02:44.879><c> this</c><00:02:45.200><c> video</c><00:02:45.440><c> that</c><00:02:45.680><c> you're</c><00:02:46.000><c> about</c><00:02:46.160><c> to</c>
+
+00:02:46.390 --> 00:02:46.400 align:start position:0%
+which is this video that you're about to
+ 
+
+00:02:46.400 --> 00:02:48.550 align:start position:0%
+which is this video that you're about to
+see<00:02:46.720><c> and</c><00:02:46.879><c> which</c><00:02:47.120><c> was</c><00:02:47.360><c> recorded</c><00:02:47.840><c> before</c><00:02:48.239><c> these</c>
+
+00:02:48.550 --> 00:02:48.560 align:start position:0%
+see and which was recorded before these
+ 
+
+00:02:48.560 --> 00:02:50.390 align:start position:0%
+see and which was recorded before these
+concerns<00:02:49.040><c> were</c><00:02:49.280><c> raised,</c><00:02:49.680><c> you</c><00:02:49.840><c> will</c><00:02:50.080><c> notice</c>
+
+00:02:50.390 --> 00:02:50.400 align:start position:0%
+concerns were raised, you will notice
+ 
+
+00:02:50.400 --> 00:02:52.470 align:start position:0%
+concerns were raised, you will notice
+that<00:02:50.640><c> I</c><00:02:50.879><c> did</c><00:02:51.040><c> this</c><00:02:51.360><c> exact</c><00:02:51.680><c> same</c><00:02:51.920><c> thing.</c><00:02:52.239><c> I</c>
+
+00:02:52.470 --> 00:02:52.480 align:start position:0%
+that I did this exact same thing. I
+ 
+
+00:02:52.480 --> 00:02:54.550 align:start position:0%
+that I did this exact same thing. I
+simply<00:02:52.800><c> put</c><00:02:52.959><c> the</c><00:02:53.120><c> PDO</c><00:02:53.519><c> connection</c><00:02:54.000><c> to</c><00:02:54.239><c> try</c>
+
+00:02:54.550 --> 00:02:54.560 align:start position:0%
+simply put the PDO connection to try
+ 
+
+00:02:54.560 --> 00:02:56.390 align:start position:0%
+simply put the PDO connection to try
+catch<00:02:54.879><c> block</c><00:02:55.120><c> and</c><00:02:55.360><c> moved</c><00:02:55.519><c> other</c><00:02:55.840><c> queries</c><00:02:56.239><c> out</c>
+
+00:02:56.390 --> 00:02:56.400 align:start position:0%
+catch block and moved other queries out
+ 
+
+00:02:56.400 --> 00:02:58.390 align:start position:0%
+catch block and moved other queries out
+of<00:02:56.480><c> it.</c><00:02:56.879><c> Which</c><00:02:57.040><c> goes</c><00:02:57.280><c> back</c><00:02:57.440><c> to</c><00:02:57.680><c> the</c><00:02:57.840><c> point</c><00:02:58.160><c> I</c>
+
+00:02:58.390 --> 00:02:58.400 align:start position:0%
+of it. Which goes back to the point I
+ 
+
+00:02:58.400 --> 00:03:00.309 align:start position:0%
+of it. Which goes back to the point I
+made<00:02:58.720><c> earlier.</c><00:02:59.280><c> As</c><00:02:59.440><c> I</c><00:02:59.599><c> mentioned</c><00:02:59.840><c> before,</c><00:03:00.160><c> the</c>
+
+00:03:00.309 --> 00:03:00.319 align:start position:0%
+made earlier. As I mentioned before, the
+ 
+
+00:03:00.319 --> 00:03:02.229 align:start position:0%
+made earlier. As I mentioned before, the
+PDO<00:03:00.720><c> lesson</c><00:03:01.040><c> was</c><00:03:01.280><c> split</c><00:03:01.519><c> into</c><00:03:01.840><c> multiple</c>
+
+00:03:02.229 --> 00:03:02.239 align:start position:0%
+PDO lesson was split into multiple
+ 
+
+00:03:02.239 --> 00:03:04.470 align:start position:0%
+PDO lesson was split into multiple
+videos.<00:03:02.640><c> I</c><00:03:02.879><c> realized</c><00:03:03.280><c> it</c><00:03:03.519><c> while</c><00:03:03.760><c> editing</c><00:03:04.159><c> the</c>
+
+00:03:04.470 --> 00:03:04.480 align:start position:0%
+videos. I realized it while editing the
+ 
+
+00:03:04.480 --> 00:03:06.229 align:start position:0%
+videos. I realized it while editing the
+first<00:03:04.720><c> video</c><00:03:05.040><c> that</c><00:03:05.280><c> I</c><00:03:05.519><c> got</c><00:03:05.680><c> carried</c><00:03:06.000><c> away</c>
+
+00:03:06.229 --> 00:03:06.239 align:start position:0%
+first video that I got carried away
+ 
+
+00:03:06.239 --> 00:03:07.990 align:start position:0%
+first video that I got carried away
+while<00:03:06.640><c> talking</c><00:03:06.959><c> about</c><00:03:07.120><c> the</c><00:03:07.360><c> important</c><00:03:07.760><c> stuff</c>
+
+00:03:07.990 --> 00:03:08.000 align:start position:0%
+while talking about the important stuff
+ 
+
+00:03:08.000 --> 00:03:10.229 align:start position:0%
+while talking about the important stuff
+and<00:03:08.319><c> simply</c><00:03:08.720><c> continued</c><00:03:09.200><c> writing</c><00:03:09.519><c> the</c><00:03:09.760><c> queries</c>
+
+00:03:10.229 --> 00:03:10.239 align:start position:0%
+and simply continued writing the queries
+ 
+
+00:03:10.239 --> 00:03:12.390 align:start position:0%
+and simply continued writing the queries
+within<00:03:10.560><c> the</c><00:03:10.800><c> same</c><00:03:11.040><c> try</c><00:03:11.360><c> catch</c><00:03:11.599><c> block.</c><00:03:12.000><c> Once</c><00:03:12.239><c> I</c>
+
+00:03:12.390 --> 00:03:12.400 align:start position:0%
+within the same try catch block. Once I
+ 
+
+00:03:12.400 --> 00:03:14.550 align:start position:0%
+within the same try catch block. Once I
+realized<00:03:12.800><c> it,</c><00:03:13.040><c> I</c><00:03:13.200><c> fixed</c><00:03:13.440><c> it</c><00:03:13.760><c> and</c><00:03:13.920><c> that</c><00:03:14.159><c> fix</c><00:03:14.400><c> is</c>
+
+00:03:14.550 --> 00:03:14.560 align:start position:0%
+realized it, I fixed it and that fix is
+ 
+
+00:03:14.560 --> 00:03:16.390 align:start position:0%
+realized it, I fixed it and that fix is
+within<00:03:14.879><c> the</c><00:03:15.040><c> part</c><00:03:15.280><c> two</c><00:03:15.440><c> of</c><00:03:15.680><c> the</c><00:03:15.840><c> lesson</c><00:03:16.239><c> which</c>
+
+00:03:16.390 --> 00:03:16.400 align:start position:0%
+within the part two of the lesson which
+ 
+
+00:03:16.400 --> 00:03:18.229 align:start position:0%
+within the part two of the lesson which
+is<00:03:16.560><c> this</c><00:03:16.800><c> video.</c><00:03:17.200><c> Either</c><00:03:17.519><c> way,</c><00:03:17.760><c> I</c><00:03:17.920><c> did</c><00:03:18.080><c> not</c>
+
+00:03:18.229 --> 00:03:18.239 align:start position:0%
+is this video. Either way, I did not
+ 
+
+00:03:18.239 --> 00:03:19.990 align:start position:0%
+is this video. Either way, I did not
+think<00:03:18.480><c> either</c><00:03:18.800><c> of</c><00:03:18.959><c> these</c><00:03:19.200><c> things</c><00:03:19.440><c> were</c><00:03:19.599><c> a</c><00:03:19.840><c> big</c>
+
+00:03:19.990 --> 00:03:20.000 align:start position:0%
+think either of these things were a big
+ 
+
+00:03:20.000 --> 00:03:21.750 align:start position:0%
+think either of these things were a big
+deal.<00:03:20.319><c> But</c><00:03:20.480><c> since</c><00:03:20.640><c> it</c><00:03:20.879><c> was</c><00:03:21.040><c> brought</c><00:03:21.280><c> up</c><00:03:21.440><c> to</c><00:03:21.599><c> me,</c>
+
+00:03:21.750 --> 00:03:21.760 align:start position:0%
+deal. But since it was brought up to me,
+ 
+
+00:03:21.760 --> 00:03:23.830 align:start position:0%
+deal. But since it was brought up to me,
+I<00:03:22.000><c> decided</c><00:03:22.319><c> to</c><00:03:22.560><c> edit</c><00:03:22.879><c> this</c><00:03:23.120><c> video,</c><00:03:23.440><c> which</c><00:03:23.680><c> was</c>
+
+00:03:23.830 --> 00:03:23.840 align:start position:0%
+I decided to edit this video, which was
+ 
+
+00:03:23.840 --> 00:03:25.670 align:start position:0%
+I decided to edit this video, which was
+already<00:03:24.159><c> pre-recorded,</c><00:03:24.959><c> and</c><00:03:25.200><c> address</c><00:03:25.519><c> them</c>
+
+00:03:25.670 --> 00:03:25.680 align:start position:0%
+already pre-recorded, and address them
+ 
+
+00:03:25.680 --> 00:03:28.070 align:start position:0%
+already pre-recorded, and address them
+here.<00:03:26.080><c> I'm</c><00:03:26.319><c> totally</c><00:03:26.720><c> open</c><00:03:27.040><c> to</c><00:03:27.200><c> criticism</c><00:03:27.760><c> as</c>
+
+00:03:28.070 --> 00:03:28.080 align:start position:0%
+here. I'm totally open to criticism as
+ 
+
+00:03:28.080 --> 00:03:29.830 align:start position:0%
+here. I'm totally open to criticism as
+long<00:03:28.159><c> as</c><00:03:28.319><c> it's</c><00:03:28.640><c> constructive,</c><00:03:29.200><c> but</c><00:03:29.440><c> taking</c>
+
+00:03:29.830 --> 00:03:29.840 align:start position:0%
+long as it's constructive, but taking
+ 
+
+00:03:29.840 --> 00:03:31.750 align:start position:0%
+long as it's constructive, but taking
+things<00:03:30.080><c> out</c><00:03:30.319><c> of</c><00:03:30.480><c> context</c><00:03:30.879><c> and</c><00:03:31.120><c> being</c><00:03:31.360><c> negative</c>
+
+00:03:31.750 --> 00:03:31.760 align:start position:0%
+things out of context and being negative
+ 
+
+00:03:31.760 --> 00:03:33.670 align:start position:0%
+things out of context and being negative
+is<00:03:32.080><c> not</c><00:03:32.239><c> cool.</c><00:03:32.720><c> It</c><00:03:32.879><c> would</c><00:03:33.040><c> have</c><00:03:33.120><c> been</c><00:03:33.280><c> a</c><00:03:33.519><c> lot</c>
+
+00:03:33.670 --> 00:03:33.680 align:start position:0%
+is not cool. It would have been a lot
+ 
+
+00:03:33.680 --> 00:03:35.350 align:start position:0%
+is not cool. It would have been a lot
+better<00:03:33.920><c> and</c><00:03:34.159><c> nicer</c><00:03:34.560><c> for</c><00:03:34.720><c> the</c><00:03:34.959><c> person</c><00:03:35.120><c> who</c>
+
+00:03:35.350 --> 00:03:35.360 align:start position:0%
+better and nicer for the person who
+ 
+
+00:03:35.360 --> 00:03:36.869 align:start position:0%
+better and nicer for the person who
+reached<00:03:35.680><c> out</c><00:03:35.760><c> to</c><00:03:35.920><c> me</c><00:03:36.080><c> to</c><00:03:36.319><c> raise</c><00:03:36.560><c> these</c>
+
+00:03:36.869 --> 00:03:36.879 align:start position:0%
+reached out to me to raise these
+ 
+
+00:03:36.879 --> 00:03:38.949 align:start position:0%
+reached out to me to raise these
+concerns<00:03:37.360><c> a</c><00:03:37.599><c> bit</c><00:03:37.760><c> differently.</c><00:03:38.480><c> For</c><00:03:38.560><c> example,</c>
+
+00:03:38.949 --> 00:03:38.959 align:start position:0%
+concerns a bit differently. For example,
+ 
+
+00:03:38.959 --> 00:03:40.710 align:start position:0%
+concerns a bit differently. For example,
+it<00:03:39.120><c> would</c><00:03:39.280><c> have</c><00:03:39.440><c> been</c><00:03:39.680><c> 100</c><00:03:39.920><c> times</c><00:03:40.159><c> better</c><00:03:40.400><c> if</c>
+
+00:03:40.710 --> 00:03:40.720 align:start position:0%
+it would have been 100 times better if
+ 
+
+00:03:40.720 --> 00:03:42.710 align:start position:0%
+it would have been 100 times better if
+comment<00:03:41.120><c> with</c><00:03:41.360><c> these</c><00:03:41.680><c> concerns</c><00:03:42.080><c> were</c><00:03:42.319><c> posted</c>
+
+00:03:42.710 --> 00:03:42.720 align:start position:0%
+comment with these concerns were posted
+ 
+
+00:03:42.720 --> 00:03:44.630 align:start position:0%
+comment with these concerns were posted
+in<00:03:42.879><c> the</c><00:03:43.040><c> last</c><00:03:43.280><c> video</c><00:03:43.599><c> on</c><00:03:43.840><c> the</c><00:03:44.000><c> YouTube.</c><00:03:44.480><c> That</c>
+
+00:03:44.630 --> 00:03:44.640 align:start position:0%
+in the last video on the YouTube. That
+ 
+
+00:03:44.640 --> 00:03:46.390 align:start position:0%
+in the last video on the YouTube. That
+way<00:03:44.799><c> I</c><00:03:45.040><c> would</c><00:03:45.120><c> have</c><00:03:45.280><c> addressed</c><00:03:45.680><c> it</c><00:03:45.840><c> there</c><00:03:46.080><c> and</c>
+
+00:03:46.390 --> 00:03:46.400 align:start position:0%
+way I would have addressed it there and
+ 
+
+00:03:46.400 --> 00:03:47.910 align:start position:0%
+way I would have addressed it there and
+everyone<00:03:46.720><c> else</c><00:03:46.959><c> could</c><00:03:47.200><c> have</c><00:03:47.360><c> stated</c><00:03:47.599><c> their</c>
+
+00:03:47.910 --> 00:03:47.920 align:start position:0%
+everyone else could have stated their
+ 
+
+00:03:47.920 --> 00:03:49.509 align:start position:0%
+everyone else could have stated their
+opinions.<00:03:48.400><c> It</c><00:03:48.560><c> could</c><00:03:48.720><c> have</c><00:03:48.879><c> been</c><00:03:49.040><c> a</c><00:03:49.280><c> nice,</c>
+
+00:03:49.509 --> 00:03:49.519 align:start position:0%
+opinions. It could have been a nice,
+ 
+
+00:03:49.519 --> 00:03:51.430 align:start position:0%
+opinions. It could have been a nice,
+productive<00:03:50.000><c> and</c><00:03:50.239><c> interesting</c><00:03:50.799><c> conversation</c>
+
+00:03:51.430 --> 00:03:51.440 align:start position:0%
+productive and interesting conversation
+ 
+
+00:03:51.440 --> 00:03:53.750 align:start position:0%
+productive and interesting conversation
+or<00:03:51.680><c> a</c><00:03:51.840><c> debate.</c><00:03:52.159><c> I</c><00:03:52.480><c> take</c><00:03:52.640><c> this</c><00:03:52.879><c> channel</c><00:03:53.280><c> and</c><00:03:53.519><c> my</c>
+
+00:03:53.750 --> 00:03:53.760 align:start position:0%
+or a debate. I take this channel and my
+ 
+
+00:03:53.760 --> 00:03:55.589 align:start position:0%
+or a debate. I take this channel and my
+content<00:03:54.159><c> seriously</c><00:03:54.640><c> and</c><00:03:54.799><c> I</c><00:03:55.040><c> listen</c><00:03:55.280><c> to</c><00:03:55.440><c> my</c>
+
+00:03:55.589 --> 00:03:55.599 align:start position:0%
+content seriously and I listen to my
+ 
+
+00:03:55.599 --> 00:03:57.830 align:start position:0%
+content seriously and I listen to my
+viewers<00:03:56.159><c> whether</c><00:03:56.480><c> the</c><00:03:56.720><c> feedback</c><00:03:57.040><c> is</c><00:03:57.280><c> good</c><00:03:57.519><c> or</c>
+
+00:03:57.830 --> 00:03:57.840 align:start position:0%
+viewers whether the feedback is good or
+ 
+
+00:03:57.840 --> 00:03:59.589 align:start position:0%
+viewers whether the feedback is good or
+bad<00:03:58.000><c> and</c><00:03:58.239><c> I</c><00:03:58.480><c> appreciate</c><00:03:58.879><c> all</c><00:03:59.120><c> kinds</c><00:03:59.360><c> of</c>
+
+00:03:59.589 --> 00:03:59.599 align:start position:0%
+bad and I appreciate all kinds of
+ 
+
+00:03:59.599 --> 00:04:01.589 align:start position:0%
+bad and I appreciate all kinds of
+feedback.<00:04:00.159><c> That</c><00:04:00.319><c> is</c><00:04:00.480><c> why</c><00:04:00.640><c> I</c><00:04:00.879><c> did</c><00:04:01.040><c> not</c><00:04:01.280><c> ignore</c>
+
+00:04:01.589 --> 00:04:01.599 align:start position:0%
+feedback. That is why I did not ignore
+ 
+
+00:04:01.599 --> 00:04:03.350 align:start position:0%
+feedback. That is why I did not ignore
+these<00:04:01.840><c> concerns</c><00:04:02.319><c> which</c><00:04:02.560><c> I</c><00:04:02.720><c> could</c><00:04:02.879><c> have</c><00:04:03.120><c> done</c>
+
+00:04:03.350 --> 00:04:03.360 align:start position:0%
+these concerns which I could have done
+ 
+
+00:04:03.360 --> 00:04:05.270 align:start position:0%
+these concerns which I could have done
+but<00:04:03.599><c> instead</c><00:04:03.920><c> I</c><00:04:04.159><c> decided</c><00:04:04.560><c> to</c><00:04:04.799><c> address</c><00:04:05.040><c> them</c>
+
+00:04:05.270 --> 00:04:05.280 align:start position:0%
+but instead I decided to address them
+ 
+
+00:04:05.280 --> 00:04:07.830 align:start position:0%
+but instead I decided to address them
+and<00:04:05.519><c> clarify</c><00:04:06.080><c> and</c><00:04:06.400><c> make</c><00:04:06.640><c> things</c><00:04:06.959><c> clear.</c><00:04:07.439><c> I</c><00:04:07.680><c> do</c>
+
+00:04:07.830 --> 00:04:07.840 align:start position:0%
+and clarify and make things clear. I do
+ 
+
+00:04:07.840 --> 00:04:09.589 align:start position:0%
+and clarify and make things clear. I do
+apologize<00:04:08.319><c> for</c><00:04:08.560><c> taking</c><00:04:08.879><c> few</c><00:04:09.040><c> extra</c><00:04:09.360><c> minutes</c>
+
+00:04:09.589 --> 00:04:09.599 align:start position:0%
+apologize for taking few extra minutes
+ 
+
+00:04:09.599 --> 00:04:11.350 align:start position:0%
+apologize for taking few extra minutes
+of<00:04:09.760><c> your</c><00:04:10.000><c> time.</c><00:04:10.319><c> So</c><00:04:10.480><c> let's</c><00:04:10.720><c> continue</c><00:04:11.040><c> with</c><00:04:11.200><c> the</c>
+
+00:04:11.350 --> 00:04:11.360 align:start position:0%
+of your time. So let's continue with the
+ 
+
+00:04:11.360 --> 00:04:13.110 align:start position:0%
+of your time. So let's continue with the
+lesson.<00:04:11.840><c> Let's</c><00:04:12.080><c> start</c><00:04:12.239><c> with</c><00:04:12.400><c> the</c><00:04:12.640><c> database</c>
+
+00:04:13.110 --> 00:04:13.120 align:start position:0%
+lesson. Let's start with the database
+ 
+
+00:04:13.120 --> 00:04:15.030 align:start position:0%
+lesson. Let's start with the database
+transactions.<00:04:13.760><c> In</c><00:04:14.000><c> simple</c><00:04:14.400><c> terms,</c><00:04:14.799><c> a</c>
+
+00:04:15.030 --> 00:04:15.040 align:start position:0%
+transactions. In simple terms, a
+ 
+
+00:04:15.040 --> 00:04:17.270 align:start position:0%
+transactions. In simple terms, a
+transaction<00:04:15.599><c> is</c><00:04:15.920><c> kind</c><00:04:16.160><c> of</c><00:04:16.320><c> like</c><00:04:16.560><c> a</c><00:04:16.799><c> sequence</c>
+
+00:04:17.270 --> 00:04:17.280 align:start position:0%
+transaction is kind of like a sequence
+ 
+
+00:04:17.280 --> 00:04:19.430 align:start position:0%
+transaction is kind of like a sequence
+of<00:04:17.519><c> one</c><00:04:17.680><c> or</c><00:04:17.919><c> more</c><00:04:18.160><c> SQL</c><00:04:18.720><c> statements</c><00:04:19.120><c> or</c>
+
+00:04:19.430 --> 00:04:19.440 align:start position:0%
+of one or more SQL statements or
+ 
+
+00:04:19.440 --> 00:04:21.590 align:start position:0%
+of one or more SQL statements or
+operations<00:04:20.000><c> that</c><00:04:20.239><c> are</c><00:04:20.479><c> treated</c><00:04:20.799><c> as</c><00:04:21.040><c> a</c><00:04:21.280><c> whole</c>
+
+00:04:21.590 --> 00:04:21.600 align:start position:0%
+operations that are treated as a whole
+ 
+
+00:04:21.600 --> 00:04:23.909 align:start position:0%
+operations that are treated as a whole
+or<00:04:21.840><c> as</c><00:04:22.079><c> a</c><00:04:22.240><c> unit.</c><00:04:22.560><c> A</c><00:04:22.800><c> classic</c><00:04:23.120><c> example</c><00:04:23.520><c> that</c><00:04:23.759><c> you</c>
+
+00:04:23.909 --> 00:04:23.919 align:start position:0%
+or as a unit. A classic example that you
+ 
+
+00:04:23.919 --> 00:04:25.670 align:start position:0%
+or as a unit. A classic example that you
+might<00:04:24.160><c> come</c><00:04:24.320><c> across</c><00:04:24.639><c> on</c><00:04:24.880><c> where</c><00:04:25.120><c> you</c><00:04:25.280><c> would</c><00:04:25.440><c> use</c>
+
+00:04:25.670 --> 00:04:25.680 align:start position:0%
+might come across on where you would use
+ 
+
+00:04:25.680 --> 00:04:27.350 align:start position:0%
+might come across on where you would use
+database<00:04:26.240><c> transaction</c><00:04:26.800><c> is</c><00:04:27.040><c> when</c>
+
+00:04:27.350 --> 00:04:27.360 align:start position:0%
+database transaction is when
+ 
+
+00:04:27.360 --> 00:04:29.270 align:start position:0%
+database transaction is when
+transferring<00:04:27.919><c> money</c><00:04:28.160><c> from</c><00:04:28.400><c> one</c><00:04:28.639><c> account</c><00:04:29.040><c> to</c>
+
+00:04:29.270 --> 00:04:29.280 align:start position:0%
+transferring money from one account to
+ 
+
+00:04:29.280 --> 00:04:31.189 align:start position:0%
+transferring money from one account to
+another<00:04:29.759><c> like</c><00:04:30.000><c> transferring</c><00:04:30.479><c> from</c><00:04:30.720><c> checkings</c>
+
+00:04:31.189 --> 00:04:31.199 align:start position:0%
+another like transferring from checkings
+ 
+
+00:04:31.199 --> 00:04:33.110 align:start position:0%
+another like transferring from checkings
+account<00:04:31.520><c> to</c><00:04:31.840><c> savings</c><00:04:32.240><c> account.</c><00:04:32.800><c> You</c><00:04:32.960><c> would</c>
+
+00:04:33.110 --> 00:04:33.120 align:start position:0%
+account to savings account. You would
+ 
+
+00:04:33.120 --> 00:04:34.629 align:start position:0%
+account to savings account. You would
+have<00:04:33.280><c> at</c><00:04:33.280><c> least</c><00:04:33.600><c> two</c><00:04:33.840><c> queries.</c><00:04:34.320><c> One</c><00:04:34.479><c> to</c>
+
+00:04:34.629 --> 00:04:34.639 align:start position:0%
+have at least two queries. One to
+ 
+
+00:04:34.639 --> 00:04:36.390 align:start position:0%
+have at least two queries. One to
+decrease<00:04:34.960><c> the</c><00:04:35.199><c> checkings</c><00:04:35.680><c> account</c><00:04:36.000><c> balance</c>
+
+00:04:36.390 --> 00:04:36.400 align:start position:0%
+decrease the checkings account balance
+ 
+
+00:04:36.400 --> 00:04:38.550 align:start position:0%
+decrease the checkings account balance
+and<00:04:36.639><c> one</c><00:04:36.880><c> to</c><00:04:37.120><c> increase</c><00:04:37.440><c> the</c><00:04:37.680><c> savings</c><00:04:38.160><c> account</c>
+
+00:04:38.550 --> 00:04:38.560 align:start position:0%
+and one to increase the savings account
+ 
+
+00:04:38.560 --> 00:04:40.310 align:start position:0%
+and one to increase the savings account
+balance.<00:04:39.199><c> And</c><00:04:39.360><c> then</c><00:04:39.520><c> you</c><00:04:39.680><c> might</c><00:04:39.919><c> have</c><00:04:40.080><c> some</c>
+
+00:04:40.310 --> 00:04:40.320 align:start position:0%
+balance. And then you might have some
+ 
+
+00:04:40.320 --> 00:04:42.550 align:start position:0%
+balance. And then you might have some
+additional<00:04:40.720><c> queries</c><00:04:41.280><c> probably</c><00:04:41.759><c> one</c><00:04:42.080><c> maybe</c><00:04:42.320><c> to</c>
+
+00:04:42.550 --> 00:04:42.560 align:start position:0%
+additional queries probably one maybe to
+ 
+
+00:04:42.560 --> 00:04:44.790 align:start position:0%
+additional queries probably one maybe to
+log<00:04:42.880><c> this</c><00:04:43.120><c> action</c><00:04:43.600><c> somewhere</c><00:04:43.919><c> in</c><00:04:44.160><c> a</c><00:04:44.400><c> table</c>
+
+00:04:44.790 --> 00:04:44.800 align:start position:0%
+log this action somewhere in a table
+ 
+
+00:04:44.800 --> 00:04:47.189 align:start position:0%
+log this action somewhere in a table
+called<00:04:45.199><c> transfers</c><00:04:45.759><c> or</c><00:04:46.080><c> transactions</c><00:04:46.880><c> and</c><00:04:47.120><c> so</c>
+
+00:04:47.189 --> 00:04:47.199 align:start position:0%
+called transfers or transactions and so
+ 
+
+00:04:47.199 --> 00:04:49.110 align:start position:0%
+called transfers or transactions and so
+on.<00:04:47.520><c> The</c><00:04:47.759><c> queries</c><00:04:48.240><c> would</c><00:04:48.479><c> look</c><00:04:48.800><c> something</c>
+
+00:04:49.110 --> 00:04:49.120 align:start position:0%
+on. The queries would look something
+ 
+
+00:04:49.120 --> 00:04:50.710 align:start position:0%
+on. The queries would look something
+like<00:04:49.360><c> this.</c><00:04:49.680><c> So</c><00:04:49.840><c> you</c><00:04:50.000><c> would</c><00:04:50.160><c> have</c><00:04:50.240><c> the</c><00:04:50.479><c> first</c>
+
+00:04:50.710 --> 00:04:50.720 align:start position:0%
+like this. So you would have the first
+ 
+
+00:04:50.720 --> 00:04:52.710 align:start position:0%
+like this. So you would have the first
+query<00:04:51.040><c> to</c><00:04:51.280><c> update</c><00:04:51.600><c> the</c><00:04:51.759><c> checkings</c><00:04:52.240><c> account</c>
+
+00:04:52.710 --> 00:04:52.720 align:start position:0%
+query to update the checkings account
+ 
+
+00:04:52.720 --> 00:04:54.550 align:start position:0%
+query to update the checkings account
+table<00:04:53.199><c> where</c><00:04:53.520><c> you</c><00:04:53.680><c> would</c><00:04:53.840><c> decrement</c><00:04:54.320><c> the</c>
+
+00:04:54.550 --> 00:04:54.560 align:start position:0%
+table where you would decrement the
+ 
+
+00:04:54.560 --> 00:04:57.590 align:start position:0%
+table where you would decrement the
+balance<00:04:55.040><c> by</c><00:04:55.440><c> $2,000</c><00:04:56.400><c> for</c><00:04:56.560><c> example</c><00:04:57.120><c> for</c><00:04:57.360><c> a</c>
+
+00:04:57.590 --> 00:04:57.600 align:start position:0%
+balance by $2,000 for example for a
+ 
+
+00:04:57.600 --> 00:04:59.350 align:start position:0%
+balance by $2,000 for example for a
+specific<00:04:58.000><c> account</c><00:04:58.400><c> number.</c><00:04:58.880><c> Then</c><00:04:59.040><c> you</c><00:04:59.199><c> would</c>
+
+00:04:59.350 --> 00:04:59.360 align:start position:0%
+specific account number. Then you would
+ 
+
+00:04:59.360 --> 00:05:00.870 align:start position:0%
+specific account number. Then you would
+have<00:04:59.440><c> a</c><00:04:59.680><c> second</c><00:04:59.919><c> query</c><00:05:00.320><c> where</c><00:05:00.560><c> you're</c>
+
+00:05:00.870 --> 00:05:00.880 align:start position:0%
+have a second query where you're
+ 
+
+00:05:00.880 --> 00:05:03.110 align:start position:0%
+have a second query where you're
+updating<00:05:01.360><c> the</c><00:05:01.600><c> savings</c><00:05:02.080><c> account</c><00:05:02.560><c> and</c><00:05:02.880><c> you're</c>
+
+00:05:03.110 --> 00:05:03.120 align:start position:0%
+updating the savings account and you're
+ 
+
+00:05:03.120 --> 00:05:05.270 align:start position:0%
+updating the savings account and you're
+increasing<00:05:03.680><c> or</c><00:05:04.000><c> incrementing</c><00:05:04.639><c> the</c><00:05:04.880><c> balance</c>
+
+00:05:05.270 --> 00:05:05.280 align:start position:0%
+increasing or incrementing the balance
+ 
+
+00:05:05.280 --> 00:05:08.469 align:start position:0%
+increasing or incrementing the balance
+by<00:05:05.680><c> $2,000</c><00:05:06.800><c> for</c><00:05:07.039><c> a</c><00:05:07.280><c> specific</c><00:05:07.759><c> account.</c><00:05:08.320><c> And</c>
+
+00:05:08.469 --> 00:05:08.479 align:start position:0%
+by $2,000 for a specific account. And
+ 
+
+00:05:08.479 --> 00:05:10.230 align:start position:0%
+by $2,000 for a specific account. And
+then<00:05:08.720><c> the</c><00:05:08.960><c> third</c><00:05:09.199><c> query</c><00:05:09.520><c> where</c><00:05:09.759><c> you</c><00:05:09.919><c> would</c><00:05:10.080><c> be</c>
+
+00:05:10.230 --> 00:05:10.240 align:start position:0%
+then the third query where you would be
+ 
+
+00:05:10.240 --> 00:05:12.230 align:start position:0%
+then the third query where you would be
+inserting<00:05:10.720><c> a</c><00:05:10.880><c> new</c><00:05:11.280><c> row</c><00:05:11.360><c> to</c><00:05:11.520><c> the</c><00:05:11.759><c> transfers</c>
+
+00:05:12.230 --> 00:05:12.240 align:start position:0%
+inserting a new row to the transfers
+ 
+
+00:05:12.240 --> 00:05:14.629 align:start position:0%
+inserting a new row to the transfers
+table,<00:05:12.720><c> logging</c><00:05:13.199><c> this</c><00:05:13.600><c> transaction</c><00:05:14.160><c> or</c><00:05:14.400><c> this</c>
+
+00:05:14.629 --> 00:05:14.639 align:start position:0%
+table, logging this transaction or this
+ 
+
+00:05:14.639 --> 00:05:16.629 align:start position:0%
+table, logging this transaction or this
+action.<00:05:15.199><c> Now,</c><00:05:15.360><c> what</c><00:05:15.600><c> happens</c><00:05:15.840><c> if</c><00:05:16.160><c> the</c><00:05:16.400><c> first</c>
+
+00:05:16.629 --> 00:05:16.639 align:start position:0%
+action. Now, what happens if the first
+ 
+
+00:05:16.639 --> 00:05:18.950 align:start position:0%
+action. Now, what happens if the first
+query<00:05:17.039><c> was</c><00:05:17.360><c> successful</c><00:05:18.080><c> and</c><00:05:18.320><c> it</c><00:05:18.560><c> decreased</c>
+
+00:05:18.950 --> 00:05:18.960 align:start position:0%
+query was successful and it decreased
+ 
+
+00:05:18.960 --> 00:05:21.189 align:start position:0%
+query was successful and it decreased
+the<00:05:19.199><c> balance</c><00:05:19.600><c> on</c><00:05:19.759><c> the</c><00:05:20.000><c> checkings</c><00:05:20.479><c> account</c><00:05:20.800><c> by</c>
+
+00:05:21.189 --> 00:05:21.199 align:start position:0%
+the balance on the checkings account by
+ 
+
+00:05:21.199 --> 00:05:23.670 align:start position:0%
+the balance on the checkings account by
+$2,000,<00:05:22.160><c> but</c><00:05:22.400><c> then</c><00:05:22.639><c> something</c><00:05:23.039><c> went</c><00:05:23.280><c> wrong</c>
+
+00:05:23.670 --> 00:05:23.680 align:start position:0%
+$2,000, but then something went wrong
+ 
+
+00:05:23.680 --> 00:05:25.830 align:start position:0%
+$2,000, but then something went wrong
+before<00:05:24.000><c> it</c><00:05:24.320><c> had</c><00:05:24.479><c> a</c><00:05:24.720><c> chance</c><00:05:24.880><c> to</c><00:05:25.120><c> execute</c><00:05:25.600><c> the</c>
+
+00:05:25.830 --> 00:05:25.840 align:start position:0%
+before it had a chance to execute the
+ 
+
+00:05:25.840 --> 00:05:27.990 align:start position:0%
+before it had a chance to execute the
+second<00:05:26.080><c> query</c><00:05:26.479><c> to</c><00:05:26.800><c> increase</c><00:05:27.280><c> the</c><00:05:27.600><c> savings</c>
+
+00:05:27.990 --> 00:05:28.000 align:start position:0%
+second query to increase the savings
+ 
+
+00:05:28.000 --> 00:05:30.790 align:start position:0%
+second query to increase the savings
+balance<00:05:28.400><c> by</c><00:05:28.720><c> $2,000.</c><00:05:29.840><c> Or</c><00:05:30.000><c> maybe</c><00:05:30.160><c> it</c><00:05:30.479><c> failed</c>
+
+00:05:30.790 --> 00:05:30.800 align:start position:0%
+balance by $2,000. Or maybe it failed
+ 
+
+00:05:30.800 --> 00:05:33.270 align:start position:0%
+balance by $2,000. Or maybe it failed
+while<00:05:31.199><c> executing</c><00:05:31.840><c> that</c><00:05:32.160><c> second</c><00:05:32.479><c> query.</c><00:05:33.039><c> This</c>
+
+00:05:33.270 --> 00:05:33.280 align:start position:0%
+while executing that second query. This
+ 
+
+00:05:33.280 --> 00:05:35.029 align:start position:0%
+while executing that second query. This
+means<00:05:33.440><c> that</c><00:05:33.680><c> your</c><00:05:34.000><c> checking</c><00:05:34.400><c> account</c><00:05:34.800><c> would</c>
+
+00:05:35.029 --> 00:05:35.039 align:start position:0%
+means that your checking account would
+ 
+
+00:05:35.039 --> 00:05:37.510 align:start position:0%
+means that your checking account would
+decrease<00:05:35.440><c> by</c><00:05:35.759><c> $2,000</c><00:05:36.639><c> and</c><00:05:36.880><c> your</c><00:05:37.120><c> savings</c>
+
+00:05:37.510 --> 00:05:37.520 align:start position:0%
+decrease by $2,000 and your savings
+ 
+
+00:05:37.520 --> 00:05:40.469 align:start position:0%
+decrease by $2,000 and your savings
+account<00:05:38.000><c> would</c><00:05:38.240><c> not</c><00:05:38.639><c> increase</c><00:05:39.039><c> by</c><00:05:39.360><c> $2,000</c><00:05:40.240><c> and</c>
+
+00:05:40.469 --> 00:05:40.479 align:start position:0%
+account would not increase by $2,000 and
+ 
+
+00:05:40.479 --> 00:05:43.189 align:start position:0%
+account would not increase by $2,000 and
+therefore<00:05:40.960><c> you</c><00:05:41.120><c> would</c><00:05:41.360><c> be</c><00:05:41.600><c> short</c><00:05:41.919><c> of</c><00:05:42.160><c> $2,000.</c>
+
+00:05:43.189 --> 00:05:43.199 align:start position:0%
+therefore you would be short of $2,000.
+ 
+
+00:05:43.199 --> 00:05:45.270 align:start position:0%
+therefore you would be short of $2,000.
+So<00:05:43.280><c> if</c><00:05:43.520><c> we</c><00:05:43.680><c> look</c><00:05:43.759><c> at</c><00:05:43.919><c> these</c><00:05:44.160><c> queries</c><00:05:44.720><c> again,</c><00:05:45.039><c> we</c>
+
+00:05:45.270 --> 00:05:45.280 align:start position:0%
+So if we look at these queries again, we
+ 
+
+00:05:45.280 --> 00:05:47.670 align:start position:0%
+So if we look at these queries again, we
+see<00:05:45.520><c> that</c><00:05:45.919><c> we</c><00:05:46.240><c> have</c><00:05:46.400><c> a</c><00:05:46.639><c> sequence</c><00:05:47.039><c> of</c><00:05:47.280><c> queries</c>
+
+00:05:47.670 --> 00:05:47.680 align:start position:0%
+see that we have a sequence of queries
+ 
+
+00:05:47.680 --> 00:05:50.550 align:start position:0%
+see that we have a sequence of queries
+that<00:05:48.000><c> has</c><00:05:48.240><c> to</c><00:05:48.400><c> be</c><00:05:48.560><c> executed</c><00:05:49.360><c> at</c><00:05:49.600><c> the</c><00:05:49.840><c> same</c><00:05:50.080><c> time</c>
+
+00:05:50.550 --> 00:05:50.560 align:start position:0%
+that has to be executed at the same time
+ 
+
+00:05:50.560 --> 00:05:52.950 align:start position:0%
+that has to be executed at the same time
+while<00:05:50.880><c> each</c><00:05:51.199><c> query</c><00:05:51.600><c> is</c><00:05:51.919><c> depending</c><00:05:52.479><c> on</c><00:05:52.720><c> the</c>
+
+00:05:52.950 --> 00:05:52.960 align:start position:0%
+while each query is depending on the
+ 
+
+00:05:52.960 --> 00:05:55.189 align:start position:0%
+while each query is depending on the
+success<00:05:53.440><c> of</c><00:05:53.680><c> another</c><00:05:54.160><c> query.</c><00:05:54.720><c> Meaning</c><00:05:55.039><c> that</c>
+
+00:05:55.189 --> 00:05:55.199 align:start position:0%
+success of another query. Meaning that
+ 
+
+00:05:55.199 --> 00:05:57.590 align:start position:0%
+success of another query. Meaning that
+if<00:05:55.440><c> one</c><00:05:55.680><c> of</c><00:05:55.840><c> them</c><00:05:56.080><c> fails</c><00:05:56.479><c> to</c><00:05:56.720><c> execute</c><00:05:57.280><c> for</c>
+
+00:05:57.590 --> 00:05:57.600 align:start position:0%
+if one of them fails to execute for
+ 
+
+00:05:57.600 --> 00:05:59.430 align:start position:0%
+if one of them fails to execute for
+whatever<00:05:58.000><c> reason,</c><00:05:58.400><c> the</c><00:05:58.639><c> whole</c><00:05:58.880><c> sequence</c><00:05:59.199><c> of</c>
+
+00:05:59.430 --> 00:05:59.440 align:start position:0%
+whatever reason, the whole sequence of
+ 
+
+00:05:59.440 --> 00:06:01.909 align:start position:0%
+whatever reason, the whole sequence of
+queries<00:05:59.919><c> or</c><00:06:00.240><c> whole</c><00:06:00.560><c> batch</c><00:06:00.960><c> of</c><00:06:01.199><c> queries</c><00:06:01.680><c> would</c>
+
+00:06:01.909 --> 00:06:01.919 align:start position:0%
+queries or whole batch of queries would
+ 
+
+00:06:01.919 --> 00:06:03.990 align:start position:0%
+queries or whole batch of queries would
+need<00:06:02.080><c> to</c><00:06:02.240><c> revert</c><00:06:02.639><c> their</c><00:06:02.880><c> actions</c><00:06:03.360><c> and</c><00:06:03.600><c> go</c><00:06:03.840><c> back</c>
+
+00:06:03.990 --> 00:06:04.000 align:start position:0%
+need to revert their actions and go back
+ 
+
+00:06:04.000 --> 00:06:05.909 align:start position:0%
+need to revert their actions and go back
+to<00:06:04.240><c> the</c><00:06:04.479><c> original</c><00:06:04.880><c> state.</c><00:06:05.360><c> This</c><00:06:05.600><c> is</c><00:06:05.680><c> where</c>
+
+00:06:05.909 --> 00:06:05.919 align:start position:0%
+to the original state. This is where
+ 
+
+00:06:05.919 --> 00:06:08.309 align:start position:0%
+to the original state. This is where
+transactions<00:06:06.720><c> can</c><00:06:06.960><c> help.</c><00:06:07.360><c> We</c><00:06:07.600><c> can</c><00:06:07.759><c> wrap</c><00:06:08.000><c> this</c>
+
+00:06:08.309 --> 00:06:08.319 align:start position:0%
+transactions can help. We can wrap this
+ 
+
+00:06:08.319 --> 00:06:10.390 align:start position:0%
+transactions can help. We can wrap this
+process<00:06:08.720><c> in</c><00:06:08.960><c> a</c><00:06:09.199><c> transaction</c><00:06:09.919><c> and</c><00:06:10.080><c> you</c><00:06:10.240><c> can</c>
+
+00:06:10.390 --> 00:06:10.400 align:start position:0%
+process in a transaction and you can
+ 
+
+00:06:10.400 --> 00:06:12.710 align:start position:0%
+process in a transaction and you can
+think<00:06:10.560><c> of</c><00:06:10.720><c> this</c><00:06:10.880><c> as</c><00:06:11.120><c> kind</c><00:06:11.360><c> of</c><00:06:11.440><c> like</c><00:06:11.680><c> a</c><00:06:11.919><c> box</c><00:06:12.160><c> or</c><00:06:12.479><c> a</c>
+
+00:06:12.710 --> 00:06:12.720 align:start position:0%
+think of this as kind of like a box or a
+ 
+
+00:06:12.720 --> 00:06:14.870 align:start position:0%
+think of this as kind of like a box or a
+unit<00:06:13.039><c> that</c><00:06:13.360><c> contains</c><00:06:13.759><c> all</c><00:06:14.000><c> these</c><00:06:14.240><c> queries</c>
+
+00:06:14.870 --> 00:06:14.880 align:start position:0%
+unit that contains all these queries
+ 
+
+00:06:14.880 --> 00:06:16.790 align:start position:0%
+unit that contains all these queries
+where<00:06:15.120><c> you</c><00:06:15.360><c> would</c><00:06:15.520><c> begin</c><00:06:15.840><c> the</c><00:06:16.080><c> transaction</c>
+
+00:06:16.790 --> 00:06:16.800 align:start position:0%
+where you would begin the transaction
+ 
+
+00:06:16.800 --> 00:06:18.870 align:start position:0%
+where you would begin the transaction
+right<00:06:17.120><c> before</c><00:06:17.520><c> the</c><00:06:17.840><c> start</c><00:06:18.000><c> of</c><00:06:18.240><c> the</c><00:06:18.400><c> sequence</c>
+
+00:06:18.870 --> 00:06:18.880 align:start position:0%
+right before the start of the sequence
+ 
+
+00:06:18.880 --> 00:06:21.189 align:start position:0%
+right before the start of the sequence
+or<00:06:19.199><c> before</c><00:06:19.680><c> running</c><00:06:20.000><c> the</c><00:06:20.240><c> first</c><00:06:20.479><c> query</c><00:06:20.960><c> and</c>
+
+00:06:21.189 --> 00:06:21.199 align:start position:0%
+or before running the first query and
+ 
+
+00:06:21.199 --> 00:06:23.110 align:start position:0%
+or before running the first query and
+then<00:06:21.360><c> at</c><00:06:21.600><c> the</c><00:06:21.759><c> end</c><00:06:21.840><c> of</c><00:06:22.000><c> the</c><00:06:22.160><c> sequence</c><00:06:22.639><c> if</c><00:06:22.880><c> there</c>
+
+00:06:23.110 --> 00:06:23.120 align:start position:0%
+then at the end of the sequence if there
+ 
+
+00:06:23.120 --> 00:06:24.950 align:start position:0%
+then at the end of the sequence if there
+are<00:06:23.280><c> no</c><00:06:23.680><c> errors</c><00:06:24.080><c> you</c><00:06:24.240><c> would</c><00:06:24.400><c> commit</c><00:06:24.720><c> the</c>
+
+00:06:24.950 --> 00:06:24.960 align:start position:0%
+are no errors you would commit the
+ 
+
+00:06:24.960 --> 00:06:26.950 align:start position:0%
+are no errors you would commit the
+entire<00:06:25.280><c> sequence</c><00:06:25.680><c> or</c><00:06:26.000><c> batch</c><00:06:26.240><c> of</c><00:06:26.400><c> queries</c>
+
+00:06:26.950 --> 00:06:26.960 align:start position:0%
+entire sequence or batch of queries
+ 
+
+00:06:26.960 --> 00:06:29.029 align:start position:0%
+entire sequence or batch of queries
+which<00:06:27.199><c> means</c><00:06:27.360><c> that</c><00:06:27.600><c> only</c><00:06:27.919><c> at</c><00:06:28.160><c> that</c><00:06:28.400><c> point</c><00:06:28.800><c> it</c>
+
+00:06:29.029 --> 00:06:29.039 align:start position:0%
+which means that only at that point it
+ 
+
+00:06:29.039 --> 00:06:30.790 align:start position:0%
+which means that only at that point it
+would<00:06:29.199><c> actually</c><00:06:29.600><c> update</c><00:06:30.000><c> the</c><00:06:30.240><c> tables</c><00:06:30.639><c> at</c>
+
+00:06:30.790 --> 00:06:30.800 align:start position:0%
+would actually update the tables at
+ 
+
+00:06:30.800 --> 00:06:32.870 align:start position:0%
+would actually update the tables at
+once.<00:06:31.280><c> If</c><00:06:31.440><c> at</c><00:06:31.680><c> any</c><00:06:31.840><c> point</c><00:06:32.080><c> it</c><00:06:32.319><c> failed</c><00:06:32.639><c> to</c>
+
+00:06:32.870 --> 00:06:32.880 align:start position:0%
+once. If at any point it failed to
+ 
+
+00:06:32.880 --> 00:06:34.790 align:start position:0%
+once. If at any point it failed to
+execute<00:06:33.440><c> anything,</c><00:06:33.919><c> you</c><00:06:34.080><c> would</c><00:06:34.240><c> be</c><00:06:34.400><c> able</c><00:06:34.639><c> to</c>
+
+00:06:34.790 --> 00:06:34.800 align:start position:0%
+execute anything, you would be able to
+ 
+
+00:06:34.800 --> 00:06:37.189 align:start position:0%
+execute anything, you would be able to
+easily<00:06:35.280><c> roll</c><00:06:35.600><c> back</c><00:06:35.840><c> the</c><00:06:36.080><c> entire</c><00:06:36.560><c> sequence</c><00:06:36.880><c> or</c>
+
+00:06:37.189 --> 00:06:37.199 align:start position:0%
+easily roll back the entire sequence or
+ 
+
+00:06:37.199 --> 00:06:39.270 align:start position:0%
+easily roll back the entire sequence or
+batch<00:06:37.440><c> of</c><00:06:37.600><c> queries.</c><00:06:38.240><c> Now,</c><00:06:38.400><c> I</c><00:06:38.560><c> know</c><00:06:38.720><c> this</c><00:06:38.960><c> is</c><00:06:39.120><c> a</c>
+
+00:06:39.270 --> 00:06:39.280 align:start position:0%
+batch of queries. Now, I know this is a
+ 
+
+00:06:39.280 --> 00:06:41.510 align:start position:0%
+batch of queries. Now, I know this is a
+very<00:06:39.600><c> classic</c><00:06:40.000><c> example,</c><00:06:40.639><c> but</c><00:06:40.800><c> we</c><00:06:41.039><c> can</c><00:06:41.199><c> also</c>
+
+00:06:41.510 --> 00:06:41.520 align:start position:0%
+very classic example, but we can also
+ 
+
+00:06:41.520 --> 00:06:43.749 align:start position:0%
+very classic example, but we can also
+apply<00:06:41.840><c> this</c><00:06:42.080><c> to</c><00:06:42.319><c> a</c><00:06:42.479><c> more</c><00:06:42.720><c> realistic</c><00:06:43.280><c> example,</c>
+
+00:06:43.749 --> 00:06:43.759 align:start position:0%
+apply this to a more realistic example,
+ 
+
+00:06:43.759 --> 00:06:45.350 align:start position:0%
+apply this to a more realistic example,
+unless<00:06:44.160><c> of</c><00:06:44.400><c> course</c><00:06:44.560><c> you're</c><00:06:44.800><c> building</c><00:06:45.120><c> a</c>
+
+00:06:45.350 --> 00:06:45.360 align:start position:0%
+unless of course you're building a
+ 
+
+00:06:45.360 --> 00:06:47.510 align:start position:0%
+unless of course you're building a
+banking<00:06:45.680><c> app,</c><00:06:46.080><c> in</c><00:06:46.319><c> which</c><00:06:46.560><c> case</c><00:06:46.960><c> the</c><00:06:47.199><c> example</c>
+
+00:06:47.510 --> 00:06:47.520 align:start position:0%
+banking app, in which case the example
+ 
+
+00:06:47.520 --> 00:06:49.270 align:start position:0%
+banking app, in which case the example
+that<00:06:47.759><c> I</c><00:06:47.919><c> just</c><00:06:48.080><c> told</c><00:06:48.240><c> you</c><00:06:48.400><c> would</c><00:06:48.639><c> apply.</c><00:06:49.120><c> But</c>
+
+00:06:49.270 --> 00:06:49.280 align:start position:0%
+that I just told you would apply. But
+ 
+
+00:06:49.280 --> 00:06:51.029 align:start position:0%
+that I just told you would apply. But
+let's<00:06:49.520><c> think</c><00:06:49.680><c> of</c><00:06:49.919><c> another</c><00:06:50.319><c> example.</c><00:06:50.880><c> Let's</c>
+
+00:06:51.029 --> 00:06:51.039 align:start position:0%
+let's think of another example. Let's
+ 
+
+00:06:51.039 --> 00:06:53.110 align:start position:0%
+let's think of another example. Let's
+say<00:06:51.199><c> that</c><00:06:51.440><c> you</c><00:06:51.680><c> have</c><00:06:51.759><c> a</c><00:06:51.919><c> form</c><00:06:52.319><c> where</c><00:06:52.560><c> a</c><00:06:52.720><c> user</c>
+
+00:06:53.110 --> 00:06:53.120 align:start position:0%
+say that you have a form where a user
+ 
+
+00:06:53.120 --> 00:06:55.430 align:start position:0%
+say that you have a form where a user
+signs<00:06:53.360><c> up</c><00:06:53.680><c> or</c><00:06:54.000><c> registers</c><00:06:54.560><c> and</c><00:06:54.800><c> selects</c><00:06:55.199><c> a</c>
+
+00:06:55.430 --> 00:06:55.440 align:start position:0%
+signs up or registers and selects a
+ 
+
+00:06:55.440 --> 00:06:57.590 align:start position:0%
+signs up or registers and selects a
+subscription<00:06:56.000><c> plan.</c><00:06:56.479><c> When</c><00:06:56.639><c> a</c><00:06:56.880><c> user</c><00:06:57.120><c> submits</c>
+
+00:06:57.590 --> 00:06:57.600 align:start position:0%
+subscription plan. When a user submits
+ 
+
+00:06:57.600 --> 00:06:59.670 align:start position:0%
+subscription plan. When a user submits
+this<00:06:57.840><c> request,</c><00:06:58.319><c> you</c><00:06:58.479><c> will</c><00:06:58.639><c> likely</c><00:06:59.120><c> run</c><00:06:59.440><c> few</c>
+
+00:06:59.670 --> 00:06:59.680 align:start position:0%
+this request, you will likely run few
+ 
+
+00:06:59.680 --> 00:07:01.749 align:start position:0%
+this request, you will likely run few
+queries.<00:07:00.240><c> One</c><00:07:00.560><c> query</c><00:07:00.960><c> would</c><00:07:01.120><c> be</c><00:07:01.280><c> to</c><00:07:01.520><c> create</c>
+
+00:07:01.749 --> 00:07:01.759 align:start position:0%
+queries. One query would be to create
+ 
+
+00:07:01.759 --> 00:07:03.830 align:start position:0%
+queries. One query would be to create
+the<00:07:02.000><c> user</c><00:07:02.319><c> in</c><00:07:02.479><c> the</c><00:07:02.639><c> users</c><00:07:02.960><c> table.</c><00:07:03.440><c> Another</c>
+
+00:07:03.830 --> 00:07:03.840 align:start position:0%
+the user in the users table. Another
+ 
+
+00:07:03.840 --> 00:07:05.830 align:start position:0%
+the user in the users table. Another
+query<00:07:04.160><c> would</c><00:07:04.400><c> be</c><00:07:04.479><c> to</c><00:07:04.800><c> create</c><00:07:05.039><c> a</c><00:07:05.280><c> subscription</c>
+
+00:07:05.830 --> 00:07:05.840 align:start position:0%
+query would be to create a subscription
+ 
+
+00:07:05.840 --> 00:07:07.670 align:start position:0%
+query would be to create a subscription
+in<00:07:06.080><c> the</c><00:07:06.240><c> subscriptions</c><00:07:06.880><c> table</c><00:07:07.199><c> and</c><00:07:07.440><c> then</c>
+
+00:07:07.670 --> 00:07:07.680 align:start position:0%
+in the subscriptions table and then
+ 
+
+00:07:07.680 --> 00:07:09.830 align:start position:0%
+in the subscriptions table and then
+associate<00:07:08.240><c> the</c><00:07:08.479><c> user</c><00:07:08.800><c> with</c><00:07:08.960><c> the</c><00:07:09.199><c> subscription</c>
+
+00:07:09.830 --> 00:07:09.840 align:start position:0%
+associate the user with the subscription
+ 
+
+00:07:09.840 --> 00:07:11.589 align:start position:0%
+associate the user with the subscription
+for<00:07:10.000><c> example.</c><00:07:10.639><c> Then</c><00:07:10.800><c> you</c><00:07:10.960><c> would</c><00:07:11.120><c> have</c><00:07:11.280><c> another</c>
+
+00:07:11.589 --> 00:07:11.599 align:start position:0%
+for example. Then you would have another
+ 
+
+00:07:11.599 --> 00:07:13.990 align:start position:0%
+for example. Then you would have another
+query<00:07:11.919><c> to</c><00:07:12.160><c> log</c><00:07:12.479><c> the</c><00:07:12.720><c> entire</c><00:07:13.120><c> request.</c><00:07:13.759><c> Maybe</c>
+
+00:07:13.990 --> 00:07:14.000 align:start position:0%
+query to log the entire request. Maybe
+ 
+
+00:07:14.000 --> 00:07:15.990 align:start position:0%
+query to log the entire request. Maybe
+another<00:07:14.319><c> query</c><00:07:14.639><c> to</c><00:07:14.880><c> save</c><00:07:15.120><c> the</c><00:07:15.360><c> invoice</c><00:07:15.759><c> that</c>
+
+00:07:15.990 --> 00:07:16.000 align:start position:0%
+another query to save the invoice that
+ 
+
+00:07:16.000 --> 00:07:18.390 align:start position:0%
+another query to save the invoice that
+was<00:07:16.240><c> generated</c><00:07:16.720><c> and</c><00:07:17.120><c> processed</c><00:07:17.680><c> as</c><00:07:17.919><c> a</c><00:07:18.160><c> result</c>
+
+00:07:18.390 --> 00:07:18.400 align:start position:0%
+was generated and processed as a result
+ 
+
+00:07:18.400 --> 00:07:20.790 align:start position:0%
+was generated and processed as a result
+of<00:07:18.639><c> this</c><00:07:18.880><c> action</c><00:07:19.520><c> and</c><00:07:19.759><c> so</c><00:07:19.919><c> on.</c><00:07:20.240><c> So</c><00:07:20.400><c> you</c><00:07:20.560><c> would</c>
+
+00:07:20.790 --> 00:07:20.800 align:start position:0%
+of this action and so on. So you would
+ 
+
+00:07:20.800 --> 00:07:22.790 align:start position:0%
+of this action and so on. So you would
+run<00:07:21.039><c> quite</c><00:07:21.280><c> a</c><00:07:21.440><c> few</c><00:07:21.680><c> queries</c><00:07:22.160><c> right</c><00:07:22.560><c> now</c>
+
+00:07:22.790 --> 00:07:22.800 align:start position:0%
+run quite a few queries right now
+ 
+
+00:07:22.800 --> 00:07:24.870 align:start position:0%
+run quite a few queries right now
+without<00:07:23.199><c> transactions.</c><00:07:24.000><c> If</c><00:07:24.319><c> error</c><00:07:24.560><c> happened</c>
+
+00:07:24.870 --> 00:07:24.880 align:start position:0%
+without transactions. If error happened
+ 
+
+00:07:24.880 --> 00:07:26.790 align:start position:0%
+without transactions. If error happened
+at<00:07:25.120><c> any</c><00:07:25.360><c> point,</c><00:07:25.840><c> you</c><00:07:26.000><c> would</c><00:07:26.160><c> be</c><00:07:26.319><c> left</c><00:07:26.560><c> with</c>
+
+00:07:26.790 --> 00:07:26.800 align:start position:0%
+at any point, you would be left with
+ 
+
+00:07:26.800 --> 00:07:29.189 align:start position:0%
+at any point, you would be left with
+inconsistent<00:07:27.520><c> data</c><00:07:28.000><c> where</c><00:07:28.319><c> some</c><00:07:28.560><c> tables</c><00:07:28.960><c> were</c>
+
+00:07:29.189 --> 00:07:29.199 align:start position:0%
+inconsistent data where some tables were
+ 
+
+00:07:29.199 --> 00:07:31.029 align:start position:0%
+inconsistent data where some tables were
+updated<00:07:29.680><c> while</c><00:07:30.000><c> some</c><00:07:30.319><c> did</c><00:07:30.479><c> not.</c><00:07:30.800><c> With</c>
+
+00:07:31.029 --> 00:07:31.039 align:start position:0%
+updated while some did not. With
+ 
+
+00:07:31.039 --> 00:07:32.790 align:start position:0%
+updated while some did not. With
+transactions,<00:07:31.759><c> however,</c><00:07:32.160><c> you</c><00:07:32.319><c> could</c><00:07:32.479><c> roll</c>
+
+00:07:32.790 --> 00:07:32.800 align:start position:0%
+transactions, however, you could roll
+ 
+
+00:07:32.800 --> 00:07:34.469 align:start position:0%
+transactions, however, you could roll
+back<00:07:33.039><c> all</c><00:07:33.280><c> queries</c><00:07:33.599><c> that</c><00:07:33.840><c> are</c><00:07:34.000><c> within</c><00:07:34.319><c> the</c>
+
+00:07:34.469 --> 00:07:34.479 align:start position:0%
+back all queries that are within the
+ 
+
+00:07:34.479 --> 00:07:36.950 align:start position:0%
+back all queries that are within the
+transaction<00:07:35.039><c> or</c><00:07:35.360><c> commit</c><00:07:35.759><c> them</c><00:07:36.080><c> at</c><00:07:36.319><c> the</c><00:07:36.479><c> end</c><00:07:36.639><c> if</c>
+
+00:07:36.950 --> 00:07:36.960 align:start position:0%
+transaction or commit them at the end if
+ 
+
+00:07:36.960 --> 00:07:39.110 align:start position:0%
+transaction or commit them at the end if
+there<00:07:37.120><c> were</c><00:07:37.280><c> no</c><00:07:37.599><c> errors.</c><00:07:38.000><c> Do</c><00:07:38.240><c> note</c><00:07:38.560><c> that</c><00:07:38.880><c> not</c>
+
+00:07:39.110 --> 00:07:39.120 align:start position:0%
+there were no errors. Do note that not
+ 
+
+00:07:39.120 --> 00:07:41.270 align:start position:0%
+there were no errors. Do note that not
+all<00:07:39.360><c> databases</c><00:07:39.919><c> or</c><00:07:40.240><c> engines</c><00:07:40.800><c> support</c>
+
+00:07:41.270 --> 00:07:41.280 align:start position:0%
+all databases or engines support
+ 
+
+00:07:41.280 --> 00:07:43.430 align:start position:0%
+all databases or engines support
+transactions.<00:07:42.080><c> But</c><00:07:42.240><c> the</c><00:07:42.479><c> default</c><00:07:42.880><c> engine</c><00:07:43.199><c> on</c>
+
+00:07:43.430 --> 00:07:43.440 align:start position:0%
+transactions. But the default engine on
+ 
+
+00:07:43.440 --> 00:07:45.909 align:start position:0%
+transactions. But the default engine on
+MySQL,<00:07:44.080><c> which</c><00:07:44.319><c> is</c><00:07:44.400><c> InnoDB,</c><00:07:45.199><c> does</c><00:07:45.520><c> support</c>
+
+00:07:45.909 --> 00:07:45.919 align:start position:0%
+MySQL, which is InnoDB, does support
+ 
+
+00:07:45.919 --> 00:07:48.150 align:start position:0%
+MySQL, which is InnoDB, does support
+transactions.<00:07:46.880><c> Storage</c><00:07:47.199><c> engines</c><00:07:47.680><c> are</c><00:07:47.919><c> kind</c>
+
+00:07:48.150 --> 00:07:48.160 align:start position:0%
+transactions. Storage engines are kind
+ 
+
+00:07:48.160 --> 00:07:50.629 align:start position:0%
+transactions. Storage engines are kind
+of<00:07:48.479><c> components</c><00:07:48.960><c> in</c><00:07:49.120><c> MySQL</c><00:07:49.840><c> that</c><00:07:50.080><c> handle</c><00:07:50.400><c> the</c>
+
+00:07:50.629 --> 00:07:50.639 align:start position:0%
+of components in MySQL that handle the
+ 
+
+00:07:50.639 --> 00:07:53.270 align:start position:0%
+of components in MySQL that handle the
+SQL<00:07:51.039><c> operations</c><00:07:51.759><c> depending</c><00:07:52.160><c> on</c><00:07:52.400><c> table</c><00:07:52.800><c> types.</c>
+
+00:07:53.270 --> 00:07:53.280 align:start position:0%
+SQL operations depending on table types.
+ 
+
+00:07:53.280 --> 00:07:55.670 align:start position:0%
+SQL operations depending on table types.
+InnoDB<00:07:53.919><c> is</c><00:07:54.080><c> the</c><00:07:54.319><c> default</c><00:07:54.639><c> one</c><00:07:54.960><c> and</c><00:07:55.199><c> also</c><00:07:55.440><c> it's</c>
+
+00:07:55.670 --> 00:07:55.680 align:start position:0%
+InnoDB is the default one and also it's
+ 
+
+00:07:55.680 --> 00:07:57.830 align:start position:0%
+InnoDB is the default one and also it's
+the<00:07:55.919><c> generalpurpose</c><00:07:56.800><c> engine</c><00:07:57.199><c> and</c><00:07:57.440><c> it</c><00:07:57.680><c> is</c>
+
+00:07:57.830 --> 00:07:57.840 align:start position:0%
+the generalpurpose engine and it is
+ 
+
+00:07:57.840 --> 00:07:59.830 align:start position:0%
+the generalpurpose engine and it is
+commonly<00:07:58.319><c> used</c><00:07:58.800><c> especially</c><00:07:59.199><c> if</c><00:07:59.440><c> you</c><00:07:59.599><c> want</c>
+
+00:07:59.830 --> 00:07:59.840 align:start position:0%
+commonly used especially if you want
+ 
+
+00:07:59.840 --> 00:08:02.230 align:start position:0%
+commonly used especially if you want
+foreign<00:08:00.319><c> keys</c><00:08:00.560><c> and</c><00:08:00.800><c> transaction</c><00:08:01.520><c> support.</c><00:08:02.080><c> My</c>
+
+00:08:02.230 --> 00:08:02.240 align:start position:0%
+foreign keys and transaction support. My
+ 
+
+00:08:02.240 --> 00:08:04.469 align:start position:0%
+foreign keys and transaction support. My
+ISM<00:08:02.720><c> is</c><00:08:02.879><c> another</c><00:08:03.199><c> common</c><00:08:03.520><c> engine</c><00:08:03.840><c> and</c><00:08:04.160><c> used</c><00:08:04.319><c> to</c>
+
+00:08:04.469 --> 00:08:04.479 align:start position:0%
+ISM is another common engine and used to
+ 
+
+00:08:04.479 --> 00:08:06.710 align:start position:0%
+ISM is another common engine and used to
+be<00:08:04.639><c> the</c><00:08:04.800><c> default</c><00:08:05.199><c> one</c><00:08:05.440><c> a</c><00:08:05.599><c> while</c><00:08:05.919><c> back</c><00:08:06.160><c> but</c><00:08:06.479><c> does</c>
+
+00:08:06.710 --> 00:08:06.720 align:start position:0%
+be the default one a while back but does
+ 
+
+00:08:06.720 --> 00:08:08.230 align:start position:0%
+be the default one a while back but does
+not<00:08:06.879><c> support</c><00:08:07.280><c> foreign</c><00:08:07.680><c> keys</c><00:08:08.000><c> and</c>
+
+00:08:08.230 --> 00:08:08.240 align:start position:0%
+not support foreign keys and
+ 
+
+00:08:08.240 --> 00:08:10.950 align:start position:0%
+not support foreign keys and
+transactions.<00:08:08.960><c> Also</c><00:08:09.280><c> InnoDB</c><00:08:10.000><c> does</c><00:08:10.160><c> the</c><00:08:10.479><c> rowle</c>
+
+00:08:10.950 --> 00:08:10.960 align:start position:0%
+transactions. Also InnoDB does the rowle
+ 
+
+00:08:10.960 --> 00:08:13.510 align:start position:0%
+transactions. Also InnoDB does the rowle
+locking<00:08:11.440><c> while</c><00:08:11.759><c> my</c><00:08:12.000><c> ISM</c><00:08:12.479><c> does</c><00:08:12.879><c> table</c><00:08:13.280><c> level</c>
+
+00:08:13.510 --> 00:08:13.520 align:start position:0%
+locking while my ISM does table level
+ 
+
+00:08:13.520 --> 00:08:15.589 align:start position:0%
+locking while my ISM does table level
+locking.<00:08:13.919><c> InnoB</c><00:08:14.560><c> is</c><00:08:14.720><c> what</c><00:08:14.879><c> is</c><00:08:15.039><c> most</c><00:08:15.280><c> often</c>
+
+00:08:15.589 --> 00:08:15.599 align:start position:0%
+locking. InnoB is what is most often
+ 
+
+00:08:15.599 --> 00:08:17.670 align:start position:0%
+locking. InnoB is what is most often
+used<00:08:16.080><c> and</c><00:08:16.240><c> it's</c><00:08:16.479><c> also</c><00:08:16.639><c> the</c><00:08:16.879><c> default</c><00:08:17.199><c> one</c><00:08:17.440><c> since</c>
+
+00:08:17.670 --> 00:08:17.680 align:start position:0%
+used and it's also the default one since
+ 
+
+00:08:17.680 --> 00:08:20.390 align:start position:0%
+used and it's also the default one since
+MySQL<00:08:18.400><c> version</c><00:08:18.800><c> 5.5</c><00:08:19.599><c> I</c><00:08:19.759><c> think.</c><00:08:19.919><c> So</c><00:08:20.160><c> you</c><00:08:20.319><c> don't</c>
+
+00:08:20.390 --> 00:08:20.400 align:start position:0%
+MySQL version 5.5 I think. So you don't
+ 
+
+00:08:20.400 --> 00:08:22.070 align:start position:0%
+MySQL version 5.5 I think. So you don't
+even<00:08:20.560><c> need</c><00:08:20.720><c> to</c><00:08:20.879><c> worry</c><00:08:21.120><c> about</c><00:08:21.280><c> it</c><00:08:21.440><c> or</c><00:08:21.680><c> specify</c>
+
+00:08:22.070 --> 00:08:22.080 align:start position:0%
+even need to worry about it or specify
+ 
+
+00:08:22.080 --> 00:08:24.390 align:start position:0%
+even need to worry about it or specify
+it<00:08:22.319><c> when</c><00:08:22.639><c> creating</c><00:08:23.039><c> tables.</c><00:08:23.680><c> So</c><00:08:23.840><c> let's</c><00:08:24.080><c> use</c>
+
+00:08:24.390 --> 00:08:24.400 align:start position:0%
+it when creating tables. So let's use
+ 
+
+00:08:24.400 --> 00:08:26.790 align:start position:0%
+it when creating tables. So let's use
+transactions<00:08:25.039><c> with</c><00:08:25.360><c> PDO.</c><00:08:26.000><c> I</c><00:08:26.240><c> have</c><00:08:26.319><c> modified</c>
+
+00:08:26.790 --> 00:08:26.800 align:start position:0%
+transactions with PDO. I have modified
+ 
+
+00:08:26.800 --> 00:08:28.469 align:start position:0%
+transactions with PDO. I have modified
+the<00:08:27.039><c> code</c><00:08:27.280><c> a</c><00:08:27.520><c> little</c><00:08:27.680><c> bit</c><00:08:27.840><c> from</c><00:08:28.080><c> the</c><00:08:28.240><c> last</c>
+
+00:08:28.469 --> 00:08:28.479 align:start position:0%
+the code a little bit from the last
+ 
+
+00:08:28.479 --> 00:08:30.550 align:start position:0%
+the code a little bit from the last
+lesson.<00:08:28.960><c> So</c><00:08:29.120><c> let's</c><00:08:29.360><c> go</c><00:08:29.520><c> over</c><00:08:29.759><c> it</c><00:08:30.000><c> quick.</c><00:08:30.319><c> We</c>
+
+00:08:30.550 --> 00:08:30.560 align:start position:0%
+lesson. So let's go over it quick. We
+ 
+
+00:08:30.560 --> 00:08:32.070 align:start position:0%
+lesson. So let's go over it quick. We
+have<00:08:30.639><c> this</c><00:08:30.879><c> try</c><00:08:31.120><c> catch</c><00:08:31.440><c> block</c><00:08:31.680><c> here</c><00:08:31.840><c> that</c>
+
+00:08:32.070 --> 00:08:32.080 align:start position:0%
+have this try catch block here that
+ 
+
+00:08:32.080 --> 00:08:33.990 align:start position:0%
+have this try catch block here that
+handles<00:08:32.399><c> the</c><00:08:32.640><c> PDIO</c><00:08:33.120><c> connection.</c><00:08:33.599><c> Then</c><00:08:33.839><c> we</c>
+
+00:08:33.990 --> 00:08:34.000 align:start position:0%
+handles the PDIO connection. Then we
+ 
+
+00:08:34.000 --> 00:08:35.909 align:start position:0%
+handles the PDIO connection. Then we
+have<00:08:34.159><c> some</c><00:08:34.320><c> data</c><00:08:34.640><c> hardcoded</c><00:08:35.279><c> here.</c><00:08:35.519><c> And</c><00:08:35.680><c> again</c>
+
+00:08:35.909 --> 00:08:35.919 align:start position:0%
+have some data hardcoded here. And again
+ 
+
+00:08:35.919 --> 00:08:37.909 align:start position:0%
+have some data hardcoded here. And again
+this<00:08:36.159><c> data</c><00:08:36.399><c> could</c><00:08:36.640><c> be</c><00:08:36.800><c> coming</c><00:08:37.039><c> from</c><00:08:37.200><c> a</c><00:08:37.440><c> form</c>
+
+00:08:37.909 --> 00:08:37.919 align:start position:0%
+this data could be coming from a form
+ 
+
+00:08:37.919 --> 00:08:39.990 align:start position:0%
+this data could be coming from a form
+post<00:08:38.159><c> or</c><00:08:38.399><c> get</c><00:08:38.640><c> super</c><00:08:38.880><c> globals</c><00:08:39.360><c> and</c><00:08:39.519><c> so</c><00:08:39.599><c> on.</c>
+
+00:08:39.990 --> 00:08:40.000 align:start position:0%
+post or get super globals and so on.
+ 
+
+00:08:40.000 --> 00:08:41.750 align:start position:0%
+post or get super globals and so on.
+Then<00:08:40.240><c> we</c><00:08:40.399><c> have</c><00:08:40.640><c> two</c><00:08:40.880><c> queries</c><00:08:41.200><c> that</c><00:08:41.440><c> we're</c>
+
+00:08:41.750 --> 00:08:41.760 align:start position:0%
+Then we have two queries that we're
+ 
+
+00:08:41.760 --> 00:08:43.670 align:start position:0%
+Then we have two queries that we're
+preparing.<00:08:42.320><c> One</c><00:08:42.560><c> query</c><00:08:42.880><c> to</c><00:08:43.120><c> create</c><00:08:43.279><c> a</c><00:08:43.519><c> new</c>
+
+00:08:43.670 --> 00:08:43.680 align:start position:0%
+preparing. One query to create a new
+ 
+
+00:08:43.680 --> 00:08:45.509 align:start position:0%
+preparing. One query to create a new
+user<00:08:44.000><c> and</c><00:08:44.240><c> another</c><00:08:44.560><c> one</c><00:08:44.720><c> to</c><00:08:44.959><c> create</c><00:08:45.200><c> a</c><00:08:45.360><c> new</c>
+
+00:08:45.509 --> 00:08:45.519 align:start position:0%
+user and another one to create a new
+ 
+
+00:08:45.519 --> 00:08:47.670 align:start position:0%
+user and another one to create a new
+invoice<00:08:46.000><c> for</c><00:08:46.240><c> that</c><00:08:46.560><c> user.</c><00:08:46.959><c> We</c><00:08:47.120><c> are</c><00:08:47.279><c> executing</c>
+
+00:08:47.670 --> 00:08:47.680 align:start position:0%
+invoice for that user. We are executing
+ 
+
+00:08:47.680 --> 00:08:49.670 align:start position:0%
+invoice for that user. We are executing
+the<00:08:47.839><c> user</c><00:08:48.160><c> query</c><00:08:48.480><c> here</c><00:08:48.959><c> and</c><00:08:49.200><c> then</c><00:08:49.440><c> we're</c>
+
+00:08:49.670 --> 00:08:49.680 align:start position:0%
+the user query here and then we're
+ 
+
+00:08:49.680 --> 00:08:51.590 align:start position:0%
+the user query here and then we're
+getting<00:08:49.920><c> the</c><00:08:50.160><c> user</c><00:08:50.560><c> ID</c><00:08:50.880><c> using</c><00:08:51.200><c> the</c><00:08:51.360><c> last</c>
+
+00:08:51.590 --> 00:08:51.600 align:start position:0%
+getting the user ID using the last
+ 
+
+00:08:51.600 --> 00:08:53.430 align:start position:0%
+getting the user ID using the last
+insert<00:08:52.080><c> ID</c><00:08:52.399><c> method</c><00:08:52.880><c> and</c><00:08:53.040><c> then</c><00:08:53.200><c> we're</c>
+
+00:08:53.430 --> 00:08:53.440 align:start position:0%
+insert ID method and then we're
+ 
+
+00:08:53.440 --> 00:08:55.590 align:start position:0%
+insert ID method and then we're
+executing<00:08:53.920><c> the</c><00:08:54.160><c> new</c><00:08:54.320><c> invoice</c><00:08:55.040><c> statement</c>
+
+00:08:55.590 --> 00:08:55.600 align:start position:0%
+executing the new invoice statement
+ 
+
+00:08:55.600 --> 00:08:57.990 align:start position:0%
+executing the new invoice statement
+passing<00:08:56.080><c> that</c><00:08:56.320><c> user</c><00:08:56.720><c> ID</c><00:08:56.959><c> so</c><00:08:57.200><c> that</c><00:08:57.360><c> the</c><00:08:57.519><c> invoice</c>
+
+00:08:57.990 --> 00:08:58.000 align:start position:0%
+passing that user ID so that the invoice
+ 
+
+00:08:58.000 --> 00:09:00.230 align:start position:0%
+passing that user ID so that the invoice
+can<00:08:58.160><c> be</c><00:08:58.320><c> created</c><00:08:58.720><c> for</c><00:08:58.959><c> that</c><00:08:59.279><c> specific</c><00:08:59.760><c> user.</c>
+
+00:09:00.230 --> 00:09:00.240 align:start position:0%
+can be created for that specific user.
+ 
+
+00:09:00.240 --> 00:09:02.630 align:start position:0%
+can be created for that specific user.
+And<00:09:00.480><c> finally</c><00:09:00.880><c> to</c><00:09:01.200><c> confirm</c><00:09:01.600><c> that</c><00:09:01.920><c> both</c><00:09:02.240><c> user</c>
+
+00:09:02.630 --> 00:09:02.640 align:start position:0%
+And finally to confirm that both user
+ 
+
+00:09:02.640 --> 00:09:04.949 align:start position:0%
+And finally to confirm that both user
+and<00:09:03.040><c> uh</c><00:09:03.200><c> invoice</c><00:09:03.680><c> has</c><00:09:03.920><c> been</c><00:09:04.080><c> created</c><00:09:04.640><c> we</c><00:09:04.880><c> have</c>
+
+00:09:04.949 --> 00:09:04.959 align:start position:0%
+and uh invoice has been created we have
+ 
+
+00:09:04.959 --> 00:09:07.269 align:start position:0%
+and uh invoice has been created we have
+this<00:09:05.279><c> query</c><00:09:05.600><c> to</c><00:09:05.839><c> fetch</c><00:09:06.160><c> the</c><00:09:06.399><c> data</c><00:09:06.720><c> from</c><00:09:06.959><c> both</c>
+
+00:09:07.269 --> 00:09:07.279 align:start position:0%
+this query to fetch the data from both
+ 
+
+00:09:07.279 --> 00:09:09.509 align:start position:0%
+this query to fetch the data from both
+users<00:09:07.680><c> and</c><00:09:07.920><c> invoices</c><00:09:08.480><c> table.</c><00:09:08.959><c> So</c><00:09:09.120><c> we're</c><00:09:09.360><c> kind</c>
+
+00:09:09.509 --> 00:09:09.519 align:start position:0%
+users and invoices table. So we're kind
+ 
+
+00:09:09.519 --> 00:09:11.910 align:start position:0%
+users and invoices table. So we're kind
+of<00:09:09.680><c> simulating</c><00:09:10.240><c> a</c><00:09:10.480><c> user</c><00:09:10.880><c> signing</c><00:09:11.279><c> up</c><00:09:11.600><c> while</c>
+
+00:09:11.910 --> 00:09:11.920 align:start position:0%
+of simulating a user signing up while
+ 
+
+00:09:11.920 --> 00:09:13.750 align:start position:0%
+of simulating a user signing up while
+selecting<00:09:12.320><c> a</c><00:09:12.640><c> subscription</c><00:09:13.200><c> plan</c><00:09:13.519><c> or</c>
+
+00:09:13.750 --> 00:09:13.760 align:start position:0%
+selecting a subscription plan or
+ 
+
+00:09:13.760 --> 00:09:15.750 align:start position:0%
+selecting a subscription plan or
+something<00:09:14.000><c> like</c><00:09:14.160><c> that.</c><00:09:14.480><c> So</c><00:09:14.720><c> user</c><00:09:15.040><c> signs</c><00:09:15.360><c> up,</c>
+
+00:09:15.750 --> 00:09:15.760 align:start position:0%
+something like that. So user signs up,
+ 
+
+00:09:15.760 --> 00:09:17.590 align:start position:0%
+something like that. So user signs up,
+we<00:09:16.000><c> create</c><00:09:16.160><c> a</c><00:09:16.399><c> user,</c><00:09:16.720><c> and</c><00:09:16.880><c> then</c><00:09:17.040><c> we</c><00:09:17.279><c> generate</c>
+
+00:09:17.590 --> 00:09:17.600 align:start position:0%
+we create a user, and then we generate
+ 
+
+00:09:17.600 --> 00:09:19.590 align:start position:0%
+we create a user, and then we generate
+an<00:09:17.839><c> invoice,</c><00:09:18.160><c> and</c><00:09:18.320><c> then</c><00:09:18.560><c> maybe</c><00:09:18.720><c> we</c><00:09:19.040><c> process</c><00:09:19.360><c> it</c>
+
+00:09:19.590 --> 00:09:19.600 align:start position:0%
+an invoice, and then maybe we process it
+ 
+
+00:09:19.600 --> 00:09:21.750 align:start position:0%
+an invoice, and then maybe we process it
+and<00:09:19.839><c> so</c><00:09:19.920><c> on.</c><00:09:20.240><c> Now,</c><00:09:20.480><c> this</c><00:09:20.640><c> all</c><00:09:20.880><c> looks</c><00:09:21.200><c> good,</c><00:09:21.519><c> but</c>
+
+00:09:21.750 --> 00:09:21.760 align:start position:0%
+and so on. Now, this all looks good, but
+ 
+
+00:09:21.760 --> 00:09:23.829 align:start position:0%
+and so on. Now, this all looks good, but
+if<00:09:21.920><c> something</c><00:09:22.240><c> were</c><00:09:22.560><c> to</c><00:09:22.720><c> go</c><00:09:22.959><c> wrong</c><00:09:23.360><c> at</c><00:09:23.600><c> the</c>
+
+00:09:23.829 --> 00:09:23.839 align:start position:0%
+if something were to go wrong at the
+ 
+
+00:09:23.839 --> 00:09:25.910 align:start position:0%
+if something were to go wrong at the
+second<00:09:24.160><c> query</c><00:09:24.640><c> right</c><00:09:24.800><c> here</c><00:09:25.040><c> when</c><00:09:25.360><c> creating</c><00:09:25.680><c> an</c>
+
+00:09:25.910 --> 00:09:25.920 align:start position:0%
+second query right here when creating an
+ 
+
+00:09:25.920 --> 00:09:27.990 align:start position:0%
+second query right here when creating an
+invoice,<00:09:26.480><c> this</c><00:09:26.720><c> could</c><00:09:26.880><c> cause</c><00:09:27.200><c> some</c><00:09:27.440><c> problems</c>
+
+00:09:27.990 --> 00:09:28.000 align:start position:0%
+invoice, this could cause some problems
+ 
+
+00:09:28.000 --> 00:09:29.910 align:start position:0%
+invoice, this could cause some problems
+because<00:09:28.320><c> we're</c><00:09:28.560><c> not</c><00:09:28.800><c> using</c><00:09:29.120><c> transactions,</c>
+
+00:09:29.910 --> 00:09:29.920 align:start position:0%
+because we're not using transactions,
+ 
+
+00:09:29.920 --> 00:09:31.829 align:start position:0%
+because we're not using transactions,
+right?<00:09:30.240><c> Essentially</c><00:09:30.880><c> what</c><00:09:31.120><c> can</c><00:09:31.360><c> happen</c><00:09:31.600><c> is</c>
+
+00:09:31.829 --> 00:09:31.839 align:start position:0%
+right? Essentially what can happen is
+ 
+
+00:09:31.839 --> 00:09:34.230 align:start position:0%
+right? Essentially what can happen is
+that<00:09:32.080><c> this</c><00:09:32.399><c> query</c><00:09:32.720><c> will</c><00:09:32.959><c> get</c><00:09:33.120><c> executed</c><00:09:33.839><c> and</c><00:09:34.080><c> it</c>
+
+00:09:34.230 --> 00:09:34.240 align:start position:0%
+that this query will get executed and it
+ 
+
+00:09:34.240 --> 00:09:36.389 align:start position:0%
+that this query will get executed and it
+will<00:09:34.480><c> create</c><00:09:34.720><c> a</c><00:09:34.880><c> new</c><00:09:35.040><c> user</c><00:09:35.440><c> account.</c><00:09:36.160><c> But</c><00:09:36.240><c> then</c>
+
+00:09:36.389 --> 00:09:36.399 align:start position:0%
+will create a new user account. But then
+ 
+
+00:09:36.399 --> 00:09:38.310 align:start position:0%
+will create a new user account. But then
+if<00:09:36.640><c> something</c><00:09:36.959><c> were</c><00:09:37.200><c> to</c><00:09:37.440><c> go</c><00:09:37.600><c> wrong</c><00:09:37.920><c> for</c><00:09:38.160><c> the</c>
+
+00:09:38.310 --> 00:09:38.320 align:start position:0%
+if something were to go wrong for the
+ 
+
+00:09:38.320 --> 00:09:40.389 align:start position:0%
+if something were to go wrong for the
+second<00:09:38.640><c> query</c><00:09:39.040><c> which</c><00:09:39.360><c> creates</c><00:09:39.680><c> an</c><00:09:39.920><c> invoice</c>
+
+00:09:40.389 --> 00:09:40.399 align:start position:0%
+second query which creates an invoice
+ 
+
+00:09:40.399 --> 00:09:42.630 align:start position:0%
+second query which creates an invoice
+and<00:09:40.800><c> maybe</c><00:09:41.040><c> throws</c><00:09:41.440><c> an</c><00:09:41.680><c> exception,</c><00:09:42.240><c> it</c><00:09:42.480><c> would</c>
+
+00:09:42.630 --> 00:09:42.640 align:start position:0%
+and maybe throws an exception, it would
+ 
+
+00:09:42.640 --> 00:09:44.630 align:start position:0%
+and maybe throws an exception, it would
+not<00:09:42.880><c> create</c><00:09:43.200><c> a</c><00:09:43.440><c> new</c><00:09:43.600><c> invoice.</c><00:09:44.080><c> And</c><00:09:44.240><c> therefore</c>
+
+00:09:44.630 --> 00:09:44.640 align:start position:0%
+not create a new invoice. And therefore
+ 
+
+00:09:44.640 --> 00:09:46.550 align:start position:0%
+not create a new invoice. And therefore
+it<00:09:44.880><c> would</c><00:09:44.959><c> be</c><00:09:45.120><c> left</c><00:09:45.440><c> the</c><00:09:45.680><c> user</c><00:09:46.000><c> account</c><00:09:46.320><c> that</c>
+
+00:09:46.550 --> 00:09:46.560 align:start position:0%
+it would be left the user account that
+ 
+
+00:09:46.560 --> 00:09:48.550 align:start position:0%
+it would be left the user account that
+was<00:09:46.800><c> created</c><00:09:47.200><c> without</c><00:09:47.600><c> an</c><00:09:47.760><c> invoice.</c><00:09:48.240><c> And</c><00:09:48.399><c> then</c>
+
+00:09:48.550 --> 00:09:48.560 align:start position:0%
+was created without an invoice. And then
+ 
+
+00:09:48.560 --> 00:09:50.070 align:start position:0%
+was created without an invoice. And then
+maybe<00:09:48.800><c> you</c><00:09:48.959><c> caught</c><00:09:49.200><c> the</c><00:09:49.360><c> exception</c><00:09:49.680><c> and</c><00:09:49.920><c> you</c>
+
+00:09:50.070 --> 00:09:50.080 align:start position:0%
+maybe you caught the exception and you
+ 
+
+00:09:50.080 --> 00:09:51.509 align:start position:0%
+maybe you caught the exception and you
+showed<00:09:50.320><c> the</c><00:09:50.480><c> user</c><00:09:50.800><c> some</c><00:09:50.959><c> kind</c><00:09:51.120><c> of</c><00:09:51.360><c> error</c>
+
+00:09:51.509 --> 00:09:51.519 align:start position:0%
+showed the user some kind of error
+ 
+
+00:09:51.519 --> 00:09:53.750 align:start position:0%
+showed the user some kind of error
+message<00:09:52.000><c> asking</c><00:09:52.399><c> them</c><00:09:52.560><c> to</c><00:09:52.800><c> retry</c><00:09:53.200><c> again.</c><00:09:53.600><c> And</c>
+
+00:09:53.750 --> 00:09:53.760 align:start position:0%
+message asking them to retry again. And
+ 
+
+00:09:53.760 --> 00:09:55.910 align:start position:0%
+message asking them to retry again. And
+then<00:09:53.920><c> once</c><00:09:54.240><c> user</c><00:09:54.560><c> went</c><00:09:54.800><c> back</c><00:09:55.040><c> and</c><00:09:55.360><c> tried</c><00:09:55.680><c> to</c>
+
+00:09:55.910 --> 00:09:55.920 align:start position:0%
+then once user went back and tried to
+ 
+
+00:09:55.920 --> 00:09:57.910 align:start position:0%
+then once user went back and tried to
+submit<00:09:56.240><c> the</c><00:09:56.560><c> form</c><00:09:56.959><c> again</c><00:09:57.200><c> with</c><00:09:57.440><c> the</c><00:09:57.600><c> same</c>
+
+00:09:57.910 --> 00:09:57.920 align:start position:0%
+submit the form again with the same
+ 
+
+00:09:57.920 --> 00:09:59.590 align:start position:0%
+submit the form again with the same
+information,<00:09:58.560><c> the</c><00:09:58.800><c> user</c><00:09:59.040><c> would</c><00:09:59.200><c> get</c><00:09:59.360><c> a</c>
+
+00:09:59.590 --> 00:09:59.600 align:start position:0%
+information, the user would get a
+ 
+
+00:09:59.600 --> 00:10:01.350 align:start position:0%
+information, the user would get a
+different<00:10:00.000><c> error</c><00:10:00.240><c> indicating</c><00:10:00.720><c> that</c><00:10:01.040><c> user</c>
+
+00:10:01.350 --> 00:10:01.360 align:start position:0%
+different error indicating that user
+ 
+
+00:10:01.360 --> 00:10:03.430 align:start position:0%
+different error indicating that user
+with<00:10:01.600><c> that</c><00:10:01.760><c> email</c><00:10:02.160><c> already</c><00:10:02.560><c> exists.</c><00:10:03.279><c> And</c>
+
+00:10:03.430 --> 00:10:03.440 align:start position:0%
+with that email already exists. And
+ 
+
+00:10:03.440 --> 00:10:05.509 align:start position:0%
+with that email already exists. And
+again<00:10:03.839><c> that's</c><00:10:04.160><c> because</c><00:10:04.480><c> this</c><00:10:04.880><c> block</c><00:10:05.200><c> here</c>
+
+00:10:05.509 --> 00:10:05.519 align:start position:0%
+again that's because this block here
+ 
+
+00:10:05.519 --> 00:10:07.990 align:start position:0%
+again that's because this block here
+executed<00:10:06.160><c> only</c><00:10:06.480><c> partially</c><00:10:06.959><c> and</c><00:10:07.279><c> only</c><00:10:07.600><c> user</c>
+
+00:10:07.990 --> 00:10:08.000 align:start position:0%
+executed only partially and only user
+ 
+
+00:10:08.000 --> 00:10:10.150 align:start position:0%
+executed only partially and only user
+was<00:10:08.240><c> created</c><00:10:08.640><c> and</c><00:10:08.880><c> not</c><00:10:09.040><c> the</c><00:10:09.279><c> invoice.</c><00:10:09.839><c> We</c><00:10:10.000><c> can</c>
+
+00:10:10.150 --> 00:10:10.160 align:start position:0%
+was created and not the invoice. We can
+ 
+
+00:10:10.160 --> 00:10:12.310 align:start position:0%
+was created and not the invoice. We can
+solve<00:10:10.399><c> this</c><00:10:10.640><c> by</c><00:10:10.880><c> using</c><00:10:11.279><c> transactions.</c><00:10:11.920><c> So</c><00:10:12.080><c> we</c>
+
+00:10:12.310 --> 00:10:12.320 align:start position:0%
+solve this by using transactions. So we
+ 
+
+00:10:12.320 --> 00:10:14.470 align:start position:0%
+solve this by using transactions. So we
+can<00:10:12.480><c> begin</c><00:10:12.720><c> the</c><00:10:12.959><c> transaction</c><00:10:13.600><c> here.</c><00:10:14.160><c> So</c><00:10:14.320><c> we</c>
+
+00:10:14.470 --> 00:10:14.480 align:start position:0%
+can begin the transaction here. So we
+ 
+
+00:10:14.480 --> 00:10:16.470 align:start position:0%
+can begin the transaction here. So we
+can<00:10:14.640><c> call</c><00:10:14.880><c> begin</c><00:10:15.279><c> transaction</c><00:10:15.920><c> and</c><00:10:16.160><c> then</c><00:10:16.320><c> we</c>
+
+00:10:16.470 --> 00:10:16.480 align:start position:0%
+can call begin transaction and then we
+ 
+
+00:10:16.480 --> 00:10:18.310 align:start position:0%
+can call begin transaction and then we
+can<00:10:16.640><c> commit</c><00:10:17.040><c> right</c><00:10:17.279><c> after</c><00:10:17.600><c> we</c><00:10:17.920><c> create</c><00:10:18.160><c> the</c>
+
+00:10:18.310 --> 00:10:18.320 align:start position:0%
+can commit right after we create the
+ 
+
+00:10:18.320 --> 00:10:20.630 align:start position:0%
+can commit right after we create the
+invoice.<00:10:18.959><c> Now</c><00:10:19.120><c> we</c><00:10:19.360><c> also</c><00:10:19.680><c> need</c><00:10:19.839><c> to</c><00:10:20.079><c> roll</c><00:10:20.399><c> back</c>
+
+00:10:20.630 --> 00:10:20.640 align:start position:0%
+invoice. Now we also need to roll back
+ 
+
+00:10:20.640 --> 00:10:22.630 align:start position:0%
+invoice. Now we also need to roll back
+the<00:10:20.880><c> transaction</c><00:10:21.440><c> if</c><00:10:21.760><c> something</c><00:10:22.000><c> goes</c><00:10:22.320><c> wrong.</c>
+
+00:10:22.630 --> 00:10:22.640 align:start position:0%
+the transaction if something goes wrong.
+ 
+
+00:10:22.640 --> 00:10:24.550 align:start position:0%
+the transaction if something goes wrong.
+If<00:10:22.880><c> an</c><00:10:23.040><c> exception</c><00:10:23.440><c> is</c><00:10:23.680><c> thrown</c><00:10:24.000><c> anywhere</c>
+
+00:10:24.550 --> 00:10:24.560 align:start position:0%
+If an exception is thrown anywhere
+ 
+
+00:10:24.560 --> 00:10:26.949 align:start position:0%
+If an exception is thrown anywhere
+within<00:10:25.040><c> this</c><00:10:25.279><c> block</c><00:10:25.680><c> here,</c><00:10:26.160><c> we</c><00:10:26.399><c> need</c><00:10:26.480><c> to</c><00:10:26.640><c> catch</c>
+
+00:10:26.949 --> 00:10:26.959 align:start position:0%
+within this block here, we need to catch
+ 
+
+00:10:26.959 --> 00:10:28.870 align:start position:0%
+within this block here, we need to catch
+that<00:10:27.200><c> exception</c><00:10:27.760><c> and</c><00:10:28.160><c> roll</c><00:10:28.399><c> back</c><00:10:28.640><c> the</c>
+
+00:10:28.870 --> 00:10:28.880 align:start position:0%
+that exception and roll back the
+ 
+
+00:10:28.880 --> 00:10:30.790 align:start position:0%
+that exception and roll back the
+transaction.<00:10:29.440><c> So</c><00:10:29.600><c> we</c><00:10:29.839><c> can</c><00:10:30.000><c> wrap</c><00:10:30.320><c> this</c><00:10:30.560><c> whole</c>
+
+00:10:30.790 --> 00:10:30.800 align:start position:0%
+transaction. So we can wrap this whole
+ 
+
+00:10:30.800 --> 00:10:32.790 align:start position:0%
+transaction. So we can wrap this whole
+thing<00:10:31.040><c> within</c><00:10:31.360><c> a</c><00:10:31.519><c> try</c><00:10:31.839><c> catch</c><00:10:32.160><c> block.</c><00:10:32.480><c> So</c><00:10:32.640><c> we</c>
+
+00:10:32.790 --> 00:10:32.800 align:start position:0%
+thing within a try catch block. So we
+ 
+
+00:10:32.800 --> 00:10:35.910 align:start position:0%
+thing within a try catch block. So we
+can<00:10:32.959><c> do</c><00:10:33.200><c> try</c><00:10:33.760><c> and</c><00:10:34.000><c> then</c><00:10:34.240><c> catch</c><00:10:34.880><c> any</c><00:10:35.200><c> exception</c>
+
+00:10:35.910 --> 00:10:35.920 align:start position:0%
+can do try and then catch any exception
+ 
+
+00:10:35.920 --> 00:10:38.310 align:start position:0%
+can do try and then catch any exception
+and<00:10:36.240><c> simply</c><00:10:36.720><c> roll</c><00:10:36.959><c> back.</c><00:10:37.600><c> Now</c><00:10:37.839><c> roll</c><00:10:38.079><c> back</c>
+
+00:10:38.310 --> 00:10:38.320 align:start position:0%
+and simply roll back. Now roll back
+ 
+
+00:10:38.320 --> 00:10:40.389 align:start position:0%
+and simply roll back. Now roll back
+method<00:10:38.720><c> can</c><00:10:38.959><c> also</c><00:10:39.279><c> throw</c><00:10:39.519><c> an</c><00:10:39.760><c> exception</c><00:10:40.160><c> if</c>
+
+00:10:40.389 --> 00:10:40.399 align:start position:0%
+method can also throw an exception if
+ 
+
+00:10:40.399 --> 00:10:42.630 align:start position:0%
+method can also throw an exception if
+there<00:10:40.560><c> is</c><00:10:40.720><c> no</c><00:10:40.959><c> active</c><00:10:41.360><c> transaction</c><00:10:42.000><c> and</c><00:10:42.240><c> also</c>
+
+00:10:42.630 --> 00:10:42.640 align:start position:0%
+there is no active transaction and also
+ 
+
+00:10:42.640 --> 00:10:44.630 align:start position:0%
+there is no active transaction and also
+begin<00:10:43.040><c> transaction</c><00:10:43.600><c> can</c><00:10:43.839><c> throw</c><00:10:44.079><c> an</c><00:10:44.240><c> exception</c>
+
+00:10:44.630 --> 00:10:44.640 align:start position:0%
+begin transaction can throw an exception
+ 
+
+00:10:44.640 --> 00:10:46.790 align:start position:0%
+begin transaction can throw an exception
+if<00:10:44.880><c> there</c><00:10:45.040><c> is</c><00:10:45.279><c> already</c><00:10:45.680><c> a</c><00:10:46.000><c> transaction</c><00:10:46.560><c> that</c>
+
+00:10:46.790 --> 00:10:46.800 align:start position:0%
+if there is already a transaction that
+ 
+
+00:10:46.800 --> 00:10:49.190 align:start position:0%
+if there is already a transaction that
+is<00:10:47.040><c> active.</c><00:10:47.519><c> To</c><00:10:47.760><c> be</c><00:10:47.920><c> safe,</c><00:10:48.240><c> I</c><00:10:48.480><c> like</c><00:10:48.640><c> to</c><00:10:48.880><c> also</c>
+
+00:10:49.190 --> 00:10:49.200 align:start position:0%
+is active. To be safe, I like to also
+ 
+
+00:10:49.200 --> 00:10:51.509 align:start position:0%
+is active. To be safe, I like to also
+add<00:10:49.519><c> a</c><00:10:49.680><c> check</c><00:10:50.000><c> here</c><00:10:50.320><c> to</c><00:10:50.640><c> make</c><00:10:50.800><c> sure</c><00:10:50.959><c> that</c><00:10:51.279><c> we</c>
+
+00:10:51.509 --> 00:10:51.519 align:start position:0%
+add a check here to make sure that we
+ 
+
+00:10:51.519 --> 00:10:53.190 align:start position:0%
+add a check here to make sure that we
+roll<00:10:51.760><c> back</c><00:10:52.000><c> when</c><00:10:52.320><c> we</c><00:10:52.480><c> have</c><00:10:52.640><c> an</c><00:10:52.880><c> active</c>
+
+00:10:53.190 --> 00:10:53.200 align:start position:0%
+roll back when we have an active
+ 
+
+00:10:53.200 --> 00:10:55.190 align:start position:0%
+roll back when we have an active
+transaction.<00:10:53.920><c> So</c><00:10:54.000><c> we</c><00:10:54.240><c> can</c><00:10:54.320><c> check</c><00:10:54.560><c> if</c><00:10:54.880><c> there</c><00:10:55.040><c> is</c>
+
+00:10:55.190 --> 00:10:55.200 align:start position:0%
+transaction. So we can check if there is
+ 
+
+00:10:55.200 --> 00:10:57.269 align:start position:0%
+transaction. So we can check if there is
+an<00:10:55.440><c> active</c><00:10:55.760><c> transaction</c><00:10:56.480><c> using</c><00:10:56.959><c> int</c>
+
+00:10:57.269 --> 00:10:57.279 align:start position:0%
+an active transaction using int
+ 
+
+00:10:57.279 --> 00:10:59.750 align:start position:0%
+an active transaction using int
+transaction<00:10:57.920><c> method.</c><00:10:58.480><c> Only</c><00:10:58.800><c> then</c><00:10:59.360><c> we</c><00:10:59.600><c> can</c>
+
+00:10:59.750 --> 00:10:59.760 align:start position:0%
+transaction method. Only then we can
+ 
+
+00:10:59.760 --> 00:11:01.670 align:start position:0%
+transaction method. Only then we can
+call<00:11:00.000><c> the</c><00:11:00.160><c> roll</c><00:11:00.399><c> back</c><00:11:00.640><c> method.</c><00:11:01.200><c> Please</c><00:11:01.440><c> note</c>
+
+00:11:01.670 --> 00:11:01.680 align:start position:0%
+call the roll back method. Please note
+ 
+
+00:11:01.680 --> 00:11:03.509 align:start position:0%
+call the roll back method. Please note
+that<00:11:01.920><c> you</c><00:11:02.160><c> should</c><00:11:02.399><c> rethrow</c><00:11:02.800><c> the</c><00:11:03.040><c> exception</c>
+
+00:11:03.509 --> 00:11:03.519 align:start position:0%
+that you should rethrow the exception
+ 
+
+00:11:03.519 --> 00:11:05.590 align:start position:0%
+that you should rethrow the exception
+within<00:11:03.920><c> the</c><00:11:04.079><c> catch</c><00:11:04.399><c> block</c><00:11:04.800><c> after</c><00:11:05.040><c> the</c><00:11:05.279><c> if</c>
+
+00:11:05.590 --> 00:11:05.600 align:start position:0%
+within the catch block after the if
+ 
+
+00:11:05.600 --> 00:11:07.509 align:start position:0%
+within the catch block after the if
+statement.<00:11:06.160><c> I'm</c><00:11:06.399><c> simply</c><00:11:06.800><c> not</c><00:11:07.040><c> going</c><00:11:07.200><c> to</c><00:11:07.360><c> do</c>
+
+00:11:07.509 --> 00:11:07.519 align:start position:0%
+statement. I'm simply not going to do
+ 
+
+00:11:07.519 --> 00:11:09.670 align:start position:0%
+statement. I'm simply not going to do
+that<00:11:07.760><c> here</c><00:11:08.160><c> because</c><00:11:08.399><c> I</c><00:11:08.640><c> want</c><00:11:08.800><c> to</c><00:11:09.040><c> execute</c><00:11:09.440><c> the</c>
+
+00:11:09.670 --> 00:11:09.680 align:start position:0%
+that here because I want to execute the
+ 
+
+00:11:09.680 --> 00:11:11.829 align:start position:0%
+that here because I want to execute the
+select<00:11:10.079><c> query</c><00:11:10.480><c> below</c><00:11:10.959><c> so</c><00:11:11.200><c> that</c><00:11:11.360><c> way</c><00:11:11.519><c> we</c><00:11:11.680><c> can</c>
+
+00:11:11.829 --> 00:11:11.839 align:start position:0%
+select query below so that way we can
+ 
+
+00:11:11.839 --> 00:11:14.150 align:start position:0%
+select query below so that way we can
+confirm<00:11:12.160><c> that</c><00:11:12.399><c> no</c><00:11:12.640><c> user</c><00:11:12.959><c> was</c><00:11:13.279><c> created.</c><00:11:13.920><c> Now</c>
+
+00:11:14.150 --> 00:11:14.160 align:start position:0%
+confirm that no user was created. Now
+ 
+
+00:11:14.160 --> 00:11:16.150 align:start position:0%
+confirm that no user was created. Now
+let's<00:11:14.399><c> try</c><00:11:14.560><c> this</c><00:11:14.800><c> out</c><00:11:15.040><c> and</c><00:11:15.279><c> see</c><00:11:15.440><c> if</c><00:11:15.600><c> it</c><00:11:15.760><c> works.</c>
+
+00:11:16.150 --> 00:11:16.160 align:start position:0%
+let's try this out and see if it works.
+ 
+
+00:11:16.160 --> 00:11:17.829 align:start position:0%
+let's try this out and see if it works.
+I'm<00:11:16.320><c> going</c><00:11:16.480><c> to</c><00:11:16.640><c> refresh</c><00:11:16.959><c> the</c><00:11:17.200><c> page</c><00:11:17.440><c> here.</c><00:11:17.680><c> And</c>
+
+00:11:17.829 --> 00:11:17.839 align:start position:0%
+I'm going to refresh the page here. And
+ 
+
+00:11:17.839 --> 00:11:19.910 align:start position:0%
+I'm going to refresh the page here. And
+sure<00:11:18.000><c> enough,</c><00:11:18.320><c> we</c><00:11:18.560><c> get</c><00:11:18.720><c> the</c><00:11:18.880><c> invoice</c><00:11:19.279><c> ID,</c><00:11:19.680><c> the</c>
+
+00:11:19.910 --> 00:11:19.920 align:start position:0%
+sure enough, we get the invoice ID, the
+ 
+
+00:11:19.920 --> 00:11:22.069 align:start position:0%
+sure enough, we get the invoice ID, the
+amount,<00:11:20.320><c> the</c><00:11:20.480><c> user</c><00:11:20.880><c> ID,</c><00:11:21.200><c> and</c><00:11:21.360><c> the</c><00:11:21.519><c> full</c><00:11:21.760><c> name,</c>
+
+00:11:22.069 --> 00:11:22.079 align:start position:0%
+amount, the user ID, and the full name,
+ 
+
+00:11:22.079 --> 00:11:23.910 align:start position:0%
+amount, the user ID, and the full name,
+which<00:11:22.320><c> means</c><00:11:22.560><c> that</c><00:11:22.800><c> both</c><00:11:23.120><c> user</c><00:11:23.519><c> and</c><00:11:23.760><c> the</c>
+
+00:11:23.910 --> 00:11:23.920 align:start position:0%
+which means that both user and the
+ 
+
+00:11:23.920 --> 00:11:26.230 align:start position:0%
+which means that both user and the
+invoice<00:11:24.399><c> was</c><00:11:24.720><c> created.</c><00:11:25.360><c> We</c><00:11:25.600><c> can</c><00:11:25.680><c> simply</c><00:11:26.000><c> throw</c>
+
+00:11:26.230 --> 00:11:26.240 align:start position:0%
+invoice was created. We can simply throw
+ 
+
+00:11:26.240 --> 00:11:28.230 align:start position:0%
+invoice was created. We can simply throw
+an<00:11:26.480><c> exception</c><00:11:26.959><c> before</c><00:11:27.279><c> executing</c><00:11:27.839><c> the</c><00:11:28.000><c> second</c>
+
+00:11:28.230 --> 00:11:28.240 align:start position:0%
+an exception before executing the second
+ 
+
+00:11:28.240 --> 00:11:30.310 align:start position:0%
+an exception before executing the second
+query<00:11:28.560><c> to</c><00:11:28.800><c> simulate</c><00:11:29.360><c> something</c><00:11:29.680><c> going</c><00:11:30.000><c> wrong</c>
+
+00:11:30.310 --> 00:11:30.320 align:start position:0%
+query to simulate something going wrong
+ 
+
+00:11:30.320 --> 00:11:32.230 align:start position:0%
+query to simulate something going wrong
+with<00:11:30.560><c> the</c><00:11:30.720><c> second</c><00:11:30.959><c> query.</c><00:11:31.440><c> So,</c><00:11:31.600><c> let's</c><00:11:31.839><c> do</c>
+
+00:11:32.230 --> 00:11:32.240 align:start position:0%
+with the second query. So, let's do
+ 
+
+00:11:32.240 --> 00:11:34.790 align:start position:0%
+with the second query. So, let's do
+throw<00:11:32.640><c> new</c><00:11:33.040><c> exception.</c><00:11:34.079><c> And</c><00:11:34.240><c> let's</c><00:11:34.560><c> change</c>
+
+00:11:34.790 --> 00:11:34.800 align:start position:0%
+throw new exception. And let's change
+ 
+
+00:11:34.800 --> 00:11:37.190 align:start position:0%
+throw new exception. And let's change
+the<00:11:35.040><c> email</c><00:11:35.519><c> and</c><00:11:35.760><c> name</c><00:11:36.000><c> to</c><00:11:36.240><c> Jane.</c><00:11:36.720><c> And</c><00:11:36.959><c> let's</c>
+
+00:11:37.190 --> 00:11:37.200 align:start position:0%
+the email and name to Jane. And let's
+ 
+
+00:11:37.200 --> 00:11:39.110 align:start position:0%
+the email and name to Jane. And let's
+refresh<00:11:37.519><c> the</c><00:11:37.760><c> page.</c><00:11:38.160><c> And</c><00:11:38.320><c> sure</c><00:11:38.480><c> enough,</c><00:11:38.800><c> we're</c>
+
+00:11:39.110 --> 00:11:39.120 align:start position:0%
+refresh the page. And sure enough, we're
+ 
+
+00:11:39.120 --> 00:11:40.389 align:start position:0%
+refresh the page. And sure enough, we're
+not<00:11:39.279><c> getting</c><00:11:39.519><c> anything</c><00:11:39.839><c> back,</c><00:11:40.160><c> which</c>
+
+00:11:40.389 --> 00:11:40.399 align:start position:0%
+not getting anything back, which
+ 
+
+00:11:40.399 --> 00:11:42.710 align:start position:0%
+not getting anything back, which
+indicates<00:11:40.959><c> that</c><00:11:41.279><c> neither</c><00:11:41.680><c> user</c><00:11:42.160><c> nor</c><00:11:42.480><c> the</c>
+
+00:11:42.710 --> 00:11:42.720 align:start position:0%
+indicates that neither user nor the
+ 
+
+00:11:42.720 --> 00:11:44.790 align:start position:0%
+indicates that neither user nor the
+invoice<00:11:43.200><c> was</c><00:11:43.519><c> created.</c><00:11:44.079><c> Please</c><00:11:44.399><c> note</c><00:11:44.640><c> that</c>
+
+00:11:44.790 --> 00:11:44.800 align:start position:0%
+invoice was created. Please note that
+ 
+
+00:11:44.800 --> 00:11:47.030 align:start position:0%
+invoice was created. Please note that
+you<00:11:45.040><c> must</c><00:11:45.279><c> call</c><00:11:45.519><c> last</c><00:11:45.839><c> insert</c><00:11:46.320><c> ID</c><00:11:46.640><c> method</c>
+
+00:11:47.030 --> 00:11:47.040 align:start position:0%
+you must call last insert ID method
+ 
+
+00:11:47.040 --> 00:11:49.110 align:start position:0%
+you must call last insert ID method
+before<00:11:47.360><c> the</c><00:11:47.600><c> commit</c><00:11:48.000><c> method.</c><00:11:48.480><c> If</c><00:11:48.640><c> we</c><00:11:48.880><c> for</c>
+
+00:11:49.110 --> 00:11:49.120 align:start position:0%
+before the commit method. If we for
+ 
+
+00:11:49.120 --> 00:11:50.550 align:start position:0%
+before the commit method. If we for
+whatever<00:11:49.440><c> reason</c><00:11:49.839><c> committed</c><00:11:50.240><c> the</c>
+
+00:11:50.550 --> 00:11:50.560 align:start position:0%
+whatever reason committed the
+ 
+
+00:11:50.560 --> 00:11:52.790 align:start position:0%
+whatever reason committed the
+transaction<00:11:51.200><c> before</c><00:11:51.600><c> using</c><00:11:51.920><c> the</c><00:11:52.160><c> last</c><00:11:52.399><c> insert</c>
+
+00:11:52.790 --> 00:11:52.800 align:start position:0%
+transaction before using the last insert
+ 
+
+00:11:52.800 --> 00:11:55.110 align:start position:0%
+transaction before using the last insert
+ID.<00:11:53.200><c> This</c><00:11:53.440><c> will</c><00:11:53.680><c> return</c><00:11:54.000><c> zero.</c><00:11:54.480><c> So</c><00:11:54.640><c> let's</c><00:11:54.800><c> var</c>
+
+00:11:55.110 --> 00:11:55.120 align:start position:0%
+ID. This will return zero. So let's var
+ 
+
+00:11:55.120 --> 00:11:56.949 align:start position:0%
+ID. This will return zero. So let's var
+dump<00:11:55.360><c> user</c><00:11:55.680><c> ID</c><00:11:55.920><c> here</c><00:11:56.160><c> and</c><00:11:56.320><c> let's</c><00:11:56.560><c> change</c><00:11:56.720><c> the</c>
+
+00:11:56.949 --> 00:11:56.959 align:start position:0%
+dump user ID here and let's change the
+ 
+
+00:11:56.959 --> 00:11:58.710 align:start position:0%
+dump user ID here and let's change the
+email<00:11:57.200><c> to</c><00:11:57.440><c> something</c><00:11:57.680><c> else</c><00:11:58.000><c> so</c><00:11:58.240><c> that</c><00:11:58.399><c> it</c>
+
+00:11:58.710 --> 00:11:58.720 align:start position:0%
+email to something else so that it
+ 
+
+00:11:58.720 --> 00:12:00.310 align:start position:0%
+email to something else so that it
+doesn't<00:11:58.880><c> give</c><00:11:59.120><c> us</c><00:11:59.279><c> the</c><00:11:59.440><c> duplicate</c><00:12:00.000><c> error.</c>
+
+00:12:00.310 --> 00:12:00.320 align:start position:0%
+doesn't give us the duplicate error.
+ 
+
+00:12:00.320 --> 00:12:02.069 align:start position:0%
+doesn't give us the duplicate error.
+Let's<00:12:00.560><c> refresh</c><00:12:00.880><c> the</c><00:12:01.120><c> page.</c><00:12:01.519><c> And</c><00:12:01.680><c> as</c><00:12:01.839><c> you</c><00:12:02.000><c> can</c>
+
+00:12:02.069 --> 00:12:02.079 align:start position:0%
+Let's refresh the page. And as you can
+ 
+
+00:12:02.079 --> 00:12:04.310 align:start position:0%
+Let's refresh the page. And as you can
+see<00:12:02.320><c> we're</c><00:12:02.560><c> getting</c><00:12:02.880><c> zero</c><00:12:03.519><c> even</c><00:12:03.839><c> though</c><00:12:04.000><c> this</c>
+
+00:12:04.310 --> 00:12:04.320 align:start position:0%
+see we're getting zero even though this
+ 
+
+00:12:04.320 --> 00:12:06.389 align:start position:0%
+see we're getting zero even though this
+was<00:12:04.480><c> technically</c><00:12:05.040><c> executed</c><00:12:05.600><c> successfully.</c>
+
+00:12:06.389 --> 00:12:06.399 align:start position:0%
+was technically executed successfully.
+ 
+
+00:12:06.399 --> 00:12:08.389 align:start position:0%
+was technically executed successfully.
+If<00:12:06.560><c> we</c><00:12:06.720><c> open</c><00:12:06.959><c> up</c><00:12:07.120><c> the</c><00:12:07.279><c> workbench</c><00:12:07.839><c> and</c><00:12:08.000><c> run</c><00:12:08.240><c> the</c>
+
+00:12:08.389 --> 00:12:08.399 align:start position:0%
+If we open up the workbench and run the
+ 
+
+00:12:08.399 --> 00:12:10.389 align:start position:0%
+If we open up the workbench and run the
+query<00:12:08.639><c> to</c><00:12:08.880><c> select</c><00:12:09.200><c> all</c><00:12:09.440><c> the</c><00:12:09.600><c> users</c><00:12:10.079><c> we</c><00:12:10.240><c> see</c>
+
+00:12:10.389 --> 00:12:10.399 align:start position:0%
+query to select all the users we see
+ 
+
+00:12:10.399 --> 00:12:13.509 align:start position:0%
+query to select all the users we see
+that<00:12:10.720><c> jdo.com</c><00:12:12.079><c> was</c><00:12:12.399><c> created</c><00:12:12.800><c> successfully.</c>
+
+00:12:13.509 --> 00:12:13.519 align:start position:0%
+that jdo.com was created successfully.
+ 
+
+00:12:13.519 --> 00:12:15.590 align:start position:0%
+that jdo.com was created successfully.
+So<00:12:13.839><c> make</c><00:12:14.000><c> sure</c><00:12:14.160><c> that</c><00:12:14.399><c> you</c><00:12:14.639><c> call</c><00:12:14.880><c> last</c><00:12:15.200><c> insert</c>
+
+00:12:15.590 --> 00:12:15.600 align:start position:0%
+So make sure that you call last insert
+ 
+
+00:12:15.600 --> 00:12:17.750 align:start position:0%
+So make sure that you call last insert
+ID<00:12:15.920><c> before</c><00:12:16.240><c> the</c><00:12:16.480><c> commit</c><00:12:16.880><c> method.</c><00:12:17.360><c> So</c><00:12:17.519><c> let's</c>
+
+00:12:17.750 --> 00:12:17.760 align:start position:0%
+ID before the commit method. So let's
+ 
+
+00:12:17.760 --> 00:12:19.509 align:start position:0%
+ID before the commit method. So let's
+revert<00:12:18.160><c> this</c><00:12:18.320><c> back.</c><00:12:18.800><c> Let's</c><00:12:19.040><c> remove</c><00:12:19.279><c> the</c>
+
+00:12:19.509 --> 00:12:19.519 align:start position:0%
+revert this back. Let's remove the
+ 
+
+00:12:19.519 --> 00:12:21.350 align:start position:0%
+revert this back. Let's remove the
+exception<00:12:20.240><c> and</c><00:12:20.399><c> let's</c><00:12:20.639><c> move</c><00:12:20.800><c> on.</c><00:12:21.120><c> The</c>
+
+00:12:21.350 --> 00:12:21.360 align:start position:0%
+exception and let's move on. The
+ 
+
+00:12:21.360 --> 00:12:23.350 align:start position:0%
+exception and let's move on. The
+controller<00:12:21.839><c> is</c><00:12:22.079><c> doing</c><00:12:22.320><c> too</c><00:12:22.639><c> much</c><00:12:22.800><c> here.</c><00:12:23.120><c> And</c>
+
+00:12:23.350 --> 00:12:23.360 align:start position:0%
+controller is doing too much here. And
+ 
+
+00:12:23.360 --> 00:12:24.949 align:start position:0%
+controller is doing too much here. And
+also<00:12:23.680><c> we</c><00:12:23.920><c> have</c><00:12:24.079><c> these</c><00:12:24.399><c> credentials</c>
+
+00:12:24.949 --> 00:12:24.959 align:start position:0%
+also we have these credentials
+ 
+
+00:12:24.959 --> 00:12:26.550 align:start position:0%
+also we have these credentials
+hardcoded.<00:12:25.600><c> So</c><00:12:25.760><c> the</c><00:12:25.920><c> first</c><00:12:26.000><c> thing</c><00:12:26.160><c> we</c><00:12:26.320><c> need</c><00:12:26.399><c> to</c>
+
+00:12:26.550 --> 00:12:26.560 align:start position:0%
+hardcoded. So the first thing we need to
+ 
+
+00:12:26.560 --> 00:12:27.990 align:start position:0%
+hardcoded. So the first thing we need to
+do<00:12:26.720><c> is</c><00:12:26.880><c> that</c><00:12:27.040><c> we</c><00:12:27.279><c> need</c><00:12:27.360><c> to</c><00:12:27.519><c> remove</c><00:12:27.760><c> the</c>
+
+00:12:27.990 --> 00:12:28.000 align:start position:0%
+do is that we need to remove the
+ 
+
+00:12:28.000 --> 00:12:29.670 align:start position:0%
+do is that we need to remove the
+hard-coded<00:12:28.560><c> credentials</c><00:12:29.040><c> from</c><00:12:29.279><c> here</c><00:12:29.440><c> and</c>
+
+00:12:29.670 --> 00:12:29.680 align:start position:0%
+hard-coded credentials from here and
+ 
+
+00:12:29.680 --> 00:12:30.870 align:start position:0%
+hard-coded credentials from here and
+move<00:12:29.839><c> them</c><00:12:30.000><c> into</c><00:12:30.320><c> something</c><00:12:30.639><c> called</c>
+
+00:12:30.870 --> 00:12:30.880 align:start position:0%
+move them into something called
+ 
+
+00:12:30.880 --> 00:12:32.710 align:start position:0%
+move them into something called
+environment<00:12:31.440><c> variables.</c><00:12:32.079><c> There</c><00:12:32.320><c> are</c><00:12:32.480><c> many</c>
+
+00:12:32.710 --> 00:12:32.720 align:start position:0%
+environment variables. There are many
+ 
+
+00:12:32.720 --> 00:12:34.629 align:start position:0%
+environment variables. There are many
+benefits<00:12:33.120><c> to</c><00:12:33.360><c> using</c><00:12:33.680><c> environment</c><00:12:34.160><c> variables</c>
+
+00:12:34.629 --> 00:12:34.639 align:start position:0%
+benefits to using environment variables
+ 
+
+00:12:34.639 --> 00:12:36.550 align:start position:0%
+benefits to using environment variables
+and<00:12:34.880><c> environment</c><00:12:35.360><c> files.</c><00:12:35.839><c> And</c><00:12:36.000><c> one</c><00:12:36.240><c> of</c><00:12:36.320><c> the</c>
+
+00:12:36.550 --> 00:12:36.560 align:start position:0%
+and environment files. And one of the
+ 
+
+00:12:36.560 --> 00:12:38.550 align:start position:0%
+and environment files. And one of the
+major<00:12:36.959><c> benefit</c><00:12:37.440><c> is</c><00:12:37.600><c> that</c><00:12:37.839><c> you're</c><00:12:38.079><c> not</c><00:12:38.240><c> hard-</c>
+
+00:12:38.550 --> 00:12:38.560 align:start position:0%
+major benefit is that you're not hard-
+ 
+
+00:12:38.560 --> 00:12:40.629 align:start position:0%
+major benefit is that you're not hard-
+coding<00:12:39.040><c> credentials</c><00:12:39.680><c> like</c><00:12:39.839><c> this</c><00:12:40.079><c> into</c><00:12:40.399><c> the</c>
+
+00:12:40.629 --> 00:12:40.639 align:start position:0%
+coding credentials like this into the
+ 
+
+00:12:40.639 --> 00:12:42.470 align:start position:0%
+coding credentials like this into the
+code<00:12:40.880><c> and</c><00:12:41.120><c> you're</c><00:12:41.360><c> not</c><00:12:41.519><c> committing</c><00:12:41.920><c> that</c><00:12:42.240><c> code</c>
+
+00:12:42.470 --> 00:12:42.480 align:start position:0%
+code and you're not committing that code
+ 
+
+00:12:42.480 --> 00:12:44.069 align:start position:0%
+code and you're not committing that code
+into<00:12:42.720><c> the</c><00:12:42.959><c> repository</c><00:12:43.600><c> because</c><00:12:43.839><c> you</c>
+
+00:12:44.069 --> 00:12:44.079 align:start position:0%
+into the repository because you
+ 
+
+00:12:44.079 --> 00:12:45.910 align:start position:0%
+into the repository because you
+eventually<00:12:44.560><c> will</c><00:12:44.800><c> commit</c><00:12:45.120><c> the</c><00:12:45.279><c> code</c><00:12:45.519><c> into</c><00:12:45.760><c> the</c>
+
+00:12:45.910 --> 00:12:45.920 align:start position:0%
+eventually will commit the code into the
+ 
+
+00:12:45.920 --> 00:12:47.509 align:start position:0%
+eventually will commit the code into the
+repository,<00:12:46.560><c> right?</c><00:12:46.800><c> And</c><00:12:46.959><c> even</c><00:12:47.120><c> if</c><00:12:47.279><c> it's</c>
+
+00:12:47.509 --> 00:12:47.519 align:start position:0%
+repository, right? And even if it's
+ 
+
+00:12:47.519 --> 00:12:49.430 align:start position:0%
+repository, right? And even if it's
+private<00:12:48.000><c> repository,</c><00:12:48.639><c> you</c><00:12:48.880><c> still</c><00:12:49.040><c> don't</c><00:12:49.279><c> want</c>
+
+00:12:49.430 --> 00:12:49.440 align:start position:0%
+private repository, you still don't want
+ 
+
+00:12:49.440 --> 00:12:51.590 align:start position:0%
+private repository, you still don't want
+your<00:12:49.760><c> database</c><00:12:50.240><c> credentials</c><00:12:50.720><c> to</c><00:12:50.959><c> be</c><00:12:51.200><c> in</c><00:12:51.440><c> your</c>
+
+00:12:51.590 --> 00:12:51.600 align:start position:0%
+your database credentials to be in your
+ 
+
+00:12:51.600 --> 00:12:53.750 align:start position:0%
+your database credentials to be in your
+commit<00:12:52.000><c> history.</c><00:12:52.560><c> So</c><00:12:52.720><c> let's</c><00:12:52.959><c> create</c><00:12:53.200><c> ENV</c>
+
+00:12:53.750 --> 00:12:53.760 align:start position:0%
+commit history. So let's create ENV
+ 
+
+00:12:53.760 --> 00:12:55.430 align:start position:0%
+commit history. So let's create ENV
+files.<00:12:54.079><c> I'm</c><00:12:54.240><c> going</c><00:12:54.320><c> to</c><00:12:54.480><c> create</c><00:12:54.800><c> two</c><00:12:55.040><c> files.</c>
+
+00:12:55.430 --> 00:12:55.440 align:start position:0%
+files. I'm going to create two files.
+ 
+
+00:12:55.440 --> 00:12:57.350 align:start position:0%
+files. I'm going to create two files.
+One<00:12:55.600><c> is</c><00:12:55.760><c> going</c><00:12:55.920><c> to</c><00:12:56.079><c> be</c><00:12:56.160><c> the</c><00:12:56.399><c> ENV</c><00:12:56.880><c> file</c><00:12:57.120><c> and</c>
+
+00:12:57.350 --> 00:12:57.360 align:start position:0%
+One is going to be the ENV file and
+ 
+
+00:12:57.360 --> 00:13:00.150 align:start position:0%
+One is going to be the ENV file and
+another<00:12:57.680><c> one</c><00:12:57.839><c> is</c><00:12:58.079><c> going</c><00:12:58.240><c> to</c><00:12:58.399><c> be</c><00:12:58.639><c> env.ample.</c>
+
+00:13:00.150 --> 00:13:00.160 align:start position:0%
+another one is going to be env.ample.
+ 
+
+00:13:00.160 --> 00:13:02.389 align:start position:0%
+another one is going to be env.ample.
+And<00:13:00.320><c> the</c><00:13:00.480><c> env.ample</c><00:13:01.200><c> example</c><00:13:01.600><c> file</c><00:13:01.839><c> is</c><00:13:02.079><c> simply</c>
+
+00:13:02.389 --> 00:13:02.399 align:start position:0%
+And the env.ample example file is simply
+ 
+
+00:13:02.399 --> 00:13:04.550 align:start position:0%
+And the env.ample example file is simply
+a<00:13:02.639><c> template</c><00:13:03.040><c> that</c><00:13:03.279><c> will</c><00:13:03.519><c> contain</c><00:13:03.920><c> all</c><00:13:04.160><c> the</c>
+
+00:13:04.550 --> 00:13:04.560 align:start position:0%
+a template that will contain all the
+ 
+
+00:13:04.560 --> 00:13:05.990 align:start position:0%
+a template that will contain all the
+environment<00:13:05.040><c> variables</c><00:13:05.519><c> that</c><00:13:05.760><c> your</c>
+
+00:13:05.990 --> 00:13:06.000 align:start position:0%
+environment variables that your
+ 
+
+00:13:06.000 --> 00:13:07.670 align:start position:0%
+environment variables that your
+application<00:13:06.560><c> needs</c><00:13:06.880><c> but</c><00:13:07.120><c> it</c><00:13:07.279><c> will</c><00:13:07.440><c> not</c>
+
+00:13:07.670 --> 00:13:07.680 align:start position:0%
+application needs but it will not
+ 
+
+00:13:07.680 --> 00:13:09.670 align:start position:0%
+application needs but it will not
+contain<00:13:08.000><c> any</c><00:13:08.240><c> of</c><00:13:08.399><c> the</c><00:13:08.639><c> values.</c><00:13:09.120><c> The</c><00:13:09.279><c> values</c>
+
+00:13:09.670 --> 00:13:09.680 align:start position:0%
+contain any of the values. The values
+ 
+
+00:13:09.680 --> 00:13:11.990 align:start position:0%
+contain any of the values. The values
+will<00:13:09.920><c> go</c><00:13:10.160><c> into</c><00:13:10.399><c> the</c><00:13:10.560><c> EMV</c><00:13:11.120><c> file.</c><00:13:11.440><c> So</c><00:13:11.600><c> this</c><00:13:11.839><c> way</c>
+
+00:13:11.990 --> 00:13:12.000 align:start position:0%
+will go into the EMV file. So this way
+ 
+
+00:13:12.000 --> 00:13:14.550 align:start position:0%
+will go into the EMV file. So this way
+you<00:13:12.240><c> can</c><00:13:12.399><c> commit</c><00:13:12.720><c> the</c><00:13:12.959><c> EMV</c><00:13:13.519><c> example</c><00:13:13.920><c> file</c><00:13:14.240><c> into</c>
+
+00:13:14.550 --> 00:13:14.560 align:start position:0%
+you can commit the EMV example file into
+ 
+
+00:13:14.560 --> 00:13:16.550 align:start position:0%
+you can commit the EMV example file into
+your<00:13:14.720><c> repository</c><00:13:15.600><c> which</c><00:13:15.839><c> will</c><00:13:16.079><c> have</c><00:13:16.240><c> no</c>
+
+00:13:16.550 --> 00:13:16.560 align:start position:0%
+your repository which will have no
+ 
+
+00:13:16.560 --> 00:13:18.629 align:start position:0%
+your repository which will have no
+values.<00:13:17.040><c> It</c><00:13:17.200><c> will</c><00:13:17.440><c> just</c><00:13:17.600><c> have</c><00:13:17.839><c> the</c><00:13:18.079><c> variables</c>
+
+00:13:18.629 --> 00:13:18.639 align:start position:0%
+values. It will just have the variables
+ 
+
+00:13:18.639 --> 00:13:20.230 align:start position:0%
+values. It will just have the variables
+and<00:13:18.800><c> then</c><00:13:18.959><c> you</c><00:13:19.120><c> would</c><00:13:19.200><c> add</c><00:13:19.360><c> the</c><00:13:19.440><c> EMV</c><00:13:19.920><c> file</c><00:13:20.079><c> to</c>
+
+00:13:20.230 --> 00:13:20.240 align:start position:0%
+and then you would add the EMV file to
+ 
+
+00:13:20.240 --> 00:13:21.910 align:start position:0%
+and then you would add the EMV file to
+the<00:13:20.320><c> git</c><00:13:20.639><c> ignore</c><00:13:20.880><c> list.</c><00:13:21.279><c> So</c><00:13:21.360><c> you</c><00:13:21.519><c> would</c><00:13:21.680><c> not</c>
+
+00:13:21.910 --> 00:13:21.920 align:start position:0%
+the git ignore list. So you would not
+ 
+
+00:13:21.920 --> 00:13:23.990 align:start position:0%
+the git ignore list. So you would not
+commit<00:13:22.240><c> the</c><00:13:22.399><c> actual</c><00:13:22.720><c> EMV</c><00:13:23.200><c> file.</c><00:13:23.519><c> So</c><00:13:23.680><c> let's</c><00:13:23.920><c> see</c>
+
+00:13:23.990 --> 00:13:24.000 align:start position:0%
+commit the actual EMV file. So let's see
+ 
+
+00:13:24.000 --> 00:13:26.150 align:start position:0%
+commit the actual EMV file. So let's see
+what<00:13:24.240><c> we</c><00:13:24.399><c> need.</c><00:13:24.639><c> We</c><00:13:24.800><c> need</c><00:13:24.880><c> the</c><00:13:25.120><c> DB</c><00:13:25.519><c> host</c><00:13:25.920><c> which</c>
+
+00:13:26.150 --> 00:13:26.160 align:start position:0%
+what we need. We need the DB host which
+ 
+
+00:13:26.160 --> 00:13:29.430 align:start position:0%
+what we need. We need the DB host which
+is<00:13:26.320><c> set</c><00:13:26.480><c> to</c><00:13:26.720><c> DB.</c><00:13:27.200><c> Then</c><00:13:27.440><c> we</c><00:13:27.600><c> need</c><00:13:27.920><c> DB</c><00:13:28.560><c> user</c><00:13:29.200><c> which</c>
+
+00:13:29.430 --> 00:13:29.440 align:start position:0%
+is set to DB. Then we need DB user which
+ 
+
+00:13:29.440 --> 00:13:31.750 align:start position:0%
+is set to DB. Then we need DB user which
+is<00:13:29.600><c> set</c><00:13:29.839><c> to</c><00:13:30.079><c> root.</c><00:13:30.560><c> And</c><00:13:30.720><c> then</c><00:13:30.880><c> we</c><00:13:31.120><c> need</c><00:13:31.279><c> DB</c>
+
+00:13:31.750 --> 00:13:31.760 align:start position:0%
+is set to root. And then we need DB
+ 
+
+00:13:31.760 --> 00:13:33.910 align:start position:0%
+is set to root. And then we need DB
+password<00:13:32.480><c> which</c><00:13:32.720><c> is</c><00:13:32.880><c> set</c><00:13:33.040><c> to</c><00:13:33.200><c> root</c><00:13:33.519><c> as</c><00:13:33.680><c> well.</c>
+
+00:13:33.910 --> 00:13:33.920 align:start position:0%
+password which is set to root as well.
+ 
+
+00:13:33.920 --> 00:13:36.230 align:start position:0%
+password which is set to root as well.
+And<00:13:34.079><c> then</c><00:13:34.240><c> we</c><00:13:34.399><c> need</c><00:13:34.560><c> DB</c><00:13:34.959><c> database</c><00:13:35.760><c> which</c><00:13:36.079><c> is</c>
+
+00:13:36.230 --> 00:13:36.240 align:start position:0%
+And then we need DB database which is
+ 
+
+00:13:36.240 --> 00:13:39.990 align:start position:0%
+And then we need DB database which is
+set<00:13:36.480><c> to</c><00:13:37.200><c> my</c><00:13:38.079><c> DB.</c><00:13:38.480><c> Now</c><00:13:38.720><c> as</c><00:13:38.880><c> I</c><00:13:39.040><c> mentioned</c><00:13:39.279><c> the</c><00:13:39.519><c> EMV</c>
+
+00:13:39.990 --> 00:13:40.000 align:start position:0%
+set to my DB. Now as I mentioned the EMV
+ 
+
+00:13:40.000 --> 00:13:41.910 align:start position:0%
+set to my DB. Now as I mentioned the EMV
+example<00:13:40.480><c> file</c><00:13:40.800><c> should</c><00:13:41.040><c> not</c><00:13:41.279><c> contain</c><00:13:41.600><c> any</c>
+
+00:13:41.910 --> 00:13:41.920 align:start position:0%
+example file should not contain any
+ 
+
+00:13:41.920 --> 00:13:43.910 align:start position:0%
+example file should not contain any
+values.<00:13:42.399><c> So</c><00:13:42.560><c> we</c><00:13:42.800><c> need</c><00:13:42.880><c> to</c><00:13:43.040><c> copy</c><00:13:43.360><c> this</c><00:13:43.600><c> and</c><00:13:43.760><c> move</c>
+
+00:13:43.910 --> 00:13:43.920 align:start position:0%
+values. So we need to copy this and move
+ 
+
+00:13:43.920 --> 00:13:45.990 align:start position:0%
+values. So we need to copy this and move
+it<00:13:44.079><c> into</c><00:13:44.320><c> the</c><00:13:44.480><c> EMV</c><00:13:44.959><c> file.</c><00:13:45.279><c> And</c><00:13:45.519><c> within</c><00:13:45.839><c> the</c>
+
+00:13:45.990 --> 00:13:46.000 align:start position:0%
+it into the EMV file. And within the
+ 
+
+00:13:46.000 --> 00:13:48.069 align:start position:0%
+it into the EMV file. And within the
+example<00:13:46.399><c> we</c><00:13:46.639><c> can</c><00:13:46.800><c> remove</c><00:13:47.120><c> the</c><00:13:47.360><c> values</c><00:13:47.920><c> and</c>
+
+00:13:48.069 --> 00:13:48.079 align:start position:0%
+example we can remove the values and
+ 
+
+00:13:48.079 --> 00:13:49.430 align:start position:0%
+example we can remove the values and
+this<00:13:48.240><c> is</c><00:13:48.320><c> the</c><00:13:48.480><c> file</c><00:13:48.639><c> that</c><00:13:48.880><c> you</c><00:13:49.040><c> would</c><00:13:49.200><c> commit</c>
+
+00:13:49.430 --> 00:13:49.440 align:start position:0%
+this is the file that you would commit
+ 
+
+00:13:49.440 --> 00:13:51.030 align:start position:0%
+this is the file that you would commit
+to<00:13:49.600><c> the</c><00:13:49.760><c> repository.</c><00:13:50.399><c> And</c><00:13:50.560><c> then</c><00:13:50.720><c> you</c><00:13:50.880><c> would</c>
+
+00:13:51.030 --> 00:13:51.040 align:start position:0%
+to the repository. And then you would
+ 
+
+00:13:51.040 --> 00:13:52.790 align:start position:0%
+to the repository. And then you would
+simply<00:13:51.279><c> add</c><00:13:51.440><c> the</c><00:13:51.600><c> EMV</c><00:13:52.079><c> file</c><00:13:52.240><c> to</c><00:13:52.399><c> the</c><00:13:52.480><c> git</c>
+
+00:13:52.790 --> 00:13:52.800 align:start position:0%
+simply add the EMV file to the git
+ 
+
+00:13:52.800 --> 00:13:54.310 align:start position:0%
+simply add the EMV file to the git
+ignore<00:13:53.120><c> list.</c><00:13:53.440><c> Now</c><00:13:53.600><c> that</c><00:13:53.839><c> we</c><00:13:54.000><c> have</c><00:13:54.079><c> these</c>
+
+00:13:54.310 --> 00:13:54.320 align:start position:0%
+ignore list. Now that we have these
+ 
+
+00:13:54.320 --> 00:13:55.990 align:start position:0%
+ignore list. Now that we have these
+environment<00:13:54.880><c> variables</c><00:13:55.360><c> we</c><00:13:55.519><c> won't</c><00:13:55.760><c> be</c><00:13:55.839><c> able</c>
+
+00:13:55.990 --> 00:13:56.000 align:start position:0%
+environment variables we won't be able
+ 
+
+00:13:56.000 --> 00:13:57.990 align:start position:0%
+environment variables we won't be able
+to<00:13:56.160><c> access</c><00:13:56.480><c> them</c><00:13:56.800><c> using</c><00:13:57.040><c> the</c><00:13:57.199><c> EMV</c><00:13:57.760><c> super</c>
+
+00:13:57.990 --> 00:13:58.000 align:start position:0%
+to access them using the EMV super
+ 
+
+00:13:58.000 --> 00:14:00.949 align:start position:0%
+to access them using the EMV super
+global.<00:13:58.320><c> So</c><00:13:58.480><c> if</c><00:13:58.639><c> we</c><00:13:58.720><c> v</c><00:13:59.040><c> dump</c><00:13:59.279><c> the</c><00:13:59.440><c> EMV</c><00:14:00.160><c> DB</c><00:14:00.560><c> host</c>
+
+00:14:00.949 --> 00:14:00.959 align:start position:0%
+global. So if we v dump the EMV DB host
+ 
+
+00:14:00.959 --> 00:14:03.110 align:start position:0%
+global. So if we v dump the EMV DB host
+for<00:14:01.120><c> example</c><00:14:01.519><c> and</c><00:14:01.760><c> refresh</c><00:14:02.160><c> the</c><00:14:02.399><c> page,</c><00:14:02.880><c> we're</c>
+
+00:14:03.110 --> 00:14:03.120 align:start position:0%
+for example and refresh the page, we're
+ 
+
+00:14:03.120 --> 00:14:04.550 align:start position:0%
+for example and refresh the page, we're
+going<00:14:03.199><c> to</c><00:14:03.279><c> get</c><00:14:03.440><c> the</c><00:14:03.600><c> undefined</c><00:14:04.160><c> warning</c>
+
+00:14:04.550 --> 00:14:04.560 align:start position:0%
+going to get the undefined warning
+ 
+
+00:14:04.560 --> 00:14:06.790 align:start position:0%
+going to get the undefined warning
+because<00:14:04.880><c> DB</c><00:14:05.199><c> host</c><00:14:05.519><c> does</c><00:14:05.760><c> not</c><00:14:05.920><c> exist</c><00:14:06.240><c> yet</c><00:14:06.560><c> and</c>
+
+00:14:06.790 --> 00:14:06.800 align:start position:0%
+because DB host does not exist yet and
+ 
+
+00:14:06.800 --> 00:14:08.470 align:start position:0%
+because DB host does not exist yet and
+it<00:14:06.959><c> doesn't</c><00:14:07.199><c> work</c><00:14:07.440><c> because</c><00:14:07.680><c> our</c><00:14:08.000><c> environment</c>
+
+00:14:08.470 --> 00:14:08.480 align:start position:0%
+it doesn't work because our environment
+ 
+
+00:14:08.480 --> 00:14:10.470 align:start position:0%
+it doesn't work because our environment
+file<00:14:08.800><c> has</c><00:14:09.040><c> not</c><00:14:09.199><c> been</c><00:14:09.440><c> loaded</c><00:14:09.839><c> yet.</c><00:14:10.160><c> We</c><00:14:10.320><c> could</c>
+
+00:14:10.470 --> 00:14:10.480 align:start position:0%
+file has not been loaded yet. We could
+ 
+
+00:14:10.480 --> 00:14:13.350 align:start position:0%
+file has not been loaded yet. We could
+use<00:14:10.639><c> a</c><00:14:10.800><c> third</c><00:14:11.120><c> party</c><00:14:11.360><c> package</c><00:14:11.839><c> called</c><00:14:12.160><c> php.env</c>
+
+00:14:13.350 --> 00:14:13.360 align:start position:0%
+use a third party package called php.env
+ 
+
+00:14:13.360 --> 00:14:15.110 align:start position:0%
+use a third party package called php.env
+to<00:14:13.519><c> help</c><00:14:13.760><c> us</c><00:14:14.000><c> load</c><00:14:14.399><c> the</c><00:14:14.639><c> environment</c>
+
+00:14:15.110 --> 00:14:15.120 align:start position:0%
+to help us load the environment
+ 
+
+00:14:15.120 --> 00:14:16.949 align:start position:0%
+to help us load the environment
+variables.<00:14:15.760><c> So</c><00:14:15.839><c> if</c><00:14:16.000><c> we</c><00:14:16.160><c> go</c><00:14:16.240><c> to</c><00:14:16.320><c> the</c><00:14:16.480><c> GitHub</c>
+
+00:14:16.949 --> 00:14:16.959 align:start position:0%
+variables. So if we go to the GitHub
+ 
+
+00:14:16.959 --> 00:14:19.350 align:start position:0%
+variables. So if we go to the GitHub
+repository<00:14:17.519><c> for</c><00:14:17.680><c> the</c><00:14:17.920><c> php.env</c><00:14:18.959><c> and</c><00:14:19.120><c> scroll</c>
+
+00:14:19.350 --> 00:14:19.360 align:start position:0%
+repository for the php.env and scroll
+ 
+
+00:14:19.360 --> 00:14:21.350 align:start position:0%
+repository for the php.env and scroll
+down,<00:14:19.760><c> we</c><00:14:19.920><c> see</c><00:14:20.079><c> the</c><00:14:20.240><c> instructions</c><00:14:20.720><c> to</c><00:14:20.959><c> get</c><00:14:21.120><c> it</c>
+
+00:14:21.350 --> 00:14:21.360 align:start position:0%
+down, we see the instructions to get it
+ 
+
+00:14:21.360 --> 00:14:23.430 align:start position:0%
+down, we see the instructions to get it
+installed.<00:14:21.760><c> So</c><00:14:21.920><c> we'll</c><00:14:22.160><c> copy</c><00:14:22.399><c> the</c><00:14:22.639><c> composer</c>
+
+00:14:23.430 --> 00:14:23.440 align:start position:0%
+installed. So we'll copy the composer
+ 
+
+00:14:23.440 --> 00:14:25.430 align:start position:0%
+installed. So we'll copy the composer
+command<00:14:23.920><c> and</c><00:14:24.160><c> let's</c><00:14:24.480><c> install</c><00:14:24.800><c> it.</c><00:14:25.120><c> And</c><00:14:25.279><c> it</c>
+
+00:14:25.430 --> 00:14:25.440 align:start position:0%
+command and let's install it. And it
+ 
+
+00:14:25.440 --> 00:14:27.269 align:start position:0%
+command and let's install it. And it
+pulled<00:14:25.680><c> in</c><00:14:25.920><c> few</c><00:14:26.160><c> other</c><00:14:26.399><c> dependencies</c><00:14:27.040><c> and</c>
+
+00:14:27.269 --> 00:14:27.279 align:start position:0%
+pulled in few other dependencies and
+ 
+
+00:14:27.279 --> 00:14:28.949 align:start position:0%
+pulled in few other dependencies and
+installed.<00:14:27.760><c> And</c><00:14:27.920><c> then</c><00:14:28.079><c> let's</c><00:14:28.320><c> keep</c><00:14:28.560><c> scrolling</c>
+
+00:14:28.949 --> 00:14:28.959 align:start position:0%
+installed. And then let's keep scrolling
+ 
+
+00:14:28.959 --> 00:14:31.350 align:start position:0%
+installed. And then let's keep scrolling
+and<00:14:29.199><c> we</c><00:14:29.360><c> see</c><00:14:29.519><c> that</c><00:14:29.760><c> we</c><00:14:30.000><c> need</c><00:14:30.079><c> to</c><00:14:30.320><c> load</c><00:14:30.560><c> it</c><00:14:30.880><c> using</c>
+
+00:14:31.350 --> 00:14:31.360 align:start position:0%
+and we see that we need to load it using
+ 
+
+00:14:31.360 --> 00:14:33.430 align:start position:0%
+and we see that we need to load it using
+this<00:14:31.600><c> snippet</c><00:14:32.000><c> of</c><00:14:32.160><c> code</c><00:14:32.399><c> here.</c><00:14:32.720><c> So</c><00:14:32.880><c> let's</c><00:14:33.120><c> copy</c>
+
+00:14:33.430 --> 00:14:33.440 align:start position:0%
+this snippet of code here. So let's copy
+ 
+
+00:14:33.440 --> 00:14:35.670 align:start position:0%
+this snippet of code here. So let's copy
+this<00:14:33.760><c> and</c><00:14:34.000><c> we</c><00:14:34.240><c> need</c><00:14:34.399><c> to</c><00:14:34.560><c> put</c><00:14:34.800><c> this</c><00:14:35.040><c> within</c><00:14:35.440><c> our</c>
+
+00:14:35.670 --> 00:14:35.680 align:start position:0%
+this and we need to put this within our
+ 
+
+00:14:35.680 --> 00:14:37.910 align:start position:0%
+this and we need to put this within our
+entry<00:14:36.079><c> point</c><00:14:36.399><c> to</c><00:14:36.639><c> the</c><00:14:36.880><c> application</c><00:14:37.519><c> and</c><00:14:37.680><c> that</c>
+
+00:14:37.910 --> 00:14:37.920 align:start position:0%
+entry point to the application and that
+ 
+
+00:14:37.920 --> 00:14:40.710 align:start position:0%
+entry point to the application and that
+is<00:14:38.240><c> public</c><00:14:38.720><c> index.php</c><00:14:39.760><c> in</c><00:14:39.920><c> our</c><00:14:40.160><c> case.</c><00:14:40.560><c> So</c>
+
+00:14:40.710 --> 00:14:40.720 align:start position:0%
+is public index.php in our case. So
+ 
+
+00:14:40.720 --> 00:14:42.870 align:start position:0%
+is public index.php in our case. So
+let's<00:14:40.959><c> open</c><00:14:41.199><c> that</c><00:14:41.519><c> and</c><00:14:41.760><c> we</c><00:14:41.920><c> can</c><00:14:42.079><c> put</c><00:14:42.320><c> it</c><00:14:42.560><c> right</c>
+
+00:14:42.870 --> 00:14:42.880 align:start position:0%
+let's open that and we can put it right
+ 
+
+00:14:42.880 --> 00:14:44.710 align:start position:0%
+let's open that and we can put it right
+here.<00:14:43.279><c> Now</c><00:14:43.519><c> one</c><00:14:43.680><c> thing</c><00:14:43.760><c> to</c><00:14:43.920><c> note</c><00:14:44.160><c> here</c><00:14:44.320><c> is</c><00:14:44.560><c> that</c>
+
+00:14:44.710 --> 00:14:44.720 align:start position:0%
+here. Now one thing to note here is that
+ 
+
+00:14:44.720 --> 00:14:47.030 align:start position:0%
+here. Now one thing to note here is that
+this<00:14:44.959><c> will</c><00:14:45.199><c> try</c><00:14:45.360><c> to</c><00:14:45.600><c> locate</c><00:14:45.920><c> the</c><00:14:46.160><c> EMV</c><00:14:46.720><c> file</c>
+
+00:14:47.030 --> 00:14:47.040 align:start position:0%
+this will try to locate the EMV file
+ 
+
+00:14:47.040 --> 00:14:49.110 align:start position:0%
+this will try to locate the EMV file
+within<00:14:47.440><c> the</c><00:14:47.680><c> current</c><00:14:48.000><c> directory</c><00:14:48.720><c> of</c><00:14:48.959><c> the</c>
+
+00:14:49.110 --> 00:14:49.120 align:start position:0%
+within the current directory of the
+ 
+
+00:14:49.120 --> 00:14:52.069 align:start position:0%
+within the current directory of the
+index.php.<00:14:50.480><c> But</c><00:14:50.560><c> that's</c><00:14:50.800><c> not</c><00:14:50.959><c> where</c><00:14:51.199><c> our</c><00:14:51.519><c> EMV</c>
+
+00:14:52.069 --> 00:14:52.079 align:start position:0%
+index.php. But that's not where our EMV
+ 
+
+00:14:52.079 --> 00:14:54.389 align:start position:0%
+index.php. But that's not where our EMV
+files<00:14:52.480><c> are.</c><00:14:52.800><c> Our</c><00:14:53.040><c> EMV</c><00:14:53.519><c> file</c><00:14:53.760><c> is</c><00:14:53.920><c> within</c><00:14:54.240><c> the</c>
+
+00:14:54.389 --> 00:14:54.399 align:start position:0%
+files are. Our EMV file is within the
+ 
+
+00:14:54.399 --> 00:14:56.069 align:start position:0%
+files are. Our EMV file is within the
+root<00:14:54.639><c> directory.</c><00:14:55.120><c> So</c><00:14:55.279><c> we</c><00:14:55.440><c> need</c><00:14:55.519><c> to</c><00:14:55.680><c> go</c><00:14:55.839><c> one</c>
+
+00:14:56.069 --> 00:14:56.079 align:start position:0%
+root directory. So we need to go one
+ 
+
+00:14:56.079 --> 00:14:57.910 align:start position:0%
+root directory. So we need to go one
+level<00:14:56.320><c> above.</c><00:14:56.800><c> We</c><00:14:56.959><c> could</c><00:14:57.120><c> simply</c><00:14:57.440><c> use</c><00:14:57.760><c> their</c>
+
+00:14:57.910 --> 00:14:57.920 align:start position:0%
+level above. We could simply use their
+ 
+
+00:14:57.920 --> 00:15:00.230 align:start position:0%
+level above. We could simply use their
+name<00:14:58.320><c> function</c><00:14:58.959><c> to</c><00:14:59.199><c> get</c><00:14:59.360><c> the</c><00:14:59.600><c> path</c><00:14:59.920><c> of</c><00:15:00.079><c> the</c>
+
+00:15:00.230 --> 00:15:00.240 align:start position:0%
+name function to get the path of the
+ 
+
+00:15:00.240 --> 00:15:02.069 align:start position:0%
+name function to get the path of the
+parent<00:15:00.639><c> directory</c><00:15:01.120><c> and</c><00:15:01.279><c> this</c><00:15:01.519><c> should</c><00:15:01.680><c> work.</c>
+
+00:15:02.069 --> 00:15:02.079 align:start position:0%
+parent directory and this should work.
+ 
+
+00:15:02.079 --> 00:15:04.310 align:start position:0%
+parent directory and this should work.
+Now<00:15:02.240><c> if</c><00:15:02.480><c> we</c><00:15:02.639><c> go</c><00:15:02.800><c> back</c><00:15:03.040><c> to</c><00:15:03.199><c> the</c><00:15:03.440><c> local</c><00:15:03.760><c> host</c><00:15:04.079><c> and</c>
+
+00:15:04.310 --> 00:15:04.320 align:start position:0%
+Now if we go back to the local host and
+ 
+
+00:15:04.320 --> 00:15:06.310 align:start position:0%
+Now if we go back to the local host and
+refresh<00:15:04.639><c> the</c><00:15:04.880><c> page,</c><00:15:05.360><c> we</c><00:15:05.600><c> are</c><00:15:05.680><c> getting</c><00:15:06.000><c> this</c>
+
+00:15:06.310 --> 00:15:06.320 align:start position:0%
+refresh the page, we are getting this
+ 
+
+00:15:06.320 --> 00:15:08.069 align:start position:0%
+refresh the page, we are getting this
+error<00:15:06.480><c> that</c><00:15:06.720><c> it's</c><00:15:06.959><c> not</c><00:15:07.120><c> able</c><00:15:07.360><c> to</c><00:15:07.519><c> locate</c><00:15:07.920><c> the</c>
+
+00:15:08.069 --> 00:15:08.079 align:start position:0%
+error that it's not able to locate the
+ 
+
+00:15:08.079 --> 00:15:10.389 align:start position:0%
+error that it's not able to locate the
+EMV<00:15:08.639><c> files</c><00:15:08.959><c> and</c><00:15:09.120><c> that's</c><00:15:09.360><c> probably</c><00:15:09.760><c> because</c><00:15:10.079><c> I</c>
+
+00:15:10.389 --> 00:15:10.399 align:start position:0%
+EMV files and that's probably because I
+ 
+
+00:15:10.399 --> 00:15:12.069 align:start position:0%
+EMV files and that's probably because I
+created<00:15:10.720><c> the</c><00:15:10.880><c> EMV</c><00:15:11.279><c> files</c><00:15:11.519><c> in</c><00:15:11.680><c> the</c><00:15:11.839><c> wrong</c>
+
+00:15:12.069 --> 00:15:12.079 align:start position:0%
+created the EMV files in the wrong
+ 
+
+00:15:12.079 --> 00:15:13.829 align:start position:0%
+created the EMV files in the wrong
+location.<00:15:12.639><c> So</c><00:15:12.800><c> we</c><00:15:13.040><c> need</c><00:15:13.120><c> to</c><00:15:13.279><c> create</c><00:15:13.600><c> them</c>
+
+00:15:13.829 --> 00:15:13.839 align:start position:0%
+location. So we need to create them
+ 
+
+00:15:13.839 --> 00:15:16.550 align:start position:0%
+location. So we need to create them
+within<00:15:14.240><c> the</c><00:15:14.800><c> src</c><00:15:15.440><c> directory.</c><00:15:16.000><c> So</c><00:15:16.079><c> I</c><00:15:16.320><c> need</c><00:15:16.399><c> to</c>
+
+00:15:16.550 --> 00:15:16.560 align:start position:0%
+within the src directory. So I need to
+ 
+
+00:15:16.560 --> 00:15:18.230 align:start position:0%
+within the src directory. So I need to
+move<00:15:16.720><c> it</c><00:15:16.880><c> within</c><00:15:17.199><c> the</c><00:15:17.360><c> source</c><00:15:17.680><c> directory</c>
+
+00:15:18.230 --> 00:15:18.240 align:start position:0%
+move it within the source directory
+ 
+
+00:15:18.240 --> 00:15:20.230 align:start position:0%
+move it within the source directory
+here.<00:15:18.800><c> And</c><00:15:18.959><c> now</c><00:15:19.279><c> that</c><00:15:19.440><c> should</c><00:15:19.600><c> work.</c><00:15:19.920><c> If</c><00:15:20.079><c> I</c>
+
+00:15:20.230 --> 00:15:20.240 align:start position:0%
+here. And now that should work. If I
+ 
+
+00:15:20.240 --> 00:15:22.470 align:start position:0%
+here. And now that should work. If I
+refresh<00:15:20.560><c> the</c><00:15:20.800><c> page,</c><00:15:21.279><c> we</c><00:15:21.440><c> see</c><00:15:21.600><c> that</c><00:15:22.079><c> it</c><00:15:22.320><c> has</c>
+
+00:15:22.470 --> 00:15:22.480 align:start position:0%
+refresh the page, we see that it has
+ 
+
+00:15:22.480 --> 00:15:24.470 align:start position:0%
+refresh the page, we see that it has
+loaded<00:15:22.800><c> the</c><00:15:23.040><c> environment</c><00:15:23.519><c> variable</c><00:15:24.000><c> and</c><00:15:24.240><c> we</c>
+
+00:15:24.470 --> 00:15:24.480 align:start position:0%
+loaded the environment variable and we
+ 
+
+00:15:24.480 --> 00:15:27.110 align:start position:0%
+loaded the environment variable and we
+can<00:15:24.639><c> access</c><00:15:24.959><c> it</c><00:15:25.279><c> using</c><00:15:25.680><c> the</c><00:15:26.079><c> EMV</c><00:15:26.800><c> super</c>
+
+00:15:27.110 --> 00:15:27.120 align:start position:0%
+can access it using the EMV super
+ 
+
+00:15:27.120 --> 00:15:29.269 align:start position:0%
+can access it using the EMV super
+global.<00:15:27.600><c> Now</c><00:15:27.839><c> do</c><00:15:28.000><c> note</c><00:15:28.240><c> that</c><00:15:28.560><c> you</c><00:15:28.800><c> can</c><00:15:29.040><c> have</c>
+
+00:15:29.269 --> 00:15:29.279 align:start position:0%
+global. Now do note that you can have
+ 
+
+00:15:29.279 --> 00:15:31.110 align:start position:0%
+global. Now do note that you can have
+lots<00:15:29.600><c> of</c><00:15:29.760><c> other</c><00:15:30.079><c> environment</c><00:15:30.639><c> variables</c>
+
+00:15:31.110 --> 00:15:31.120 align:start position:0%
+lots of other environment variables
+ 
+
+00:15:31.120 --> 00:15:33.110 align:start position:0%
+lots of other environment variables
+within<00:15:31.440><c> your</c><00:15:31.680><c> EMV</c><00:15:32.160><c> files.</c><00:15:32.560><c> It</c><00:15:32.800><c> doesn't</c><00:15:32.959><c> have</c>
+
+00:15:33.110 --> 00:15:33.120 align:start position:0%
+within your EMV files. It doesn't have
+ 
+
+00:15:33.120 --> 00:15:34.870 align:start position:0%
+within your EMV files. It doesn't have
+to<00:15:33.279><c> just</c><00:15:33.519><c> contain</c><00:15:33.920><c> the</c><00:15:34.240><c> database</c>
+
+00:15:34.870 --> 00:15:34.880 align:start position:0%
+to just contain the database
+ 
+
+00:15:34.880 --> 00:15:36.629 align:start position:0%
+to just contain the database
+credentials.<00:15:35.519><c> You</c><00:15:35.680><c> can</c><00:15:35.760><c> put</c><00:15:35.920><c> your</c><00:15:36.160><c> API</c>
+
+00:15:36.629 --> 00:15:36.639 align:start position:0%
+credentials. You can put your API
+ 
+
+00:15:36.639 --> 00:15:38.230 align:start position:0%
+credentials. You can put your API
+credentials<00:15:37.199><c> there.</c><00:15:37.600><c> You</c><00:15:37.760><c> can</c><00:15:37.839><c> put</c><00:15:38.000><c> some</c>
+
+00:15:38.230 --> 00:15:38.240 align:start position:0%
+credentials there. You can put some
+ 
+
+00:15:38.240 --> 00:15:40.389 align:start position:0%
+credentials there. You can put some
+other<00:15:38.480><c> configuration</c><00:15:39.279><c> related</c><00:15:39.680><c> values</c><00:15:40.160><c> there</c>
+
+00:15:40.389 --> 00:15:40.399 align:start position:0%
+other configuration related values there
+ 
+
+00:15:40.399 --> 00:15:42.470 align:start position:0%
+other configuration related values there
+and<00:15:40.639><c> so</c><00:15:40.720><c> on.</c><00:15:40.959><c> You</c><00:15:41.199><c> can</c><00:15:41.279><c> even</c><00:15:41.519><c> build</c><00:15:41.760><c> a</c><00:15:42.000><c> config</c>
+
+00:15:42.470 --> 00:15:42.480 align:start position:0%
+and so on. You can even build a config
+ 
+
+00:15:42.480 --> 00:15:44.150 align:start position:0%
+and so on. You can even build a config
+class<00:15:42.880><c> that</c><00:15:43.120><c> would</c><00:15:43.279><c> read</c><00:15:43.600><c> environment</c>
+
+00:15:44.150 --> 00:15:44.160 align:start position:0%
+class that would read environment
+ 
+
+00:15:44.160 --> 00:15:46.230 align:start position:0%
+class that would read environment
+variable<00:15:44.639><c> values</c><00:15:45.120><c> and</c><00:15:45.360><c> store</c><00:15:45.600><c> them</c><00:15:45.839><c> into</c><00:15:46.079><c> some</c>
+
+00:15:46.230 --> 00:15:46.240 align:start position:0%
+variable values and store them into some
+ 
+
+00:15:46.240 --> 00:15:48.470 align:start position:0%
+variable values and store them into some
+kind<00:15:46.399><c> of</c><00:15:46.560><c> array</c><00:15:46.880><c> and</c><00:15:47.040><c> then</c><00:15:47.279><c> cache</c><00:15:47.680><c> that</c><00:15:47.920><c> data</c>
+
+00:15:48.470 --> 00:15:48.480 align:start position:0%
+kind of array and then cache that data
+ 
+
+00:15:48.480 --> 00:15:50.790 align:start position:0%
+kind of array and then cache that data
+and<00:15:48.639><c> then</c><00:15:48.880><c> use</c><00:15:49.040><c> that</c><00:15:49.360><c> config</c><00:15:49.839><c> class</c><00:15:50.160><c> to</c><00:15:50.480><c> access</c>
+
+00:15:50.790 --> 00:15:50.800 align:start position:0%
+and then use that config class to access
+ 
+
+00:15:50.800 --> 00:15:53.110 align:start position:0%
+and then use that config class to access
+the<00:15:51.040><c> data</c><00:15:51.360><c> and</c><00:15:51.680><c> not</c><00:15:51.920><c> use</c><00:15:52.079><c> the</c><00:15:52.320><c> EMV</c><00:15:52.800><c> super</c>
+
+00:15:53.110 --> 00:15:53.120 align:start position:0%
+the data and not use the EMV super
+ 
+
+00:15:53.120 --> 00:15:55.030 align:start position:0%
+the data and not use the EMV super
+global<00:15:53.519><c> directly.</c><00:15:54.000><c> And</c><00:15:54.160><c> now</c><00:15:54.320><c> we</c><00:15:54.560><c> could</c><00:15:54.639><c> easily</c>
+
+00:15:55.030 --> 00:15:55.040 align:start position:0%
+global directly. And now we could easily
+ 
+
+00:15:55.040 --> 00:15:57.030 align:start position:0%
+global directly. And now we could easily
+replace<00:15:55.440><c> this</c><00:15:55.680><c> with</c><00:15:56.079><c> environment</c><00:15:56.560><c> variables</c>
+
+00:15:57.030 --> 00:15:57.040 align:start position:0%
+replace this with environment variables
+ 
+
+00:15:57.040 --> 00:15:59.030 align:start position:0%
+replace this with environment variables
+instead<00:15:57.360><c> of</c><00:15:57.519><c> hard</c><00:15:57.759><c> coding</c><00:15:58.079><c> them</c><00:15:58.320><c> here.</c><00:15:58.639><c> If</c><00:15:58.880><c> I</c>
+
+00:15:59.030 --> 00:15:59.040 align:start position:0%
+instead of hard coding them here. If I
+ 
+
+00:15:59.040 --> 00:16:01.030 align:start position:0%
+instead of hard coding them here. If I
+refresh<00:15:59.360><c> the</c><00:15:59.600><c> page,</c><00:16:00.160><c> everything</c><00:16:00.480><c> works</c><00:16:00.800><c> and</c>
+
+00:16:01.030 --> 00:16:01.040 align:start position:0%
+refresh the page, everything works and
+ 
+
+00:16:01.040 --> 00:16:02.790 align:start position:0%
+refresh the page, everything works and
+we're<00:16:01.279><c> getting</c><00:16:01.519><c> false</c><00:16:01.920><c> because</c><00:16:02.240><c> it</c><00:16:02.480><c> threw</c><00:16:02.639><c> a</c>
+
+00:16:02.790 --> 00:16:02.800 align:start position:0%
+we're getting false because it threw a
+ 
+
+00:16:02.800 --> 00:16:04.550 align:start position:0%
+we're getting false because it threw a
+duplicate<00:16:03.279><c> exception</c><00:16:03.680><c> cuz</c><00:16:03.920><c> we're</c><00:16:04.240><c> trying</c><00:16:04.399><c> to</c>
+
+00:16:04.550 --> 00:16:04.560 align:start position:0%
+duplicate exception cuz we're trying to
+ 
+
+00:16:04.560 --> 00:16:06.150 align:start position:0%
+duplicate exception cuz we're trying to
+create<00:16:04.800><c> a</c><00:16:05.040><c> user</c><00:16:05.360><c> with</c><00:16:05.519><c> the</c><00:16:05.680><c> same</c><00:16:05.839><c> email</c>
+
+00:16:06.150 --> 00:16:06.160 align:start position:0%
+create a user with the same email
+ 
+
+00:16:06.160 --> 00:16:08.230 align:start position:0%
+create a user with the same email
+address<00:16:06.480><c> that</c><00:16:06.720><c> we</c><00:16:06.959><c> already</c><00:16:07.279><c> created</c><00:16:07.759><c> before.</c>
+
+00:16:08.230 --> 00:16:08.240 align:start position:0%
+address that we already created before.
+ 
+
+00:16:08.240 --> 00:16:09.670 align:start position:0%
+address that we already created before.
+But<00:16:08.399><c> the</c><00:16:08.560><c> good</c><00:16:08.720><c> thing</c><00:16:08.800><c> is</c><00:16:09.040><c> that</c><00:16:09.279><c> our</c>
+
+00:16:09.670 --> 00:16:09.680 align:start position:0%
+But the good thing is that our
+ 
+
+00:16:09.680 --> 00:16:11.430 align:start position:0%
+But the good thing is that our
+connection<00:16:10.079><c> works</c><00:16:10.399><c> and</c><00:16:10.639><c> this</c><00:16:10.880><c> did</c><00:16:11.040><c> not</c><00:16:11.199><c> throw</c>
+
+00:16:11.430 --> 00:16:11.440 align:start position:0%
+connection works and this did not throw
+ 
+
+00:16:11.440 --> 00:16:13.189 align:start position:0%
+connection works and this did not throw
+any<00:16:11.680><c> exceptions.</c><00:16:12.320><c> You</c><00:16:12.480><c> could</c><00:16:12.639><c> even</c><00:16:12.800><c> extract</c>
+
+00:16:13.189 --> 00:16:13.199 align:start position:0%
+any exceptions. You could even extract
+ 
+
+00:16:13.199 --> 00:16:15.350 align:start position:0%
+any exceptions. You could even extract
+this<00:16:13.360><c> MySQL</c><00:16:14.160><c> driver</c><00:16:14.480><c> into</c><00:16:14.720><c> the</c><00:16:14.959><c> environment</c>
+
+00:16:15.350 --> 00:16:15.360 align:start position:0%
+this MySQL driver into the environment
+ 
+
+00:16:15.360 --> 00:16:17.430 align:start position:0%
+this MySQL driver into the environment
+variable<00:16:15.839><c> and</c><00:16:16.079><c> pull</c><00:16:16.320><c> that</c><00:16:16.480><c> in</c><00:16:16.720><c> from</c><00:16:16.880><c> the</c><00:16:17.040><c> ENV</c>
+
+00:16:17.430 --> 00:16:17.440 align:start position:0%
+variable and pull that in from the ENV
+ 
+
+00:16:17.440 --> 00:16:19.189 align:start position:0%
+variable and pull that in from the ENV
+super<00:16:17.759><c> global</c><00:16:18.160><c> if</c><00:16:18.320><c> you</c><00:16:18.399><c> wanted</c><00:16:18.639><c> to.</c><00:16:18.959><c> You</c><00:16:19.120><c> can</c>
+
+00:16:19.189 --> 00:16:19.199 align:start position:0%
+super global if you wanted to. You can
+ 
+
+00:16:19.199 --> 00:16:21.829 align:start position:0%
+super global if you wanted to. You can
+read<00:16:19.360><c> up</c><00:16:19.600><c> more</c><00:16:19.759><c> on</c><00:16:19.920><c> the</c><00:16:20.079><c> PHP.v</c><00:16:21.199><c> package.</c><00:16:21.600><c> There</c>
+
+00:16:21.829 --> 00:16:21.839 align:start position:0%
+read up more on the PHP.v package. There
+ 
+
+00:16:21.839 --> 00:16:23.670 align:start position:0%
+read up more on the PHP.v package. There
+are<00:16:22.000><c> some</c><00:16:22.240><c> options</c><00:16:22.639><c> and</c><00:16:22.880><c> methods</c><00:16:23.199><c> available</c>
+
+00:16:23.670 --> 00:16:23.680 align:start position:0%
+are some options and methods available
+ 
+
+00:16:23.680 --> 00:16:25.350 align:start position:0%
+are some options and methods available
+that<00:16:23.920><c> can</c><00:16:24.079><c> be</c><00:16:24.240><c> useful.</c><00:16:24.720><c> For</c><00:16:24.800><c> example,</c><00:16:25.120><c> you</c>
+
+00:16:25.350 --> 00:16:25.360 align:start position:0%
+that can be useful. For example, you
+ 
+
+00:16:25.360 --> 00:16:26.949 align:start position:0%
+that can be useful. For example, you
+could<00:16:25.440><c> make</c><00:16:25.680><c> certain</c><00:16:25.920><c> environment</c><00:16:26.480><c> variables</c>
+
+00:16:26.949 --> 00:16:26.959 align:start position:0%
+could make certain environment variables
+ 
+
+00:16:26.959 --> 00:16:29.350 align:start position:0%
+could make certain environment variables
+required,<00:16:27.680><c> check</c><00:16:27.920><c> for</c><00:16:28.160><c> specific</c><00:16:28.560><c> types,</c><00:16:29.120><c> only</c>
+
+00:16:29.350 --> 00:16:29.360 align:start position:0%
+required, check for specific types, only
+ 
+
+00:16:29.360 --> 00:16:31.670 align:start position:0%
+required, check for specific types, only
+allow<00:16:29.839><c> certain</c><00:16:30.240><c> values</c><00:16:30.720><c> and</c><00:16:30.880><c> so</c><00:16:31.040><c> on.</c><00:16:31.360><c> This</c><00:16:31.519><c> is</c>
+
+00:16:31.670 --> 00:16:31.680 align:start position:0%
+allow certain values and so on. This is
+ 
+
+00:16:31.680 --> 00:16:33.749 align:start position:0%
+allow certain values and so on. This is
+it<00:16:31.839><c> for</c><00:16:32.079><c> this</c><00:16:32.240><c> video.</c><00:16:32.720><c> Hope</c><00:16:32.880><c> you</c><00:16:33.120><c> enjoyed</c><00:16:33.440><c> it.</c>
+
+00:16:33.749 --> 00:16:33.759 align:start position:0%
+it for this video. Hope you enjoyed it.
+ 
+
+00:16:33.759 --> 00:16:35.590 align:start position:0%
+it for this video. Hope you enjoyed it.
+Thank<00:16:33.920><c> you</c><00:16:34.079><c> so</c><00:16:34.320><c> much</c><00:16:34.480><c> for</c><00:16:34.720><c> watching.</c><00:16:35.199><c> If</c><00:16:35.440><c> you</c>
+
+00:16:35.590 --> 00:16:35.600 align:start position:0%
+Thank you so much for watching. If you
+ 
+
+00:16:35.600 --> 00:16:37.509 align:start position:0%
+Thank you so much for watching. If you
+have<00:16:35.759><c> any</c><00:16:36.000><c> questions</c><00:16:36.399><c> or</c><00:16:36.720><c> feedback,</c><00:16:37.279><c> please</c>
+
+00:16:37.509 --> 00:16:37.519 align:start position:0%
+have any questions or feedback, please
+ 
+
+00:16:37.519 --> 00:16:39.509 align:start position:0%
+have any questions or feedback, please
+post<00:16:37.839><c> them</c><00:16:38.000><c> down</c><00:16:38.240><c> below.</c><00:16:38.800><c> Otherwise,</c><00:16:39.279><c> I'm</c>
+
+00:16:39.509 --> 00:16:39.519 align:start position:0%
+post them down below. Otherwise, I'm
+ 
+
+00:16:39.519 --> 00:16:41.189 align:start position:0%
+post them down below. Otherwise, I'm
+going<00:16:39.600><c> to</c><00:16:39.759><c> see</c><00:16:39.920><c> you</c><00:16:40.079><c> in</c><00:16:40.320><c> the</c><00:16:40.480><c> next</c><00:16:40.639><c> video</c><00:16:40.959><c> where</c>
+
+00:16:41.189 --> 00:16:41.199 align:start position:0%
+going to see you in the next video where
+ 
+
+00:16:41.199 --> 00:16:42.870 align:start position:0%
+going to see you in the next video where
+we're<00:16:41.519><c> going</c><00:16:41.680><c> to</c><00:16:41.839><c> clean</c><00:16:42.160><c> this</c><00:16:42.320><c> up</c><00:16:42.560><c> a</c><00:16:42.720><c> little</c>
+
+00:16:42.870 --> 00:16:42.880 align:start position:0%
+we're going to clean this up a little
+ 
+
+00:16:42.880 --> 00:16:44.710 align:start position:0%
+we're going to clean this up a little
+bit<00:16:43.040><c> because</c><00:16:43.440><c> right</c><00:16:43.680><c> now</c><00:16:43.839><c> you'll</c><00:16:44.160><c> agree</c><00:16:44.480><c> that</c>
+
+00:16:44.710 --> 00:16:44.720 align:start position:0%
+bit because right now you'll agree that
+ 
+
+00:16:44.720 --> 00:16:46.629 align:start position:0%
+bit because right now you'll agree that
+it<00:16:44.959><c> looks</c><00:16:45.279><c> pretty</c><00:16:45.680><c> ugly,</c><00:16:46.000><c> right?</c><00:16:46.320><c> Our</c>
+
+00:16:46.629 --> 00:16:46.639 align:start position:0%
+it looks pretty ugly, right? Our
+ 
+
+00:16:46.639 --> 00:16:49.030 align:start position:0%
+it looks pretty ugly, right? Our
+controller<00:16:47.199><c> knows</c><00:16:47.600><c> and</c><00:16:47.920><c> does</c><00:16:48.160><c> too</c><00:16:48.480><c> much.</c><00:16:48.800><c> It</c>
+
+00:16:49.030 --> 00:16:49.040 align:start position:0%
+controller knows and does too much. It
+ 
+
+00:16:49.040 --> 00:16:51.030 align:start position:0%
+controller knows and does too much. It
+knows<00:16:49.279><c> how</c><00:16:49.440><c> to</c><00:16:49.600><c> connect</c><00:16:49.920><c> to</c><00:16:50.079><c> the</c><00:16:50.240><c> database.</c><00:16:50.800><c> It</c>
+
+00:16:51.030 --> 00:16:51.040 align:start position:0%
+knows how to connect to the database. It
+ 
+
+00:16:51.040 --> 00:16:52.870 align:start position:0%
+knows how to connect to the database. It
+runs<00:16:51.279><c> the</c><00:16:51.519><c> queries.</c><00:16:52.000><c> It</c><00:16:52.240><c> communicates</c><00:16:52.720><c> with</c>
+
+00:16:52.870 --> 00:16:52.880 align:start position:0%
+runs the queries. It communicates with
+ 
+
+00:16:52.880 --> 00:16:54.870 align:start position:0%
+runs the queries. It communicates with
+the<00:16:53.120><c> view</c><00:16:53.440><c> and</c><00:16:53.600><c> so</c><00:16:53.680><c> on.</c><00:16:54.079><c> So,</c><00:16:54.240><c> we're</c><00:16:54.560><c> going</c><00:16:54.639><c> to</c>
+
+00:16:54.870 --> 00:16:54.880 align:start position:0%
+the view and so on. So, we're going to
+ 
+
+00:16:54.880 --> 00:16:56.790 align:start position:0%
+the view and so on. So, we're going to
+fix<00:16:55.040><c> that</c><00:16:55.279><c> up</c><00:16:55.440><c> in</c><00:16:55.680><c> the</c><00:16:55.839><c> next</c><00:16:56.079><c> video.</c><00:16:56.480><c> So,</c>
+
+00:16:56.790 --> 00:16:56.800 align:start position:0%
+fix that up in the next video. So,
+ 
+
+00:16:56.800 --> 00:16:58.629 align:start position:0%
+fix that up in the next video. So,
+thanks<00:16:57.040><c> again.</c><00:16:57.360><c> Hit</c><00:16:57.600><c> the</c><00:16:57.759><c> like</c><00:16:57.920><c> button</c><00:16:58.240><c> if</c><00:16:58.480><c> you</c>
+
+00:16:58.629 --> 00:16:58.639 align:start position:0%
+thanks again. Hit the like button if you
+ 
+
+00:16:58.639 --> 00:17:00.470 align:start position:0%
+thanks again. Hit the like button if you
+enjoyed<00:16:58.959><c> it.</c><00:16:59.199><c> Share</c><00:16:59.440><c> and</c><00:16:59.680><c> subscribe</c><00:17:00.079><c> and</c><00:17:00.240><c> I'll</c>
+
+00:17:00.470 --> 00:17:00.480 align:start position:0%
+enjoyed it. Share and subscribe and I'll
+ 
+
+00:17:00.480 --> 00:17:02.959 align:start position:0%
+enjoyed it. Share and subscribe and I'll
+see<00:17:00.560><c> you</c><00:17:00.720><c> next</c>
+

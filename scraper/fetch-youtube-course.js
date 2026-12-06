@@ -56,6 +56,7 @@ function parseOutline(md) {
 // VTT → [{start: секунды, text}]
 function parseVtt(vtt) {
   const cues = [];
+  const isAutoCaptions = /^Kind:\s*captions/m.test(vtt);
   const blocks = vtt.split(/\r?\n\r?\n/);
   for (const block of blocks) {
     const lines = block.trim().split(/\r?\n/);
@@ -65,7 +66,13 @@ function parseVtt(vtt) {
     const m = startRaw.match(/(?:(\d+):)?(\d+):(\d+)[.,](\d+)/);
     if (!m) continue;
     const start = (Number(m[1] || 0) * 3600) + Number(m[2]) * 60 + Number(m[3]);
-    let text = lines.slice(lines.indexOf(timeLine) + 1).join(' ')
+    let textLines = lines.slice(lines.indexOf(timeLine) + 1);
+    // Автосубтитры YouTube («Kind: captions») в каждом блоке повторяют
+    // предыдущую фразу: новый текст — только последняя строка блока.
+    if (isAutoCaptions && textLines.length > 1) {
+      textLines = textLines.slice(-1);
+    }
+    let text = textLines.join(' ')
       .replace(/<[^>]+>/g, '')   // теги вида <c>, <00:00:01.000>
       .replace(/\s+/g, ' ')
       .trim();

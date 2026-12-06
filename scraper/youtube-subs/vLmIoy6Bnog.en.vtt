@@ -1,0 +1,1208 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.760 --> 00:00:05.430 align:start position:0%
+ 
+[Music]
+
+00:00:05.430 --> 00:00:05.440 align:start position:0%
+ 
+ 
+
+00:00:05.440 --> 00:00:07.510 align:start position:0%
+ 
+there<00:00:05.680><c> are</c><00:00:05.839><c> a</c><00:00:05.920><c> few</c><00:00:06.160><c> ways</c><00:00:06.480><c> you</c><00:00:06.640><c> can</c><00:00:06.879><c> create</c><00:00:07.279><c> new</c>
+
+00:00:07.510 --> 00:00:07.520 align:start position:0%
+there are a few ways you can create new
+ 
+
+00:00:07.520 --> 00:00:10.150 align:start position:0%
+there are a few ways you can create new
+objects<00:00:08.000><c> for</c><00:00:08.160><c> the</c><00:00:08.320><c> class</c><00:00:08.720><c> in</c><00:00:08.880><c> php</c><00:00:09.519><c> one</c><00:00:09.760><c> way</c><00:00:10.000><c> of</c>
+
+00:00:10.150 --> 00:00:10.160 align:start position:0%
+objects for the class in php one way of
+ 
+
+00:00:10.160 --> 00:00:12.310 align:start position:0%
+objects for the class in php one way of
+course<00:00:10.559><c> is</c><00:00:10.719><c> by</c><00:00:10.960><c> using</c><00:00:11.280><c> the</c><00:00:11.440><c> new</c><00:00:11.759><c> keyword</c>
+
+00:00:12.310 --> 00:00:12.320 align:start position:0%
+course is by using the new keyword
+ 
+
+00:00:12.320 --> 00:00:14.549 align:start position:0%
+course is by using the new keyword
+followed<00:00:12.719><c> by</c><00:00:12.960><c> the</c><00:00:13.200><c> class</c><00:00:13.599><c> name</c><00:00:13.920><c> another</c><00:00:14.240><c> way</c>
+
+00:00:14.549 --> 00:00:14.559 align:start position:0%
+followed by the class name another way
+ 
+
+00:00:14.559 --> 00:00:16.070 align:start position:0%
+followed by the class name another way
+is<00:00:14.719><c> by</c><00:00:14.960><c> using</c><00:00:15.200><c> the</c><00:00:15.360><c> new</c><00:00:15.599><c> keyword</c>
+
+00:00:16.070 --> 00:00:16.080 align:start position:0%
+is by using the new keyword
+ 
+
+00:00:16.080 --> 00:00:18.710 align:start position:0%
+is by using the new keyword
+with<00:00:16.320><c> the</c><00:00:16.560><c> self</c><00:00:16.960><c> or</c><00:00:17.199><c> static</c><00:00:17.760><c> keywords</c><00:00:18.400><c> as</c>
+
+00:00:18.710 --> 00:00:18.720 align:start position:0%
+with the self or static keywords as
+ 
+
+00:00:18.720 --> 00:00:20.870 align:start position:0%
+with the self or static keywords as
+shown<00:00:19.039><c> in</c><00:00:19.119><c> the</c><00:00:19.359><c> invoice</c><00:00:19.920><c> class</c><00:00:20.320><c> right</c><00:00:20.560><c> here</c>
+
+00:00:20.870 --> 00:00:20.880 align:start position:0%
+shown in the invoice class right here
+ 
+
+00:00:20.880 --> 00:00:21.990 align:start position:0%
+shown in the invoice class right here
+you<00:00:21.039><c> could</c><00:00:21.279><c> also</c><00:00:21.520><c> create</c>
+
+00:00:21.990 --> 00:00:22.000 align:start position:0%
+you could also create
+ 
+
+00:00:22.000 --> 00:00:24.470 align:start position:0%
+you could also create
+objects<00:00:22.400><c> from</c><00:00:22.560><c> the</c><00:00:22.800><c> other</c><00:00:23.199><c> objects</c><00:00:23.840><c> by</c><00:00:24.080><c> using</c>
+
+00:00:24.470 --> 00:00:24.480 align:start position:0%
+objects from the other objects by using
+ 
+
+00:00:24.480 --> 00:00:26.870 align:start position:0%
+objects from the other objects by using
+the<00:00:24.640><c> new</c><00:00:24.880><c> keyword</c><00:00:25.439><c> followed</c><00:00:25.920><c> by</c><00:00:26.160><c> the</c><00:00:26.400><c> object</c>
+
+00:00:26.870 --> 00:00:26.880 align:start position:0%
+the new keyword followed by the object
+ 
+
+00:00:26.880 --> 00:00:28.790 align:start position:0%
+the new keyword followed by the object
+itself<00:00:27.279><c> like</c><00:00:27.519><c> this</c><00:00:27.840><c> so</c><00:00:28.000><c> as</c><00:00:28.160><c> you</c><00:00:28.320><c> noticed</c><00:00:28.720><c> in</c>
+
+00:00:28.790 --> 00:00:28.800 align:start position:0%
+itself like this so as you noticed in
+ 
+
+00:00:28.800 --> 00:00:29.990 align:start position:0%
+itself like this so as you noticed in
+the<00:00:28.960><c> invoice</c><00:00:29.359><c> class</c><00:00:29.599><c> i</c><00:00:29.760><c> have</c>
+
+00:00:29.990 --> 00:00:30.000 align:start position:0%
+the invoice class i have
+ 
+
+00:00:30.000 --> 00:00:31.990 align:start position:0%
+the invoice class i have
+this<00:00:30.240><c> id</c><00:00:30.720><c> that</c><00:00:30.960><c> i'm</c><00:00:31.039><c> setting</c><00:00:31.359><c> to</c><00:00:31.439><c> some</c><00:00:31.679><c> unique</c>
+
+00:00:31.990 --> 00:00:32.000 align:start position:0%
+this id that i'm setting to some unique
+ 
+
+00:00:32.000 --> 00:00:33.590 align:start position:0%
+this id that i'm setting to some unique
+id<00:00:32.399><c> of</c><00:00:32.480><c> course</c><00:00:32.800><c> this</c><00:00:33.040><c> is</c><00:00:33.120><c> not</c><00:00:33.280><c> a</c><00:00:33.360><c> real</c>
+
+00:00:33.590 --> 00:00:33.600 align:start position:0%
+id of course this is not a real
+ 
+
+00:00:33.600 --> 00:00:35.510 align:start position:0%
+id of course this is not a real
+application<00:00:34.160><c> so</c><00:00:34.320><c> you</c><00:00:34.480><c> wouldn't</c><00:00:34.800><c> set</c><00:00:34.960><c> the</c><00:00:35.120><c> id</c>
+
+00:00:35.510 --> 00:00:35.520 align:start position:0%
+application so you wouldn't set the id
+ 
+
+00:00:35.520 --> 00:00:37.030 align:start position:0%
+application so you wouldn't set the id
+this<00:00:35.680><c> way</c><00:00:35.840><c> but</c><00:00:36.000><c> just</c><00:00:36.160><c> for</c><00:00:36.320><c> the</c><00:00:36.480><c> sake</c><00:00:36.719><c> of</c><00:00:36.880><c> this</c>
+
+00:00:37.030 --> 00:00:37.040 align:start position:0%
+this way but just for the sake of this
+ 
+
+00:00:37.040 --> 00:00:39.350 align:start position:0%
+this way but just for the sake of this
+example<00:00:37.600><c> i'm</c><00:00:37.760><c> using</c><00:00:38.079><c> the</c><00:00:38.239><c> unique</c><00:00:38.559><c> id</c><00:00:38.879><c> function</c>
+
+00:00:39.350 --> 00:00:39.360 align:start position:0%
+example i'm using the unique id function
+ 
+
+00:00:39.360 --> 00:00:41.670 align:start position:0%
+example i'm using the unique id function
+now<00:00:39.600><c> on</c><00:00:39.680><c> the</c><00:00:39.840><c> index.php</c><00:00:40.719><c> reward</c><00:00:41.120><c> dumping</c><00:00:41.520><c> the</c>
+
+00:00:41.670 --> 00:00:41.680 align:start position:0%
+now on the index.php reward dumping the
+ 
+
+00:00:41.680 --> 00:00:44.310 align:start position:0%
+now on the index.php reward dumping the
+invoice<00:00:42.239><c> invoice2</c><00:00:43.040><c> and</c><00:00:43.280><c> then</c><00:00:43.520><c> the</c><00:00:43.760><c> result</c><00:00:44.239><c> of</c>
+
+00:00:44.310 --> 00:00:44.320 align:start position:0%
+invoice invoice2 and then the result of
+ 
+
+00:00:44.320 --> 00:00:45.110 align:start position:0%
+invoice invoice2 and then the result of
+the<00:00:44.559><c> create</c>
+
+00:00:45.110 --> 00:00:45.120 align:start position:0%
+the create
+ 
+
+00:00:45.120 --> 00:00:47.190 align:start position:0%
+the create
+method<00:00:45.520><c> from</c><00:00:45.760><c> the</c><00:00:45.920><c> invoice</c><00:00:46.399><c> class</c><00:00:46.800><c> let's</c><00:00:47.039><c> run</c>
+
+00:00:47.190 --> 00:00:47.200 align:start position:0%
+method from the invoice class let's run
+ 
+
+00:00:47.200 --> 00:00:48.549 align:start position:0%
+method from the invoice class let's run
+the<00:00:47.360><c> code</c><00:00:47.680><c> and</c><00:00:47.840><c> see</c><00:00:48.000><c> what</c><00:00:48.160><c> we</c><00:00:48.239><c> get</c>
+
+00:00:48.549 --> 00:00:48.559 align:start position:0%
+the code and see what we get
+ 
+
+00:00:48.559 --> 00:00:49.990 align:start position:0%
+the code and see what we get
+as<00:00:48.719><c> you</c><00:00:48.800><c> can</c><00:00:48.960><c> see</c><00:00:49.120><c> we're</c><00:00:49.280><c> getting</c><00:00:49.680><c> three</c>
+
+00:00:49.990 --> 00:00:50.000 align:start position:0%
+as you can see we're getting three
+ 
+
+00:00:50.000 --> 00:00:52.310 align:start position:0%
+as you can see we're getting three
+different<00:00:50.480><c> objects</c><00:00:51.199><c> and</c><00:00:51.280><c> their</c><00:00:51.600><c> ids</c><00:00:52.160><c> are</c>
+
+00:00:52.310 --> 00:00:52.320 align:start position:0%
+different objects and their ids are
+ 
+
+00:00:52.320 --> 00:00:53.910 align:start position:0%
+different objects and their ids are
+different<00:00:52.719><c> even</c><00:00:52.960><c> though</c><00:00:53.120><c> they</c><00:00:53.280><c> look</c><00:00:53.520><c> similar</c>
+
+00:00:53.910 --> 00:00:53.920 align:start position:0%
+different even though they look similar
+ 
+
+00:00:53.920 --> 00:00:55.590 align:start position:0%
+different even though they look similar
+they're<00:00:54.160><c> different</c><00:00:54.559><c> right</c><00:00:54.800><c> this</c><00:00:55.039><c> ends</c><00:00:55.360><c> with</c>
+
+00:00:55.590 --> 00:00:55.600 align:start position:0%
+they're different right this ends with
+ 
+
+00:00:55.600 --> 00:00:58.790 align:start position:0%
+they're different right this ends with
+eb0<00:00:56.399><c> this</c><00:00:56.640><c> is</c><00:00:56.800><c> eb2</c><00:00:57.520><c> and</c><00:00:57.600><c> this</c><00:00:57.840><c> is</c><00:00:58.000><c> eb4</c>
+
+00:00:58.790 --> 00:00:58.800 align:start position:0%
+eb0 this is eb2 and this is eb4
+ 
+
+00:00:58.800 --> 00:01:01.510 align:start position:0%
+eb0 this is eb2 and this is eb4
+now<00:00:59.120><c> creating</c><00:00:59.600><c> new</c><00:00:59.840><c> objects</c><00:01:00.399><c> is</c><00:01:00.640><c> good</c><00:01:00.960><c> but</c><00:01:01.280><c> how</c>
+
+00:01:01.510 --> 00:01:01.520 align:start position:0%
+now creating new objects is good but how
+ 
+
+00:01:01.520 --> 00:01:02.389 align:start position:0%
+now creating new objects is good but how
+can<00:01:01.680><c> we</c><00:01:01.920><c> create</c>
+
+00:01:02.389 --> 00:01:02.399 align:start position:0%
+can we create
+ 
+
+00:01:02.399 --> 00:01:04.469 align:start position:0%
+can we create
+copies<00:01:02.879><c> of</c><00:01:03.120><c> objects</c><00:01:03.600><c> or</c><00:01:03.760><c> in</c><00:01:03.840><c> other</c><00:01:04.000><c> words</c><00:01:04.320><c> how</c>
+
+00:01:04.469 --> 00:01:04.479 align:start position:0%
+copies of objects or in other words how
+ 
+
+00:01:04.479 --> 00:01:07.030 align:start position:0%
+copies of objects or in other words how
+can<00:01:04.640><c> we</c><00:01:04.879><c> clone</c><00:01:05.280><c> an</c><00:01:05.519><c> object</c><00:01:05.920><c> in</c><00:01:06.080><c> php</c><00:01:06.720><c> you</c><00:01:06.799><c> might</c>
+
+00:01:07.030 --> 00:01:07.040 align:start position:0%
+can we clone an object in php you might
+ 
+
+00:01:07.040 --> 00:01:08.550 align:start position:0%
+can we clone an object in php you might
+think<00:01:07.280><c> that</c><00:01:07.520><c> something</c><00:01:07.840><c> like</c><00:01:08.080><c> this</c><00:01:08.320><c> would</c>
+
+00:01:08.550 --> 00:01:08.560 align:start position:0%
+think that something like this would
+ 
+
+00:01:08.560 --> 00:01:09.109 align:start position:0%
+think that something like this would
+work
+
+00:01:09.109 --> 00:01:09.119 align:start position:0%
+work
+ 
+
+00:01:09.119 --> 00:01:11.510 align:start position:0%
+work
+where<00:01:09.439><c> you</c><00:01:09.520><c> could</c><00:01:09.760><c> simply</c><00:01:10.159><c> assign</c><00:01:10.799><c> an</c><00:01:11.040><c> object</c>
+
+00:01:11.510 --> 00:01:11.520 align:start position:0%
+where you could simply assign an object
+ 
+
+00:01:11.520 --> 00:01:12.230 align:start position:0%
+where you could simply assign an object
+to<00:01:11.760><c> another</c>
+
+00:01:12.230 --> 00:01:12.240 align:start position:0%
+to another
+ 
+
+00:01:12.240 --> 00:01:13.830 align:start position:0%
+to another
+object<00:01:12.640><c> and</c><00:01:12.799><c> you</c><00:01:12.880><c> would</c><00:01:13.119><c> think</c><00:01:13.360><c> that</c><00:01:13.600><c> this</c>
+
+00:01:13.830 --> 00:01:13.840 align:start position:0%
+object and you would think that this
+ 
+
+00:01:13.840 --> 00:01:15.990 align:start position:0%
+object and you would think that this
+would<00:01:14.080><c> create</c><00:01:14.479><c> a</c><00:01:14.640><c> copy</c><00:01:15.119><c> of</c><00:01:15.280><c> the</c><00:01:15.439><c> original</c>
+
+00:01:15.990 --> 00:01:16.000 align:start position:0%
+would create a copy of the original
+ 
+
+00:01:16.000 --> 00:01:17.749 align:start position:0%
+would create a copy of the original
+object<00:01:16.400><c> but</c><00:01:16.560><c> the</c><00:01:16.720><c> thing</c><00:01:16.960><c> is</c><00:01:17.200><c> this</c><00:01:17.439><c> is</c><00:01:17.520><c> not</c>
+
+00:01:17.749 --> 00:01:17.759 align:start position:0%
+object but the thing is this is not
+ 
+
+00:01:17.759 --> 00:01:19.270 align:start position:0%
+object but the thing is this is not
+going<00:01:17.920><c> to</c><00:01:18.080><c> work</c><00:01:18.400><c> as</c><00:01:18.560><c> you</c><00:01:18.720><c> remember</c>
+
+00:01:19.270 --> 00:01:19.280 align:start position:0%
+going to work as you remember
+ 
+
+00:01:19.280 --> 00:01:22.070 align:start position:0%
+going to work as you remember
+in<00:01:19.439><c> lesson</c><00:01:19.759><c> 2.16</c><00:01:20.880><c> we</c><00:01:21.040><c> covered</c><00:01:21.439><c> why</c><00:01:21.680><c> this</c><00:01:21.840><c> does</c>
+
+00:01:22.070 --> 00:01:22.080 align:start position:0%
+in lesson 2.16 we covered why this does
+ 
+
+00:01:22.080 --> 00:01:24.070 align:start position:0%
+in lesson 2.16 we covered why this does
+not<00:01:22.320><c> work</c><00:01:22.640><c> and</c><00:01:22.720><c> how</c><00:01:22.960><c> variables</c><00:01:23.520><c> are</c><00:01:23.680><c> stored</c>
+
+00:01:24.070 --> 00:01:24.080 align:start position:0%
+not work and how variables are stored
+ 
+
+00:01:24.080 --> 00:01:25.590 align:start position:0%
+not work and how variables are stored
+internally<00:01:24.720><c> in</c><00:01:24.880><c> php</c>
+
+00:01:25.590 --> 00:01:25.600 align:start position:0%
+internally in php
+ 
+
+00:01:25.600 --> 00:01:28.469 align:start position:0%
+internally in php
+in<00:01:25.759><c> short</c><00:01:26.240><c> both</c><00:01:26.640><c> invoice</c><00:01:27.200><c> and</c><00:01:27.360><c> invoice</c><00:01:27.840><c> 2</c><00:01:28.240><c> are</c>
+
+00:01:28.469 --> 00:01:28.479 align:start position:0%
+in short both invoice and invoice 2 are
+ 
+
+00:01:28.479 --> 00:01:29.510 align:start position:0%
+in short both invoice and invoice 2 are
+simply<00:01:28.880><c> symbols</c>
+
+00:01:29.510 --> 00:01:29.520 align:start position:0%
+simply symbols
+ 
+
+00:01:29.520 --> 00:01:31.590 align:start position:0%
+simply symbols
+or<00:01:29.759><c> pointers</c><00:01:30.320><c> that</c><00:01:30.560><c> point</c><00:01:30.960><c> to</c><00:01:31.119><c> the</c><00:01:31.280><c> same</c>
+
+00:01:31.590 --> 00:01:31.600 align:start position:0%
+or pointers that point to the same
+ 
+
+00:01:31.600 --> 00:01:33.350 align:start position:0%
+or pointers that point to the same
+object<00:01:32.079><c> in</c><00:01:32.159><c> the</c><00:01:32.240><c> memory</c><00:01:32.720><c> if</c><00:01:32.880><c> we</c><00:01:33.040><c> change</c><00:01:33.280><c> a</c>
+
+00:01:33.350 --> 00:01:33.360 align:start position:0%
+object in the memory if we change a
+ 
+
+00:01:33.360 --> 00:01:35.670 align:start position:0%
+object in the memory if we change a
+value<00:01:33.840><c> of</c><00:01:34.000><c> any</c><00:01:34.240><c> property</c><00:01:34.720><c> on</c><00:01:34.880><c> the</c><00:01:35.040><c> invoice2</c>
+
+00:01:35.670 --> 00:01:35.680 align:start position:0%
+value of any property on the invoice2
+ 
+
+00:01:35.680 --> 00:01:37.910 align:start position:0%
+value of any property on the invoice2
+object<00:01:36.079><c> it</c><00:01:36.240><c> will</c><00:01:36.400><c> also</c><00:01:36.720><c> affect</c><00:01:37.119><c> the</c><00:01:37.360><c> invoice</c>
+
+00:01:37.910 --> 00:01:37.920 align:start position:0%
+object it will also affect the invoice
+ 
+
+00:01:37.920 --> 00:01:38.390 align:start position:0%
+object it will also affect the invoice
+object
+
+00:01:38.390 --> 00:01:38.400 align:start position:0%
+object
+ 
+
+00:01:38.400 --> 00:01:40.469 align:start position:0%
+object
+because<00:01:38.960><c> they</c><00:01:39.200><c> are</c><00:01:39.360><c> pointing</c><00:01:39.920><c> to</c><00:01:40.079><c> the</c><00:01:40.159><c> same</c>
+
+00:01:40.469 --> 00:01:40.479 align:start position:0%
+because they are pointing to the same
+ 
+
+00:01:40.479 --> 00:01:42.550 align:start position:0%
+because they are pointing to the same
+object<00:01:40.960><c> so</c><00:01:41.200><c> if</c><00:01:41.280><c> we</c><00:01:41.520><c> var</c><00:01:41.759><c> dump</c><00:01:42.079><c> this</c>
+
+00:01:42.550 --> 00:01:42.560 align:start position:0%
+object so if we var dump this
+ 
+
+00:01:42.560 --> 00:01:44.630 align:start position:0%
+object so if we var dump this
+and<00:01:42.720><c> we</c><00:01:42.960><c> also</c><00:01:43.280><c> var</c><00:01:43.520><c> dump</c><00:01:43.680><c> the</c><00:01:43.840><c> comparison</c>
+
+00:01:44.630 --> 00:01:44.640 align:start position:0%
+and we also var dump the comparison
+ 
+
+00:01:44.640 --> 00:01:46.469 align:start position:0%
+and we also var dump the comparison
+between<00:01:45.200><c> invoice</c><00:01:45.600><c> and</c><00:01:45.759><c> invoice</c><00:01:46.159><c> 2</c>
+
+00:01:46.469 --> 00:01:46.479 align:start position:0%
+between invoice and invoice 2
+ 
+
+00:01:46.479 --> 00:01:48.310 align:start position:0%
+between invoice and invoice 2
+using<00:01:46.720><c> the</c><00:01:46.960><c> identity</c><00:01:47.520><c> operator</c><00:01:48.000><c> which</c><00:01:48.240><c> is</c>
+
+00:01:48.310 --> 00:01:48.320 align:start position:0%
+using the identity operator which is
+ 
+
+00:01:48.320 --> 00:01:50.469 align:start position:0%
+using the identity operator which is
+triple<00:01:48.640><c> equal</c><00:01:48.960><c> sign</c><00:01:49.439><c> and</c><00:01:49.600><c> run</c><00:01:49.759><c> the</c><00:01:50.000><c> code</c>
+
+00:01:50.469 --> 00:01:50.479 align:start position:0%
+triple equal sign and run the code
+ 
+
+00:01:50.479 --> 00:01:52.630 align:start position:0%
+triple equal sign and run the code
+we<00:01:50.720><c> see</c><00:01:50.880><c> that</c><00:01:51.119><c> they're</c><00:01:51.439><c> indeed</c><00:01:52.079><c> the</c><00:01:52.320><c> same</c>
+
+00:01:52.630 --> 00:01:52.640 align:start position:0%
+we see that they're indeed the same
+ 
+
+00:01:52.640 --> 00:01:53.749 align:start position:0%
+we see that they're indeed the same
+objects<00:01:53.200><c> and</c><00:01:53.439><c> the</c>
+
+00:01:53.749 --> 00:01:53.759 align:start position:0%
+objects and the
+ 
+
+00:01:53.759 --> 00:01:56.230 align:start position:0%
+objects and the
+identity<00:01:54.240><c> operator</c><00:01:54.799><c> results</c><00:01:55.280><c> in</c><00:01:55.439><c> true</c><00:01:55.840><c> and</c><00:01:56.000><c> we</c>
+
+00:01:56.230 --> 00:01:56.240 align:start position:0%
+identity operator results in true and we
+ 
+
+00:01:56.240 --> 00:01:58.789 align:start position:0%
+identity operator results in true and we
+also<00:01:56.560><c> see</c><00:01:56.799><c> that</c><00:01:57.040><c> the</c><00:01:57.200><c> ids</c><00:01:57.840><c> of</c><00:01:58.000><c> the</c><00:01:58.079><c> invoices</c>
+
+00:01:58.789 --> 00:01:58.799 align:start position:0%
+also see that the ids of the invoices
+ 
+
+00:01:58.799 --> 00:01:59.910 align:start position:0%
+also see that the ids of the invoices
+are<00:01:59.040><c> exactly</c><00:01:59.520><c> same</c>
+
+00:01:59.910 --> 00:01:59.920 align:start position:0%
+are exactly same
+ 
+
+00:01:59.920 --> 00:02:01.990 align:start position:0%
+are exactly same
+to<00:02:00.079><c> actually</c><00:02:00.479><c> create</c><00:02:00.799><c> the</c><00:02:00.960><c> clone</c><00:02:01.360><c> or</c><00:02:01.520><c> a</c><00:02:01.600><c> copy</c>
+
+00:02:01.990 --> 00:02:02.000 align:start position:0%
+to actually create the clone or a copy
+ 
+
+00:02:02.000 --> 00:02:04.069 align:start position:0%
+to actually create the clone or a copy
+of<00:02:02.159><c> the</c><00:02:02.320><c> object</c><00:02:02.799><c> we</c><00:02:02.880><c> need</c><00:02:03.040><c> to</c><00:02:03.280><c> use</c><00:02:03.439><c> the</c><00:02:03.600><c> clone</c>
+
+00:02:04.069 --> 00:02:04.079 align:start position:0%
+of the object we need to use the clone
+ 
+
+00:02:04.079 --> 00:02:05.749 align:start position:0%
+of the object we need to use the clone
+keyword<00:02:04.560><c> so</c><00:02:04.719><c> we</c><00:02:04.799><c> would</c><00:02:05.040><c> add</c><00:02:05.280><c> the</c><00:02:05.360><c> clone</c>
+
+00:02:05.749 --> 00:02:05.759 align:start position:0%
+keyword so we would add the clone
+ 
+
+00:02:05.759 --> 00:02:07.749 align:start position:0%
+keyword so we would add the clone
+keyword<00:02:06.159><c> right</c><00:02:06.399><c> before</c><00:02:06.799><c> the</c><00:02:07.040><c> invoice</c><00:02:07.439><c> here</c>
+
+00:02:07.749 --> 00:02:07.759 align:start position:0%
+keyword right before the invoice here
+ 
+
+00:02:07.759 --> 00:02:09.830 align:start position:0%
+keyword right before the invoice here
+and<00:02:07.840><c> now</c><00:02:08.080><c> if</c><00:02:08.239><c> we</c><00:02:08.399><c> run</c><00:02:08.560><c> the</c><00:02:08.800><c> code</c><00:02:09.200><c> we</c><00:02:09.440><c> see</c><00:02:09.599><c> that</c>
+
+00:02:09.830 --> 00:02:09.840 align:start position:0%
+and now if we run the code we see that
+ 
+
+00:02:09.840 --> 00:02:11.910 align:start position:0%
+and now if we run the code we see that
+now<00:02:10.080><c> invoice2</c><00:02:10.720><c> is</c><00:02:10.879><c> the</c><00:02:10.959><c> different</c><00:02:11.440><c> object</c><00:02:11.840><c> and</c>
+
+00:02:11.910 --> 00:02:11.920 align:start position:0%
+now invoice2 is the different object and
+ 
+
+00:02:11.920 --> 00:02:13.830 align:start position:0%
+now invoice2 is the different object and
+we<00:02:12.080><c> see</c><00:02:12.319><c> that</c><00:02:12.560><c> the</c><00:02:12.720><c> identity</c><00:02:13.280><c> operator</c>
+
+00:02:13.830 --> 00:02:13.840 align:start position:0%
+we see that the identity operator
+ 
+
+00:02:13.840 --> 00:02:15.510 align:start position:0%
+we see that the identity operator
+comparison<00:02:14.480><c> returns</c><00:02:15.040><c> false</c>
+
+00:02:15.510 --> 00:02:15.520 align:start position:0%
+comparison returns false
+ 
+
+00:02:15.520 --> 00:02:18.390 align:start position:0%
+comparison returns false
+however<00:02:16.000><c> the</c><00:02:16.239><c> ids</c><00:02:16.959><c> are</c><00:02:17.120><c> the</c><00:02:17.360><c> same</c><00:02:17.840><c> now</c><00:02:18.160><c> just</c>
+
+00:02:18.390 --> 00:02:18.400 align:start position:0%
+however the ids are the same now just
+ 
+
+00:02:18.400 --> 00:02:19.910 align:start position:0%
+however the ids are the same now just
+because<00:02:18.800><c> ids</c><00:02:19.280><c> are</c><00:02:19.440><c> the</c><00:02:19.520><c> same</c>
+
+00:02:19.910 --> 00:02:19.920 align:start position:0%
+because ids are the same
+ 
+
+00:02:19.920 --> 00:02:21.910 align:start position:0%
+because ids are the same
+does<00:02:20.080><c> not</c><00:02:20.400><c> mean</c><00:02:20.640><c> these</c><00:02:20.879><c> two</c><00:02:21.200><c> objects</c><00:02:21.599><c> are</c><00:02:21.760><c> the</c>
+
+00:02:21.910 --> 00:02:21.920 align:start position:0%
+does not mean these two objects are the
+ 
+
+00:02:21.920 --> 00:02:23.990 align:start position:0%
+does not mean these two objects are the
+same<00:02:22.319><c> the</c><00:02:22.560><c> objects</c><00:02:23.040><c> are</c><00:02:23.120><c> actually</c><00:02:23.520><c> different</c>
+
+00:02:23.990 --> 00:02:24.000 align:start position:0%
+same the objects are actually different
+ 
+
+00:02:24.000 --> 00:02:24.710 align:start position:0%
+same the objects are actually different
+meaning<00:02:24.319><c> that</c>
+
+00:02:24.710 --> 00:02:24.720 align:start position:0%
+meaning that
+ 
+
+00:02:24.720 --> 00:02:26.710 align:start position:0%
+meaning that
+invoice<00:02:25.280><c> and</c><00:02:25.520><c> invoice2</c><00:02:26.080><c> variables</c><00:02:26.560><c> are</c>
+
+00:02:26.710 --> 00:02:26.720 align:start position:0%
+invoice and invoice2 variables are
+ 
+
+00:02:26.720 --> 00:02:28.949 align:start position:0%
+invoice and invoice2 variables are
+actually<00:02:27.120><c> pointing</c><00:02:27.680><c> to</c><00:02:27.840><c> the</c><00:02:28.000><c> two</c><00:02:28.239><c> different</c>
+
+00:02:28.949 --> 00:02:28.959 align:start position:0%
+actually pointing to the two different
+ 
+
+00:02:28.959 --> 00:02:30.869 align:start position:0%
+actually pointing to the two different
+objects<00:02:29.440><c> in</c><00:02:29.520><c> the</c><00:02:29.680><c> memory</c><00:02:30.160><c> the</c><00:02:30.319><c> properties</c><00:02:30.800><c> are</c>
+
+00:02:30.869 --> 00:02:30.879 align:start position:0%
+objects in the memory the properties are
+ 
+
+00:02:30.879 --> 00:02:32.309 align:start position:0%
+objects in the memory the properties are
+the<00:02:31.040><c> same</c><00:02:31.360><c> because</c><00:02:31.760><c> clone</c>
+
+00:02:32.309 --> 00:02:32.319 align:start position:0%
+the same because clone
+ 
+
+00:02:32.319 --> 00:02:34.229 align:start position:0%
+the same because clone
+shallow<00:02:32.720><c> copies</c><00:02:33.200><c> all</c><00:02:33.360><c> the</c><00:02:33.519><c> properties</c><00:02:34.080><c> from</c>
+
+00:02:34.229 --> 00:02:34.239 align:start position:0%
+shallow copies all the properties from
+ 
+
+00:02:34.239 --> 00:02:36.630 align:start position:0%
+shallow copies all the properties from
+the<00:02:34.640><c> invoice</c><00:02:35.200><c> object</c><00:02:35.680><c> and</c><00:02:35.840><c> therefore</c><00:02:36.400><c> it</c>
+
+00:02:36.630 --> 00:02:36.640 align:start position:0%
+the invoice object and therefore it
+ 
+
+00:02:36.640 --> 00:02:37.190 align:start position:0%
+the invoice object and therefore it
+copied
+
+00:02:37.190 --> 00:02:37.200 align:start position:0%
+copied
+ 
+
+00:02:37.200 --> 00:02:39.430 align:start position:0%
+copied
+the<00:02:37.360><c> id</c><00:02:37.760><c> property</c><00:02:38.239><c> with</c><00:02:38.480><c> its</c><00:02:38.720><c> value</c><00:02:39.120><c> so</c><00:02:39.280><c> that's</c>
+
+00:02:39.430 --> 00:02:39.440 align:start position:0%
+the id property with its value so that's
+ 
+
+00:02:39.440 --> 00:02:41.270 align:start position:0%
+the id property with its value so that's
+why<00:02:39.680><c> they</c><00:02:39.840><c> have</c><00:02:40.080><c> the</c><00:02:40.239><c> same</c><00:02:40.480><c> value</c><00:02:40.879><c> but</c><00:02:41.040><c> they're</c>
+
+00:02:41.270 --> 00:02:41.280 align:start position:0%
+why they have the same value but they're
+ 
+
+00:02:41.280 --> 00:02:42.710 align:start position:0%
+why they have the same value but they're
+actually<00:02:41.599><c> two</c><00:02:41.760><c> different</c><00:02:42.239><c> objects</c>
+
+00:02:42.710 --> 00:02:42.720 align:start position:0%
+actually two different objects
+ 
+
+00:02:42.720 --> 00:02:44.390 align:start position:0%
+actually two different objects
+and<00:02:42.800><c> we</c><00:02:42.959><c> confirmed</c><00:02:43.360><c> that</c><00:02:43.599><c> by</c><00:02:43.760><c> using</c><00:02:44.160><c> the</c>
+
+00:02:44.390 --> 00:02:44.400 align:start position:0%
+and we confirmed that by using the
+ 
+
+00:02:44.400 --> 00:02:46.150 align:start position:0%
+and we confirmed that by using the
+identity<00:02:44.959><c> operator</c><00:02:45.440><c> comparison</c>
+
+00:02:46.150 --> 00:02:46.160 align:start position:0%
+identity operator comparison
+ 
+
+00:02:46.160 --> 00:02:48.070 align:start position:0%
+identity operator comparison
+now<00:02:46.319><c> this</c><00:02:46.560><c> might</c><00:02:46.720><c> not</c><00:02:46.879><c> be</c><00:02:47.120><c> ideal</c><00:02:47.599><c> when</c><00:02:47.760><c> you're</c>
+
+00:02:48.070 --> 00:02:48.080 align:start position:0%
+now this might not be ideal when you're
+ 
+
+00:02:48.080 --> 00:02:49.990 align:start position:0%
+now this might not be ideal when you're
+cloning<00:02:48.720><c> an</c><00:02:48.879><c> object</c><00:02:49.280><c> maybe</c><00:02:49.519><c> you</c><00:02:49.680><c> want</c><00:02:49.840><c> to</c>
+
+00:02:49.990 --> 00:02:50.000 align:start position:0%
+cloning an object maybe you want to
+ 
+
+00:02:50.000 --> 00:02:51.030 align:start position:0%
+cloning an object maybe you want to
+assign<00:02:50.400><c> a</c><00:02:50.480><c> different</c>
+
+00:02:51.030 --> 00:02:51.040 align:start position:0%
+assign a different
+ 
+
+00:02:51.040 --> 00:02:53.030 align:start position:0%
+assign a different
+id<00:02:51.440><c> number</c><00:02:51.840><c> when</c><00:02:52.000><c> you're</c><00:02:52.239><c> creating</c><00:02:52.720><c> a</c><00:02:52.800><c> new</c>
+
+00:02:53.030 --> 00:02:53.040 align:start position:0%
+id number when you're creating a new
+ 
+
+00:02:53.040 --> 00:02:55.270 align:start position:0%
+id number when you're creating a new
+object<00:02:53.440><c> by</c><00:02:53.680><c> cloning</c><00:02:54.160><c> the</c><00:02:54.319><c> original</c><00:02:54.800><c> object</c>
+
+00:02:55.270 --> 00:02:55.280 align:start position:0%
+object by cloning the original object
+ 
+
+00:02:55.280 --> 00:02:57.750 align:start position:0%
+object by cloning the original object
+right<00:02:55.519><c> the</c><00:02:55.680><c> good</c><00:02:55.920><c> news</c><00:02:56.239><c> is</c><00:02:56.480><c> that</c><00:02:56.640><c> php</c><00:02:57.280><c> has</c><00:02:57.599><c> a</c>
+
+00:02:57.750 --> 00:02:57.760 align:start position:0%
+right the good news is that php has a
+ 
+
+00:02:57.760 --> 00:02:58.949 align:start position:0%
+right the good news is that php has a
+magic<00:02:58.159><c> method</c><00:02:58.640><c> called</c>
+
+00:02:58.949 --> 00:02:58.959 align:start position:0%
+magic method called
+ 
+
+00:02:58.959 --> 00:03:01.110 align:start position:0%
+magic method called
+underscore<00:02:59.440><c> underscore</c><00:03:00.000><c> clone</c><00:03:00.560><c> which</c><00:03:00.879><c> gets</c>
+
+00:03:01.110 --> 00:03:01.120 align:start position:0%
+underscore underscore clone which gets
+ 
+
+00:03:01.120 --> 00:03:03.110 align:start position:0%
+underscore underscore clone which gets
+called<00:03:01.519><c> whenever</c><00:03:01.920><c> an</c><00:03:02.080><c> object</c><00:03:02.480><c> is</c><00:03:02.560><c> cloned</c>
+
+00:03:03.110 --> 00:03:03.120 align:start position:0%
+called whenever an object is cloned
+ 
+
+00:03:03.120 --> 00:03:05.270 align:start position:0%
+called whenever an object is cloned
+so<00:03:03.280><c> you</c><00:03:03.360><c> can</c><00:03:03.599><c> hook</c><00:03:03.840><c> into</c><00:03:04.159><c> that</c><00:03:04.400><c> magic</c><00:03:04.800><c> method</c>
+
+00:03:05.270 --> 00:03:05.280 align:start position:0%
+so you can hook into that magic method
+ 
+
+00:03:05.280 --> 00:03:07.509 align:start position:0%
+so you can hook into that magic method
+and<00:03:05.599><c> perform</c><00:03:06.080><c> any</c><00:03:06.319><c> cleanup</c><00:03:06.800><c> or</c><00:03:06.959><c> anything</c><00:03:07.360><c> that</c>
+
+00:03:07.509 --> 00:03:07.519 align:start position:0%
+and perform any cleanup or anything that
+ 
+
+00:03:07.519 --> 00:03:09.750 align:start position:0%
+and perform any cleanup or anything that
+you<00:03:07.680><c> need</c><00:03:07.840><c> to</c><00:03:08.000><c> do</c><00:03:08.319><c> after</c><00:03:08.720><c> the</c><00:03:08.879><c> object</c><00:03:09.280><c> has</c><00:03:09.519><c> been</c>
+
+00:03:09.750 --> 00:03:09.760 align:start position:0%
+you need to do after the object has been
+ 
+
+00:03:09.760 --> 00:03:11.589 align:start position:0%
+you need to do after the object has been
+cloned<00:03:10.239><c> so</c><00:03:10.400><c> if</c><00:03:10.560><c> we</c><00:03:10.720><c> switch</c><00:03:11.040><c> over</c><00:03:11.280><c> to</c><00:03:11.440><c> the</c>
+
+00:03:11.589 --> 00:03:11.599 align:start position:0%
+cloned so if we switch over to the
+ 
+
+00:03:11.599 --> 00:03:12.949 align:start position:0%
+cloned so if we switch over to the
+invoice<00:03:12.159><c> class</c><00:03:12.560><c> here</c>
+
+00:03:12.949 --> 00:03:12.959 align:start position:0%
+invoice class here
+ 
+
+00:03:12.959 --> 00:03:15.110 align:start position:0%
+invoice class here
+let's<00:03:13.120><c> get</c><00:03:13.280><c> rid</c><00:03:13.519><c> of</c><00:03:13.680><c> this</c><00:03:13.920><c> create</c><00:03:14.400><c> method</c><00:03:14.959><c> and</c>
+
+00:03:15.110 --> 00:03:15.120 align:start position:0%
+let's get rid of this create method and
+ 
+
+00:03:15.120 --> 00:03:17.030 align:start position:0%
+let's get rid of this create method and
+here<00:03:15.280><c> we</c><00:03:15.440><c> can</c><00:03:15.599><c> add</c><00:03:15.840><c> underscore</c><00:03:16.319><c> underscore</c>
+
+00:03:17.030 --> 00:03:17.040 align:start position:0%
+here we can add underscore underscore
+ 
+
+00:03:17.040 --> 00:03:17.589 align:start position:0%
+here we can add underscore underscore
+clone
+
+00:03:17.589 --> 00:03:17.599 align:start position:0%
+clone
+ 
+
+00:03:17.599 --> 00:03:19.910 align:start position:0%
+clone
+and<00:03:17.680><c> we</c><00:03:17.840><c> can</c><00:03:18.080><c> simply</c><00:03:18.640><c> duplicate</c><00:03:19.200><c> this</c><00:03:19.440><c> code</c>
+
+00:03:19.910 --> 00:03:19.920 align:start position:0%
+and we can simply duplicate this code
+ 
+
+00:03:19.920 --> 00:03:22.149 align:start position:0%
+and we can simply duplicate this code
+and<00:03:20.080><c> in</c><00:03:20.239><c> this</c><00:03:20.480><c> case</c><00:03:20.720><c> duplication</c><00:03:21.440><c> is</c><00:03:21.599><c> fine</c><00:03:22.000><c> but</c>
+
+00:03:22.149 --> 00:03:22.159 align:start position:0%
+and in this case duplication is fine but
+ 
+
+00:03:22.159 --> 00:03:23.990 align:start position:0%
+and in this case duplication is fine but
+in<00:03:22.319><c> general</c><00:03:22.879><c> instead</c><00:03:23.200><c> of</c><00:03:23.280><c> duplicating</c><00:03:23.920><c> you</c>
+
+00:03:23.990 --> 00:03:24.000 align:start position:0%
+in general instead of duplicating you
+ 
+
+00:03:24.000 --> 00:03:25.830 align:start position:0%
+in general instead of duplicating you
+would<00:03:24.159><c> maybe</c><00:03:24.480><c> extract</c><00:03:24.959><c> this</c><00:03:25.200><c> into</c><00:03:25.440><c> another</c>
+
+00:03:25.830 --> 00:03:25.840 align:start position:0%
+would maybe extract this into another
+ 
+
+00:03:25.840 --> 00:03:28.149 align:start position:0%
+would maybe extract this into another
+method<00:03:26.239><c> that</c><00:03:26.480><c> generates</c><00:03:27.120><c> invoice</c><00:03:27.680><c> id</c>
+
+00:03:28.149 --> 00:03:28.159 align:start position:0%
+method that generates invoice id
+ 
+
+00:03:28.159 --> 00:03:30.229 align:start position:0%
+method that generates invoice id
+and<00:03:28.319><c> then</c><00:03:28.799><c> call</c><00:03:29.040><c> that</c><00:03:29.200><c> method</c><00:03:29.599><c> to</c><00:03:29.760><c> generate</c>
+
+00:03:30.229 --> 00:03:30.239 align:start position:0%
+and then call that method to generate
+ 
+
+00:03:30.239 --> 00:03:31.509 align:start position:0%
+and then call that method to generate
+the<00:03:30.400><c> id</c><00:03:30.879><c> for</c><00:03:31.120><c> the</c>
+
+00:03:31.509 --> 00:03:31.519 align:start position:0%
+the id for the
+ 
+
+00:03:31.519 --> 00:03:33.830 align:start position:0%
+the id for the
+id<00:03:31.840><c> property</c><00:03:32.400><c> but</c><00:03:32.560><c> this</c><00:03:32.799><c> is</c><00:03:32.879><c> fine</c><00:03:33.120><c> for</c><00:03:33.360><c> now</c><00:03:33.599><c> now</c>
+
+00:03:33.830 --> 00:03:33.840 align:start position:0%
+id property but this is fine for now now
+ 
+
+00:03:33.840 --> 00:03:35.830 align:start position:0%
+id property but this is fine for now now
+as<00:03:34.000><c> you</c><00:03:34.159><c> notice</c><00:03:34.560><c> the</c><00:03:34.720><c> constructor</c><00:03:35.440><c> did</c><00:03:35.599><c> not</c>
+
+00:03:35.830 --> 00:03:35.840 align:start position:0%
+as you notice the constructor did not
+ 
+
+00:03:35.840 --> 00:03:36.149 align:start position:0%
+as you notice the constructor did not
+get
+
+00:03:36.149 --> 00:03:36.159 align:start position:0%
+get
+ 
+
+00:03:36.159 --> 00:03:38.229 align:start position:0%
+get
+called<00:03:36.640><c> when</c><00:03:36.879><c> we</c><00:03:37.040><c> use</c><00:03:37.280><c> the</c><00:03:37.360><c> clone</c><00:03:37.760><c> keyword</c>
+
+00:03:38.229 --> 00:03:38.239 align:start position:0%
+called when we use the clone keyword
+ 
+
+00:03:38.239 --> 00:03:40.070 align:start position:0%
+called when we use the clone keyword
+right<00:03:38.560><c> otherwise</c><00:03:39.040><c> if</c><00:03:39.120><c> the</c><00:03:39.280><c> constructor</c><00:03:39.840><c> was</c>
+
+00:03:40.070 --> 00:03:40.080 align:start position:0%
+right otherwise if the constructor was
+ 
+
+00:03:40.080 --> 00:03:42.229 align:start position:0%
+right otherwise if the constructor was
+called<00:03:40.400><c> when</c><00:03:40.640><c> we</c><00:03:40.799><c> cloned</c><00:03:41.280><c> the</c><00:03:41.519><c> object</c><00:03:42.000><c> then</c>
+
+00:03:42.229 --> 00:03:42.239 align:start position:0%
+called when we cloned the object then
+ 
+
+00:03:42.239 --> 00:03:42.630 align:start position:0%
+called when we cloned the object then
+the
+
+00:03:42.630 --> 00:03:42.640 align:start position:0%
+the
+ 
+
+00:03:42.640 --> 00:03:45.509 align:start position:0%
+the
+id<00:03:43.040><c> would</c><00:03:43.200><c> be</c><00:03:43.360><c> assigned</c><00:03:43.760><c> to</c><00:03:43.920><c> a</c><00:03:44.080><c> new</c><00:03:44.560><c> unique</c><00:03:44.959><c> id</c>
+
+00:03:45.509 --> 00:03:45.519 align:start position:0%
+id would be assigned to a new unique id
+ 
+
+00:03:45.519 --> 00:03:47.110 align:start position:0%
+id would be assigned to a new unique id
+so<00:03:45.680><c> when</c><00:03:45.840><c> you're</c><00:03:46.000><c> cloning</c><00:03:46.400><c> the</c><00:03:46.560><c> object</c><00:03:46.959><c> the</c>
+
+00:03:47.110 --> 00:03:47.120 align:start position:0%
+so when you're cloning the object the
+ 
+
+00:03:47.120 --> 00:03:49.430 align:start position:0%
+so when you're cloning the object the
+constructor<00:03:47.840><c> does</c><00:03:48.000><c> not</c><00:03:48.239><c> get</c><00:03:48.480><c> called</c><00:03:48.799><c> instead</c>
+
+00:03:49.430 --> 00:03:49.440 align:start position:0%
+constructor does not get called instead
+ 
+
+00:03:49.440 --> 00:03:51.430 align:start position:0%
+constructor does not get called instead
+the<00:03:49.599><c> clone</c><00:03:50.000><c> magic</c><00:03:50.400><c> method</c><00:03:50.720><c> gets</c><00:03:50.959><c> called</c><00:03:51.280><c> so</c>
+
+00:03:51.430 --> 00:03:51.440 align:start position:0%
+the clone magic method gets called so
+ 
+
+00:03:51.440 --> 00:03:53.589 align:start position:0%
+the clone magic method gets called so
+you<00:03:51.599><c> can</c><00:03:51.760><c> reassign</c><00:03:52.400><c> some</c><00:03:52.720><c> properties</c><00:03:53.200><c> here</c><00:03:53.439><c> or</c>
+
+00:03:53.589 --> 00:03:53.599 align:start position:0%
+you can reassign some properties here or
+ 
+
+00:03:53.599 --> 00:03:55.670 align:start position:0%
+you can reassign some properties here or
+maybe<00:03:53.920><c> you</c><00:03:54.000><c> want</c><00:03:54.239><c> to</c><00:03:54.400><c> remove</c><00:03:54.879><c> the</c><00:03:55.040><c> values</c><00:03:55.439><c> from</c>
+
+00:03:55.670 --> 00:03:55.680 align:start position:0%
+maybe you want to remove the values from
+ 
+
+00:03:55.680 --> 00:03:57.589 align:start position:0%
+maybe you want to remove the values from
+some<00:03:55.840><c> of</c><00:03:56.000><c> the</c><00:03:56.080><c> properties</c><00:03:56.640><c> or</c><00:03:56.879><c> even</c><00:03:57.200><c> assign</c>
+
+00:03:57.589 --> 00:03:57.599 align:start position:0%
+some of the properties or even assign
+ 
+
+00:03:57.599 --> 00:03:59.589 align:start position:0%
+some of the properties or even assign
+some<00:03:57.840><c> values</c><00:03:58.319><c> to</c><00:03:58.560><c> different</c><00:03:58.959><c> properties</c><00:03:59.519><c> and</c>
+
+00:03:59.589 --> 00:03:59.599 align:start position:0%
+some values to different properties and
+ 
+
+00:03:59.599 --> 00:04:00.149 align:start position:0%
+some values to different properties and
+so<00:03:59.840><c> on</c>
+
+00:04:00.149 --> 00:04:00.159 align:start position:0%
+so on
+ 
+
+00:04:00.159 --> 00:04:01.990 align:start position:0%
+so on
+now<00:04:00.319><c> something</c><00:04:00.640><c> to</c><00:04:00.799><c> note</c><00:04:01.120><c> is</c><00:04:01.200><c> that</c><00:04:01.439><c> the</c><00:04:01.599><c> clone</c>
+
+00:04:01.990 --> 00:04:02.000 align:start position:0%
+now something to note is that the clone
+ 
+
+00:04:02.000 --> 00:04:03.509 align:start position:0%
+now something to note is that the clone
+magic<00:04:02.319><c> method</c><00:04:02.799><c> gets</c><00:04:03.120><c> called</c>
+
+00:04:03.509 --> 00:04:03.519 align:start position:0%
+magic method gets called
+ 
+
+00:04:03.519 --> 00:04:05.830 align:start position:0%
+magic method gets called
+on<00:04:03.680><c> the</c><00:04:03.840><c> instance</c><00:04:04.400><c> of</c><00:04:04.560><c> the</c><00:04:04.720><c> cloned</c><00:04:05.280><c> object</c>
+
+00:04:05.830 --> 00:04:05.840 align:start position:0%
+on the instance of the cloned object
+ 
+
+00:04:05.840 --> 00:04:07.990 align:start position:0%
+on the instance of the cloned object
+after<00:04:06.159><c> the</c><00:04:06.400><c> object</c><00:04:06.799><c> has</c><00:04:07.040><c> been</c><00:04:07.200><c> cloned</c><00:04:07.680><c> so</c><00:04:07.920><c> if</c>
+
+00:04:07.990 --> 00:04:08.000 align:start position:0%
+after the object has been cloned so if
+ 
+
+00:04:08.000 --> 00:04:09.270 align:start position:0%
+after the object has been cloned so if
+we<00:04:08.239><c> run</c><00:04:08.400><c> the</c><00:04:08.560><c> code</c><00:04:08.879><c> now</c>
+
+00:04:09.270 --> 00:04:09.280 align:start position:0%
+we run the code now
+ 
+
+00:04:09.280 --> 00:04:11.750 align:start position:0%
+we run the code now
+we<00:04:09.519><c> see</c><00:04:09.760><c> that</c><00:04:09.920><c> the</c><00:04:10.159><c> id</c><00:04:10.560><c> of</c><00:04:10.720><c> the</c><00:04:10.879><c> cloned</c><00:04:11.360><c> object</c>
+
+00:04:11.750 --> 00:04:11.760 align:start position:0%
+we see that the id of the cloned object
+ 
+
+00:04:11.760 --> 00:04:13.750 align:start position:0%
+we see that the id of the cloned object
+is<00:04:11.920><c> now</c><00:04:12.239><c> different</c><00:04:12.879><c> from</c><00:04:13.040><c> the</c><00:04:13.280><c> id</c>
+
+00:04:13.750 --> 00:04:13.760 align:start position:0%
+is now different from the id
+ 
+
+00:04:13.760 --> 00:04:15.830 align:start position:0%
+is now different from the id
+of<00:04:13.920><c> the</c><00:04:14.080><c> original</c><00:04:14.640><c> invoice</c><00:04:15.120><c> object</c><00:04:15.519><c> we</c><00:04:15.680><c> can</c>
+
+00:04:15.830 --> 00:04:15.840 align:start position:0%
+of the original invoice object we can
+ 
+
+00:04:15.840 --> 00:04:18.069 align:start position:0%
+of the original invoice object we can
+also<00:04:16.079><c> simply</c><00:04:16.479><c> add</c><00:04:16.720><c> some</c><00:04:16.959><c> var</c><00:04:17.199><c> dump</c><00:04:17.519><c> here</c><00:04:17.759><c> that</c>
+
+00:04:18.069 --> 00:04:18.079 align:start position:0%
+also simply add some var dump here that
+ 
+
+00:04:18.079 --> 00:04:18.629 align:start position:0%
+also simply add some var dump here that
+this<00:04:18.320><c> is</c>
+
+00:04:18.629 --> 00:04:18.639 align:start position:0%
+this is
+ 
+
+00:04:18.639 --> 00:04:20.949 align:start position:0%
+this is
+calling<00:04:19.120><c> construct</c><00:04:20.000><c> and</c><00:04:20.160><c> then</c><00:04:20.320><c> we</c><00:04:20.479><c> can</c><00:04:20.720><c> add</c>
+
+00:04:20.949 --> 00:04:20.959 align:start position:0%
+calling construct and then we can add
+ 
+
+00:04:20.959 --> 00:04:22.310 align:start position:0%
+calling construct and then we can add
+the<00:04:21.040><c> same</c><00:04:21.280><c> var</c><00:04:21.600><c> dump</c><00:04:21.919><c> here</c>
+
+00:04:22.310 --> 00:04:22.320 align:start position:0%
+the same var dump here
+ 
+
+00:04:22.320 --> 00:04:24.469 align:start position:0%
+the same var dump here
+that<00:04:22.479><c> this</c><00:04:22.720><c> is</c><00:04:22.800><c> calling</c><00:04:23.199><c> clone</c><00:04:23.680><c> and</c><00:04:23.840><c> if</c><00:04:24.000><c> we</c><00:04:24.240><c> run</c>
+
+00:04:24.469 --> 00:04:24.479 align:start position:0%
+that this is calling clone and if we run
+ 
+
+00:04:24.479 --> 00:04:26.550 align:start position:0%
+that this is calling clone and if we run
+the<00:04:24.639><c> code</c><00:04:25.199><c> we</c><00:04:25.360><c> see</c><00:04:25.520><c> that</c><00:04:25.759><c> construct</c><00:04:26.320><c> gets</c>
+
+00:04:26.550 --> 00:04:26.560 align:start position:0%
+the code we see that construct gets
+ 
+
+00:04:26.560 --> 00:04:27.350 align:start position:0%
+the code we see that construct gets
+called<00:04:26.880><c> once</c>
+
+00:04:27.350 --> 00:04:27.360 align:start position:0%
+called once
+ 
+
+00:04:27.360 --> 00:04:29.430 align:start position:0%
+called once
+and<00:04:27.600><c> clone</c><00:04:28.000><c> gets</c><00:04:28.240><c> called</c><00:04:28.560><c> once</c><00:04:29.040><c> so</c><00:04:29.199><c> as</c><00:04:29.360><c> i</c>
+
+00:04:29.430 --> 00:04:29.440 align:start position:0%
+and clone gets called once so as i
+ 
+
+00:04:29.440 --> 00:04:31.270 align:start position:0%
+and clone gets called once so as i
+mentioned<00:04:29.840><c> before</c><00:04:30.160><c> the</c><00:04:30.320><c> constructor</c><00:04:31.120><c> does</c>
+
+00:04:31.270 --> 00:04:31.280 align:start position:0%
+mentioned before the constructor does
+ 
+
+00:04:31.280 --> 00:04:32.310 align:start position:0%
+mentioned before the constructor does
+not<00:04:31.520><c> get</c><00:04:31.759><c> called</c>
+
+00:04:32.310 --> 00:04:32.320 align:start position:0%
+not get called
+ 
+
+00:04:32.320 --> 00:04:34.150 align:start position:0%
+not get called
+when<00:04:32.479><c> you're</c><00:04:32.639><c> cloning</c><00:04:33.040><c> an</c><00:04:33.199><c> object</c><00:04:33.680><c> this</c><00:04:33.919><c> is</c><00:04:34.080><c> it</c>
+
+00:04:34.150 --> 00:04:34.160 align:start position:0%
+when you're cloning an object this is it
+ 
+
+00:04:34.160 --> 00:04:36.070 align:start position:0%
+when you're cloning an object this is it
+for<00:04:34.320><c> this</c><00:04:34.560><c> video</c><00:04:34.880><c> i</c><00:04:34.960><c> hope</c><00:04:35.199><c> this</c><00:04:35.440><c> was</c><00:04:35.680><c> helpful</c>
+
+00:04:36.070 --> 00:04:36.080 align:start position:0%
+for this video i hope this was helpful
+ 
+
+00:04:36.080 --> 00:04:37.670 align:start position:0%
+for this video i hope this was helpful
+thank<00:04:36.240><c> you</c><00:04:36.400><c> so</c><00:04:36.560><c> much</c><00:04:36.800><c> for</c><00:04:36.960><c> watching</c><00:04:37.360><c> if</c><00:04:37.520><c> you</c>
+
+00:04:37.670 --> 00:04:37.680 align:start position:0%
+thank you so much for watching if you
+ 
+
+00:04:37.680 --> 00:04:39.590 align:start position:0%
+thank you so much for watching if you
+enjoyed<00:04:38.000><c> my</c><00:04:38.160><c> lessons</c><00:04:38.560><c> please</c><00:04:38.800><c> give</c><00:04:38.960><c> my</c><00:04:39.120><c> videos</c>
+
+00:04:39.590 --> 00:04:39.600 align:start position:0%
+enjoyed my lessons please give my videos
+ 
+
+00:04:39.600 --> 00:04:40.150 align:start position:0%
+enjoyed my lessons please give my videos
+thumbs<00:04:39.919><c> up</c>
+
+00:04:40.150 --> 00:04:40.160 align:start position:0%
+thumbs up
+ 
+
+00:04:40.160 --> 00:04:41.830 align:start position:0%
+thumbs up
+share<00:04:40.479><c> and</c><00:04:40.639><c> subscribe</c><00:04:41.199><c> and</c><00:04:41.360><c> i'll</c><00:04:41.520><c> see</c><00:04:41.680><c> you</c>
+
+00:04:41.830 --> 00:04:41.840 align:start position:0%
+share and subscribe and i'll see you
+ 
+
+00:04:41.840 --> 00:04:44.320 align:start position:0%
+share and subscribe and i'll see you
+next<00:04:42.080><c> time</c>
+

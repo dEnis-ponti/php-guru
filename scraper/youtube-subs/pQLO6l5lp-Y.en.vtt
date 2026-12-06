@@ -1,0 +1,2104 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.440 --> 00:00:07.349 align:start position:0%
+ 
+so<00:00:05.680><c> far</c><00:00:05.920><c> we've</c><00:00:06.080><c> written</c><00:00:06.399><c> all</c><00:00:06.560><c> of</c><00:00:06.720><c> our</c><00:00:06.960><c> code</c><00:00:07.200><c> in</c>
+
+00:00:07.349 --> 00:00:07.359 align:start position:0%
+so far we've written all of our code in
+ 
+
+00:00:07.359 --> 00:00:09.350 align:start position:0%
+so far we've written all of our code in
+a<00:00:07.440><c> single</c><00:00:07.759><c> php</c><00:00:08.240><c> file</c><00:00:08.559><c> while</c><00:00:08.800><c> you</c><00:00:08.960><c> could</c><00:00:09.120><c> write</c>
+
+00:00:09.350 --> 00:00:09.360 align:start position:0%
+a single php file while you could write
+ 
+
+00:00:09.360 --> 00:00:11.190 align:start position:0%
+a single php file while you could write
+your<00:00:09.519><c> website</c><00:00:09.920><c> or</c><00:00:10.080><c> application</c><00:00:10.639><c> in</c><00:00:10.800><c> a</c><00:00:10.880><c> single</c>
+
+00:00:11.190 --> 00:00:11.200 align:start position:0%
+your website or application in a single
+ 
+
+00:00:11.200 --> 00:00:13.350 align:start position:0%
+your website or application in a single
+php<00:00:11.679><c> file</c><00:00:12.080><c> it</c><00:00:12.240><c> is</c><00:00:12.320><c> pain</c><00:00:12.559><c> to</c><00:00:12.719><c> maintain</c>
+
+00:00:13.350 --> 00:00:13.360 align:start position:0%
+php file it is pain to maintain
+ 
+
+00:00:13.360 --> 00:00:15.270 align:start position:0%
+php file it is pain to maintain
+scale<00:00:13.679><c> and</c><00:00:13.920><c> extend</c><00:00:14.400><c> eventually</c><00:00:14.960><c> we'll</c><00:00:15.120><c> need</c>
+
+00:00:15.270 --> 00:00:15.280 align:start position:0%
+scale and extend eventually we'll need
+ 
+
+00:00:15.280 --> 00:00:17.349 align:start position:0%
+scale and extend eventually we'll need
+to<00:00:15.519><c> structure</c><00:00:15.920><c> and</c><00:00:16.080><c> organize</c><00:00:16.560><c> your</c><00:00:16.800><c> code</c><00:00:17.199><c> to</c>
+
+00:00:17.349 --> 00:00:17.359 align:start position:0%
+to structure and organize your code to
+ 
+
+00:00:17.359 --> 00:00:19.269 align:start position:0%
+to structure and organize your code to
+help<00:00:17.680><c> yourself</c><00:00:18.160><c> in</c><00:00:18.320><c> the</c><00:00:18.400><c> future</c><00:00:18.800><c> or</c><00:00:18.960><c> help</c>
+
+00:00:19.269 --> 00:00:19.279 align:start position:0%
+help yourself in the future or help
+ 
+
+00:00:19.279 --> 00:00:20.870 align:start position:0%
+help yourself in the future or help
+other<00:00:19.520><c> developers</c><00:00:20.000><c> who</c><00:00:20.160><c> might</c><00:00:20.480><c> work</c><00:00:20.720><c> with</c>
+
+00:00:20.870 --> 00:00:20.880 align:start position:0%
+other developers who might work with
+ 
+
+00:00:20.880 --> 00:00:22.790 align:start position:0%
+other developers who might work with
+your<00:00:21.039><c> code</c><00:00:21.439><c> we'll</c><00:00:21.600><c> talk</c><00:00:21.840><c> more</c><00:00:22.080><c> about</c><00:00:22.320><c> the</c><00:00:22.400><c> code</c>
+
+00:00:22.790 --> 00:00:22.800 align:start position:0%
+your code we'll talk more about the code
+ 
+
+00:00:22.800 --> 00:00:24.790 align:start position:0%
+your code we'll talk more about the code
+organization<00:00:23.519><c> and</c><00:00:23.600><c> structuring</c><00:00:24.320><c> later</c><00:00:24.640><c> in</c>
+
+00:00:24.790 --> 00:00:24.800 align:start position:0%
+organization and structuring later in
+ 
+
+00:00:24.800 --> 00:00:25.990 align:start position:0%
+organization and structuring later in
+the<00:00:24.880><c> course</c><00:00:25.199><c> once</c><00:00:25.439><c> we</c><00:00:25.599><c> get</c><00:00:25.760><c> to</c><00:00:25.920><c> the</c>
+
+00:00:25.990 --> 00:00:26.000 align:start position:0%
+the course once we get to the
+ 
+
+00:00:26.000 --> 00:00:27.910 align:start position:0%
+the course once we get to the
+autoloading<00:00:26.560><c> and</c><00:00:26.640><c> namespaces</c><00:00:27.359><c> but</c><00:00:27.599><c> the</c><00:00:27.680><c> first</c>
+
+00:00:27.910 --> 00:00:27.920 align:start position:0%
+autoloading and namespaces but the first
+ 
+
+00:00:27.920 --> 00:00:29.910 align:start position:0%
+autoloading and namespaces but the first
+step<00:00:28.160><c> you</c><00:00:28.240><c> can</c><00:00:28.400><c> take</c><00:00:28.640><c> to</c><00:00:28.880><c> organize</c><00:00:29.359><c> your</c><00:00:29.599><c> code</c>
+
+00:00:29.910 --> 00:00:29.920 align:start position:0%
+step you can take to organize your code
+ 
+
+00:00:29.920 --> 00:00:31.669 align:start position:0%
+step you can take to organize your code
+is<00:00:30.080><c> to</c><00:00:30.240><c> split</c><00:00:30.560><c> your</c><00:00:30.800><c> php</c><00:00:31.279><c> files</c>
+
+00:00:31.669 --> 00:00:31.679 align:start position:0%
+is to split your php files
+ 
+
+00:00:31.679 --> 00:00:33.510 align:start position:0%
+is to split your php files
+into<00:00:31.920><c> multiple</c><00:00:32.320><c> files</c><00:00:32.719><c> and</c><00:00:32.880><c> then</c><00:00:33.120><c> simply</c>
+
+00:00:33.510 --> 00:00:33.520 align:start position:0%
+into multiple files and then simply
+ 
+
+00:00:33.520 --> 00:00:35.110 align:start position:0%
+into multiple files and then simply
+include<00:00:33.920><c> them</c><00:00:34.079><c> wherever</c><00:00:34.480><c> needed</c><00:00:34.880><c> we</c><00:00:35.040><c> have</c>
+
+00:00:35.110 --> 00:00:35.120 align:start position:0%
+include them wherever needed we have
+ 
+
+00:00:35.120 --> 00:00:36.870 align:start position:0%
+include them wherever needed we have
+four<00:00:35.360><c> statements</c><00:00:35.840><c> in</c><00:00:35.920><c> php</c><00:00:36.399><c> that</c><00:00:36.559><c> you</c><00:00:36.640><c> could</c>
+
+00:00:36.870 --> 00:00:36.880 align:start position:0%
+four statements in php that you could
+ 
+
+00:00:36.880 --> 00:00:38.150 align:start position:0%
+four statements in php that you could
+use<00:00:37.040><c> to</c><00:00:37.280><c> include</c><00:00:37.600><c> files</c>
+
+00:00:38.150 --> 00:00:38.160 align:start position:0%
+use to include files
+ 
+
+00:00:38.160 --> 00:00:41.030 align:start position:0%
+use to include files
+these<00:00:38.399><c> are</c><00:00:38.640><c> require</c><00:00:39.360><c> require</c><00:00:40.000><c> ones</c><00:00:40.480><c> include</c>
+
+00:00:41.030 --> 00:00:41.040 align:start position:0%
+these are require require ones include
+ 
+
+00:00:41.040 --> 00:00:42.069 align:start position:0%
+these are require require ones include
+and<00:00:41.200><c> include</c><00:00:41.600><c> ones</c>
+
+00:00:42.069 --> 00:00:42.079 align:start position:0%
+and include ones
+ 
+
+00:00:42.079 --> 00:00:43.830 align:start position:0%
+and include ones
+these<00:00:42.320><c> statements</c><00:00:42.800><c> simply</c><00:00:43.280><c> include</c><00:00:43.680><c> and</c>
+
+00:00:43.830 --> 00:00:43.840 align:start position:0%
+these statements simply include and
+ 
+
+00:00:43.840 --> 00:00:45.830 align:start position:0%
+these statements simply include and
+evaluate<00:00:44.320><c> the</c><00:00:44.480><c> given</c><00:00:44.879><c> file</c><00:00:45.280><c> based</c><00:00:45.600><c> on</c><00:00:45.680><c> the</c>
+
+00:00:45.830 --> 00:00:45.840 align:start position:0%
+evaluate the given file based on the
+ 
+
+00:00:45.840 --> 00:00:46.549 align:start position:0%
+evaluate the given file based on the
+file<00:00:46.160><c> path</c>
+
+00:00:46.549 --> 00:00:46.559 align:start position:0%
+file path
+ 
+
+00:00:46.559 --> 00:00:48.389 align:start position:0%
+file path
+so<00:00:46.719><c> the</c><00:00:46.879><c> syntax</c><00:00:47.440><c> is</c><00:00:47.600><c> the</c><00:00:47.760><c> keyword</c><00:00:48.160><c> of</c><00:00:48.239><c> the</c>
+
+00:00:48.389 --> 00:00:48.399 align:start position:0%
+so the syntax is the keyword of the
+ 
+
+00:00:48.399 --> 00:00:50.470 align:start position:0%
+so the syntax is the keyword of the
+statement<00:00:48.960><c> in</c><00:00:49.039><c> this</c><00:00:49.200><c> case</c><00:00:49.520><c> let's</c><00:00:49.680><c> do</c><00:00:49.920><c> include</c>
+
+00:00:50.470 --> 00:00:50.480 align:start position:0%
+statement in this case let's do include
+ 
+
+00:00:50.480 --> 00:00:52.470 align:start position:0%
+statement in this case let's do include
+and<00:00:50.640><c> then</c><00:00:50.960><c> quotes</c><00:00:51.440><c> and</c><00:00:51.600><c> you</c><00:00:51.760><c> put</c><00:00:51.920><c> the</c><00:00:52.079><c> file</c>
+
+00:00:52.470 --> 00:00:52.480 align:start position:0%
+and then quotes and you put the file
+ 
+
+00:00:52.480 --> 00:00:55.430 align:start position:0%
+and then quotes and you put the file
+path<00:00:52.800><c> in</c><00:00:52.960><c> here</c><00:00:53.280><c> so</c><00:00:53.440><c> we</c><00:00:53.600><c> can</c><00:00:53.760><c> put</c><00:00:54.280><c> file.php</c>
+
+00:00:55.430 --> 00:00:55.440 align:start position:0%
+path in here so we can put file.php
+ 
+
+00:00:55.440 --> 00:00:57.270 align:start position:0%
+path in here so we can put file.php
+and<00:00:55.520><c> this</c><00:00:55.680><c> will</c><00:00:55.920><c> try</c><00:00:56.079><c> to</c><00:00:56.239><c> evaluate</c><00:00:56.800><c> that</c><00:00:57.039><c> file</c>
+
+00:00:57.270 --> 00:00:57.280 align:start position:0%
+and this will try to evaluate that file
+ 
+
+00:00:57.280 --> 00:01:00.150 align:start position:0%
+and this will try to evaluate that file
+and<00:00:57.520><c> include</c><00:00:57.840><c> it</c><00:00:58.000><c> within</c><00:00:58.480><c> our</c><00:00:58.760><c> index.php</c><00:00:59.760><c> file</c>
+
+00:01:00.150 --> 00:01:00.160 align:start position:0%
+and include it within our index.php file
+ 
+
+00:01:00.160 --> 00:01:02.069 align:start position:0%
+and include it within our index.php file
+the<00:01:00.320><c> difference</c><00:01:00.800><c> between</c><00:01:01.280><c> the</c><00:01:01.520><c> include</c><00:01:01.920><c> and</c>
+
+00:01:02.069 --> 00:01:02.079 align:start position:0%
+the difference between the include and
+ 
+
+00:01:02.079 --> 00:01:04.630 align:start position:0%
+the difference between the include and
+require<00:01:02.800><c> is</c><00:01:03.039><c> that</c><00:01:03.359><c> include</c><00:01:03.760><c> will</c><00:01:04.000><c> result</c><00:01:04.400><c> in</c><00:01:04.559><c> a</c>
+
+00:01:04.630 --> 00:01:04.640 align:start position:0%
+require is that include will result in a
+ 
+
+00:01:04.640 --> 00:01:07.030 align:start position:0%
+require is that include will result in a
+warning<00:01:05.119><c> while</c><00:01:05.439><c> require</c><00:01:06.000><c> will</c><00:01:06.240><c> result</c><00:01:06.640><c> in</c><00:01:06.799><c> an</c>
+
+00:01:07.030 --> 00:01:07.040 align:start position:0%
+warning while require will result in an
+ 
+
+00:01:07.040 --> 00:01:09.190 align:start position:0%
+warning while require will result in an
+error<00:01:07.360><c> and</c><00:01:07.520><c> stop</c><00:01:07.840><c> the</c><00:01:08.000><c> script</c><00:01:08.320><c> execution</c><00:01:09.040><c> so</c>
+
+00:01:09.190 --> 00:01:09.200 align:start position:0%
+error and stop the script execution so
+ 
+
+00:01:09.200 --> 00:01:11.590 align:start position:0%
+error and stop the script execution so
+for<00:01:09.360><c> example</c><00:01:09.840><c> the</c><00:01:10.000><c> file.php</c><00:01:10.880><c> is</c><00:01:10.960><c> not</c><00:01:11.200><c> found</c>
+
+00:01:11.590 --> 00:01:11.600 align:start position:0%
+for example the file.php is not found
+ 
+
+00:01:11.600 --> 00:01:13.590 align:start position:0%
+for example the file.php is not found
+but<00:01:11.840><c> if</c><00:01:11.920><c> we</c><00:01:12.080><c> do</c><00:01:12.320><c> echo</c><00:01:12.720><c> hello</c><00:01:13.119><c> world</c>
+
+00:01:13.590 --> 00:01:13.600 align:start position:0%
+but if we do echo hello world
+ 
+
+00:01:13.600 --> 00:01:15.749 align:start position:0%
+but if we do echo hello world
+right<00:01:13.920><c> after</c><00:01:14.320><c> and</c><00:01:14.479><c> we</c><00:01:14.640><c> refresh</c><00:01:15.040><c> the</c><00:01:15.119><c> page</c><00:01:15.520><c> yes</c>
+
+00:01:15.749 --> 00:01:15.759 align:start position:0%
+right after and we refresh the page yes
+ 
+
+00:01:15.759 --> 00:01:16.950 align:start position:0%
+right after and we refresh the page yes
+we<00:01:15.920><c> are</c><00:01:16.000><c> getting</c><00:01:16.400><c> warning</c>
+
+00:01:16.950 --> 00:01:16.960 align:start position:0%
+we are getting warning
+ 
+
+00:01:16.960 --> 00:01:18.950 align:start position:0%
+we are getting warning
+but<00:01:17.439><c> it's</c><00:01:17.680><c> still</c><00:01:17.920><c> printing</c><00:01:18.320><c> hello</c><00:01:18.640><c> world</c>
+
+00:01:18.950 --> 00:01:18.960 align:start position:0%
+but it's still printing hello world
+ 
+
+00:01:18.960 --> 00:01:20.630 align:start position:0%
+but it's still printing hello world
+which<00:01:19.119><c> means</c><00:01:19.439><c> that</c><00:01:19.600><c> it</c><00:01:19.759><c> is</c><00:01:19.920><c> not</c><00:01:20.159><c> stopping</c>
+
+00:01:20.630 --> 00:01:20.640 align:start position:0%
+which means that it is not stopping
+ 
+
+00:01:20.640 --> 00:01:21.670 align:start position:0%
+which means that it is not stopping
+script<00:01:21.040><c> execution</c>
+
+00:01:21.670 --> 00:01:21.680 align:start position:0%
+script execution
+ 
+
+00:01:21.680 --> 00:01:23.670 align:start position:0%
+script execution
+if<00:01:21.759><c> we</c><00:01:22.000><c> change</c><00:01:22.320><c> this</c><00:01:22.479><c> to</c><00:01:22.640><c> require</c><00:01:23.360><c> and</c><00:01:23.439><c> we</c>
+
+00:01:23.670 --> 00:01:23.680 align:start position:0%
+if we change this to require and we
+ 
+
+00:01:23.680 --> 00:01:25.429 align:start position:0%
+if we change this to require and we
+refresh<00:01:24.080><c> the</c><00:01:24.240><c> page</c><00:01:24.640><c> now</c><00:01:24.880><c> we</c><00:01:25.040><c> don't</c><00:01:25.200><c> see</c><00:01:25.360><c> the</c>
+
+00:01:25.429 --> 00:01:25.439 align:start position:0%
+refresh the page now we don't see the
+ 
+
+00:01:25.439 --> 00:01:27.510 align:start position:0%
+refresh the page now we don't see the
+hello<00:01:25.840><c> world</c><00:01:26.159><c> it</c><00:01:26.320><c> just</c><00:01:26.560><c> gives</c><00:01:26.880><c> us</c><00:01:26.960><c> the</c><00:01:27.119><c> fatal</c>
+
+00:01:27.510 --> 00:01:27.520 align:start position:0%
+hello world it just gives us the fatal
+ 
+
+00:01:27.520 --> 00:01:29.429 align:start position:0%
+hello world it just gives us the fatal
+error<00:01:27.759><c> so</c><00:01:27.920><c> the</c><00:01:28.080><c> script</c><00:01:28.400><c> execution</c><00:01:29.040><c> stops</c>
+
+00:01:29.429 --> 00:01:29.439 align:start position:0%
+error so the script execution stops
+ 
+
+00:01:29.439 --> 00:01:31.590 align:start position:0%
+error so the script execution stops
+right<00:01:29.600><c> here</c><00:01:29.920><c> if</c><00:01:30.079><c> no</c><00:01:30.320><c> path</c><00:01:30.640><c> is</c><00:01:30.799><c> specified</c><00:01:31.360><c> when</c>
+
+00:01:31.590 --> 00:01:31.600 align:start position:0%
+right here if no path is specified when
+ 
+
+00:01:31.600 --> 00:01:33.429 align:start position:0%
+right here if no path is specified when
+using<00:01:31.920><c> one</c><00:01:32.079><c> of</c><00:01:32.159><c> these</c><00:01:32.400><c> statements</c><00:01:32.960><c> the</c><00:01:33.119><c> files</c>
+
+00:01:33.429 --> 00:01:33.439 align:start position:0%
+using one of these statements the files
+ 
+
+00:01:33.439 --> 00:01:35.830 align:start position:0%
+using one of these statements the files
+are<00:01:33.600><c> looked</c><00:01:34.000><c> up</c><00:01:34.159><c> by</c><00:01:34.320><c> default</c><00:01:34.960><c> from</c><00:01:35.280><c> the</c>
+
+00:01:35.830 --> 00:01:35.840 align:start position:0%
+are looked up by default from the
+ 
+
+00:01:35.840 --> 00:01:38.789 align:start position:0%
+are looked up by default from the
+directory<00:01:36.479><c> that</c><00:01:36.799><c> set</c><00:01:37.040><c> in</c><00:01:37.200><c> your</c><00:01:37.720><c> php.ini</c>
+
+00:01:38.789 --> 00:01:38.799 align:start position:0%
+directory that set in your php.ini
+ 
+
+00:01:38.799 --> 00:01:40.950 align:start position:0%
+directory that set in your php.ini
+configuration<00:01:39.520><c> file</c><00:01:39.920><c> under</c><00:01:40.240><c> the</c><00:01:40.479><c> include</c>
+
+00:01:40.950 --> 00:01:40.960 align:start position:0%
+configuration file under the include
+ 
+
+00:01:40.960 --> 00:01:42.069 align:start position:0%
+configuration file under the include
+underscore<00:01:41.600><c> path</c>
+
+00:01:42.069 --> 00:01:42.079 align:start position:0%
+underscore path
+ 
+
+00:01:42.079 --> 00:01:44.149 align:start position:0%
+underscore path
+section<00:01:42.479><c> and</c><00:01:42.560><c> we'll</c><00:01:42.799><c> talk</c><00:01:42.960><c> about</c><00:01:43.200><c> the</c><00:01:43.280><c> php</c><00:01:43.759><c> ini</c>
+
+00:01:44.149 --> 00:01:44.159 align:start position:0%
+section and we'll talk about the php ini
+ 
+
+00:01:44.159 --> 00:01:45.990 align:start position:0%
+section and we'll talk about the php ini
+and<00:01:44.240><c> php</c><00:01:44.640><c> configuration</c><00:01:45.360><c> in</c><00:01:45.520><c> a</c><00:01:45.600><c> separate</c>
+
+00:01:45.990 --> 00:01:46.000 align:start position:0%
+and php configuration in a separate
+ 
+
+00:01:46.000 --> 00:01:47.670 align:start position:0%
+and php configuration in a separate
+video<00:01:46.320><c> so</c><00:01:46.479><c> don't</c><00:01:46.640><c> worry</c><00:01:46.880><c> about</c><00:01:47.200><c> it</c><00:01:47.280><c> for</c><00:01:47.439><c> now</c>
+
+00:01:47.670 --> 00:01:47.680 align:start position:0%
+video so don't worry about it for now
+ 
+
+00:01:47.680 --> 00:01:49.510 align:start position:0%
+video so don't worry about it for now
+and<00:01:47.840><c> if</c><00:01:47.920><c> the</c><00:01:48.079><c> file</c><00:01:48.399><c> doesn't</c><00:01:48.720><c> exist</c><00:01:49.040><c> there</c><00:01:49.360><c> or</c>
+
+00:01:49.510 --> 00:01:49.520 align:start position:0%
+and if the file doesn't exist there or
+ 
+
+00:01:49.520 --> 00:01:50.230 align:start position:0%
+and if the file doesn't exist there or
+is<00:01:49.680><c> not</c><00:01:49.920><c> set</c>
+
+00:01:50.230 --> 00:01:50.240 align:start position:0%
+is not set
+ 
+
+00:01:50.240 --> 00:01:51.830 align:start position:0%
+is not set
+then<00:01:50.479><c> it</c><00:01:50.560><c> looks</c><00:01:50.799><c> for</c><00:01:50.960><c> the</c><00:01:51.200><c> file</c><00:01:51.520><c> in</c><00:01:51.680><c> the</c>
+
+00:01:51.830 --> 00:01:51.840 align:start position:0%
+then it looks for the file in the
+ 
+
+00:01:51.840 --> 00:01:53.910 align:start position:0%
+then it looks for the file in the
+current<00:01:52.240><c> directory</c><00:01:52.880><c> of</c><00:01:53.040><c> the</c><00:01:53.200><c> current</c><00:01:53.600><c> script</c>
+
+00:01:53.910 --> 00:01:53.920 align:start position:0%
+current directory of the current script
+ 
+
+00:01:53.920 --> 00:01:55.590 align:start position:0%
+current directory of the current script
+so<00:01:54.079><c> in</c><00:01:54.159><c> this</c><00:01:54.399><c> case</c><00:01:54.640><c> it's</c><00:01:54.880><c> trying</c><00:01:55.119><c> to</c><00:01:55.200><c> locate</c>
+
+00:01:55.590 --> 00:01:55.600 align:start position:0%
+so in this case it's trying to locate
+ 
+
+00:01:55.600 --> 00:01:57.670 align:start position:0%
+so in this case it's trying to locate
+this<00:01:55.840><c> file</c><00:01:56.240><c> in</c><00:01:56.399><c> the</c><00:01:56.560><c> same</c><00:01:56.880><c> directory</c><00:01:57.439><c> where</c>
+
+00:01:57.670 --> 00:01:57.680 align:start position:0%
+this file in the same directory where
+ 
+
+00:01:57.680 --> 00:02:00.069 align:start position:0%
+this file in the same directory where
+the<00:01:57.880><c> index.php</c><00:01:58.960><c> is</c><00:01:59.119><c> and</c><00:01:59.280><c> it's</c><00:01:59.439><c> not</c><00:01:59.680><c> finding</c>
+
+00:02:00.069 --> 00:02:00.079 align:start position:0%
+the index.php is and it's not finding
+ 
+
+00:02:00.079 --> 00:02:01.830 align:start position:0%
+the index.php is and it's not finding
+and<00:02:00.320><c> it's</c><00:02:00.479><c> giving</c><00:02:00.799><c> us</c><00:02:00.960><c> an</c><00:02:01.119><c> error</c><00:02:01.360><c> so</c><00:02:01.520><c> if</c><00:02:01.680><c> i</c>
+
+00:02:01.830 --> 00:02:01.840 align:start position:0%
+and it's giving us an error so if i
+ 
+
+00:02:01.840 --> 00:02:02.950 align:start position:0%
+and it's giving us an error so if i
+create<00:02:02.240><c> this</c><00:02:02.560><c> file</c>
+
+00:02:02.950 --> 00:02:02.960 align:start position:0%
+create this file
+ 
+
+00:02:02.960 --> 00:02:05.830 align:start position:0%
+create this file
+and<00:02:03.200><c> simply</c><00:02:03.680><c> do</c><00:02:04.159><c> hello</c><00:02:04.719><c> from</c><00:02:05.040><c> file</c><00:02:05.439><c> and</c><00:02:05.520><c> put</c><00:02:05.759><c> a</c>
+
+00:02:05.830 --> 00:02:05.840 align:start position:0%
+and simply do hello from file and put a
+ 
+
+00:02:05.840 --> 00:02:06.550 align:start position:0%
+and simply do hello from file and put a
+break<00:02:06.159><c> line</c>
+
+00:02:06.550 --> 00:02:06.560 align:start position:0%
+break line
+ 
+
+00:02:06.560 --> 00:02:09.109 align:start position:0%
+break line
+and<00:02:06.640><c> switch</c><00:02:06.960><c> over</c><00:02:07.200><c> to</c><00:02:07.360><c> index.php</c><00:02:08.399><c> for</c><00:02:08.560><c> refresh</c>
+
+00:02:09.109 --> 00:02:09.119 align:start position:0%
+and switch over to index.php for refresh
+ 
+
+00:02:09.119 --> 00:02:11.750 align:start position:0%
+and switch over to index.php for refresh
+now<00:02:09.280><c> the</c><00:02:09.560><c> file.php</c><00:02:10.640><c> is</c><00:02:10.720><c> being</c><00:02:10.959><c> evaluated</c><00:02:11.599><c> and</c>
+
+00:02:11.750 --> 00:02:11.760 align:start position:0%
+now the file.php is being evaluated and
+ 
+
+00:02:11.760 --> 00:02:14.150 align:start position:0%
+now the file.php is being evaluated and
+included<00:02:12.239><c> in</c><00:02:12.400><c> the</c><00:02:12.520><c> index.php</c><00:02:13.599><c> and</c><00:02:13.680><c> these</c><00:02:13.920><c> two</c>
+
+00:02:14.150 --> 00:02:14.160 align:start position:0%
+included in the index.php and these two
+ 
+
+00:02:14.160 --> 00:02:16.229 align:start position:0%
+included in the index.php and these two
+are<00:02:14.239><c> the</c><00:02:14.400><c> same</c><00:02:14.720><c> as</c><00:02:14.879><c> the</c><00:02:15.120><c> require</c><00:02:15.680><c> and</c><00:02:15.840><c> include</c>
+
+00:02:16.229 --> 00:02:16.239 align:start position:0%
+are the same as the require and include
+ 
+
+00:02:16.239 --> 00:02:17.990 align:start position:0%
+are the same as the require and include
+the<00:02:16.400><c> difference</c><00:02:16.800><c> being</c><00:02:17.040><c> that</c><00:02:17.280><c> these</c><00:02:17.520><c> two</c><00:02:17.760><c> will</c>
+
+00:02:17.990 --> 00:02:18.000 align:start position:0%
+the difference being that these two will
+ 
+
+00:02:18.000 --> 00:02:19.910 align:start position:0%
+the difference being that these two will
+only<00:02:18.319><c> include</c><00:02:18.640><c> the</c><00:02:18.800><c> file</c><00:02:19.120><c> if</c><00:02:19.280><c> it</c><00:02:19.360><c> hasn't</c><00:02:19.680><c> been</c>
+
+00:02:19.910 --> 00:02:19.920 align:start position:0%
+only include the file if it hasn't been
+ 
+
+00:02:19.920 --> 00:02:22.070 align:start position:0%
+only include the file if it hasn't been
+included<00:02:20.400><c> already</c><00:02:20.800><c> so</c><00:02:20.959><c> if</c><00:02:21.120><c> we</c><00:02:21.360><c> duplicate</c><00:02:21.840><c> this</c>
+
+00:02:22.070 --> 00:02:22.080 align:start position:0%
+included already so if we duplicate this
+ 
+
+00:02:22.080 --> 00:02:23.750 align:start position:0%
+included already so if we duplicate this
+line<00:02:22.319><c> right</c><00:02:22.560><c> here</c><00:02:22.879><c> and</c><00:02:22.959><c> we</c><00:02:23.200><c> refresh</c>
+
+00:02:23.750 --> 00:02:23.760 align:start position:0%
+line right here and we refresh
+ 
+
+00:02:23.760 --> 00:02:25.589 align:start position:0%
+line right here and we refresh
+it's<00:02:24.000><c> printing</c><00:02:24.480><c> twice</c><00:02:24.879><c> right</c><00:02:25.120><c> but</c><00:02:25.280><c> if</c><00:02:25.440><c> we</c>
+
+00:02:25.589 --> 00:02:25.599 align:start position:0%
+it's printing twice right but if we
+ 
+
+00:02:25.599 --> 00:02:27.270 align:start position:0%
+it's printing twice right but if we
+change<00:02:25.840><c> this</c><00:02:26.080><c> to</c><00:02:26.239><c> require</c><00:02:26.800><c> once</c>
+
+00:02:27.270 --> 00:02:27.280 align:start position:0%
+change this to require once
+ 
+
+00:02:27.280 --> 00:02:29.270 align:start position:0%
+change this to require once
+and<00:02:27.440><c> change</c><00:02:27.760><c> this</c><00:02:27.920><c> to</c><00:02:28.080><c> require</c><00:02:28.560><c> once</c><00:02:28.879><c> as</c><00:02:29.040><c> well</c>
+
+00:02:29.270 --> 00:02:29.280 align:start position:0%
+and change this to require once as well
+ 
+
+00:02:29.280 --> 00:02:31.030 align:start position:0%
+and change this to require once as well
+and<00:02:29.440><c> we</c><00:02:29.599><c> refresh</c><00:02:30.160><c> now</c><00:02:30.400><c> it's</c><00:02:30.560><c> only</c><00:02:30.800><c> being</c>
+
+00:02:31.030 --> 00:02:31.040 align:start position:0%
+and we refresh now it's only being
+ 
+
+00:02:31.040 --> 00:02:33.110 align:start position:0%
+and we refresh now it's only being
+printed<00:02:31.440><c> once</c><00:02:31.840><c> that</c><00:02:32.080><c> means</c><00:02:32.319><c> that</c><00:02:32.480><c> the</c><00:02:32.640><c> file</c><00:02:32.959><c> is</c>
+
+00:02:33.110 --> 00:02:33.120 align:start position:0%
+printed once that means that the file is
+ 
+
+00:02:33.120 --> 00:02:35.270 align:start position:0%
+printed once that means that the file is
+being<00:02:33.360><c> only</c><00:02:33.680><c> included</c><00:02:34.160><c> one</c><00:02:34.400><c> time</c><00:02:34.720><c> this</c><00:02:34.959><c> can</c><00:02:35.120><c> be</c>
+
+00:02:35.270 --> 00:02:35.280 align:start position:0%
+being only included one time this can be
+ 
+
+00:02:35.280 --> 00:02:36.949 align:start position:0%
+being only included one time this can be
+useful<00:02:35.599><c> because</c><00:02:35.920><c> you</c><00:02:36.080><c> might</c><00:02:36.319><c> have</c><00:02:36.560><c> some</c><00:02:36.720><c> kind</c>
+
+00:02:36.949 --> 00:02:36.959 align:start position:0%
+useful because you might have some kind
+ 
+
+00:02:36.959 --> 00:02:38.390 align:start position:0%
+useful because you might have some kind
+of<00:02:37.040><c> variable</c><00:02:37.599><c> here</c><00:02:37.920><c> called</c>
+
+00:02:38.390 --> 00:02:38.400 align:start position:0%
+of variable here called
+ 
+
+00:02:38.400 --> 00:02:41.589 align:start position:0%
+of variable here called
+x<00:02:38.640><c> equals</c><00:02:39.200><c> to</c><00:02:39.599><c> five</c><00:02:39.920><c> for</c><00:02:40.160><c> example</c><00:02:40.720><c> and</c><00:02:40.879><c> then</c><00:02:41.360><c> in</c>
+
+00:02:41.589 --> 00:02:41.599 align:start position:0%
+x equals to five for example and then in
+ 
+
+00:02:41.599 --> 00:02:41.990 align:start position:0%
+x equals to five for example and then in
+here
+
+00:02:41.990 --> 00:02:42.000 align:start position:0%
+here
+ 
+
+00:02:42.000 --> 00:02:45.190 align:start position:0%
+here
+we<00:02:42.239><c> can</c><00:02:42.480><c> say</c><00:02:42.800><c> x</c><00:02:43.120><c> plus</c><00:02:43.440><c> plus</c><00:02:44.000><c> and</c><00:02:44.080><c> then</c><00:02:44.319><c> echo</c><00:02:44.800><c> x</c>
+
+00:02:45.190 --> 00:02:45.200 align:start position:0%
+we can say x plus plus and then echo x
+ 
+
+00:02:45.200 --> 00:02:47.509 align:start position:0%
+we can say x plus plus and then echo x
+and<00:02:45.440><c> let's</c><00:02:45.680><c> add</c><00:02:46.080><c> a</c><00:02:46.239><c> break</c><00:02:46.640><c> line</c><00:02:46.959><c> and</c><00:02:47.120><c> then</c><00:02:47.360><c> we</c>
+
+00:02:47.509 --> 00:02:47.519 align:start position:0%
+and let's add a break line and then we
+ 
+
+00:02:47.519 --> 00:02:48.309 align:start position:0%
+and let's add a break line and then we
+require
+
+00:02:48.309 --> 00:02:48.319 align:start position:0%
+require
+ 
+
+00:02:48.319 --> 00:02:50.710 align:start position:0%
+require
+file<00:02:48.640><c> again</c><00:02:49.120><c> we</c><00:02:49.360><c> have</c><00:02:49.440><c> callout</c><00:02:50.000><c> x</c><00:02:50.319><c> so</c><00:02:50.480><c> if</c><00:02:50.640><c> we</c>
+
+00:02:50.710 --> 00:02:50.720 align:start position:0%
+file again we have callout x so if we
+ 
+
+00:02:50.720 --> 00:02:52.630 align:start position:0%
+file again we have callout x so if we
+refresh<00:02:51.120><c> the</c><00:02:51.280><c> page</c><00:02:51.599><c> we're</c><00:02:51.760><c> getting</c><00:02:52.239><c> six</c>
+
+00:02:52.630 --> 00:02:52.640 align:start position:0%
+refresh the page we're getting six
+ 
+
+00:02:52.640 --> 00:02:54.790 align:start position:0%
+refresh the page we're getting six
+six<00:02:53.040><c> and</c><00:02:53.200><c> hello</c><00:02:53.599><c> world</c><00:02:53.920><c> and</c><00:02:54.000><c> that's</c><00:02:54.239><c> expected</c>
+
+00:02:54.790 --> 00:02:54.800 align:start position:0%
+six and hello world and that's expected
+ 
+
+00:02:54.800 --> 00:02:57.030 align:start position:0%
+six and hello world and that's expected
+because<00:02:55.360><c> file</c><00:02:55.680><c> is</c><00:02:55.760><c> being</c><00:02:56.000><c> included</c><00:02:56.400><c> only</c><00:02:56.720><c> once</c>
+
+00:02:57.030 --> 00:02:57.040 align:start position:0%
+because file is being included only once
+ 
+
+00:02:57.040 --> 00:02:58.790 align:start position:0%
+because file is being included only once
+it<00:02:57.200><c> defines</c><00:02:57.680><c> the</c><00:02:57.840><c> variable</c><00:02:58.400><c> x</c>
+
+00:02:58.790 --> 00:02:58.800 align:start position:0%
+it defines the variable x
+ 
+
+00:02:58.800 --> 00:03:00.710 align:start position:0%
+it defines the variable x
+which<00:02:59.040><c> equals</c><00:02:59.360><c> to</c><00:02:59.599><c> five</c><00:02:59.840><c> we</c><00:03:00.080><c> increment</c><00:03:00.560><c> it</c>
+
+00:03:00.710 --> 00:03:00.720 align:start position:0%
+which equals to five we increment it
+ 
+
+00:03:00.720 --> 00:03:02.630 align:start position:0%
+which equals to five we increment it
+right<00:03:00.959><c> here</c><00:03:01.280><c> and</c><00:03:01.360><c> then</c><00:03:01.519><c> we</c><00:03:01.760><c> echo</c><00:03:02.080><c> out</c><00:03:02.319><c> and</c><00:03:02.400><c> then</c>
+
+00:03:02.630 --> 00:03:02.640 align:start position:0%
+right here and then we echo out and then
+ 
+
+00:03:02.640 --> 00:03:04.070 align:start position:0%
+right here and then we echo out and then
+it<00:03:02.800><c> doesn't</c><00:03:03.120><c> include</c><00:03:03.360><c> the</c><00:03:03.519><c> same</c><00:03:03.760><c> file</c>
+
+00:03:04.070 --> 00:03:04.080 align:start position:0%
+it doesn't include the same file
+ 
+
+00:03:04.080 --> 00:03:06.149 align:start position:0%
+it doesn't include the same file
+again<00:03:04.480><c> and</c><00:03:04.560><c> therefore</c><00:03:05.040><c> we</c><00:03:05.200><c> just</c><00:03:05.360><c> have</c><00:03:05.599><c> x</c><00:03:05.920><c> if</c><00:03:06.000><c> we</c>
+
+00:03:06.149 --> 00:03:06.159 align:start position:0%
+again and therefore we just have x if we
+ 
+
+00:03:06.159 --> 00:03:08.309 align:start position:0%
+again and therefore we just have x if we
+change<00:03:06.480><c> this</c><00:03:06.720><c> to</c><00:03:06.879><c> require</c><00:03:07.599><c> and</c><00:03:07.760><c> we</c><00:03:07.920><c> refresh</c>
+
+00:03:08.309 --> 00:03:08.319 align:start position:0%
+change this to require and we refresh
+ 
+
+00:03:08.319 --> 00:03:08.869 align:start position:0%
+change this to require and we refresh
+the<00:03:08.480><c> page</c>
+
+00:03:08.869 --> 00:03:08.879 align:start position:0%
+the page
+ 
+
+00:03:08.879 --> 00:03:10.790 align:start position:0%
+the page
+now<00:03:09.120><c> it</c><00:03:09.280><c> prints</c><00:03:09.680><c> six</c><00:03:10.000><c> and</c><00:03:10.239><c> five</c><00:03:10.560><c> and</c><00:03:10.640><c> the</c>
+
+00:03:10.790 --> 00:03:10.800 align:start position:0%
+now it prints six and five and the
+ 
+
+00:03:10.800 --> 00:03:12.949 align:start position:0%
+now it prints six and five and the
+reason<00:03:11.040><c> for</c><00:03:11.280><c> that</c><00:03:11.519><c> is</c><00:03:11.760><c> because</c><00:03:12.159><c> it</c><00:03:12.400><c> increments</c>
+
+00:03:12.949 --> 00:03:12.959 align:start position:0%
+reason for that is because it increments
+ 
+
+00:03:12.959 --> 00:03:14.710 align:start position:0%
+reason for that is because it increments
+variable<00:03:13.440><c> x</c><00:03:13.680><c> here</c><00:03:14.000><c> to</c><00:03:14.239><c> six</c>
+
+00:03:14.710 --> 00:03:14.720 align:start position:0%
+variable x here to six
+ 
+
+00:03:14.720 --> 00:03:16.309 align:start position:0%
+variable x here to six
+and<00:03:14.800><c> prints</c><00:03:15.200><c> it</c><00:03:15.360><c> here</c><00:03:15.599><c> but</c><00:03:15.760><c> then</c><00:03:16.000><c> when</c><00:03:16.159><c> we</c>
+
+00:03:16.309 --> 00:03:16.319 align:start position:0%
+and prints it here but then when we
+ 
+
+00:03:16.319 --> 00:03:18.309 align:start position:0%
+and prints it here but then when we
+require<00:03:16.879><c> it</c><00:03:17.040><c> again</c><00:03:17.440><c> it</c><00:03:17.680><c> overwrites</c><00:03:18.239><c> the</c>
+
+00:03:18.309 --> 00:03:18.319 align:start position:0%
+require it again it overwrites the
+ 
+
+00:03:18.319 --> 00:03:20.390 align:start position:0%
+require it again it overwrites the
+variable<00:03:18.800><c> 6</c><00:03:19.120><c> with</c><00:03:19.280><c> the</c><00:03:19.360><c> value</c><00:03:19.760><c> of</c><00:03:19.920><c> 5</c>
+
+00:03:20.390 --> 00:03:20.400 align:start position:0%
+variable 6 with the value of 5
+ 
+
+00:03:20.400 --> 00:03:22.710 align:start position:0%
+variable 6 with the value of 5
+right<00:03:20.640><c> here</c><00:03:20.879><c> and</c><00:03:21.040><c> now</c><00:03:21.360><c> the</c><00:03:21.680><c> x</c><00:03:21.920><c> is</c><00:03:22.080><c> equal</c><00:03:22.319><c> to</c><00:03:22.480><c> 5</c>
+
+00:03:22.710 --> 00:03:22.720 align:start position:0%
+right here and now the x is equal to 5
+ 
+
+00:03:22.720 --> 00:03:24.309 align:start position:0%
+right here and now the x is equal to 5
+and<00:03:22.879><c> that's</c><00:03:23.040><c> why</c><00:03:23.200><c> it's</c><00:03:23.360><c> printing</c><00:03:23.680><c> 5</c><00:03:24.000><c> here</c><00:03:24.159><c> so</c>
+
+00:03:24.309 --> 00:03:24.319 align:start position:0%
+and that's why it's printing 5 here so
+ 
+
+00:03:24.319 --> 00:03:25.830 align:start position:0%
+and that's why it's printing 5 here so
+that's<00:03:24.480><c> why</c><00:03:24.640><c> when</c><00:03:24.799><c> you're</c><00:03:25.040><c> including</c><00:03:25.440><c> files</c>
+
+00:03:25.830 --> 00:03:25.840 align:start position:0%
+that's why when you're including files
+ 
+
+00:03:25.840 --> 00:03:26.309 align:start position:0%
+that's why when you're including files
+that<00:03:26.000><c> have</c>
+
+00:03:26.309 --> 00:03:26.319 align:start position:0%
+that have
+ 
+
+00:03:26.319 --> 00:03:28.070 align:start position:0%
+that have
+some<00:03:26.560><c> important</c><00:03:26.959><c> functions</c><00:03:27.599><c> or</c><00:03:27.840><c> some</c>
+
+00:03:28.070 --> 00:03:28.080 align:start position:0%
+some important functions or some
+ 
+
+00:03:28.080 --> 00:03:29.670 align:start position:0%
+some important functions or some
+variable<00:03:28.480><c> declarations</c><00:03:29.120><c> or</c><00:03:29.280><c> things</c><00:03:29.519><c> like</c>
+
+00:03:29.670 --> 00:03:29.680 align:start position:0%
+variable declarations or things like
+ 
+
+00:03:29.680 --> 00:03:31.350 align:start position:0%
+variable declarations or things like
+that<00:03:30.000><c> you</c><00:03:30.159><c> might</c><00:03:30.319><c> want</c><00:03:30.480><c> to</c><00:03:30.640><c> use</c><00:03:30.799><c> the</c><00:03:30.959><c> required</c>
+
+00:03:31.350 --> 00:03:31.360 align:start position:0%
+that you might want to use the required
+ 
+
+00:03:31.360 --> 00:03:33.589 align:start position:0%
+that you might want to use the required
+ones<00:03:31.680><c> to</c><00:03:31.840><c> avoid</c><00:03:32.159><c> the</c><00:03:32.319><c> function</c><00:03:32.640><c> redeclaration</c>
+
+00:03:33.589 --> 00:03:33.599 align:start position:0%
+ones to avoid the function redeclaration
+ 
+
+00:03:33.599 --> 00:03:34.149 align:start position:0%
+ones to avoid the function redeclaration
+errors
+
+00:03:34.149 --> 00:03:34.159 align:start position:0%
+errors
+ 
+
+00:03:34.159 --> 00:03:36.869 align:start position:0%
+errors
+or<00:03:34.560><c> variable</c><00:03:35.120><c> overriding</c><00:03:35.840><c> values</c><00:03:36.319><c> like</c><00:03:36.560><c> this</c>
+
+00:03:36.869 --> 00:03:36.879 align:start position:0%
+or variable overriding values like this
+ 
+
+00:03:36.879 --> 00:03:39.190 align:start position:0%
+or variable overriding values like this
+you<00:03:37.040><c> could</c><00:03:37.280><c> also</c><00:03:37.519><c> define</c><00:03:37.920><c> variables</c><00:03:38.480><c> above</c>
+
+00:03:39.190 --> 00:03:39.200 align:start position:0%
+you could also define variables above
+ 
+
+00:03:39.200 --> 00:03:41.990 align:start position:0%
+you could also define variables above
+right<00:03:39.440><c> here</c><00:03:39.920><c> x</c><00:03:40.239><c> equals</c><00:03:40.560><c> to</c><00:03:40.799><c> 5</c><00:03:41.120><c> for</c><00:03:41.360><c> example</c><00:03:41.840><c> and</c>
+
+00:03:41.990 --> 00:03:42.000 align:start position:0%
+right here x equals to 5 for example and
+ 
+
+00:03:42.000 --> 00:03:43.830 align:start position:0%
+right here x equals to 5 for example and
+remove<00:03:42.319><c> the</c><00:03:42.480><c> incrementing</c><00:03:43.200><c> from</c><00:03:43.440><c> here</c><00:03:43.680><c> and</c>
+
+00:03:43.830 --> 00:03:43.840 align:start position:0%
+remove the incrementing from here and
+ 
+
+00:03:43.840 --> 00:03:45.110 align:start position:0%
+remove the incrementing from here and
+just<00:03:44.000><c> do</c><00:03:44.159><c> the</c><00:03:44.319><c> incrementing</c>
+
+00:03:45.110 --> 00:03:45.120 align:start position:0%
+just do the incrementing
+ 
+
+00:03:45.120 --> 00:03:47.430 align:start position:0%
+just do the incrementing
+here<00:03:45.599><c> so</c><00:03:45.840><c> basically</c><00:03:46.239><c> we</c><00:03:46.319><c> defined</c><00:03:46.720><c> variable</c><00:03:47.120><c> x</c>
+
+00:03:47.430 --> 00:03:47.440 align:start position:0%
+here so basically we defined variable x
+ 
+
+00:03:47.440 --> 00:03:48.789 align:start position:0%
+here so basically we defined variable x
+and<00:03:47.519><c> assigned</c><00:03:47.920><c> value</c><00:03:48.400><c> 5</c>
+
+00:03:48.789 --> 00:03:48.799 align:start position:0%
+and assigned value 5
+ 
+
+00:03:48.799 --> 00:03:51.430 align:start position:0%
+and assigned value 5
+then<00:03:48.959><c> we</c><00:03:49.280><c> included</c><00:03:49.760><c> the</c><00:03:50.120><c> file.php</c><00:03:51.200><c> and</c>
+
+00:03:51.430 --> 00:03:51.440 align:start position:0%
+then we included the file.php and
+ 
+
+00:03:51.440 --> 00:03:53.910 align:start position:0%
+then we included the file.php and
+file.php<00:03:52.400><c> takes</c><00:03:52.640><c> the</c><00:03:52.799><c> variable</c><00:03:53.280><c> x</c><00:03:53.519><c> because</c><00:03:53.760><c> it</c>
+
+00:03:53.910 --> 00:03:53.920 align:start position:0%
+file.php takes the variable x because it
+ 
+
+00:03:53.920 --> 00:03:55.429 align:start position:0%
+file.php takes the variable x because it
+inherits<00:03:54.400><c> the</c><00:03:54.560><c> variable</c><00:03:54.879><c> scope</c><00:03:55.280><c> of</c><00:03:55.360><c> the</c>
+
+00:03:55.429 --> 00:03:55.439 align:start position:0%
+inherits the variable scope of the
+ 
+
+00:03:55.439 --> 00:03:56.229 align:start position:0%
+inherits the variable scope of the
+parent<00:03:55.840><c> file</c>
+
+00:03:56.229 --> 00:03:56.239 align:start position:0%
+parent file
+ 
+
+00:03:56.239 --> 00:03:57.830 align:start position:0%
+parent file
+so<00:03:56.400><c> therefore</c><00:03:56.799><c> it</c><00:03:56.959><c> is</c><00:03:57.120><c> able</c><00:03:57.280><c> to</c><00:03:57.439><c> do</c><00:03:57.599><c> the</c>
+
+00:03:57.830 --> 00:03:57.840 align:start position:0%
+so therefore it is able to do the
+ 
+
+00:03:57.840 --> 00:03:59.509 align:start position:0%
+so therefore it is able to do the
+increment<00:03:58.319><c> on</c><00:03:58.480><c> it</c><00:03:58.560><c> and</c><00:03:58.640><c> then</c><00:03:58.799><c> we're</c><00:03:59.040><c> echoing</c>
+
+00:03:59.509 --> 00:03:59.519 align:start position:0%
+increment on it and then we're echoing
+ 
+
+00:03:59.519 --> 00:04:00.149 align:start position:0%
+increment on it and then we're echoing
+out<00:03:59.760><c> here</c>
+
+00:04:00.149 --> 00:04:00.159 align:start position:0%
+out here
+ 
+
+00:04:00.159 --> 00:04:02.070 align:start position:0%
+out here
+and<00:04:00.239><c> we</c><00:04:00.480><c> are</c><00:04:00.560><c> requiring</c><00:04:01.200><c> it</c><00:04:01.360><c> again</c><00:04:01.680><c> and</c><00:04:01.760><c> we</c><00:04:01.920><c> are</c>
+
+00:04:02.070 --> 00:04:02.080 align:start position:0%
+and we are requiring it again and we are
+ 
+
+00:04:02.080 --> 00:04:03.910 align:start position:0%
+and we are requiring it again and we are
+calling<00:04:02.400><c> it</c><00:04:02.560><c> out</c><00:04:02.720><c> again</c><00:04:03.040><c> so</c><00:04:03.200><c> if</c><00:04:03.360><c> we</c><00:04:03.439><c> refresh</c>
+
+00:04:03.910 --> 00:04:03.920 align:start position:0%
+calling it out again so if we refresh
+ 
+
+00:04:03.920 --> 00:04:05.190 align:start position:0%
+calling it out again so if we refresh
+now<00:04:04.080><c> we're</c><00:04:04.239><c> going</c><00:04:04.400><c> to</c><00:04:04.560><c> get</c><00:04:04.799><c> six</c>
+
+00:04:05.190 --> 00:04:05.200 align:start position:0%
+now we're going to get six
+ 
+
+00:04:05.200 --> 00:04:07.190 align:start position:0%
+now we're going to get six
+and<00:04:05.360><c> seven</c><00:04:05.760><c> because</c><00:04:06.000><c> we</c><00:04:06.159><c> incremented</c><00:04:06.799><c> it</c><00:04:06.879><c> once</c>
+
+00:04:07.190 --> 00:04:07.200 align:start position:0%
+and seven because we incremented it once
+ 
+
+00:04:07.200 --> 00:04:09.030 align:start position:0%
+and seven because we incremented it once
+here<00:04:07.439><c> and</c><00:04:07.519><c> we</c><00:04:07.680><c> incremented</c><00:04:08.239><c> it</c><00:04:08.400><c> again</c><00:04:08.640><c> here</c><00:04:08.959><c> if</c>
+
+00:04:09.030 --> 00:04:09.040 align:start position:0%
+here and we incremented it again here if
+ 
+
+00:04:09.040 --> 00:04:11.030 align:start position:0%
+here and we incremented it again here if
+we<00:04:09.280><c> change</c><00:04:09.599><c> this</c><00:04:09.760><c> to</c><00:04:09.920><c> require</c><00:04:10.480><c> once</c>
+
+00:04:11.030 --> 00:04:11.040 align:start position:0%
+we change this to require once
+ 
+
+00:04:11.040 --> 00:04:13.030 align:start position:0%
+we change this to require once
+now<00:04:11.200><c> we're</c><00:04:11.439><c> going</c><00:04:11.599><c> to</c><00:04:11.680><c> get</c><00:04:11.920><c> six</c><00:04:12.239><c> and</c><00:04:12.400><c> six</c><00:04:12.799><c> this</c>
+
+00:04:13.030 --> 00:04:13.040 align:start position:0%
+now we're going to get six and six this
+ 
+
+00:04:13.040 --> 00:04:14.149 align:start position:0%
+now we're going to get six and six this
+is<00:04:13.120><c> in</c><00:04:13.280><c> my</c><00:04:13.519><c> opinion</c>
+
+00:04:14.149 --> 00:04:14.159 align:start position:0%
+is in my opinion
+ 
+
+00:04:14.159 --> 00:04:16.390 align:start position:0%
+is in my opinion
+a<00:04:14.319><c> bad</c><00:04:14.560><c> practice</c><00:04:15.120><c> because</c><00:04:15.519><c> we</c><00:04:15.680><c> are</c><00:04:15.840><c> defining</c>
+
+00:04:16.390 --> 00:04:16.400 align:start position:0%
+a bad practice because we are defining
+ 
+
+00:04:16.400 --> 00:04:18.870 align:start position:0%
+a bad practice because we are defining
+variable<00:04:16.880><c> in</c><00:04:17.040><c> one</c><00:04:17.359><c> file</c><00:04:17.759><c> and</c><00:04:17.919><c> modifying</c><00:04:18.560><c> it</c><00:04:18.720><c> in</c>
+
+00:04:18.870 --> 00:04:18.880 align:start position:0%
+variable in one file and modifying it in
+ 
+
+00:04:18.880 --> 00:04:20.710 align:start position:0%
+variable in one file and modifying it in
+another<00:04:19.280><c> file</c><00:04:19.600><c> i</c><00:04:19.759><c> just</c><00:04:19.919><c> wanted</c><00:04:20.160><c> to</c><00:04:20.320><c> show</c><00:04:20.560><c> you</c>
+
+00:04:20.710 --> 00:04:20.720 align:start position:0%
+another file i just wanted to show you
+ 
+
+00:04:20.720 --> 00:04:22.390 align:start position:0%
+another file i just wanted to show you
+what<00:04:20.959><c> happens</c><00:04:21.280><c> when</c><00:04:21.519><c> you</c><00:04:21.680><c> do</c><00:04:21.840><c> it</c><00:04:21.919><c> this</c><00:04:22.160><c> way</c>
+
+00:04:22.390 --> 00:04:22.400 align:start position:0%
+what happens when you do it this way
+ 
+
+00:04:22.400 --> 00:04:24.150 align:start position:0%
+what happens when you do it this way
+that<00:04:22.639><c> it's</c><00:04:22.880><c> very</c><00:04:23.120><c> easy</c><00:04:23.440><c> to</c><00:04:23.600><c> introduce</c>
+
+00:04:24.150 --> 00:04:24.160 align:start position:0%
+that it's very easy to introduce
+ 
+
+00:04:24.160 --> 00:04:26.550 align:start position:0%
+that it's very easy to introduce
+complexity<00:04:24.880><c> and</c><00:04:25.040><c> possible</c><00:04:25.520><c> box</c><00:04:25.840><c> to</c><00:04:26.000><c> the</c><00:04:26.160><c> code</c>
+
+00:04:26.550 --> 00:04:26.560 align:start position:0%
+complexity and possible box to the code
+ 
+
+00:04:26.560 --> 00:04:28.950 align:start position:0%
+complexity and possible box to the code
+best<00:04:26.880><c> use</c><00:04:27.120><c> cases</c><00:04:27.600><c> in</c><00:04:27.680><c> my</c><00:04:27.919><c> opinion</c><00:04:28.320><c> for</c><00:04:28.639><c> include</c>
+
+00:04:28.950 --> 00:04:28.960 align:start position:0%
+best use cases in my opinion for include
+ 
+
+00:04:28.960 --> 00:04:29.749 align:start position:0%
+best use cases in my opinion for include
+and<00:04:29.120><c> require</c>
+
+00:04:29.749 --> 00:04:29.759 align:start position:0%
+and require
+ 
+
+00:04:29.759 --> 00:04:32.230 align:start position:0%
+and require
+are<00:04:29.919><c> for</c><00:04:30.240><c> code</c><00:04:30.560><c> reusability</c><00:04:31.520><c> and</c><00:04:31.680><c> structure</c>
+
+00:04:32.230 --> 00:04:32.240 align:start position:0%
+are for code reusability and structure
+ 
+
+00:04:32.240 --> 00:04:34.310 align:start position:0%
+are for code reusability and structure
+and<00:04:32.400><c> also</c><00:04:32.639><c> for</c><00:04:32.880><c> cases</c><00:04:33.280><c> when</c><00:04:33.440><c> you're</c><00:04:33.680><c> returning</c>
+
+00:04:34.310 --> 00:04:34.320 align:start position:0%
+and also for cases when you're returning
+ 
+
+00:04:34.320 --> 00:04:36.070 align:start position:0%
+and also for cases when you're returning
+something<00:04:34.720><c> from</c><00:04:34.880><c> the</c><00:04:35.040><c> included</c><00:04:35.520><c> file</c><00:04:35.840><c> for</c>
+
+00:04:36.070 --> 00:04:36.080 align:start position:0%
+something from the included file for
+ 
+
+00:04:36.080 --> 00:04:37.909 align:start position:0%
+something from the included file for
+example<00:04:36.479><c> you</c><00:04:36.639><c> could</c><00:04:36.800><c> define</c><00:04:37.280><c> some</c><00:04:37.520><c> helper</c>
+
+00:04:37.909 --> 00:04:37.919 align:start position:0%
+example you could define some helper
+ 
+
+00:04:37.919 --> 00:04:40.150 align:start position:0%
+example you could define some helper
+functions<00:04:38.479><c> in</c><00:04:38.639><c> a</c><00:04:38.800><c> file</c><00:04:39.199><c> and</c><00:04:39.280><c> then</c><00:04:39.520><c> require</c>
+
+00:04:40.150 --> 00:04:40.160 align:start position:0%
+functions in a file and then require
+ 
+
+00:04:40.160 --> 00:04:42.150 align:start position:0%
+functions in a file and then require
+that<00:04:40.400><c> file</c><00:04:40.720><c> in</c><00:04:40.960><c> all</c><00:04:41.120><c> the</c><00:04:41.280><c> other</c><00:04:41.520><c> files</c><00:04:41.919><c> that</c>
+
+00:04:42.150 --> 00:04:42.160 align:start position:0%
+that file in all the other files that
+ 
+
+00:04:42.160 --> 00:04:43.270 align:start position:0%
+that file in all the other files that
+need<00:04:42.400><c> those</c><00:04:42.639><c> functions</c>
+
+00:04:43.270 --> 00:04:43.280 align:start position:0%
+need those functions
+ 
+
+00:04:43.280 --> 00:04:44.710 align:start position:0%
+need those functions
+we'll<00:04:43.440><c> discuss</c><00:04:43.840><c> the</c><00:04:43.919><c> functions</c><00:04:44.400><c> in</c><00:04:44.560><c> more</c>
+
+00:04:44.710 --> 00:04:44.720 align:start position:0%
+we'll discuss the functions in more
+ 
+
+00:04:44.720 --> 00:04:46.710 align:start position:0%
+we'll discuss the functions in more
+detail<00:04:45.199><c> in</c><00:04:45.360><c> the</c><00:04:45.440><c> next</c><00:04:45.759><c> video</c><00:04:46.080><c> so</c><00:04:46.240><c> don't</c><00:04:46.479><c> worry</c>
+
+00:04:46.710 --> 00:04:46.720 align:start position:0%
+detail in the next video so don't worry
+ 
+
+00:04:46.720 --> 00:04:47.430 align:start position:0%
+detail in the next video so don't worry
+about<00:04:47.040><c> it</c><00:04:47.120><c> now</c>
+
+00:04:47.430 --> 00:04:47.440 align:start position:0%
+about it now
+ 
+
+00:04:47.440 --> 00:04:48.790 align:start position:0%
+about it now
+a<00:04:47.600><c> quick</c><00:04:47.840><c> note</c><00:04:48.080><c> that</c><00:04:48.160><c> the</c><00:04:48.320><c> include</c><00:04:48.639><c> will</c>
+
+00:04:48.790 --> 00:04:48.800 align:start position:0%
+a quick note that the include will
+ 
+
+00:04:48.800 --> 00:04:51.030 align:start position:0%
+a quick note that the include will
+return<00:04:49.360><c> false</c><00:04:49.680><c> on</c><00:04:49.840><c> failure</c><00:04:50.320><c> and</c><00:04:50.479><c> one</c><00:04:50.800><c> on</c>
+
+00:04:51.030 --> 00:04:51.040 align:start position:0%
+return false on failure and one on
+ 
+
+00:04:51.040 --> 00:04:52.790 align:start position:0%
+return false on failure and one on
+success<00:04:51.600><c> unless</c><00:04:51.919><c> you</c><00:04:52.160><c> add</c><00:04:52.320><c> the</c><00:04:52.400><c> return</c>
+
+00:04:52.790 --> 00:04:52.800 align:start position:0%
+success unless you add the return
+ 
+
+00:04:52.800 --> 00:04:54.390 align:start position:0%
+success unless you add the return
+statement<00:04:53.199><c> to</c><00:04:53.360><c> the</c><00:04:53.520><c> included</c><00:04:54.000><c> file</c><00:04:54.240><c> for</c>
+
+00:04:54.390 --> 00:04:54.400 align:start position:0%
+statement to the included file for
+ 
+
+00:04:54.400 --> 00:04:56.550 align:start position:0%
+statement to the included file for
+example<00:04:54.800><c> if</c><00:04:54.880><c> we</c><00:04:55.040><c> assign</c><00:04:55.440><c> this</c><00:04:55.600><c> to</c><00:04:55.840><c> a</c><00:04:55.919><c> variable</c>
+
+00:04:56.550 --> 00:04:56.560 align:start position:0%
+example if we assign this to a variable
+ 
+
+00:04:56.560 --> 00:04:58.950 align:start position:0%
+example if we assign this to a variable
+like<00:04:56.800><c> this</c><00:04:57.280><c> variable</c><00:04:57.759><c> y</c><00:04:58.080><c> and</c><00:04:58.240><c> we</c><00:04:58.400><c> change</c><00:04:58.720><c> this</c>
+
+00:04:58.950 --> 00:04:58.960 align:start position:0%
+like this variable y and we change this
+ 
+
+00:04:58.960 --> 00:04:59.990 align:start position:0%
+like this variable y and we change this
+to<00:04:59.280><c> include</c>
+
+00:04:59.990 --> 00:05:00.000 align:start position:0%
+to include
+ 
+
+00:05:00.000 --> 00:05:02.310 align:start position:0%
+to include
+and<00:05:00.160><c> let's</c><00:05:00.400><c> delete</c><00:05:00.800><c> these</c><00:05:01.360><c> and</c><00:05:01.520><c> we</c><00:05:01.759><c> did</c><00:05:02.000><c> var</c>
+
+00:05:02.310 --> 00:05:02.320 align:start position:0%
+and let's delete these and we did var
+ 
+
+00:05:02.320 --> 00:05:03.430 align:start position:0%
+and let's delete these and we did var
+dump<00:05:02.880><c> y</c>
+
+00:05:03.430 --> 00:05:03.440 align:start position:0%
+dump y
+ 
+
+00:05:03.440 --> 00:05:05.510 align:start position:0%
+dump y
+we<00:05:03.600><c> refresh</c><00:05:04.240><c> we're</c><00:05:04.479><c> going</c><00:05:04.639><c> to</c><00:05:04.800><c> get</c><00:05:04.960><c> one</c><00:05:05.280><c> if</c><00:05:05.440><c> we</c>
+
+00:05:05.510 --> 00:05:05.520 align:start position:0%
+we refresh we're going to get one if we
+ 
+
+00:05:05.520 --> 00:05:07.510 align:start position:0%
+we refresh we're going to get one if we
+change<00:05:05.759><c> this</c><00:05:06.000><c> to</c><00:05:06.080><c> a</c><00:05:06.240><c> file</c><00:05:06.560><c> that</c><00:05:06.720><c> doesn't</c><00:05:07.039><c> exist</c>
+
+00:05:07.510 --> 00:05:07.520 align:start position:0%
+change this to a file that doesn't exist
+ 
+
+00:05:07.520 --> 00:05:09.189 align:start position:0%
+change this to a file that doesn't exist
+we<00:05:07.680><c> refresh</c><00:05:08.080><c> we're</c><00:05:08.320><c> going</c><00:05:08.479><c> to</c><00:05:08.560><c> get</c><00:05:08.800><c> warning</c>
+
+00:05:09.189 --> 00:05:09.199 align:start position:0%
+we refresh we're going to get warning
+ 
+
+00:05:09.199 --> 00:05:10.950 align:start position:0%
+we refresh we're going to get warning
+and<00:05:09.360><c> we'll</c><00:05:09.520><c> get</c><00:05:09.840><c> false</c><00:05:10.160><c> as</c><00:05:10.320><c> you</c><00:05:10.479><c> remember</c><00:05:10.800><c> we</c>
+
+00:05:10.950 --> 00:05:10.960 align:start position:0%
+and we'll get false as you remember we
+ 
+
+00:05:10.960 --> 00:05:12.469 align:start position:0%
+and we'll get false as you remember we
+talked<00:05:11.199><c> about</c><00:05:11.360><c> the</c><00:05:11.520><c> return</c><00:05:11.919><c> statement</c><00:05:12.320><c> in</c><00:05:12.400><c> the</c>
+
+00:05:12.469 --> 00:05:12.479 align:start position:0%
+talked about the return statement in the
+ 
+
+00:05:12.479 --> 00:05:14.550 align:start position:0%
+talked about the return statement in the
+previous<00:05:12.880><c> video</c><00:05:13.280><c> we</c><00:05:13.440><c> can</c><00:05:13.600><c> basically</c><00:05:14.160><c> set</c><00:05:14.400><c> the</c>
+
+00:05:14.550 --> 00:05:14.560 align:start position:0%
+previous video we can basically set the
+ 
+
+00:05:14.560 --> 00:05:15.110 align:start position:0%
+previous video we can basically set the
+return
+
+00:05:15.110 --> 00:05:15.120 align:start position:0%
+return
+ 
+
+00:05:15.120 --> 00:05:16.950 align:start position:0%
+return
+here<00:05:15.440><c> and</c><00:05:15.520><c> just</c><00:05:15.680><c> return</c><00:05:16.080><c> some</c><00:05:16.240><c> kind</c><00:05:16.400><c> of</c><00:05:16.560><c> array</c>
+
+00:05:16.950 --> 00:05:16.960 align:start position:0%
+here and just return some kind of array
+ 
+
+00:05:16.960 --> 00:05:19.510 align:start position:0%
+here and just return some kind of array
+and<00:05:17.120><c> if</c><00:05:17.360><c> we</c><00:05:17.759><c> go</c><00:05:18.000><c> back</c><00:05:18.240><c> here</c><00:05:18.560><c> and</c><00:05:18.720><c> refresh</c><00:05:19.280><c> we're</c>
+
+00:05:19.510 --> 00:05:19.520 align:start position:0%
+and if we go back here and refresh we're
+ 
+
+00:05:19.520 --> 00:05:21.110 align:start position:0%
+and if we go back here and refresh we're
+getting<00:05:19.840><c> the</c><00:05:20.000><c> array</c><00:05:20.320><c> this</c><00:05:20.479><c> will</c><00:05:20.720><c> come</c><00:05:20.960><c> in</c>
+
+00:05:21.110 --> 00:05:21.120 align:start position:0%
+getting the array this will come in
+ 
+
+00:05:21.120 --> 00:05:23.189 align:start position:0%
+getting the array this will come in
+handy<00:05:21.520><c> later</c><00:05:21.919><c> when</c><00:05:22.080><c> we</c><00:05:22.240><c> start</c><00:05:22.560><c> working</c><00:05:22.960><c> on</c>
+
+00:05:23.189 --> 00:05:23.199 align:start position:0%
+handy later when we start working on
+ 
+
+00:05:23.199 --> 00:05:23.990 align:start position:0%
+handy later when we start working on
+configuration
+
+00:05:23.990 --> 00:05:24.000 align:start position:0%
+configuration
+ 
+
+00:05:24.000 --> 00:05:25.510 align:start position:0%
+configuration
+files<00:05:24.320><c> but</c><00:05:24.479><c> don't</c><00:05:24.639><c> worry</c><00:05:24.800><c> about</c><00:05:24.960><c> that</c><00:05:25.120><c> for</c><00:05:25.360><c> now</c>
+
+00:05:25.510 --> 00:05:25.520 align:start position:0%
+files but don't worry about that for now
+ 
+
+00:05:25.520 --> 00:05:27.029 align:start position:0%
+files but don't worry about that for now
+we'll<00:05:25.680><c> get</c><00:05:25.840><c> to</c><00:05:26.000><c> that</c><00:05:26.240><c> in</c><00:05:26.320><c> time</c><00:05:26.639><c> let</c><00:05:26.800><c> me</c><00:05:26.880><c> show</c>
+
+00:05:27.029 --> 00:05:27.039 align:start position:0%
+we'll get to that in time let me show
+ 
+
+00:05:27.039 --> 00:05:28.950 align:start position:0%
+we'll get to that in time let me show
+you<00:05:27.199><c> another</c><00:05:27.520><c> use</c><00:05:27.759><c> case</c><00:05:28.000><c> of</c><00:05:28.080><c> these</c><00:05:28.320><c> statements</c>
+
+00:05:28.950 --> 00:05:28.960 align:start position:0%
+you another use case of these statements
+ 
+
+00:05:28.960 --> 00:05:31.029 align:start position:0%
+you another use case of these statements
+and<00:05:29.039><c> that</c><00:05:29.280><c> is</c><00:05:29.440><c> within</c><00:05:29.759><c> the</c><00:05:29.919><c> html</c><00:05:30.639><c> so</c><00:05:30.720><c> i'm</c><00:05:30.880><c> going</c>
+
+00:05:31.029 --> 00:05:31.039 align:start position:0%
+and that is within the html so i'm going
+ 
+
+00:05:31.039 --> 00:05:32.230 align:start position:0%
+and that is within the html so i'm going
+to<00:05:31.199><c> delete</c><00:05:31.600><c> all</c><00:05:31.759><c> these</c>
+
+00:05:32.230 --> 00:05:32.240 align:start position:0%
+to delete all these
+ 
+
+00:05:32.240 --> 00:05:34.950 align:start position:0%
+to delete all these
+and<00:05:32.479><c> switch</c><00:05:32.880><c> over</c><00:05:33.280><c> to</c><00:05:33.520><c> the</c><00:05:33.680><c> home.php</c><00:05:34.639><c> that</c><00:05:34.800><c> i</c>
+
+00:05:34.950 --> 00:05:34.960 align:start position:0%
+and switch over to the home.php that i
+ 
+
+00:05:34.960 --> 00:05:37.110 align:start position:0%
+and switch over to the home.php that i
+created<00:05:35.440><c> and</c><00:05:35.600><c> i</c><00:05:35.680><c> can</c><00:05:35.840><c> go</c><00:05:36.080><c> visit</c><00:05:36.479><c> home</c><00:05:36.800><c> here</c>
+
+00:05:37.110 --> 00:05:37.120 align:start position:0%
+created and i can go visit home here
+ 
+
+00:05:37.120 --> 00:05:38.710 align:start position:0%
+created and i can go visit home here
+and<00:05:37.199><c> we</c><00:05:37.360><c> just</c><00:05:37.520><c> have</c><00:05:37.680><c> this</c><00:05:37.840><c> simple</c><00:05:38.240><c> page</c><00:05:38.560><c> that</c>
+
+00:05:38.710 --> 00:05:38.720 align:start position:0%
+and we just have this simple page that
+ 
+
+00:05:38.720 --> 00:05:40.629 align:start position:0%
+and we just have this simple page that
+has<00:05:38.960><c> three</c><00:05:39.199><c> pages</c><00:05:39.600><c> it</c><00:05:39.680><c> has</c><00:05:39.840><c> the</c><00:05:40.000><c> home</c><00:05:40.240><c> page</c>
+
+00:05:40.629 --> 00:05:40.639 align:start position:0%
+has three pages it has the home page
+ 
+
+00:05:40.639 --> 00:05:42.710 align:start position:0%
+has three pages it has the home page
+about<00:05:41.039><c> page</c><00:05:41.360><c> and</c><00:05:41.440><c> contact</c><00:05:41.919><c> page</c><00:05:42.240><c> now</c><00:05:42.400><c> the</c><00:05:42.479><c> way</c>
+
+00:05:42.710 --> 00:05:42.720 align:start position:0%
+about page and contact page now the way
+ 
+
+00:05:42.720 --> 00:05:44.550 align:start position:0%
+about page and contact page now the way
+i<00:05:42.880><c> set</c><00:05:43.039><c> this</c><00:05:43.280><c> up</c><00:05:43.440><c> is</c><00:05:43.520><c> that</c><00:05:43.680><c> i</c><00:05:43.759><c> duplicated</c><00:05:44.400><c> the</c>
+
+00:05:44.550 --> 00:05:44.560 align:start position:0%
+i set this up is that i duplicated the
+ 
+
+00:05:44.560 --> 00:05:46.469 align:start position:0%
+i set this up is that i duplicated the
+home<00:05:44.800><c> page</c><00:05:45.199><c> across</c><00:05:45.520><c> the</c><00:05:45.680><c> other</c><00:05:45.840><c> pages</c><00:05:46.320><c> and</c>
+
+00:05:46.469 --> 00:05:46.479 align:start position:0%
+home page across the other pages and
+ 
+
+00:05:46.479 --> 00:05:48.310 align:start position:0%
+home page across the other pages and
+just<00:05:46.720><c> updated</c><00:05:47.120><c> the</c><00:05:47.199><c> text</c><00:05:47.520><c> but</c><00:05:47.680><c> as</c><00:05:47.840><c> you</c><00:05:47.919><c> can</c><00:05:48.080><c> see</c>
+
+00:05:48.310 --> 00:05:48.320 align:start position:0%
+just updated the text but as you can see
+ 
+
+00:05:48.320 --> 00:05:50.230 align:start position:0%
+just updated the text but as you can see
+this<00:05:48.560><c> is</c><00:05:48.639><c> not</c><00:05:48.880><c> that</c><00:05:49.120><c> practical</c><00:05:49.600><c> because</c><00:05:49.840><c> as</c><00:05:50.080><c> i</c>
+
+00:05:50.230 --> 00:05:50.240 align:start position:0%
+this is not that practical because as i
+ 
+
+00:05:50.240 --> 00:05:51.749 align:start position:0%
+this is not that practical because as i
+add<00:05:50.400><c> more</c><00:05:50.639><c> pages</c><00:05:51.039><c> i</c><00:05:51.120><c> have</c><00:05:51.280><c> to</c><00:05:51.440><c> keep</c><00:05:51.680><c> on</c>
+
+00:05:51.749 --> 00:05:51.759 align:start position:0%
+add more pages i have to keep on
+ 
+
+00:05:51.759 --> 00:05:53.909 align:start position:0%
+add more pages i have to keep on
+duplicating<00:05:52.479><c> the</c><00:05:52.639><c> code</c><00:05:52.960><c> also</c><00:05:53.280><c> if</c><00:05:53.440><c> i</c><00:05:53.520><c> need</c><00:05:53.680><c> to</c>
+
+00:05:53.909 --> 00:05:53.919 align:start position:0%
+duplicating the code also if i need to
+ 
+
+00:05:53.919 --> 00:05:55.590 align:start position:0%
+duplicating the code also if i need to
+change<00:05:54.320><c> something</c><00:05:54.800><c> then</c><00:05:55.039><c> i</c><00:05:55.120><c> have</c><00:05:55.280><c> to</c><00:05:55.440><c> make</c>
+
+00:05:55.590 --> 00:05:55.600 align:start position:0%
+change something then i have to make
+ 
+
+00:05:55.600 --> 00:05:57.510 align:start position:0%
+change something then i have to make
+those<00:05:55.919><c> changes</c><00:05:56.319><c> manually</c><00:05:56.880><c> to</c><00:05:57.039><c> all</c><00:05:57.199><c> those</c>
+
+00:05:57.510 --> 00:05:57.520 align:start position:0%
+those changes manually to all those
+ 
+
+00:05:57.520 --> 00:05:57.990 align:start position:0%
+those changes manually to all those
+pages
+
+00:05:57.990 --> 00:05:58.000 align:start position:0%
+pages
+ 
+
+00:05:58.000 --> 00:06:00.150 align:start position:0%
+pages
+to<00:05:58.160><c> fix</c><00:05:58.400><c> this</c><00:05:58.639><c> we</c><00:05:58.800><c> could</c><00:05:58.960><c> simply</c><00:05:59.360><c> extract</c><00:05:59.919><c> the</c>
+
+00:06:00.150 --> 00:06:00.160 align:start position:0%
+to fix this we could simply extract the
+ 
+
+00:06:00.160 --> 00:06:02.469 align:start position:0%
+to fix this we could simply extract the
+partials<00:06:00.960><c> into</c><00:06:01.360><c> another</c><00:06:01.759><c> file</c><00:06:02.080><c> and</c><00:06:02.240><c> then</c>
+
+00:06:02.469 --> 00:06:02.479 align:start position:0%
+partials into another file and then
+ 
+
+00:06:02.479 --> 00:06:03.430 align:start position:0%
+partials into another file and then
+include<00:06:02.880><c> them</c><00:06:03.120><c> here</c>
+
+00:06:03.430 --> 00:06:03.440 align:start position:0%
+include them here
+ 
+
+00:06:03.440 --> 00:06:05.350 align:start position:0%
+include them here
+so<00:06:03.600><c> i'm</c><00:06:03.680><c> going</c><00:06:03.919><c> to</c><00:06:04.080><c> go</c><00:06:04.240><c> ahead</c><00:06:04.560><c> here</c><00:06:04.880><c> and</c><00:06:05.039><c> create</c>
+
+00:06:05.350 --> 00:06:05.360 align:start position:0%
+so i'm going to go ahead here and create
+ 
+
+00:06:05.360 --> 00:06:07.189 align:start position:0%
+so i'm going to go ahead here and create
+a<00:06:05.440><c> directory</c><00:06:06.160><c> called</c><00:06:06.479><c> partials</c>
+
+00:06:07.189 --> 00:06:07.199 align:start position:0%
+a directory called partials
+ 
+
+00:06:07.199 --> 00:06:10.469 align:start position:0%
+a directory called partials
+and<00:06:07.360><c> create</c><00:06:07.680><c> a</c><00:06:07.759><c> new</c><00:06:08.080><c> file</c><00:06:08.639><c> called</c><00:06:09.319><c> nav.php</c>
+
+00:06:10.469 --> 00:06:10.479 align:start position:0%
+and create a new file called nav.php
+ 
+
+00:06:10.479 --> 00:06:12.710 align:start position:0%
+and create a new file called nav.php
+and<00:06:10.639><c> i'm</c><00:06:10.720><c> going</c><00:06:10.960><c> to</c><00:06:11.199><c> simply</c><00:06:11.759><c> copy</c><00:06:12.080><c> this</c><00:06:12.400><c> out</c>
+
+00:06:12.710 --> 00:06:12.720 align:start position:0%
+and i'm going to simply copy this out
+ 
+
+00:06:12.720 --> 00:06:14.550 align:start position:0%
+and i'm going to simply copy this out
+and<00:06:12.960><c> put</c><00:06:13.199><c> it</c><00:06:13.360><c> here</c><00:06:13.600><c> now</c><00:06:13.840><c> in</c><00:06:13.919><c> the</c><00:06:14.000><c> homepage</c><00:06:14.400><c> you</c>
+
+00:06:14.550 --> 00:06:14.560 align:start position:0%
+and put it here now in the homepage you
+ 
+
+00:06:14.560 --> 00:06:16.230 align:start position:0%
+and put it here now in the homepage you
+already<00:06:14.800><c> know</c><00:06:14.960><c> how</c><00:06:15.120><c> to</c><00:06:15.360><c> include</c><00:06:15.600><c> the</c><00:06:15.759><c> file</c><00:06:16.080><c> so</c>
+
+00:06:16.230 --> 00:06:16.240 align:start position:0%
+already know how to include the file so
+ 
+
+00:06:16.240 --> 00:06:17.670 align:start position:0%
+already know how to include the file so
+i'm<00:06:16.400><c> going</c><00:06:16.639><c> to</c><00:06:16.800><c> simply</c><00:06:17.280><c> do</c>
+
+00:06:17.670 --> 00:06:17.680 align:start position:0%
+i'm going to simply do
+ 
+
+00:06:17.680 --> 00:06:20.710 align:start position:0%
+i'm going to simply do
+include<00:06:18.600><c> nav.php</c><00:06:19.680><c> and</c><00:06:19.840><c> this</c><00:06:20.080><c> is</c><00:06:20.160><c> not</c><00:06:20.319><c> going</c><00:06:20.560><c> to</c>
+
+00:06:20.710 --> 00:06:20.720 align:start position:0%
+include nav.php and this is not going to
+ 
+
+00:06:20.720 --> 00:06:21.110 align:start position:0%
+include nav.php and this is not going to
+work
+
+00:06:21.110 --> 00:06:21.120 align:start position:0%
+work
+ 
+
+00:06:21.120 --> 00:06:23.749 align:start position:0%
+work
+because<00:06:21.360><c> the</c><00:06:21.520><c> nav.php</c><00:06:22.560><c> exists</c><00:06:23.039><c> within</c><00:06:23.440><c> the</c>
+
+00:06:23.749 --> 00:06:23.759 align:start position:0%
+because the nav.php exists within the
+ 
+
+00:06:23.759 --> 00:06:25.830 align:start position:0%
+because the nav.php exists within the
+partials<00:06:24.319><c> directory</c><00:06:24.880><c> so</c><00:06:25.039><c> i</c><00:06:25.120><c> need</c><00:06:25.280><c> to</c><00:06:25.440><c> specify</c>
+
+00:06:25.830 --> 00:06:25.840 align:start position:0%
+partials directory so i need to specify
+ 
+
+00:06:25.840 --> 00:06:28.830 align:start position:0%
+partials directory so i need to specify
+the<00:06:26.000><c> path</c><00:06:26.319><c> for</c><00:06:26.479><c> it</c><00:06:26.639><c> so</c><00:06:26.800><c> i</c><00:06:26.880><c> need</c><00:06:27.039><c> to</c><00:06:27.199><c> do</c>
+
+00:06:28.830 --> 00:06:28.840 align:start position:0%
+the path for it so i need to do
+ 
+
+00:06:28.840 --> 00:06:30.870 align:start position:0%
+the path for it so i need to do
+partialsnav.php<00:06:29.919><c> if</c><00:06:30.080><c> i</c><00:06:30.160><c> refresh</c>
+
+00:06:30.870 --> 00:06:30.880 align:start position:0%
+partialsnav.php if i refresh
+ 
+
+00:06:30.880 --> 00:06:32.870 align:start position:0%
+partialsnav.php if i refresh
+everything<00:06:31.280><c> is</c><00:06:31.440><c> working</c><00:06:31.840><c> as</c><00:06:32.000><c> expected</c><00:06:32.639><c> i</c><00:06:32.720><c> can</c>
+
+00:06:32.870 --> 00:06:32.880 align:start position:0%
+everything is working as expected i can
+ 
+
+00:06:32.880 --> 00:06:35.029 align:start position:0%
+everything is working as expected i can
+go<00:06:33.120><c> ahead</c><00:06:33.360><c> and</c><00:06:33.520><c> replace</c><00:06:34.000><c> that</c><00:06:34.240><c> on</c><00:06:34.400><c> other</c><00:06:34.560><c> pages</c>
+
+00:06:35.029 --> 00:06:35.039 align:start position:0%
+go ahead and replace that on other pages
+ 
+
+00:06:35.039 --> 00:06:35.510 align:start position:0%
+go ahead and replace that on other pages
+as<00:06:35.199><c> well</c>
+
+00:06:35.510 --> 00:06:35.520 align:start position:0%
+as well
+ 
+
+00:06:35.520 --> 00:06:37.189 align:start position:0%
+as well
+and<00:06:35.680><c> if</c><00:06:35.759><c> you</c><00:06:35.919><c> refresh</c><00:06:36.240><c> the</c><00:06:36.400><c> page</c><00:06:36.720><c> everything</c>
+
+00:06:37.189 --> 00:06:37.199 align:start position:0%
+and if you refresh the page everything
+ 
+
+00:06:37.199 --> 00:06:39.350 align:start position:0%
+and if you refresh the page everything
+still<00:06:37.440><c> works</c><00:06:37.759><c> as</c><00:06:38.000><c> expected</c><00:06:38.560><c> now</c><00:06:38.800><c> if</c><00:06:38.960><c> i</c><00:06:39.039><c> had</c><00:06:39.199><c> to</c>
+
+00:06:39.350 --> 00:06:39.360 align:start position:0%
+still works as expected now if i had to
+ 
+
+00:06:39.360 --> 00:06:41.270 align:start position:0%
+still works as expected now if i had to
+add<00:06:39.520><c> another</c><00:06:39.919><c> page</c><00:06:40.240><c> or</c><00:06:40.400><c> make</c><00:06:40.639><c> an</c><00:06:40.800><c> update</c><00:06:41.120><c> to</c>
+
+00:06:41.270 --> 00:06:41.280 align:start position:0%
+add another page or make an update to
+ 
+
+00:06:41.280 --> 00:06:42.150 align:start position:0%
+add another page or make an update to
+the<00:06:41.440><c> navigation</c>
+
+00:06:42.150 --> 00:06:42.160 align:start position:0%
+the navigation
+ 
+
+00:06:42.160 --> 00:06:44.950 align:start position:0%
+the navigation
+i<00:06:42.319><c> can</c><00:06:42.479><c> simply</c><00:06:42.880><c> modify</c><00:06:43.360><c> the</c><00:06:43.639><c> nav.php</c><00:06:44.720><c> and</c><00:06:44.880><c> it</c>
+
+00:06:44.950 --> 00:06:44.960 align:start position:0%
+i can simply modify the nav.php and it
+ 
+
+00:06:44.960 --> 00:06:46.710 align:start position:0%
+i can simply modify the nav.php and it
+will<00:06:45.120><c> be</c><00:06:45.280><c> applied</c><00:06:45.680><c> everywhere</c><00:06:46.080><c> else</c><00:06:46.400><c> so</c><00:06:46.560><c> for</c>
+
+00:06:46.710 --> 00:06:46.720 align:start position:0%
+will be applied everywhere else so for
+ 
+
+00:06:46.720 --> 00:06:48.790 align:start position:0%
+will be applied everywhere else so for
+example<00:06:47.120><c> we</c><00:06:47.280><c> could</c><00:06:47.520><c> set</c><00:06:47.680><c> the</c><00:06:47.919><c> border</c><00:06:48.319><c> here</c>
+
+00:06:48.790 --> 00:06:48.800 align:start position:0%
+example we could set the border here
+ 
+
+00:06:48.800 --> 00:06:50.870 align:start position:0%
+example we could set the border here
+and<00:06:48.960><c> refresh</c><00:06:49.599><c> and</c><00:06:49.759><c> it's</c><00:06:49.919><c> going</c><00:06:50.080><c> to</c><00:06:50.240><c> be</c><00:06:50.400><c> applied</c>
+
+00:06:50.870 --> 00:06:50.880 align:start position:0%
+and refresh and it's going to be applied
+ 
+
+00:06:50.880 --> 00:06:52.790 align:start position:0%
+and refresh and it's going to be applied
+everywhere<00:06:51.360><c> else</c><00:06:51.759><c> so</c><00:06:51.919><c> let's</c><00:06:52.160><c> go</c><00:06:52.319><c> back</c><00:06:52.560><c> to</c><00:06:52.720><c> the</c>
+
+00:06:52.790 --> 00:06:52.800 align:start position:0%
+everywhere else so let's go back to the
+ 
+
+00:06:52.800 --> 00:06:53.749 align:start position:0%
+everywhere else so let's go back to the
+index<00:06:53.199><c> page</c>
+
+00:06:53.749 --> 00:06:53.759 align:start position:0%
+index page
+ 
+
+00:06:53.759 --> 00:06:55.830 align:start position:0%
+index page
+so<00:06:53.919><c> i'm</c><00:06:54.080><c> going</c><00:06:54.319><c> to</c><00:06:54.479><c> go</c><00:06:54.720><c> back</c><00:06:55.039><c> and</c><00:06:55.199><c> close</c><00:06:55.599><c> these</c>
+
+00:06:55.830 --> 00:06:55.840 align:start position:0%
+so i'm going to go back and close these
+ 
+
+00:06:55.840 --> 00:06:57.909 align:start position:0%
+so i'm going to go back and close these
+pages<00:06:56.319><c> out</c><00:06:56.560><c> and</c><00:06:56.720><c> let's</c><00:06:56.880><c> talk</c><00:06:57.120><c> about</c><00:06:57.360><c> other</c><00:06:57.599><c> use</c>
+
+00:06:57.909 --> 00:06:57.919 align:start position:0%
+pages out and let's talk about other use
+ 
+
+00:06:57.919 --> 00:06:58.469 align:start position:0%
+pages out and let's talk about other use
+cases
+
+00:06:58.469 --> 00:06:58.479 align:start position:0%
+cases
+ 
+
+00:06:58.479 --> 00:07:00.309 align:start position:0%
+cases
+sometimes<00:06:58.960><c> you</c><00:06:59.039><c> may</c><00:06:59.280><c> want</c><00:06:59.440><c> to</c><00:06:59.680><c> include</c><00:07:00.080><c> the</c>
+
+00:07:00.309 --> 00:07:00.319 align:start position:0%
+sometimes you may want to include the
+ 
+
+00:07:00.319 --> 00:07:02.150 align:start position:0%
+sometimes you may want to include the
+content<00:07:00.720><c> of</c><00:07:00.880><c> a</c><00:07:00.960><c> file</c><00:07:01.360><c> into</c><00:07:01.599><c> a</c><00:07:01.759><c> string</c>
+
+00:07:02.150 --> 00:07:02.160 align:start position:0%
+content of a file into a string
+ 
+
+00:07:02.160 --> 00:07:03.830 align:start position:0%
+content of a file into a string
+for<00:07:02.319><c> example</c><00:07:02.720><c> we</c><00:07:02.800><c> have</c><00:07:02.960><c> the</c><00:07:03.120><c> partial</c><00:07:03.599><c> right</c>
+
+00:07:03.830 --> 00:07:03.840 align:start position:0%
+for example we have the partial right
+ 
+
+00:07:03.840 --> 00:07:05.589 align:start position:0%
+for example we have the partial right
+and<00:07:03.919><c> we</c><00:07:04.080><c> may</c><00:07:04.240><c> want</c><00:07:04.479><c> to</c><00:07:04.639><c> include</c><00:07:04.960><c> that</c><00:07:05.199><c> partial</c>
+
+00:07:05.589 --> 00:07:05.599 align:start position:0%
+and we may want to include that partial
+ 
+
+00:07:05.599 --> 00:07:06.469 align:start position:0%
+and we may want to include that partial
+into<00:07:05.919><c> a</c><00:07:06.000><c> string</c>
+
+00:07:06.469 --> 00:07:06.479 align:start position:0%
+into a string
+ 
+
+00:07:06.479 --> 00:07:08.710 align:start position:0%
+into a string
+you<00:07:06.639><c> can</c><00:07:06.800><c> do</c><00:07:07.039><c> that</c><00:07:07.199><c> by</c><00:07:07.440><c> using</c><00:07:07.840><c> output</c><00:07:08.240><c> control</c>
+
+00:07:08.710 --> 00:07:08.720 align:start position:0%
+you can do that by using output control
+ 
+
+00:07:08.720 --> 00:07:09.909 align:start position:0%
+you can do that by using output control
+functions<00:07:09.120><c> so</c><00:07:09.280><c> if</c><00:07:09.440><c> we</c><00:07:09.599><c> did</c>
+
+00:07:09.909 --> 00:07:09.919 align:start position:0%
+functions so if we did
+ 
+
+00:07:09.919 --> 00:07:12.870 align:start position:0%
+functions so if we did
+include<00:07:10.560><c> partials</c><00:07:11.680><c> nav</c><00:07:12.080><c> this</c><00:07:12.319><c> is</c><00:07:12.479><c> going</c><00:07:12.720><c> to</c>
+
+00:07:12.870 --> 00:07:12.880 align:start position:0%
+include partials nav this is going to
+ 
+
+00:07:12.880 --> 00:07:14.870 align:start position:0%
+include partials nav this is going to
+print<00:07:13.199><c> the</c><00:07:13.360><c> navigation</c><00:07:14.000><c> but</c><00:07:14.160><c> we</c><00:07:14.319><c> may</c><00:07:14.479><c> want</c><00:07:14.720><c> to</c>
+
+00:07:14.870 --> 00:07:14.880 align:start position:0%
+print the navigation but we may want to
+ 
+
+00:07:14.880 --> 00:07:16.150 align:start position:0%
+print the navigation but we may want to
+assign<00:07:15.199><c> this</c><00:07:15.440><c> to</c><00:07:15.599><c> a</c><00:07:15.680><c> string</c>
+
+00:07:16.150 --> 00:07:16.160 align:start position:0%
+assign this to a string
+ 
+
+00:07:16.160 --> 00:07:18.710 align:start position:0%
+assign this to a string
+if<00:07:16.240><c> we</c><00:07:16.400><c> did</c><00:07:16.639><c> something</c><00:07:17.120><c> like</c><00:07:17.680><c> nav</c><00:07:18.080><c> equals</c><00:07:18.479><c> to</c>
+
+00:07:18.710 --> 00:07:18.720 align:start position:0%
+if we did something like nav equals to
+ 
+
+00:07:18.720 --> 00:07:19.270 align:start position:0%
+if we did something like nav equals to
+this
+
+00:07:19.270 --> 00:07:19.280 align:start position:0%
+this
+ 
+
+00:07:19.280 --> 00:07:22.070 align:start position:0%
+this
+and<00:07:19.440><c> then</c><00:07:19.599><c> we</c><00:07:19.759><c> did</c><00:07:20.000><c> var</c><00:07:20.319><c> dump</c><00:07:20.800><c> nav</c><00:07:21.280><c> we</c><00:07:21.440><c> refresh</c>
+
+00:07:22.070 --> 00:07:22.080 align:start position:0%
+and then we did var dump nav we refresh
+ 
+
+00:07:22.080 --> 00:07:23.990 align:start position:0%
+and then we did var dump nav we refresh
+this<00:07:22.240><c> is</c><00:07:22.400><c> just</c><00:07:22.560><c> going</c><00:07:22.800><c> to</c><00:07:23.039><c> equal</c><00:07:23.280><c> to</c><00:07:23.440><c> 1</c><00:07:23.759><c> and</c>
+
+00:07:23.990 --> 00:07:24.000 align:start position:0%
+this is just going to equal to 1 and
+ 
+
+00:07:24.000 --> 00:07:25.830 align:start position:0%
+this is just going to equal to 1 and
+it's<00:07:24.160><c> still</c><00:07:24.400><c> printing</c><00:07:24.880><c> the</c><00:07:25.039><c> navigation</c><00:07:25.680><c> on</c>
+
+00:07:25.830 --> 00:07:25.840 align:start position:0%
+it's still printing the navigation on
+ 
+
+00:07:25.840 --> 00:07:27.270 align:start position:0%
+it's still printing the navigation on
+the<00:07:25.919><c> screen</c><00:07:26.240><c> that's</c><00:07:26.479><c> because</c><00:07:26.800><c> it</c><00:07:26.960><c> actually</c>
+
+00:07:27.270 --> 00:07:27.280 align:start position:0%
+the screen that's because it actually
+ 
+
+00:07:27.280 --> 00:07:29.830 align:start position:0%
+the screen that's because it actually
+evaluates<00:07:28.000><c> that</c><00:07:28.240><c> file</c><00:07:28.560><c> so</c><00:07:28.720><c> we</c><00:07:28.880><c> could</c><00:07:29.120><c> do</c><00:07:29.360><c> ob</c>
+
+00:07:29.830 --> 00:07:29.840 align:start position:0%
+evaluates that file so we could do ob
+ 
+
+00:07:29.840 --> 00:07:32.390 align:start position:0%
+evaluates that file so we could do ob
+start<00:07:30.319><c> and</c><00:07:30.560><c> then</c><00:07:30.960><c> we</c><00:07:31.199><c> could</c><00:07:31.440><c> include</c><00:07:31.840><c> the</c><00:07:32.000><c> file</c>
+
+00:07:32.390 --> 00:07:32.400 align:start position:0%
+start and then we could include the file
+ 
+
+00:07:32.400 --> 00:07:33.909 align:start position:0%
+start and then we could include the file
+and<00:07:32.560><c> then</c><00:07:32.720><c> we</c><00:07:32.800><c> can</c><00:07:33.039><c> use</c><00:07:33.280><c> ob</c>
+
+00:07:33.909 --> 00:07:33.919 align:start position:0%
+and then we can use ob
+ 
+
+00:07:33.919 --> 00:07:36.230 align:start position:0%
+and then we can use ob
+get<00:07:34.319><c> clean</c><00:07:34.720><c> and</c><00:07:34.880><c> this</c><00:07:35.120><c> returns</c><00:07:35.599><c> the</c><00:07:35.759><c> content</c>
+
+00:07:36.230 --> 00:07:36.240 align:start position:0%
+get clean and this returns the content
+ 
+
+00:07:36.240 --> 00:07:38.070 align:start position:0%
+get clean and this returns the content
+of<00:07:36.400><c> that</c><00:07:36.639><c> file</c><00:07:36.960><c> so</c><00:07:37.120><c> we</c><00:07:37.280><c> could</c><00:07:37.440><c> do</c><00:07:37.680><c> nav</c>
+
+00:07:38.070 --> 00:07:38.080 align:start position:0%
+of that file so we could do nav
+ 
+
+00:07:38.080 --> 00:07:40.309 align:start position:0%
+of that file so we could do nav
+equals<00:07:38.560><c> to</c><00:07:38.800><c> this</c><00:07:39.120><c> and</c><00:07:39.280><c> now</c><00:07:39.440><c> if</c><00:07:39.599><c> we</c><00:07:39.759><c> refresh</c>
+
+00:07:40.309 --> 00:07:40.319 align:start position:0%
+equals to this and now if we refresh
+ 
+
+00:07:40.319 --> 00:07:41.909 align:start position:0%
+equals to this and now if we refresh
+we're<00:07:40.560><c> getting</c><00:07:40.800><c> that</c><00:07:41.039><c> into</c><00:07:41.280><c> a</c><00:07:41.360><c> string</c><00:07:41.680><c> it</c><00:07:41.840><c> is</c>
+
+00:07:41.909 --> 00:07:41.919 align:start position:0%
+we're getting that into a string it is
+ 
+
+00:07:41.919 --> 00:07:42.629 align:start position:0%
+we're getting that into a string it is
+no<00:07:42.160><c> longer</c>
+
+00:07:42.629 --> 00:07:42.639 align:start position:0%
+no longer
+ 
+
+00:07:42.639 --> 00:07:44.869 align:start position:0%
+no longer
+rendering<00:07:43.120><c> that</c><00:07:43.360><c> html</c><00:07:44.000><c> so</c><00:07:44.160><c> if</c><00:07:44.319><c> i</c><00:07:44.400><c> remove</c><00:07:44.720><c> the</c>
+
+00:07:44.869 --> 00:07:44.879 align:start position:0%
+rendering that html so if i remove the
+ 
+
+00:07:44.879 --> 00:07:46.550 align:start position:0%
+rendering that html so if i remove the
+wire<00:07:45.120><c> dump</c><00:07:45.440><c> nothing</c><00:07:45.680><c> will</c><00:07:45.840><c> be</c><00:07:46.000><c> printed</c><00:07:46.400><c> on</c><00:07:46.479><c> the</c>
+
+00:07:46.550 --> 00:07:46.560 align:start position:0%
+wire dump nothing will be printed on the
+ 
+
+00:07:46.560 --> 00:07:47.589 align:start position:0%
+wire dump nothing will be printed on the
+screen<00:07:46.879><c> we</c><00:07:47.039><c> can</c><00:07:47.280><c> do</c>
+
+00:07:47.589 --> 00:07:47.599 align:start position:0%
+screen we can do
+ 
+
+00:07:47.599 --> 00:07:50.230 align:start position:0%
+screen we can do
+echo<00:07:48.319><c> nav</c><00:07:48.720><c> and</c><00:07:48.879><c> it</c><00:07:48.960><c> will</c><00:07:49.120><c> print</c><00:07:49.360><c> that</c><00:07:49.520><c> html</c><00:07:50.080><c> now</c>
+
+00:07:50.230 --> 00:07:50.240 align:start position:0%
+echo nav and it will print that html now
+ 
+
+00:07:50.240 --> 00:07:51.830 align:start position:0%
+echo nav and it will print that html now
+we<00:07:50.319><c> could</c><00:07:50.479><c> also</c><00:07:50.720><c> do</c><00:07:50.879><c> some</c><00:07:51.120><c> other</c><00:07:51.360><c> cool</c><00:07:51.599><c> things</c>
+
+00:07:51.830 --> 00:07:51.840 align:start position:0%
+we could also do some other cool things
+ 
+
+00:07:51.840 --> 00:07:54.230 align:start position:0%
+we could also do some other cool things
+with<00:07:52.080><c> it</c><00:07:52.240><c> like</c><00:07:52.479><c> alter</c><00:07:52.960><c> the</c><00:07:53.120><c> content</c><00:07:53.680><c> like</c><00:07:53.919><c> nav</c>
+
+00:07:54.230 --> 00:07:54.240 align:start position:0%
+with it like alter the content like nav
+ 
+
+00:07:54.240 --> 00:07:56.070 align:start position:0%
+with it like alter the content like nav
+equals<00:07:54.639><c> to</c><00:07:54.800><c> a</c><00:07:54.960><c> string</c><00:07:55.280><c> replace</c>
+
+00:07:56.070 --> 00:07:56.080 align:start position:0%
+equals to a string replace
+ 
+
+00:07:56.080 --> 00:07:59.110 align:start position:0%
+equals to a string replace
+and<00:07:56.240><c> let's</c><00:07:56.560><c> replace</c><00:07:57.360><c> about</c><00:07:57.840><c> with</c><00:07:58.240><c> about</c><00:07:58.800><c> us</c>
+
+00:07:59.110 --> 00:07:59.120 align:start position:0%
+and let's replace about with about us
+ 
+
+00:07:59.120 --> 00:08:00.710 align:start position:0%
+and let's replace about with about us
+and<00:07:59.280><c> if</c><00:07:59.440><c> we</c><00:07:59.599><c> refresh</c><00:07:59.919><c> the</c><00:08:00.080><c> page</c><00:08:00.400><c> now</c><00:08:00.560><c> we're</c>
+
+00:08:00.710 --> 00:08:00.720 align:start position:0%
+and if we refresh the page now we're
+ 
+
+00:08:00.720 --> 00:08:02.550 align:start position:0%
+and if we refresh the page now we're
+getting<00:08:01.039><c> about</c><00:08:01.440><c> us</c><00:08:01.759><c> this</c><00:08:01.919><c> is</c><00:08:02.160><c> it</c><00:08:02.240><c> for</c><00:08:02.400><c> this</c>
+
+00:08:02.550 --> 00:08:02.560 align:start position:0%
+getting about us this is it for this
+ 
+
+00:08:02.560 --> 00:08:04.710 align:start position:0%
+getting about us this is it for this
+video<00:08:02.879><c> i</c><00:08:02.960><c> hope</c><00:08:03.199><c> you</c><00:08:03.360><c> enjoyed</c><00:08:03.759><c> this</c><00:08:04.000><c> episode</c><00:08:04.560><c> on</c>
+
+00:08:04.710 --> 00:08:04.720 align:start position:0%
+video i hope you enjoyed this episode on
+ 
+
+00:08:04.720 --> 00:08:06.390 align:start position:0%
+video i hope you enjoyed this episode on
+the<00:08:04.800><c> next</c><00:08:05.039><c> video</c><00:08:05.280><c> we're</c><00:08:05.520><c> going</c><00:08:05.680><c> to</c><00:08:05.840><c> talk</c><00:08:06.000><c> about</c>
+
+00:08:06.390 --> 00:08:06.400 align:start position:0%
+the next video we're going to talk about
+ 
+
+00:08:06.400 --> 00:08:07.029 align:start position:0%
+the next video we're going to talk about
+functions
+
+00:08:07.029 --> 00:08:07.039 align:start position:0%
+functions
+ 
+
+00:08:07.039 --> 00:08:08.469 align:start position:0%
+functions
+thank<00:08:07.199><c> you</c><00:08:07.360><c> for</c><00:08:07.599><c> watching</c><00:08:07.919><c> please</c><00:08:08.160><c> give</c><00:08:08.319><c> this</c>
+
+00:08:08.469 --> 00:08:08.479 align:start position:0%
+thank you for watching please give this
+ 
+
+00:08:08.479 --> 00:08:10.469 align:start position:0%
+thank you for watching please give this
+video<00:08:08.800><c> a</c><00:08:08.960><c> thumbs</c><00:08:09.280><c> up</c><00:08:09.520><c> share</c><00:08:09.840><c> and</c><00:08:09.919><c> subscribe</c>
+
+00:08:10.469 --> 00:08:10.479 align:start position:0%
+video a thumbs up share and subscribe
+ 
+
+00:08:10.479 --> 00:08:13.680 align:start position:0%
+video a thumbs up share and subscribe
+and<00:08:10.639><c> i</c><00:08:10.720><c> will</c><00:08:10.879><c> see</c><00:08:10.960><c> you</c><00:08:11.120><c> on</c><00:08:11.199><c> the</c><00:08:11.280><c> next</c><00:08:11.520><c> one</c>
+
