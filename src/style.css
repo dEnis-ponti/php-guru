@@ -495,3 +495,38 @@ body, html {
   max-width: 720px;
   margin: 0 0 18px;
 }
+
+/* Заметки/конспекты: читабельная типографика */
+#lesson-view .notes-content {
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 720px;
+}
+#lesson-view .notes-content p,
+#lesson-view .notes-content li {
+  font-size: 16px;
+}
+#lesson-view .notes-content ul {
+  padding-left: 22px;
+  margin: 8px 0 16px;
+}
+#lesson-view .notes-content li {
+  margin-bottom: 4px;
+}
+#lesson-view .notes-content h3,
+#lesson-view .notes-content h4,
+#lesson-view .notes-content h5,
+#lesson-view .notes-content h6 {
+  margin: 18px 0 8px;
+  color: #202020;
+}
+#lesson-view .notes-content code {
+  background: #f4f4f4;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+}
+#lesson-view .notes-content .code-block {
+  font-size: 14px;
+}

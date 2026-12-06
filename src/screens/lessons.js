@@ -230,9 +230,7 @@ export default async function renderLessons(root, openRef) {
         notesDiv.className = 'notes';
         notesDiv.innerHTML = `
           <h3>Заметки к уроку</h3>
-          <div class="markdown-content">
-            <pre><code>${escapeHtml(text)}</code></pre>
-          </div>
+          <div class="markdown-content notes-content">${renderMarkdown(text)}</div>
         `;
         exercisesContainer.appendChild(notesDiv);
       }
@@ -270,6 +268,46 @@ export default async function renderLessons(root, openRef) {
     const div = document.createElement('div');
     div.textContent = text;
     return div.innerHTML;
+  }
+
+  // Мини-рендерер markdown для заметок: заголовки, списки, код-блоки, bold, inline code
+  function renderMarkdown(text) {
+    const lines = String(text).split('\n');
+    const out = [];
+    let inCode = false;
+    let inList = false;
+    const inline = (s) =>
+      escapeHtml(s)
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/`([^`]+)`/g, '<code>$1</code>')
+        .replace(/^(— |- )/g, '');
+    for (const raw of lines) {
+      const line = raw.trimEnd();
+      if (line.startsWith('```')) {
+        if (inCode) { out.push('</code></pre>'); inCode = false; }
+        else { out.push('<pre class="code-block"><code>'); inCode = true; }
+        continue;
+      }
+      if (inCode) { out.push(escapeHtml(line) + '\n'); continue; }
+      const h = line.match(/^(#{1,4})\s+(.*)/);
+      if (h) {
+        if (inList) { out.push('</ul>'); inList = false; }
+        out.push(`<h${h[1].length + 2}>${inline(h[2])}</h${h[1].length + 2}>`);
+        continue;
+      }
+      const li = line.match(/^[-*]\s+(.*)/);
+      if (li) {
+        if (!inList) { out.push('<ul>'); inList = true; }
+        out.push(`<li>${inline(li[1])}</li>`);
+        continue;
+      }
+      if (inList) { out.push('</ul>'); inList = false; }
+      if (!line.trim()) continue;
+      out.push(`<p>${inline(line)}</p>`);
+    }
+    if (inCode) out.push('</code></pre>');
+    if (inList) out.push('</ul>');
+    return out.join('');
   }
 
   renderToggle();
