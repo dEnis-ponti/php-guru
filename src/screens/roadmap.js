@@ -208,13 +208,18 @@ export default async function renderRoadmap(root) {
   function popup(node, html) {
     popupEl.innerHTML = html + '<button class="rm-popup-close" title="Закрыть">×</button>';
     popupEl.hidden = false;
-    const wrap = popupEl.parentElement.getBoundingClientRect();
+    const wrap = popupEl.parentElement; // .roadmap-canvas-wrap — скролл-контейнер
     const rect = svg.getBoundingClientRect();
-    // позиция: правее узла, но не выходя за края
-    const px = ((node.x + NODE_W + 16) / SVG_W) * rect.width + rect.left - wrap.left;
-    const py = (node.y / svgH) * rect.height + rect.top - wrap.top;
-    popupEl.style.left = Math.min(px, wrap.width - 300) + 'px';
-    popupEl.style.top = Math.max(8, Math.min(py, wrap.height - 220)) + 'px';
+    // svg — прямой ребёнок wrap, поэтому координаты контента совпадают с его пикселями
+    const px = ((node.x + NODE_W + 16) / SVG_W) * rect.width;
+    const py = (node.y / svgH) * rect.height;
+    // держим попап в видимой области скролла, рядом с узлом
+    const minLeft = wrap.scrollLeft + 8;
+    const maxLeft = wrap.scrollLeft + wrap.clientWidth - 300;
+    const minTop = wrap.scrollTop + 8;
+    const maxTop = wrap.scrollTop + wrap.clientHeight - 220;
+    popupEl.style.left = Math.max(minLeft, Math.min(px, Math.max(minLeft, maxLeft))) + 'px';
+    popupEl.style.top = Math.max(minTop, Math.min(py, Math.max(minTop, maxTop))) + 'px';
     popupEl.querySelector('.rm-popup-close').addEventListener('click', hidePopup);
   }
 
