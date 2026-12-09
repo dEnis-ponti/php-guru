@@ -241,13 +241,14 @@ function autoRoadmap() {
     } catch { /* пропускаем битые */ }
   }
   const sorted = [...topics.entries()].sort((a, b) => a[1] - b[1]);
-  const COLS = 4, W = 220, H = 90, X0 = 40, Y0 = 40;
+  // вертикальная «спина» по центру, как на roadmap.sh
+  const NODE_W = 220, STEP = 100, X = (1600 - NODE_W) / 2, Y0 = 50;
   const nodes = sorted.map(([topic], i) => ({
     id: 'topic-' + topic.toLowerCase().replace(/[^a-zа-яё0-9]+/giu, '-'),
     title: topic,
     topic,
-    x: X0 + (i % COLS) * W,
-    y: Y0 + Math.floor(i / COLS) * H,
+    x: X,
+    y: Y0 + i * STEP,
     custom: false,
   }));
   // связи «по порядку изучения»

@@ -8,6 +8,7 @@ body, html {
   padding: 0;
   font-family: sans-serif;
   height: 100%;
+  background: #fff;
 }
 
 #app {
@@ -167,8 +168,9 @@ body, html {
 
 .app-container {
   display: flex;
+  flex: 1;
+  width: 100%;
   min-height: calc(100vh - 50px);
-  max-width: 1440px;
   padding: 100px 20px;
 }
 
@@ -262,41 +264,63 @@ body, html {
   font-size: 13px;
 }
 
-/* ===== Roadmap ===== */
+/* ===== Roadmap (стиль roadmap.sh) ===== */
 .roadmap-screen { padding: 16px 24px; width: 100%; }
+.roadmap-head { margin-bottom: 8px; }
+.roadmap-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #202124;
+}
+.roadmap-subtitle {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 15px;
+}
 .roadmap-toolbar {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   flex-wrap: wrap;
+  margin: 12px 0 4px;
 }
-.roadmap-toolbar h2 { margin: 0; }
-.roadmap-actions { display: flex; gap: 8px; }
 .roadmap-hint { color: #666; font-size: 13px; }
 .roadmap-canvas-wrap {
+  position: relative;
   border: 1px solid #ddd;
   border-radius: 8px;
-  background: #fafbfc;
+  background: #fff;
   overflow: auto;
   max-height: calc(100vh - 220px);
 }
 #rm-svg { width: 100%; height: auto; display: block; touch-action: none; }
+
+/* пунктирные синие связи */
 .rm-edge {
-  stroke: #9aa0a6;
+  stroke: #58c6dc;
   stroke-width: 2;
-  cursor: pointer;
+  stroke-dasharray: 3 4;
+  cursor: default;
 }
-.rm-edge:hover { stroke: #c00; stroke-width: 3; }
-.rm-node { cursor: grab; }
-.rm-node rect {
-  fill: #fff;
-  stroke: #1a73e8;
-  stroke-width: 1.5;
+.rm-edge-editable { cursor: pointer; }
+.rm-edge-editable:hover { stroke: #c00; stroke-width: 3; stroke-dasharray: none; }
+
+/* узлы: жёлтая карточка с чёрным бордером и жёсткой тенью */
+.rm-node { cursor: pointer; }
+.rm-node-editable { cursor: grab; }
+.rm-shadow {
+  fill: #000;
+  transform: translate(4px, 4px);
 }
-.rm-node-custom rect { stroke: #188038; }
-.rm-node rect.rm-selected {
-  fill: #e8f0fe;
+.rm-rect {
+  fill: #ffe153;
+  stroke: #000;
+  stroke-width: 2;
+}
+.rm-node-custom .rm-rect { fill: #fff; }
+.rm-rect.rm-selected {
+  fill: #ffd600;
   stroke-width: 3;
 }
 .rm-node-title {
@@ -309,9 +333,61 @@ body, html {
 .rm-node-sub {
   text-anchor: middle;
   font-size: 11px;
-  fill: #666;
+  fill: #5f6368;
   pointer-events: none;
 }
+.rm-node-check {
+  font-size: 14px;
+  fill: #188038;
+  pointer-events: none;
+}
+.rm-progress-bg { fill: rgba(0, 0, 0, 0.12); }
+.rm-progress-fill { fill: #188038; }
+
+/* карточка темы по клику */
+.rm-popup {
+  position: absolute;
+  width: 280px;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 6px;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.9);
+  padding: 14px 16px;
+  z-index: 10;
+}
+.rm-popup h4 {
+  margin: 0 24px 10px 0;
+  font-size: 15px;
+}
+.rm-popup-lesson {
+  display: block;
+  padding: 5px 0;
+  color: #202124;
+  text-decoration: none;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.rm-popup-lesson:hover { color: #1a73e8; }
+.rm-popup-lesson.done { color: #188038; }
+.rm-popup-check { margin-right: 8px; }
+.rm-popup-note { color: #666; font-size: 12px; margin: 8px 0; }
+.rm-popup-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.rm-popup-close {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+}
+.rm-popup-close:hover { color: #000; }
+
 .roadmap-status { margin-top: 8px; font-size: 13px; color: #666; min-height: 18px; }
 
 /* ===== Чат ===== */
