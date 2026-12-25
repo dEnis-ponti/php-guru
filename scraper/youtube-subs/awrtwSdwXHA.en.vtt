@@ -1,0 +1,1483 @@
+WEBVTT
+
+00:00:00.780 --> 00:00:05.190
+[Music]
+
+00:00:05.359 --> 00:00:10.400
+let's continue with the doctrine orm and
+
+00:00:07.680 --> 00:00:12.559
+talk about its query builder and dql we
+
+00:00:10.400 --> 00:00:14.960
+can create a query builder instance by
+
+00:00:12.559 --> 00:00:16.720
+calling createquerybuilder method on the
+
+00:00:14.960 --> 00:00:18.880
+entitymanager then we can call some
+
+00:00:16.720 --> 00:00:20.720
+fluent methods on the query builder to
+
+00:00:18.880 --> 00:00:22.880
+actually build the query so let's build
+
+00:00:20.720 --> 00:00:25.359
+some simple query using the invoice
+
+00:00:22.880 --> 00:00:28.560
+entity so will the query builder select
+
+00:00:25.359 --> 00:00:31.439
+and we'll select maybe created at and
+
+00:00:28.560 --> 00:00:33.440
+amount from invoice entity and we need
+
+00:00:31.439 --> 00:00:35.360
+to pass the alias here as the second
+
+00:00:33.440 --> 00:00:37.440
+argument so we'll set this to i and
+
+00:00:35.360 --> 00:00:39.600
+because we're using alias we need to add
+
+00:00:37.440 --> 00:00:42.239
+that to the selected properties here so
+
+00:00:39.600 --> 00:00:44.320
+we'll do i dot created at and i dot
+
+00:00:42.239 --> 00:00:46.800
+amount let's add some simple condition
+
+00:00:44.320 --> 00:00:49.600
+or where clause here so we'll do where i
+
+00:00:46.800 --> 00:00:51.520
+dot amount is greater than some amount
+
+00:00:49.600 --> 00:00:54.640
+we need to set this parameter so we'll
+
+00:00:51.520 --> 00:00:57.440
+do set parameter amount and let's hard
+
+00:00:54.640 --> 00:01:00.000
+code it for now to 100 and then we could
+
+00:00:57.440 --> 00:01:02.160
+set the type explicitly if we wanted to
+
+00:01:00.000 --> 00:01:04.559
+and pass the third argument but we don't
+
+00:01:02.160 --> 00:01:07.040
+need it in this case because type for
+
+00:01:04.559 --> 00:01:09.200
+certain values is automatically inferred
+
+00:01:07.040 --> 00:01:12.000
+let's put these on its own lines so it's
+
+00:01:09.200 --> 00:01:14.400
+easier to read and let's also add some
+
+00:01:12.000 --> 00:01:17.040
+sorting here so we'll add some order by
+
+00:01:14.400 --> 00:01:19.360
+clause so we'll do order by and we'll
+
+00:01:17.040 --> 00:01:21.200
+order by the created at date in
+
+00:01:19.360 --> 00:01:23.360
+descending order and then we need to
+
+00:01:21.200 --> 00:01:26.080
+execute the query because the query
+
+00:01:23.360 --> 00:01:28.400
+builder simply builds the object it does
+
+00:01:26.080 --> 00:01:30.320
+not actually execute the query we need
+
+00:01:28.400 --> 00:01:32.880
+to convert the query builder into a
+
+00:01:30.320 --> 00:01:35.119
+query object and to do that we can call
+
+00:01:32.880 --> 00:01:38.320
+the get query method so we'll do get
+
+00:01:35.119 --> 00:01:40.560
+query and here we can set this to query
+
+00:01:38.320 --> 00:01:43.040
+and then we can execute the query by
+
+00:01:40.560 --> 00:01:45.360
+calling get result method on the query
+
+00:01:43.040 --> 00:01:47.920
+object so if we type query and let the
+
+00:01:45.360 --> 00:01:49.920
+id autocomplete we see that we have some
+
+00:01:47.920 --> 00:01:52.560
+methods available so we can run get
+
+00:01:49.920 --> 00:01:54.399
+result and assign this to invoices
+
+00:01:52.560 --> 00:01:56.640
+variable we could of course chain the
+
+00:01:54.399 --> 00:01:58.880
+get result method call after the get
+
+00:01:56.640 --> 00:02:01.119
+query method and set this to invoices
+
+00:01:58.880 --> 00:02:03.200
+but i just want to have the query as a
+
+00:02:01.119 --> 00:02:05.520
+separate variable now while this may
+
+00:02:03.200 --> 00:02:07.680
+look similar to the doctrine dbal's
+
+00:02:05.520 --> 00:02:10.000
+query builder that we covered before
+
+00:02:07.680 --> 00:02:12.319
+it's not the same notice that this is
+
+00:02:10.000 --> 00:02:14.239
+not the table name here and these are
+
+00:02:12.319 --> 00:02:16.879
+not the column names because in the
+
+00:02:14.239 --> 00:02:19.360
+table the created ad is actually created
+
+00:02:16.879 --> 00:02:22.000
+underscore at in snake case so we are
+
+00:02:19.360 --> 00:02:24.400
+using the property on the invoice entity
+
+00:02:22.000 --> 00:02:27.120
+if we go into the invoice entity we see
+
+00:02:24.400 --> 00:02:29.120
+that the amount here and the created are
+
+00:02:27.120 --> 00:02:31.519
+just the properties that are mapped to
+
+00:02:29.120 --> 00:02:34.239
+the columns on the table so we are not
+
+00:02:31.519 --> 00:02:36.239
+really building or writing sql here we
+
+00:02:34.239 --> 00:02:39.200
+are building and writing something
+
+00:02:36.239 --> 00:02:41.599
+called dql which stands for doctrine
+
+00:02:39.200 --> 00:02:44.239
+query language and before you panic it's
+
+00:02:41.599 --> 00:02:47.440
+not as scary as it may sound dql is
+
+00:02:44.239 --> 00:02:50.160
+similar to sql but unlike sql where you
+
+00:02:47.440 --> 00:02:52.959
+think in terms of tables and columns in
+
+00:02:50.160 --> 00:02:55.040
+dql you think in terms of entities and
+
+00:02:52.959 --> 00:02:58.319
+mapped properties we can actually
+
+00:02:55.040 --> 00:03:01.360
+inspect the dql query and see what it is
+
+00:02:58.319 --> 00:03:03.840
+by calling the getdql method on either
+
+00:03:01.360 --> 00:03:06.400
+the query object or the query builder
+
+00:03:03.840 --> 00:03:09.200
+let's open the terminal and run the code
+
+00:03:06.400 --> 00:03:11.360
+and as you can see we get dql as a
+
+00:03:09.200 --> 00:03:14.319
+result as you can see we're selecting
+
+00:03:11.360 --> 00:03:16.319
+created at an amount properties from the
+
+00:03:14.319 --> 00:03:18.480
+invoice entity and it's using the fully
+
+00:03:16.319 --> 00:03:20.640
+qualified class name here where the
+
+00:03:18.480 --> 00:03:23.360
+amount is greater than amount and we're
+
+00:03:20.640 --> 00:03:25.680
+ordering by created at in descending
+
+00:03:23.360 --> 00:03:28.080
+order now this is a pretty simple dql
+
+00:03:25.680 --> 00:03:30.959
+but we could build complex queries as
+
+00:03:28.080 --> 00:03:32.959
+well we can even write raw dql and
+
+00:03:30.959 --> 00:03:35.360
+instead of creating the query builder we
+
+00:03:32.959 --> 00:03:37.840
+could create a query and pass the raw
+
+00:03:35.360 --> 00:03:39.840
+dql there so we could basically copy
+
+00:03:37.840 --> 00:03:41.840
+this and assume that we wrote this
+
+00:03:39.840 --> 00:03:43.680
+ourselves let's close this out and
+
+00:03:41.840 --> 00:03:45.680
+instead of creating the query builder
+
+00:03:43.680 --> 00:03:48.799
+what we can do is that we can create
+
+00:03:45.680 --> 00:03:50.879
+query here and do entity manager create
+
+00:03:48.799 --> 00:03:53.280
+query and as you can see it accepts a
+
+00:03:50.879 --> 00:03:55.760
+dql string as an argument so we can
+
+00:03:53.280 --> 00:03:58.000
+paste this dql here and then we can get
+
+00:03:55.760 --> 00:04:00.560
+the result of that query this gives us
+
+00:03:58.000 --> 00:04:02.799
+flexibility to write more complex
+
+00:04:00.560 --> 00:04:04.480
+queries from scratch now let's get rid
+
+00:04:02.799 --> 00:04:07.040
+of this for now since we're not going to
+
+00:04:04.480 --> 00:04:09.680
+be writing dql from scratch and let's
+
+00:04:07.040 --> 00:04:12.000
+actually var dump the invoices i'm going
+
+00:04:09.680 --> 00:04:15.040
+to comment this out here and let's var
+
+00:04:12.000 --> 00:04:17.040
+dump invoices let's open the terminal
+
+00:04:15.040 --> 00:04:18.720
+run the code and as you can see we're
+
+00:04:17.040 --> 00:04:21.120
+getting list of invoices where the
+
+00:04:18.720 --> 00:04:23.600
+amount is greater than 100 and each
+
+00:04:21.120 --> 00:04:26.240
+invoice element contains two pieces of
+
+00:04:23.600 --> 00:04:29.280
+data created at an amount now as you
+
+00:04:26.240 --> 00:04:31.520
+probably noticed the result is an array
+
+00:04:29.280 --> 00:04:33.440
+it's not objects or entities it's just a
+
+00:04:31.520 --> 00:04:35.759
+simple array that contains list of
+
+00:04:33.440 --> 00:04:38.160
+invoices where each element is just
+
+00:04:35.759 --> 00:04:40.080
+another array containing the items that
+
+00:04:38.160 --> 00:04:42.400
+we're selecting the reason this works
+
+00:04:40.080 --> 00:04:44.720
+like this is because the way select
+
+00:04:42.400 --> 00:04:48.160
+clause is composed so basically this
+
+00:04:44.720 --> 00:04:50.800
+line here has effect on how the data is
+
+00:04:48.160 --> 00:04:53.280
+fetched in addition to you being able to
+
+00:04:50.800 --> 00:04:55.360
+fetch data in certain way by calling
+
+00:04:53.280 --> 00:04:57.199
+methods but since we are being specific
+
+00:04:55.360 --> 00:04:59.440
+here and we're specifying the properties
+
+00:04:57.199 --> 00:05:01.919
+like created at an amount it's not
+
+00:04:59.440 --> 00:05:04.320
+hydrating the entity objects but instead
+
+00:05:01.919 --> 00:05:06.880
+returning an array containing those
+
+00:05:04.320 --> 00:05:09.199
+fields as values and this kind of makes
+
+00:05:06.880 --> 00:05:11.759
+sense because if this were to select an
+
+00:05:09.199 --> 00:05:14.240
+entity object and invoice entity you
+
+00:05:11.759 --> 00:05:16.560
+would only hydrate two properties on it
+
+00:05:14.240 --> 00:05:18.720
+create it at an amount and it would not
+
+00:05:16.560 --> 00:05:20.560
+make sense for the invoice entity object
+
+00:05:18.720 --> 00:05:22.240
+to work that way because we have a bunch
+
+00:05:20.560 --> 00:05:24.160
+of other properties that are mapped to
+
+00:05:22.240 --> 00:05:26.320
+the columns and if we're only selecting
+
+00:05:24.160 --> 00:05:29.120
+amount and created that it does not make
+
+00:05:26.320 --> 00:05:31.120
+sense to hydrate an entire entity object
+
+00:05:29.120 --> 00:05:33.280
+that's why we're getting a result as an
+
+00:05:31.120 --> 00:05:35.360
+array to work with entities we can get
+
+00:05:33.280 --> 00:05:37.440
+rid of the specifics here and simply
+
+00:05:35.360 --> 00:05:39.840
+select the alias here so we'll remove
+
+00:05:37.440 --> 00:05:42.240
+this and let's open the terminal clear
+
+00:05:39.840 --> 00:05:44.720
+this out run the code again and as you
+
+00:05:42.240 --> 00:05:46.400
+can see now we're getting entity objects
+
+00:05:44.720 --> 00:05:48.880
+now this is not readable so what i'm
+
+00:05:46.400 --> 00:05:50.880
+going to do is that i'm going to add a
+
+00:05:48.880 --> 00:05:54.080
+simple for each loop here for each
+
+00:05:50.880 --> 00:05:57.360
+invoices as invoice and let's echo out
+
+00:05:54.080 --> 00:06:00.479
+the created ad property and we'll format
+
+00:05:57.360 --> 00:06:02.720
+this this way let's also get amount and
+
+00:06:00.479 --> 00:06:05.280
+the status of the invoice so we'll do
+
+00:06:02.720 --> 00:06:07.840
+invoice get amount and invoice get
+
+00:06:05.280 --> 00:06:09.600
+status and we can call tostring on it
+
+00:06:07.840 --> 00:06:11.600
+because the result will be invoice
+
+00:06:09.600 --> 00:06:13.280
+status in them now let's clean this up a
+
+00:06:11.600 --> 00:06:15.840
+little bit and this should be good
+
+00:06:13.280 --> 00:06:18.240
+enough i'm going to add a doc block here
+
+00:06:15.840 --> 00:06:20.479
+that this is an invoice entity so that
+
+00:06:18.240 --> 00:06:22.479
+way the auto completion works and we can
+
+00:06:20.479 --> 00:06:25.199
+click into these methods let's run the
+
+00:06:22.479 --> 00:06:27.759
+code now and as you can see it works
+
+00:06:25.199 --> 00:06:30.560
+this means that now we are working with
+
+00:06:27.759 --> 00:06:32.800
+hydrated entities hydration simply put
+
+00:06:30.560 --> 00:06:35.520
+is a process that converts database
+
+00:06:32.800 --> 00:06:37.919
+results into objects or entities it
+
+00:06:35.520 --> 00:06:40.080
+basically is a process of filling or
+
+00:06:37.919 --> 00:06:42.560
+loading an object with data if we
+
+00:06:40.080 --> 00:06:45.039
+inspect the get result method here we
+
+00:06:42.560 --> 00:06:47.680
+see that the hydration mode by default
+
+00:06:45.039 --> 00:06:50.080
+is set to hydrate object we can change
+
+00:06:47.680 --> 00:06:52.400
+that and hydrate result as an array if
+
+00:06:50.080 --> 00:06:54.960
+we wanted to or we can simply call
+
+00:06:52.400 --> 00:06:57.440
+another method called getarrayresult
+
+00:06:54.960 --> 00:06:59.360
+which passes as you can see hydrate
+
+00:06:57.440 --> 00:07:02.479
+array as an argument so instead of
+
+00:06:59.360 --> 00:07:05.840
+getresult we can call getarrayresult and
+
+00:07:02.479 --> 00:07:08.160
+now let's var dump invoices because this
+
+00:07:05.840 --> 00:07:10.160
+loop will no longer work since we are no
+
+00:07:08.160 --> 00:07:12.160
+longer working with entities so i'm
+
+00:07:10.160 --> 00:07:14.319
+going to comment this out for now let's
+
+00:07:12.160 --> 00:07:17.360
+open the terminal run the code and as
+
+00:07:14.319 --> 00:07:20.240
+you can see we're back to arrays but now
+
+00:07:17.360 --> 00:07:22.319
+array contains more information for each
+
+00:07:20.240 --> 00:07:24.479
+invoice because these are the properties
+
+00:07:22.319 --> 00:07:26.560
+that are mapped to the columns on the
+
+00:07:24.479 --> 00:07:28.720
+entity now let's close this out and
+
+00:07:26.560 --> 00:07:31.039
+let's inspect some of these methods here
+
+00:07:28.720 --> 00:07:33.599
+like select from and where i'm going to
+
+00:07:31.039 --> 00:07:36.000
+inspect the select method this method as
+
+00:07:33.599 --> 00:07:38.880
+you can see calls another method called
+
+00:07:36.000 --> 00:07:41.280
+add and the first argument it passes is
+
+00:07:38.880 --> 00:07:43.680
+select and second argument it passes is
+
+00:07:41.280 --> 00:07:46.080
+some kind of expression object let's
+
+00:07:43.680 --> 00:07:48.400
+inspect the from now and here again
+
+00:07:46.080 --> 00:07:50.479
+we're calling the add method passing
+
+00:07:48.400 --> 00:07:52.560
+from as the first argument and again
+
+00:07:50.479 --> 00:07:55.199
+it's creating some expression object
+
+00:07:52.560 --> 00:07:57.360
+let's inspect where and this again calls
+
+00:07:55.199 --> 00:07:59.599
+the add method with the where as the
+
+00:07:57.360 --> 00:08:02.240
+first argument and an expression object
+
+00:07:59.599 --> 00:08:04.639
+which it creates right here so basically
+
+00:08:02.240 --> 00:08:08.160
+these expression objects or expressions
+
+00:08:04.639 --> 00:08:10.720
+are ways to build more complex queries
+
+00:08:08.160 --> 00:08:12.960
+and more complex conditions it actually
+
+00:08:10.720 --> 00:08:15.440
+makes building complex queries and
+
+00:08:12.960 --> 00:08:17.680
+conditions more flexible and not that
+
+00:08:15.440 --> 00:08:20.479
+complex this add method here is
+
+00:08:17.680 --> 00:08:22.400
+responsible for building the dql if we
+
+00:08:20.479 --> 00:08:24.720
+inspect that method we see that it
+
+00:08:22.400 --> 00:08:27.680
+accepts three arguments dql part name
+
+00:08:24.720 --> 00:08:29.759
+dql apart and append flag the first
+
+00:08:27.680 --> 00:08:32.959
+argument dequeue a part name is the
+
+00:08:29.759 --> 00:08:35.360
+position or where the dql part has to be
+
+00:08:32.959 --> 00:08:37.919
+placed so as we saw in the select from
+
+00:08:35.360 --> 00:08:40.959
+and where it's just like a string where
+
+00:08:37.919 --> 00:08:43.599
+the dql part should go it can be select
+
+00:08:40.959 --> 00:08:45.680
+where from group by and so on the second
+
+00:08:43.599 --> 00:08:48.640
+argument is pretty obvious and it's the
+
+00:08:45.680 --> 00:08:50.880
+dql part it can be passed as a string as
+
+00:08:48.640 --> 00:08:53.440
+an array or an expression object the
+
+00:08:50.880 --> 00:08:56.080
+third argument is the optional append
+
+00:08:53.440 --> 00:08:58.640
+flag it basically decides if it should
+
+00:08:56.080 --> 00:09:01.120
+overwrite the previously defined items
+
+00:08:58.640 --> 00:09:03.440
+in the dql or not note that where and
+
+00:09:01.120 --> 00:09:06.240
+having parts always overwrite so this
+
+00:09:03.440 --> 00:09:08.720
+flag has no effect on those we can see
+
+00:09:06.240 --> 00:09:10.959
+that in the first part of this method it
+
+00:09:08.720 --> 00:09:13.360
+throws an exception if the append is set
+
+00:09:10.959 --> 00:09:15.360
+to true and the part name is either
+
+00:09:13.360 --> 00:09:17.120
+where or having so let's say that we
+
+00:09:15.360 --> 00:09:19.600
+wanted to build a query with the
+
+00:09:17.120 --> 00:09:21.839
+following where clause where amount is
+
+00:09:19.600 --> 00:09:25.600
+greater than some amount which is what
+
+00:09:21.839 --> 00:09:28.000
+we already have and status is equal to
+
+00:09:25.600 --> 00:09:30.720
+some status or created at is greater
+
+00:09:28.000 --> 00:09:32.959
+than or equal to some date and we'll put
+
+00:09:30.720 --> 00:09:35.440
+this in parenthesis so this is not that
+
+00:09:32.959 --> 00:09:37.120
+complex but let's try to build that with
+
+00:09:35.440 --> 00:09:39.120
+the query builder now you might think
+
+00:09:37.120 --> 00:09:41.120
+that calling where multiple times would
+
+00:09:39.120 --> 00:09:43.680
+append to the query and that's not going
+
+00:09:41.120 --> 00:09:45.600
+to work because ware always overwrites
+
+00:09:43.680 --> 00:09:49.200
+so if we set this to something like i
+
+00:09:45.600 --> 00:09:51.680
+status equals to some status this is
+
+00:09:49.200 --> 00:09:54.320
+going to overwrite this and if we
+
+00:09:51.680 --> 00:09:57.040
+actually echo the dql here and let's
+
+00:09:54.320 --> 00:09:59.360
+exit let's run the code we see that we
+
+00:09:57.040 --> 00:10:02.000
+only have a single where clause so we
+
+00:09:59.360 --> 00:10:04.320
+cannot use multiple where method calls
+
+00:10:02.000 --> 00:10:07.040
+in this way the other option is that
+
+00:10:04.320 --> 00:10:09.600
+doctrine actually has methods called end
+
+00:10:07.040 --> 00:10:12.720
+where and or where that we could try and
+
+00:10:09.600 --> 00:10:14.880
+use so for example we could do end where
+
+00:10:12.720 --> 00:10:17.200
+in this case and let's run the code and
+
+00:10:14.880 --> 00:10:20.240
+sure enough now we have that end now
+
+00:10:17.200 --> 00:10:23.279
+let's add orwear here and we'll do i
+
+00:10:20.240 --> 00:10:25.120
+created at greater than or equal to some
+
+00:10:23.279 --> 00:10:28.240
+date and we also need to set the
+
+00:10:25.120 --> 00:10:31.040
+parameters so we'll set the status to
+
+00:10:28.240 --> 00:10:33.680
+invoice status paid and then we'll set
+
+00:10:31.040 --> 00:10:35.920
+the date to march 25th let's run the
+
+00:10:33.680 --> 00:10:38.560
+code again and this is the where that it
+
+00:10:35.920 --> 00:10:41.040
+generated i'm going to copy this and put
+
+00:10:38.560 --> 00:10:43.600
+it right here so we can compare it as
+
+00:10:41.040 --> 00:10:45.519
+you can see it's not quite the same what
+
+00:10:43.600 --> 00:10:48.000
+we actually wanted we wanted the
+
+00:10:45.519 --> 00:10:50.240
+parentheses to be around the or
+
+00:10:48.000 --> 00:10:52.800
+condition here but instead it put the
+
+00:10:50.240 --> 00:10:55.600
+parentheses around the end condition so
+
+00:10:52.800 --> 00:10:58.160
+this and this are not the same query and
+
+00:10:55.600 --> 00:11:00.720
+it could cause some nasty bugs so to fix
+
+00:10:58.160 --> 00:11:02.880
+this and to generate this kind of query
+
+00:11:00.720 --> 00:11:05.920
+what we can do is that instead of using
+
+00:11:02.880 --> 00:11:08.399
+end where and or where here we can build
+
+00:11:05.920 --> 00:11:10.399
+our custom where expression so we're
+
+00:11:08.399 --> 00:11:12.560
+going to comment these two parts out
+
+00:11:10.399 --> 00:11:14.880
+here and instead of doing the where this
+
+00:11:12.560 --> 00:11:16.880
+way we're going to pass a custom
+
+00:11:14.880 --> 00:11:19.040
+expression we can build expressions by
+
+00:11:16.880 --> 00:11:22.079
+calling the method on the query builder
+
+00:11:19.040 --> 00:11:24.399
+so we'll do query builder expr and then
+
+00:11:22.079 --> 00:11:26.800
+if we do the autocomplete we see that it
+
+00:11:24.399 --> 00:11:29.600
+has bunch of helper methods that we
+
+00:11:26.800 --> 00:11:31.760
+could use to build our custom or complex
+
+00:11:29.600 --> 00:11:34.320
+expression for the first part we need
+
+00:11:31.760 --> 00:11:36.480
+the end so we'll do end x and this
+
+00:11:34.320 --> 00:11:39.040
+method accepts list of expressions as
+
+00:11:36.480 --> 00:11:41.920
+arguments so we need to build this part
+
+00:11:39.040 --> 00:11:43.920
+and these parts of the expression so
+
+00:11:41.920 --> 00:11:46.240
+we'll again try to build the expression
+
+00:11:43.920 --> 00:11:48.720
+and we'll do greater than and pass i
+
+00:11:46.240 --> 00:11:51.760
+amount as the first argument and the
+
+00:11:48.720 --> 00:11:54.079
+amount parameter as the second we can
+
+00:11:51.760 --> 00:11:56.399
+then put a comma and continue building
+
+00:11:54.079 --> 00:11:59.200
+our expression now we need to build this
+
+00:11:56.399 --> 00:12:01.839
+part as you can see this itself has an
+
+00:11:59.200 --> 00:12:03.760
+or condition here so we need to again do
+
+00:12:01.839 --> 00:12:06.800
+something similar like we did here but
+
+00:12:03.760 --> 00:12:10.399
+instead of index we need to call or x so
+
+00:12:06.800 --> 00:12:12.399
+we'll copy this put it here and do or x
+
+00:12:10.399 --> 00:12:15.040
+and within the parenthesis we need to
+
+00:12:12.399 --> 00:12:17.440
+now pass this condition and this so
+
+00:12:15.040 --> 00:12:19.279
+again we'll do something like this and
+
+00:12:17.440 --> 00:12:22.959
+instead of greater than it will be
+
+00:12:19.279 --> 00:12:25.600
+equals and i status equals some kind of
+
+00:12:22.959 --> 00:12:28.399
+status and for the second part it will
+
+00:12:25.600 --> 00:12:30.320
+be greater than or equal to so we'll do
+
+00:12:28.399 --> 00:12:32.320
+greater than or equal to and we'll
+
+00:12:30.320 --> 00:12:34.639
+change this to create it at and this to
+
+00:12:32.320 --> 00:12:36.800
+date now let's get rid of this and we
+
+00:12:34.639 --> 00:12:38.639
+also need to get the value here to pass
+
+00:12:36.800 --> 00:12:41.279
+for the status so let's open the
+
+00:12:38.639 --> 00:12:43.680
+terminal run the code and as you can see
+
+00:12:41.279 --> 00:12:46.320
+now the where clause looks correct we
+
+00:12:43.680 --> 00:12:48.639
+can copy this put it right under here
+
+00:12:46.320 --> 00:12:50.639
+and as you can see it is identical the
+
+00:12:48.639 --> 00:12:52.880
+only difference is that i use the column
+
+00:12:50.639 --> 00:12:54.800
+name here but here we have a property
+
+00:12:52.880 --> 00:12:57.440
+name because it's a dql now let's get
+
+00:12:54.800 --> 00:12:59.600
+rid of this and let's get rid of this
+
+00:12:57.440 --> 00:13:02.160
+and let's try to get the results i'm
+
+00:12:59.600 --> 00:13:04.160
+going to replace this to get result
+
+00:13:02.160 --> 00:13:07.120
+we'll get rid of the var dump let's
+
+00:13:04.160 --> 00:13:09.360
+uncomment this let's run the code and as
+
+00:13:07.120 --> 00:13:11.200
+you can see it works and we're getting a
+
+00:13:09.360 --> 00:13:14.240
+single invoice because that's the only
+
+00:13:11.200 --> 00:13:16.240
+invoice that qualifies for these checks
+
+00:13:14.240 --> 00:13:18.079
+if we open the invoices table here we
+
+00:13:16.240 --> 00:13:20.720
+see that we only have two invoices that
+
+00:13:18.079 --> 00:13:24.000
+are greater than 100 and out of both
+
+00:13:20.720 --> 00:13:26.000
+only one is paid and only one qualifies
+
+00:13:24.000 --> 00:13:29.040
+the date check if we change this to
+
+00:13:26.000 --> 00:13:31.519
+march 26 for example and update it and
+
+00:13:29.040 --> 00:13:33.920
+then we run the code we see that now
+
+00:13:31.519 --> 00:13:36.639
+we're getting two invoices so everything
+
+00:13:33.920 --> 00:13:39.040
+works as expected now this is very cool
+
+00:13:36.639 --> 00:13:41.199
+stuff right we could even build a custom
+
+00:13:39.040 --> 00:13:43.680
+query builder that wraps around the
+
+00:13:41.199 --> 00:13:46.320
+doctrines query builder and makes use of
+
+00:13:43.680 --> 00:13:48.560
+expressions to build up complex queries
+
+00:13:46.320 --> 00:13:50.880
+using fluent methods so that we don't
+
+00:13:48.560 --> 00:13:52.959
+have to write too much manual
+
+00:13:50.880 --> 00:13:55.839
+expressions like this let's do one more
+
+00:13:52.959 --> 00:13:58.079
+example where we select related items so
+
+00:13:55.839 --> 00:14:00.560
+we can call the join method here and as
+
+00:13:58.079 --> 00:14:02.160
+the first argument we need to pass in
+
+00:14:00.560 --> 00:14:04.480
+the name of the relation or the
+
+00:14:02.160 --> 00:14:07.360
+association if we inspect the invoice
+
+00:14:04.480 --> 00:14:10.240
+entity we see that the name is items so
+
+00:14:07.360 --> 00:14:12.720
+we can do i dot items and the second
+
+00:14:10.240 --> 00:14:14.639
+argument is the alias so we'll put it
+
+00:14:12.720 --> 00:14:17.440
+for now then within the select we can
+
+00:14:14.639 --> 00:14:19.360
+also select the items so we'll do it
+
+00:14:17.440 --> 00:14:21.600
+here and now it should select the
+
+00:14:19.360 --> 00:14:24.240
+invoice items as well so let's go down
+
+00:14:21.600 --> 00:14:26.399
+here and var dump the get array result
+
+00:14:24.240 --> 00:14:28.959
+and let's add the exit statement let's
+
+00:14:26.399 --> 00:14:31.360
+clear this out run the code and as you
+
+00:14:28.959 --> 00:14:33.760
+can see each invoice along with its
+
+00:14:31.360 --> 00:14:35.920
+properties it also contains the related
+
+00:14:33.760 --> 00:14:38.079
+properties called items which contains
+
+00:14:35.920 --> 00:14:40.560
+the properties of the invoice item
+
+00:14:38.079 --> 00:14:42.880
+entity if we wanted to select only some
+
+00:14:40.560 --> 00:14:45.120
+parts from the invoice items we could do
+
+00:14:42.880 --> 00:14:46.360
+that by specifying the properties here
+
+00:14:45.120 --> 00:14:48.880
+so we can do
+
+00:14:46.360 --> 00:14:51.199
+it.description for example let's run the
+
+00:14:48.880 --> 00:14:53.120
+code again and as you can see we're only
+
+00:14:51.199 --> 00:14:55.600
+getting the description now if we wanted
+
+00:14:53.120 --> 00:14:58.079
+to work with entities it would of course
+
+00:14:55.600 --> 00:15:00.079
+work as well so let's get rid of this
+
+00:14:58.079 --> 00:15:02.399
+here and then within the loop i'm going
+
+00:15:00.079 --> 00:15:04.639
+to paste in a little snippet to print
+
+00:15:02.399 --> 00:15:07.279
+some item information so as you can see
+
+00:15:04.639 --> 00:15:09.519
+we are iterating over each item and
+
+00:15:07.279 --> 00:15:12.000
+we're printing the description quantity
+
+00:15:09.519 --> 00:15:14.320
+and unit price let's open the terminal
+
+00:15:12.000 --> 00:15:17.040
+clear this out run the code and as you
+
+00:15:14.320 --> 00:15:19.519
+can see it works as expected in addition
+
+00:15:17.040 --> 00:15:22.160
+to query building abilities we can also
+
+00:15:19.519 --> 00:15:24.560
+call connection methods on entitymanager
+
+00:15:22.160 --> 00:15:26.720
+like begin transaction commit and
+
+00:15:24.560 --> 00:15:28.639
+rollback so for example if we scroll up
+
+00:15:26.720 --> 00:15:31.199
+here we can do something like entity
+
+00:15:28.639 --> 00:15:33.920
+manager get connection and then call
+
+00:15:31.199 --> 00:15:36.320
+begin transaction or transactional
+
+00:15:33.920 --> 00:15:38.079
+commit roll back and so on or we can
+
+00:15:36.320 --> 00:15:40.079
+call the transaction related methods
+
+00:15:38.079 --> 00:15:43.120
+directly on the entity manager so we can
+
+00:15:40.079 --> 00:15:45.759
+do begin transaction commit roll back or
+
+00:15:43.120 --> 00:15:48.079
+instead of transactional it will be wrap
+
+00:15:45.759 --> 00:15:50.000
+in transaction and wrap the block of
+
+00:15:48.079 --> 00:15:53.120
+code within the transaction we could
+
+00:15:50.000 --> 00:15:56.079
+also run native sql queries if we wanted
+
+00:15:53.120 --> 00:15:58.120
+to instead of building dql or writing
+
+00:15:56.079 --> 00:16:00.399
+raw dql so instead of calling
+
+00:15:58.120 --> 00:16:03.360
+createquerybuilder we can call a method
+
+00:16:00.399 --> 00:16:05.920
+called createnativequery and pass the
+
+00:16:03.360 --> 00:16:08.000
+sql string as the first argument and
+
+00:16:05.920 --> 00:16:09.839
+then pass the results at mapping as the
+
+00:16:08.000 --> 00:16:11.519
+second argument we're not going to have
+
+00:16:09.839 --> 00:16:14.399
+the time to cover everything that
+
+00:16:11.519 --> 00:16:16.399
+doctrine orm or dql has to offer like
+
+00:16:14.399 --> 00:16:18.800
+running update and delete queries
+
+00:16:16.399 --> 00:16:21.360
+caching repositories more complex
+
+00:16:18.800 --> 00:16:23.360
+queries and so on which is why i highly
+
+00:16:21.360 --> 00:16:25.839
+encourage and recommend you to check the
+
+00:16:23.360 --> 00:16:28.399
+documentation if you want to learn and
+
+00:16:25.839 --> 00:16:30.160
+know more about doctrine in general as
+
+00:16:28.399 --> 00:16:31.759
+always i'm going to leave the necessary
+
+00:16:30.160 --> 00:16:33.920
+links in the description the main
+
+00:16:31.759 --> 00:16:37.120
+purpose of covering doctrine in this
+
+00:16:33.920 --> 00:16:39.279
+series was to introduce you to orms and
+
+00:16:37.120 --> 00:16:41.519
+some of the high-level obstruction stuff
+
+00:16:39.279 --> 00:16:43.839
+that you come across in the frameworks
+
+00:16:41.519 --> 00:16:46.399
+if you wish to see a full tutorial or a
+
+00:16:43.839 --> 00:16:48.320
+course on doctrine drop a comment below
+
+00:16:46.399 --> 00:16:50.480
+and if there is enough demand i might
+
+00:16:48.320 --> 00:16:52.959
+add it to my list one thing that i do
+
+00:16:50.480 --> 00:16:55.279
+want to cover is the life cycle events
+
+00:16:52.959 --> 00:16:58.000
+life cycle events are basically events
+
+00:16:55.279 --> 00:17:00.079
+that trigger before or after something
+
+00:16:58.000 --> 00:17:02.320
+happens this something can be the state
+
+00:17:00.079 --> 00:17:04.559
+of an entity change for example an event
+
+00:17:02.320 --> 00:17:07.039
+can be triggered before persist after
+
+00:17:04.559 --> 00:17:09.439
+persist before and after remove or
+
+00:17:07.039 --> 00:17:12.160
+before and after flash and so on this
+
+00:17:09.439 --> 00:17:14.559
+allows us to hook into these events and
+
+00:17:12.160 --> 00:17:17.039
+provide custom listeners to do certain
+
+00:17:14.559 --> 00:17:19.679
+things doctrine 7 system is controlled
+
+00:17:17.039 --> 00:17:21.600
+by event manager class which is kind of
+
+00:17:19.679 --> 00:17:24.160
+similar to entity manager it's like a
+
+00:17:21.600 --> 00:17:26.000
+central point that controls events if we
+
+00:17:24.160 --> 00:17:28.240
+look at the documentation we can see
+
+00:17:26.000 --> 00:17:30.320
+that we can create custom event classes
+
+00:17:28.240 --> 00:17:32.320
+and dispatch them using the event
+
+00:17:30.320 --> 00:17:34.400
+manager if we scroll down a little bit
+
+00:17:32.320 --> 00:17:36.720
+more we see that we could register the
+
+00:17:34.400 --> 00:17:38.799
+event listeners and even subscribers
+
+00:17:36.720 --> 00:17:41.360
+these are the classes that basically get
+
+00:17:38.799 --> 00:17:43.280
+notified when certain events happen when
+
+00:17:41.360 --> 00:17:45.600
+it comes to entities there are some
+
+00:17:43.280 --> 00:17:48.480
+lifecycle callback methods that we can
+
+00:17:45.600 --> 00:17:50.559
+create as shown in the table here they
+
+00:17:48.480 --> 00:17:52.480
+are automatically dispatched whenever
+
+00:17:50.559 --> 00:17:54.799
+the certain events happen like
+
+00:17:52.480 --> 00:17:58.000
+pre-persist happens on initial persist
+
+00:17:54.799 --> 00:18:00.240
+call post persist triggers on flush and
+
+00:17:58.000 --> 00:18:02.320
+so on so let's open the invoice entity
+
+00:18:00.240 --> 00:18:04.640
+class and see how we can use the
+
+00:18:02.320 --> 00:18:07.120
+lifecycle methods we have this created
+
+00:18:04.640 --> 00:18:09.280
+at property that is mapped to create it
+
+00:18:07.120 --> 00:18:12.160
+at column in the table it's kind of like
+
+00:18:09.280 --> 00:18:14.880
+a timestamp where we want to set current
+
+00:18:12.160 --> 00:18:16.720
+date and time when invoice is created as
+
+00:18:14.880 --> 00:18:18.880
+you might remember in the last lesson we
+
+00:18:16.720 --> 00:18:20.799
+had this example where we were creating
+
+00:18:18.880 --> 00:18:23.360
+an invoice entity with the items and we
+
+00:18:20.799 --> 00:18:25.280
+were setting the created at property
+
+00:18:23.360 --> 00:18:27.280
+manually by calling this method here and
+
+00:18:25.280 --> 00:18:29.280
+we were setting it to the current date
+
+00:18:27.280 --> 00:18:31.840
+time now what if we wanted to automate
+
+00:18:29.280 --> 00:18:34.000
+this and not set this manually what if
+
+00:18:31.840 --> 00:18:36.799
+we just get rid of this and have the
+
+00:18:34.000 --> 00:18:39.360
+invoice automatically set the created at
+
+00:18:36.799 --> 00:18:42.080
+time right before it's created so if we
+
+00:18:39.360 --> 00:18:44.480
+go here we want to basically hook into
+
+00:18:42.080 --> 00:18:46.559
+one of the lifecycle methods called
+
+00:18:44.480 --> 00:18:49.280
+pre-persist so we can add some kind of
+
+00:18:46.559 --> 00:18:51.840
+method here called onpre persist and
+
+00:18:49.280 --> 00:18:54.160
+this method gets lifecycle event args as
+
+00:18:51.840 --> 00:18:56.559
+an argument and within here we're going
+
+00:18:54.160 --> 00:18:59.440
+to set the created at this way so we'll
+
+00:18:56.559 --> 00:19:02.400
+do this created at equals new date time
+
+00:18:59.440 --> 00:19:04.480
+now we can get rid of the set created at
+
+00:19:02.400 --> 00:19:06.799
+method because we no longer need that
+
+00:19:04.480 --> 00:19:09.600
+and we also need to add the attribute
+
+00:19:06.799 --> 00:19:12.080
+here that this triggers on pre
+
+00:19:09.600 --> 00:19:14.480
+so we'll add pre-persist attribute we
+
+00:19:12.080 --> 00:19:17.360
+also need to add an attribute to the
+
+00:19:14.480 --> 00:19:19.360
+entity class to market that it has life
+
+00:19:17.360 --> 00:19:21.520
+cycle callbacks so let's open the
+
+00:19:19.360 --> 00:19:23.600
+terminal now and let's test this out
+
+00:19:21.520 --> 00:19:26.559
+we'll run the code so let's open the
+
+00:19:23.600 --> 00:19:29.120
+invoices table refresh and sure enough
+
+00:19:26.559 --> 00:19:31.600
+the invoice was created and the created
+
+00:19:29.120 --> 00:19:33.280
+ad was automatically set so this is it
+
+00:19:31.600 --> 00:19:35.280
+for this lesson thank you so much for
+
+00:19:33.280 --> 00:19:37.280
+watching smash the like button if you
+
+00:19:35.280 --> 00:19:39.200
+enjoy my content and subscribe to the
+
+00:19:37.280 --> 00:19:41.039
+channel if you haven't already done so
+
+00:19:39.200 --> 00:19:43.120
+if you have any questions or feedback
+
+00:19:41.039 --> 00:19:47.320
+post the comments down below and as
+
+00:19:43.120 --> 00:19:47.320
+always i'll see you next time

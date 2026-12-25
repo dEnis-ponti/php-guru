@@ -1,0 +1,439 @@
+WEBVTT
+
+00:00:00.750 --> 00:00:05.250
+[Music]
+
+00:00:05.279 --> 00:00:08.240
+we've reached the end of the second
+
+00:00:07.040 --> 00:00:10.080
+section of the course
+
+00:00:08.240 --> 00:00:12.000
+congratulations and thank you for
+
+00:00:10.080 --> 00:00:13.679
+following along the series whether you
+
+00:00:12.000 --> 00:00:14.960
+started from the beginning or just
+
+00:00:13.679 --> 00:00:16.960
+watched a few videos
+
+00:00:14.960 --> 00:00:19.359
+it has surely been a long journey and
+
+00:00:16.960 --> 00:00:20.320
+we're not done yet because the section 3
+
+00:00:19.359 --> 00:00:22.000
+is yet to come
+
+00:00:20.320 --> 00:00:24.080
+let's do a quick review of what we've
+
+00:00:22.000 --> 00:00:26.000
+covered so far and then jump into a
+
+00:00:24.080 --> 00:00:27.680
+quick exercise review that i would like
+
+00:00:26.000 --> 00:00:29.519
+you to do if you're up for it
+
+00:00:27.680 --> 00:00:31.920
+in section 1 of the course we covered
+
+00:00:29.519 --> 00:00:33.600
+the basics of php which was beginner
+
+00:00:31.920 --> 00:00:35.680
+friendly there were a lot of topics that
+
+00:00:33.600 --> 00:00:37.280
+were covered in section 1 some of which
+
+00:00:35.680 --> 00:00:39.200
+you see on the screen right now
+
+00:00:37.280 --> 00:00:41.840
+and this section was mostly oriented
+
+00:00:39.200 --> 00:00:44.000
+towards procedural php but also it
+
+00:00:41.840 --> 00:00:44.879
+covered a lot of important topics in
+
+00:00:44.000 --> 00:00:46.879
+more detail
+
+00:00:44.879 --> 00:00:49.200
+in section 2 of the course we covered
+
+00:00:46.879 --> 00:00:52.079
+more advanced topics of php and moved
+
+00:00:49.200 --> 00:00:54.399
+from procedural to object-oriented php
+
+00:00:52.079 --> 00:00:56.399
+we covered installing php with docker
+
+00:00:54.399 --> 00:00:59.600
+objects classes and principles of
+
+00:00:56.399 --> 00:01:00.399
+oop magic methods psr composer and
+
+00:00:59.600 --> 00:01:03.039
+autoloading
+
+00:01:00.399 --> 00:01:04.000
+traits statics and late static binding
+
+00:01:03.039 --> 00:01:07.439
+super globals
+
+00:01:04.000 --> 00:01:07.920
+mvc mysql and pdo and so on so as you
+
+00:01:07.439 --> 00:01:10.080
+can see
+
+00:01:07.920 --> 00:01:12.080
+section 1 combined with section 2
+
+00:01:10.080 --> 00:01:14.159
+covered a lot of topics that should be
+
+00:01:12.080 --> 00:01:16.479
+enough for you to get started working
+
+00:01:14.159 --> 00:01:17.600
+with php there are of course more topics
+
+00:01:16.479 --> 00:01:19.040
+that we need to cover
+
+00:01:17.600 --> 00:01:20.960
+which will be covered in the third
+
+00:01:19.040 --> 00:01:21.600
+section of the course which will be more
+
+00:01:20.960 --> 00:01:23.680
+advanced
+
+00:01:21.600 --> 00:01:25.680
+topics and also the third section of the
+
+00:01:23.680 --> 00:01:27.920
+course will include the final projects
+
+00:01:25.680 --> 00:01:29.680
+that we're going to work on together now
+
+00:01:27.920 --> 00:01:31.439
+let's talk about the exercise
+
+00:01:29.680 --> 00:01:33.439
+in the end of the first section we did a
+
+00:01:31.439 --> 00:01:34.479
+mini exercise where we wrote a small
+
+00:01:33.439 --> 00:01:37.119
+part of the project
+
+00:01:34.479 --> 00:01:38.479
+in procedural php the link to that video
+
+00:01:37.119 --> 00:01:40.079
+is in the description if you don't
+
+00:01:38.479 --> 00:01:41.200
+remember or haven't watched it
+
+00:01:40.079 --> 00:01:43.200
+now that we've covered the
+
+00:01:41.200 --> 00:01:45.360
+object-oriented programming as well as
+
+00:01:43.200 --> 00:01:47.920
+databases we can do the same exercise
+
+00:01:45.360 --> 00:01:50.479
+using object-oriented php the difference
+
+00:01:47.920 --> 00:01:52.720
+is that i won't be doing that instead i
+
+00:01:50.479 --> 00:01:54.479
+want you to do it as an exercise because
+
+00:01:52.720 --> 00:01:56.719
+a lot of you have asked me to make
+
+00:01:54.479 --> 00:01:58.479
+exercises for the videos so i think this
+
+00:01:56.719 --> 00:02:00.320
+is a great opportunity for you to
+
+00:01:58.479 --> 00:02:02.320
+practice what you learned so far
+
+00:02:00.320 --> 00:02:04.479
+in both the first and second sections of
+
+00:02:02.320 --> 00:02:06.320
+the course if you get stuck somewhere or
+
+00:02:04.479 --> 00:02:08.000
+you have any questions please let me
+
+00:02:06.320 --> 00:02:09.920
+know i'll be happy to help you can
+
+00:02:08.000 --> 00:02:11.599
+find my email address in the channel
+
+00:02:09.920 --> 00:02:13.599
+page you can send me a message on
+
+00:02:11.599 --> 00:02:14.000
+twitter or simply post a comment down
+
+00:02:13.599 --> 00:02:16.000
+below
+
+00:02:14.000 --> 00:02:17.920
+the link to the exercise repository is
+
+00:02:16.000 --> 00:02:20.000
+also in the description so check it out
+
+00:02:17.920 --> 00:02:22.480
+so the goal of this exercise is to let
+
+00:02:20.000 --> 00:02:22.959
+the user upload the csv file that will
+
+00:02:22.480 --> 00:02:24.879
+contain
+
+00:02:22.959 --> 00:02:26.800
+list of transactions and you need to
+
+00:02:24.879 --> 00:02:28.800
+import these transactions into a
+
+00:02:26.800 --> 00:02:31.280
+transactions table and then display the
+
+00:02:28.800 --> 00:02:33.040
+transactions in this format as displayed
+
+00:02:31.280 --> 00:02:35.200
+on the screenshot right here so it's the
+
+00:02:33.040 --> 00:02:36.800
+same exercise as in the first section of
+
+00:02:35.200 --> 00:02:37.599
+the course the difference is that we're
+
+00:02:36.800 --> 00:02:39.599
+doing it now
+
+00:02:37.599 --> 00:02:42.000
+using object oriented programming and
+
+00:02:39.599 --> 00:02:42.480
+we're also letting the user upload the
+
+00:02:42.000 --> 00:02:44.000
+file
+
+00:02:42.480 --> 00:02:45.440
+instead of reading the files from the
+
+00:02:44.000 --> 00:02:47.200
+directory you can read through the
+
+00:02:45.440 --> 00:02:48.959
+instructions on your own and if you have
+
+00:02:47.200 --> 00:02:51.200
+any questions please let me know
+
+00:02:48.959 --> 00:02:52.319
+i am providing you some sort of skeleton
+
+00:02:51.200 --> 00:02:54.400
+to get you started
+
+00:02:52.319 --> 00:02:56.400
+and to kind of get you working with this
+
+00:02:54.400 --> 00:02:58.080
+so you don't have to worry about the ui
+
+00:02:56.400 --> 00:03:00.800
+and you don't have to worry about the
+
+00:02:58.080 --> 00:03:03.040
+basic setup of mvc i've already set that
+
+00:03:00.800 --> 00:03:05.360
+up for you so you just need to kind of
+
+00:03:03.040 --> 00:03:07.760
+build the functionality however if you
+
+00:03:05.360 --> 00:03:09.200
+want to you can build the entire mvc
+
+00:03:07.760 --> 00:03:11.120
+structure from scratch
+
+00:03:09.200 --> 00:03:12.720
+that way you can practice more but if
+
+00:03:11.120 --> 00:03:14.239
+you don't want to you don't have to you
+
+00:03:12.720 --> 00:03:16.319
+can just use the skeleton that i
+
+00:03:14.239 --> 00:03:17.680
+provided i'm also providing the docker
+
+00:03:16.319 --> 00:03:19.760
+directory that contains the
+
+00:03:17.680 --> 00:03:21.680
+configuration and docker file and docker
+
+00:03:19.760 --> 00:03:22.159
+compose to get this project up and
+
+00:03:21.680 --> 00:03:23.920
+running
+
+00:03:22.159 --> 00:03:25.519
+if you're not using docker and you're
+
+00:03:23.920 --> 00:03:27.280
+using something like xampp that's
+
+00:03:25.519 --> 00:03:29.440
+perfectly fine but if you're using
+
+00:03:27.280 --> 00:03:31.120
+docker you can use this docker file
+
+00:03:29.440 --> 00:03:33.599
+and it should work you may need to make
+
+00:03:31.120 --> 00:03:35.599
+few adjustments depending on what os you
+
+00:03:33.599 --> 00:03:36.080
+are on but it should work for the most
+
+00:03:35.599 --> 00:03:38.159
+part
+
+00:03:36.080 --> 00:03:40.480
+so please try it out you can submit the
+
+00:03:38.159 --> 00:03:42.400
+pr directly in the github and i can
+
+00:03:40.480 --> 00:03:44.640
+review it and provide the feedback you
+
+00:03:42.400 --> 00:03:46.640
+can also just work on it on a separate
+
+00:03:44.640 --> 00:03:48.560
+repository and post a link to the
+
+00:03:46.640 --> 00:03:49.599
+repository in the comments or send me
+
+00:03:48.560 --> 00:03:51.840
+the link directly
+
+00:03:49.599 --> 00:03:54.400
+please note that this code is within a
+
+00:03:51.840 --> 00:03:56.480
+branch of 2.33 and this number
+
+00:03:54.400 --> 00:03:57.680
+corresponds to the number on the video
+
+00:03:56.480 --> 00:04:00.400
+and the video that you're currently
+
+00:03:57.680 --> 00:04:02.799
+watching is 2.33 and therefore the
+
+00:04:00.400 --> 00:04:04.720
+exercise is within the 2.33
+
+00:04:02.799 --> 00:04:07.040
+branch so just make sure that you're
+
+00:04:04.720 --> 00:04:08.799
+working with the 2.33 branch
+
+00:04:07.040 --> 00:04:10.720
+so i think this is it for this lesson
+
+00:04:08.799 --> 00:04:12.640
+and for the second section of the course
+
+00:04:10.720 --> 00:04:14.480
+i may add videos later to the second
+
+00:04:12.640 --> 00:04:16.079
+section if i feel like i've missed
+
+00:04:14.480 --> 00:04:18.400
+something or i may need to make a
+
+00:04:16.079 --> 00:04:20.239
+follow-up video or adjustments and so on
+
+00:04:18.400 --> 00:04:22.400
+we're going to start the third section
+
+00:04:20.239 --> 00:04:24.000
+of the course very soon so stay tuned
+
+00:04:22.400 --> 00:04:26.080
+for that thank you so much for watching
+
+00:04:24.000 --> 00:04:28.000
+my tutorials if you enjoy and find my
+
+00:04:26.080 --> 00:04:29.840
+lessons helpful and would like to help
+
+00:04:28.000 --> 00:04:31.759
+out and support please hit the like
+
+00:04:29.840 --> 00:04:33.840
+button post feedback in the comments and
+
+00:04:31.759 --> 00:04:38.240
+subscribe if you haven't subscribed yet
+
+00:04:33.840 --> 00:04:38.240
+thanks again and i'll see you next time

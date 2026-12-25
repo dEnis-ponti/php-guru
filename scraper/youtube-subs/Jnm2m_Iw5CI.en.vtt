@@ -1,0 +1,1144 @@
+WEBVTT
+
+00:00:00.760 --> 00:00:05.200
+[Music]
+
+00:00:05.440 --> 00:00:08.720
+serialization is simply a process of
+
+00:00:07.520 --> 00:00:10.559
+converting a value
+
+00:00:08.720 --> 00:00:12.799
+in a string form you can serialize
+
+00:00:10.559 --> 00:00:15.519
+pretty much any value that can be stored
+
+00:00:12.799 --> 00:00:16.160
+in php including objects but you cannot
+
+00:00:15.519 --> 00:00:18.480
+serialize
+
+00:00:16.160 --> 00:00:20.560
+resource types or closures as well as
+
+00:00:18.480 --> 00:00:22.400
+some of the built-in php objects
+
+00:00:20.560 --> 00:00:23.840
+for example let's serialize some values
+
+00:00:22.400 --> 00:00:24.560
+and see what we get so we're going to
+
+00:00:23.840 --> 00:00:26.880
+echo out
+
+00:00:24.560 --> 00:00:28.880
+the value of the serialize function and
+
+00:00:26.880 --> 00:00:30.400
+we'll serialize the boolean true then
+
+00:00:28.880 --> 00:00:33.040
+we'll also serialize
+
+00:00:30.400 --> 00:00:34.000
+integer let's serialize float let's
+
+00:00:33.040 --> 00:00:36.239
+serialize
+
+00:00:34.000 --> 00:00:37.920
+some string also let's serialize some
+
+00:00:36.239 --> 00:00:40.320
+array and serialize some
+
+00:00:37.920 --> 00:00:41.600
+associative array let's run the code and
+
+00:00:40.320 --> 00:00:42.640
+we see that we get the string
+
+00:00:41.600 --> 00:00:45.440
+representation
+
+00:00:42.640 --> 00:00:47.680
+of those values once value is serialized
+
+00:00:45.440 --> 00:00:49.760
+we can then use unserialized function to
+
+00:00:47.680 --> 00:00:51.280
+unserialize the string back into its
+
+00:00:49.760 --> 00:00:53.280
+original form so i'm going to
+
+00:00:51.280 --> 00:00:53.760
+unserialize this array right here as an
+
+00:00:53.280 --> 00:00:55.440
+example
+
+00:00:53.760 --> 00:00:57.840
+so right after serialize i'm going to
+
+00:00:55.440 --> 00:00:59.760
+simply use unserialize and let's remove
+
+00:00:57.840 --> 00:01:00.879
+that and let's simply bar dump this so
+
+00:00:59.760 --> 00:01:02.559
+we can see what it is
+
+00:01:00.879 --> 00:01:04.400
+and let's clear this out and run the
+
+00:01:02.559 --> 00:01:04.799
+code and we see that we get the array
+
+00:01:04.400 --> 00:01:07.360
+back
+
+00:01:04.799 --> 00:01:09.920
+serialization can be useful to pass php
+
+00:01:07.360 --> 00:01:11.680
+values around or save them for later use
+
+00:01:09.920 --> 00:01:12.560
+in the database for example or store
+
+00:01:11.680 --> 00:01:14.880
+them somewhere else
+
+00:01:12.560 --> 00:01:17.200
+when serializing objects however it will
+
+00:01:14.880 --> 00:01:19.280
+serialize its properties and values as
+
+00:01:17.200 --> 00:01:21.040
+well as the class name but it will not
+
+00:01:19.280 --> 00:01:23.360
+serialize the methods so if you
+
+00:01:21.040 --> 00:01:25.119
+serialize an object of a class and store
+
+00:01:23.360 --> 00:01:25.680
+it somewhere like in a database or
+
+00:01:25.119 --> 00:01:27.759
+another
+
+00:01:25.680 --> 00:01:29.680
+storage for later use you need to make
+
+00:01:27.759 --> 00:01:31.439
+sure that the class definition exists as
+
+00:01:29.680 --> 00:01:33.280
+well as the methods that it needs
+
+00:01:31.439 --> 00:01:35.360
+once you actually unserialize that
+
+00:01:33.280 --> 00:01:37.119
+string otherwise you will get errors for
+
+00:01:35.360 --> 00:01:38.720
+example let's serialize the invoice
+
+00:01:37.119 --> 00:01:40.640
+object here and let's see what we get
+
+00:01:38.720 --> 00:01:41.360
+and we get the string representation of
+
+00:01:40.640 --> 00:01:43.680
+the object
+
+00:01:41.360 --> 00:01:45.520
+notice that the class name is prefixed
+
+00:01:43.680 --> 00:01:47.360
+in front of the property name here
+
+00:01:45.520 --> 00:01:49.119
+that's because the property is set to
+
+00:01:47.360 --> 00:01:50.799
+private and the private properties will
+
+00:01:49.119 --> 00:01:52.880
+get the class name prefixed
+
+00:01:50.799 --> 00:01:54.159
+if we change the property from private
+
+00:01:52.880 --> 00:01:56.000
+to protected
+
+00:01:54.159 --> 00:01:58.240
+then instead of the class name it will
+
+00:01:56.000 --> 00:01:58.640
+prefix asterisk so if we run the code
+
+00:01:58.240 --> 00:02:00.640
+again
+
+00:01:58.640 --> 00:02:02.719
+we see that it's prefixed with asterisk
+
+00:02:00.640 --> 00:02:05.119
+if we change this to public then nothing
+
+00:02:02.719 --> 00:02:07.119
+will be prefixed we can then unserialize
+
+00:02:05.119 --> 00:02:08.000
+this value directly let's say that we
+
+00:02:07.119 --> 00:02:09.520
+save this somewhere
+
+00:02:08.000 --> 00:02:11.680
+like in the database and then later we
+
+00:02:09.520 --> 00:02:13.920
+wanted to unserialize it we can simply
+
+00:02:11.680 --> 00:02:14.480
+try to unserialize that value and var
+
+00:02:13.920 --> 00:02:16.239
+dump it
+
+00:02:14.480 --> 00:02:17.520
+and see what we get so we'll clear this
+
+00:02:16.239 --> 00:02:19.520
+out and run the code
+
+00:02:17.520 --> 00:02:20.560
+and we see that we get the object back
+
+00:02:19.520 --> 00:02:22.959
+with the correct
+
+00:02:20.560 --> 00:02:23.840
+id which was saved right here something
+
+00:02:22.959 --> 00:02:26.080
+to note here
+
+00:02:23.840 --> 00:02:28.319
+is that when you unserialize an object
+
+00:02:26.080 --> 00:02:30.480
+it actually creates a new object which
+
+00:02:28.319 --> 00:02:32.720
+means that it will not point to the same
+
+00:02:30.480 --> 00:02:33.200
+location in the memory as the original
+
+00:02:32.720 --> 00:02:35.120
+object
+
+00:02:33.200 --> 00:02:37.599
+for example instead of doing this let's
+
+00:02:35.120 --> 00:02:38.080
+simply serialize the invoice object
+
+00:02:37.599 --> 00:02:39.840
+again
+
+00:02:38.080 --> 00:02:42.239
+and then unserialize it into another
+
+00:02:39.840 --> 00:02:45.200
+variable called invoice2 and var dump
+
+00:02:42.239 --> 00:02:46.000
+both invoice and invoice2 as well as
+
+00:02:45.200 --> 00:02:47.840
+let's compare
+
+00:02:46.000 --> 00:02:49.040
+invoice and invoice to using the
+
+00:02:47.840 --> 00:02:51.360
+identity operator
+
+00:02:49.040 --> 00:02:52.080
+let's clear this out run the code and we
+
+00:02:51.360 --> 00:02:54.319
+see that
+
+00:02:52.080 --> 00:02:55.200
+even though the properties and values
+
+00:02:54.319 --> 00:02:57.680
+are the same
+
+00:02:55.200 --> 00:02:59.519
+the id of the invoice is same for the
+
+00:02:57.680 --> 00:03:01.920
+both original invoice and the
+
+00:02:59.519 --> 00:03:02.400
+unserialized invoice the invoice object
+
+00:03:01.920 --> 00:03:04.080
+itself
+
+00:03:02.400 --> 00:03:05.920
+is different right this is number three
+
+00:03:04.080 --> 00:03:07.519
+this is number two and the identity
+
+00:03:05.920 --> 00:03:09.440
+operator returns false
+
+00:03:07.519 --> 00:03:11.440
+if you compared using the comparison
+
+00:03:09.440 --> 00:03:13.519
+operator which is double equal sign then
+
+00:03:11.440 --> 00:03:15.599
+it would return true and it returns true
+
+00:03:13.519 --> 00:03:16.080
+again because the property values are
+
+00:03:15.599 --> 00:03:18.000
+same
+
+00:03:16.080 --> 00:03:20.239
+but these are two different objects
+
+00:03:18.000 --> 00:03:22.159
+that's why the identity operator returns
+
+00:03:20.239 --> 00:03:24.560
+false and we talked about how this works
+
+00:03:22.159 --> 00:03:26.799
+in lesson 2.16 so as you can see we've
+
+00:03:24.560 --> 00:03:29.280
+discovered yet another way to create a
+
+00:03:26.799 --> 00:03:29.760
+new object or kind of clone or copy an
+
+00:03:29.280 --> 00:03:31.360
+object
+
+00:03:29.760 --> 00:03:33.200
+the clone keyword which we covered in
+
+00:03:31.360 --> 00:03:34.080
+the last lesson to create copies of
+
+00:03:33.200 --> 00:03:36.319
+objects does
+
+00:03:34.080 --> 00:03:38.319
+shallow copying creating objects using
+
+00:03:36.319 --> 00:03:39.760
+serialize and unserialized does deep
+
+00:03:38.319 --> 00:03:41.920
+cupping so you might see
+
+00:03:39.760 --> 00:03:44.400
+serialized and unserialized functions be
+
+00:03:41.920 --> 00:03:46.480
+used to do deep copying or deep cloning
+
+00:03:44.400 --> 00:03:48.560
+of objects though it is not that common
+
+00:03:46.480 --> 00:03:50.879
+and i might make a separate lesson about
+
+00:03:48.560 --> 00:03:52.959
+shallow versus deep cloning and copying
+
+00:03:50.879 --> 00:03:54.000
+if there is enough demand for it so let
+
+00:03:52.959 --> 00:03:56.159
+me know in the comments
+
+00:03:54.000 --> 00:03:58.159
+also please note that you should never
+
+00:03:56.159 --> 00:04:00.239
+ever pass untrusted data
+
+00:03:58.159 --> 00:04:02.720
+in unserialized function this can be
+
+00:04:00.239 --> 00:04:04.959
+exploited and unintended code can be
+
+00:04:02.720 --> 00:04:07.519
+loaded and executed when the object is
+
+00:04:04.959 --> 00:04:09.599
+reinitialized during unserialization if
+
+00:04:07.519 --> 00:04:12.080
+for whatever reason the string cannot be
+
+00:04:09.599 --> 00:04:14.000
+unserialized it will return false and it
+
+00:04:12.080 --> 00:04:16.160
+will issue a notice error for
+
+00:04:14.000 --> 00:04:17.120
+example if we try to unserialize this
+
+00:04:16.160 --> 00:04:19.280
+string again
+
+00:04:17.120 --> 00:04:21.280
+and we've our dumped it this works right
+
+00:04:19.280 --> 00:04:23.440
+but if we made a mistake or maybe this
+
+00:04:21.280 --> 00:04:24.720
+got corrupted maybe it's just an invalid
+
+00:04:23.440 --> 00:04:26.720
+string or something like that for
+
+00:04:24.720 --> 00:04:28.560
+example we remove this curly brace from
+
+00:04:26.720 --> 00:04:30.880
+here and run the code we will get that
+
+00:04:28.560 --> 00:04:33.199
+notice and it will return boolean false
+
+00:04:30.880 --> 00:04:35.520
+now something to note about this is that
+
+00:04:33.199 --> 00:04:37.199
+if you serialize the actual boolean
+
+00:04:35.520 --> 00:04:39.120
+false it will also return
+
+00:04:37.199 --> 00:04:40.960
+false when you unserialize it which can
+
+00:04:39.120 --> 00:04:41.520
+cause some problems for example let's
+
+00:04:40.960 --> 00:04:44.720
+say that
+
+00:04:41.520 --> 00:04:46.560
+we have string equals to serialize
+
+00:04:44.720 --> 00:04:48.479
+false and let's get rid of this and
+
+00:04:46.560 --> 00:04:50.639
+let's clear the code and run that and we
+
+00:04:48.479 --> 00:04:52.320
+see that it returns boolean false so in
+
+00:04:50.639 --> 00:04:54.800
+this case you're not sure
+
+00:04:52.320 --> 00:04:56.720
+if the unserialization has failed or if
+
+00:04:54.800 --> 00:04:58.240
+it was successful if you had the boolean
+
+00:04:56.720 --> 00:05:00.000
+fall serialized before
+
+00:04:58.240 --> 00:05:02.720
+you can solve this by simply comparing
+
+00:05:00.000 --> 00:05:04.400
+the string to the serialized false value
+
+00:05:02.720 --> 00:05:06.080
+and if they're equal then everything is
+
+00:05:04.400 --> 00:05:07.680
+fine another way you can solve this is
+
+00:05:06.080 --> 00:05:10.000
+by using error handling to
+
+00:05:07.680 --> 00:05:11.280
+catch the e-notice error and then handle
+
+00:05:10.000 --> 00:05:12.720
+that in a specific way
+
+00:05:11.280 --> 00:05:15.199
+all right let's move on and talk about
+
+00:05:12.720 --> 00:05:17.120
+the serialization related magic methods
+
+00:05:15.199 --> 00:05:19.039
+let's say that we wanted to change the
+
+00:05:17.120 --> 00:05:20.960
+way objects are serialized or
+
+00:05:19.039 --> 00:05:23.280
+unserialized for example let's say that
+
+00:05:20.960 --> 00:05:25.120
+in invoice class we had more properties
+
+00:05:23.280 --> 00:05:28.160
+like amount
+
+00:05:25.120 --> 00:05:30.240
+description and maybe credit card number
+
+00:05:28.160 --> 00:05:30.720
+now in some cases maybe you don't want
+
+00:05:30.240 --> 00:05:32.560
+to
+
+00:05:30.720 --> 00:05:34.720
+serialize the credit card number when
+
+00:05:32.560 --> 00:05:36.880
+you're serializing the object or invoice
+
+00:05:34.720 --> 00:05:38.000
+maybe you want to encrypt this and then
+
+00:05:36.880 --> 00:05:39.520
+when you unserialize
+
+00:05:38.000 --> 00:05:41.199
+it you want to decrypt it there are a
+
+00:05:39.520 --> 00:05:43.600
+couple of ways we can do that
+
+00:05:41.199 --> 00:05:45.199
+one way is by simply implementing the
+
+00:05:43.600 --> 00:05:47.039
+serializable interface
+
+00:05:45.199 --> 00:05:48.240
+and then implement the serialized and
+
+00:05:47.039 --> 00:05:50.639
+unserialized methods
+
+00:05:48.240 --> 00:05:53.120
+however the serializable interface will
+
+00:05:50.639 --> 00:05:55.440
+be deprecated in php 8.1
+
+00:05:53.120 --> 00:05:57.280
+and it will be removed in php9 so i'm
+
+00:05:55.440 --> 00:05:58.960
+not going to go into a lot of detail on
+
+00:05:57.280 --> 00:06:00.880
+how this works because it won't make a
+
+00:05:58.960 --> 00:06:02.319
+difference it will be removed eventually
+
+00:06:00.880 --> 00:06:04.240
+and instead we'll talk about the magic
+
+00:06:02.319 --> 00:06:05.199
+methods that can be used to achieve the
+
+00:06:04.240 --> 00:06:07.120
+same thing that
+
+00:06:05.199 --> 00:06:09.120
+this interface was providing let's get
+
+00:06:07.120 --> 00:06:10.880
+rid of the serializable interface as
+
+00:06:09.120 --> 00:06:12.960
+well as the related methods and let's
+
+00:06:10.880 --> 00:06:15.039
+promote these properties so that we can
+
+00:06:12.960 --> 00:06:16.960
+accept arguments in the constructor we
+
+00:06:15.039 --> 00:06:17.919
+have four magic methods related to
+
+00:06:16.960 --> 00:06:20.000
+serialization
+
+00:06:17.919 --> 00:06:22.240
+these are slip wake up serialize and
+
+00:06:20.000 --> 00:06:23.120
+unserious let's talk about the sleep and
+
+00:06:22.240 --> 00:06:25.120
+wake up first
+
+00:06:23.120 --> 00:06:27.360
+the sleep magic method is called before
+
+00:06:25.120 --> 00:06:29.199
+the serialization happens and wake up is
+
+00:06:27.360 --> 00:06:31.360
+called after the object has been
+
+00:06:29.199 --> 00:06:32.759
+unserialized so sleep magic method can
+
+00:06:31.360 --> 00:06:35.199
+be used to hook into the
+
+00:06:32.759 --> 00:06:36.880
+pre-serialization event to perform some
+
+00:06:35.199 --> 00:06:38.639
+cleanup where you specify
+
+00:06:36.880 --> 00:06:40.720
+exactly which properties you want to
+
+00:06:38.639 --> 00:06:42.319
+serialize the sleep method returns an
+
+00:06:40.720 --> 00:06:44.240
+array containing the names of the
+
+00:06:42.319 --> 00:06:46.080
+properties that you want to serialize
+
+00:06:44.240 --> 00:06:48.160
+so for example if we only wanted to
+
+00:06:46.080 --> 00:06:50.240
+serialize the id and amount we would
+
+00:06:48.160 --> 00:06:51.120
+just return an array of the names of
+
+00:06:50.240 --> 00:06:53.120
+those properties
+
+00:06:51.120 --> 00:06:55.280
+id and amount and when the object is
+
+00:06:53.120 --> 00:06:57.360
+serialized it would only serialize those
+
+00:06:55.280 --> 00:06:59.919
+properties as mentioned before when you
+
+00:06:57.360 --> 00:07:02.160
+serialize objects it will not serialize
+
+00:06:59.919 --> 00:07:03.840
+any resources like open database
+
+00:07:02.160 --> 00:07:06.319
+connections or something like that or
+
+00:07:03.840 --> 00:07:08.319
+maybe you have a complex object that has
+
+00:07:06.319 --> 00:07:10.800
+a lot of dependencies in that case the
+
+00:07:08.319 --> 00:07:13.199
+wake up magic method can be used to
+
+00:07:10.800 --> 00:07:15.440
+restore those connections and restore
+
+00:07:13.199 --> 00:07:17.599
+those resources or those dependencies
+
+00:07:15.440 --> 00:07:19.680
+when the object is unserialized that may
+
+00:07:17.599 --> 00:07:21.360
+have been lost during the serialization
+
+00:07:19.680 --> 00:07:24.000
+let's test this out let's go back to
+
+00:07:21.360 --> 00:07:25.360
+index.php and pass in some values in the
+
+00:07:24.000 --> 00:07:28.400
+constructor so we'll pass
+
+00:07:25.360 --> 00:07:29.280
+in 25 as the amount invoice 1 is a
+
+00:07:28.400 --> 00:07:30.960
+description
+
+00:07:29.280 --> 00:07:32.960
+and let's pass some fake credit card
+
+00:07:30.960 --> 00:07:35.360
+number now let's serialize the
+
+00:07:32.960 --> 00:07:36.639
+invoice and store it into a variable and
+
+00:07:35.360 --> 00:07:39.280
+let's echo that out
+
+00:07:36.639 --> 00:07:40.639
+and run the code and we see that it only
+
+00:07:39.280 --> 00:07:42.800
+serialized the id
+
+00:07:40.639 --> 00:07:43.759
+and amount properties and nothing else
+
+00:07:42.800 --> 00:07:45.440
+pretty cool right
+
+00:07:43.759 --> 00:07:47.440
+let's move on to the serialize and
+
+00:07:45.440 --> 00:07:49.520
+unserialized magic methods which were
+
+00:07:47.440 --> 00:07:51.440
+added in php 7.4
+
+00:07:49.520 --> 00:07:53.599
+the serialized and unserialized magic
+
+00:07:51.440 --> 00:07:55.360
+methods solve some of the limitations
+
+00:07:53.599 --> 00:07:57.440
+and problems that come with the slip and
+
+00:07:55.360 --> 00:07:58.879
+wake up magic methods as well as the
+
+00:07:57.440 --> 00:08:00.720
+serializable interface
+
+00:07:58.879 --> 00:08:02.400
+so you can think of the serialize and
+
+00:08:00.720 --> 00:08:03.280
+unserialized magic methods as a
+
+00:08:02.400 --> 00:08:05.440
+combination
+
+00:08:03.280 --> 00:08:07.440
+of sleep wake up and serializable
+
+00:08:05.440 --> 00:08:09.440
+interface the serialized magic method
+
+00:08:07.440 --> 00:08:11.199
+gets called prior to the serialization
+
+00:08:09.440 --> 00:08:13.039
+just like the sleep magic method
+
+00:08:11.199 --> 00:08:14.560
+and it also returns an array the
+
+00:08:13.039 --> 00:08:16.639
+difference between the sleep
+
+00:08:14.560 --> 00:08:18.080
+and the serialize is that the sleep
+
+00:08:16.639 --> 00:08:19.919
+method must return
+
+00:08:18.080 --> 00:08:22.319
+the names of the properties that should
+
+00:08:19.919 --> 00:08:23.919
+be serialized while the serialize magic
+
+00:08:22.319 --> 00:08:25.680
+method must return an array that
+
+00:08:23.919 --> 00:08:27.919
+represents the object and it can be an
+
+00:08:25.680 --> 00:08:30.000
+associative array of key value pairs and
+
+00:08:27.919 --> 00:08:31.919
+can contain additional information
+
+00:08:30.000 --> 00:08:33.440
+other than the current properties so
+
+00:08:31.919 --> 00:08:35.039
+you're not limited to just the
+
+00:08:33.440 --> 00:08:35.839
+properties like you're limited in the
+
+00:08:35.039 --> 00:08:37.919
+sleep method
+
+00:08:35.839 --> 00:08:39.919
+you have the full control over how your
+
+00:08:37.919 --> 00:08:41.680
+object is serialized so for example
+
+00:08:39.919 --> 00:08:44.000
+let's return the properties that we want
+
+00:08:41.680 --> 00:08:46.080
+to serialize as well as the encode the
+
+00:08:44.000 --> 00:08:47.760
+credit card number so in here we can
+
+00:08:46.080 --> 00:08:49.600
+simply return an array and let's say
+
+00:08:47.760 --> 00:08:51.440
+that we want to serialize an id
+
+00:08:49.600 --> 00:08:53.200
+which is just the value of the property
+
+00:08:51.440 --> 00:08:55.680
+id and then we want to serialize the
+
+00:08:53.200 --> 00:08:57.600
+amount and let's serialize description
+
+00:08:55.680 --> 00:09:00.000
+and let's serialize the credit card
+
+00:08:57.600 --> 00:09:01.600
+number but maybe we want to encrypt it
+
+00:09:00.000 --> 00:09:04.480
+but i'm not going to actually encrypt
+
+00:09:01.600 --> 00:09:07.040
+this i'm going to use base64 encoding
+
+00:09:04.480 --> 00:09:08.880
+which i know is not the encryption but i
+
+00:09:07.040 --> 00:09:10.640
+just want to keep things very simple so
+
+00:09:08.880 --> 00:09:12.560
+i'm going to use base64
+
+00:09:10.640 --> 00:09:13.760
+encode if you were actually encrypting
+
+00:09:12.560 --> 00:09:15.440
+something you would use different
+
+00:09:13.760 --> 00:09:17.360
+functions to do the encryption and we
+
+00:09:15.440 --> 00:09:19.040
+can cover that later in the course so
+
+00:09:17.360 --> 00:09:21.519
+we'll do base 64
+
+00:09:19.040 --> 00:09:23.200
+encode this credit card number and then
+
+00:09:21.519 --> 00:09:25.040
+in addition to the properties as i
+
+00:09:23.200 --> 00:09:27.680
+mentioned before you could also
+
+00:09:25.040 --> 00:09:29.440
+serialize some additional values so for
+
+00:09:27.680 --> 00:09:30.640
+example we could also serialize full
+
+00:09:29.440 --> 00:09:32.640
+with the value of bar
+
+00:09:30.640 --> 00:09:34.399
+let's run the code now and see what we
+
+00:09:32.640 --> 00:09:35.200
+get and as you can see the object is
+
+00:09:34.399 --> 00:09:37.040
+serialized
+
+00:09:35.200 --> 00:09:39.040
+exactly the way we wanted it to be
+
+00:09:37.040 --> 00:09:40.560
+serialized we have the id property we
+
+00:09:39.040 --> 00:09:41.360
+have the amount property we have
+
+00:09:40.560 --> 00:09:43.440
+description
+
+00:09:41.360 --> 00:09:46.320
+and we have the credit card number which
+
+00:09:43.440 --> 00:09:48.399
+is base64 encoded so it is not
+
+00:09:46.320 --> 00:09:50.160
+displaying the raw credit card number
+
+00:09:48.399 --> 00:09:52.320
+and we also have this additional element
+
+00:09:50.160 --> 00:09:54.640
+that is not the property of the object
+
+00:09:52.320 --> 00:09:55.680
+notice that we did not delete this sleep
+
+00:09:54.640 --> 00:09:57.760
+method and yet
+
+00:09:55.680 --> 00:09:59.920
+the sleep method was not called the
+
+00:09:57.760 --> 00:10:01.360
+serialize method was called instead that
+
+00:09:59.920 --> 00:10:03.279
+is because when you have both
+
+00:10:01.360 --> 00:10:05.040
+sleep and serialized magic methods the
+
+00:10:03.279 --> 00:10:07.040
+serialized magic method will take
+
+00:10:05.040 --> 00:10:08.800
+precedence and it will get executed and
+
+00:10:07.040 --> 00:10:09.279
+the sleep method will simply just be
+
+00:10:08.800 --> 00:10:11.279
+ignored
+
+00:10:09.279 --> 00:10:13.120
+the same applies to the wake up and on
+
+00:10:11.279 --> 00:10:15.040
+serialized methods when you have both of
+
+00:10:13.120 --> 00:10:17.040
+them the unserialized method will take
+
+00:10:15.040 --> 00:10:18.480
+precedence and the wake up method will
+
+00:10:17.040 --> 00:10:20.320
+be ignored so essentially
+
+00:10:18.480 --> 00:10:22.240
+these are redundant and we can simply
+
+00:10:20.320 --> 00:10:24.560
+get rid of them the unserialized magic
+
+00:10:22.240 --> 00:10:25.680
+method gets called after the object has
+
+00:10:24.560 --> 00:10:27.600
+been unserious
+
+00:10:25.680 --> 00:10:29.440
+just like the wake up magic method the
+
+00:10:27.600 --> 00:10:31.760
+difference between the two is that on
+
+00:10:29.440 --> 00:10:34.079
+serialize magic method gets the data
+
+00:10:31.760 --> 00:10:36.320
+that was serialized as the argument so
+
+00:10:34.079 --> 00:10:38.560
+you can restore the state of your object
+
+00:10:36.320 --> 00:10:40.560
+using that data you can re-initialize
+
+00:10:38.560 --> 00:10:42.000
+the properties restore connections and
+
+00:10:40.560 --> 00:10:43.680
+do whatever needs to be done to
+
+00:10:42.000 --> 00:10:46.079
+reconstruct the object
+
+00:10:43.680 --> 00:10:47.680
+so let's var dump the data here and try
+
+00:10:46.079 --> 00:10:50.560
+to unserialize the object
+
+00:10:47.680 --> 00:10:52.560
+in the index.php so we're going to
+
+00:10:50.560 --> 00:10:54.399
+unserialize it into invoice2
+
+00:10:52.560 --> 00:10:56.240
+and let's comment this out for now let's
+
+00:10:54.399 --> 00:10:58.000
+run the code and we see that we get the
+
+00:10:56.240 --> 00:11:00.160
+data that was serialized before
+
+00:10:58.000 --> 00:11:01.279
+so now we can use this data to
+
+00:11:00.160 --> 00:11:03.680
+reconstruct our
+
+00:11:01.279 --> 00:11:05.680
+object and restore any connections or
+
+00:11:03.680 --> 00:11:06.000
+property values or whatever we need to
+
+00:11:05.680 --> 00:11:08.079
+do
+
+00:11:06.000 --> 00:11:09.920
+after calling the unserialized function
+
+00:11:08.079 --> 00:11:11.600
+so we can restore the properties this
+
+00:11:09.920 --> 00:11:13.440
+way and for the credit card number
+
+00:11:11.600 --> 00:11:15.839
+property we can base64
+
+00:11:13.440 --> 00:11:17.440
+decode this and for the additional data
+
+00:11:15.839 --> 00:11:19.440
+that we don't have properties for
+
+00:11:17.440 --> 00:11:20.959
+we can do whatever we need to do with
+
+00:11:19.440 --> 00:11:23.200
+them we can either use them for
+
+00:11:20.959 --> 00:11:25.440
+calculations or we can create some
+
+00:11:23.200 --> 00:11:27.519
+magic properties or do whatever needs to
+
+00:11:25.440 --> 00:11:30.079
+be done basically so let's now go back
+
+00:11:27.519 --> 00:11:31.120
+to index.php and simply var dump the
+
+00:11:30.079 --> 00:11:33.200
+invoice 2
+
+00:11:31.120 --> 00:11:35.440
+and let's run the code and sure enough
+
+00:11:33.200 --> 00:11:37.440
+we get the properly constructed object
+
+00:11:35.440 --> 00:11:39.519
+and the credit card number is no longer
+
+00:11:37.440 --> 00:11:40.800
+encoded this is it for this video i hope
+
+00:11:39.519 --> 00:11:42.240
+this lesson was helpful
+
+00:11:40.800 --> 00:11:43.760
+thank you so much for watching please
+
+00:11:42.240 --> 00:11:44.399
+give this video a thumbs up if you
+
+00:11:43.760 --> 00:11:46.079
+enjoyed it
+
+00:11:44.399 --> 00:11:48.560
+share and subscribe and i'll see you
+
+00:11:46.079 --> 00:11:48.560
+next time

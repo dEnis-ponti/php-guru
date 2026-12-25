@@ -1,0 +1,1354 @@
+WEBVTT
+
+00:00:05.440 --> 00:00:09.360
+as you know apache comes
+
+00:00:07.040 --> 00:00:11.040
+installed and configured with your xampp
+
+00:00:09.360 --> 00:00:13.120
+installation but you might need to
+
+00:00:11.040 --> 00:00:15.040
+install it or configure it yourself at
+
+00:00:13.120 --> 00:00:17.119
+some point which is why it's important
+
+00:00:15.040 --> 00:00:19.039
+to at least understand and know how the
+
+00:00:17.119 --> 00:00:20.240
+configuration looks like and how to
+
+00:00:19.039 --> 00:00:22.000
+change it if needed
+
+00:00:20.240 --> 00:00:24.160
+in this video we will go over the very
+
+00:00:22.000 --> 00:00:27.119
+basics of apache configuration how to
+
+00:00:24.160 --> 00:00:29.439
+rewrite urls using htaccess and so on
+
+00:00:27.119 --> 00:00:31.439
+even though this is not directly part of
+
+00:00:29.439 --> 00:00:33.680
+php but rather it's part of
+
+00:00:31.439 --> 00:00:35.680
+apache itself i think it's still an
+
+00:00:33.680 --> 00:00:37.200
+important topic which is why i decided
+
+00:00:35.680 --> 00:00:38.320
+to include it in this course
+
+00:00:37.200 --> 00:00:40.399
+let's talk about the apache
+
+00:00:38.320 --> 00:00:42.480
+configuration file first the location of
+
+00:00:40.399 --> 00:00:44.559
+the configuration file will depend on
+
+00:00:42.480 --> 00:00:45.680
+few factors but the default location is
+
+00:00:44.559 --> 00:00:48.960
+something like
+
+00:00:45.680 --> 00:00:51.120
+user local apache 2 con
+
+00:00:48.960 --> 00:00:53.760
+for xampp however this configuration
+
+00:00:51.120 --> 00:00:55.840
+file is within the xampp apache conf
+
+00:00:53.760 --> 00:00:57.920
+directory and you could also access this
+
+00:00:55.840 --> 00:01:00.440
+from the xampp control panel so you can
+
+00:00:57.920 --> 00:01:02.559
+click on config and click on
+
+00:01:00.440 --> 00:01:04.479
+apachehttpd.conf and this is your apache
+
+00:01:02.559 --> 00:01:06.479
+configuration file we can also just
+
+00:01:04.479 --> 00:01:08.400
+browse the apache directory
+
+00:01:06.479 --> 00:01:09.680
+and within here we see the configuration
+
+00:01:08.400 --> 00:01:11.119
+directory and that's where your
+
+00:01:09.680 --> 00:01:12.880
+configuration file is
+
+00:01:11.119 --> 00:01:14.720
+in addition to the configuration file
+
+00:01:12.880 --> 00:01:16.560
+you could also view logs from these
+
+00:01:14.720 --> 00:01:18.479
+directories so if we go back to the
+
+00:01:16.560 --> 00:01:20.000
+apache directory we see the logs
+
+00:01:18.479 --> 00:01:21.439
+directory here and that's where the
+
+00:01:20.000 --> 00:01:23.040
+server logs will be stored
+
+00:01:21.439 --> 00:01:25.360
+you could also open this from the
+
+00:01:23.040 --> 00:01:27.759
+control panel so you could click on logs
+
+00:01:25.360 --> 00:01:28.479
+and open apache access log or apache
+
+00:01:27.759 --> 00:01:30.560
+error log
+
+00:01:28.479 --> 00:01:32.640
+the location of these log files also
+
+00:01:30.560 --> 00:01:34.560
+depend on few factors and you're able to
+
+00:01:32.640 --> 00:01:36.320
+customize them from the configuration
+
+00:01:34.560 --> 00:01:37.520
+file which we'll cover in a minute the
+
+00:01:36.320 --> 00:01:40.560
+default location
+
+00:01:37.520 --> 00:01:44.159
+of the logs i think is something like
+
+00:01:40.560 --> 00:01:46.240
+var log httpd but for xampp it's within
+
+00:01:44.159 --> 00:01:48.079
+apache logs directory so let's go over
+
+00:01:46.240 --> 00:01:50.079
+the apache configuration file
+
+00:01:48.079 --> 00:01:51.840
+i'm going to open that from here the
+
+00:01:50.079 --> 00:01:53.119
+configuration file contains one
+
+00:01:51.840 --> 00:01:55.200
+directive per line
+
+00:01:53.119 --> 00:01:57.360
+and the number sign here indicates that
+
+00:01:55.200 --> 00:01:58.640
+it's a comment so it will be ignored
+
+00:01:57.360 --> 00:02:00.119
+as you can see the file is well
+
+00:01:58.640 --> 00:02:02.240
+documented and it's mostly
+
+00:02:00.119 --> 00:02:04.079
+self-explanatory so let's scroll down a
+
+00:02:02.240 --> 00:02:04.719
+bit and this is where you configure your
+
+00:02:04.079 --> 00:02:06.640
+server
+
+00:02:04.719 --> 00:02:08.560
+let me zoom in a little bit here and
+
+00:02:06.640 --> 00:02:10.640
+don't confuse this with the document
+
+00:02:08.560 --> 00:02:12.560
+group which is the root directory of
+
+00:02:10.640 --> 00:02:14.400
+your website which we'll get into in a
+
+00:02:12.560 --> 00:02:16.480
+minute if we keep scrolling we see the
+
+00:02:14.400 --> 00:02:18.400
+default port that apache listens and if
+
+00:02:16.480 --> 00:02:20.480
+we keep on scrolling we see a bunch of
+
+00:02:18.400 --> 00:02:22.560
+modules being loaded and modules are
+
+00:02:20.480 --> 00:02:23.840
+basically just extensions of apache so
+
+00:02:22.560 --> 00:02:25.920
+let's continue scrolling
+
+00:02:23.840 --> 00:02:27.520
+and then we see this section here you
+
+00:02:25.920 --> 00:02:30.080
+could include certain directives
+
+00:02:27.520 --> 00:02:32.000
+conditionally only if specific module is
+
+00:02:30.080 --> 00:02:34.080
+present that is what's happening here if
+
+00:02:32.000 --> 00:02:36.000
+unixd module is present then
+
+00:02:34.080 --> 00:02:38.480
+include the following directives if we
+
+00:02:36.000 --> 00:02:39.120
+scroll down more we see server admin and
+
+00:02:38.480 --> 00:02:41.040
+server name
+
+00:02:39.120 --> 00:02:42.959
+and that's our localhost that we access
+
+00:02:41.040 --> 00:02:44.800
+in the browser this can be changed here
+
+00:02:42.959 --> 00:02:46.640
+or from the virtual hosts which we'll
+
+00:02:44.800 --> 00:02:48.400
+talk about it in a minute next we see
+
+00:02:46.640 --> 00:02:49.599
+something called the scope directive
+
+00:02:48.400 --> 00:02:51.840
+section so this
+
+00:02:49.599 --> 00:02:54.000
+and this for example are scoff directive
+
+00:02:51.840 --> 00:02:56.560
+sections when directives are placed
+
+00:02:54.000 --> 00:02:58.640
+in the main configuration file outside
+
+00:02:56.560 --> 00:03:00.800
+of the sections they are applied to the
+
+00:02:58.640 --> 00:03:01.920
+entire server however you could scope
+
+00:03:00.800 --> 00:03:04.480
+the directives and
+
+00:03:01.920 --> 00:03:06.480
+enclose them in sections to only apply
+
+00:03:04.480 --> 00:03:08.400
+them to certain parts of the server for
+
+00:03:06.480 --> 00:03:10.640
+example you could apply them to specific
+
+00:03:08.400 --> 00:03:12.720
+files directories or urls and you could
+
+00:03:10.640 --> 00:03:14.720
+even nest multiple scope sections if
+
+00:03:12.720 --> 00:03:16.159
+needed in this case right here the scope
+
+00:03:14.720 --> 00:03:18.720
+is not really specified
+
+00:03:16.159 --> 00:03:19.519
+to a specific directory but rather all
+
+00:03:18.720 --> 00:03:21.840
+directories
+
+00:03:19.519 --> 00:03:24.560
+on server so as the comment says it
+
+00:03:21.840 --> 00:03:25.760
+simply denies access to the entire file
+
+00:03:24.560 --> 00:03:28.239
+system of the server
+
+00:03:25.760 --> 00:03:30.000
+you need to explicitly allow access to
+
+00:03:28.239 --> 00:03:31.519
+specific directories and if you look
+
+00:03:30.000 --> 00:03:32.000
+right below that's what's happening
+
+00:03:31.519 --> 00:03:34.400
+right here
+
+00:03:32.000 --> 00:03:36.640
+we're allowing certain access to the
+
+00:03:34.400 --> 00:03:38.560
+htdocs directory we'll talk about the
+
+00:03:36.640 --> 00:03:40.480
+allow override setting in a bit but
+
+00:03:38.560 --> 00:03:42.879
+basically it controls what directives
+
+00:03:40.480 --> 00:03:45.200
+can be used within the hd access files
+
+00:03:42.879 --> 00:03:47.120
+also note here the document root setting
+
+00:03:45.200 --> 00:03:48.319
+this is where the document rule is set
+
+00:03:47.120 --> 00:03:50.319
+just a quick note that this
+
+00:03:48.319 --> 00:03:52.640
+configuration file will be different for
+
+00:03:50.319 --> 00:03:54.799
+production and depending on what you use
+
+00:03:52.640 --> 00:03:57.040
+this is just a configuration file that
+
+00:03:54.799 --> 00:03:58.080
+xampp comes with but knowing what these
+
+00:03:57.040 --> 00:04:00.080
+directives are
+
+00:03:58.080 --> 00:04:02.400
+and overall basic knowledge will help
+
+00:04:00.080 --> 00:04:04.480
+you create your own files or understand
+
+00:04:02.400 --> 00:04:05.599
+existing servers configuration files so
+
+00:04:04.480 --> 00:04:07.760
+if we keep scrolling
+
+00:04:05.599 --> 00:04:10.319
+we see another scoped section here which
+
+00:04:07.760 --> 00:04:11.360
+basically indicates that all files that
+
+00:04:10.319 --> 00:04:14.480
+start with dot
+
+00:04:11.360 --> 00:04:15.840
+ht are denied so files like htaccess or
+
+00:04:14.480 --> 00:04:17.919
+ht passwd
+
+00:04:15.840 --> 00:04:19.600
+will not be able to be accessed also
+
+00:04:17.919 --> 00:04:21.600
+quick note that even though you're able
+
+00:04:19.600 --> 00:04:22.960
+to put most of these directives within
+
+00:04:21.600 --> 00:04:24.960
+these scoped sections
+
+00:04:22.960 --> 00:04:26.160
+some of them don't make sense to be put
+
+00:04:24.960 --> 00:04:27.360
+in certain sections
+
+00:04:26.160 --> 00:04:28.960
+i'm going to leave the link in the
+
+00:04:27.360 --> 00:04:30.080
+description where you can read more
+
+00:04:28.960 --> 00:04:32.080
+about it if needed
+
+00:04:30.080 --> 00:04:34.320
+so if we continue scrolling right below
+
+00:04:32.080 --> 00:04:35.440
+it here this is the default location of
+
+00:04:34.320 --> 00:04:38.000
+the error log file
+
+00:04:35.440 --> 00:04:39.520
+so let's keep scrolling and we see a
+
+00:04:38.000 --> 00:04:40.639
+bunch of includes here and let me
+
+00:04:39.520 --> 00:04:42.400
+explain what that is
+
+00:04:40.639 --> 00:04:44.720
+you're able to include other
+
+00:04:42.400 --> 00:04:46.720
+configuration files using the include
+
+00:04:44.720 --> 00:04:48.720
+directive which allows you to split and
+
+00:04:46.720 --> 00:04:49.759
+organize your configuration files so
+
+00:04:48.720 --> 00:04:51.600
+instead of putting all of your
+
+00:04:49.759 --> 00:04:53.040
+configurations into one file
+
+00:04:51.600 --> 00:04:55.040
+you could actually split them and put
+
+00:04:53.040 --> 00:04:56.000
+them into separate configuration files
+
+00:04:55.040 --> 00:04:57.919
+and then include them
+
+00:04:56.000 --> 00:05:00.160
+within your main configuration file and
+
+00:04:57.919 --> 00:05:01.280
+one of the important files here is the
+
+00:05:00.160 --> 00:05:03.039
+http dv
+
+00:05:01.280 --> 00:05:04.560
+host configuration file and that's the
+
+00:05:03.039 --> 00:05:05.280
+virtual host and that's what we'll talk
+
+00:05:04.560 --> 00:05:07.600
+about next
+
+00:05:05.280 --> 00:05:09.199
+we can go to the configuration directory
+
+00:05:07.600 --> 00:05:11.440
+and then with an extra
+
+00:05:09.199 --> 00:05:13.520
+and we see v-hosts here so let's open
+
+00:05:11.440 --> 00:05:16.000
+that so what are virtual hosts you could
+
+00:05:13.520 --> 00:05:16.960
+run multiple websites on a single server
+
+00:05:16.000 --> 00:05:19.120
+at the same time
+
+00:05:16.960 --> 00:05:21.360
+this is called virtual hosting which in
+
+00:05:19.120 --> 00:05:23.120
+simple terms just means that you can run
+
+00:05:21.360 --> 00:05:24.000
+more than one website on a single
+
+00:05:23.120 --> 00:05:26.720
+machine you can
+
+00:05:24.000 --> 00:05:28.880
+have ip or name based websites meaning
+
+00:05:26.720 --> 00:05:30.639
+that you can have different ips for each
+
+00:05:28.880 --> 00:05:31.039
+website or you could have a different
+
+00:05:30.639 --> 00:05:33.360
+name
+
+00:05:31.039 --> 00:05:35.520
+for each website for the same ip you're
+
+00:05:33.360 --> 00:05:38.080
+able to apply configuration directives
+
+00:05:35.520 --> 00:05:39.680
+to specific hosts or websites by using
+
+00:05:38.080 --> 00:05:41.840
+the virtual host scope
+
+00:05:39.680 --> 00:05:43.520
+directive so if we scroll down here this
+
+00:05:41.840 --> 00:05:43.919
+is the scope directive that you could
+
+00:05:43.520 --> 00:05:46.240
+use
+
+00:05:43.919 --> 00:05:48.000
+and apply the directives within it only
+
+00:05:46.240 --> 00:05:49.759
+to that specific website right now
+
+00:05:48.000 --> 00:05:52.080
+everything is commented out but as you
+
+00:05:49.759 --> 00:05:53.919
+notice in the url we have localhost
+
+00:05:52.080 --> 00:05:56.240
+program with you but what if i want to
+
+00:05:53.919 --> 00:05:59.360
+access the website using something like
+
+00:05:56.240 --> 00:06:01.600
+program with geo.local so we could use
+
+00:05:59.360 --> 00:06:03.360
+virtual hosts to achieve that so let's
+
+00:06:01.600 --> 00:06:05.120
+uncomment the first one here
+
+00:06:03.360 --> 00:06:07.199
+and the only directives that we care
+
+00:06:05.120 --> 00:06:08.880
+from here is the document root and
+
+00:06:07.199 --> 00:06:10.720
+server name and let's actually keep the
+
+00:06:08.880 --> 00:06:12.880
+server name commented out for now and
+
+00:06:10.720 --> 00:06:16.160
+let's change the document root to
+
+00:06:12.880 --> 00:06:17.919
+htdocs program with geo note that the
+
+00:06:16.160 --> 00:06:20.240
+changes to configuration files take
+
+00:06:17.919 --> 00:06:21.199
+effect only after starting or restarting
+
+00:06:20.240 --> 00:06:23.840
+apache server
+
+00:06:21.199 --> 00:06:24.319
+so we need to restart going to stop and
+
+00:06:23.840 --> 00:06:26.960
+start
+
+00:06:24.319 --> 00:06:28.639
+and now if i go to localhost it prints
+
+00:06:26.960 --> 00:06:29.199
+hello world so we don't need to add
+
+00:06:28.639 --> 00:06:31.039
+slash
+
+00:06:29.199 --> 00:06:32.800
+program with geo anymore but now the
+
+00:06:31.039 --> 00:06:35.120
+issue is if i add another website or
+
+00:06:32.800 --> 00:06:36.720
+application when i visit localhost how
+
+00:06:35.120 --> 00:06:38.400
+would it know which one to load so
+
+00:06:36.720 --> 00:06:39.919
+that's where the server name comes in so
+
+00:06:38.400 --> 00:06:41.120
+we could set the server name to
+
+00:06:39.919 --> 00:06:44.240
+something like
+
+00:06:41.120 --> 00:06:46.479
+program with jio.local and for this to
+
+00:06:44.240 --> 00:06:48.880
+work we need to point this domain to our
+
+00:06:46.479 --> 00:06:51.199
+localhost ip address in the hosts file
+
+00:06:48.880 --> 00:06:52.639
+so let's restart the apache again and
+
+00:06:51.199 --> 00:06:54.720
+let's open the hosts file
+
+00:06:52.639 --> 00:06:55.840
+the hosts file on the windows is located
+
+00:06:54.720 --> 00:06:59.039
+under windows
+
+00:06:55.840 --> 00:07:00.560
+system32 drivers etc directory so here
+
+00:06:59.039 --> 00:07:03.360
+at the end we can point
+
+00:07:00.560 --> 00:07:03.919
+our localhost ip address which is this
+
+00:07:03.360 --> 00:07:06.720
+to
+
+00:07:03.919 --> 00:07:07.599
+our domain which is program with geo
+
+00:07:06.720 --> 00:07:09.599
+that local
+
+00:07:07.599 --> 00:07:10.639
+and now if we try to visit program with
+
+00:07:09.599 --> 00:07:12.560
+geo.local
+
+00:07:10.639 --> 00:07:14.400
+we see that it prints hello world all
+
+00:07:12.560 --> 00:07:16.000
+right so now you know how to work with
+
+00:07:14.400 --> 00:07:17.440
+apache servers configuration
+
+00:07:16.000 --> 00:07:19.520
+files if you're still watching this
+
+00:07:17.440 --> 00:07:21.120
+video it means that i was not too boring
+
+00:07:19.520 --> 00:07:22.400
+so thank you and let's move on to
+
+00:07:21.120 --> 00:07:24.800
+htaccess files
+
+00:07:22.400 --> 00:07:26.720
+htaccess files are just configuration
+
+00:07:24.800 --> 00:07:27.599
+files also called distributed
+
+00:07:26.720 --> 00:07:29.039
+configuration
+
+00:07:27.599 --> 00:07:30.880
+files that allow you to make
+
+00:07:29.039 --> 00:07:33.360
+configuration changes on a per
+
+00:07:30.880 --> 00:07:35.360
+directory basis so if we put hd access
+
+00:07:33.360 --> 00:07:37.199
+file in this directory for example where
+
+00:07:35.360 --> 00:07:39.680
+our project is it will apply the
+
+00:07:37.199 --> 00:07:41.840
+configuration changes to this directory
+
+00:07:39.680 --> 00:07:44.400
+and any subdirectories within it hd
+
+00:07:41.840 --> 00:07:46.400
+access files are read on every request
+
+00:07:44.400 --> 00:07:48.080
+and changes to these files are effective
+
+00:07:46.400 --> 00:07:50.080
+immediately meaning that you don't need
+
+00:07:48.080 --> 00:07:50.720
+to restart the apache server a quick
+
+00:07:50.080 --> 00:07:52.720
+note that
+
+00:07:50.720 --> 00:07:54.560
+not all directors can be placed in
+
+00:07:52.720 --> 00:07:56.000
+htaccess files you should check the
+
+00:07:54.560 --> 00:07:57.680
+context of the directive in the
+
+00:07:56.000 --> 00:07:59.680
+documentation and also the main
+
+00:07:57.680 --> 00:08:02.080
+configuration file controls what
+
+00:07:59.680 --> 00:08:02.560
+directives can be placed in hd access
+
+00:08:02.080 --> 00:08:04.400
+files
+
+00:08:02.560 --> 00:08:06.240
+remember that allow overwrite directive
+
+00:08:04.400 --> 00:08:07.759
+in the main configuration file that we
+
+00:08:06.240 --> 00:08:09.599
+talked about a few minutes ago that's
+
+00:08:07.759 --> 00:08:11.599
+the one so if we scroll up here
+
+00:08:09.599 --> 00:08:13.680
+we see allow override none here which
+
+00:08:11.599 --> 00:08:16.479
+does not allow overwriting for anything
+
+00:08:13.680 --> 00:08:17.280
+but within the htdocs directory we allow
+
+00:08:16.479 --> 00:08:19.520
+overwriting
+
+00:08:17.280 --> 00:08:21.680
+so we can see allow overwrite all it is
+
+00:08:19.520 --> 00:08:24.000
+highly recommended that you don't use
+
+00:08:21.680 --> 00:08:25.440
+hd access files unless you really need
+
+00:08:24.000 --> 00:08:28.000
+to the reason behind that
+
+00:08:25.440 --> 00:08:28.479
+is because htaccess files as mentioned
+
+00:08:28.000 --> 00:08:30.639
+before
+
+00:08:28.479 --> 00:08:32.320
+are read on every request and you can
+
+00:08:30.639 --> 00:08:34.719
+impact the server's performance
+
+00:08:32.320 --> 00:08:36.800
+any configuration that you can put in hd
+
+00:08:34.719 --> 00:08:38.959
+access file can also be put in the main
+
+00:08:36.800 --> 00:08:41.039
+configuration file and be scoped to
+
+00:08:38.959 --> 00:08:43.279
+specific directory so what's the point
+
+00:08:41.039 --> 00:08:44.959
+of hd access files then and why am i
+
+00:08:43.279 --> 00:08:47.200
+even covering it in this lesson
+
+00:08:44.959 --> 00:08:49.519
+well you don't always have root access
+
+00:08:47.200 --> 00:08:51.519
+to the server and not always have access
+
+00:08:49.519 --> 00:08:53.519
+to the main configuration file shared
+
+00:08:51.519 --> 00:08:55.279
+hosting providers for example they will
+
+00:08:53.519 --> 00:08:57.440
+not give you full access to the main
+
+00:08:55.279 --> 00:08:59.680
+configuration file but instead they let
+
+00:08:57.440 --> 00:09:02.080
+you overwrite some of the configurations
+
+00:08:59.680 --> 00:09:03.920
+through htaccess files so that's one use
+
+00:09:02.080 --> 00:09:05.839
+case where you would want to use hd
+
+00:09:03.920 --> 00:09:07.839
+access files but if you do have
+
+00:09:05.839 --> 00:09:09.920
+access to the main configuration file
+
+00:09:07.839 --> 00:09:11.920
+then i would suggest to disable hd
+
+00:09:09.920 --> 00:09:13.040
+access entirely by setting allow
+
+00:09:11.920 --> 00:09:15.360
+overwrite to none
+
+00:09:13.040 --> 00:09:17.120
+that way server does not even attempt to
+
+00:09:15.360 --> 00:09:19.360
+look for htaccess files
+
+00:09:17.120 --> 00:09:20.160
+the most common usage of htaccess files
+
+00:09:19.360 --> 00:09:22.720
+that i've seen
+
+00:09:20.160 --> 00:09:24.640
+is to rewrite urls and while that is
+
+00:09:22.720 --> 00:09:26.880
+perfectly fine if you have access to the
+
+00:09:24.640 --> 00:09:28.880
+main configuration file you could simply
+
+00:09:26.880 --> 00:09:30.880
+move that rewrite rules into the main
+
+00:09:28.880 --> 00:09:32.560
+configuration file and it will work just
+
+00:09:30.880 --> 00:09:34.640
+fine or even better move it into a
+
+00:09:32.560 --> 00:09:36.160
+separate configuration file and include
+
+00:09:34.640 --> 00:09:38.320
+it from the main configuration
+
+00:09:36.160 --> 00:09:39.839
+file the same way the hosts file is
+
+00:09:38.320 --> 00:09:41.440
+included or you could simply just add
+
+00:09:39.839 --> 00:09:43.360
+those directives within your virtual
+
+00:09:41.440 --> 00:09:45.519
+host section i will show you a simple
+
+00:09:43.360 --> 00:09:47.839
+example of how to rewrite urls using
+
+00:09:45.519 --> 00:09:48.640
+htaccess and then how to do the same
+
+00:09:47.839 --> 00:09:51.040
+thing without
+
+00:09:48.640 --> 00:09:53.279
+using htaccess file for that we need to
+
+00:09:51.040 --> 00:09:55.440
+use something called mod rewrite module
+
+00:09:53.279 --> 00:09:57.839
+and mod rewrite module allows you to
+
+00:09:55.440 --> 00:09:59.600
+rewrite and manipulate request urls you
+
+00:09:57.839 --> 00:10:01.120
+could perform redirects you could do
+
+00:09:59.600 --> 00:10:03.360
+pattern matching using regular
+
+00:10:01.120 --> 00:10:05.440
+expressions and so on so right now if we
+
+00:10:03.360 --> 00:10:06.519
+were to add another page here something
+
+00:10:05.440 --> 00:10:09.360
+like
+
+00:10:06.519 --> 00:10:10.240
+about.php in order to access this page
+
+00:10:09.360 --> 00:10:13.279
+we need to
+
+00:10:10.240 --> 00:10:14.959
+type in about.php in the browser and it
+
+00:10:13.279 --> 00:10:17.200
+will work but notice here we're adding
+
+00:10:14.959 --> 00:10:18.480
+dot php extension here and that's not a
+
+00:10:17.200 --> 00:10:20.399
+good user experience
+
+00:10:18.480 --> 00:10:21.519
+also what if you wanted to have seo
+
+00:10:20.399 --> 00:10:23.600
+friendly or pretty
+
+00:10:21.519 --> 00:10:25.760
+or else or what if you wanted to have a
+
+00:10:23.600 --> 00:10:27.839
+single entry point to your application
+
+00:10:25.760 --> 00:10:29.600
+from which you bootstrap the application
+
+00:10:27.839 --> 00:10:31.360
+and control how the requests and
+
+00:10:29.600 --> 00:10:33.440
+responses are handled we'll talk more
+
+00:10:31.360 --> 00:10:35.360
+about things like routing later so don't
+
+00:10:33.440 --> 00:10:35.680
+worry about it now so what i'm going to
+
+00:10:35.360 --> 00:10:37.600
+do
+
+00:10:35.680 --> 00:10:40.480
+is that i'm going to create a public
+
+00:10:37.600 --> 00:10:43.120
+directory and put our index.php there
+
+00:10:40.480 --> 00:10:43.920
+and then create hd access file to direct
+
+00:10:43.120 --> 00:10:46.720
+the traffic
+
+00:10:43.920 --> 00:10:49.200
+through that index.php file and then we
+
+00:10:46.720 --> 00:10:51.279
+can decide within that index.php file
+
+00:10:49.200 --> 00:10:53.519
+which page to load so let's create
+
+00:10:51.279 --> 00:10:55.120
+a new directory here called public and
+
+00:10:53.519 --> 00:10:56.959
+let's move the index here
+
+00:10:55.120 --> 00:10:58.160
+and this index file will basically be
+
+00:10:56.959 --> 00:10:59.920
+our entry point
+
+00:10:58.160 --> 00:11:01.519
+to the application the next thing we
+
+00:10:59.920 --> 00:11:02.399
+need to do is we need to update our
+
+00:11:01.519 --> 00:11:03.680
+vhosts
+
+00:11:02.399 --> 00:11:06.079
+so in here we need to change the
+
+00:11:03.680 --> 00:11:07.680
+document root to be public so that it
+
+00:11:06.079 --> 00:11:09.920
+loads the index.php
+
+00:11:07.680 --> 00:11:10.800
+from the public directory let's restart
+
+00:11:09.920 --> 00:11:13.120
+the apache
+
+00:11:10.800 --> 00:11:15.120
+and now if i refresh the page everything
+
+00:11:13.120 --> 00:11:16.800
+still works and we did not need to put
+
+00:11:15.120 --> 00:11:19.040
+the word public in the url
+
+00:11:16.800 --> 00:11:20.800
+now let's add the support to pretty urls
+
+00:11:19.040 --> 00:11:23.920
+and by pretty urls i mean
+
+00:11:20.800 --> 00:11:26.720
+things like about or maybe blog
+
+00:11:23.920 --> 00:11:28.959
+your host title and so on so we need to
+
+00:11:26.720 --> 00:11:31.839
+tell our server to process all of these
+
+00:11:28.959 --> 00:11:34.480
+requests through a proxy index.php so
+
+00:11:31.839 --> 00:11:36.000
+index.php will be our entry point to the
+
+00:11:34.480 --> 00:11:38.160
+application so let's create
+
+00:11:36.000 --> 00:11:39.200
+htaccess file here and the first thing
+
+00:11:38.160 --> 00:11:42.000
+we need to check
+
+00:11:39.200 --> 00:11:44.399
+is if mod rewrite module is enabled and
+
+00:11:42.000 --> 00:11:47.680
+we can use the if module directive here
+
+00:11:44.399 --> 00:11:49.279
+so if module mod the rewrite.c
+
+00:11:47.680 --> 00:11:51.120
+the next thing we need to do is we need
+
+00:11:49.279 --> 00:11:52.800
+to turn on the rewrite engine and then
+
+00:11:51.120 --> 00:11:54.720
+we need to write our conditions and
+
+00:11:52.800 --> 00:11:56.720
+rules for the conditions we need to make
+
+00:11:54.720 --> 00:11:59.040
+sure that the requested file name
+
+00:11:56.720 --> 00:12:01.040
+is not an actual file or a directory the
+
+00:11:59.040 --> 00:12:01.440
+reason we're adding these two conditions
+
+00:12:01.040 --> 00:12:03.200
+here
+
+00:12:01.440 --> 00:12:04.560
+is because we don't want physical
+
+00:12:03.200 --> 00:12:07.600
+directories or physical
+
+00:12:04.560 --> 00:12:09.839
+files to be processed by our index.php
+
+00:12:07.600 --> 00:12:12.240
+for example if user were to request an
+
+00:12:09.839 --> 00:12:14.160
+asset like an image or a css or
+
+00:12:12.240 --> 00:12:16.480
+javascript file that's under public
+
+00:12:14.160 --> 00:12:19.279
+directory we don't want to process that
+
+00:12:16.480 --> 00:12:21.200
+through index.php we can just serve it
+
+00:12:19.279 --> 00:12:23.040
+as is that is the main reason why we
+
+00:12:21.200 --> 00:12:24.639
+have these two conditions here so let's
+
+00:12:23.040 --> 00:12:27.160
+write our rewrite rule
+
+00:12:24.639 --> 00:12:29.360
+and we will simply direct everything to
+
+00:12:27.160 --> 00:12:31.680
+index.php now if we visit
+
+00:12:29.360 --> 00:12:33.839
+about it will print hello world because
+
+00:12:31.680 --> 00:12:35.279
+that's what index.php is doing if we
+
+00:12:33.839 --> 00:12:37.120
+visit any other page
+
+00:12:35.279 --> 00:12:38.959
+it will also print hello world so as you
+
+00:12:37.120 --> 00:12:40.560
+can see all of these requests are going
+
+00:12:38.959 --> 00:12:42.480
+through index.php
+
+00:12:40.560 --> 00:12:44.720
+so how could we actually have it load an
+
+00:12:42.480 --> 00:12:45.920
+about page well that can be done by
+
+00:12:44.720 --> 00:12:48.240
+parsing the url
+
+00:12:45.920 --> 00:12:49.360
+and requiring the necessary file or by
+
+00:12:48.240 --> 00:12:51.360
+using something called
+
+00:12:49.360 --> 00:12:53.440
+routing which we'll cover later in this
+
+00:12:51.360 --> 00:12:53.920
+course but basically we can just far
+
+00:12:53.440 --> 00:12:56.560
+dump
+
+00:12:53.920 --> 00:12:57.519
+request uri here and we see that blog
+
+00:12:56.560 --> 00:12:59.600
+post one
+
+00:12:57.519 --> 00:13:02.000
+is the requested url and then we could
+
+00:12:59.600 --> 00:13:04.079
+parse this and extract it that blog is
+
+00:13:02.000 --> 00:13:06.079
+our page and post one is maybe the
+
+00:13:04.079 --> 00:13:07.680
+parameter that we passed and so on and i
+
+00:13:06.079 --> 00:13:09.360
+don't want to cover that in this video
+
+00:13:07.680 --> 00:13:09.839
+we will cover all that later in the
+
+00:13:09.360 --> 00:13:11.680
+course
+
+00:13:09.839 --> 00:13:14.560
+i just wanted to show you an example use
+
+00:13:11.680 --> 00:13:16.560
+case of htaccess file now as promised
+
+00:13:14.560 --> 00:13:18.639
+let's do the same thing without using
+
+00:13:16.560 --> 00:13:21.600
+htaccess file so i'm going to
+
+00:13:18.639 --> 00:13:21.839
+actually copy this and put it under the
+
+00:13:21.600 --> 00:13:24.079
+v
+
+00:13:21.839 --> 00:13:25.920
+hosts because we want to apply this to
+
+00:13:24.079 --> 00:13:27.440
+this specific website you could of
+
+00:13:25.920 --> 00:13:29.360
+course put this into the main
+
+00:13:27.440 --> 00:13:31.040
+configuration file if you want to apply
+
+00:13:29.360 --> 00:13:32.880
+it to everything but in this case i just
+
+00:13:31.040 --> 00:13:34.480
+want to apply it to this website
+
+00:13:32.880 --> 00:13:35.920
+the one change we need to make here is
+
+00:13:34.480 --> 00:13:37.920
+that index.php
+
+00:13:35.920 --> 00:13:40.160
+we need to have a slash here so that it
+
+00:13:37.920 --> 00:13:42.000
+loads the index.php from the document
+
+00:13:40.160 --> 00:13:42.639
+root and our document root is set to
+
+00:13:42.000 --> 00:13:44.800
+public
+
+00:13:42.639 --> 00:13:46.000
+so we save this let's delete the
+
+00:13:44.800 --> 00:13:48.079
+htaccess
+
+00:13:46.000 --> 00:13:49.519
+let's refresh and we're getting not
+
+00:13:48.079 --> 00:13:51.519
+found and that's because i did not
+
+00:13:49.519 --> 00:13:52.959
+restart the apache so that shows that
+
+00:13:51.519 --> 00:13:55.199
+without hd access
+
+00:13:52.959 --> 00:13:58.160
+this pretty or else will not work but
+
+00:13:55.199 --> 00:13:59.839
+now if i restart apache and refresh page
+
+00:13:58.160 --> 00:14:02.399
+everything is back to normal so as you
+
+00:13:59.839 --> 00:14:03.440
+can see the htaccess file is really not
+
+00:14:02.399 --> 00:14:05.600
+needed in this case
+
+00:14:03.440 --> 00:14:08.160
+note that we covered the very basics of
+
+00:14:05.600 --> 00:14:10.000
+apache configuration and basics of url
+
+00:14:08.160 --> 00:14:12.000
+rewriting thank you for watching if you
+
+00:14:10.000 --> 00:14:13.600
+enjoy my tutorials please smash the like
+
+00:14:12.000 --> 00:14:15.519
+button and subscribe if you haven't
+
+00:14:13.600 --> 00:14:17.279
+subscribed yet stay tuned for the cool
+
+00:14:15.519 --> 00:14:20.160
+stuff to come in the near future and
+
+00:14:17.279 --> 00:14:20.160
+i'll see you next time

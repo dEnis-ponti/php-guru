@@ -1,0 +1,580 @@
+WEBVTT
+
+00:00:05.600 --> 00:00:09.680
+In the last video, I asked you to work
+
+00:00:07.440 --> 00:00:12.120
+on an exercise to build transaction in
+
+00:00:09.680 --> 00:00:14.000
+Porter. If you did that, great job. If
+
+00:00:12.120 --> 00:00:15.760
+not, it's okay. Don't worry about it
+
+00:00:14.000 --> 00:00:17.760
+because I implemented the solution
+
+00:00:15.760 --> 00:00:20.440
+behind the scenes, so we can go over it
+
+00:00:17.760 --> 00:00:22.400
+together. Now, first of course, we have
+
+00:00:20.440 --> 00:00:24.320
+the new button here called import
+
+00:00:22.400 --> 00:00:27.040
+transactions. And when I click on that,
+
+00:00:24.320 --> 00:00:29.120
+we can uh choose the file to import and
+
+00:00:27.040 --> 00:00:31.320
+actually import it. So, it's just basic
+
+00:00:29.120 --> 00:00:33.200
+HTML within the transactions tweak
+
+00:00:31.320 --> 00:00:35.480
+template. As you can see, we have that
+
+00:00:33.200 --> 00:00:38.320
+button here and we are rendering the
+
+00:00:35.480 --> 00:00:41.160
+transactions model. We can open that and
+
+00:00:38.320 --> 00:00:43.320
+that's just the basic HTML as well. Then
+
+00:00:41.160 --> 00:00:46.200
+within the transactions.js
+
+00:00:43.320 --> 00:00:48.720
+file, we have the click event handler on
+
+00:00:46.200 --> 00:00:50.400
+the import button from the model, which
+
+00:00:48.720 --> 00:00:52.280
+basically makes a post request
+
+00:00:50.400 --> 00:00:54.120
+submitting the selected file. This
+
+00:00:52.280 --> 00:00:56.160
+should be pretty similar to the receipt
+
+00:00:54.120 --> 00:00:58.440
+upload functionality. I added this
+
+00:00:56.160 --> 00:01:00.080
+loader section in here, which was not
+
+00:00:58.440 --> 00:01:01.800
+added to the receipt upload
+
+00:01:00.080 --> 00:01:03.800
+functionality, so it's sort of something
+
+00:01:01.800 --> 00:01:06.040
+new. So, what happens is that when the
+
+00:01:03.800 --> 00:01:08.320
+import button is clicked, it disables
+
+00:01:06.040 --> 00:01:10.440
+the button, shows some sort of spinner,
+
+00:01:08.320 --> 00:01:13.160
+and then enables it and removes the
+
+00:01:10.440 --> 00:01:15.520
+spinner once we have the response back.
+
+00:01:13.160 --> 00:01:19.200
+Then we have a new route within the web
+
+00:01:15.520 --> 00:01:21.560
+routes file. So, we have /import route,
+
+00:01:19.200 --> 00:01:24.080
+which invokes the import method on the
+
+00:01:21.560 --> 00:01:26.120
+transaction importer controller, which
+
+00:01:24.080 --> 00:01:29.360
+is the new controller. So, if we inspect
+
+00:01:26.120 --> 00:01:31.440
+this method, we see that we have a basic
+
+00:01:29.360 --> 00:01:33.760
+file validation here. So, this is the
+
+00:01:31.440 --> 00:01:35.640
+transaction import request validator.
+
+00:01:33.760 --> 00:01:37.640
+We're basically doing the basic file
+
+00:01:35.640 --> 00:01:40.040
+validation similar to what we did with
+
+00:01:37.640 --> 00:01:42.000
+the receipt file validation. Then we
+
+00:01:40.040 --> 00:01:44.160
+read the file line by line and we're
+
+00:01:42.000 --> 00:01:46.680
+discarding the first line here because
+
+00:01:44.160 --> 00:01:48.720
+the first line is just the header row,
+
+00:01:46.680 --> 00:01:50.960
+so we can discard that. And then we're
+
+00:01:48.720 --> 00:01:52.880
+reading the file line by line. Now, in
+
+00:01:50.960 --> 00:01:55.240
+here, we're extracting the date,
+
+00:01:52.880 --> 00:01:58.000
+description, category, and amount from
+
+00:01:55.240 --> 00:01:59.640
+the red row. And uh we're creating the
+
+00:01:58.000 --> 00:02:02.080
+data object. We're looking up the
+
+00:01:59.640 --> 00:02:04.400
+category by using the name. So, I
+
+00:02:02.080 --> 00:02:07.320
+created a new method here called find by
+
+00:02:04.400 --> 00:02:09.560
+name, which basically calls find by and
+
+00:02:07.320 --> 00:02:11.360
+passes the name as the filter. If it
+
+00:02:09.560 --> 00:02:13.760
+finds more than one category by that
+
+00:02:11.360 --> 00:02:15.920
+name, it just returns the first found
+
+00:02:13.760 --> 00:02:18.440
+category. If there is no category, it
+
+00:02:15.920 --> 00:02:21.400
+returns null. So, in here, since the
+
+00:02:18.440 --> 00:02:23.840
+category can return null, I had to add
+
+00:02:21.400 --> 00:02:25.800
+special handling for the null value when
+
+00:02:23.840 --> 00:02:27.640
+the category is not found. And we'll
+
+00:02:25.800 --> 00:02:29.480
+talk about that in a minute. Then we're
+
+00:02:27.640 --> 00:02:31.200
+replacing the dollar character and the
+
+00:02:29.480 --> 00:02:33.680
+comma from the amount, so this should
+
+00:02:31.200 --> 00:02:35.720
+look familiar to the solution in the
+
+00:02:33.680 --> 00:02:38.040
+first section. We did something similar
+
+00:02:35.720 --> 00:02:39.880
+there. We're creating the transaction
+
+00:02:38.040 --> 00:02:42.840
+DTO object. We're passing the
+
+00:02:39.880 --> 00:02:44.920
+description, amount, date, and category.
+
+00:02:42.840 --> 00:02:47.200
+And then finally, we're creating the
+
+00:02:44.920 --> 00:02:49.360
+transaction for each row. So, we're
+
+00:02:47.200 --> 00:02:51.200
+creating one transaction for each row
+
+00:02:49.360 --> 00:02:53.120
+that we read from the file. Now, let's
+
+00:02:51.200 --> 00:02:55.560
+talk about the couple of adjustments
+
+00:02:53.120 --> 00:02:57.760
+that I had to make to support null
+
+00:02:55.560 --> 00:02:59.800
+category. First, within the transaction
+
+00:02:57.760 --> 00:03:02.880
+data, I had to make this nullable.
+
+00:02:59.800 --> 00:03:05.480
+Second, within the transaction entity, I
+
+00:03:02.880 --> 00:03:07.640
+had to make this nullable as well. This
+
+00:03:05.480 --> 00:03:10.080
+was not nullable. And I had to also
+
+00:03:07.640 --> 00:03:12.040
+adjust the getter and setter methods.
+
+00:03:10.080 --> 00:03:14.720
+So, if we scroll down, we have the set
+
+00:03:12.040 --> 00:03:16.800
+category. It accepts nullable category,
+
+00:03:14.720 --> 00:03:19.320
+and we have the get category that
+
+00:03:16.800 --> 00:03:21.000
+returns the nullable category. So,
+
+00:03:19.320 --> 00:03:23.360
+that's about it. I just had to make
+
+00:03:21.000 --> 00:03:25.440
+category nullable within the entity as
+
+00:03:23.360 --> 00:03:27.360
+well as within the DTO. I would like to
+
+00:03:25.440 --> 00:03:29.200
+know how you solve this problem, so let
+
+00:03:27.360 --> 00:03:31.000
+me know in the comments. Another way of
+
+00:03:29.200 --> 00:03:33.560
+doing this would be to just create a
+
+00:03:31.000 --> 00:03:35.480
+category if one was not found by the
+
+00:03:33.560 --> 00:03:37.720
+name. So, you could do something like if
+
+00:03:35.480 --> 00:03:40.360
+there is no category here, create the
+
+00:03:37.720 --> 00:03:42.200
+new category first, and then use that to
+
+00:03:40.360 --> 00:03:44.480
+pass it around. That way you don't have
+
+00:03:42.200 --> 00:03:47.000
+to make category nullable within the
+
+00:03:44.480 --> 00:03:49.040
+entity or within the DTO. And before I
+
+00:03:47.000 --> 00:03:50.760
+forget, there is actually one more place
+
+00:03:49.040 --> 00:03:53.640
+that I made the change to. So, within
+
+00:03:50.760 --> 00:03:55.720
+the transaction controller, where we are
+
+00:03:53.640 --> 00:03:58.560
+loading the transactions, we were
+
+00:03:55.720 --> 00:04:00.480
+accessing the category name this way.
+
+00:03:58.560 --> 00:04:02.200
+So, I had to make this null safe as
+
+00:04:00.480 --> 00:04:04.280
+well, because if the transaction has no
+
+00:04:02.200 --> 00:04:06.640
+category, this would throw an error. So,
+
+00:04:04.280 --> 00:04:08.080
+it will just show blank if there is no
+
+00:04:06.640 --> 00:04:09.959
+category associated with the
+
+00:04:08.080 --> 00:04:11.840
+transaction. All right, so let's test
+
+00:04:09.959 --> 00:04:13.600
+this out quick. So, I'm going to open
+
+00:04:11.840 --> 00:04:16.280
+the browser. Let's select the
+
+00:04:13.600 --> 00:04:18.920
+transactions sample CSV file, which I
+
+00:04:16.280 --> 00:04:21.440
+provided in the last lesson. Click
+
+00:04:18.920 --> 00:04:23.360
+import. And as you can see, everything
+
+00:04:21.440 --> 00:04:25.680
+worked as expected. We see 10
+
+00:04:23.360 --> 00:04:27.120
+transactions imported successfully.
+
+00:04:25.680 --> 00:04:28.880
+Also, as you can see, one of the
+
+00:04:27.120 --> 00:04:31.440
+transactions here does not have a
+
+00:04:28.880 --> 00:04:33.560
+category, and it is showing correctly as
+
+00:04:31.440 --> 00:04:36.040
+blank. Now, you could adjust the import
+
+00:04:33.560 --> 00:04:37.880
+logic as much as you want, and maybe add
+
+00:04:36.040 --> 00:04:39.880
+some additional validation, but this
+
+00:04:37.880 --> 00:04:41.880
+should work for the most part. We do
+
+00:04:39.880 --> 00:04:44.560
+assume certain things here. We assume
+
+00:04:41.880 --> 00:04:46.760
+that the user will use the template
+
+00:04:44.560 --> 00:04:48.560
+provided by us. If you wanted to make
+
+00:04:46.760 --> 00:04:50.720
+importer more user-friendly, you would
+
+00:04:48.560 --> 00:04:53.200
+have to build some sort of mapper page,
+
+00:04:50.720 --> 00:04:55.440
+where basically user selects a file,
+
+00:04:53.200 --> 00:04:57.960
+clicks import, and then you take the
+
+00:04:55.440 --> 00:05:00.440
+user to a page where you show the first
+
+00:04:57.960 --> 00:05:03.440
+row of the file as individual drop-down
+
+00:05:00.440 --> 00:05:05.000
+fields, and allow the user to map each
+
+00:05:03.440 --> 00:05:07.000
+one of them to the appropriate
+
+00:05:05.000 --> 00:05:09.120
+importable fields.
+
+00:05:07.000 --> 00:05:11.520
+All right, so another exercise I asked
+
+00:05:09.120 --> 00:05:13.720
+you to complete was to add ability to
+
+00:05:11.520 --> 00:05:16.440
+delete the receipts. Again, if you did
+
+00:05:13.720 --> 00:05:18.520
+that, it's great. If not, it's okay.
+
+00:05:16.440 --> 00:05:21.240
+I'll show you my version. So, I'm going
+
+00:05:18.520 --> 00:05:23.360
+to upload some receipt here, and upload
+
+00:05:21.240 --> 00:05:26.400
+was successful. Now, I'm going to click
+
+00:05:23.360 --> 00:05:28.280
+the delete icon here, click okay, and as
+
+00:05:26.400 --> 00:05:30.680
+you can see, it is gone from the
+
+00:05:28.280 --> 00:05:33.240
+transaction record. Let's open the code
+
+00:05:30.680 --> 00:05:35.720
+editor. Let's open receipt controller,
+
+00:05:33.240 --> 00:05:38.160
+scroll down, and we have this delete
+
+00:05:35.720 --> 00:05:40.520
+method here, where this section is sort
+
+00:05:38.160 --> 00:05:42.240
+of duplicated from this. It does the
+
+00:05:40.520 --> 00:05:44.400
+same thing. We are validating the
+
+00:05:42.240 --> 00:05:46.480
+transaction, the receipt, and making
+
+00:05:44.400 --> 00:05:48.840
+sure that we are deleting the receipt
+
+00:05:46.480 --> 00:05:50.320
+that belongs to this transaction. And
+
+00:05:48.840 --> 00:05:52.440
+then finally, we are deleting the
+
+00:05:50.320 --> 00:05:54.280
+physical file and then we're deleting
+
+00:05:52.440 --> 00:05:56.080
+the record from the database. Now, as
+
+00:05:54.280 --> 00:05:58.640
+far as the duplication goes here,
+
+00:05:56.080 --> 00:06:01.000
+usually I advocate for not duplicating a
+
+00:05:58.640 --> 00:06:03.040
+lot of code. However, sometimes it's
+
+00:06:01.000 --> 00:06:05.080
+better to duplicate code than to
+
+00:06:03.040 --> 00:06:06.400
+abstract it away too much. We'll come
+
+00:06:05.080 --> 00:06:08.520
+back to this when we do some
+
+00:06:06.400 --> 00:06:10.640
+refactorings and see if we can improve
+
+00:06:08.520 --> 00:06:13.000
+it a bit. Also, notice that within the
+
+00:06:10.640 --> 00:06:15.040
+transaction importer controller here, we
+
+00:06:13.000 --> 00:06:17.120
+are essentially running multiple search
+
+00:06:15.040 --> 00:06:18.840
+queries within the loop. And we're also
+
+00:06:17.120 --> 00:06:20.560
+calling the flash method for every
+
+00:06:18.840 --> 00:06:22.840
+single transaction record that we
+
+00:06:20.560 --> 00:06:24.800
+create, which is not that efficient.
+
+00:06:22.840 --> 00:06:26.760
+Because if we inspect the create method,
+
+00:06:24.800 --> 00:06:28.960
+this calls the update method and we're
+
+00:06:26.760 --> 00:06:31.000
+doing the persist and flash here. So,
+
+00:06:28.960 --> 00:06:33.360
+essentially we are calling this for
+
+00:06:31.000 --> 00:06:35.600
+every single row in the file. It is a
+
+00:06:33.360 --> 00:06:37.400
+lot better to do this in batches so that
+
+00:06:35.600 --> 00:06:40.240
+we persist a bunch of transactions
+
+00:06:37.400 --> 00:06:42.640
+first, but only call flash once or twice
+
+00:06:40.240 --> 00:06:44.919
+or once every X number of transactions,
+
+00:06:42.640 --> 00:06:46.640
+depending on our implementation. We're
+
+00:06:44.919 --> 00:06:48.640
+going to be doing some refactoring and
+
+00:06:46.640 --> 00:06:50.600
+optimizing in the coming videos, so stay
+
+00:06:48.640 --> 00:06:52.720
+tuned for those because it's going to be
+
+00:06:50.600 --> 00:06:54.520
+very interesting and fun. So, this is it
+
+00:06:52.720 --> 00:06:56.320
+for this video. Let me know how far you
+
+00:06:54.520 --> 00:06:58.440
+got with the exercises. Let me know if
+
+00:06:56.320 --> 00:07:00.440
+you like doing exercises this way and
+
+00:06:58.440 --> 00:07:02.200
+feel free to provide any other feedback
+
+00:07:00.440 --> 00:07:03.680
+down in the comments. Thank you for
+
+00:07:02.200 --> 00:07:05.360
+watching, smash the like button and
+
+00:07:03.680 --> 00:07:07.600
+subscribe, and I'll see you in the next
+
+00:07:05.360 --> 00:07:07.600
+one.

@@ -1,0 +1,1120 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.400 --> 00:00:10.139
+let's Implement some basic authorization
+
+00:00:07.620 --> 00:00:12.599
+because currently any user can edit and
+
+00:00:10.139 --> 00:00:14.580
+view any resource for example these
+
+00:00:12.599 --> 00:00:17.460
+transactions and categories here have
+
+00:00:14.580 --> 00:00:19.859
+been created by my main user but if I
+
+00:00:17.460 --> 00:00:22.439
+log out and create a new user and login
+
+00:00:19.859 --> 00:00:24.660
+I still see all of those transactions
+
+00:00:22.439 --> 00:00:27.000
+and all of those categories which is not
+
+00:00:24.660 --> 00:00:28.980
+good we should add restrictions so that
+
+00:00:27.000 --> 00:00:31.320
+the user is only able to manage the
+
+00:00:28.980 --> 00:00:33.780
+resources that the user created and not
+
+00:00:31.320 --> 00:00:36.180
+be able to see any other user stuff like
+
+00:00:33.780 --> 00:00:38.399
+receipts transactions categories Etc
+
+00:00:36.180 --> 00:00:41.219
+there are multiple ways to implement
+
+00:00:38.399 --> 00:00:43.260
+authorization and tenancy in general my
+
+00:00:41.219 --> 00:00:45.600
+implementation is not the only way it
+
+00:00:43.260 --> 00:00:47.640
+really depends on few factors like the
+
+00:00:45.600 --> 00:00:50.100
+size of the application the complexity
+
+00:00:47.640 --> 00:00:52.079
+and so on our application is small and
+
+00:00:50.100 --> 00:00:53.940
+simple so we're going to build a simple
+
+00:00:52.079 --> 00:00:56.399
+authorization the most basic
+
+00:00:53.940 --> 00:00:58.739
+implementation of authorization is to
+
+00:00:56.399 --> 00:01:00.660
+Simply add user ID check in all the
+
+00:00:58.739 --> 00:01:03.239
+queries and compare it to the currently
+
+00:01:00.660 --> 00:01:05.040
+logged in user's ID for example in the
+
+00:01:03.239 --> 00:01:06.840
+category controller within the load
+
+00:01:05.040 --> 00:01:09.240
+method here where we call the get
+
+00:01:06.840 --> 00:01:11.220
+paginated categories we can pass the
+
+00:01:09.240 --> 00:01:14.040
+currently logged in user's ID so
+
+00:01:11.220 --> 00:01:17.280
+something like request get attribute
+
+00:01:14.040 --> 00:01:20.100
+user get ID and then within this method
+
+00:01:17.280 --> 00:01:22.020
+we will accept the user ID and we would
+
+00:01:20.100 --> 00:01:26.100
+add the where condition here so we will
+
+00:01:22.020 --> 00:01:28.920
+do where see user equals user and let's
+
+00:01:26.100 --> 00:01:32.159
+add the parameter here so we'll do user
+
+00:01:28.920 --> 00:01:34.680
+user ID this should now only load the
+
+00:01:32.159 --> 00:01:36.540
+categories that belong to this user
+
+00:01:34.680 --> 00:01:39.119
+let's test this out quick so let's open
+
+00:01:36.540 --> 00:01:40.799
+the browser let's refresh the page and
+
+00:01:39.119 --> 00:01:42.420
+sure enough we don't see any more
+
+00:01:40.799 --> 00:01:44.939
+categories because there are no
+
+00:01:42.420 --> 00:01:47.340
+categories associated with this new user
+
+00:01:44.939 --> 00:01:50.340
+let's create a new category here test
+
+00:01:47.340 --> 00:01:52.680
+and sure enough we see this category so
+
+00:01:50.340 --> 00:01:54.960
+this is the most basic implementation of
+
+00:01:52.680 --> 00:01:56.880
+it and this works but the problem with
+
+00:01:54.960 --> 00:01:59.340
+it is that we would have to add this
+
+00:01:56.880 --> 00:02:01.140
+condition to every single query and it
+
+00:01:59.340 --> 00:02:02.880
+would be easy to forget to add it to
+
+00:02:01.140 --> 00:02:05.159
+some of the queries that needed which
+
+00:02:02.880 --> 00:02:07.079
+would result in data leakage there is a
+
+00:02:05.159 --> 00:02:09.300
+better way to do this and it's called
+
+00:02:07.079 --> 00:02:11.400
+Doctrine filters which allows us to
+
+00:02:09.300 --> 00:02:14.040
+define the filter one time and register
+
+00:02:11.400 --> 00:02:16.500
+it globally Doctrine orm filters allow
+
+00:02:14.040 --> 00:02:19.080
+us to add SQL to the conditional Clauses
+
+00:02:16.500 --> 00:02:21.480
+of queries regardless of where the SQL
+
+00:02:19.080 --> 00:02:23.459
+is generated from it basically filters
+
+00:02:21.480 --> 00:02:25.739
+out the entities and prevents filtered
+
+00:02:23.459 --> 00:02:27.360
+entities from being hydrated there is an
+
+00:02:25.739 --> 00:02:29.580
+example here in the documentation
+
+00:02:27.360 --> 00:02:32.520
+illustrating how we can create a filter
+
+00:02:29.580 --> 00:02:34.500
+class it needs to extend the base SQL
+
+00:02:32.520 --> 00:02:37.020
+filter class and implement the add
+
+00:02:34.500 --> 00:02:39.599
+filter constraint method this method
+
+00:02:37.020 --> 00:02:42.000
+gets the cross metadata of the entity as
+
+00:02:39.599 --> 00:02:43.920
+the first argument and the table Alias
+
+00:02:42.000 --> 00:02:45.660
+as the second there are a couple of
+
+00:02:43.920 --> 00:02:48.300
+rules that need to be followed when
+
+00:02:45.660 --> 00:02:50.280
+using filters as described in here the
+
+00:02:48.300 --> 00:02:52.500
+first rule is that parameters for the
+
+00:02:50.280 --> 00:02:55.860
+query should be set on the filter object
+
+00:02:52.500 --> 00:02:58.260
+by SQL filter set parameter before the
+
+00:02:55.860 --> 00:03:00.060
+filter is used by the orm so basically
+
+00:02:58.260 --> 00:03:02.280
+we should not set the parameters inside
+
+00:03:00.060 --> 00:03:04.620
+this method and the second rule is that
+
+00:03:02.280 --> 00:03:06.239
+the filter must be deterministic then if
+
+00:03:04.620 --> 00:03:08.640
+we scroll down here here we see an
+
+00:03:06.239 --> 00:03:11.159
+example on how we can add this filter to
+
+00:03:08.640 --> 00:03:13.319
+our orm so basically we need to call the
+
+00:03:11.159 --> 00:03:15.360
+add filter method on the orm
+
+00:03:13.319 --> 00:03:17.640
+configuration and register this filter
+
+00:03:15.360 --> 00:03:20.159
+so let's create the filter class let's
+
+00:03:17.640 --> 00:03:22.319
+go back to the code open project files
+
+00:03:20.159 --> 00:03:23.580
+I'll create a new directory here called
+
+00:03:22.319 --> 00:03:26.040
+filters
+
+00:03:23.580 --> 00:03:28.680
+and in here we'll create a new class
+
+00:03:26.040 --> 00:03:31.920
+called user filter
+
+00:03:28.680 --> 00:03:34.080
+let's extend the SQL filter and let's
+
+00:03:31.920 --> 00:03:36.300
+implement the add filter constraint
+
+00:03:34.080 --> 00:03:39.000
+method then in here we're going to
+
+00:03:36.300 --> 00:03:41.819
+return a conditional check where we can
+
+00:03:39.000 --> 00:03:44.819
+compare the user ID of the table Alias
+
+00:03:41.819 --> 00:03:47.819
+to the given user ID parameter so we can
+
+00:03:44.819 --> 00:03:52.500
+do something like return Target table
+
+00:03:47.819 --> 00:03:54.720
+Alias dot user ID equals and we'll use
+
+00:03:52.500 --> 00:03:57.000
+the getparameter method to get the user
+
+00:03:54.720 --> 00:03:59.519
+ID parameter which will handle the
+
+00:03:57.000 --> 00:04:02.040
+proper quoting so this right here is the
+
+00:03:59.519 --> 00:04:04.560
+user ID column on the table and this
+
+00:04:02.040 --> 00:04:06.959
+right here is the user ID parameter that
+
+00:04:04.560 --> 00:04:08.940
+will be passed into this filter so this
+
+00:04:06.959 --> 00:04:11.220
+will basically be the currently logged
+
+00:04:08.940 --> 00:04:13.500
+in user's ID now we need to register
+
+00:04:11.220 --> 00:04:16.380
+this in our Doctrine configuration so
+
+00:04:13.500 --> 00:04:18.900
+let's open container bindings and add
+
+00:04:16.380 --> 00:04:21.540
+the filter in our orm configuration so
+
+00:04:18.900 --> 00:04:25.139
+we have the orm config in here so we'll
+
+00:04:21.540 --> 00:04:27.900
+do orm config add filter we'll call this
+
+00:04:25.139 --> 00:04:30.419
+user and pass the user filter class name
+
+00:04:27.900 --> 00:04:32.639
+as the second argument next we need to
+
+00:04:30.419 --> 00:04:34.979
+enable the filter on the entitymanager
+
+00:04:32.639 --> 00:04:37.560
+and pass down the currently logged in
+
+00:04:34.979 --> 00:04:39.540
+user ID as a parameter so for now we'll
+
+00:04:37.560 --> 00:04:41.940
+do that from the controller so let's
+
+00:04:39.540 --> 00:04:44.160
+open the category controller and right
+
+00:04:41.940 --> 00:04:47.360
+here we can do something like this
+
+00:04:44.160 --> 00:04:50.400
+entity manager service get filters
+
+00:04:47.360 --> 00:04:52.560
+enable user because that's what we
+
+00:04:50.400 --> 00:04:54.660
+called our filter when we registered it
+
+00:04:52.560 --> 00:04:56.820
+in the container bindings and then we'll
+
+00:04:54.660 --> 00:04:59.340
+set the parameter here we need to pass
+
+00:04:56.820 --> 00:05:03.360
+the currently logged in user's ID as the
+
+00:04:59.340 --> 00:05:06.780
+parameter so we'll do user ID equals to
+
+00:05:03.360 --> 00:05:09.180
+this let's format the code we can remove
+
+00:05:06.780 --> 00:05:11.220
+the user ID from this method so let's
+
+00:05:09.180 --> 00:05:13.740
+remove it from here and we can get rid
+
+00:05:11.220 --> 00:05:15.479
+of this wear condition as well now as
+
+00:05:13.740 --> 00:05:17.520
+you can see we no longer have this
+
+00:05:15.479 --> 00:05:20.160
+specific wear condition in our get
+
+00:05:17.520 --> 00:05:22.139
+paginated categories query but that
+
+00:05:20.160 --> 00:05:24.360
+should automatically be added through
+
+00:05:22.139 --> 00:05:26.520
+that filter that we enabled in the
+
+00:05:24.360 --> 00:05:28.500
+controller so let's open the browser now
+
+00:05:26.520 --> 00:05:31.259
+let's refresh the page and as you can
+
+00:05:28.500 --> 00:05:33.720
+can see we still see only one category
+
+00:05:31.259 --> 00:05:36.240
+we can actually inspect the query here
+
+00:05:33.720 --> 00:05:38.220
+so let's open Clockwork switch to the
+
+00:05:36.240 --> 00:05:40.500
+database and as you can see the where
+
+00:05:38.220 --> 00:05:43.020
+Clause with the user ID is automatically
+
+00:05:40.500 --> 00:05:44.820
+added to these queries now this also
+
+00:05:43.020 --> 00:05:47.639
+means that this filter will also be
+
+00:05:44.820 --> 00:05:49.560
+added to all the queries afterwards once
+
+00:05:47.639 --> 00:05:52.080
+we enable it on the entitymanager level
+
+00:05:49.560 --> 00:05:54.300
+however I don't like doing this on the
+
+00:05:52.080 --> 00:05:56.400
+controller level we should already have
+
+00:05:54.300 --> 00:05:58.620
+the filters enabled globally before
+
+00:05:56.400 --> 00:06:00.840
+hitting the controller I think putting
+
+00:05:58.620 --> 00:06:02.639
+this into a middleware makes sense so
+
+00:06:00.840 --> 00:06:04.440
+let's take this code from the controller
+
+00:06:02.639 --> 00:06:06.360
+and we can either create a new
+
+00:06:04.440 --> 00:06:08.460
+middleware something like authorized
+
+00:06:06.360 --> 00:06:10.979
+middleware or we could add this logic
+
+00:06:08.460 --> 00:06:12.780
+within the existing auth middleware we
+
+00:06:10.979 --> 00:06:15.360
+already have the oauth middleware which
+
+00:06:12.780 --> 00:06:18.539
+already has the user instance right here
+
+00:06:15.360 --> 00:06:21.300
+and that passes along the requests so we
+
+00:06:18.539 --> 00:06:23.819
+can add this logic in here as well we
+
+00:06:21.300 --> 00:06:26.039
+can paste that code in here we can
+
+00:06:23.819 --> 00:06:28.440
+inject the entitymanager service so
+
+00:06:26.039 --> 00:06:31.740
+we'll do private read-only entity
+
+00:06:28.440 --> 00:06:35.039
+manager service interface we can change
+
+00:06:31.740 --> 00:06:36.900
+this to just user get ID and I think
+
+00:06:35.039 --> 00:06:39.060
+this looks good so let's open the
+
+00:06:36.900 --> 00:06:41.759
+browser to test this out let's refresh
+
+00:06:39.060 --> 00:06:43.979
+the page and sure enough we only see the
+
+00:06:41.759 --> 00:06:46.740
+single category let's try to inspect
+
+00:06:43.979 --> 00:06:48.840
+element here and change the ID of the
+
+00:06:46.740 --> 00:06:51.180
+category to something else that doesn't
+
+00:06:48.840 --> 00:06:53.340
+belong to us so I have another category
+
+00:06:51.180 --> 00:06:56.759
+that was created by my original user
+
+00:06:53.340 --> 00:06:59.039
+with id2 so if I click on delete here
+
+00:06:56.759 --> 00:07:01.139
+without the proper authorization it
+
+00:06:59.039 --> 00:07:03.000
+would essentially delete that category
+
+00:07:01.139 --> 00:07:04.740
+that doesn't belong to this user even
+
+00:07:03.000 --> 00:07:07.259
+though we don't see that category here
+
+00:07:04.740 --> 00:07:09.539
+but with the proper authorization that
+
+00:07:07.259 --> 00:07:11.940
+automatically adds this filter to all
+
+00:07:09.539 --> 00:07:13.979
+the queries should filter that out and
+
+00:07:11.940 --> 00:07:16.620
+not even allow the loading of that
+
+00:07:13.979 --> 00:07:19.020
+entity so if I click on delete we see
+
+00:07:16.620 --> 00:07:21.720
+that we get resource not found error
+
+00:07:19.020 --> 00:07:24.180
+because it's returning 404. if we
+
+00:07:21.720 --> 00:07:26.460
+inspect the Clockwork here and switch to
+
+00:07:24.180 --> 00:07:28.380
+the database we see that it's trying to
+
+00:07:26.460 --> 00:07:32.639
+load from the categories where the ID
+
+00:07:28.380 --> 00:07:34.440
+these two and the user ID is 215 and
+
+00:07:32.639 --> 00:07:37.199
+that's the ID of the currently logged in
+
+00:07:34.440 --> 00:07:39.360
+user and this category does not belong
+
+00:07:37.199 --> 00:07:41.460
+to this user because this category was
+
+00:07:39.360 --> 00:07:43.440
+created by my other user that's why
+
+00:07:41.460 --> 00:07:46.080
+we're getting this 404 resource not
+
+00:07:43.440 --> 00:07:49.080
+found as a reminder that 404 is being
+
+00:07:46.080 --> 00:07:51.120
+triggered from the route entity binding
+
+00:07:49.080 --> 00:07:53.580
+strategy we have it right here where we
+
+00:07:51.120 --> 00:07:55.800
+try to load the entity by The Entity ID
+
+00:07:53.580 --> 00:07:58.800
+and if the entity is not found we
+
+00:07:55.800 --> 00:08:01.860
+trigger the 404. great so let's actually
+
+00:07:58.800 --> 00:08:04.080
+improve our auth middleware just a
+
+00:08:01.860 --> 00:08:06.900
+little bit we can extract this logic
+
+00:08:04.080 --> 00:08:09.060
+into entity manager service itself so
+
+00:08:06.900 --> 00:08:11.460
+instead of doing get filters enable and
+
+00:08:09.060 --> 00:08:13.620
+set parameter what we can do is that we
+
+00:08:11.460 --> 00:08:17.220
+can simplify this and simply call
+
+00:08:13.620 --> 00:08:20.940
+something like enable user auth filter
+
+00:08:17.220 --> 00:08:23.520
+and pass the user ID this way we can
+
+00:08:20.940 --> 00:08:25.620
+create this method on the interface so
+
+00:08:23.520 --> 00:08:28.860
+we'll take the user ID as an argument
+
+00:08:25.620 --> 00:08:31.740
+and this will return nothing let's open
+
+00:08:28.860 --> 00:08:34.260
+our entity manager service and provide
+
+00:08:31.740 --> 00:08:36.300
+the implementation for that method and
+
+00:08:34.260 --> 00:08:38.820
+we'll paste in the code that we copied
+
+00:08:36.300 --> 00:08:42.180
+now in here we can simply do these get
+
+00:08:38.820 --> 00:08:44.760
+filters enable user set parameter and
+
+00:08:42.180 --> 00:08:46.920
+pass user ID this way and we should be
+
+00:08:44.760 --> 00:08:48.899
+good to go great let's go back to the
+
+00:08:46.920 --> 00:08:51.000
+browser and test this out to make sure
+
+00:08:48.899 --> 00:08:53.760
+that it still works let's refresh the
+
+00:08:51.000 --> 00:08:56.220
+page that still works let's go to the
+
+00:08:53.760 --> 00:08:58.920
+transactions page and we're getting an
+
+00:08:56.220 --> 00:09:01.320
+error let's inspect what the error is so
+
+00:08:58.920 --> 00:09:04.080
+the error states that the column user ID
+
+00:09:01.320 --> 00:09:06.540
+is not found on R2 so that's the
+
+00:09:04.080 --> 00:09:09.120
+receipts table which makes sense because
+
+00:09:06.540 --> 00:09:11.279
+it is adding the filter to all the
+
+00:09:09.120 --> 00:09:13.740
+queries on all the entities and the
+
+00:09:11.279 --> 00:09:15.660
+receipts table does not have user
+
+00:09:13.740 --> 00:09:18.180
+relationship we see it belongs to the
+
+00:09:15.660 --> 00:09:20.220
+transaction not to the user to fix this
+
+00:09:18.180 --> 00:09:22.500
+what we can do is that we can add the
+
+00:09:20.220 --> 00:09:25.140
+filter only to those entities that have
+
+00:09:22.500 --> 00:09:26.940
+the user or have the owner we can do
+
+00:09:25.140 --> 00:09:29.399
+this by introducing some sort of
+
+00:09:26.940 --> 00:09:32.220
+interface that the entire is with the
+
+00:09:29.399 --> 00:09:33.720
+user relationship can implement we can
+
+00:09:32.220 --> 00:09:36.600
+call this interface something like
+
+00:09:33.720 --> 00:09:38.519
+ownable interface so let's open our
+
+00:09:36.600 --> 00:09:42.060
+contracts let's create a new contract
+
+00:09:38.519 --> 00:09:44.160
+here we'll call it ownable interface and
+
+00:09:42.060 --> 00:09:46.920
+we can also add a method here that will
+
+00:09:44.160 --> 00:09:49.260
+return the proper user instance or the
+
+00:09:46.920 --> 00:09:52.680
+owner instance of that entity so we'll
+
+00:09:49.260 --> 00:09:55.680
+do public function get user and this
+
+00:09:52.680 --> 00:09:57.839
+will return user interface now we can
+
+00:09:55.680 --> 00:10:00.180
+implement this interface within the
+
+00:09:57.839 --> 00:10:02.700
+transaction and category entities so
+
+00:10:00.180 --> 00:10:05.399
+let's open the category entity we'll
+
+00:10:02.700 --> 00:10:07.620
+implement it in here let's import this
+
+00:10:05.399 --> 00:10:09.779
+class and we already have the getuser
+
+00:10:07.620 --> 00:10:12.060
+method on the category entity so we're
+
+00:10:09.779 --> 00:10:14.160
+good by just implementing that interface
+
+00:10:12.060 --> 00:10:17.300
+we can do the same on the transaction
+
+00:10:14.160 --> 00:10:21.000
+entity so let's open that Implement
+
+00:10:17.300 --> 00:10:22.740
+ownable interface and again we have the
+
+00:10:21.000 --> 00:10:24.899
+get user method on the transaction
+
+00:10:22.740 --> 00:10:28.200
+entity as well then we need to adjust
+
+00:10:24.899 --> 00:10:30.660
+our user filter here to only do this for
+
+00:10:28.200 --> 00:10:32.940
+classes that Implement that honorable
+
+00:10:30.660 --> 00:10:35.399
+interface so we basically need to check
+
+00:10:32.940 --> 00:10:37.440
+if the target entity implements the
+
+00:10:35.399 --> 00:10:39.720
+ownable interface we can actually get
+
+00:10:37.440 --> 00:10:42.120
+the reflection class instance from this
+
+00:10:39.720 --> 00:10:45.180
+class metadata object so we can do
+
+00:10:42.120 --> 00:10:48.000
+something like if Target entity get
+
+00:10:45.180 --> 00:10:51.060
+reflection class implements interface
+
+00:10:48.000 --> 00:10:53.940
+and will provide vulnerable interface
+
+00:10:51.060 --> 00:10:56.579
+class name only then do this thing
+
+00:10:53.940 --> 00:10:59.579
+otherwise do nothing so actually let's
+
+00:10:56.579 --> 00:11:02.519
+negate this so if the target entity does
+
+00:10:59.579 --> 00:11:05.160
+not implement the ownable interface then
+
+00:11:02.519 --> 00:11:07.620
+we'll simply return blank otherwise
+
+00:11:05.160 --> 00:11:10.140
+we'll add this filter let's add the
+
+00:11:07.620 --> 00:11:12.839
+string as the return type here and we
+
+00:11:10.140 --> 00:11:15.240
+should be able to test this out so let's
+
+00:11:12.839 --> 00:11:17.880
+go back to the browser let's refresh the
+
+00:11:15.240 --> 00:11:19.980
+transactions page and sure enough now
+
+00:11:17.880 --> 00:11:22.560
+our transactions page loads without
+
+00:11:19.980 --> 00:11:24.660
+errors and we don't see any transactions
+
+00:11:22.560 --> 00:11:26.700
+because all those transactions belong to
+
+00:11:24.660 --> 00:11:28.920
+another user we go back to the
+
+00:11:26.700 --> 00:11:31.140
+categories we again see that single
+
+00:11:28.920 --> 00:11:33.000
+category go back to the transactions
+
+00:11:31.140 --> 00:11:35.640
+let's create a new transaction here so
+
+00:11:33.000 --> 00:11:39.000
+we'll do test we'll set some date here
+
+00:11:35.640 --> 00:11:40.740
+enter amount select the category and as
+
+00:11:39.000 --> 00:11:43.320
+you can see even the drop down only
+
+00:11:40.740 --> 00:11:45.240
+loads the single category that belongs
+
+00:11:43.320 --> 00:11:47.220
+to this user and this all works
+
+00:11:45.240 --> 00:11:49.140
+seamlessly because that filter is
+
+00:11:47.220 --> 00:11:52.380
+applied behind the scenes to all those
+
+00:11:49.140 --> 00:11:55.500
+queries so let's select that test click
+
+00:11:52.380 --> 00:11:57.720
+create and sure enough that works we can
+
+00:11:55.500 --> 00:12:00.420
+mark this as reviewed Market is not
+
+00:11:57.720 --> 00:12:03.060
+reviewed we can edit it and that works
+
+00:12:00.420 --> 00:12:05.700
+as well now there may be time where we
+
+00:12:03.060 --> 00:12:08.399
+may want to check if a specific given
+
+00:12:05.700 --> 00:12:10.680
+user entity can manage another specific
+
+00:12:08.399 --> 00:12:12.899
+entity right now this all works around
+
+00:12:10.680 --> 00:12:15.660
+the currently logged in user but what if
+
+00:12:12.899 --> 00:12:18.000
+we wanted to check if any given user can
+
+00:12:15.660 --> 00:12:20.820
+manage a specific transaction or a
+
+00:12:18.000 --> 00:12:22.800
+category we can do this by introducing a
+
+00:12:20.820 --> 00:12:25.320
+new method something like can manage
+
+00:12:22.800 --> 00:12:27.720
+within the user entity so let's open the
+
+00:12:25.320 --> 00:12:31.560
+user entity add a new method here called
+
+00:12:27.720 --> 00:12:34.440
+public function can manage and this will
+
+00:12:31.560 --> 00:12:37.079
+accept the ownable interface entity as
+
+00:12:34.440 --> 00:12:39.600
+an argument and will return Boolean true
+
+00:12:37.079 --> 00:12:42.120
+or false if the given user can manage
+
+00:12:39.600 --> 00:12:45.500
+this entity and the check here is pretty
+
+00:12:42.120 --> 00:12:49.860
+simple we can do return this get ID
+
+00:12:45.500 --> 00:12:52.680
+equals to entity get user get ID so
+
+00:12:49.860 --> 00:12:55.079
+we're checking if the ID of this user
+
+00:12:52.680 --> 00:12:58.980
+entity whatever the object that is is
+
+00:12:55.079 --> 00:13:00.959
+equal to the ID of the ownable interface
+
+00:12:58.980 --> 00:13:03.060
+entity so if this is a transaction
+
+00:13:00.959 --> 00:13:06.779
+entity we're checking if this user
+
+00:13:03.060 --> 00:13:09.180
+object ID equals to the transaction user
+
+00:13:06.779 --> 00:13:11.639
+ID so with this method we can basically
+
+00:13:09.180 --> 00:13:14.160
+load any user entity from the database
+
+00:13:11.639 --> 00:13:16.139
+and check if that user can manage any
+
+00:13:14.160 --> 00:13:18.420
+transaction entity or any category
+
+00:13:16.139 --> 00:13:20.940
+entity or any entity that implements
+
+00:13:18.420 --> 00:13:22.860
+this ownable interface alright there is
+
+00:13:20.940 --> 00:13:25.139
+one change that I made behind the scenes
+
+00:13:22.860 --> 00:13:27.600
+on the transaction entity that I forgot
+
+00:13:25.139 --> 00:13:30.120
+to mention and that is this Cascade
+
+00:13:27.600 --> 00:13:31.980
+option with remove so on the receipts
+
+00:13:30.120 --> 00:13:34.200
+relationship shape I added the Cascade
+
+00:13:31.980 --> 00:13:36.420
+remove argument here because it was
+
+00:13:34.200 --> 00:13:38.940
+drawing an error when trying to delete a
+
+00:13:36.420 --> 00:13:41.399
+transaction that had some receipts on it
+
+00:13:38.940 --> 00:13:43.440
+so if you face similar errors just add
+
+00:13:41.399 --> 00:13:45.420
+this Cascade here that way whenever the
+
+00:13:43.440 --> 00:13:47.880
+transaction is deleted it will also
+
+00:13:45.420 --> 00:13:49.800
+delete all the associated receipts all
+
+00:13:47.880 --> 00:13:52.320
+right another thing that I want you to
+
+00:13:49.800 --> 00:13:54.660
+note is that in the receipt controller
+
+00:13:52.320 --> 00:13:57.360
+we have this additional authorization
+
+00:13:54.660 --> 00:14:00.420
+check here where we're comparing the ID
+
+00:13:57.360 --> 00:14:02.700
+of the transaction from the receipt to
+
+00:14:00.420 --> 00:14:05.100
+the transaction ID we're basically
+
+00:14:02.700 --> 00:14:07.260
+ensuring here that the receipt belongs
+
+00:14:05.100 --> 00:14:09.420
+to the transaction because receipt has
+
+00:14:07.260 --> 00:14:11.279
+no user relationship it has a reference
+
+00:14:09.420 --> 00:14:13.320
+to the transaction and if user is
+
+00:14:11.279 --> 00:14:15.240
+playing games and passing the ID of a
+
+00:14:13.320 --> 00:14:17.100
+receipt that does not belong to them we
+
+00:14:15.240 --> 00:14:19.620
+can respond with the proper error
+
+00:14:17.100 --> 00:14:21.300
+laravel does this by using policies but
+
+00:14:19.620 --> 00:14:23.160
+we won't go that far since our
+
+00:14:21.300 --> 00:14:24.959
+application is pretty simple and I'm
+
+00:14:23.160 --> 00:14:27.600
+okay with having this check here since
+
+00:14:24.959 --> 00:14:29.579
+we only do it two times also please note
+
+00:14:27.600 --> 00:14:30.839
+that if you're building raw queries then
+
+00:14:29.579 --> 00:14:32.940
+you will have to add the the
+
+00:14:30.839 --> 00:14:34.920
+authorization party yourself for example
+
+00:14:32.940 --> 00:14:37.079
+if I were to get the connection from The
+
+00:14:34.920 --> 00:14:39.120
+Entity manager and run the update query
+
+00:14:37.079 --> 00:14:41.100
+manually it is not going to add the
+
+00:14:39.120 --> 00:14:42.420
+enabled filters on it you will have to
+
+00:14:41.100 --> 00:14:44.519
+add the work conditions yourself
+
+00:14:42.420 --> 00:14:46.620
+manually to ensure that it's updating
+
+00:14:44.519 --> 00:14:49.019
+the correct records but if you use
+
+00:14:46.620 --> 00:14:50.579
+entities and regular orm query Builder
+
+00:14:49.019 --> 00:14:52.740
+and stuff then the filter should
+
+00:14:50.579 --> 00:14:54.180
+automatically be applied so this is it
+
+00:14:52.740 --> 00:14:55.740
+for this video thanks for watching
+
+00:14:54.180 --> 00:14:57.360
+please hit the like button if you
+
+00:14:55.740 --> 00:14:59.339
+enjoyed it and subscribe to the channel
+
+00:14:57.360 --> 00:15:02.899
+if you haven't already done so until
+
+00:14:59.339 --> 00:15:02.899
+next time happy coding

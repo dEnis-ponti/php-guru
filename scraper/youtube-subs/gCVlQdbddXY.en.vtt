@@ -1,0 +1,1546 @@
+WEBVTT
+
+00:00:05.359 --> 00:00:08.880
+in the previous video we discussed these
+
+00:00:07.040 --> 00:00:10.480
+operators and there were arithmetic
+
+00:00:08.880 --> 00:00:11.120
+assignment string and comparison
+
+00:00:10.480 --> 00:00:12.880
+operators
+
+00:00:11.120 --> 00:00:14.880
+let's now move on to the error control
+
+00:00:12.880 --> 00:00:15.200
+operator and that is the add sign right
+
+00:00:14.880 --> 00:00:17.039
+here
+
+00:00:15.200 --> 00:00:19.039
+whatever control operator does is that
+
+00:00:17.039 --> 00:00:21.039
+if you add this to an expression it will
+
+00:00:19.039 --> 00:00:22.480
+simply suppress any errors from that
+
+00:00:21.039 --> 00:00:24.400
+expression and the errors that it
+
+00:00:22.480 --> 00:00:26.240
+suppresses mainly depends on how you
+
+00:00:24.400 --> 00:00:26.960
+have your error handling configured in
+
+00:00:26.240 --> 00:00:29.720
+php
+
+00:00:26.960 --> 00:00:30.880
+so for example if i have x equals
+
+00:00:29.720 --> 00:00:32.559
+file.txt
+
+00:00:30.880 --> 00:00:34.320
+and don't worry about the file function
+
+00:00:32.559 --> 00:00:36.239
+here it basically just reads the file
+
+00:00:34.320 --> 00:00:38.160
+but in this case this file does not
+
+00:00:36.239 --> 00:00:40.320
+exist so if we refresh the page
+
+00:00:38.160 --> 00:00:42.399
+we get warning that file does not exist
+
+00:00:40.320 --> 00:00:44.079
+now if you wanted to suppress this error
+
+00:00:42.399 --> 00:00:45.520
+you could add the add sign
+
+00:00:44.079 --> 00:00:47.520
+right in the front and then if you
+
+00:00:45.520 --> 00:00:49.760
+refresh the page the error is gone
+
+00:00:47.520 --> 00:00:51.520
+i do not recommend using this operator
+
+00:00:49.760 --> 00:00:53.760
+at all unless you have a really really
+
+00:00:51.520 --> 00:00:55.840
+good use case for it in some cases maybe
+
+00:00:53.760 --> 00:00:56.800
+you want to suppress some api calls or
+
+00:00:55.840 --> 00:00:58.480
+something but
+
+00:00:56.800 --> 00:00:59.840
+i still don't recommend using this
+
+00:00:58.480 --> 00:01:01.680
+operator i just wanted to show this
+
+00:00:59.840 --> 00:01:03.760
+operator to you and show you how it
+
+00:01:01.680 --> 00:01:05.680
+works in case you come across it in some
+
+00:01:03.760 --> 00:01:07.920
+other code base but i personally would
+
+00:01:05.680 --> 00:01:10.240
+not use adsine because it simply
+
+00:01:07.920 --> 00:01:12.320
+silences your application it does not
+
+00:01:10.240 --> 00:01:14.159
+solve any issues it does not fix your
+
+00:01:12.320 --> 00:01:16.000
+problems and you might not even be aware
+
+00:01:14.159 --> 00:01:17.680
+that your application has these errors
+
+00:01:16.000 --> 00:01:19.680
+because you were suppressing it so in
+
+00:01:17.680 --> 00:01:21.759
+short just don't use this operator try
+
+00:01:19.680 --> 00:01:23.520
+to build a better error handling around
+
+00:01:21.759 --> 00:01:25.360
+your application and we'll cover error
+
+00:01:23.520 --> 00:01:27.200
+handling in more detail in separate
+
+00:01:25.360 --> 00:01:28.880
+video so let's move on to the increment
+
+00:01:27.200 --> 00:01:30.400
+and decrement operators you could use
+
+00:01:28.880 --> 00:01:32.320
+incrementing operator to increment
+
+00:01:30.400 --> 00:01:34.479
+values by one or use decrementing
+
+00:01:32.320 --> 00:01:36.240
+operator to decrement value by one there
+
+00:01:34.479 --> 00:01:37.840
+are two types of increment and decrement
+
+00:01:36.240 --> 00:01:39.600
+operators and these are pre and
+
+00:01:37.840 --> 00:01:40.000
+post-incremental decrements so for
+
+00:01:39.600 --> 00:01:42.159
+example
+
+00:01:40.000 --> 00:01:43.840
+you could have x equals to five and then
+
+00:01:42.159 --> 00:01:45.600
+you could do post increment
+
+00:01:43.840 --> 00:01:47.280
+like this and then you could do post
+
+00:01:45.600 --> 00:01:48.159
+decrement like this you could do
+
+00:01:47.280 --> 00:01:50.399
+pre-increment
+
+00:01:48.159 --> 00:01:52.399
+like this and then pre-decrement like
+
+00:01:50.399 --> 00:01:54.240
+this so the post decrement here
+
+00:01:52.399 --> 00:01:56.399
+what it does is that first it returns
+
+00:01:54.240 --> 00:01:58.399
+the value and then does the increment
+
+00:01:56.399 --> 00:02:00.560
+same for the post increment it first
+
+00:01:58.399 --> 00:02:02.079
+returns the value and then decrements it
+
+00:02:00.560 --> 00:02:04.079
+in case of a pre-increment and
+
+00:02:02.079 --> 00:02:06.320
+pre-decrement it first increments and
+
+00:02:04.079 --> 00:02:07.680
+decrements and then returns the value so
+
+00:02:06.320 --> 00:02:10.720
+to put this in practice
+
+00:02:07.680 --> 00:02:12.400
+let's do echo x plus plus and we get
+
+00:02:10.720 --> 00:02:14.560
+five and the reason for that is because
+
+00:02:12.400 --> 00:02:15.360
+it first returns the value and then does
+
+00:02:14.560 --> 00:02:17.920
+the increment
+
+00:02:15.360 --> 00:02:18.400
+if we did echo x right after we'll get
+
+00:02:17.920 --> 00:02:20.319
+six
+
+00:02:18.400 --> 00:02:22.160
+however if we did the pre-increment then
+
+00:02:20.319 --> 00:02:24.160
+we will get six right away so if we
+
+00:02:22.160 --> 00:02:25.840
+refresh we get six and then six right
+
+00:02:24.160 --> 00:02:27.760
+after as well the same applies to the
+
+00:02:25.840 --> 00:02:29.120
+decrement operator a quick note here
+
+00:02:27.760 --> 00:02:30.480
+that the increment and decrement
+
+00:02:29.120 --> 00:02:32.560
+operators only affect
+
+00:02:30.480 --> 00:02:34.720
+numbers and strings arrays booleans
+
+00:02:32.560 --> 00:02:36.000
+resources and objects are not affected
+
+00:02:34.720 --> 00:02:39.200
+so for example if we had
+
+00:02:36.000 --> 00:02:41.440
+x equal to true and we did plus plus x
+
+00:02:39.200 --> 00:02:43.440
+we refresh we get one so it's not going
+
+00:02:41.440 --> 00:02:45.840
+to increment true to something else
+
+00:02:43.440 --> 00:02:48.239
+decrementing a null value has no effect
+
+00:02:45.840 --> 00:02:49.599
+but incrementing null will result in one
+
+00:02:48.239 --> 00:02:52.800
+so for example if we did
+
+00:02:49.599 --> 00:02:55.440
+no and then plus plus x we'll get one
+
+00:02:52.800 --> 00:02:55.920
+if we did decrementing it has no effect
+
+00:02:55.440 --> 00:02:57.680
+on it
+
+00:02:55.920 --> 00:02:59.680
+so it's just gonna return nothing
+
+00:02:57.680 --> 00:03:01.840
+decrementing also has no effect on the
+
+00:02:59.680 --> 00:03:03.519
+string values but incrementing has
+
+00:03:01.840 --> 00:03:04.720
+effect on the string values so for
+
+00:03:03.519 --> 00:03:07.280
+example if we had
+
+00:03:04.720 --> 00:03:09.120
+abc here and we did decrement it will
+
+00:03:07.280 --> 00:03:10.959
+have no effect on it but if we did
+
+00:03:09.120 --> 00:03:12.959
+increment it's just going to increment
+
+00:03:10.959 --> 00:03:13.680
+the characters so if we refresh we get
+
+00:03:12.959 --> 00:03:15.920
+abd
+
+00:03:13.680 --> 00:03:17.200
+instead of abc so now let's move on to
+
+00:03:15.920 --> 00:03:19.120
+the logical operators
+
+00:03:17.200 --> 00:03:20.879
+the logical operators basically allow
+
+00:03:19.120 --> 00:03:22.080
+you to combine multiple conditions
+
+00:03:20.879 --> 00:03:23.840
+together so you could use these
+
+00:03:22.080 --> 00:03:26.080
+operators to basically combine and
+
+00:03:23.840 --> 00:03:27.680
+create a larger conditional statement
+
+00:03:26.080 --> 00:03:29.360
+let's go over them one by one the first
+
+00:03:27.680 --> 00:03:30.640
+one we have an end operator and it
+
+00:03:29.360 --> 00:03:32.959
+evaluates to true
+
+00:03:30.640 --> 00:03:34.560
+only if the both operands evaluate to
+
+00:03:32.959 --> 00:03:37.360
+true so for example if we had
+
+00:03:34.560 --> 00:03:37.840
+x equals to true and then y equals to
+
+00:03:37.360 --> 00:03:40.720
+false
+
+00:03:37.840 --> 00:03:42.560
+and then we did bar dump x and y this
+
+00:03:40.720 --> 00:03:45.360
+will only get evaluated to true
+
+00:03:42.560 --> 00:03:47.440
+if both x and y evaluates to true in
+
+00:03:45.360 --> 00:03:48.080
+this case y evaluates to false and
+
+00:03:47.440 --> 00:03:50.319
+therefore
+
+00:03:48.080 --> 00:03:52.080
+this operation here will evaluate to
+
+00:03:50.319 --> 00:03:53.439
+false if we refresh the page we get
+
+00:03:52.080 --> 00:03:55.519
+false if we change y
+
+00:03:53.439 --> 00:03:57.519
+to true now we'll get true just to note
+
+00:03:55.519 --> 00:03:58.480
+here x and y don't need to be boolean
+
+00:03:57.519 --> 00:04:00.480
+values you could be
+
+00:03:58.480 --> 00:04:02.879
+integer or any other data type as you
+
+00:04:00.480 --> 00:04:04.640
+know php does the type conversion for
+
+00:04:02.879 --> 00:04:06.159
+you so we could set this to 1 and we
+
+00:04:04.640 --> 00:04:07.760
+could set this to 1 as well and this
+
+00:04:06.159 --> 00:04:09.760
+will return true as well we could set
+
+00:04:07.760 --> 00:04:12.159
+this to 0 and then it will be false
+
+00:04:09.760 --> 00:04:14.959
+the next operator is or and it evaluates
+
+00:04:12.159 --> 00:04:16.799
+to true if either x or y evaluates to
+
+00:04:14.959 --> 00:04:19.120
+true so if we change this to
+
+00:04:16.799 --> 00:04:19.840
+or this operation will evaluate to true
+
+00:04:19.120 --> 00:04:22.000
+now because
+
+00:04:19.840 --> 00:04:23.600
+x evaluates to true and if we change it
+
+00:04:22.000 --> 00:04:25.360
+around and we do it this way
+
+00:04:23.600 --> 00:04:26.720
+this will evaluate to true again but if
+
+00:04:25.360 --> 00:04:28.800
+we change this to false
+
+00:04:26.720 --> 00:04:31.040
+now it will evaluate to false the third
+
+00:04:28.800 --> 00:04:32.639
+one is a unary operator and it's just a
+
+00:04:31.040 --> 00:04:35.759
+negation so if he did
+
+00:04:32.639 --> 00:04:37.600
+not x or y what it will do is that it
+
+00:04:35.759 --> 00:04:40.080
+will negate whatever the value of
+
+00:04:37.600 --> 00:04:41.520
+x is so in this case x evaluates to
+
+00:04:40.080 --> 00:04:43.520
+false because it's zero
+
+00:04:41.520 --> 00:04:44.880
+and then the negation will make it true
+
+00:04:43.520 --> 00:04:46.960
+and because this expression here
+
+00:04:44.880 --> 00:04:48.639
+evaluates to true the entire expression
+
+00:04:46.960 --> 00:04:50.560
+will evaluate to true because we're
+
+00:04:48.639 --> 00:04:52.639
+using the or operator so if we refresh
+
+00:04:50.560 --> 00:04:54.560
+the page we get true php also has a
+
+00:04:52.639 --> 00:04:56.160
+second variation of these operators and
+
+00:04:54.560 --> 00:04:58.639
+these are the keywords and
+
+00:04:56.160 --> 00:05:00.800
+or and sort even though this end and
+
+00:04:58.639 --> 00:05:02.080
+this end do the same thing logically
+
+00:05:00.800 --> 00:05:04.080
+they're actually different
+
+00:05:02.080 --> 00:05:05.680
+in php and the difference is in their
+
+00:05:04.080 --> 00:05:07.360
+precedence and we're going to cover
+
+00:05:05.680 --> 00:05:09.199
+precedence in a separate video because
+
+00:05:07.360 --> 00:05:11.280
+it is a very important topic let me show
+
+00:05:09.199 --> 00:05:11.680
+you an example so if we have x equals to
+
+00:05:11.280 --> 00:05:13.680
+true
+
+00:05:11.680 --> 00:05:15.520
+and then y equals to false and then we
+
+00:05:13.680 --> 00:05:18.800
+set z equals to x
+
+00:05:15.520 --> 00:05:20.720
+and y and then we've our dump z we get
+
+00:05:18.800 --> 00:05:21.840
+false and that's expected right because
+
+00:05:20.720 --> 00:05:24.240
+one of them is false
+
+00:05:21.840 --> 00:05:26.240
+however if you use the keyword end you
+
+00:05:24.240 --> 00:05:28.400
+would expect the result would be false
+
+00:05:26.240 --> 00:05:30.080
+also but if you refresh the page we get
+
+00:05:28.400 --> 00:05:31.680
+true and the reason for that is because
+
+00:05:30.080 --> 00:05:33.919
+of the precedence the assignment
+
+00:05:31.680 --> 00:05:35.120
+operator has higher precedence than the
+
+00:05:33.919 --> 00:05:37.440
+end operator here
+
+00:05:35.120 --> 00:05:39.360
+and therefore this gets evaluated first
+
+00:05:37.440 --> 00:05:41.039
+and then this gets evaluated after and
+
+00:05:39.360 --> 00:05:42.800
+it just gets discarded so this is why
+
+00:05:41.039 --> 00:05:45.120
+you should be careful if you decide to
+
+00:05:42.800 --> 00:05:45.440
+use these keywords php does something
+
+00:05:45.120 --> 00:05:46.880
+called
+
+00:05:45.440 --> 00:05:49.120
+short circuiting when it comes to
+
+00:05:46.880 --> 00:05:51.759
+logical operators let's say that we have
+
+00:05:49.120 --> 00:05:52.880
+x equals to true and y equals to false
+
+00:05:51.759 --> 00:05:55.520
+and then we did
+
+00:05:52.880 --> 00:05:57.280
+x or y we would get true but the y
+
+00:05:55.520 --> 00:05:59.520
+expression here actually never gets
+
+00:05:57.280 --> 00:06:01.680
+evaluated because it is short-circuited
+
+00:05:59.520 --> 00:06:03.520
+for logical or operator to evaluate to
+
+00:06:01.680 --> 00:06:05.280
+true only one of the operands need to
+
+00:06:03.520 --> 00:06:06.000
+evaluate to true and in this case the
+
+00:06:05.280 --> 00:06:07.919
+first operand
+
+00:06:06.000 --> 00:06:09.440
+gets evaluated to true and therefore
+
+00:06:07.919 --> 00:06:11.759
+rest of the operands don't need to
+
+00:06:09.440 --> 00:06:13.840
+evaluate and php short circuits them and
+
+00:06:11.759 --> 00:06:15.919
+does not evaluate it so the final answer
+
+00:06:13.840 --> 00:06:18.000
+is true without ever executing y
+
+00:06:15.919 --> 00:06:19.680
+to show you this in a better example i'm
+
+00:06:18.000 --> 00:06:21.199
+just going to create a quick function
+
+00:06:19.680 --> 00:06:22.639
+here and don't worry about functions
+
+00:06:21.199 --> 00:06:24.479
+we're going to cover functions in a
+
+00:06:22.639 --> 00:06:26.319
+separate video just bear with me here
+
+00:06:24.479 --> 00:06:28.880
+let's say that we had a function called
+
+00:06:26.319 --> 00:06:31.680
+hello and all it did was it echoed out
+
+00:06:28.880 --> 00:06:34.000
+hello world and returned false if we
+
+00:06:31.680 --> 00:06:36.160
+used hello in here you would think that
+
+00:06:34.000 --> 00:06:38.160
+hello world would get printed on screen
+
+00:06:36.160 --> 00:06:39.280
+and if we refresh the page it does not
+
+00:06:38.160 --> 00:06:41.280
+and that's because
+
+00:06:39.280 --> 00:06:43.199
+hello will actually never run if we
+
+00:06:41.280 --> 00:06:45.440
+change this to end operator and we
+
+00:06:43.199 --> 00:06:45.759
+refresh the page we see the hello world
+
+00:06:45.440 --> 00:06:48.000
+and
+
+00:06:45.759 --> 00:06:50.080
+false as the value because for logical
+
+00:06:48.000 --> 00:06:52.000
+and operator to evaluate to true
+
+00:06:50.080 --> 00:06:53.919
+both of the operands need to evaluate to
+
+00:06:52.000 --> 00:06:54.880
+true and because the first opera and the
+
+00:06:53.919 --> 00:06:56.800
+value is too true
+
+00:06:54.880 --> 00:06:59.360
+he needs to check the other operands as
+
+00:06:56.800 --> 00:07:01.599
+well if we changed x equal to false
+
+00:06:59.360 --> 00:07:02.880
+now again php will short circuit this
+
+00:07:01.599 --> 00:07:05.440
+and hello will never run
+
+00:07:02.880 --> 00:07:07.120
+because x evaluates to false and logical
+
+00:07:05.440 --> 00:07:08.720
+and operator does not need to check any
+
+00:07:07.120 --> 00:07:10.960
+of the other operands because the whole
+
+00:07:08.720 --> 00:07:13.120
+expression already evaluates to false if
+
+00:07:10.960 --> 00:07:14.319
+we refresh we get false what if you did
+
+00:07:13.120 --> 00:07:16.639
+something like or
+
+00:07:14.319 --> 00:07:17.919
+true would hello get executed in this
+
+00:07:16.639 --> 00:07:19.759
+case and the answer is
+
+00:07:17.919 --> 00:07:21.680
+no if we refresh the page we get the
+
+00:07:19.759 --> 00:07:23.840
+value true which means that it actually
+
+00:07:21.680 --> 00:07:25.919
+evaluates this section here but hello
+
+00:07:23.840 --> 00:07:28.000
+still never gets executed and the reason
+
+00:07:25.919 --> 00:07:30.080
+for that is operator precedence and
+
+00:07:28.000 --> 00:07:32.160
+associativity and we'll talk about that
+
+00:07:30.080 --> 00:07:33.599
+in the next video in more detail but
+
+00:07:32.160 --> 00:07:35.440
+basically what happens here
+
+00:07:33.599 --> 00:07:37.280
+is that end operator has higher
+
+00:07:35.440 --> 00:07:39.360
+precedence than the or operator and
+
+00:07:37.280 --> 00:07:41.759
+therefore this is grouped together and
+
+00:07:39.360 --> 00:07:42.560
+gets executed first so the value of this
+
+00:07:41.759 --> 00:07:45.520
+expression
+
+00:07:42.560 --> 00:07:47.840
+is false and because this returns false
+
+00:07:45.520 --> 00:07:49.919
+the or operator needs to check the other
+
+00:07:47.840 --> 00:07:51.919
+operands and therefore the true gets
+
+00:07:49.919 --> 00:07:52.960
+evaluated and the final result of the
+
+00:07:51.919 --> 00:07:54.560
+expression is true
+
+00:07:52.960 --> 00:07:56.960
+alright let's talk about the bitwise
+
+00:07:54.560 --> 00:07:58.000
+operators bitwise operators are used to
+
+00:07:56.960 --> 00:08:00.479
+perform bit level
+
+00:07:58.000 --> 00:08:02.479
+operations think of bits as on off
+
+00:08:00.479 --> 00:08:03.520
+switches it's binary right so it's just
+
+00:08:02.479 --> 00:08:05.520
+zeros and ones
+
+00:08:03.520 --> 00:08:07.759
+you could use the following operators to
+
+00:08:05.520 --> 00:08:10.240
+flip those switches you can flip zero to
+
+00:08:07.759 --> 00:08:12.080
+one and one to zero or shift the bits
+
+00:08:10.240 --> 00:08:14.080
+left and right to get the desired
+
+00:08:12.080 --> 00:08:16.080
+result the first operator is the end
+
+00:08:14.080 --> 00:08:17.120
+operator and it will return bits that
+
+00:08:16.080 --> 00:08:19.759
+are set in both
+
+00:08:17.120 --> 00:08:20.879
+x and y so for example if we have x
+
+00:08:19.759 --> 00:08:23.360
+equals to
+
+00:08:20.879 --> 00:08:24.479
+six and y equals to three and then we
+
+00:08:23.360 --> 00:08:27.199
+did var dump
+
+00:08:24.479 --> 00:08:28.879
+x y and we refresh we're getting two and
+
+00:08:27.199 --> 00:08:30.639
+let's analyze what we're getting to
+
+00:08:28.879 --> 00:08:31.919
+so the binary representation of the
+
+00:08:30.639 --> 00:08:33.519
+number six is
+
+00:08:31.919 --> 00:08:35.039
+one one zero and the binary
+
+00:08:33.519 --> 00:08:37.039
+representation of three
+
+00:08:35.039 --> 00:08:39.279
+is zero one one so we're doing end
+
+00:08:37.039 --> 00:08:40.159
+operation here and operation basically
+
+00:08:39.279 --> 00:08:42.080
+returns one
+
+00:08:40.159 --> 00:08:44.240
+if both of them are one and then if we
+
+00:08:42.080 --> 00:08:45.360
+do this calculation manually we see that
+
+00:08:44.240 --> 00:08:48.320
+one and zero
+
+00:08:45.360 --> 00:08:49.839
+return zero one and one returns one and
+
+00:08:48.320 --> 00:08:52.160
+zero and one returns
+
+00:08:49.839 --> 00:08:53.519
+zero and this right here equals to two
+
+00:08:52.160 --> 00:08:55.680
+and that's what we're getting to right
+
+00:08:53.519 --> 00:08:57.760
+here the other operator which is or
+
+00:08:55.680 --> 00:08:58.880
+will return bits that are set in either
+
+00:08:57.760 --> 00:09:01.360
+x or y so
+
+00:08:58.880 --> 00:09:02.240
+if we change this to or and we change
+
+00:09:01.360 --> 00:09:04.160
+this to or
+
+00:09:02.240 --> 00:09:05.920
+let's see what we're going to get so 1
+
+00:09:04.160 --> 00:09:09.279
+or 0 will return
+
+00:09:05.920 --> 00:09:11.279
+1 1 or one will return one and zero
+
+00:09:09.279 --> 00:09:12.480
+or one will return one and this in
+
+00:09:11.279 --> 00:09:15.440
+decimal will be
+
+00:09:12.480 --> 00:09:16.959
+one plus two plus four and that's seven
+
+00:09:15.440 --> 00:09:18.800
+so if we refresh the page
+
+00:09:16.959 --> 00:09:20.880
+we get seven let's move on to the third
+
+00:09:18.800 --> 00:09:22.480
+operator which is a zoro operator so
+
+00:09:20.880 --> 00:09:24.880
+let's change this to
+
+00:09:22.480 --> 00:09:26.720
+zor and the zor is just an exclusive or
+
+00:09:24.880 --> 00:09:28.959
+operation which will basically return
+
+00:09:26.720 --> 00:09:31.120
+bits that are set in either x or y
+
+00:09:28.959 --> 00:09:32.959
+but that are not set in both so for
+
+00:09:31.120 --> 00:09:36.000
+example in this case 1
+
+00:09:32.959 --> 00:09:38.480
+0 0 will return 1 once or
+
+00:09:36.000 --> 00:09:40.480
+one will return zero because it's set in
+
+00:09:38.480 --> 00:09:42.320
+both and then this will return one as
+
+00:09:40.480 --> 00:09:45.839
+well and the final answer will be
+
+00:09:42.320 --> 00:09:46.880
+one plus zero plus four five and if we
+
+00:09:45.839 --> 00:09:49.279
+change this to
+
+00:09:46.880 --> 00:09:50.000
+zor as well and refresh the page we get
+
+00:09:49.279 --> 00:09:52.000
+five the next
+
+00:09:50.000 --> 00:09:54.080
+one is a negation operator a negation
+
+00:09:52.000 --> 00:09:54.800
+operator just flips the bits so if we
+
+00:09:54.080 --> 00:09:57.680
+did not
+
+00:09:54.800 --> 00:09:59.680
+x and y what's going to happen is that
+
+00:09:57.680 --> 00:10:02.880
+we're going to flip the bits of
+
+00:09:59.680 --> 00:10:04.720
+6 which is going to return 0 0
+
+00:10:02.880 --> 00:10:06.800
+1 then we're going to do the end
+
+00:10:04.720 --> 00:10:09.440
+operation and this will return
+
+00:10:06.800 --> 00:10:11.279
+zero zero one as well because one and
+
+00:10:09.440 --> 00:10:11.760
+one is one and everything else will be
+
+00:10:11.279 --> 00:10:13.680
+zero
+
+00:10:11.760 --> 00:10:15.680
+the final answer will be one so if we
+
+00:10:13.680 --> 00:10:17.519
+refresh the page we get one and then we
+
+00:10:15.680 --> 00:10:18.000
+have these operators here this one
+
+00:10:17.519 --> 00:10:19.920
+basically
+
+00:10:18.000 --> 00:10:21.600
+shifts bits to the left and this one
+
+00:10:19.920 --> 00:10:23.760
+shifts speeds to the right and what i
+
+00:10:21.600 --> 00:10:25.600
+mean by shifting bits is that every time
+
+00:10:23.760 --> 00:10:27.920
+a bit is shifted it will basically
+
+00:10:25.600 --> 00:10:29.680
+either multiply by two or divide by two
+
+00:10:27.920 --> 00:10:31.440
+when you're shifting base to the left
+
+00:10:29.680 --> 00:10:33.279
+you're multiplying it by two but when
+
+00:10:31.440 --> 00:10:35.440
+you're shifting bits to the right every
+
+00:10:33.279 --> 00:10:37.600
+shift will divide it by two so let me
+
+00:10:35.440 --> 00:10:40.320
+show you an example so we have six
+
+00:10:37.600 --> 00:10:40.959
+and three let's say that we wanted to
+
+00:10:40.320 --> 00:10:44.720
+shift
+
+00:10:40.959 --> 00:10:46.560
+six by three we would do x shift y
+
+00:10:44.720 --> 00:10:48.160
+and let's do this manually so we're
+
+00:10:46.560 --> 00:10:50.240
+doing this operation here
+
+00:10:48.160 --> 00:10:52.480
+and let's delete this so we're going to
+
+00:10:50.240 --> 00:10:52.800
+shift three times and what that means is
+
+00:10:52.480 --> 00:10:55.040
+that
+
+00:10:52.800 --> 00:10:56.800
+we're just going to append zeros here so
+
+00:10:55.040 --> 00:10:58.880
+we're going to have one one zero
+
+00:10:56.800 --> 00:11:00.880
+and then zero zero zero because we're
+
+00:10:58.880 --> 00:11:03.040
+shifting three times and now because we
+
+00:11:00.880 --> 00:11:03.680
+shifted it three times we're multiplying
+
+00:11:03.040 --> 00:11:06.800
+it by
+
+00:11:03.680 --> 00:11:10.640
+two each time so we have 1 2 4
+
+00:11:06.800 --> 00:11:12.959
+8 16 16 plus 32 and the final answer
+
+00:11:10.640 --> 00:11:14.000
+will be 48 and we would get 48 if we
+
+00:11:12.959 --> 00:11:16.480
+actually multiplied
+
+00:11:14.000 --> 00:11:17.839
+six by two three times if we refresh the
+
+00:11:16.480 --> 00:11:20.000
+page we get 48.
+
+00:11:17.839 --> 00:11:21.839
+if we shift it the other way instead of
+
+00:11:20.000 --> 00:11:24.079
+appending zeros we're basically
+
+00:11:21.839 --> 00:11:25.120
+discarding the bits so we're going to
+
+00:11:24.079 --> 00:11:27.040
+discard this
+
+00:11:25.120 --> 00:11:28.800
+this and this and we're basically left
+
+00:11:27.040 --> 00:11:30.880
+with zero so if we refresh
+
+00:11:28.800 --> 00:11:32.399
+we get zero let's shift by a smaller
+
+00:11:30.880 --> 00:11:34.640
+number so let's shift by
+
+00:11:32.399 --> 00:11:36.959
+one for example i have a typo in here
+
+00:11:34.640 --> 00:11:39.760
+this should be just two and let's do
+
+00:11:36.959 --> 00:11:40.320
+six shifted by one so we're going to get
+
+00:11:39.760 --> 00:11:42.000
+one one
+
+00:11:40.320 --> 00:11:44.560
+zero and then we're just gonna discard
+
+00:11:42.000 --> 00:11:46.959
+the last one and we're left with one
+
+00:11:44.560 --> 00:11:48.560
+plus two so final answer will be three
+
+00:11:46.959 --> 00:11:50.079
+and you could do that calculation by
+
+00:11:48.560 --> 00:11:52.320
+simply dividing six
+
+00:11:50.079 --> 00:11:53.920
+by two and that also is three so if we
+
+00:11:52.320 --> 00:11:55.600
+refresh the page we get three
+
+00:11:53.920 --> 00:11:57.680
+just a quick note about the bitwise
+
+00:11:55.600 --> 00:12:00.160
+operators is that both operands in this
+
+00:11:57.680 --> 00:12:02.240
+case x and y are converted to integers
+
+00:12:00.160 --> 00:12:03.200
+and then bitwise operations are applied
+
+00:12:02.240 --> 00:12:05.760
+to the integers
+
+00:12:03.200 --> 00:12:08.079
+unless both x and y are strings in which
+
+00:12:05.760 --> 00:12:10.480
+case operations will be performed on the
+
+00:12:08.079 --> 00:12:12.320
+ascii values of the characters that make
+
+00:12:10.480 --> 00:12:14.480
+up those strings so you might ask what
+
+00:12:12.320 --> 00:12:16.000
+are the use cases for bitwise operators
+
+00:12:14.480 --> 00:12:17.839
+and i'm going to tell you there are
+
+00:12:16.000 --> 00:12:19.839
+quite some use cases for them and you
+
+00:12:17.839 --> 00:12:21.920
+will see them used within php's
+
+00:12:19.839 --> 00:12:24.000
+configuration file as well in later
+
+00:12:21.920 --> 00:12:25.839
+videos but few of the use cases are for
+
+00:12:24.000 --> 00:12:28.000
+example you could use it for encryption
+
+00:12:25.839 --> 00:12:30.079
+you could use it to store some flags as
+
+00:12:28.000 --> 00:12:30.800
+bits you could even use it to store some
+
+00:12:30.079 --> 00:12:32.800
+permissions
+
+00:12:30.800 --> 00:12:34.880
+for example instead of having multiple
+
+00:12:32.800 --> 00:12:35.360
+tables where you store roles permissions
+
+00:12:34.880 --> 00:12:37.519
+and then
+
+00:12:35.360 --> 00:12:39.440
+have bunch of joins if you have small to
+
+00:12:37.519 --> 00:12:41.760
+medium application you could actually
+
+00:12:39.440 --> 00:12:42.160
+get away by storing permissions within
+
+00:12:41.760 --> 00:12:44.079
+bits
+
+00:12:42.160 --> 00:12:46.079
+let's review array operators because
+
+00:12:44.079 --> 00:12:48.160
+some operators when used with arrays
+
+00:12:46.079 --> 00:12:50.240
+behave a bit differently so let's define
+
+00:12:48.160 --> 00:12:53.920
+two variables x equals to
+
+00:12:50.240 --> 00:12:56.959
+a b and c and then y equals to
+
+00:12:53.920 --> 00:12:59.440
+d e and f if we did z equals to
+
+00:12:56.959 --> 00:13:01.600
+x plus y what's going to happen is that
+
+00:12:59.440 --> 00:13:03.760
+this plus operator will just compute
+
+00:13:01.600 --> 00:13:05.440
+union of the two arrays and the union
+
+00:13:03.760 --> 00:13:06.560
+just means that take all the elements
+
+00:13:05.440 --> 00:13:08.639
+from the variable y
+
+00:13:06.560 --> 00:13:10.480
+and append it to the variable x if they
+
+00:13:08.639 --> 00:13:12.720
+don't exist at the same index
+
+00:13:10.480 --> 00:13:14.399
+or the same key so in this case all
+
+00:13:12.720 --> 00:13:16.639
+these three elements here are at the
+
+00:13:14.399 --> 00:13:18.959
+same indexes that are these elements so
+
+00:13:16.639 --> 00:13:19.279
+when we do the union the x will actually
+
+00:13:18.959 --> 00:13:20.800
+not
+
+00:13:19.279 --> 00:13:22.639
+change it will just use the elements
+
+00:13:20.800 --> 00:13:23.040
+from the variable x so if we did var
+
+00:13:22.639 --> 00:13:25.360
+dump
+
+00:13:23.040 --> 00:13:27.680
+z we're just going to get the same a b
+
+00:13:25.360 --> 00:13:29.600
+and c let's change var dom to print r so
+
+00:13:27.680 --> 00:13:32.079
+it prints it a little better and we see
+
+00:13:29.600 --> 00:13:34.079
+abc however if we added a couple more
+
+00:13:32.079 --> 00:13:36.560
+elements here something like g
+
+00:13:34.079 --> 00:13:37.200
+and h if we refresh now we're going to
+
+00:13:36.560 --> 00:13:39.600
+see g
+
+00:13:37.200 --> 00:13:41.839
+and h appended to the original array if
+
+00:13:39.600 --> 00:13:44.959
+we change this to be associative arrays
+
+00:13:41.839 --> 00:13:47.360
+so a equals to 1 b equals to 2
+
+00:13:44.959 --> 00:13:48.079
+and c equals to 3 and let's change these
+
+00:13:47.360 --> 00:13:50.560
+around here
+
+00:13:48.079 --> 00:13:52.079
+as well when union is computed in this
+
+00:13:50.560 --> 00:13:54.000
+case the keys are unique
+
+00:13:52.079 --> 00:13:55.680
+and keys don't match so therefore
+
+00:13:54.000 --> 00:13:57.760
+everything will be appended to the
+
+00:13:55.680 --> 00:13:59.279
+variable x so if we refresh the page so
+
+00:13:57.760 --> 00:14:00.079
+now we're getting all the elements from
+
+00:13:59.279 --> 00:14:02.480
+both arrays
+
+00:14:00.079 --> 00:14:04.240
+if however one of them had the same key
+
+00:14:02.480 --> 00:14:06.320
+then it's not going to overwrite the
+
+00:14:04.240 --> 00:14:07.920
+one that's in variable x it's just going
+
+00:14:06.320 --> 00:14:10.320
+to use the value from the
+
+00:14:07.920 --> 00:14:11.199
+variable x so for refresh the value for
+
+00:14:10.320 --> 00:14:13.279
+the key a
+
+00:14:11.199 --> 00:14:14.880
+is one and not four the next one is
+
+00:14:13.279 --> 00:14:16.800
+comparison and strict comparison
+
+00:14:14.880 --> 00:14:18.560
+operators and the way comparison happens
+
+00:14:16.800 --> 00:14:21.360
+with arrays is that it will return
+
+00:14:18.560 --> 00:14:23.279
+true if both x and y have the same key
+
+00:14:21.360 --> 00:14:26.560
+value pairs so for example
+
+00:14:23.279 --> 00:14:28.560
+in this case if we did x equal y the z
+
+00:14:26.560 --> 00:14:30.000
+will be false because the two arrays
+
+00:14:28.560 --> 00:14:32.000
+don't have the same key
+
+00:14:30.000 --> 00:14:33.680
+value pairs even if they have the same
+
+00:14:32.000 --> 00:14:35.440
+number of elements it will still be
+
+00:14:33.680 --> 00:14:37.760
+false because keys don't match even if
+
+00:14:35.440 --> 00:14:38.480
+we have the keys matching but the values
+
+00:14:37.760 --> 00:14:40.480
+are different
+
+00:14:38.480 --> 00:14:42.959
+it will still be false it will only be
+
+00:14:40.480 --> 00:14:44.000
+true if the both array keys and values
+
+00:14:42.959 --> 00:14:46.160
+match so if we change
+
+00:14:44.000 --> 00:14:48.320
+this to one two and three then it will
+
+00:14:46.160 --> 00:14:50.480
+be true even if we change one of them to
+
+00:14:48.320 --> 00:14:51.839
+a string and we did the loose comparison
+
+00:14:50.480 --> 00:14:53.440
+then it will still be true
+
+00:14:51.839 --> 00:14:55.519
+because we're doing the loose comparison
+
+00:14:53.440 --> 00:14:57.440
+however if you do the strict comparison
+
+00:14:55.519 --> 00:14:58.480
+this will also check the data types of
+
+00:14:57.440 --> 00:15:00.399
+the values so
+
+00:14:58.480 --> 00:15:02.160
+in this case this will return false
+
+00:15:00.399 --> 00:15:04.160
+because the data types don't match so
+
+00:15:02.160 --> 00:15:05.600
+basically strict comparison will return
+
+00:15:04.160 --> 00:15:07.839
+true only if the
+
+00:15:05.600 --> 00:15:09.680
+key value pair are the same as well as
+
+00:15:07.839 --> 00:15:11.839
+their data types and also they're in the
+
+00:15:09.680 --> 00:15:13.279
+same order so if we replace the order
+
+00:15:11.839 --> 00:15:15.519
+here and we move the b
+
+00:15:13.279 --> 00:15:17.199
+to b on the other side and we change
+
+00:15:15.519 --> 00:15:19.040
+this to be the same data type with a
+
+00:15:17.199 --> 00:15:21.040
+strict comparison this will return
+
+00:15:19.040 --> 00:15:22.560
+false but if we did the loose comparison
+
+00:15:21.040 --> 00:15:24.480
+this will return true even though
+
+00:15:22.560 --> 00:15:26.240
+they're out of order and the same logic
+
+00:15:24.480 --> 00:15:27.600
+applies to the inequality check and the
+
+00:15:26.240 --> 00:15:29.360
+strict inequality check
+
+00:15:27.600 --> 00:15:31.680
+and this operator here is just an
+
+00:15:29.360 --> 00:15:33.440
+alternative operator to check inequality
+
+00:15:31.680 --> 00:15:34.240
+so the next one we have execution
+
+00:15:33.440 --> 00:15:36.639
+operators
+
+00:15:34.240 --> 00:15:38.480
+type operators and null save operator so
+
+00:15:36.639 --> 00:15:40.800
+don't worry about these three operators
+
+00:15:38.480 --> 00:15:42.480
+for now the type and null save operators
+
+00:15:40.800 --> 00:15:44.240
+will be covered towards the second
+
+00:15:42.480 --> 00:15:45.759
+section of this course once we get to
+
+00:15:44.240 --> 00:15:47.440
+the classes and objects because it
+
+00:15:45.759 --> 00:15:49.279
+doesn't make sense to cover it now
+
+00:15:47.440 --> 00:15:51.120
+when we haven't covered the objects yet
+
+00:15:49.279 --> 00:15:52.720
+the execution operator is probably
+
+00:15:51.120 --> 00:15:54.000
+something you will never use it allows
+
+00:15:52.720 --> 00:15:56.399
+you to execute the content
+
+00:15:54.000 --> 00:15:58.639
+of backticks as shell commands only if
+
+00:15:56.399 --> 00:16:00.399
+the shell exec is enabled so don't worry
+
+00:15:58.639 --> 00:16:02.399
+about this either because you probably
+
+00:16:00.399 --> 00:16:04.639
+won't need it unless you need to execute
+
+00:16:02.399 --> 00:16:06.639
+some shell commands from php so this is
+
+00:16:04.639 --> 00:16:08.079
+it for this video thank you so much for
+
+00:16:06.639 --> 00:16:09.759
+watching in the next video we're
+
+00:16:08.079 --> 00:16:14.320
+going to talk about a very important
+
+00:16:09.759 --> 00:16:14.320
+topic which is about operator precedence

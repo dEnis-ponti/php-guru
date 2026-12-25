@@ -1,0 +1,1876 @@
+WEBVTT
+
+00:00:05.359 --> 00:00:07.759
+let's code this small part of the
+
+00:00:07.040 --> 00:00:09.840
+application
+
+00:00:07.759 --> 00:00:11.280
+i'm going to use procedural php to
+
+00:00:09.840 --> 00:00:12.880
+implement this and later
+
+00:00:11.280 --> 00:00:15.280
+in the second section of the course we
+
+00:00:12.880 --> 00:00:17.680
+will refactor this into object-oriented
+
+00:00:15.280 --> 00:00:18.960
+php but basically the main goal of this
+
+00:00:17.680 --> 00:00:22.240
+part of the project
+
+00:00:18.960 --> 00:00:24.720
+is to read the documents or files within
+
+00:00:22.240 --> 00:00:26.680
+transaction files directory and we have
+
+00:00:24.720 --> 00:00:28.960
+just one file for now which is
+
+00:00:26.680 --> 00:00:31.279
+sample1.csv that contains bunch of
+
+00:00:28.960 --> 00:00:33.520
+transactions so the goal is to read all
+
+00:00:31.279 --> 00:00:34.320
+the files within transaction files
+
+00:00:33.520 --> 00:00:36.480
+directory
+
+00:00:34.320 --> 00:00:38.879
+extract these transactions and store
+
+00:00:36.480 --> 00:00:41.360
+them in memory like an array for example
+
+00:00:38.879 --> 00:00:42.079
+maybe do some parsing or formatting of
+
+00:00:41.360 --> 00:00:44.480
+the data
+
+00:00:42.079 --> 00:00:45.680
+and then finally output it in simple
+
+00:00:44.480 --> 00:00:47.600
+html table
+
+00:00:45.680 --> 00:00:49.680
+so final result would look something
+
+00:00:47.600 --> 00:00:50.079
+like this so we have transaction on each
+
+00:00:49.680 --> 00:00:52.320
+row
+
+00:00:50.079 --> 00:00:54.879
+we're showing in green color if it's an
+
+00:00:52.320 --> 00:00:56.719
+income in red color if it's an expense
+
+00:00:54.879 --> 00:00:59.199
+and then as the footer we have
+
+00:00:56.719 --> 00:01:01.120
+total income total expense and net total
+
+00:00:59.199 --> 00:01:01.600
+so let's get to it let me open the code
+
+00:01:01.120 --> 00:01:04.159
+editor
+
+00:01:01.600 --> 00:01:04.799
+and we have public index.php that are
+
+00:01:04.159 --> 00:01:07.360
+provided
+
+00:01:04.799 --> 00:01:09.040
+three constants one is app.path which is
+
+00:01:07.360 --> 00:01:11.280
+the application path to this app
+
+00:01:09.040 --> 00:01:12.000
+directory we have files path which is
+
+00:01:11.280 --> 00:01:14.240
+the path
+
+00:01:12.000 --> 00:01:16.320
+to the transactions files directory and
+
+00:01:14.240 --> 00:01:18.360
+we have views path which is the path to
+
+00:01:16.320 --> 00:01:19.520
+the views directory and that's where the
+
+00:01:18.360 --> 00:01:22.080
+transactions.php
+
+00:01:19.520 --> 00:01:24.479
+or the html table is at so we need to
+
+00:01:22.080 --> 00:01:27.520
+modify this to put our transaction rows
+
+00:01:24.479 --> 00:01:29.200
+and totals and then we have the app.php
+
+00:01:27.520 --> 00:01:31.520
+which is the main file and that's where
+
+00:01:29.200 --> 00:01:33.119
+our main functions will go so the first
+
+00:01:31.520 --> 00:01:35.360
+function that we need to create
+
+00:01:33.119 --> 00:01:37.040
+is to actually read the files from the
+
+00:01:35.360 --> 00:01:37.759
+directories so let's create a function
+
+00:01:37.040 --> 00:01:40.000
+called get
+
+00:01:37.759 --> 00:01:41.119
+transaction files and it's going to
+
+00:01:40.000 --> 00:01:43.840
+return an array
+
+00:01:41.119 --> 00:01:46.240
+let's set files to an empty array we
+
+00:01:43.840 --> 00:01:47.920
+could use scan dir function to scan the
+
+00:01:46.240 --> 00:01:51.439
+directory so we could do for
+
+00:01:47.920 --> 00:01:54.159
+each scan dir and for the directory path
+
+00:01:51.439 --> 00:01:56.320
+we have files path so we could loop over
+
+00:01:54.159 --> 00:01:58.560
+all the files there and let's do
+
+00:01:56.320 --> 00:02:01.200
+bar dump file just to make sure that it
+
+00:01:58.560 --> 00:02:03.960
+works so let's go back to index.php
+
+00:02:01.200 --> 00:02:05.200
+and i'm going to require app path
+
+00:02:03.960 --> 00:02:07.600
+app.php
+
+00:02:05.200 --> 00:02:09.679
+and let's call get transaction files
+
+00:02:07.600 --> 00:02:11.440
+here and let's refresh the page
+
+00:02:09.679 --> 00:02:13.520
+and we're getting fatal error because i
+
+00:02:11.440 --> 00:02:15.040
+defined the return type but i didn't
+
+00:02:13.520 --> 00:02:16.879
+actually return anything so we could
+
+00:02:15.040 --> 00:02:17.680
+ignore this error for now but right here
+
+00:02:16.879 --> 00:02:19.599
+it did print
+
+00:02:17.680 --> 00:02:21.680
+the files within that directory note
+
+00:02:19.599 --> 00:02:23.360
+that it printed dot and dot dot this
+
+00:02:21.680 --> 00:02:25.360
+refers to the current directory and this
+
+00:02:23.360 --> 00:02:27.120
+refers to the parent directory we only
+
+00:02:25.360 --> 00:02:28.879
+care for the files we don't care for the
+
+00:02:27.120 --> 00:02:30.319
+directory so we could skip all the
+
+00:02:28.879 --> 00:02:33.280
+directories what we can do
+
+00:02:30.319 --> 00:02:34.080
+is that within here we can check if is
+
+00:02:33.280 --> 00:02:37.200
+directory
+
+00:02:34.080 --> 00:02:40.000
+continue otherwise add the file to the
+
+00:02:37.200 --> 00:02:40.560
+files array and now we can return the
+
+00:02:40.000 --> 00:02:42.720
+files
+
+00:02:40.560 --> 00:02:43.760
+and let's assign that to a variable and
+
+00:02:42.720 --> 00:02:45.760
+let's borrow dump
+
+00:02:43.760 --> 00:02:48.000
+files here and let's see if that works
+
+00:02:45.760 --> 00:02:49.519
+refresh now the array just contains one
+
+00:02:48.000 --> 00:02:51.680
+file now the problem with that
+
+00:02:49.519 --> 00:02:53.360
+is it's just the file name it doesn't
+
+00:02:51.680 --> 00:02:55.280
+contain the file path so we cannot
+
+00:02:53.360 --> 00:02:56.239
+really just read this file unless we
+
+00:02:55.280 --> 00:02:58.560
+define the path
+
+00:02:56.239 --> 00:03:00.640
+here as well another way and my
+
+00:02:58.560 --> 00:03:03.200
+preferred way is to actually pass
+
+00:03:00.640 --> 00:03:04.080
+the files path as the argument to this
+
+00:03:03.200 --> 00:03:06.159
+get transaction
+
+00:03:04.080 --> 00:03:07.599
+files because right now get transaction
+
+00:03:06.159 --> 00:03:09.760
+files depends on
+
+00:03:07.599 --> 00:03:11.760
+file's path constant and that is not the
+
+00:03:09.760 --> 00:03:13.280
+best way to do this in my opinion i
+
+00:03:11.760 --> 00:03:15.040
+don't like to have functions where it
+
+00:03:13.280 --> 00:03:15.920
+does too much or it has too many
+
+00:03:15.040 --> 00:03:17.840
+responsibilities
+
+00:03:15.920 --> 00:03:20.080
+i like my functions to be as minimal as
+
+00:03:17.840 --> 00:03:22.239
+possible and depend on as few things as
+
+00:03:20.080 --> 00:03:23.440
+possible so to fix this we could pass
+
+00:03:22.239 --> 00:03:25.200
+the directory path
+
+00:03:23.440 --> 00:03:27.200
+as an argument and that will actually
+
+00:03:25.200 --> 00:03:29.440
+enable us to use this function
+
+00:03:27.200 --> 00:03:31.440
+outside of file's path directory because
+
+00:03:29.440 --> 00:03:33.040
+we could pass any other directory as the
+
+00:03:31.440 --> 00:03:34.239
+argument and this function would still
+
+00:03:33.040 --> 00:03:36.959
+work so let's accept
+
+00:03:34.239 --> 00:03:38.799
+string dir path and use that here
+
+00:03:36.959 --> 00:03:40.799
+instead and we could use that for the
+
+00:03:38.799 --> 00:03:41.920
+file as well so now the file zero will
+
+00:03:40.799 --> 00:03:44.000
+contain the correct
+
+00:03:41.920 --> 00:03:45.360
+path to that file now if we go back to
+
+00:03:44.000 --> 00:03:48.000
+where this is called from
+
+00:03:45.360 --> 00:03:49.360
+we can just pass files path from here
+
+00:03:48.000 --> 00:03:51.360
+now if we refresh
+
+00:03:49.360 --> 00:03:52.720
+everything still works and we have the
+
+00:03:51.360 --> 00:03:54.560
+full path to the
+
+00:03:52.720 --> 00:03:56.400
+file the next thing we need to do is we
+
+00:03:54.560 --> 00:03:57.040
+need to actually read each of these
+
+00:03:56.400 --> 00:03:59.519
+files
+
+00:03:57.040 --> 00:04:01.680
+and extract transactions from these
+
+00:03:59.519 --> 00:04:03.760
+files so let's create a function called
+
+00:04:01.680 --> 00:04:06.480
+get transactions and this is going to
+
+00:04:03.760 --> 00:04:08.879
+accept the file name or the file path
+
+00:04:06.480 --> 00:04:10.879
+and will return an array right off the
+
+00:04:08.879 --> 00:04:12.640
+bat here we need to check if this file
+
+00:04:10.879 --> 00:04:15.040
+actually exists because if it doesn't
+
+00:04:12.640 --> 00:04:16.639
+exist and we try to perform some actions
+
+00:04:15.040 --> 00:04:18.479
+it will throw an error so let's do a
+
+00:04:16.639 --> 00:04:19.120
+quick check here that if file doesn't
+
+00:04:18.479 --> 00:04:21.120
+exist
+
+00:04:19.120 --> 00:04:22.479
+we want to throw an exception or an
+
+00:04:21.120 --> 00:04:24.720
+error though we haven't covered
+
+00:04:22.479 --> 00:04:26.639
+exceptions yet but we did cover how to
+
+00:04:24.720 --> 00:04:28.639
+trigger errors manually without
+
+00:04:26.639 --> 00:04:29.520
+exceptions in a procedural way so we
+
+00:04:28.639 --> 00:04:32.400
+could use trigger
+
+00:04:29.520 --> 00:04:33.040
+error function and let's say file file
+
+00:04:32.400 --> 00:04:35.919
+name
+
+00:04:33.040 --> 00:04:37.360
+does not exist and we could use e user
+
+00:04:35.919 --> 00:04:39.040
+error constant for that
+
+00:04:37.360 --> 00:04:40.880
+and that's good enough next we need to
+
+00:04:39.040 --> 00:04:43.680
+open this file so we could do
+
+00:04:40.880 --> 00:04:44.560
+file equals f open file name and let's
+
+00:04:43.680 --> 00:04:46.560
+open it for
+
+00:04:44.560 --> 00:04:48.080
+reading next we could create a
+
+00:04:46.560 --> 00:04:50.720
+transactions array
+
+00:04:48.080 --> 00:04:51.440
+and then we need to read the file line
+
+00:04:50.720 --> 00:04:54.160
+by line
+
+00:04:51.440 --> 00:04:56.240
+and extract each line and put it into
+
+00:04:54.160 --> 00:04:56.560
+the transactions array the way we can do
+
+00:04:56.240 --> 00:04:58.639
+that
+
+00:04:56.560 --> 00:05:01.039
+is because this is a csv file an
+
+00:04:58.639 --> 00:05:03.600
+instruction stated that we can assume
+
+00:05:01.039 --> 00:05:04.800
+all the files are csv files and they are
+
+00:05:03.600 --> 00:05:07.600
+in the same format
+
+00:05:04.800 --> 00:05:08.080
+we could use fgetcsv to read the csv
+
+00:05:07.600 --> 00:05:10.880
+file
+
+00:05:08.080 --> 00:05:12.000
+line by line so we could do while
+
+00:05:10.880 --> 00:05:15.280
+transaction
+
+00:05:12.000 --> 00:05:18.160
+equals fget csv file doesn't equal
+
+00:05:15.280 --> 00:05:19.759
+to false we're going to add the line to
+
+00:05:18.160 --> 00:05:21.440
+the transactions
+
+00:05:19.759 --> 00:05:22.960
+array and then we could return
+
+00:05:21.440 --> 00:05:25.440
+transactions let's
+
+00:05:22.960 --> 00:05:26.720
+test this out so here we need to loop
+
+00:05:25.440 --> 00:05:29.520
+for each files
+
+00:05:26.720 --> 00:05:30.479
+so files as file and we could do
+
+00:05:29.520 --> 00:05:32.880
+transactions
+
+00:05:30.479 --> 00:05:35.199
+equals empty transactions here and we
+
+00:05:32.880 --> 00:05:35.919
+could do transactions equals to array
+
+00:05:35.199 --> 00:05:39.360
+merge
+
+00:05:35.919 --> 00:05:41.360
+transactions and get transactions
+
+00:05:39.360 --> 00:05:43.039
+from the file so what i'm doing here is
+
+00:05:41.360 --> 00:05:45.280
+that i'm creating this transaction's
+
+00:05:43.039 --> 00:05:47.360
+empty array and then looping over for
+
+00:05:45.280 --> 00:05:49.360
+each of the files that we got here
+
+00:05:47.360 --> 00:05:51.759
+so for each of the file path and we're
+
+00:05:49.360 --> 00:05:52.000
+getting the transactions from that file
+
+00:05:51.759 --> 00:05:54.160
+and
+
+00:05:52.000 --> 00:05:55.919
+merging it to this main transactions
+
+00:05:54.160 --> 00:05:57.759
+variable and then we can
+
+00:05:55.919 --> 00:05:58.960
+bar dump or let's do print our
+
+00:05:57.759 --> 00:06:01.280
+transactions here
+
+00:05:58.960 --> 00:06:02.000
+and let's see if it worked we refresh
+
+00:06:01.280 --> 00:06:04.479
+and it's
+
+00:06:02.000 --> 00:06:06.639
+taking a while i think i may have made a
+
+00:06:04.479 --> 00:06:09.600
+typo somewhere yeah we're getting
+
+00:06:06.639 --> 00:06:11.440
+memory issues the reason for that is i
+
+00:06:09.600 --> 00:06:13.199
+have a typo here i should be adding
+
+00:06:11.440 --> 00:06:14.720
+transaction to an array not the
+
+00:06:13.199 --> 00:06:17.520
+transactions array itself
+
+00:06:14.720 --> 00:06:18.960
+so now if we go back and we refresh we
+
+00:06:17.520 --> 00:06:20.000
+see that it's working there is one
+
+00:06:18.960 --> 00:06:23.199
+problem here though
+
+00:06:20.000 --> 00:06:23.600
+the first line here contains the header
+
+00:06:23.199 --> 00:06:25.600
+line
+
+00:06:23.600 --> 00:06:28.000
+from the file so if we go back to the
+
+00:06:25.600 --> 00:06:29.280
+file we see this line we need to ignore
+
+00:06:28.000 --> 00:06:31.440
+this line because this is not a
+
+00:06:29.280 --> 00:06:34.240
+transaction right so what we can do
+
+00:06:31.440 --> 00:06:35.199
+is we could read the first line here of
+
+00:06:34.240 --> 00:06:37.280
+get csv
+
+00:06:35.199 --> 00:06:38.479
+file and just discard it now if we
+
+00:06:37.280 --> 00:06:40.400
+refresh the page here
+
+00:06:38.479 --> 00:06:42.800
+that line is gone let's actually display
+
+00:06:40.400 --> 00:06:44.960
+these transactions in an html table
+
+00:06:42.800 --> 00:06:46.080
+so let's go here we have transactions
+
+00:06:44.960 --> 00:06:48.160
+variable available
+
+00:06:46.080 --> 00:06:50.800
+so now we could require the actual view
+
+00:06:48.160 --> 00:06:52.800
+file which is transactions.php
+
+00:06:50.800 --> 00:06:54.880
+and transactions variable will be
+
+00:06:52.800 --> 00:06:55.520
+available within that view file so if we
+
+00:06:54.880 --> 00:06:58.720
+go here
+
+00:06:55.520 --> 00:07:01.840
+we could do 4h transactions
+
+00:06:58.720 --> 00:07:02.479
+and for each to be safe we could add a
+
+00:07:01.840 --> 00:07:04.479
+check here
+
+00:07:02.479 --> 00:07:06.400
+if transactions variable actually exists
+
+00:07:04.479 --> 00:07:08.720
+and it's not empty so let's print the
+
+00:07:06.400 --> 00:07:08.720
+row
+
+00:07:10.319 --> 00:07:14.639
+let's print transaction and that is the
+
+00:07:12.800 --> 00:07:16.960
+date that is the check number
+
+00:07:14.639 --> 00:07:18.400
+and what else was there description and
+
+00:07:16.960 --> 00:07:20.319
+amount so let's do
+
+00:07:18.400 --> 00:07:21.680
+description and amount and we could
+
+00:07:20.319 --> 00:07:23.599
+ignore the totals for now
+
+00:07:21.680 --> 00:07:25.280
+let's just make sure this works and it's
+
+00:07:23.599 --> 00:07:27.360
+working it's displaying everything
+
+00:07:25.280 --> 00:07:28.400
+as expected though this is not the
+
+00:07:27.360 --> 00:07:30.880
+format that
+
+00:07:28.400 --> 00:07:32.720
+we want to display this in also even
+
+00:07:30.880 --> 00:07:34.160
+though this looks correct here this
+
+00:07:32.720 --> 00:07:36.400
+might not be the format that we would
+
+00:07:34.160 --> 00:07:38.400
+get from an actual file the actual file
+
+00:07:36.400 --> 00:07:39.280
+might contain some things without the
+
+00:07:38.400 --> 00:07:41.120
+dollar sign
+
+00:07:39.280 --> 00:07:43.599
+just like that for example and we would
+
+00:07:41.120 --> 00:07:45.919
+need to format that properly so if i
+
+00:07:43.599 --> 00:07:47.919
+refresh page here these are without any
+
+00:07:45.919 --> 00:07:49.280
+formatting and they're not consistent so
+
+00:07:47.919 --> 00:07:51.360
+we need to make sure that we're
+
+00:07:49.280 --> 00:07:53.199
+displaying amount in a correct format we
+
+00:07:51.360 --> 00:07:53.840
+need to add the coloring here to make
+
+00:07:53.199 --> 00:07:56.080
+sure that
+
+00:07:53.840 --> 00:07:58.000
+if it's an income it should be green if
+
+00:07:56.080 --> 00:07:59.599
+it's expense it should be read so let's
+
+00:07:58.000 --> 00:08:02.400
+create a function here called
+
+00:07:59.599 --> 00:08:04.560
+extract transaction or maybe parse
+
+00:08:02.400 --> 00:08:06.000
+transaction or read transaction it's up
+
+00:08:04.560 --> 00:08:06.720
+to you what you want to name it and it
+
+00:08:06.000 --> 00:08:09.280
+will accept
+
+00:08:06.720 --> 00:08:11.360
+transaction line or transaction row and
+
+00:08:09.280 --> 00:08:13.759
+it will return an array we could simply
+
+00:08:11.360 --> 00:08:17.120
+return another array and we could set
+
+00:08:13.759 --> 00:08:19.759
+date equals to date and check number
+
+00:08:17.120 --> 00:08:20.800
+equals to check number description
+
+00:08:19.759 --> 00:08:23.840
+equals to
+
+00:08:20.800 --> 00:08:25.680
+description and amount equals to amount
+
+00:08:23.840 --> 00:08:27.599
+we can extract this data from the
+
+00:08:25.680 --> 00:08:28.960
+transaction row we could use array
+
+00:08:27.599 --> 00:08:30.800
+destructuring for that
+
+00:08:28.960 --> 00:08:32.800
+and because we assume that first column
+
+00:08:30.800 --> 00:08:33.519
+will always be date we could say that
+
+00:08:32.800 --> 00:08:35.760
+that's date
+
+00:08:33.519 --> 00:08:37.279
+the second will be check number the
+
+00:08:35.760 --> 00:08:39.519
+third will be description
+
+00:08:37.279 --> 00:08:40.959
+and fourth will be amount all right so
+
+00:08:39.519 --> 00:08:43.760
+the next thing we need to do
+
+00:08:40.959 --> 00:08:45.519
+is that the amount will not always be in
+
+00:08:43.760 --> 00:08:47.760
+the same format which means that it's
+
+00:08:45.519 --> 00:08:49.200
+not an actual number and we cannot run
+
+00:08:47.760 --> 00:08:51.600
+calculations on it like
+
+00:08:49.200 --> 00:08:52.399
+array sum to sum up all the values or
+
+00:08:51.600 --> 00:08:54.640
+something like that
+
+00:08:52.399 --> 00:08:55.600
+to have better handling and control over
+
+00:08:54.640 --> 00:08:57.680
+this we could
+
+00:08:55.600 --> 00:08:59.920
+simply extract the number from the
+
+00:08:57.680 --> 00:09:02.080
+amount and ignore any dollar signs
+
+00:08:59.920 --> 00:09:03.360
+and commas so in this case if we were to
+
+00:09:02.080 --> 00:09:05.440
+just try to sum this up
+
+00:09:03.360 --> 00:09:07.440
+it would not sum up the correct value
+
+00:09:05.440 --> 00:09:09.200
+because it has a comma in here and it
+
+00:09:07.440 --> 00:09:11.360
+has a dollar sign in here it's not a
+
+00:09:09.200 --> 00:09:14.640
+number it's a string so what we can do
+
+00:09:11.360 --> 00:09:17.040
+here is we could set amount equals to
+
+00:09:14.640 --> 00:09:18.720
+and let's do string replace and let's
+
+00:09:17.040 --> 00:09:21.040
+look for the dollar sign
+
+00:09:18.720 --> 00:09:22.399
+and comma and replace it with an empty
+
+00:09:21.040 --> 00:09:24.160
+string or amount
+
+00:09:22.399 --> 00:09:26.160
+and this should work now you could also
+
+00:09:24.160 --> 00:09:26.480
+use regular expressions or things like
+
+00:09:26.160 --> 00:09:28.480
+that
+
+00:09:26.480 --> 00:09:29.920
+but it's really not necessary for this
+
+00:09:28.480 --> 00:09:32.000
+case because we know that
+
+00:09:29.920 --> 00:09:34.000
+the amount will have a dollar sign and
+
+00:09:32.000 --> 00:09:35.760
+comma and we can just remove those if
+
+00:09:34.000 --> 00:09:37.120
+amounts will be in different currency
+
+00:09:35.760 --> 00:09:39.040
+you could specify those currency
+
+00:09:37.120 --> 00:09:40.800
+characters here to replace them with
+
+00:09:39.040 --> 00:09:42.720
+empty string this is faster than a
+
+00:09:40.800 --> 00:09:45.040
+regular expression as far as the date
+
+00:09:42.720 --> 00:09:47.360
+format goes i don't want to format the
+
+00:09:45.040 --> 00:09:49.519
+date here for display and the reason for
+
+00:09:47.360 --> 00:09:51.200
+that is because this function has the
+
+00:09:49.519 --> 00:09:53.120
+business logic to extract the
+
+00:09:51.200 --> 00:09:54.800
+transaction we don't want to format
+
+00:09:53.120 --> 00:09:56.959
+things for display because then we
+
+00:09:54.800 --> 00:09:58.800
+cannot use this function to perform some
+
+00:09:56.959 --> 00:10:01.440
+calculations or something like that
+
+00:09:58.800 --> 00:10:03.440
+i always handle all the display stuff
+
+00:10:01.440 --> 00:10:05.200
+like formatting dates or formatting
+
+00:10:03.440 --> 00:10:07.680
+numbers or formatting things
+
+00:10:05.200 --> 00:10:09.920
+that are for display within the views or
+
+00:10:07.680 --> 00:10:12.079
+within another layer between
+
+00:10:09.920 --> 00:10:13.839
+the view and the business logic and
+
+00:10:12.079 --> 00:10:15.279
+we'll cover that more in detail in the
+
+00:10:13.839 --> 00:10:17.360
+second section of the course
+
+00:10:15.279 --> 00:10:18.320
+another thing i need to do here is that
+
+00:10:17.360 --> 00:10:20.560
+this returns
+
+00:10:18.320 --> 00:10:21.519
+string i need to convert that to float
+
+00:10:20.560 --> 00:10:23.360
+so this function
+
+00:10:21.519 --> 00:10:24.640
+is good we could use this function
+
+00:10:23.360 --> 00:10:26.720
+directly here
+
+00:10:24.640 --> 00:10:28.320
+like this and this would work just fine
+
+00:10:26.720 --> 00:10:30.320
+the other change we need to make
+
+00:10:28.320 --> 00:10:32.160
+is that within our view instead of
+
+00:10:30.320 --> 00:10:34.800
+indexes we need to actually specify
+
+00:10:32.160 --> 00:10:35.760
+the correct keys so that's date this is
+
+00:10:34.800 --> 00:10:38.480
+check number
+
+00:10:35.760 --> 00:10:40.000
+this is description and this is amount
+
+00:10:38.480 --> 00:10:41.920
+now if we refresh the page
+
+00:10:40.000 --> 00:10:44.160
+everything is still working notice that
+
+00:10:41.920 --> 00:10:45.440
+commas and dollar signs are gone now at
+
+00:10:44.160 --> 00:10:47.680
+least we are consistent
+
+00:10:45.440 --> 00:10:49.519
+even though this works and this is fine
+
+00:10:47.680 --> 00:10:50.320
+and it will probably be fine for most
+
+00:10:49.519 --> 00:10:52.640
+applications
+
+00:10:50.320 --> 00:10:54.640
+it might not work in certain cases for
+
+00:10:52.640 --> 00:10:56.640
+example even though i mentioned that
+
+00:10:54.640 --> 00:10:58.800
+files can be assumed to be in the same
+
+00:10:56.640 --> 00:11:01.200
+format what if you had different types
+
+00:10:58.800 --> 00:11:02.959
+of files that are different format later
+
+00:11:01.200 --> 00:11:05.200
+down the road in your application
+
+00:11:02.959 --> 00:11:07.040
+this strictly assumes that date check
+
+00:11:05.200 --> 00:11:08.880
+number description and amount will be in
+
+00:11:07.040 --> 00:11:10.000
+this order but what if you had this in
+
+00:11:08.880 --> 00:11:11.440
+different order for
+
+00:11:10.000 --> 00:11:13.120
+files that are placed in a different
+
+00:11:11.440 --> 00:11:14.000
+directory for example what if you had
+
+00:11:13.120 --> 00:11:16.160
+another directory
+
+00:11:14.000 --> 00:11:18.160
+here or another source where your
+
+00:11:16.160 --> 00:11:20.160
+transactions are coming from and those
+
+00:11:18.160 --> 00:11:22.320
+transactions are formatted differently
+
+00:11:20.160 --> 00:11:24.320
+and if you did it this way in your
+
+00:11:22.320 --> 00:11:26.079
+exercise if you completed this exercise
+
+00:11:24.320 --> 00:11:27.519
+yourself and you did something similar
+
+00:11:26.079 --> 00:11:28.240
+to this where you extracted the
+
+00:11:27.519 --> 00:11:30.800
+transaction
+
+00:11:28.240 --> 00:11:32.399
+here and you pass that to the view or
+
+00:11:30.800 --> 00:11:32.880
+something like that that's completely
+
+00:11:32.399 --> 00:11:34.560
+fine
+
+00:11:32.880 --> 00:11:36.480
+there is no issues with that because the
+
+00:11:34.560 --> 00:11:38.640
+instructions clearly said that you could
+
+00:11:36.480 --> 00:11:40.560
+assume files will be in the same format
+
+00:11:38.640 --> 00:11:42.000
+but i just want to show you how you
+
+00:11:40.560 --> 00:11:43.760
+would solve a case where
+
+00:11:42.000 --> 00:11:45.760
+you might have files from different
+
+00:11:43.760 --> 00:11:46.320
+directories that are not in the same
+
+00:11:45.760 --> 00:11:48.000
+format
+
+00:11:46.320 --> 00:11:50.320
+because in real application the
+
+00:11:48.000 --> 00:11:52.320
+statements from banks can have different
+
+00:11:50.320 --> 00:11:52.800
+formats right you might have bank x and
+
+00:11:52.320 --> 00:11:54.959
+bank
+
+00:11:52.800 --> 00:11:56.079
+y and you have this extract transaction
+
+00:11:54.959 --> 00:11:58.399
+function which
+
+00:11:56.079 --> 00:11:59.920
+works with one type of bank or one type
+
+00:11:58.399 --> 00:12:01.120
+of statement you could then create
+
+00:11:59.920 --> 00:12:03.839
+another function called
+
+00:12:01.120 --> 00:12:04.399
+extract transaction from bank y for
+
+00:12:03.839 --> 00:12:06.160
+example
+
+00:12:04.399 --> 00:12:07.680
+and define different rules in that
+
+00:12:06.160 --> 00:12:09.279
+function and the way you could actually
+
+00:12:07.680 --> 00:12:11.360
+use multiple functions here
+
+00:12:09.279 --> 00:12:12.480
+is that you could simply pass that as a
+
+00:12:11.360 --> 00:12:14.959
+callback to the get
+
+00:12:12.480 --> 00:12:16.320
+transactions function so we could accept
+
+00:12:14.959 --> 00:12:19.040
+here a callable
+
+00:12:16.320 --> 00:12:20.800
+transaction handler and set that to null
+
+00:12:19.040 --> 00:12:22.880
+by default because we may not want to
+
+00:12:20.800 --> 00:12:23.360
+handle anything and just return the raw
+
+00:12:22.880 --> 00:12:25.920
+line
+
+00:12:23.360 --> 00:12:26.399
+from the csv file so then we could check
+
+00:12:25.920 --> 00:12:29.519
+here
+
+00:12:26.399 --> 00:12:31.600
+if transaction handler is not no we
+
+00:12:29.519 --> 00:12:33.279
+could set transaction to the return
+
+00:12:31.600 --> 00:12:35.200
+value of this function so we can
+
+00:12:33.279 --> 00:12:36.160
+actually call this function and pass the
+
+00:12:35.200 --> 00:12:38.000
+transaction
+
+00:12:36.160 --> 00:12:39.920
+row within it and now simply add the
+
+00:12:38.000 --> 00:12:41.440
+transaction to the transactions array
+
+00:12:39.920 --> 00:12:43.920
+now do you see where i'm getting with
+
+00:12:41.440 --> 00:12:45.279
+this basically we are now making our get
+
+00:12:43.920 --> 00:12:47.680
+transactions function
+
+00:12:45.279 --> 00:12:49.120
+flexible enough where it doesn't depend
+
+00:12:47.680 --> 00:12:51.200
+on individual
+
+00:12:49.120 --> 00:12:53.440
+function that extracts the transaction
+
+00:12:51.200 --> 00:12:55.519
+instead we're passing our handler that
+
+00:12:53.440 --> 00:12:57.680
+extracts transaction from the line
+
+00:12:55.519 --> 00:12:59.200
+and that way we can reuse this function
+
+00:12:57.680 --> 00:13:00.959
+for other banks or other
+
+00:12:59.200 --> 00:13:02.880
+types of files where the formatting
+
+00:13:00.959 --> 00:13:05.200
+might be different so now if we go
+
+00:13:02.880 --> 00:13:07.360
+where this is called from here we could
+
+00:13:05.200 --> 00:13:10.320
+say that we're getting transactions
+
+00:13:07.360 --> 00:13:12.480
+and we are using extract transaction
+
+00:13:10.320 --> 00:13:14.720
+function and this will work just fine
+
+00:13:12.480 --> 00:13:15.519
+if we refresh the page here everything
+
+00:13:14.720 --> 00:13:17.120
+works fine
+
+00:13:15.519 --> 00:13:18.800
+no errors and now we have that
+
+00:13:17.120 --> 00:13:20.639
+flexibility if we had
+
+00:13:18.800 --> 00:13:22.240
+files from a different directory we
+
+00:13:20.639 --> 00:13:23.519
+could just duplicate this or put it
+
+00:13:22.240 --> 00:13:26.160
+within another function
+
+00:13:23.519 --> 00:13:27.040
+and put this files other path or
+
+00:13:26.160 --> 00:13:29.360
+something like that
+
+00:13:27.040 --> 00:13:30.240
+and then here you would have extract
+
+00:13:29.360 --> 00:13:32.959
+transaction
+
+00:13:30.240 --> 00:13:34.160
+from bank y and this would work so let
+
+00:13:32.959 --> 00:13:35.920
+me delete this
+
+00:13:34.160 --> 00:13:37.440
+and we're close to the finish here so
+
+00:13:35.920 --> 00:13:39.199
+the thing we need to do now is we need
+
+00:13:37.440 --> 00:13:40.959
+to calculate the totals so for
+
+00:13:39.199 --> 00:13:42.880
+totals let's create another function
+
+00:13:40.959 --> 00:13:45.760
+here and call function
+
+00:13:42.880 --> 00:13:46.720
+calculate totals and let's accept
+
+00:13:45.760 --> 00:13:48.639
+transactions
+
+00:13:46.720 --> 00:13:50.480
+and it will return an array we could set
+
+00:13:48.639 --> 00:13:54.000
+totals variable here to
+
+00:13:50.480 --> 00:13:57.199
+net total equals to zero total income
+
+00:13:54.000 --> 00:13:58.880
+equals to zero and total expense equals
+
+00:13:57.199 --> 00:14:00.480
+to zero now you could have these as
+
+00:13:58.880 --> 00:14:02.079
+separate variables if you want but i
+
+00:14:00.480 --> 00:14:04.639
+like to work with arrays and let's
+
+00:14:02.079 --> 00:14:05.600
+return that totals so here we can simply
+
+00:14:04.639 --> 00:14:08.480
+loop over all
+
+00:14:05.600 --> 00:14:09.279
+transactions and we could add the totals
+
+00:14:08.480 --> 00:14:12.079
+net total
+
+00:14:09.279 --> 00:14:13.120
+to be transaction amount and then if
+
+00:14:12.079 --> 00:14:16.000
+transaction
+
+00:14:13.120 --> 00:14:17.199
+amount is greater than or equal to zero
+
+00:14:16.000 --> 00:14:20.399
+we're going to
+
+00:14:17.199 --> 00:14:23.600
+increase our total income otherwise
+
+00:14:20.399 --> 00:14:25.040
+we're going to increase our expense
+
+00:14:23.600 --> 00:14:27.040
+now there are different ways you could
+
+00:14:25.040 --> 00:14:29.040
+do this of course because you have not
+
+00:14:27.040 --> 00:14:30.079
+total and you have total income or you
+
+00:14:29.040 --> 00:14:31.920
+have total expense
+
+00:14:30.079 --> 00:14:33.600
+you could calculate the other one based
+
+00:14:31.920 --> 00:14:35.920
+on those previous two values
+
+00:14:33.600 --> 00:14:36.959
+you could also use array functions like
+
+00:14:35.920 --> 00:14:39.279
+array reduce
+
+00:14:36.959 --> 00:14:40.720
+or array sum and so on but there would
+
+00:14:39.279 --> 00:14:42.320
+be less performant
+
+00:14:40.720 --> 00:14:44.000
+because you would need to call those
+
+00:14:42.320 --> 00:14:45.680
+multiple times to calculate each
+
+00:14:44.000 --> 00:14:47.760
+of these but in this case we're only
+
+00:14:45.680 --> 00:14:48.160
+looping over one time so now that we
+
+00:14:47.760 --> 00:14:50.720
+have
+
+00:14:48.160 --> 00:14:52.399
+totals we could call this function from
+
+00:14:50.720 --> 00:14:54.720
+the index.php
+
+00:14:52.399 --> 00:14:56.320
+and we have all the transactions here so
+
+00:14:54.720 --> 00:14:59.120
+we could do totals
+
+00:14:56.320 --> 00:15:01.040
+equals calculate totals and pass all the
+
+00:14:59.120 --> 00:15:02.399
+transactions and within our review we
+
+00:15:01.040 --> 00:15:05.519
+could display it
+
+00:15:02.399 --> 00:15:08.639
+here so let's delete this and let's do
+
+00:15:05.519 --> 00:15:10.079
+totals net total and if it's not set
+
+00:15:08.639 --> 00:15:12.720
+let's just display zero
+
+00:15:10.079 --> 00:15:14.399
+and let's change this to total expense
+
+00:15:12.720 --> 00:15:17.360
+and change this to total
+
+00:15:14.399 --> 00:15:18.560
+income now if we refresh and scroll down
+
+00:15:17.360 --> 00:15:20.399
+it seems to be working
+
+00:15:18.560 --> 00:15:22.480
+let's work on the formatting now so what
+
+00:15:20.399 --> 00:15:24.240
+we need to do here is we need to format
+
+00:15:22.480 --> 00:15:26.079
+amount now instead of doing formatting
+
+00:15:24.240 --> 00:15:27.920
+here and having conditionals in our
+
+00:15:26.079 --> 00:15:30.000
+view file we could actually create a
+
+00:15:27.920 --> 00:15:31.920
+function that handles the formatting and
+
+00:15:30.000 --> 00:15:33.839
+the location of the function is up to
+
+00:15:31.920 --> 00:15:36.079
+you but i don't think it belongs in the
+
+00:15:33.839 --> 00:15:38.160
+app.php because it's not a business
+
+00:15:36.079 --> 00:15:40.560
+logic function it doesn't do anything
+
+00:15:38.160 --> 00:15:41.279
+special it simply takes in the float
+
+00:15:40.560 --> 00:15:43.600
+amount and
+
+00:15:41.279 --> 00:15:45.759
+formats it and gives it back as a string
+
+00:15:43.600 --> 00:15:48.079
+so we could create a helpers file or we
+
+00:15:45.759 --> 00:15:49.920
+could create maybe format.php or
+
+00:15:48.079 --> 00:15:50.480
+something like that but for now helpers
+
+00:15:49.920 --> 00:15:52.880
+is enough
+
+00:15:50.480 --> 00:15:53.600
+so we could call this function format
+
+00:15:52.880 --> 00:15:56.399
+dollar
+
+00:15:53.600 --> 00:15:56.959
+amount and let's accept amount and
+
+00:15:56.399 --> 00:15:59.199
+return
+
+00:15:56.959 --> 00:16:00.800
+string and let's declare strict types
+
+00:15:59.199 --> 00:16:03.920
+here so we can do
+
+00:16:00.800 --> 00:16:06.079
+is negative here and we could use amount
+
+00:16:03.920 --> 00:16:08.480
+less than zero which will return true or
+
+00:16:06.079 --> 00:16:11.120
+false and then we could simply return
+
+00:16:08.480 --> 00:16:12.160
+if it's negative return a minus sign
+
+00:16:11.120 --> 00:16:14.800
+otherwise return
+
+00:16:12.160 --> 00:16:16.639
+nothing and then return the dollar sign
+
+00:16:14.800 --> 00:16:18.639
+and then we could use number format to
+
+00:16:16.639 --> 00:16:20.560
+format the actual number now there is
+
+00:16:18.639 --> 00:16:22.240
+one issue here because amount can be a
+
+00:16:20.560 --> 00:16:24.160
+negative number right and we don't want
+
+00:16:22.240 --> 00:16:24.560
+to have negative numbers in here because
+
+00:16:24.160 --> 00:16:26.560
+we're
+
+00:16:24.560 --> 00:16:28.399
+handling the negative numbers before the
+
+00:16:26.560 --> 00:16:30.079
+dollar sign otherwise if you had a
+
+00:16:28.399 --> 00:16:30.399
+negative number here and we didn't do
+
+00:16:30.079 --> 00:16:32.399
+this
+
+00:16:30.399 --> 00:16:35.759
+then you would end up with numbers like
+
+00:16:32.399 --> 00:16:38.000
+minus 595 or something like that so this
+
+00:16:35.759 --> 00:16:40.000
+is not a good way to display this number
+
+00:16:38.000 --> 00:16:40.880
+instead we want to display it this way
+
+00:16:40.000 --> 00:16:42.880
+so that's why
+
+00:16:40.880 --> 00:16:45.040
+we're putting it on the front and here
+
+00:16:42.880 --> 00:16:47.040
+we just need to get the absolute value
+
+00:16:45.040 --> 00:16:49.120
+and we could use absolute function here
+
+00:16:47.040 --> 00:16:51.199
+to just get the positive number always
+
+00:16:49.120 --> 00:16:53.680
+now we could use this function within
+
+00:16:51.199 --> 00:16:56.079
+our transactions.php but first we need
+
+00:16:53.680 --> 00:16:57.079
+to require that so we need to require it
+
+00:16:56.079 --> 00:16:59.360
+before
+
+00:16:57.079 --> 00:17:00.079
+transactions.php so let's require it
+
+00:16:59.360 --> 00:17:02.720
+right here
+
+00:17:00.079 --> 00:17:04.400
+app path helpers and i don't know why i
+
+00:17:02.720 --> 00:17:06.000
+put double quotes here it should be
+
+00:17:04.400 --> 00:17:07.199
+single quotes and within our
+
+00:17:06.000 --> 00:17:09.439
+transactions
+
+00:17:07.199 --> 00:17:11.199
+view file now we could call this
+
+00:17:09.439 --> 00:17:12.000
+function and we could call the same
+
+00:17:11.199 --> 00:17:14.880
+function
+
+00:17:12.000 --> 00:17:15.280
+here all right if we refresh the page
+
+00:17:14.880 --> 00:17:16.959
+now
+
+00:17:15.280 --> 00:17:18.799
+now everything is formatted and it's
+
+00:17:16.959 --> 00:17:20.559
+consistent all right so the only other
+
+00:17:18.799 --> 00:17:22.079
+thing left in terms of formatting is to
+
+00:17:20.559 --> 00:17:24.079
+format the date and based on
+
+00:17:22.079 --> 00:17:26.319
+instructions we need to format that
+
+00:17:24.079 --> 00:17:27.280
+in this format so we show the month the
+
+00:17:26.319 --> 00:17:29.200
+day comma
+
+00:17:27.280 --> 00:17:31.360
+and then year to format this we could
+
+00:17:29.200 --> 00:17:32.000
+directly use the date function here to
+
+00:17:31.360 --> 00:17:33.440
+format this
+
+00:17:32.000 --> 00:17:35.120
+or we could create another function in
+
+00:17:33.440 --> 00:17:37.520
+the helpers.php
+
+00:17:35.120 --> 00:17:38.880
+called function format date and it will
+
+00:17:37.520 --> 00:17:41.440
+accept string date
+
+00:17:38.880 --> 00:17:42.960
+and return string and we could do return
+
+00:17:41.440 --> 00:17:46.320
+date uppercase m
+
+00:17:42.960 --> 00:17:48.960
+lowercase j comma uppercase y and let's
+
+00:17:46.320 --> 00:17:50.160
+convert the date into unix timestamp so
+
+00:17:48.960 --> 00:17:51.840
+string to time
+
+00:17:50.160 --> 00:17:53.720
+date and this should work now we could
+
+00:17:51.840 --> 00:17:54.880
+use this function within the
+
+00:17:53.720 --> 00:17:57.280
+transactions.php
+
+00:17:54.880 --> 00:17:59.200
+if we refresh the page now everything is
+
+00:17:57.280 --> 00:18:01.120
+formatted as expected the thing that i
+
+00:17:59.200 --> 00:18:02.960
+missed here is to actually change the
+
+00:18:01.120 --> 00:18:04.080
+colors of the amount so there are a few
+
+00:18:02.960 --> 00:18:06.160
+ways we could do this
+
+00:18:04.080 --> 00:18:07.440
+we could check if the amount is less
+
+00:18:06.160 --> 00:18:09.360
+than zero here
+
+00:18:07.440 --> 00:18:11.280
+and show it in red color and if it's
+
+00:18:09.360 --> 00:18:12.160
+greater than zero show it in green color
+
+00:18:11.280 --> 00:18:14.080
+or you could create
+
+00:18:12.160 --> 00:18:15.919
+yet another function that handles that
+
+00:18:14.080 --> 00:18:16.720
+for you let's do it here for now so i'm
+
+00:18:15.919 --> 00:18:20.160
+going to do
+
+00:18:16.720 --> 00:18:23.360
+if transaction amount is less than zero
+
+00:18:20.160 --> 00:18:25.200
+show a span with style color
+
+00:18:23.360 --> 00:18:26.640
+red and we could put this in there and
+
+00:18:25.200 --> 00:18:30.080
+then here we could do
+
+00:18:26.640 --> 00:18:30.880
+else if transaction amount is greater
+
+00:18:30.080 --> 00:18:33.120
+than zero
+
+00:18:30.880 --> 00:18:34.240
+we could print the same thing but with
+
+00:18:33.120 --> 00:18:36.720
+color green
+
+00:18:34.240 --> 00:18:38.400
+otherwise just print the amount without
+
+00:18:36.720 --> 00:18:40.320
+any colors now of course we are
+
+00:18:38.400 --> 00:18:41.600
+repeating a lot of the code here we are
+
+00:18:40.320 --> 00:18:43.679
+repeating this part
+
+00:18:41.600 --> 00:18:45.600
+three times and sometimes that's okay
+
+00:18:43.679 --> 00:18:46.160
+because if it makes your code more
+
+00:18:45.600 --> 00:18:48.240
+readable
+
+00:18:46.160 --> 00:18:50.080
+and easier to understand it's okay to do
+
+00:18:48.240 --> 00:18:51.679
+that and it's completely normal but if
+
+00:18:50.080 --> 00:18:53.440
+you don't like it you could always
+
+00:18:51.679 --> 00:18:55.039
+extract it into another function
+
+00:18:53.440 --> 00:18:57.520
+and use that function instead you could
+
+00:18:55.039 --> 00:18:58.160
+even assign this to a variable somewhere
+
+00:18:57.520 --> 00:18:59.679
+before
+
+00:18:58.160 --> 00:19:01.200
+and then use that variable another way
+
+00:18:59.679 --> 00:19:02.320
+you might have done this is using
+
+00:19:01.200 --> 00:19:04.799
+ternary operator
+
+00:19:02.320 --> 00:19:06.080
+to check here if the transaction is less
+
+00:19:04.799 --> 00:19:07.760
+than zero do red
+
+00:19:06.080 --> 00:19:10.080
+if it's greater than zero to green
+
+00:19:07.760 --> 00:19:12.320
+otherwise do no color or maybe black
+
+00:19:10.080 --> 00:19:14.400
+alright so let's go here and refresh and
+
+00:19:12.320 --> 00:19:15.919
+now we're getting this nice green color
+
+00:19:14.400 --> 00:19:17.840
+and the red color for the negative
+
+00:19:15.919 --> 00:19:19.679
+numbers so seems like we're done with
+
+00:19:17.840 --> 00:19:20.240
+the exercise and this part of the
+
+00:19:19.679 --> 00:19:22.080
+project
+
+00:19:20.240 --> 00:19:23.360
+this is it for this video thank you so
+
+00:19:22.080 --> 00:19:25.280
+much for watching i hope
+
+00:19:23.360 --> 00:19:26.960
+you enjoyed this episode and if you did
+
+00:19:25.280 --> 00:19:28.559
+please give this video a thumbs up
+
+00:19:26.960 --> 00:19:30.320
+share and subscribe and i will see you
+
+00:19:28.559 --> 00:19:34.000
+on the next video where we will move on
+
+00:19:30.320 --> 00:19:34.000
+to the second section of the course

@@ -1,0 +1,1639 @@
+WEBVTT
+
+00:00:00.750 --> 00:00:05.290
+[Music]
+
+00:00:05.359 --> 00:00:09.519
+in the last lesson we talked about data
+
+00:00:07.359 --> 00:00:12.160
+modeling specifically about data
+
+00:00:09.519 --> 00:00:13.759
+transfer objects or dtos today we're
+
+00:00:12.160 --> 00:00:16.720
+going to talk about something called
+
+00:00:13.759 --> 00:00:18.640
+value objects also known as vos before
+
+00:00:16.720 --> 00:00:20.480
+we jump into the theory and formal
+
+00:00:18.640 --> 00:00:22.160
+definitions and stuff let's start with
+
+00:00:20.480 --> 00:00:24.560
+an example because it will be much
+
+00:00:22.160 --> 00:00:27.279
+easier to understand where and when
+
+00:00:24.560 --> 00:00:29.760
+value objects make sense today's example
+
+00:00:27.279 --> 00:00:31.840
+is about calculating shipping costs
+
+00:00:29.760 --> 00:00:34.399
+typically to calculate the cost to ship
+
+00:00:31.840 --> 00:00:36.880
+a package depends on few factors and
+
+00:00:34.399 --> 00:00:39.280
+variables it can include things like
+
+00:00:36.880 --> 00:00:41.360
+package dimensions weight the distance
+
+00:00:39.280 --> 00:00:43.760
+between the origin and the destination
+
+00:00:41.360 --> 00:00:45.840
+the carrier the speed how fast you want
+
+00:00:43.760 --> 00:00:48.320
+the package to be delivered value of the
+
+00:00:45.840 --> 00:00:50.559
+package and so on we're going to assume
+
+00:00:48.320 --> 00:00:52.559
+some of the things related to shipping
+
+00:00:50.559 --> 00:00:55.199
+calculation in this lesson and we're
+
+00:00:52.559 --> 00:00:57.440
+going to use a very simple calculation
+
+00:00:55.199 --> 00:00:59.520
+to not go out of the scope so please
+
+00:00:57.440 --> 00:01:01.920
+don't quote me on the actual numbers or
+
+00:00:59.520 --> 00:01:03.680
+the formulas they are irrelevant and
+
+00:01:01.920 --> 00:01:06.320
+don't really matter for the topic of
+
+00:01:03.680 --> 00:01:08.479
+this video so we're going to focus on
+
+00:01:06.320 --> 00:01:11.040
+just a couple of factors of shipping
+
+00:01:08.479 --> 00:01:13.520
+cost calculation which are the package
+
+00:01:11.040 --> 00:01:15.840
+dimensions and the weight we use this to
+
+00:01:13.520 --> 00:01:18.320
+calculate something called a billable
+
+00:01:15.840 --> 00:01:20.720
+weight billable weight is something used
+
+00:01:18.320 --> 00:01:23.119
+by carriers to calculate the shipping
+
+00:01:20.720 --> 00:01:24.799
+cost per package billable weight is
+
+00:01:23.119 --> 00:01:27.439
+based on something called the
+
+00:01:24.799 --> 00:01:29.680
+dimensional weight also known as the dim
+
+00:01:27.439 --> 00:01:31.600
+weight and the actual weight of the
+
+00:01:29.680 --> 00:01:34.159
+package the billable weight will be
+
+00:01:31.600 --> 00:01:36.400
+equal to the one that is greater between
+
+00:01:34.159 --> 00:01:38.079
+the dim weight and the actual weight so
+
+00:01:36.400 --> 00:01:40.000
+if the dim weight is greater than the
+
+00:01:38.079 --> 00:01:42.159
+actual weight of the package then the
+
+00:01:40.000 --> 00:01:43.840
+dim weight will be the billable weight
+
+00:01:42.159 --> 00:01:45.920
+otherwise the actual weight of the
+
+00:01:43.840 --> 00:01:47.600
+package will be the billable weight
+
+00:01:45.920 --> 00:01:49.920
+let's open the code here and i've
+
+00:01:47.600 --> 00:01:51.840
+created this billable weight calculator
+
+00:01:49.920 --> 00:01:53.840
+service class behind the scenes which
+
+00:01:51.840 --> 00:01:55.759
+contains a single method called
+
+00:01:53.840 --> 00:01:58.320
+calculate this is going to be the class
+
+00:01:55.759 --> 00:02:00.079
+that will calculate the billable weight
+
+00:01:58.320 --> 00:02:02.640
+for us so as you can see the method
+
+00:02:00.079 --> 00:02:04.479
+accepts width height length weight and
+
+00:02:02.640 --> 00:02:06.240
+something called dim divisor which we'll
+
+00:02:04.479 --> 00:02:08.800
+talk about in a minute and it should
+
+00:02:06.240 --> 00:02:11.039
+return the proper billable weight the
+
+00:02:08.800 --> 00:02:13.280
+types as you can see for now are set to
+
+00:02:11.039 --> 00:02:15.680
+integers it could be floats or strings
+
+00:02:13.280 --> 00:02:18.160
+but to keep things simple i decided to
+
+00:02:15.680 --> 00:02:19.920
+use integers for this example also the
+
+00:02:18.160 --> 00:02:22.480
+units for the given dimensions are
+
+00:02:19.920 --> 00:02:24.800
+assumed to be in inches and the units
+
+00:02:22.480 --> 00:02:26.720
+for the weights are assumed to be in
+
+00:02:24.800 --> 00:02:28.400
+pounds as i mentioned before the
+
+00:02:26.720 --> 00:02:30.720
+billable weight is either the
+
+00:02:28.400 --> 00:02:32.800
+dimensional weight or the actual weight
+
+00:02:30.720 --> 00:02:35.280
+whichever is higher so we'll create a
+
+00:02:32.800 --> 00:02:37.599
+new variable here called dim weight and
+
+00:02:35.280 --> 00:02:40.640
+let's set that to zero for now and then
+
+00:02:37.599 --> 00:02:43.040
+we can simply return the maximum value
+
+00:02:40.640 --> 00:02:45.680
+between the actual weight and the dim
+
+00:02:43.040 --> 00:02:48.239
+weight the dimensional weight uses the
+
+00:02:45.680 --> 00:02:50.879
+length width and height of the package
+
+00:02:48.239 --> 00:02:53.280
+and the formula is basically the product
+
+00:02:50.879 --> 00:02:56.160
+of the width height and length divided
+
+00:02:53.280 --> 00:02:58.800
+by some dim divisor team divisor is a
+
+00:02:56.160 --> 00:03:00.640
+number that is set by a specific carrier
+
+00:02:58.800 --> 00:03:03.440
+so fedex may have a different dim
+
+00:03:00.640 --> 00:03:05.519
+divisor than usps and so on we're going
+
+00:03:03.440 --> 00:03:08.319
+to just round the final result to the
+
+00:03:05.519 --> 00:03:11.120
+nearest integer and then cast to it to
+
+00:03:08.319 --> 00:03:13.440
+return it because our return type is set
+
+00:03:11.120 --> 00:03:15.840
+to int let's test this out quick to make
+
+00:03:13.440 --> 00:03:18.319
+sure that it works i have created a
+
+00:03:15.840 --> 00:03:20.159
+shipping calculator example php file
+
+00:03:18.319 --> 00:03:22.560
+behind the scenes as well which we'll
+
+00:03:20.159 --> 00:03:24.720
+use as a playground to run the code in
+
+00:03:22.560 --> 00:03:26.640
+terminal and test things out so we have
+
+00:03:24.720 --> 00:03:28.560
+a package variable which is an array for
+
+00:03:26.640 --> 00:03:31.120
+now and contains the weight and
+
+00:03:28.560 --> 00:03:34.640
+dimensions then we have the dim divisor
+
+00:03:31.120 --> 00:03:36.720
+set to 139 which is the value for the
+
+00:03:34.640 --> 00:03:38.560
+fedex carrier and then we are simply
+
+00:03:36.720 --> 00:03:40.319
+instantiating the billing weight
+
+00:03:38.560 --> 00:03:42.239
+calculator service and calling the
+
+00:03:40.319 --> 00:03:44.159
+calculate method to calculate the
+
+00:03:42.239 --> 00:03:46.480
+billable weight so let's open the
+
+00:03:44.159 --> 00:03:49.040
+terminal and run this code and sure
+
+00:03:46.480 --> 00:03:51.200
+enough it works and it prints seven
+
+00:03:49.040 --> 00:03:53.120
+pounds if we were to set the actual
+
+00:03:51.200 --> 00:03:55.680
+weight to something like eight pounds
+
+00:03:53.120 --> 00:03:58.159
+for example and we ran the code again we
+
+00:03:55.680 --> 00:04:00.400
+see that now we get eight pounds printed
+
+00:03:58.159 --> 00:04:03.280
+on the screen because the actual weight
+
+00:04:00.400 --> 00:04:05.920
+is now higher than the dim weight and
+
+00:04:03.280 --> 00:04:07.680
+therefore it returns the actual weight
+
+00:04:05.920 --> 00:04:09.760
+so what's the issue here why can't we
+
+00:04:07.680 --> 00:04:11.599
+just use this service class the way we
+
+00:04:09.760 --> 00:04:13.599
+are using now why can't we just pass
+
+00:04:11.599 --> 00:04:15.680
+these values the way we're passing and
+
+00:04:13.599 --> 00:04:18.079
+calculate the billable weight in some
+
+00:04:15.680 --> 00:04:20.320
+cases this code is perfectly fine and it
+
+00:04:18.079 --> 00:04:22.240
+would work however in some cases it
+
+00:04:20.320 --> 00:04:25.040
+would fail what if we pass negative
+
+00:04:22.240 --> 00:04:27.360
+values or what if we pass 0 for the dim
+
+00:04:25.040 --> 00:04:29.759
+divisor let's try it out let's say that
+
+00:04:27.360 --> 00:04:32.479
+for whatever reason the width was set to
+
+00:04:29.759 --> 00:04:35.280
+negative 9. if we run the code we see
+
+00:04:32.479 --> 00:04:37.919
+that it returns 6 instead of 7. that's
+
+00:04:35.280 --> 00:04:40.080
+because when the width length and height
+
+00:04:37.919 --> 00:04:42.320
+are multiplied the product of that
+
+00:04:40.080 --> 00:04:44.240
+becomes negative number and therefore
+
+00:04:42.320 --> 00:04:46.560
+the dim weight becomes the negative
+
+00:04:44.240 --> 00:04:49.360
+number and the maximum between the
+
+00:04:46.560 --> 00:04:51.680
+negative number and six is six and
+
+00:04:49.360 --> 00:04:55.040
+therefore six gets returned let's try
+
+00:04:51.680 --> 00:04:57.360
+out when we pass zero as the dim divisor
+
+00:04:55.040 --> 00:04:59.759
+let's run the code and we get division
+
+00:04:57.360 --> 00:05:01.759
+by zero error so as you can see a lot of
+
+00:04:59.759 --> 00:05:04.160
+things can go wrong here and we don't
+
+00:05:01.759 --> 00:05:06.160
+really have any kind of validation what
+
+00:05:04.160 --> 00:05:09.039
+if we also wanted to have some kind of
+
+00:05:06.160 --> 00:05:10.720
+maximum allowed package dimensions and
+
+00:05:09.039 --> 00:05:13.120
+we didn't want to allow some large
+
+00:05:10.720 --> 00:05:15.039
+numbers like this one way to fix this is
+
+00:05:13.120 --> 00:05:16.720
+of course to have some kind of
+
+00:05:15.039 --> 00:05:18.960
+validation we can either have this
+
+00:05:16.720 --> 00:05:20.639
+validation outside of the service class
+
+00:05:18.960 --> 00:05:22.639
+or we can have it within the service
+
+00:05:20.639 --> 00:05:24.720
+class within the calculate method so
+
+00:05:22.639 --> 00:05:26.639
+let's revert this back to the proper
+
+00:05:24.720 --> 00:05:29.039
+values let's go into the calculate
+
+00:05:26.639 --> 00:05:30.880
+method and let's add some validations
+
+00:05:29.039 --> 00:05:33.600
+here we're going to use the match
+
+00:05:30.880 --> 00:05:35.919
+expression here to avoid having bunch of
+
+00:05:33.600 --> 00:05:39.039
+if else blocks so we'll do something
+
+00:05:35.919 --> 00:05:42.160
+like with less than or equal to zero or
+
+00:05:39.039 --> 00:05:44.400
+with greater than some maximum value and
+
+00:05:42.160 --> 00:05:46.960
+we'll just hard code this to 80 for now
+
+00:05:44.400 --> 00:05:50.000
+if one of these passes then we'll simply
+
+00:05:46.960 --> 00:05:52.960
+throw new invalid argument exception
+
+00:05:50.000 --> 00:05:55.680
+with message invalid package with let's
+
+00:05:52.960 --> 00:05:59.280
+do the same thing for the height let's
+
+00:05:55.680 --> 00:06:01.440
+do the same for length and let's update
+
+00:05:59.280 --> 00:06:04.639
+the wording here and then we'll do the
+
+00:06:01.440 --> 00:06:07.280
+same for weight and finally we'll do the
+
+00:06:04.639 --> 00:06:10.080
+check for dim divisor where dim divisor
+
+00:06:07.280 --> 00:06:12.240
+should be greater than zero let's add
+
+00:06:10.080 --> 00:06:14.800
+some default case and default will
+
+00:06:12.240 --> 00:06:16.639
+simply return true we can even assign
+
+00:06:14.800 --> 00:06:18.240
+this to a variable but we don't really
+
+00:06:16.639 --> 00:06:21.120
+need to do that because we don't need to
+
+00:06:18.240 --> 00:06:23.039
+keep the value whether it's true or not
+
+00:06:21.120 --> 00:06:25.199
+we're just simply throwing an exception
+
+00:06:23.039 --> 00:06:26.960
+if one of these values are invalid so
+
+00:06:25.199 --> 00:06:29.280
+let's test this out we'll go back to the
+
+00:06:26.960 --> 00:06:32.479
+shipping calculator example and we'll
+
+00:06:29.280 --> 00:06:35.199
+simply pass a negative with let's run
+
+00:06:32.479 --> 00:06:38.000
+the code and sure enough we get invalid
+
+00:06:35.199 --> 00:06:40.080
+package width let's set length to zero
+
+00:06:38.000 --> 00:06:42.319
+around the code and we get invalid
+
+00:06:40.080 --> 00:06:44.479
+package length let's set height to
+
+00:06:42.319 --> 00:06:46.479
+negative number and we get invalid
+
+00:06:44.479 --> 00:06:48.880
+package height let's set weight to
+
+00:06:46.479 --> 00:06:51.840
+something like 500 which should be
+
+00:06:48.880 --> 00:06:54.319
+higher than the maximum value and we get
+
+00:06:51.840 --> 00:06:57.039
+invalid package weight if we set the dim
+
+00:06:54.319 --> 00:06:59.680
+divisor to zero we'll get the invalid
+
+00:06:57.039 --> 00:07:01.759
+dim divisor exception so the validation
+
+00:06:59.680 --> 00:07:04.080
+is working as expected now what about
+
+00:07:01.759 --> 00:07:06.720
+the units i mentioned that we assume
+
+00:07:04.080 --> 00:07:09.120
+units for dimensions we're in inches and
+
+00:07:06.720 --> 00:07:11.520
+the weights we're in pounds but what if
+
+00:07:09.120 --> 00:07:14.000
+we wanted to use metric units instead of
+
+00:07:11.520 --> 00:07:16.000
+the imperial ones like grams kilograms
+
+00:07:14.000 --> 00:07:18.720
+and meters one way to solve that would
+
+00:07:16.000 --> 00:07:21.039
+be to accept units as other arguments in
+
+00:07:18.720 --> 00:07:23.520
+this method or we could simply accept an
+
+00:07:21.039 --> 00:07:26.160
+array that would contain the dimensions
+
+00:07:23.520 --> 00:07:28.319
+the weight their units and so on which
+
+00:07:26.160 --> 00:07:30.720
+could work and would be fine in some
+
+00:07:28.319 --> 00:07:32.880
+cases but it would fall apart as things
+
+00:07:30.720 --> 00:07:35.039
+would get a bit more complex and as
+
+00:07:32.880 --> 00:07:37.840
+requirements would change so as you can
+
+00:07:35.039 --> 00:07:40.720
+see these arguments are no longer just
+
+00:07:37.840 --> 00:07:42.800
+simple scalar values anymore there are
+
+00:07:40.720 --> 00:07:45.120
+more things to it there is some
+
+00:07:42.800 --> 00:07:47.039
+validation involved there could be some
+
+00:07:45.120 --> 00:07:49.360
+units involved there might be some
+
+00:07:47.039 --> 00:07:51.919
+formatting involved where we might want
+
+00:07:49.360 --> 00:07:54.479
+to format these in certain ways and so
+
+00:07:51.919 --> 00:07:56.560
+on so it's not just simple scalar
+
+00:07:54.479 --> 00:07:58.479
+integer values it's just more
+
+00:07:56.560 --> 00:08:00.479
+information is needed for these
+
+00:07:58.479 --> 00:08:02.400
+arguments so when there is need for such
+
+00:08:00.479 --> 00:08:04.879
+additional information and the simple
+
+00:08:02.400 --> 00:08:06.800
+scalar type is no longer enough or when
+
+00:08:04.879 --> 00:08:09.199
+you need to group multiple arguments
+
+00:08:06.800 --> 00:08:11.280
+into a single type then that's where
+
+00:08:09.199 --> 00:08:14.160
+value objects could be a better
+
+00:08:11.280 --> 00:08:16.560
+alternative so what is a value object
+
+00:08:14.160 --> 00:08:18.879
+value object based on formal definition
+
+00:08:16.560 --> 00:08:21.039
+is a small object that represents a
+
+00:08:18.879 --> 00:08:23.599
+simple entity whose equality is not
+
+00:08:21.039 --> 00:08:26.160
+based on identity for example two value
+
+00:08:23.599 --> 00:08:28.639
+objects are equal when they have the
+
+00:08:26.160 --> 00:08:31.199
+same value not necessarily being the
+
+00:08:28.639 --> 00:08:34.399
+same object the keywords here are
+
+00:08:31.199 --> 00:08:36.719
+equality entity and identity as you
+
+00:08:34.399 --> 00:08:39.279
+remember we covered entities earlier in
+
+00:08:36.719 --> 00:08:42.000
+this series and while value objects may
+
+00:08:39.279 --> 00:08:44.320
+sound or seem similar to entities there
+
+00:08:42.000 --> 00:08:46.320
+is one major difference entities are
+
+00:08:44.320 --> 00:08:49.279
+typically identified by something like
+
+00:08:46.320 --> 00:08:51.519
+an id while value objects properties are
+
+00:08:49.279 --> 00:08:54.080
+its identity so value objects don't
+
+00:08:51.519 --> 00:08:56.480
+really have a specific identifier
+
+00:08:54.080 --> 00:08:59.040
+entities generally have a life cycle for
+
+00:08:56.480 --> 00:09:01.279
+example if we had a package as an entity
+
+00:08:59.040 --> 00:09:03.600
+its properties could change like package
+
+00:09:01.279 --> 00:09:06.240
+can have the dimensions like width
+
+00:09:03.600 --> 00:09:07.920
+length and height and can have weight as
+
+00:09:06.240 --> 00:09:10.480
+its properties and those properties
+
+00:09:07.920 --> 00:09:12.959
+could change relative to that specific
+
+00:09:10.480 --> 00:09:15.040
+package but the package identity would
+
+00:09:12.959 --> 00:09:17.440
+remain the same we can compare two
+
+00:09:15.040 --> 00:09:20.399
+packages for equality by checking their
+
+00:09:17.440 --> 00:09:22.640
+identifiers like ids to see if it's the
+
+00:09:20.399 --> 00:09:24.720
+same package or not because we could
+
+00:09:22.640 --> 00:09:27.120
+have two packages that have the same
+
+00:09:24.720 --> 00:09:28.880
+dimensions and weight but they are still
+
+00:09:27.120 --> 00:09:31.440
+not the same package but if two
+
+00:09:28.880 --> 00:09:33.519
+dimensions have the same width height
+
+00:09:31.440 --> 00:09:36.000
+and length they are still the same
+
+00:09:33.519 --> 00:09:38.399
+dimension objects regardless of which
+
+00:09:36.000 --> 00:09:41.040
+packages they are used for this type of
+
+00:09:38.399 --> 00:09:43.920
+objects where the equality is based on
+
+00:09:41.040 --> 00:09:46.640
+its property values are called value
+
+00:09:43.920 --> 00:09:49.120
+objects value objects usually represent
+
+00:09:46.640 --> 00:09:51.200
+something quantifiable measurable or
+
+00:09:49.120 --> 00:09:54.560
+they describe something for example
+
+00:09:51.200 --> 00:09:57.680
+amount weight address email phone number
+
+00:09:54.560 --> 00:10:00.480
+dimensions or even age could be modeled
+
+00:09:57.680 --> 00:10:02.880
+as value objects so let's go back to our
+
+00:10:00.480 --> 00:10:05.519
+example and let's see how we can model
+
+00:10:02.880 --> 00:10:07.839
+our arguments as value objects there are
+
+00:10:05.519 --> 00:10:10.560
+a couple of options here we could either
+
+00:10:07.839 --> 00:10:12.399
+create value objects for each individual
+
+00:10:10.560 --> 00:10:16.000
+argument so we could have something like
+
+00:10:12.399 --> 00:10:18.320
+width value object height and length or
+
+00:10:16.000 --> 00:10:20.800
+we could simply group these three
+
+00:10:18.320 --> 00:10:22.959
+arguments into a single value object
+
+00:10:20.800 --> 00:10:25.200
+called dimensions so in this example
+
+00:10:22.959 --> 00:10:27.360
+instead of representing them as separate
+
+00:10:25.200 --> 00:10:29.600
+value objects i'm going to combine them
+
+00:10:27.360 --> 00:10:32.320
+into a single value object called
+
+00:10:29.600 --> 00:10:34.640
+package dimension so let's create this
+
+00:10:32.320 --> 00:10:37.279
+value object and within the constructor
+
+00:10:34.640 --> 00:10:40.160
+we're going to accept the scalar width
+
+00:10:37.279 --> 00:10:42.800
+height and length values value objects
+
+00:10:40.160 --> 00:10:45.200
+have few characteristics one of them is
+
+00:10:42.800 --> 00:10:46.880
+that they must be immutable so the first
+
+00:10:45.200 --> 00:10:49.200
+thing that we need to do is that we need
+
+00:10:46.880 --> 00:10:51.760
+to turn these into properties so we'll
+
+00:10:49.200 --> 00:10:54.160
+do public and to make this immutable
+
+00:10:51.760 --> 00:10:56.079
+we'll make these properties read only
+
+00:10:54.160 --> 00:10:58.880
+now the reason the value objects need to
+
+00:10:56.079 --> 00:11:01.279
+be immutable is to allow sharing value
+
+00:10:58.880 --> 00:11:03.680
+objects safely it solves something
+
+00:11:01.279 --> 00:11:05.680
+called aliasing box where if the same
+
+00:11:03.680 --> 00:11:07.920
+package dimension object is passed
+
+00:11:05.680 --> 00:11:10.480
+around in multiple places and one of
+
+00:11:07.920 --> 00:11:13.040
+them update its width for example they
+
+00:11:10.480 --> 00:11:15.519
+would also affect other places where the
+
+00:11:13.040 --> 00:11:17.760
+package dimension object is used if this
+
+00:11:15.519 --> 00:11:19.600
+sounds a bit strange or need a refresher
+
+00:11:17.760 --> 00:11:22.000
+i recommend watching the lesson in
+
+00:11:19.600 --> 00:11:24.399
+second section about how variables and
+
+00:11:22.000 --> 00:11:26.720
+objects are stored where we cover this
+
+00:11:24.399 --> 00:11:29.200
+in detail in addition to immutability
+
+00:11:26.720 --> 00:11:32.160
+another characteristic of value objects
+
+00:11:29.200 --> 00:11:34.320
+is that it should be valid by default
+
+00:11:32.160 --> 00:11:36.880
+value objects are usually assumed to
+
+00:11:34.320 --> 00:11:39.519
+always be in a valid state this means
+
+00:11:36.880 --> 00:11:41.440
+that we can move validation related to
+
+00:11:39.519 --> 00:11:44.000
+package dimensions from the service
+
+00:11:41.440 --> 00:11:46.000
+class into this value object class
+
+00:11:44.000 --> 00:11:48.560
+constructor now of course instead of
+
+00:11:46.000 --> 00:11:51.440
+having these hard-coded we could have
+
+00:11:48.560 --> 00:11:53.440
+them be part of an enum class or maybe a
+
+00:11:51.440 --> 00:11:54.800
+constant or something like that but for
+
+00:11:53.440 --> 00:11:57.040
+now i'm just going to keep them
+
+00:11:54.800 --> 00:11:59.920
+hard-coded just for the simplicity of
+
+00:11:57.040 --> 00:12:01.760
+this example value object should also be
+
+00:11:59.920 --> 00:12:03.600
+side effect free let's say that we
+
+00:12:01.760 --> 00:12:05.839
+wanted to have a method that increases
+
+00:12:03.600 --> 00:12:08.320
+the dimensions maybe a method that would
+
+00:12:05.839 --> 00:12:10.399
+increase width of the package for
+
+00:12:08.320 --> 00:12:12.399
+whatever reason typically you would add
+
+00:12:10.399 --> 00:12:14.240
+a method within this class called
+
+00:12:12.399 --> 00:12:16.160
+something like increment with or
+
+00:12:14.240 --> 00:12:18.480
+increase width which will accept the
+
+00:12:16.160 --> 00:12:20.800
+number of inches to increment the width
+
+00:12:18.480 --> 00:12:23.600
+by and then you would do something like
+
+00:12:20.800 --> 00:12:26.240
+this with plus equals
+
+00:12:23.600 --> 00:12:28.320
+width now thanks to read-only properties
+
+00:12:26.240 --> 00:12:30.720
+we're not able to do this because the
+
+00:12:28.320 --> 00:12:33.200
+package dimension value object is
+
+00:12:30.720 --> 00:12:34.959
+immutable meaning that we cannot modify
+
+00:12:33.200 --> 00:12:36.800
+the property if we didn't have the
+
+00:12:34.959 --> 00:12:38.560
+read-only properties and these were
+
+00:12:36.800 --> 00:12:41.440
+private properties there would be one
+
+00:12:38.560 --> 00:12:44.560
+way to achieve immutability prior to php
+
+00:12:41.440 --> 00:12:47.040
+8.1 however something like this would
+
+00:12:44.560 --> 00:12:49.680
+break that immutability because this
+
+00:12:47.040 --> 00:12:52.160
+would modify the internal state and
+
+00:12:49.680 --> 00:12:54.399
+cause some side effects and therefore it
+
+00:12:52.160 --> 00:12:57.920
+should not be allowed this is why read
+
+00:12:54.399 --> 00:13:00.160
+only is such a great feature of php 8.1
+
+00:12:57.920 --> 00:13:03.200
+now to still be able to support such a
+
+00:13:00.160 --> 00:13:05.279
+method on a value object and be able to
+
+00:13:03.200 --> 00:13:07.519
+increase the width instead of trying to
+
+00:13:05.279 --> 00:13:10.399
+modify the internal state we can simply
+
+00:13:07.519 --> 00:13:13.360
+return a new package dimension object so
+
+00:13:10.399 --> 00:13:16.560
+we can do new self and simply pass the
+
+00:13:13.360 --> 00:13:18.320
+updated with as the with argument and
+
+00:13:16.560 --> 00:13:20.720
+all the other arguments would be the
+
+00:13:18.320 --> 00:13:23.360
+same so this does not cause any side
+
+00:13:20.720 --> 00:13:25.680
+effects and it does not interfere with
+
+00:13:23.360 --> 00:13:28.079
+mutability because it does not modify
+
+00:13:25.680 --> 00:13:30.160
+the internal state it simply creates the
+
+00:13:28.079 --> 00:13:32.720
+new object or the new instance with the
+
+00:13:30.160 --> 00:13:34.560
+updated value also we mentioned units we
+
+00:13:32.720 --> 00:13:36.880
+could accept another argument here
+
+00:13:34.560 --> 00:13:39.199
+called unit and make it a value object
+
+00:13:36.880 --> 00:13:41.040
+as well or make it an enum class but
+
+00:13:39.199 --> 00:13:43.199
+we're not going to do that for now to
+
+00:13:41.040 --> 00:13:44.480
+not make this video too long for now
+
+00:13:43.199 --> 00:13:46.959
+we're going to assume that the
+
+00:13:44.480 --> 00:13:49.199
+conversion to inches happens somewhere
+
+00:13:46.959 --> 00:13:52.160
+else outside of this class and this
+
+00:13:49.199 --> 00:13:54.480
+class and this method always expect the
+
+00:13:52.160 --> 00:13:57.199
+dimensions to be in inches now let's
+
+00:13:54.480 --> 00:13:59.360
+talk about the quality and how value
+
+00:13:57.199 --> 00:14:02.079
+objects get compared as you know to
+
+00:13:59.360 --> 00:14:04.560
+compare two objects in php we could
+
+00:14:02.079 --> 00:14:06.959
+either use double equal sign or triple
+
+00:14:04.560 --> 00:14:09.440
+equal sign double equal sign compares
+
+00:14:06.959 --> 00:14:12.079
+two objects by comparing its property
+
+00:14:09.440 --> 00:14:14.480
+values using double equal sign as well
+
+00:14:12.079 --> 00:14:16.880
+and the triple equal sign also known as
+
+00:14:14.480 --> 00:14:19.440
+identity operator compares object
+
+00:14:16.880 --> 00:14:22.240
+references now double equal comparison
+
+00:14:19.440 --> 00:14:24.880
+sounds like a good way to compare value
+
+00:14:22.240 --> 00:14:27.519
+objects because as we said value objects
+
+00:14:24.880 --> 00:14:29.839
+are compared by their values the problem
+
+00:14:27.519 --> 00:14:31.839
+is that double equal sign would compare
+
+00:14:29.839 --> 00:14:33.839
+its properties also using the same
+
+00:14:31.839 --> 00:14:36.480
+strategy the same double equal sign
+
+00:14:33.839 --> 00:14:38.880
+comparison and not the strict comparison
+
+00:14:36.480 --> 00:14:41.279
+i like to always use strict comparisons
+
+00:14:38.880 --> 00:14:44.000
+and strict types so instead of using
+
+00:14:41.279 --> 00:14:46.160
+double equal sign to compare two value
+
+00:14:44.000 --> 00:14:49.120
+objects we're going to have custom
+
+00:14:46.160 --> 00:14:51.920
+equality check methods within our value
+
+00:14:49.120 --> 00:14:54.399
+objects so we're going to add equal to
+
+00:14:51.920 --> 00:14:57.360
+method here so we'll do public function
+
+00:14:54.399 --> 00:14:59.440
+equal to and this will accept other
+
+00:14:57.360 --> 00:15:02.000
+package dimension and we'll simply
+
+00:14:59.440 --> 00:15:04.560
+compare every single property of the
+
+00:15:02.000 --> 00:15:06.560
+current package dimension with the other
+
+00:15:04.560 --> 00:15:09.120
+package dimension using the strict
+
+00:15:06.560 --> 00:15:11.199
+comparison or the identity operator so
+
+00:15:09.120 --> 00:15:13.440
+we're good with this value object now
+
+00:15:11.199 --> 00:15:16.240
+let's adjust our service class here so
+
+00:15:13.440 --> 00:15:18.800
+we'll simply access the width height and
+
+00:15:16.240 --> 00:15:20.959
+length from the value object and then we
+
+00:15:18.800 --> 00:15:23.519
+can do the same thing for the weight
+
+00:15:20.959 --> 00:15:26.000
+because weight can also be a value
+
+00:15:23.519 --> 00:15:28.320
+object it can also contain units and it
+
+00:15:26.000 --> 00:15:31.040
+also has the validation and so on so
+
+00:15:28.320 --> 00:15:34.079
+instead of accepting int we can accept
+
+00:15:31.040 --> 00:15:37.360
+weight as its own value object so we'll
+
+00:15:34.079 --> 00:15:40.560
+create this value object here and within
+
+00:15:37.360 --> 00:15:42.639
+the constructor we'll accept the scalar
+
+00:15:40.560 --> 00:15:44.320
+weight value which is going to be in
+
+00:15:42.639 --> 00:15:46.800
+pounds and we're going to assume the
+
+00:15:44.320 --> 00:15:50.160
+units for this example as well and we'll
+
+00:15:46.800 --> 00:15:52.000
+copy this check and here we can just use
+
+00:15:50.160 --> 00:15:54.639
+if conditional instead of a match
+
+00:15:52.000 --> 00:15:57.600
+expression next we're going to add the
+
+00:15:54.639 --> 00:15:59.839
+equal to method here as well now to make
+
+00:15:57.600 --> 00:16:02.160
+sure that we have the equal method to
+
+00:15:59.839 --> 00:16:04.480
+all value objects we could introduce an
+
+00:16:02.160 --> 00:16:06.079
+interface something like a value object
+
+00:16:04.480 --> 00:16:08.240
+interface or something like that and
+
+00:16:06.079 --> 00:16:10.800
+implement it in all the value objects
+
+00:16:08.240 --> 00:16:13.279
+which would define equal to method as a
+
+00:16:10.800 --> 00:16:16.000
+requirement but we'll skip that for now
+
+00:16:13.279 --> 00:16:19.600
+let's go back here and let's remove this
+
+00:16:16.000 --> 00:16:21.680
+from here and let's adjust this as well
+
+00:16:19.600 --> 00:16:24.639
+and to not have the weight as a
+
+00:16:21.680 --> 00:16:28.079
+redundant property here we can just call
+
+00:16:24.639 --> 00:16:30.000
+this value and replace these to value
+
+00:16:28.079 --> 00:16:31.920
+that way it reads better where the
+
+00:16:30.000 --> 00:16:34.079
+variable is called weight and the
+
+00:16:31.920 --> 00:16:36.079
+property called value instead of having
+
+00:16:34.079 --> 00:16:38.240
+weight weight now there's this dim
+
+00:16:36.079 --> 00:16:40.079
+divisor that we need to figure out what
+
+00:16:38.240 --> 00:16:41.839
+to do with should we put this into a
+
+00:16:40.079 --> 00:16:44.079
+value object or maybe we should keep it
+
+00:16:41.839 --> 00:16:46.320
+the way it is i don't want to use value
+
+00:16:44.079 --> 00:16:48.720
+objects for every single thing if it's
+
+00:16:46.320 --> 00:16:50.959
+not needed we can extract this into an
+
+00:16:48.720 --> 00:16:53.440
+enum class because the dim divisor is
+
+00:16:50.959 --> 00:16:56.000
+kind of a static value right if we turn
+
+00:16:53.440 --> 00:16:57.920
+this into an enum class then we don't
+
+00:16:56.000 --> 00:17:00.880
+really need to validate because we can
+
+00:16:57.920 --> 00:17:03.199
+simply type hint this to be dim divisor
+
+00:17:00.880 --> 00:17:05.760
+and then the given case would already be
+
+00:17:03.199 --> 00:17:07.600
+a valid case of the enum class so let's
+
+00:17:05.760 --> 00:17:10.319
+get rid of this from here and let's
+
+00:17:07.600 --> 00:17:13.439
+create the enum class it's going to be a
+
+00:17:10.319 --> 00:17:16.880
+backed enum and we'll create a case for
+
+00:17:13.439 --> 00:17:19.600
+fedex and set it to 139
+
+00:17:16.880 --> 00:17:22.880
+and then we'll adjust our service class
+
+00:17:19.600 --> 00:17:25.199
+and access the value this way so as you
+
+00:17:22.880 --> 00:17:27.839
+can see our calculate method now looks a
+
+00:17:25.199 --> 00:17:29.600
+lot simpler more readable and less prone
+
+00:17:27.839 --> 00:17:31.919
+to bugs you don't have to turn
+
+00:17:29.600 --> 00:17:34.320
+everything into value objects reach for
+
+00:17:31.919 --> 00:17:36.320
+value objects for when it actually makes
+
+00:17:34.320 --> 00:17:38.880
+sense see if there is more to that
+
+00:17:36.320 --> 00:17:41.200
+argument than just its simple scalar
+
+00:17:38.880 --> 00:17:43.280
+value or the scalar type also don't
+
+00:17:41.200 --> 00:17:45.600
+create value objects only because you
+
+00:17:43.280 --> 00:17:47.520
+want to have each object validated in
+
+00:17:45.600 --> 00:17:50.320
+its own constructor it's just that
+
+00:17:47.520 --> 00:17:52.559
+sometimes value objects make more sense
+
+00:17:50.320 --> 00:17:55.360
+value objects are usually used and are
+
+00:17:52.559 --> 00:17:57.600
+part of the ddd or the domain driven
+
+00:17:55.360 --> 00:17:59.679
+design though it can also be used in
+
+00:17:57.600 --> 00:18:02.240
+other architectures and have use value
+
+00:17:59.679 --> 00:18:03.840
+objects outside of ddd now let's test
+
+00:18:02.240 --> 00:18:06.000
+this out to make sure that it still
+
+00:18:03.840 --> 00:18:08.799
+works we need to adjust the code in the
+
+00:18:06.000 --> 00:18:11.200
+shipping calculator example php file so
+
+00:18:08.799 --> 00:18:14.400
+we're simply going to create a variable
+
+00:18:11.200 --> 00:18:17.360
+called package dimensions and create a
+
+00:18:14.400 --> 00:18:20.240
+new package dimension value object and
+
+00:18:17.360 --> 00:18:22.240
+we're going to take this and pass that
+
+00:18:20.240 --> 00:18:24.720
+into this value object
+
+00:18:22.240 --> 00:18:27.039
+let's import that format the code and
+
+00:18:24.720 --> 00:18:29.520
+this looks good enough we'll copy this
+
+00:18:27.039 --> 00:18:31.440
+and pass it into the calculate method
+
+00:18:29.520 --> 00:18:34.559
+for the weight we're simply going to
+
+00:18:31.440 --> 00:18:37.120
+create a new weight value object and
+
+00:18:34.559 --> 00:18:40.720
+pass that in and for the fedex diem
+
+00:18:37.120 --> 00:18:43.120
+divisor we'll do dim divisor fedex that
+
+00:18:40.720 --> 00:18:46.080
+way we can get rid of this as well let's
+
+00:18:43.120 --> 00:18:48.320
+open the terminal clear this out
+
+00:18:46.080 --> 00:18:50.000
+run the code and as you can see
+
+00:18:48.320 --> 00:18:52.320
+everything is still working we can
+
+00:18:50.000 --> 00:18:54.480
+change the actual package weight to nine
+
+00:18:52.320 --> 00:18:56.160
+let's run the code and now because the
+
+00:18:54.480 --> 00:18:58.240
+package rate is higher than the dim
+
+00:18:56.160 --> 00:19:00.640
+weight it's using the package weight we
+
+00:18:58.240 --> 00:19:02.960
+can set this to zero run the code the
+
+00:19:00.640 --> 00:19:05.840
+validation works but the validation now
+
+00:19:02.960 --> 00:19:07.120
+is coming from the weight value object
+
+00:19:05.840 --> 00:19:08.720
+now let's say that we wanted to
+
+00:19:07.120 --> 00:19:11.600
+calculate the billable weight of the
+
+00:19:08.720 --> 00:19:14.160
+same package if it were 10 inches wider
+
+00:19:11.600 --> 00:19:16.960
+so we could call increase width method
+
+00:19:14.160 --> 00:19:18.960
+on the package dimensions and pass 10 as
+
+00:19:16.960 --> 00:19:20.480
+the 10 inches let's assign this to a
+
+00:19:18.960 --> 00:19:23.280
+variable called
+
+00:19:20.480 --> 00:19:26.559
+wider package dimensions and then we'll
+
+00:19:23.280 --> 00:19:28.799
+simply calculate the wider package
+
+00:19:26.559 --> 00:19:30.960
+billable weight using the same method
+
+00:19:28.799 --> 00:19:33.520
+but we'll pass in the wider package
+
+00:19:30.960 --> 00:19:35.360
+dimensions here and we could share the
+
+00:19:33.520 --> 00:19:38.240
+weight we could also move this to
+
+00:19:35.360 --> 00:19:40.400
+billable weight service and we can echo
+
+00:19:38.240 --> 00:19:42.799
+the wider package billable weight as
+
+00:19:40.400 --> 00:19:44.559
+well as the regular billable weight now
+
+00:19:42.799 --> 00:19:47.600
+before we run this let's change the
+
+00:19:44.559 --> 00:19:50.160
+original package weight back to six and
+
+00:19:47.600 --> 00:19:52.799
+let's open the terminal clear this out
+
+00:19:50.160 --> 00:19:55.600
+run the code and initially it returns
+
+00:19:52.799 --> 00:19:58.799
+seven pounds which is correct and the
+
+00:19:55.600 --> 00:20:01.039
+wider package billable weight is 14
+
+00:19:58.799 --> 00:20:03.440
+pounds because we've increased the width
+
+00:20:01.039 --> 00:20:06.240
+by 10. so if you pull out a calculator
+
+00:20:03.440 --> 00:20:08.320
+and plug these numbers in you'll get 14
+
+00:20:06.240 --> 00:20:11.200
+when rounded now notice that the
+
+00:20:08.320 --> 00:20:13.360
+original billable weight is unchanged
+
+00:20:11.200 --> 00:20:15.919
+that is because of immutability and the
+
+00:20:13.360 --> 00:20:18.320
+side effect free value objects calling
+
+00:20:15.919 --> 00:20:21.120
+increase width here does not change the
+
+00:20:18.320 --> 00:20:23.679
+width of the original package dimensions
+
+00:20:21.120 --> 00:20:25.919
+instead it creates a new package
+
+00:20:23.679 --> 00:20:27.919
+dimensions object if it were not
+
+00:20:25.919 --> 00:20:30.400
+immutable what this would do is that it
+
+00:20:27.919 --> 00:20:32.640
+would actually change the width of these
+
+00:20:30.400 --> 00:20:34.720
+package dimensions to 10 and both of
+
+00:20:32.640 --> 00:20:36.400
+them would print 14. alright so i think
+
+00:20:34.720 --> 00:20:38.240
+that's enough with this example let's
+
+00:20:36.400 --> 00:20:40.960
+now talk about the differences between
+
+00:20:38.240 --> 00:20:42.480
+the entities dtos and value objects
+
+00:20:40.960 --> 00:20:44.480
+we've already established the
+
+00:20:42.480 --> 00:20:46.559
+differences between the value objects
+
+00:20:44.480 --> 00:20:49.120
+and entities we know that entities are
+
+00:20:46.559 --> 00:20:51.520
+identifiable by an id while value
+
+00:20:49.120 --> 00:20:54.080
+objects don't have such identifiers
+
+00:20:51.520 --> 00:20:55.760
+their properties are its identity unlike
+
+00:20:54.080 --> 00:20:58.080
+entities value objects are also
+
+00:20:55.760 --> 00:21:00.480
+immutable and are side effect free the
+
+00:20:58.080 --> 00:21:02.960
+difference between the dto and the value
+
+00:21:00.480 --> 00:21:05.120
+object is that dto is just a data
+
+00:21:02.960 --> 00:21:07.520
+transfer object it's a dummy object
+
+00:21:05.120 --> 00:21:09.919
+whose only purpose is to transfer data
+
+00:21:07.520 --> 00:21:12.320
+from one place to another and is focused
+
+00:21:09.919 --> 00:21:15.280
+on just the plain data it does not have
+
+00:21:12.320 --> 00:21:17.120
+any behavior or logic the value objects
+
+00:21:15.280 --> 00:21:19.760
+on the other hand can have some logic
+
+00:21:17.120 --> 00:21:21.360
+and behaviors including the validation
+
+00:21:19.760 --> 00:21:23.120
+so this is it for this video thank you
+
+00:21:21.360 --> 00:21:24.559
+so much for watching if you enjoyed it
+
+00:21:23.120 --> 00:21:26.240
+please smash the like button and
+
+00:21:24.559 --> 00:21:28.320
+subscribe to the channel if you haven't
+
+00:21:26.240 --> 00:21:30.240
+already done so it really helps me out
+
+00:21:28.320 --> 00:21:32.640
+with the channel and allows me to make
+
+00:21:30.240 --> 00:21:36.919
+more videos like this thanks again and
+
+00:21:32.640 --> 00:21:36.919
+as always i'll see you next time

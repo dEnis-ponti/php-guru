@@ -1,0 +1,502 @@
+WEBVTT
+
+00:00:04.080 --> 00:00:07.680
+so let's talk about the match expression
+
+00:00:05.920 --> 00:00:09.679
+the match expression is pretty much the
+
+00:00:07.680 --> 00:00:10.639
+same as the switch statement with just a
+
+00:00:09.679 --> 00:00:12.719
+few differences
+
+00:00:10.639 --> 00:00:15.440
+also the match expression was introduced
+
+00:00:12.719 --> 00:00:17.840
+in php8 and it will not work in previous
+
+00:00:15.440 --> 00:00:19.439
+versions so let's recreate this switch
+
+00:00:17.840 --> 00:00:21.600
+statement here using the match
+
+00:00:19.439 --> 00:00:24.160
+expression right below it so the syntax
+
+00:00:21.600 --> 00:00:26.240
+of match expression is the match keyword
+
+00:00:24.160 --> 00:00:28.080
+and then we provide the expression same
+
+00:00:26.240 --> 00:00:30.080
+way as the switch statement so we're
+
+00:00:28.080 --> 00:00:32.320
+going to put payment status here and
+
+00:00:30.080 --> 00:00:35.360
+then within the curly braces we provide
+
+00:00:32.320 --> 00:00:36.800
+q value pairs where key is the single
+
+00:00:35.360 --> 00:00:39.680
+conditional expression
+
+00:00:36.800 --> 00:00:40.960
+and the value is the return expression
+
+00:00:39.680 --> 00:00:43.200
+so for example
+
+00:00:40.960 --> 00:00:44.000
+in this case we have the case one so
+
+00:00:43.200 --> 00:00:46.079
+we'll do one
+
+00:00:44.000 --> 00:00:48.399
+and then the syntax is similar to the
+
+00:00:46.079 --> 00:00:50.399
+arrays it's equal and greater than sign
+
+00:00:48.399 --> 00:00:52.879
+and then the return expression is
+
+00:00:50.399 --> 00:00:53.840
+paid in this case or instead of paid we
+
+00:00:52.879 --> 00:00:55.840
+could just do print
+
+00:00:53.840 --> 00:00:57.199
+paid because print can be used as an
+
+00:00:55.840 --> 00:01:00.160
+expression then we have
+
+00:00:57.199 --> 00:01:02.079
+two print payment declined and then
+
+00:01:00.160 --> 00:01:05.199
+we'll talk about the three in a bit
+
+00:01:02.079 --> 00:01:06.720
+let's do zero print pending payment
+
+00:01:05.199 --> 00:01:08.720
+and we'll talk about the default in a
+
+00:01:06.720 --> 00:01:10.400
+second also let's refresh the page and
+
+00:01:08.720 --> 00:01:11.840
+we see that paid is printed twice
+
+00:01:10.400 --> 00:01:13.439
+once it's printed from the switch
+
+00:01:11.840 --> 00:01:15.200
+statement and the other time it's
+
+00:01:13.439 --> 00:01:16.640
+printed from the match expression so
+
+00:01:15.200 --> 00:01:17.600
+let's talk about the differences the
+
+00:01:16.640 --> 00:01:20.080
+first difference
+
+00:01:17.600 --> 00:01:21.920
+is that the match expression actually is
+
+00:01:20.080 --> 00:01:24.080
+an expression and it evaluates to a
+
+00:01:21.920 --> 00:01:26.479
+value and therefore it can be assigned
+
+00:01:24.080 --> 00:01:27.280
+to a variable so we can say payment
+
+00:01:26.479 --> 00:01:29.680
+status
+
+00:01:27.280 --> 00:01:31.840
+display and this will just return
+
+00:01:29.680 --> 00:01:33.520
+whatever the return expression here is
+
+00:01:31.840 --> 00:01:36.159
+now the print just returns
+
+00:01:33.520 --> 00:01:38.079
+one so if we do echo payment status
+
+00:01:36.159 --> 00:01:38.880
+display here and we refresh we're just
+
+00:01:38.079 --> 00:01:40.799
+going to get one
+
+00:01:38.880 --> 00:01:42.880
+we can remove the print from here and
+
+00:01:40.799 --> 00:01:44.479
+just return the string and if we refresh
+
+00:01:42.880 --> 00:01:46.640
+then it just prints paid now this
+
+00:01:44.479 --> 00:01:48.000
+expression can be any kind of expression
+
+00:01:46.640 --> 00:01:50.079
+pretty much you could have a function
+
+00:01:48.000 --> 00:01:51.520
+here that returns a value and so on the
+
+00:01:50.079 --> 00:01:53.200
+second difference is that within the
+
+00:01:51.520 --> 00:01:55.280
+switch statement you need to use the
+
+00:01:53.200 --> 00:01:56.799
+break statement to avoid some unexpected
+
+00:01:55.280 --> 00:01:58.479
+results because without the break
+
+00:01:56.799 --> 00:02:00.399
+statement as mentioned before it will
+
+00:01:58.479 --> 00:02:00.880
+just fall through the other cases with
+
+00:02:00.399 --> 00:02:02.719
+the match
+
+00:02:00.880 --> 00:02:04.399
+expression that does not happen the
+
+00:02:02.719 --> 00:02:06.640
+match expression will just return that
+
+00:02:04.399 --> 00:02:08.879
+one value once the match is found and it
+
+00:02:06.640 --> 00:02:10.319
+will not fall through the other cases so
+
+00:02:08.879 --> 00:02:12.160
+you don't need the break statement in
+
+00:02:10.319 --> 00:02:12.879
+match expression though you can do the
+
+00:02:12.160 --> 00:02:14.720
+follow through
+
+00:02:12.879 --> 00:02:16.160
+strategy using the match expression and
+
+00:02:14.720 --> 00:02:18.000
+that is by specifying multiple
+
+00:02:16.160 --> 00:02:19.280
+expressions here by separating them with
+
+00:02:18.000 --> 00:02:22.239
+commas so we can do
+
+00:02:19.280 --> 00:02:24.239
+2 comma 3 and this works the same way as
+
+00:02:22.239 --> 00:02:26.080
+this it basically works same as
+
+00:02:24.239 --> 00:02:27.760
+or condition so it would be like the
+
+00:02:26.080 --> 00:02:30.319
+payment status is either two
+
+00:02:27.760 --> 00:02:32.239
+or it's three then return payment
+
+00:02:30.319 --> 00:02:33.280
+decline so if we change the payment
+
+00:02:32.239 --> 00:02:35.599
+status to
+
+00:02:33.280 --> 00:02:37.360
+two we refresh it prints the same thing
+
+00:02:35.599 --> 00:02:39.360
+from both switch and match
+
+00:02:37.360 --> 00:02:40.959
+we change it to three it will print same
+
+00:02:39.360 --> 00:02:42.560
+for both the third difference
+
+00:02:40.959 --> 00:02:44.720
+is that in the switch statement the
+
+00:02:42.560 --> 00:02:46.640
+default is now required and therefore
+
+00:02:44.720 --> 00:02:48.239
+you could have some cases that are not
+
+00:02:46.640 --> 00:02:50.640
+found for example if we remove the
+
+00:02:48.239 --> 00:02:53.120
+default case here and we set to 5
+
+00:02:50.640 --> 00:02:54.239
+5 is not found in the cases but with the
+
+00:02:53.120 --> 00:02:56.160
+match expression
+
+00:02:54.239 --> 00:02:57.519
+that will result in an error the match
+
+00:02:56.160 --> 00:02:59.760
+expression is exhaustive
+
+00:02:57.519 --> 00:03:01.200
+meaning that you have to specify all the
+
+00:02:59.760 --> 00:03:03.280
+possible cases here
+
+00:03:01.200 --> 00:03:05.200
+if you don't specify all possible cases
+
+00:03:03.280 --> 00:03:06.400
+and you have to specify the default so
+
+00:03:05.200 --> 00:03:08.239
+if we refresh the page
+
+00:03:06.400 --> 00:03:10.319
+this will cause an error we can add the
+
+00:03:08.239 --> 00:03:12.239
+default back to the switch statement
+
+00:03:10.319 --> 00:03:14.319
+we get the default printed for switch
+
+00:03:12.239 --> 00:03:16.080
+and we can use the same default keyword
+
+00:03:14.319 --> 00:03:18.159
+for the match expression so we can do
+
+00:03:16.080 --> 00:03:20.239
+default and if you refresh now the error
+
+00:03:18.159 --> 00:03:21.680
+is gone the fourth difference is that
+
+00:03:20.239 --> 00:03:23.840
+match expression does
+
+00:03:21.680 --> 00:03:24.799
+strict comparison while the switch
+
+00:03:23.840 --> 00:03:26.959
+statement does
+
+00:03:24.799 --> 00:03:28.799
+the loose comparison and what i mean by
+
+00:03:26.959 --> 00:03:31.360
+that is if i set this to
+
+00:03:28.799 --> 00:03:32.720
+1 then both prints paid but if i set
+
+00:03:31.360 --> 00:03:34.400
+this to string one
+
+00:03:32.720 --> 00:03:36.480
+then the switch statement will still
+
+00:03:34.400 --> 00:03:38.879
+print paid but the match expression will
+
+00:03:36.480 --> 00:03:40.959
+print the default unknown payment status
+
+00:03:38.879 --> 00:03:42.879
+because the string one doesn't exist
+
+00:03:40.959 --> 00:03:43.680
+here it's a strict comparison so think
+
+00:03:42.879 --> 00:03:45.760
+of it as
+
+00:03:43.680 --> 00:03:46.720
+switch does the comparison using the
+
+00:03:45.760 --> 00:03:49.200
+double equals
+
+00:03:46.720 --> 00:03:50.879
+and then the match does the comparison
+
+00:03:49.200 --> 00:03:52.959
+using the triple equals just a quick
+
+00:03:50.879 --> 00:03:54.879
+note here that because both these sides
+
+00:03:52.959 --> 00:03:56.400
+are expressions you could have complex
+
+00:03:54.879 --> 00:03:57.680
+expressions here it doesn't have to be
+
+00:03:56.400 --> 00:03:59.360
+as simple as that you could have
+
+00:03:57.680 --> 00:04:01.200
+function calls here you could have some
+
+00:03:59.360 --> 00:04:02.480
+logical operators here you could set
+
+00:04:01.200 --> 00:04:04.799
+this to some conditional
+
+00:04:02.480 --> 00:04:06.959
+expression for example one greater than
+
+00:04:04.799 --> 00:04:09.040
+two and this evaluates to false and
+
+00:04:06.959 --> 00:04:10.879
+false will be your value here so if we
+
+00:04:09.040 --> 00:04:12.879
+set the payment status to false
+
+00:04:10.879 --> 00:04:14.319
+now this will evaluate to paid and in
+
+00:04:12.879 --> 00:04:16.239
+switch statement that evaluates the
+
+00:04:14.319 --> 00:04:16.799
+pending payment because we have a zero
+
+00:04:16.239 --> 00:04:18.799
+right here
+
+00:04:16.799 --> 00:04:20.959
+another thing to note is that the match
+
+00:04:18.799 --> 00:04:22.800
+expression does not deprecate the switch
+
+00:04:20.959 --> 00:04:24.880
+statement the switch statement still has
+
+00:04:22.800 --> 00:04:25.520
+its use cases for example you cannot do
+
+00:04:24.880 --> 00:04:27.840
+like uh
+
+00:04:25.520 --> 00:04:29.520
+paid and then semicolon and do another
+
+00:04:27.840 --> 00:04:31.120
+expression that won't work while in the
+
+00:04:29.520 --> 00:04:32.639
+switch statement you could have multiple
+
+00:04:31.120 --> 00:04:34.000
+statements so you could have echo
+
+00:04:32.639 --> 00:04:35.199
+statement then you could have some kind
+
+00:04:34.000 --> 00:04:36.880
+of function statement
+
+00:04:35.199 --> 00:04:38.240
+you can have another statement and so on
+
+00:04:36.880 --> 00:04:39.680
+the way you would solve that with the
+
+00:04:38.240 --> 00:04:41.680
+match expression is that it would
+
+00:04:39.680 --> 00:04:43.199
+extract that block into a function and
+
+00:04:41.680 --> 00:04:45.040
+then use that function call as the
+
+00:04:43.199 --> 00:04:46.639
+expression here so which one is better
+
+00:04:45.040 --> 00:04:48.320
+should you use the match expression
+
+00:04:46.639 --> 00:04:50.080
+should you use the switch statement or
+
+00:04:48.320 --> 00:04:52.000
+should you use if else conditionals
+
+00:04:50.080 --> 00:04:53.680
+there's really no right or wrong answer
+
+00:04:52.000 --> 00:04:55.520
+here i give you the differences between
+
+00:04:53.680 --> 00:04:57.360
+the e files and switch and then the
+
+00:04:55.520 --> 00:04:58.960
+differences between the switch and match
+
+00:04:57.360 --> 00:05:00.800
+and it is up to you which one you want
+
+00:04:58.960 --> 00:05:02.639
+to use i hope you enjoyed this episode
+
+00:05:00.800 --> 00:05:04.080
+please give this video a thumbs up share
+
+00:05:02.639 --> 00:05:05.680
+and subscribe and i will see you on the
+
+00:05:04.080 --> 00:05:09.600
+next one where we're going to discuss
+
+00:05:05.680 --> 00:05:09.600
+the return declare and go to's

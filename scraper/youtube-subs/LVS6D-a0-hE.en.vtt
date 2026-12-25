@@ -1,0 +1,727 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.279 --> 00:00:10.139
+let's continue building the 2fa logic
+
+00:00:07.859 --> 00:00:12.000
+that we started in the last episode so
+
+00:00:10.139 --> 00:00:14.519
+basically we need to implement this
+
+00:00:12.000 --> 00:00:17.699
+method on the controller so let's copy
+
+00:00:14.519 --> 00:00:20.300
+this go to auth controller create that
+
+00:00:17.699 --> 00:00:24.240
+controller method so public function
+
+00:00:20.300 --> 00:00:27.300
+two-factor login we need request and
+
+00:00:24.240 --> 00:00:29.640
+response and this will return response
+
+00:00:27.300 --> 00:00:31.920
+now we can validate and get the request
+
+00:00:29.640 --> 00:00:34.559
+data the same way we get it for login
+
+00:00:31.920 --> 00:00:37.440
+and register and other routes so let's
+
+00:00:34.559 --> 00:00:40.440
+copy this paste it here I already
+
+00:00:37.440 --> 00:00:42.719
+created the request validator for this
+
+00:00:40.440 --> 00:00:45.059
+route behind the scenes so that is
+
+00:00:42.719 --> 00:00:48.180
+called two Factor login request
+
+00:00:45.059 --> 00:00:50.760
+validator if we inspect it we see that
+
+00:00:48.180 --> 00:00:53.760
+it only has two Fields email and code
+
+00:00:50.760 --> 00:00:56.640
+and both of them are required and now
+
+00:00:53.760 --> 00:00:58.620
+that we have the request data we can do
+
+00:00:56.640 --> 00:01:01.079
+pretty much the same thing that we do
+
+00:00:58.620 --> 00:01:03.239
+within the login method in here so we
+
+00:01:01.079 --> 00:01:06.060
+need to do something like attempt login
+
+00:01:03.239 --> 00:01:09.960
+but we'll try to attempt login in with
+
+00:01:06.060 --> 00:01:11.960
+2fa so let's copy this paste it here and
+
+00:01:09.960 --> 00:01:16.439
+we'll call this method something like
+
+00:01:11.960 --> 00:01:19.200
+attempt to factor plugin now we can
+
+00:01:16.439 --> 00:01:21.780
+check if this returns a full C value
+
+00:01:19.200 --> 00:01:24.060
+then we can maybe trigger some kind of
+
+00:01:21.780 --> 00:01:26.220
+error for now we're going to throw a
+
+00:01:24.060 --> 00:01:30.680
+validation exception so we'll do throw
+
+00:01:26.220 --> 00:01:32.759
+new validation exception code equals
+
+00:01:30.680 --> 00:01:35.340
+invalid code
+
+00:01:32.759 --> 00:01:37.500
+now let's create this method on the auth
+
+00:01:35.340 --> 00:01:39.600
+class we're going to add it to the
+
+00:01:37.500 --> 00:01:42.479
+interface first this is going to return
+
+00:01:39.600 --> 00:01:44.939
+Boolean then let's add the same method
+
+00:01:42.479 --> 00:01:47.100
+to the oauth class
+
+00:01:44.939 --> 00:01:49.259
+and let's implement this method now
+
+00:01:47.100 --> 00:01:52.079
+remember when we started the login with
+
+00:01:49.259 --> 00:01:54.780
+the 2fa we put the user ID in the
+
+00:01:52.079 --> 00:01:57.420
+session under the 2fa key so let's
+
+00:01:54.780 --> 00:02:01.880
+extract that user ID from the session so
+
+00:01:57.420 --> 00:02:05.759
+we'll do user ID equals this session get
+
+00:02:01.880 --> 00:02:07.979
+2fa and if the user ID is not set in the
+
+00:02:05.759 --> 00:02:11.099
+session then we'll just return false
+
+00:02:07.979 --> 00:02:14.160
+because that indicates that user should
+
+00:02:11.099 --> 00:02:17.099
+not be authenticated then we can get the
+
+00:02:14.160 --> 00:02:20.459
+actual user entity by using the user ID
+
+00:02:17.099 --> 00:02:21.780
+so we can do user equals this user
+
+00:02:20.459 --> 00:02:26.160
+provider
+
+00:02:21.780 --> 00:02:28.860
+get by ID and pass the user ID here now
+
+00:02:26.160 --> 00:02:32.040
+again we'll check here if the user isn't
+
+00:02:28.860 --> 00:02:35.280
+found will return false and will also
+
+00:02:32.040 --> 00:02:37.980
+check if the user email on this user
+
+00:02:35.280 --> 00:02:40.260
+entity is not the same as the email that
+
+00:02:37.980 --> 00:02:43.680
+is provided in the data then we'll also
+
+00:02:40.260 --> 00:02:48.360
+return false so we'll do if not user or
+
+00:02:43.680 --> 00:02:51.840
+the user get email doesn't equal to data
+
+00:02:48.360 --> 00:02:53.700
+email then also return false this
+
+00:02:51.840 --> 00:02:56.400
+basically does the simple user
+
+00:02:53.700 --> 00:02:58.800
+verification to ensure that we have the
+
+00:02:56.400 --> 00:03:01.440
+correct user that is trying to log in
+
+00:02:58.800 --> 00:03:03.959
+with the two-factor code now the actual
+
+00:03:01.440 --> 00:03:06.900
+code verification logic doesn't need to
+
+00:03:03.959 --> 00:03:10.080
+go in this method we can extract that
+
+00:03:06.900 --> 00:03:12.540
+part within the user login code service
+
+00:03:10.080 --> 00:03:16.019
+class that we created in the last lesson
+
+00:03:12.540 --> 00:03:19.980
+so we can do something like if this user
+
+00:03:16.019 --> 00:03:23.459
+login code service verify and pass the
+
+00:03:19.980 --> 00:03:25.980
+user entity as well as the code that the
+
+00:03:23.459 --> 00:03:28.860
+user entered if this returns true or
+
+00:03:25.980 --> 00:03:31.560
+false then will act accordingly in this
+
+00:03:28.860 --> 00:03:34.200
+case if the verification fails will
+
+00:03:31.560 --> 00:03:36.900
+return false otherwise we'll lock the
+
+00:03:34.200 --> 00:03:40.140
+user in using the login method so we'll
+
+00:03:36.900 --> 00:03:42.780
+do log in past the user entity and
+
+00:03:40.140 --> 00:03:45.120
+return true now the final part that we
+
+00:03:42.780 --> 00:03:47.580
+need to implement is this verify method
+
+00:03:45.120 --> 00:03:50.400
+on the user login code service so let's
+
+00:03:47.580 --> 00:03:53.519
+add that method here we have the user
+
+00:03:50.400 --> 00:03:56.340
+entity and the string code this should
+
+00:03:53.519 --> 00:03:58.500
+return Boolean and in here we can
+
+00:03:56.340 --> 00:04:01.920
+basically look up the user login code
+
+00:03:58.500 --> 00:04:04.620
+entity by the user and the given code so
+
+00:04:01.920 --> 00:04:08.519
+we can do something like user login code
+
+00:04:04.620 --> 00:04:12.239
+equals this entitymanager service get
+
+00:04:08.519 --> 00:04:15.959
+repository user login code and we'll do
+
+00:04:12.239 --> 00:04:19.739
+find one by and provide the criteria in
+
+00:04:15.959 --> 00:04:23.280
+our case the criteria is user and code
+
+00:04:19.739 --> 00:04:26.040
+and also is active has to be set to True
+
+00:04:23.280 --> 00:04:28.560
+let's format the code and let's continue
+
+00:04:26.040 --> 00:04:32.759
+the check here so if there is no user
+
+00:04:28.560 --> 00:04:35.759
+code found so if no user login code then
+
+00:04:32.759 --> 00:04:37.620
+will return false otherwise if the user
+
+00:04:35.759 --> 00:04:39.900
+login code is found then we need to
+
+00:04:37.620 --> 00:04:44.160
+check if it has been expired so we can
+
+00:04:39.900 --> 00:04:48.660
+do if user login code get expiration
+
+00:04:44.160 --> 00:04:50.940
+less than or equal to new date time then
+
+00:04:48.660 --> 00:04:52.440
+we'll also return false now in this case
+
+00:04:50.940 --> 00:04:54.180
+you could also throw some kind of
+
+00:04:52.440 --> 00:04:56.100
+exception if you wanted to have a
+
+00:04:54.180 --> 00:04:58.560
+special handling for the expiration
+
+00:04:56.100 --> 00:05:00.780
+login code or maybe even return enum
+
+00:04:58.560 --> 00:05:02.400
+instead of the Boolean but in our case
+
+00:05:00.780 --> 00:05:05.340
+we'll just keep it simple and return
+
+00:05:02.400 --> 00:05:07.919
+false and otherwise if everything checks
+
+00:05:05.340 --> 00:05:10.080
+out will return true so basically what
+
+00:05:07.919 --> 00:05:12.479
+we're doing here to go over it one more
+
+00:05:10.080 --> 00:05:14.040
+time is that when the user tries to log
+
+00:05:12.479 --> 00:05:16.320
+in if they have the two-factor
+
+00:05:14.040 --> 00:05:19.199
+authentication feature enabled they will
+
+00:05:16.320 --> 00:05:21.900
+be prompted with a pop-up to enter the
+
+00:05:19.199 --> 00:05:24.360
+2fa code that is sent to them via email
+
+00:05:21.900 --> 00:05:27.120
+now when they enter that code we need to
+
+00:05:24.360 --> 00:05:29.820
+verify that it's the correct user making
+
+00:05:27.120 --> 00:05:32.460
+that request we do that by storing the
+
+00:05:29.820 --> 00:05:35.280
+user ID within the 2fa key in the
+
+00:05:32.460 --> 00:05:37.680
+session and we get that user ID here and
+
+00:05:35.280 --> 00:05:40.020
+we verify that it's the right user we
+
+00:05:37.680 --> 00:05:43.139
+also check the email here and then we
+
+00:05:40.020 --> 00:05:45.600
+finally verify the code itself that it
+
+00:05:43.139 --> 00:05:47.759
+belongs to that user we also check to
+
+00:05:45.600 --> 00:05:49.740
+make sure that code has an expired and
+
+00:05:47.759 --> 00:05:51.360
+the code is actually active if
+
+00:05:49.740 --> 00:05:53.639
+everything checks out and the user is
+
+00:05:51.360 --> 00:05:56.100
+entering the correct code then we log
+
+00:05:53.639 --> 00:05:58.020
+that user in now before calling the
+
+00:05:56.100 --> 00:06:00.539
+login method we should probably remove
+
+00:05:58.020 --> 00:06:02.699
+the 2fa from the session the login
+
+00:06:00.539 --> 00:06:04.620
+method does regenerate the session but
+
+00:06:02.699 --> 00:06:06.840
+it still will practice to just remove it
+
+00:06:04.620 --> 00:06:10.979
+since we no longer need it at this point
+
+00:06:06.840 --> 00:06:13.020
+so we'll do this session forget 2fa
+
+00:06:10.979 --> 00:06:15.000
+alright and I think that pretty much
+
+00:06:13.020 --> 00:06:17.160
+wraps it up let's test this out to make
+
+00:06:15.000 --> 00:06:20.280
+sure that it works so we'll go to
+
+00:06:17.160 --> 00:06:22.319
+browser let's try to log in we get the
+
+00:06:20.280 --> 00:06:24.720
+pop-up that means that the email should
+
+00:06:22.319 --> 00:06:27.120
+have went out let's check the email we
+
+00:06:24.720 --> 00:06:29.580
+do have the code so let's copy that go
+
+00:06:27.120 --> 00:06:32.100
+back paste it here and I'm going to
+
+00:06:29.580 --> 00:06:34.740
+enter the wrong code first to test it
+
+00:06:32.100 --> 00:06:37.680
+out so let's click login and sure enough
+
+00:06:34.740 --> 00:06:41.160
+we get the invalid code now let's enter
+
+00:06:37.680 --> 00:06:43.199
+the correct code click login and as you
+
+00:06:41.160 --> 00:06:45.960
+can see we redirected to the dashboard
+
+00:06:43.199 --> 00:06:48.300
+and the user is logged in now let's test
+
+00:06:45.960 --> 00:06:51.300
+out the expiration part so I'm going to
+
+00:06:48.300 --> 00:06:53.340
+log out let's go back to the code and
+
+00:06:51.300 --> 00:06:56.039
+I'm going to set the expiration instead
+
+00:06:53.340 --> 00:06:58.620
+of 10 minutes to maybe 10 seconds so
+
+00:06:56.039 --> 00:07:01.500
+that way it expires right away let's go
+
+00:06:58.620 --> 00:07:03.840
+back to browser try to log in this sent
+
+00:07:01.500 --> 00:07:07.139
+out an email so I'm going to check the
+
+00:07:03.840 --> 00:07:09.960
+email copy the code go back paste it in
+
+00:07:07.139 --> 00:07:12.419
+here I'm going to wait a few seconds and
+
+00:07:09.960 --> 00:07:14.759
+then click login as you can see even
+
+00:07:12.419 --> 00:07:16.979
+though I've entered the correct code we
+
+00:07:14.759 --> 00:07:20.039
+are getting invalid code that's because
+
+00:07:16.979 --> 00:07:22.080
+the code has expired alright so now that
+
+00:07:20.039 --> 00:07:25.259
+we've tested the both scenarios let's
+
+00:07:22.080 --> 00:07:27.539
+revert this back to 10 minutes and I
+
+00:07:25.259 --> 00:07:29.699
+want to improve this a little bit I want
+
+00:07:27.539 --> 00:07:32.340
+to deactivate all the previous codes
+
+00:07:29.699 --> 00:07:34.500
+whenever a new code is generated because
+
+00:07:32.340 --> 00:07:36.419
+what if user received two emails with
+
+00:07:34.500 --> 00:07:38.580
+two different codes both of them
+
+00:07:36.419 --> 00:07:41.639
+technically would work but I want to
+
+00:07:38.580 --> 00:07:43.740
+only let user have one active code at a
+
+00:07:41.639 --> 00:07:45.660
+time so what we need to do is that we
+
+00:07:43.740 --> 00:07:48.479
+need to deactivate all existing codes
+
+00:07:45.660 --> 00:07:50.759
+before creating a new code we can do
+
+00:07:48.479 --> 00:07:53.160
+that by creating a new method within the
+
+00:07:50.759 --> 00:07:55.880
+user login code service class so in here
+
+00:07:53.160 --> 00:08:00.000
+we can do something like public function
+
+00:07:55.880 --> 00:08:02.819
+deactivate all active codes we'll pass
+
+00:08:00.000 --> 00:08:05.460
+the user entity as an argument this will
+
+00:08:02.819 --> 00:08:09.259
+return nothing and we can do something
+
+00:08:05.460 --> 00:08:12.900
+like this entity manager get repository
+
+00:08:09.259 --> 00:08:16.139
+user login code we can create the query
+
+00:08:12.900 --> 00:08:19.259
+Builder here we'll Alias it to C and
+
+00:08:16.139 --> 00:08:22.740
+we'll do update query and we'll set the
+
+00:08:19.259 --> 00:08:26.099
+ease is active to a zero where the C
+
+00:08:22.740 --> 00:08:28.860
+user equals to user and where the is
+
+00:08:26.099 --> 00:08:31.919
+active is equal to one we also need to
+
+00:08:28.860 --> 00:08:35.159
+set the parameter user to the given user
+
+00:08:31.919 --> 00:08:37.440
+then we'll get the query and run execute
+
+00:08:35.159 --> 00:08:40.080
+then we can call this method from within
+
+00:08:37.440 --> 00:08:42.659
+the start login with 2fa method before
+
+00:08:40.080 --> 00:08:45.420
+generating the new code so we go in here
+
+00:08:42.659 --> 00:08:48.360
+and we'll do something like this user
+
+00:08:45.420 --> 00:08:51.060
+login code service deactivate all codes
+
+00:08:48.360 --> 00:08:53.339
+for this user and then generate the new
+
+00:08:51.060 --> 00:08:55.380
+one and send it out let's test this out
+
+00:08:53.339 --> 00:08:57.660
+quick so I'm going to open the database
+
+00:08:55.380 --> 00:08:59.880
+table here and as you can see all the
+
+00:08:57.660 --> 00:09:01.740
+codes are marked as active even though
+
+00:08:59.880 --> 00:09:04.019
+we've used some of them what we should
+
+00:09:01.740 --> 00:09:06.660
+do is that we should also deactivate the
+
+00:09:04.019 --> 00:09:09.600
+codes after using them successfully So
+
+00:09:06.660 --> 00:09:11.580
+within our auth class after this section
+
+00:09:09.600 --> 00:09:13.740
+right here if the verification is
+
+00:09:11.580 --> 00:09:16.200
+successful we can deactivate all the
+
+00:09:13.740 --> 00:09:18.060
+active codes of the user in here as well
+
+00:09:16.200 --> 00:09:19.800
+now technically we only need to
+
+00:09:18.060 --> 00:09:22.019
+deactivate that one specific specific
+
+00:09:19.800 --> 00:09:24.000
+code but it doesn't hurt to call that
+
+00:09:22.019 --> 00:09:25.920
+method to deactivate any of the
+
+00:09:24.000 --> 00:09:27.959
+remaining active codes for that user
+
+00:09:25.920 --> 00:09:30.180
+since at this point the user has been
+
+00:09:27.959 --> 00:09:33.360
+logged in successfully we can actually
+
+00:09:30.180 --> 00:09:37.140
+do it after the login so we'll do this
+
+00:09:33.360 --> 00:09:40.080
+user login code service deactivate all
+
+00:09:37.140 --> 00:09:42.480
+active codes and pass the user entity
+
+00:09:40.080 --> 00:09:44.519
+now let's go back to this table and
+
+00:09:42.480 --> 00:09:48.120
+let's open the browser to test this out
+
+00:09:44.519 --> 00:09:51.180
+try to log in we get the prompt let's
+
+00:09:48.120 --> 00:09:52.920
+check the table refresh and as you can
+
+00:09:51.180 --> 00:09:55.140
+see all the previous codes have been
+
+00:09:52.920 --> 00:09:57.839
+disabled only the one that was just
+
+00:09:55.140 --> 00:10:00.300
+added is marked as active now let's copy
+
+00:09:57.839 --> 00:10:03.360
+this code go back to the browser and
+
+00:10:00.300 --> 00:10:05.880
+paste it here login that worked let's
+
+00:10:03.360 --> 00:10:07.920
+check the table now refresh and as you
+
+00:10:05.880 --> 00:10:10.019
+can see this code has been deactivated
+
+00:10:07.920 --> 00:10:11.580
+as well alright and I think that's it
+
+00:10:10.019 --> 00:10:13.500
+you can improve this further by
+
+00:10:11.580 --> 00:10:15.600
+implementing a new column on the user
+
+00:10:13.500 --> 00:10:18.660
+entity to control if user should have
+
+00:10:15.600 --> 00:10:20.760
+the 2fa enabled or not and build maybe a
+
+00:10:18.660 --> 00:10:23.040
+basic user profile file page that allows
+
+00:10:20.760 --> 00:10:25.680
+the user to update their name and enable
+
+00:10:23.040 --> 00:10:27.360
+or disable the 2fa feature I'm going to
+
+00:10:25.680 --> 00:10:29.580
+leave that for you to do as an exercise
+
+00:10:27.360 --> 00:10:31.800
+but I'm going to implement it behind the
+
+00:10:29.580 --> 00:10:33.660
+scenes and show it to you in the next
+
+00:10:31.800 --> 00:10:35.220
+episode so thank you so much for
+
+00:10:33.660 --> 00:10:37.019
+watching hit the like button if you
+
+00:10:35.220 --> 00:10:38.940
+enjoyed it and subscribe to the channel
+
+00:10:37.019 --> 00:10:42.500
+if you haven't already done so until
+
+00:10:38.940 --> 00:10:42.500
+next time happy coding

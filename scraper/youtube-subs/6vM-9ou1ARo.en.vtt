@@ -1,0 +1,1447 @@
+WEBVTT
+
+00:00:00.760 --> 00:00:05.200
+[Music]
+
+00:00:05.359 --> 00:00:07.839
+sessions and cookies are generally used
+
+00:00:07.279 --> 00:00:10.320
+to store
+
+00:00:07.839 --> 00:00:12.080
+information that persist across requests
+
+00:00:10.320 --> 00:00:14.160
+as you know requests in php are
+
+00:00:12.080 --> 00:00:16.400
+stateless but sessions and cookies can
+
+00:00:14.160 --> 00:00:18.800
+be used in addition to other things like
+
+00:00:16.400 --> 00:00:19.840
+databases caches files and so on to
+
+00:00:18.800 --> 00:00:21.199
+retain the state
+
+00:00:19.840 --> 00:00:23.119
+difference between the cookies and
+
+00:00:21.199 --> 00:00:25.119
+sessions is that cookies are stored on a
+
+00:00:23.119 --> 00:00:27.199
+client's site on user's computer for
+
+00:00:25.119 --> 00:00:27.680
+example while sessions are stored on the
+
+00:00:27.199 --> 00:00:30.000
+server
+
+00:00:27.680 --> 00:00:31.760
+also by default session is destroyed as
+
+00:00:30.000 --> 00:00:33.840
+soon as the browser is closed while
+
+00:00:31.760 --> 00:00:35.920
+cookies can remain as long as the set
+
+00:00:33.840 --> 00:00:36.559
+expiration date or until the cookie is
+
+00:00:35.920 --> 00:00:38.160
+deleted
+
+00:00:36.559 --> 00:00:40.399
+in order to use sessions we need to
+
+00:00:38.160 --> 00:00:41.840
+start the sessions using session start
+
+00:00:40.399 --> 00:00:44.320
+function so we can put
+
+00:00:41.840 --> 00:00:45.360
+session start like this and this should
+
+00:00:44.320 --> 00:00:47.520
+start the sessions
+
+00:00:45.360 --> 00:00:48.879
+note that sessions must be started
+
+00:00:47.520 --> 00:00:51.039
+before any output
+
+00:00:48.879 --> 00:00:53.120
+otherwise you will face some issues like
+
+00:00:51.039 --> 00:00:55.120
+session cannot be started after headers
+
+00:00:53.120 --> 00:00:56.800
+have already been sent warning so in
+
+00:00:55.120 --> 00:00:58.879
+this example here we're starting the
+
+00:00:56.800 --> 00:01:00.640
+session after we have echoed something
+
+00:00:58.879 --> 00:01:02.640
+out to the browser right so this
+
+00:01:00.640 --> 00:01:04.000
+technically would execute first
+
+00:01:02.640 --> 00:01:05.920
+meaning it would start printing
+
+00:01:04.000 --> 00:01:07.840
+something to the screen and then we are
+
+00:01:05.920 --> 00:01:09.119
+trying to start the sessions which
+
+00:01:07.840 --> 00:01:10.720
+should result in warning
+
+00:01:09.119 --> 00:01:12.479
+let's test this out and let's refresh
+
+00:01:10.720 --> 00:01:14.560
+the page i refresh the page
+
+00:01:12.479 --> 00:01:16.000
+and there are no errors or warnings or
+
+00:01:14.560 --> 00:01:17.119
+anything like that everything still
+
+00:01:16.000 --> 00:01:18.960
+works as expected
+
+00:01:17.119 --> 00:01:21.280
+so why is that why don't we see the
+
+00:01:18.960 --> 00:01:23.280
+error or warning the reason for that is
+
+00:01:21.280 --> 00:01:24.159
+output buffering setting in the php
+
+00:01:23.280 --> 00:01:26.000
+configuration
+
+00:01:24.159 --> 00:01:28.080
+let's simply comment this out for now
+
+00:01:26.000 --> 00:01:30.240
+and let's write php info here and
+
+00:01:28.080 --> 00:01:33.920
+refresh the page and let's search for
+
+00:01:30.240 --> 00:01:35.520
+output buffering and this is set to 4096
+
+00:01:33.920 --> 00:01:37.280
+and this is in bytes so it's four
+
+00:01:35.520 --> 00:01:39.680
+kilobytes and i'll explain what this
+
+00:01:37.280 --> 00:01:41.680
+is so output buffering is a mechanism
+
+00:01:39.680 --> 00:01:44.000
+where instead of sending response to the
+
+00:01:41.680 --> 00:01:46.159
+browser right away it will buffer it
+
+00:01:44.000 --> 00:01:47.119
+somewhere like in a variable for example
+
+00:01:46.159 --> 00:01:49.040
+and will be sent
+
+00:01:47.119 --> 00:01:50.960
+at once so basically when we're doing
+
+00:01:49.040 --> 00:01:52.799
+echo statement here and then we're doing
+
+00:01:50.960 --> 00:01:54.640
+the session start it is not printing
+
+00:01:52.799 --> 00:01:56.240
+anything to the screen it is buffering
+
+00:01:54.640 --> 00:01:57.439
+it or saving it somewhere and then at
+
+00:01:56.240 --> 00:02:01.920
+the end of the script
+
+00:01:57.439 --> 00:02:03.759
+or until the saved content reaches 4096
+
+00:02:01.920 --> 00:02:05.920
+bytes or 4 kilobytes then
+
+00:02:03.759 --> 00:02:07.759
+it starts printing it on the screen and
+
+00:02:05.920 --> 00:02:08.000
+we can actually test this in an easier
+
+00:02:07.759 --> 00:02:10.319
+way
+
+00:02:08.000 --> 00:02:12.080
+we can simply echo one out here then we
+
+00:02:10.319 --> 00:02:14.400
+can sleep for three seconds and then
+
+00:02:12.080 --> 00:02:16.080
+echo two out now let's refresh the page
+
+00:02:14.400 --> 00:02:17.520
+and as you can see it's waiting for
+
+00:02:16.080 --> 00:02:20.080
+three seconds and then
+
+00:02:17.520 --> 00:02:22.239
+it's printing one and two at the same
+
+00:02:20.080 --> 00:02:24.160
+time it is not printing one first and
+
+00:02:22.239 --> 00:02:26.000
+then slipping for three seconds and then
+
+00:02:24.160 --> 00:02:28.480
+printing two it's waiting until the four
+
+00:02:26.000 --> 00:02:30.400
+kilobytes of content has been reached or
+
+00:02:28.480 --> 00:02:31.599
+script has ended execution and then it
+
+00:02:30.400 --> 00:02:33.599
+sends in the response
+
+00:02:31.599 --> 00:02:35.599
+so by default output buffering is
+
+00:02:33.599 --> 00:02:37.519
+usually disabled but in production
+
+00:02:35.599 --> 00:02:39.519
+environments you will most likely be set
+
+00:02:37.519 --> 00:02:41.599
+to 4096 bytes
+
+00:02:39.519 --> 00:02:43.280
+note that in most cases php will still
+
+00:02:41.599 --> 00:02:45.680
+wait for the output to be displayed on
+
+00:02:43.280 --> 00:02:47.920
+the screen until it processes a response
+
+00:02:45.680 --> 00:02:48.560
+meaning that even if we disabled output
+
+00:02:47.920 --> 00:02:50.239
+buffering
+
+00:02:48.560 --> 00:02:51.840
+this section right here you would still
+
+00:02:50.239 --> 00:02:52.480
+wait three seconds before you would
+
+00:02:51.840 --> 00:02:54.239
+print one
+
+00:02:52.480 --> 00:02:56.160
+and two and you would still print one
+
+00:02:54.239 --> 00:02:57.440
+and two at the same time and the reason
+
+00:02:56.160 --> 00:02:58.959
+for that is because there are other
+
+00:02:57.440 --> 00:03:00.560
+things that control that as well
+
+00:02:58.959 --> 00:03:02.239
+including the web server and its
+
+00:03:00.560 --> 00:03:03.280
+configuration whether it uses
+
+00:03:02.239 --> 00:03:05.360
+compression or not
+
+00:03:03.280 --> 00:03:08.000
+and so on output buffering is always
+
+00:03:05.360 --> 00:03:09.920
+disabled in php cli and we can test that
+
+00:03:08.000 --> 00:03:11.920
+quickly let me comment this out for now
+
+00:03:09.920 --> 00:03:13.840
+let's open the terminal and run the same
+
+00:03:11.920 --> 00:03:15.840
+code and we see that one gets printed
+
+00:03:13.840 --> 00:03:17.680
+right away and then waits three seconds
+
+00:03:15.840 --> 00:03:19.360
+and then the two gets printed which is
+
+00:03:17.680 --> 00:03:21.200
+not what's happening when we visit the
+
+00:03:19.360 --> 00:03:22.959
+page on the browser it waits three
+
+00:03:21.200 --> 00:03:24.879
+seconds and then prints one and two at
+
+00:03:22.959 --> 00:03:26.480
+the same time so i hope this makes sense
+
+00:03:24.879 --> 00:03:28.720
+so let's bring all this back
+
+00:03:26.480 --> 00:03:30.799
+and let's actually now disable the
+
+00:03:28.720 --> 00:03:33.040
+output buffering so we can actually see
+
+00:03:30.799 --> 00:03:34.000
+the warning that we need to see when we
+
+00:03:33.040 --> 00:03:36.080
+start the session
+
+00:03:34.000 --> 00:03:38.480
+after echoing something out so i'm going
+
+00:03:36.080 --> 00:03:40.400
+to open up my php ionide that i have it
+
+00:03:38.480 --> 00:03:41.360
+set up for my docker container and then
+
+00:03:40.400 --> 00:03:43.519
+we'll search for
+
+00:03:41.360 --> 00:03:46.319
+output buffering and we see that it's
+
+00:03:43.519 --> 00:03:48.239
+set to 4096 and we can either set it to
+
+00:03:46.319 --> 00:03:49.360
+off or we can set it to zero so let's
+
+00:03:48.239 --> 00:03:51.360
+set it to zero
+
+00:03:49.360 --> 00:03:52.480
+and let's rebuild the container let's
+
+00:03:51.360 --> 00:03:54.239
+refresh the page
+
+00:03:52.480 --> 00:03:56.239
+and it's waiting three seconds because
+
+00:03:54.239 --> 00:03:57.920
+we have that sleep statement right here
+
+00:03:56.239 --> 00:03:58.720
+but we see that we're getting this
+
+00:03:57.920 --> 00:04:00.799
+warning that
+
+00:03:58.720 --> 00:04:02.400
+session cannot be started after headers
+
+00:04:00.799 --> 00:04:04.000
+have already been sent and that's
+
+00:04:02.400 --> 00:04:04.319
+because of this echo statement right
+
+00:04:04.000 --> 00:04:06.080
+here
+
+00:04:04.319 --> 00:04:08.319
+now i know we haven't talked about the
+
+00:04:06.080 --> 00:04:09.280
+headers yet which we'll talk about later
+
+00:04:08.319 --> 00:04:11.760
+in the course but
+
+00:04:09.280 --> 00:04:14.640
+basically what this error means is that
+
+00:04:11.760 --> 00:04:16.720
+whenever php encounters any content or
+
+00:04:14.640 --> 00:04:17.759
+in other words whenever it receives the
+
+00:04:16.720 --> 00:04:19.519
+first output
+
+00:04:17.759 --> 00:04:21.600
+whether it's through print statement or
+
+00:04:19.519 --> 00:04:23.360
+an echo statement or it's just html
+
+00:04:21.600 --> 00:04:25.600
+elements or even it's just an empty
+
+00:04:23.360 --> 00:04:28.000
+space that's not enclosed within the php
+
+00:04:25.600 --> 00:04:30.000
+tags it is going to basically attempt
+
+00:04:28.000 --> 00:04:32.000
+to send the headers and headers are
+
+00:04:30.000 --> 00:04:34.240
+included with the response that server
+
+00:04:32.000 --> 00:04:34.720
+sends once headers are sent you can no
+
+00:04:34.240 --> 00:04:37.280
+longer
+
+00:04:34.720 --> 00:04:39.440
+send any further headers session start
+
+00:04:37.280 --> 00:04:41.919
+and few other functions modify the
+
+00:04:39.440 --> 00:04:42.320
+headers and therefore it causes this
+
+00:04:41.919 --> 00:04:44.160
+issue
+
+00:04:42.320 --> 00:04:46.080
+we'll talk more about headers later in
+
+00:04:44.160 --> 00:04:47.600
+the course so don't worry about it now
+
+00:04:46.080 --> 00:04:49.120
+the reason i brought this up and i
+
+00:04:47.600 --> 00:04:51.600
+wanted to discuss the
+
+00:04:49.120 --> 00:04:52.400
+output buffering along with these errors
+
+00:04:51.600 --> 00:04:54.479
+is because
+
+00:04:52.400 --> 00:04:56.639
+it's an important topic and i've also
+
+00:04:54.479 --> 00:04:57.440
+seen few articles and tutorials where
+
+00:04:56.639 --> 00:05:00.320
+the session
+
+00:04:57.440 --> 00:05:02.479
+is started within the html body tag to
+
+00:05:00.320 --> 00:05:04.479
+showcase what session is and while they
+
+00:05:02.479 --> 00:05:06.560
+don't receive any errors or warnings
+
+00:05:04.479 --> 00:05:08.400
+because of the output buffering setting
+
+00:05:06.560 --> 00:05:10.560
+it is still not the right way so to
+
+00:05:08.400 --> 00:05:12.400
+avoid any potential issues regardless of
+
+00:05:10.560 --> 00:05:14.400
+what the buffering configuration is set
+
+00:05:12.400 --> 00:05:16.720
+to it's best to start sessions before
+
+00:05:14.400 --> 00:05:17.680
+any output and we can easily fix this in
+
+00:05:16.720 --> 00:05:19.759
+our application
+
+00:05:17.680 --> 00:05:21.680
+because all of our requests go through
+
+00:05:19.759 --> 00:05:24.080
+this public index.php
+
+00:05:21.680 --> 00:05:25.919
+and we are rendering our pages from this
+
+00:05:24.080 --> 00:05:27.840
+section right here nothing gets rendered
+
+00:05:25.919 --> 00:05:29.840
+before that so we can simply move this
+
+00:05:27.840 --> 00:05:31.680
+session start all the way on the top or
+
+00:05:29.840 --> 00:05:33.440
+before this echo statement and this
+
+00:05:31.680 --> 00:05:34.320
+error will be done let's remove this
+
+00:05:33.440 --> 00:05:36.320
+sleep from here
+
+00:05:34.320 --> 00:05:38.000
+let's refresh the page and sure enough
+
+00:05:36.320 --> 00:05:39.600
+the warning is gone but probably
+
+00:05:38.000 --> 00:05:41.360
+it's better to move it all the way up
+
+00:05:39.600 --> 00:05:41.759
+somewhere here and let's refresh the
+
+00:05:41.360 --> 00:05:43.360
+page
+
+00:05:41.759 --> 00:05:44.960
+everything is still working this is
+
+00:05:43.360 --> 00:05:47.199
+actually one of the reasons why we don't
+
+00:05:44.960 --> 00:05:49.919
+put php closing tags at the end of the
+
+00:05:47.199 --> 00:05:51.440
+php script if the file contains only php
+
+00:05:49.919 --> 00:05:52.479
+code in it because that could also
+
+00:05:51.440 --> 00:05:54.080
+trigger this error
+
+00:05:52.479 --> 00:05:55.520
+and i can show you that very easily
+
+00:05:54.080 --> 00:05:57.520
+let's move this session start right
+
+00:05:55.520 --> 00:05:57.919
+below the router and let's refresh the
+
+00:05:57.520 --> 00:05:59.759
+page
+
+00:05:57.919 --> 00:06:02.400
+everything is normal but if we go to
+
+00:05:59.759 --> 00:06:04.240
+router and we add this php closing tag
+
+00:06:02.400 --> 00:06:05.280
+and we add some space after and we
+
+00:06:04.240 --> 00:06:06.960
+refresh the page
+
+00:06:05.280 --> 00:06:09.039
+we're back to the same error that's
+
+00:06:06.960 --> 00:06:10.560
+because we have this space right here
+
+00:06:09.039 --> 00:06:12.639
+all right so let's actually talk about
+
+00:06:10.560 --> 00:06:14.960
+sessions now when session is started it
+
+00:06:12.639 --> 00:06:16.960
+will create an unique session id and it
+
+00:06:14.960 --> 00:06:19.120
+will write it into a cookie and the
+
+00:06:16.960 --> 00:06:19.680
+session id cookie will be sent on every
+
+00:06:19.120 --> 00:06:21.440
+request
+
+00:06:19.680 --> 00:06:22.800
+after let's open the developer tools
+
+00:06:21.440 --> 00:06:24.639
+here and let's switch over to the
+
+00:06:22.800 --> 00:06:26.960
+application and within the cookie
+
+00:06:24.639 --> 00:06:28.960
+section right here within the local host
+
+00:06:26.960 --> 00:06:30.240
+port 8000 because that's where our
+
+00:06:28.960 --> 00:06:32.240
+application is running at
+
+00:06:30.240 --> 00:06:34.400
+we see that there is a cookie set here
+
+00:06:32.240 --> 00:06:36.000
+that is called php session id
+
+00:06:34.400 --> 00:06:37.919
+and the value which is the actual
+
+00:06:36.000 --> 00:06:40.080
+session id now let's delete this
+
+00:06:37.919 --> 00:06:42.240
+refresh the page and it again creates
+
+00:06:40.080 --> 00:06:43.759
+this cookie but with a different id this
+
+00:06:42.240 --> 00:06:45.120
+time that's because we're starting the
+
+00:06:43.759 --> 00:06:47.600
+session and every time we start the
+
+00:06:45.120 --> 00:06:49.840
+session it will create a new session id
+
+00:06:47.600 --> 00:06:50.800
+if it doesn't exist yet if i refresh now
+
+00:06:49.840 --> 00:06:53.039
+and keep refreshing
+
+00:06:50.800 --> 00:06:54.960
+the session id remains the same now this
+
+00:06:53.039 --> 00:06:57.039
+cookie will be passed on every further
+
+00:06:54.960 --> 00:06:59.039
+request so that the proper session data
+
+00:06:57.039 --> 00:06:59.919
+that is associated with the session id
+
+00:06:59.039 --> 00:07:01.599
+can be looked up
+
+00:06:59.919 --> 00:07:03.599
+for example if we switch over to the
+
+00:07:01.599 --> 00:07:05.680
+network tab and we inspect the
+
+00:07:03.599 --> 00:07:08.240
+get request here and we switch to the
+
+00:07:05.680 --> 00:07:08.960
+cookies tab we see that this session id
+
+00:07:08.240 --> 00:07:10.880
+was sent
+
+00:07:08.960 --> 00:07:13.199
+doesn't matter what page we visit even
+
+00:07:10.880 --> 00:07:15.680
+if we go to invoices for example
+
+00:07:13.199 --> 00:07:16.880
+and inspect that request we see that it
+
+00:07:15.680 --> 00:07:18.880
+still sends the same
+
+00:07:16.880 --> 00:07:20.880
+cookie with the same session id now
+
+00:07:18.880 --> 00:07:22.720
+let's set a simple counter so we can be
+
+00:07:20.880 --> 00:07:24.639
+sure that it's actually persisting
+
+00:07:22.720 --> 00:07:26.479
+the sessions across the requests we're
+
+00:07:24.639 --> 00:07:26.960
+going to set the counter in our home
+
+00:07:26.479 --> 00:07:28.800
+class
+
+00:07:26.960 --> 00:07:31.360
+and we can use the session super global
+
+00:07:28.800 --> 00:07:32.639
+to set access and update session data so
+
+00:07:31.360 --> 00:07:35.680
+we can do session
+
+00:07:32.639 --> 00:07:37.919
+count equals to session count
+
+00:07:35.680 --> 00:07:40.080
+plus one and this might not be set right
+
+00:07:37.919 --> 00:07:42.080
+so we can simply check this right here
+
+00:07:40.080 --> 00:07:44.080
+and if it's not set then we can just put
+
+00:07:42.080 --> 00:07:46.039
+zero in here so we start off with one
+
+00:07:44.080 --> 00:07:48.560
+and let's bart up the session within the
+
+00:07:46.039 --> 00:07:50.560
+index.php so right after we resolve the
+
+00:07:48.560 --> 00:07:52.720
+route here we can simply var dump
+
+00:07:50.560 --> 00:07:54.560
+the contents of the session and see what
+
+00:07:52.720 --> 00:07:56.160
+we have so we refresh the page
+
+00:07:54.560 --> 00:07:58.400
+we have an empty array because we
+
+00:07:56.160 --> 00:08:00.080
+haven't visited the home page yet
+
+00:07:58.400 --> 00:08:02.000
+because we're setting the count on the
+
+00:08:00.080 --> 00:08:04.080
+home page so we keep on refreshing
+
+00:08:02.000 --> 00:08:06.720
+it's still empty if we go to the home
+
+00:08:04.080 --> 00:08:09.759
+page we see that now it's set to 1.
+
+00:08:06.720 --> 00:08:12.800
+if we refresh set to 2 keep refreshing 4
+
+00:08:09.759 --> 00:08:13.440
+5 6 7 and so on now no matter what page
+
+00:08:12.800 --> 00:08:15.280
+we visit
+
+00:08:13.440 --> 00:08:17.440
+we have access to this session so we can
+
+00:08:15.280 --> 00:08:18.639
+take this var dump and put it within the
+
+00:08:17.440 --> 00:08:21.360
+invoices index
+
+00:08:18.639 --> 00:08:22.960
+let's go to slash invoices and we see
+
+00:08:21.360 --> 00:08:24.800
+that we still have seven and now it's
+
+00:08:22.960 --> 00:08:26.639
+not going to increment because
+
+00:08:24.800 --> 00:08:28.160
+we're incrementing on the home page now
+
+00:08:26.639 --> 00:08:30.319
+if we delete the cookie
+
+00:08:28.160 --> 00:08:32.320
+from here and we refresh the session is
+
+00:08:30.319 --> 00:08:34.080
+gone and we're left with an empty array
+
+00:08:32.320 --> 00:08:36.880
+we can visit the home page again
+
+00:08:34.080 --> 00:08:38.240
+and then go back to the invoices and we
+
+00:08:36.880 --> 00:08:40.479
+see that now it's set to one
+
+00:08:38.240 --> 00:08:42.719
+we can also unset a specific session
+
+00:08:40.479 --> 00:08:45.279
+using the onset function so we can
+
+00:08:42.719 --> 00:08:47.279
+simply unset it within the invoice index
+
+00:08:45.279 --> 00:08:49.360
+method here so we can do onset
+
+00:08:47.279 --> 00:08:52.160
+session count and let's switch over to
+
+00:08:49.360 --> 00:08:54.320
+index.php and var dump the session here
+
+00:08:52.160 --> 00:08:55.519
+so we can see on every request what the
+
+00:08:54.320 --> 00:08:57.839
+session contents are
+
+00:08:55.519 --> 00:08:58.800
+let's go to the home page and session is
+
+00:08:57.839 --> 00:09:02.080
+set to two
+
+00:08:58.800 --> 00:09:02.640
+three four five now let's visit invoices
+
+00:09:02.080 --> 00:09:04.720
+page
+
+00:09:02.640 --> 00:09:05.680
+and session has been removed if we go
+
+00:09:04.720 --> 00:09:08.240
+back to the
+
+00:09:05.680 --> 00:09:08.720
+home page it will be set back to one and
+
+00:09:08.240 --> 00:09:10.399
+so on
+
+00:09:08.720 --> 00:09:12.000
+there are also functions like session
+
+00:09:10.399 --> 00:09:13.680
+and set and session destroy but it
+
+00:09:12.000 --> 00:09:15.680
+should really just clean up sessions
+
+00:09:13.680 --> 00:09:17.040
+using the session super global the same
+
+00:09:15.680 --> 00:09:18.880
+way we just did it right here
+
+00:09:17.040 --> 00:09:21.200
+using the onset function alright let's
+
+00:09:18.880 --> 00:09:23.279
+move on to cookies a cookie is just a
+
+00:09:21.200 --> 00:09:25.519
+file that is stored on the device like
+
+00:09:23.279 --> 00:09:28.160
+user's computer as mentioned before
+
+00:09:25.519 --> 00:09:29.920
+once cookie is created then each request
+
+00:09:28.160 --> 00:09:32.080
+back to the server will include the
+
+00:09:29.920 --> 00:09:33.920
+cookies so server can access them and we
+
+00:09:32.080 --> 00:09:34.880
+saw that in action when we were talking
+
+00:09:33.920 --> 00:09:36.640
+about the sessions
+
+00:09:34.880 --> 00:09:38.560
+there are many use cases for cookies
+
+00:09:36.640 --> 00:09:40.080
+that can be used for session management
+
+00:09:38.560 --> 00:09:42.320
+can be used for tracking
+
+00:09:40.080 --> 00:09:44.560
+targeted ads and so on they can also be
+
+00:09:42.320 --> 00:09:46.800
+used to store information to enhance the
+
+00:09:44.560 --> 00:09:49.040
+user's experience on the website we can
+
+00:09:46.800 --> 00:09:51.200
+use a set cookie function to create the
+
+00:09:49.040 --> 00:09:53.040
+cookie and then verify it in the inspect
+
+00:09:51.200 --> 00:09:54.959
+element the same way we did it before to
+
+00:09:53.040 --> 00:09:57.040
+make sure that it was created so let's
+
+00:09:54.959 --> 00:09:58.800
+create a cookie within the index method
+
+00:09:57.040 --> 00:10:00.320
+of the home class so when we visit the
+
+00:09:58.800 --> 00:10:02.240
+home page it's going to create this
+
+00:10:00.320 --> 00:10:03.839
+cookie so we can call set cookie and
+
+00:10:02.240 --> 00:10:04.720
+let's go over the arguments here the
+
+00:10:03.839 --> 00:10:06.399
+first argument
+
+00:10:04.720 --> 00:10:08.079
+is the name of the cookies we can call
+
+00:10:06.399 --> 00:10:09.760
+this whatever we want i'm going to call
+
+00:10:08.079 --> 00:10:11.600
+this username for now the second
+
+00:10:09.760 --> 00:10:13.120
+argument is the value of the cookie so
+
+00:10:11.600 --> 00:10:15.839
+we can put geo for now
+
+00:10:13.120 --> 00:10:17.680
+the third argument is expire time which
+
+00:10:15.839 --> 00:10:18.800
+is just the number of seconds until
+
+00:10:17.680 --> 00:10:20.560
+cookie expires
+
+00:10:18.800 --> 00:10:22.399
+and after this time the cookie will
+
+00:10:20.560 --> 00:10:24.079
+simply be deleted so we can use the
+
+00:10:22.399 --> 00:10:26.320
+current timestamp and add
+
+00:10:24.079 --> 00:10:28.240
+60 seconds for example and that just
+
+00:10:26.320 --> 00:10:30.399
+means that this cookie will be expired
+
+00:10:28.240 --> 00:10:32.000
+in 60 seconds let's actually add 10
+
+00:10:30.399 --> 00:10:34.399
+seconds so that we can test this
+
+00:10:32.000 --> 00:10:36.399
+out the fourth argument is the path
+
+00:10:34.399 --> 00:10:37.839
+which determines for which directories
+
+00:10:36.399 --> 00:10:40.320
+the cookie will be valid
+
+00:10:37.839 --> 00:10:43.040
+the next argument is the domain which is
+
+00:10:40.320 --> 00:10:44.800
+used to set on which domain or subdomain
+
+00:10:43.040 --> 00:10:46.560
+should this cookie be available on
+
+00:10:44.800 --> 00:10:48.279
+for example if you set it to the top
+
+00:10:46.560 --> 00:10:50.399
+level domain something like
+
+00:10:48.279 --> 00:10:52.800
+mysite.com then the cookie will be
+
+00:10:50.399 --> 00:10:54.880
+available to that domain as well as any
+
+00:10:52.800 --> 00:10:56.640
+subdomains of it we're not going to set
+
+00:10:54.880 --> 00:10:59.200
+that for now the next parameter
+
+00:10:56.640 --> 00:11:01.120
+is the secure parameter which determines
+
+00:10:59.200 --> 00:11:03.519
+whether cookie should be sent only over
+
+00:11:01.120 --> 00:11:05.279
+a secure https connection or not so
+
+00:11:03.519 --> 00:11:06.880
+we're going to set this to false for now
+
+00:11:05.279 --> 00:11:07.440
+which is the default and the last
+
+00:11:06.880 --> 00:11:09.760
+argument
+
+00:11:07.440 --> 00:11:11.680
+is http only which means that if it's
+
+00:11:09.760 --> 00:11:14.399
+set to true the cookie can only be
+
+00:11:11.680 --> 00:11:16.640
+accessed by a http protocol and cannot
+
+00:11:14.399 --> 00:11:18.480
+be accessed by client-side code like
+
+00:11:16.640 --> 00:11:20.160
+javascript for example for now we're
+
+00:11:18.480 --> 00:11:21.760
+going to ignore it and set it false
+
+00:11:20.160 --> 00:11:23.600
+which is also the default so we can
+
+00:11:21.760 --> 00:11:26.240
+technically get rid of all this since we
+
+00:11:23.600 --> 00:11:28.480
+don't need to set it as with php 7.3 you
+
+00:11:26.240 --> 00:11:30.320
+could also pass an associative array of
+
+00:11:28.480 --> 00:11:32.079
+options instead of specifying each
+
+00:11:30.320 --> 00:11:33.760
+argument right after the
+
+00:11:32.079 --> 00:11:36.240
+value of the cookie so instead of
+
+00:11:33.760 --> 00:11:38.560
+passing in this we can simply pass in an
+
+00:11:36.240 --> 00:11:41.120
+array of options and then we can specify
+
+00:11:38.560 --> 00:11:44.560
+the keys here and the keys are expires
+
+00:11:41.120 --> 00:11:46.560
+path domain secure http only
+
+00:11:44.560 --> 00:11:48.320
+and same site but we won't use that for
+
+00:11:46.560 --> 00:11:50.399
+now so let's bring back the
+
+00:11:48.320 --> 00:11:52.720
+expiration time here and let's open the
+
+00:11:50.399 --> 00:11:54.720
+devtools here and refresh the page and
+
+00:11:52.720 --> 00:11:57.200
+sure enough we see that user name with
+
+00:11:54.720 --> 00:11:59.279
+the value geo has been created now let's
+
+00:11:57.200 --> 00:12:01.120
+visit the other page like invoices for
+
+00:11:59.279 --> 00:12:01.760
+example and we see that the cookie is
+
+00:12:01.120 --> 00:12:03.680
+still there
+
+00:12:01.760 --> 00:12:06.000
+now let's wait 10 seconds because that's
+
+00:12:03.680 --> 00:12:07.920
+what we set the expiration time to and
+
+00:12:06.000 --> 00:12:09.680
+after 10 seconds once we refresh this
+
+00:12:07.920 --> 00:12:10.079
+cookie should be gone so if i refresh
+
+00:12:09.680 --> 00:12:12.000
+now
+
+00:12:10.079 --> 00:12:14.480
+we see that the cookie is gone let's add
+
+00:12:12.000 --> 00:12:16.320
+a higher expiration time so we can set
+
+00:12:14.480 --> 00:12:17.600
+it to a day and we can get day by
+
+00:12:16.320 --> 00:12:20.240
+multiplying 24
+
+00:12:17.600 --> 00:12:22.160
+by 60 minutes and by 60 seconds now if
+
+00:12:20.240 --> 00:12:24.000
+we go back to the home page we see that
+
+00:12:22.160 --> 00:12:25.839
+the cookie has been created and it will
+
+00:12:24.000 --> 00:12:27.920
+be available for 24 hours
+
+00:12:25.839 --> 00:12:29.760
+unless somebody deletes this cookie or
+
+00:12:27.920 --> 00:12:31.760
+we remove it the cookies must be set
+
+00:12:29.760 --> 00:12:32.320
+before any output on the screen so for
+
+00:12:31.760 --> 00:12:34.320
+example
+
+00:12:32.320 --> 00:12:36.480
+if we echo something out here and we
+
+00:12:34.320 --> 00:12:38.000
+refresh the page we're going to get this
+
+00:12:36.480 --> 00:12:40.320
+warning that cannot modify
+
+00:12:38.000 --> 00:12:42.000
+header information headers already sent
+
+00:12:40.320 --> 00:12:43.839
+and the solution of this is the same to
+
+00:12:42.000 --> 00:12:45.440
+set the cookies before any output
+
+00:12:43.839 --> 00:12:47.440
+and this is actually one of the use
+
+00:12:45.440 --> 00:12:49.120
+cases of the buffering it makes sure
+
+00:12:47.440 --> 00:12:50.959
+that even if you echo something out
+
+00:12:49.120 --> 00:12:52.639
+before set cookie it doesn't give you
+
+00:12:50.959 --> 00:12:54.240
+this warning so let's actually revert
+
+00:12:52.639 --> 00:12:56.639
+back on our php ini
+
+00:12:54.240 --> 00:12:57.360
+and set it to 496 and let's rebuild the
+
+00:12:56.639 --> 00:12:59.120
+container
+
+00:12:57.360 --> 00:13:00.880
+let's close that out let's refresh the
+
+00:12:59.120 --> 00:13:02.639
+page and the warning is gone we can
+
+00:13:00.880 --> 00:13:04.519
+access the cookies using the cookie
+
+00:13:02.639 --> 00:13:06.000
+super global so if we go to the
+
+00:13:04.519 --> 00:13:07.839
+index.php and instead
+
+00:13:06.000 --> 00:13:09.920
+of our dumping session let's wire down
+
+00:13:07.839 --> 00:13:11.839
+cookie and see what the content of it is
+
+00:13:09.920 --> 00:13:13.600
+so we refresh the page and we see that
+
+00:13:11.839 --> 00:13:15.600
+we have the php session id
+
+00:13:13.600 --> 00:13:18.000
+as one of the items and then we have the
+
+00:13:15.600 --> 00:13:19.839
+username as the other item we can delete
+
+00:13:18.000 --> 00:13:21.680
+the cookie by setting the expire
+
+00:13:19.839 --> 00:13:23.839
+time in the past so if we wanted to
+
+00:13:21.680 --> 00:13:25.519
+delete it on the invoices index page for
+
+00:13:23.839 --> 00:13:27.839
+example we could simply copy
+
+00:13:25.519 --> 00:13:30.160
+the set cookie statement from here and
+
+00:13:27.839 --> 00:13:32.160
+paste it here we can simply subtract it
+
+00:13:30.160 --> 00:13:32.639
+and this is going to set the time in the
+
+00:13:32.160 --> 00:13:34.720
+past
+
+00:13:32.639 --> 00:13:36.320
+and if we refresh the page the cookie is
+
+00:13:34.720 --> 00:13:38.720
+still set on the home page but the
+
+00:13:36.320 --> 00:13:41.360
+moment we visit the invoices page
+
+00:13:38.720 --> 00:13:42.000
+the cookie is now gone but it's still
+
+00:13:41.360 --> 00:13:43.680
+printing
+
+00:13:42.000 --> 00:13:45.519
+in the cookie super global that's
+
+00:13:43.680 --> 00:13:47.600
+because initially it is set in the
+
+00:13:45.519 --> 00:13:49.839
+cookie super global but if i refresh it
+
+00:13:47.600 --> 00:13:51.680
+again or on any subsequent request it's
+
+00:13:49.839 --> 00:13:52.240
+not going to be there so if i refresh
+
+00:13:51.680 --> 00:13:54.160
+the page
+
+00:13:52.240 --> 00:13:55.600
+it's gone from the cookie super global
+
+00:13:54.160 --> 00:13:57.279
+as well one thing you should know is
+
+00:13:55.600 --> 00:13:59.040
+that you should not store sensitive
+
+00:13:57.279 --> 00:14:00.959
+information in the cookies because it
+
+00:13:59.040 --> 00:14:02.079
+can be easily accessed by the client
+
+00:14:00.959 --> 00:14:04.079
+just like we did right
+
+00:14:02.079 --> 00:14:06.399
+here by simply opening the dev tools
+
+00:14:04.079 --> 00:14:08.079
+also the user can be tricked or hacked
+
+00:14:06.399 --> 00:14:09.279
+that could expose their cookies
+
+00:14:08.079 --> 00:14:10.880
+and you don't want to have that
+
+00:14:09.279 --> 00:14:12.880
+sensitive information stored in the
+
+00:14:10.880 --> 00:14:13.600
+cookies that a potential hacker can get
+
+00:14:12.880 --> 00:14:15.760
+access to
+
+00:14:13.600 --> 00:14:17.680
+in some cases though you do want to or
+
+00:14:15.760 --> 00:14:19.519
+need to store some information that
+
+00:14:17.680 --> 00:14:21.279
+might be somewhat sensitive in which
+
+00:14:19.519 --> 00:14:23.279
+case you would want to make sure that
+
+00:14:21.279 --> 00:14:25.199
+it's properly encrypted or hashed and
+
+00:14:23.279 --> 00:14:26.959
+we'll talk about hashing and encryption
+
+00:14:25.199 --> 00:14:28.959
+later in the course we'll touch cookies
+
+00:14:26.959 --> 00:14:30.560
+and sessions more as we progress through
+
+00:14:28.959 --> 00:14:32.399
+the third section of the course
+
+00:14:30.560 --> 00:14:34.399
+especially once we're going to be
+
+00:14:32.399 --> 00:14:36.639
+working with authentication we will most
+
+00:14:34.399 --> 00:14:38.480
+likely be using symphony components
+
+00:14:36.639 --> 00:14:40.320
+along with some other packages to work
+
+00:14:38.480 --> 00:14:41.760
+on our application so this is it for
+
+00:14:40.320 --> 00:14:42.320
+this video thank you so much for
+
+00:14:41.760 --> 00:14:44.240
+watching
+
+00:14:42.320 --> 00:14:45.600
+i hope this was useful and in the next
+
+00:14:44.240 --> 00:14:48.240
+lesson we'll talk about
+
+00:14:45.600 --> 00:14:50.240
+uploading files in php if you enjoy my
+
+00:14:48.240 --> 00:14:51.760
+content please give my video a thumbs up
+
+00:14:50.240 --> 00:14:53.760
+post questions or feedback
+
+00:14:51.760 --> 00:14:56.720
+in the comments share and subscribe and
+
+00:14:53.760 --> 00:14:56.720
+i'll see you next time

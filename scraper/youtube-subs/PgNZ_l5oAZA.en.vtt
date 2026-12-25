@@ -1,0 +1,2911 @@
+WEBVTT
+
+00:00:05.440 --> 00:00:10.240
+Hey everyone. Today we're going to be
+
+00:00:07.320 --> 00:00:12.440
+adding ability to upload receipts to
+
+00:00:10.240 --> 00:00:14.400
+transactions because file handling is
+
+00:00:12.440 --> 00:00:16.680
+important for pretty much any web
+
+00:00:14.400 --> 00:00:19.240
+application. Now we could build a file
+
+00:00:16.680 --> 00:00:21.480
+system handling from scratch which would
+
+00:00:19.240 --> 00:00:23.640
+take a long time or we could use one of
+
+00:00:21.480 --> 00:00:25.960
+the very well maintained and great
+
+00:00:23.640 --> 00:00:28.440
+existing packages that support multiple
+
+00:00:25.960 --> 00:00:31.280
+storage systems including cloud-based
+
+00:00:28.440 --> 00:00:32.960
+file storages like S3. The package that
+
+00:00:31.280 --> 00:00:35.160
+we're going to be using is called
+
+00:00:32.960 --> 00:00:37.720
+Flysystem and it basically provides a
+
+00:00:35.160 --> 00:00:40.160
+single interface with its easy-to-use
+
+00:00:37.720 --> 00:00:42.280
+and consistent API to interact with
+
+00:00:40.160 --> 00:00:44.200
+different file systems. As you can see
+
+00:00:42.280 --> 00:00:48.760
+here this package supports various
+
+00:00:44.200 --> 00:00:51.080
+adapters local SFTP S3 Google Cloud and
+
+00:00:48.760 --> 00:00:53.160
+so on. We're going to be using the local
+
+00:00:51.080 --> 00:00:55.440
+adapter for now but setting up one of
+
+00:00:53.160 --> 00:00:58.080
+these other adapters should not be an
+
+00:00:55.440 --> 00:01:00.120
+issue. So let's click on local here and
+
+00:00:58.080 --> 00:01:02.800
+the first thing that we'll need to do is
+
+00:01:00.120 --> 00:01:05.080
+that we'll need to composer require this
+
+00:01:02.800 --> 00:01:07.680
+package. So let's copy this, open the
+
+00:01:05.080 --> 00:01:10.000
+terminal, paste this command in. Let's
+
+00:01:07.680 --> 00:01:11.960
+go back to the documentation and we have
+
+00:01:10.000 --> 00:01:14.600
+two sections here. One is for simple
+
+00:01:11.960 --> 00:01:16.240
+usage and other is for advanced usage.
+
+00:01:14.600 --> 00:01:18.240
+We're going to stick with the simple
+
+00:01:16.240 --> 00:01:20.480
+usage for now but you can see that
+
+00:01:18.240 --> 00:01:22.640
+within the advanced usage you could
+
+00:01:20.480 --> 00:01:25.280
+customize certain things. Now within
+
+00:01:22.640 --> 00:01:28.120
+this code snippet here seems like we
+
+00:01:25.280 --> 00:01:30.520
+need to instantiate the adapter instance
+
+00:01:28.120 --> 00:01:32.720
+and then pass that object to the file
+
+00:01:30.520 --> 00:01:35.520
+system constructor. Now I don't want to
+
+00:01:32.720 --> 00:01:37.800
+instantiate the file system this way
+
+00:01:35.520 --> 00:01:39.800
+because I want to be able to inject the
+
+00:01:37.800 --> 00:01:42.040
+file system as a dependency in
+
+00:01:39.800 --> 00:01:44.720
+constructors. There are multiple ways
+
+00:01:42.040 --> 00:01:46.440
+that we could do that. One is by using
+
+00:01:44.720 --> 00:01:48.960
+factory pattern which would be
+
+00:01:46.440 --> 00:01:51.160
+responsible for creating the proper file
+
+00:01:48.960 --> 00:01:54.160
+system instance for us with the proper
+
+00:01:51.160 --> 00:01:56.480
+adapter and another way is by adding an
+
+00:01:54.160 --> 00:01:58.760
+entry in our container bindings for the
+
+00:01:56.480 --> 00:02:01.292
+file system class which is the simplest
+
+00:01:58.760 --> 00:02:02.932
+solution for our use case in my opinion
+
+00:02:01.292 --> 00:02:05.332
+and that's what we're going to do. So,
+
+00:02:02.932 --> 00:02:07.532
+we're going to still copy this code
+
+00:02:05.332 --> 00:02:10.212
+here, go to the code editor. We have
+
+00:02:07.532 --> 00:02:12.052
+container binding x PHP file open here.
+
+00:02:10.212 --> 00:02:14.972
+We're going to add a new entry here for
+
+00:02:12.052 --> 00:02:17.412
+file system and we'll paste in the code
+
+00:02:14.972 --> 00:02:20.492
+in here. Uh now, let's get rid of these
+
+00:02:17.412 --> 00:02:23.692
+comments and we'll also just simply
+
+00:02:20.492 --> 00:02:26.412
+return a new file system instance this
+
+00:02:23.692 --> 00:02:29.412
+way. As far as the directory goes, we'll
+
+00:02:26.412 --> 00:02:31.132
+use the storage path constant that we
+
+00:02:29.412 --> 00:02:34.212
+already have and that's where we're
+
+00:02:31.132 --> 00:02:36.652
+going to be storing our local files. So,
+
+00:02:34.212 --> 00:02:38.892
+let's put this on one line and this
+
+00:02:36.652 --> 00:02:41.012
+looks good. Now, while this looks good,
+
+00:02:38.892 --> 00:02:43.852
+I kind of want to make this part
+
+00:02:41.012 --> 00:02:46.652
+configurable so that we can create an
+
+00:02:43.852 --> 00:02:48.732
+adapter based on some configuration so
+
+00:02:46.652 --> 00:02:51.692
+that in future it's easier to add
+
+00:02:48.732 --> 00:02:53.492
+support for more adapters like S3. So,
+
+00:02:51.692 --> 00:02:55.852
+what I want to do is that instead of
+
+00:02:53.492 --> 00:02:57.812
+instantiating a local file system
+
+00:02:55.852 --> 00:03:00.932
+adapter here, I want this to be
+
+00:02:57.812 --> 00:03:03.692
+instantiated based on some config value.
+
+00:03:00.932 --> 00:03:06.892
+So, let's inject our config class in
+
+00:03:03.692 --> 00:03:09.732
+here and we'll open the app.config and
+
+00:03:06.892 --> 00:03:11.852
+let's add a new section here for storage
+
+00:03:09.732 --> 00:03:14.132
+and for now we'll just have a single
+
+00:03:11.852 --> 00:03:16.692
+entry here called the driver and we'll
+
+00:03:14.132 --> 00:03:19.292
+call this local. We could replace this
+
+00:03:16.692 --> 00:03:20.972
+with S3 in the future or with any other
+
+00:03:19.292 --> 00:03:22.892
+adapter. Now, going back to the
+
+00:03:20.972 --> 00:03:25.532
+container bindings, instead of
+
+00:03:22.892 --> 00:03:28.172
+instantiating the adapter this way,
+
+00:03:25.532 --> 00:03:32.372
+we'll use a simple match expression here
+
+00:03:28.172 --> 00:03:34.932
+and we'll do config get storage.driver
+
+00:03:32.372 --> 00:03:37.892
+and if it's local, we'll simply
+
+00:03:34.932 --> 00:03:40.692
+instantiate this adapter. Later, if we
+
+00:03:37.892 --> 00:03:43.572
+add support for S3, we'll just add a new
+
+00:03:40.692 --> 00:03:46.652
+line here and add support for S3 and
+
+00:03:43.572 --> 00:03:48.732
+instantiate the S3 adapter passing in
+
+00:03:46.652 --> 00:03:51.052
+all the necessary configuration values
+
+00:03:48.732 --> 00:03:53.572
+that we need and that we can get from
+
+00:03:51.052 --> 00:03:55.692
+the config file. For now, we only need
+
+00:03:53.572 --> 00:03:58.492
+the local so let's get rid of that and
+
+00:03:55.692 --> 00:04:00.732
+in fact, let's make this an enum class
+
+00:03:58.492 --> 00:04:02.774
+because I prefer not to hardcode these
+
+00:04:00.732 --> 00:04:05.014
+types of things. So, instead of
+
+00:04:02.774 --> 00:04:07.734
+hardcoding this here, we'll do something
+
+00:04:05.014 --> 00:04:10.574
+like storage driver, and we'll do the
+
+00:04:07.734 --> 00:04:12.774
+same thing in our app config file, and
+
+00:04:10.574 --> 00:04:16.014
+we'll put it here. Let's create this
+
+00:04:12.774 --> 00:04:18.454
+enum. We'll put it within app enum.
+
+00:04:16.014 --> 00:04:21.214
+Let's change this to enum. This is going
+
+00:04:18.454 --> 00:04:23.334
+to have a single case for now called
+
+00:04:21.214 --> 00:04:25.414
+local, and we don't need to make this a
+
+00:04:23.334 --> 00:04:28.374
+backed enum because we don't really care
+
+00:04:25.414 --> 00:04:30.894
+for the string value local. So, let's
+
+00:04:28.374 --> 00:04:32.734
+close that out. Let's also import this,
+
+00:04:30.894 --> 00:04:34.534
+and I think this looks good. Now, if you
+
+00:04:32.734 --> 00:04:36.654
+notice that this section is becoming
+
+00:04:34.534 --> 00:04:39.214
+bloated, you could extract it to its own
+
+00:04:36.654 --> 00:04:40.854
+class. But for now, this looks good. All
+
+00:04:39.214 --> 00:04:43.454
+right. Now that we have this set up,
+
+00:04:40.854 --> 00:04:45.374
+let's use it to upload the receipts to
+
+00:04:43.454 --> 00:04:48.254
+the transactions because now we should
+
+00:04:45.374 --> 00:04:50.534
+be able to inject this in our receipt
+
+00:04:48.254 --> 00:04:52.454
+controller that are created behind the
+
+00:04:50.534 --> 00:04:54.294
+scenes, and I'm going to go over this
+
+00:04:52.454 --> 00:04:57.214
+with you in just a minute. So, we'll add
+
+00:04:54.294 --> 00:05:00.174
+a constructor here, and we'll inject
+
+00:04:57.214 --> 00:05:02.734
+private read only file system, and we
+
+00:05:00.174 --> 00:05:04.614
+should be able to use this to upload the
+
+00:05:02.734 --> 00:05:06.974
+file. So, let's go over some of the
+
+00:05:04.614 --> 00:05:09.214
+changes that I did behind the scenes. If
+
+00:05:06.974 --> 00:05:11.534
+we go to the transactions page, you
+
+00:05:09.214 --> 00:05:14.094
+might notice this new button here that
+
+00:05:11.534 --> 00:05:16.254
+when clicked opens up a new model to
+
+00:05:14.094 --> 00:05:18.574
+upload the receipt. It allows us to
+
+00:05:16.254 --> 00:05:21.374
+choose a file. So, if I click on that
+
+00:05:18.574 --> 00:05:23.694
+and I pick some file, and let's inspect
+
+00:05:21.374 --> 00:05:26.414
+element here and click upload, it
+
+00:05:23.694 --> 00:05:30.374
+basically makes post request to this new
+
+00:05:26.414 --> 00:05:33.334
+endpoint transactions ID receipts with a
+
+00:05:30.374 --> 00:05:35.294
+multipart form data content type. Now,
+
+00:05:33.334 --> 00:05:37.934
+the controller part doesn't actually do
+
+00:05:35.294 --> 00:05:40.254
+anything. It doesn't upload the file
+
+00:05:37.934 --> 00:05:43.694
+itself. So, nothing really is being
+
+00:05:40.254 --> 00:05:46.334
+done. It just returns 200 OK response,
+
+00:05:43.694 --> 00:05:49.214
+which is why the model was closed. So,
+
+00:05:46.334 --> 00:05:51.534
+if we go back to the code here and open
+
+00:05:49.214 --> 00:05:53.454
+upload receipt model, this is the model
+
+00:05:51.534 --> 00:05:55.454
+that is opened when you click on the
+
+00:05:53.454 --> 00:05:57.574
+upload button. As you can see, it's a
+
+00:05:55.454 --> 00:06:00.414
+simple model. We just have a single
+
+00:05:57.574 --> 00:06:03.134
+input field here of type file and the
+
+00:06:00.414 --> 00:06:06.015
+name receipt. Then we open this model
+
+00:06:03.134 --> 00:06:08.015
+within the transactions JS. Here we have
+
+00:06:06.015 --> 00:06:10.015
+a new variable here, upload receipt
+
+00:06:08.015 --> 00:06:12.735
+model, and then we have a new button
+
+00:06:10.015 --> 00:06:15.375
+here that actually opens that receipt
+
+00:06:12.735 --> 00:06:17.175
+model. We have the listener handling
+
+00:06:15.375 --> 00:06:20.415
+right here for that upload receipt
+
+00:06:17.175 --> 00:06:22.735
+button. It sets the transaction ID
+
+00:06:20.415 --> 00:06:25.535
+attribute on the upload receipt button
+
+00:06:22.735 --> 00:06:27.415
+within that model and opens the model.
+
+00:06:25.535 --> 00:06:29.375
+Then, we have a click event listener on
+
+00:06:27.415 --> 00:06:31.575
+the upload button, which basically loops
+
+00:06:29.375 --> 00:06:34.095
+through all the files and appends it to
+
+00:06:31.575 --> 00:06:36.215
+the form data object. We are using form
+
+00:06:34.095 --> 00:06:39.055
+data object here because we are making a
+
+00:06:36.215 --> 00:06:40.495
+multipart form data post request. Now,
+
+00:06:39.055 --> 00:06:42.655
+of course, you could have just made a
+
+00:06:40.495 --> 00:06:44.935
+form with enctype attribute set to
+
+00:06:42.655 --> 00:06:47.695
+multipart form data, but we're doing
+
+00:06:44.935 --> 00:06:50.175
+uploads via Ajax call. I had to make
+
+00:06:47.695 --> 00:06:53.415
+another adjustment to our Ajax function
+
+00:06:50.175 --> 00:06:55.935
+to properly pass the CSRF and other post
+
+00:06:53.415 --> 00:06:59.135
+data along with the file when the data
+
+00:06:55.935 --> 00:07:01.215
+object is type of form data. So, here,
+
+00:06:59.135 --> 00:07:03.935
+we're checking if the data is instance
+
+00:07:01.215 --> 00:07:05.775
+of form data, and if it is, we're
+
+00:07:03.935 --> 00:07:08.175
+looping through the additional fields
+
+00:07:05.775 --> 00:07:10.135
+and appending them to the form data
+
+00:07:08.175 --> 00:07:12.735
+object. And the additional fields simply
+
+00:07:10.135 --> 00:07:15.655
+contain the CSRF fields and the method
+
+00:07:12.735 --> 00:07:17.855
+if it's a put, delete, or patch request.
+
+00:07:15.655 --> 00:07:20.055
+We remove the contents type header here
+
+00:07:17.855 --> 00:07:22.695
+so that it uses the default one for
+
+00:07:20.055 --> 00:07:24.975
+multipart request and does not override.
+
+00:07:22.695 --> 00:07:27.175
+And then, we set the data to the body
+
+00:07:24.975 --> 00:07:29.495
+property. Otherwise, we do whatever we
+
+00:07:27.175 --> 00:07:32.215
+were doing before if the data object is
+
+00:07:29.495 --> 00:07:34.295
+not an instance of form data. And that's
+
+00:07:32.215 --> 00:07:36.855
+about it. We do have a new route within
+
+00:07:34.295 --> 00:07:39.135
+the web routes file here. This is the
+
+00:07:36.855 --> 00:07:41.695
+new route right here, which invokes the
+
+00:07:39.135 --> 00:07:43.575
+store method on the receipt controller.
+
+00:07:41.695 --> 00:07:45.775
+Now, you might be asking why I decided
+
+00:07:43.575 --> 00:07:48.135
+to create a new controller and not add
+
+00:07:45.775 --> 00:07:49.855
+the upload receipt method within the
+
+00:07:48.135 --> 00:07:51.615
+transaction controller. And the answer
+
+00:07:49.855 --> 00:07:53.895
+to that is because transaction
+
+00:07:51.615 --> 00:07:55.895
+controller seems to be becoming a little
+
+00:07:53.895 --> 00:07:58.055
+bit bloated, and I don't want to put
+
+00:07:55.895 --> 00:07:59.855
+everything in that controller. So, if we
+
+00:07:58.055 --> 00:08:01.935
+go to that store method within the
+
+00:07:59.855 --> 00:08:04.295
+receipt controller, we see that this is
+
+00:08:01.935 --> 00:08:06.295
+how we access the file that is being
+
+00:08:04.295 --> 00:08:08.977
+uploaded, and then we have to fill this
+
+00:08:06.295 --> 00:08:11.617
+in to actually upload the file. We're
+
+00:08:08.977 --> 00:08:14.617
+using the get uploaded files method on
+
+00:08:11.617 --> 00:08:16.937
+the request object that comes with Slim
+
+00:08:14.617 --> 00:08:19.497
+PHP framework, and this contains an
+
+00:08:16.937 --> 00:08:22.137
+array of uploaded file interface
+
+00:08:19.497 --> 00:08:25.057
+objects. And we just access the one that
+
+00:08:22.137 --> 00:08:27.617
+we need based on the name, and ours is
+
+00:08:25.057 --> 00:08:29.977
+called receipt. The returned object
+
+00:08:27.617 --> 00:08:32.337
+here, as I mentioned, is an object of
+
+00:08:29.977 --> 00:08:35.857
+uploaded file interface, which if we
+
+00:08:32.337 --> 00:08:38.537
+inspect is a PSR interface. All right,
+
+00:08:35.857 --> 00:08:41.297
+so let's now actually upload the receipt
+
+00:08:38.537 --> 00:08:43.417
+file. We can use the write method on the
+
+00:08:41.297 --> 00:08:46.737
+file system to do that. So, we'll do
+
+00:08:43.417 --> 00:08:49.337
+this file system write. We're going to
+
+00:08:46.737 --> 00:08:51.897
+put it under the receipts directory, so
+
+00:08:49.337 --> 00:08:54.057
+receipts, and we'll concatenate it with
+
+00:08:51.897 --> 00:08:56.657
+the file name. And let's create this
+
+00:08:54.057 --> 00:08:59.177
+file name variable here, and for now
+
+00:08:56.657 --> 00:09:01.417
+we're going to set it to the original
+
+00:08:59.177 --> 00:09:03.897
+file name of the file, and later we'll
+
+00:09:01.417 --> 00:09:06.377
+refactor this to use some sort of unique
+
+00:09:03.897 --> 00:09:09.457
+ID. The second argument that we need to
+
+00:09:06.377 --> 00:09:12.017
+pass is the contents of the file. We can
+
+00:09:09.457 --> 00:09:15.697
+get the contents from the uploaded file
+
+00:09:12.017 --> 00:09:18.417
+object by using get stream and then get
+
+00:09:15.697 --> 00:09:21.697
+contents. Now, we could also write
+
+00:09:18.417 --> 00:09:23.697
+stream if we had a resource type, but
+
+00:09:21.697 --> 00:09:25.857
+we're going to write content in this
+
+00:09:23.697 --> 00:09:28.777
+case. If you were uploading like a large
+
+00:09:25.857 --> 00:09:31.777
+file, then using write and get contents
+
+00:09:28.777 --> 00:09:34.537
+may not be most efficient. So, in that
+
+00:09:31.777 --> 00:09:36.337
+case, then you would upload using write
+
+00:09:34.537 --> 00:09:38.217
+stream. All right, so let's test this
+
+00:09:36.337 --> 00:09:40.017
+out now to see if it actually works. So,
+
+00:09:38.217 --> 00:09:42.497
+I'm going to open the project here.
+
+00:09:40.017 --> 00:09:44.377
+Let's scroll down to the storage. And
+
+00:09:42.497 --> 00:09:46.697
+once we upload the file, we should see a
+
+00:09:44.377 --> 00:09:49.097
+new directory get created here called
+
+00:09:46.697 --> 00:09:51.697
+receipts with the file under it. So,
+
+00:09:49.097 --> 00:09:55.177
+let's open the browser. Let's upload.
+
+00:09:51.697 --> 00:09:57.177
+Let's select the receipt. Click upload.
+
+00:09:55.177 --> 00:09:58.897
+Let's check the storage. And sure
+
+00:09:57.177 --> 00:10:01.577
+enough, the receipts directory was
+
+00:09:58.897 --> 00:10:03.777
+created, and we have the receipt.pdf
+
+00:10:01.577 --> 00:10:06.417
+file uploaded here. Great, so we
+
+00:10:03.777 --> 00:10:08.217
+verified that the upload works. Now, of
+
+00:10:06.417 --> 00:10:11.018
+course, we're not done yet. We still
+
+00:10:08.217 --> 00:10:12.938
+need to validate the uploaded file,
+
+00:10:11.018 --> 00:10:15.418
+right? We want to make sure that we have
+
+00:10:12.938 --> 00:10:18.098
+some sort of validation. So, let's work
+
+00:10:15.418 --> 00:10:20.578
+on that next. We're going to need a new
+
+00:10:18.098 --> 00:10:23.378
+request validator class. So, let's first
+
+00:10:20.578 --> 00:10:25.938
+inject the request validator interface
+
+00:10:23.378 --> 00:10:29.258
+in the constructor. So, we'll do private
+
+00:10:25.938 --> 00:10:31.978
+read only request validator factory
+
+00:10:29.258 --> 00:10:34.058
+interface. Let's format the code and
+
+00:10:31.978 --> 00:10:37.578
+then we're going to do something like
+
+00:10:34.058 --> 00:10:40.698
+this request validator factory make and
+
+00:10:37.578 --> 00:10:42.378
+we'll pass in our custom validator class
+
+00:10:40.698 --> 00:10:46.418
+here. So, maybe we'll create something
+
+00:10:42.378 --> 00:10:48.898
+like upload receipt request validator
+
+00:10:46.418 --> 00:10:50.858
+and we'll call validate method on it and
+
+00:10:48.898 --> 00:10:52.858
+we do need to pass the data. Now,
+
+00:10:50.858 --> 00:10:54.938
+instead of passing a specific file
+
+00:10:52.858 --> 00:10:57.258
+receipt here, we'll just pass all the
+
+00:10:54.938 --> 00:10:59.978
+uploaded files from the request, which
+
+00:10:57.258 --> 00:11:02.658
+is also an array. Let's format the code
+
+00:10:59.978 --> 00:11:05.098
+and now let's create this class. We'll
+
+00:11:02.658 --> 00:11:07.698
+create this class within the request
+
+00:11:05.098 --> 00:11:10.698
+validators namespace. And this class
+
+00:11:07.698 --> 00:11:13.178
+needs to implement the request validator
+
+00:11:10.698 --> 00:11:15.298
+interface. Let's add that method
+
+00:11:13.178 --> 00:11:17.618
+definition and we'll implement our
+
+00:11:15.298 --> 00:11:19.338
+custom validation in here. Now, note
+
+00:11:17.618 --> 00:11:22.258
+that we're not going to be using
+
+00:11:19.338 --> 00:11:24.938
+Valitron for this validation because
+
+00:11:22.258 --> 00:11:27.298
+Valitron doesn't have a built-in way to
+
+00:11:24.938 --> 00:11:29.978
+validate files. So, we'll basically
+
+00:11:27.298 --> 00:11:32.418
+build some custom validations. First,
+
+00:11:29.978 --> 00:11:34.978
+let's extract the uploaded file from the
+
+00:11:32.418 --> 00:11:38.618
+data argument that is passed here. So,
+
+00:11:34.978 --> 00:11:41.138
+we'll do uploaded file equals data
+
+00:11:38.618 --> 00:11:43.658
+receipt and if it's not set for whatever
+
+00:11:41.138 --> 00:11:45.738
+reason, we'll set it to null by default.
+
+00:11:43.658 --> 00:11:47.658
+So, again, from the controller, we're
+
+00:11:45.738 --> 00:11:49.578
+passing all the uploaded files here
+
+00:11:47.658 --> 00:11:51.938
+because it's an array and then within
+
+00:11:49.578 --> 00:11:54.298
+our validator, we are extracting the
+
+00:11:51.938 --> 00:11:56.618
+receipt file. Now, again, this is going
+
+00:11:54.298 --> 00:11:59.178
+to be an object of uploaded file
+
+00:11:56.618 --> 00:12:01.458
+interface and we're going to return
+
+00:11:59.178 --> 00:12:04.098
+data. Now, in here, we need to fill in
+
+00:12:01.458 --> 00:12:07.258
+our custom validations. Let's actually
+
+00:12:04.098 --> 00:12:09.138
+write down what we want to validate so
+
+00:12:07.258 --> 00:12:10.978
+that it's easier to implement. So,
+
+00:12:09.138 --> 00:12:12.939
+first, of course, we want to make sure
+
+00:12:10.978 --> 00:12:15.219
+that the file was actually uploaded
+
+00:12:12.939 --> 00:12:17.219
+successfully to the temp directory. If
+
+00:12:15.219 --> 00:12:19.299
+you need a refresher on file uploads,
+
+00:12:17.219 --> 00:12:21.979
+check the video from the second section
+
+00:12:19.299 --> 00:12:24.499
+where we go over the files super global.
+
+00:12:21.979 --> 00:12:26.739
+Slim PHP basically wraps that and
+
+00:12:24.499 --> 00:12:28.699
+implements the PSR interface so that
+
+00:12:26.739 --> 00:12:30.779
+we're not dealing with the file super
+
+00:12:28.699 --> 00:12:33.779
+global directly. Then we want to
+
+00:12:30.779 --> 00:12:37.419
+validate the maximum file size. So we
+
+00:12:33.779 --> 00:12:40.459
+need to validate the file size. We also
+
+00:12:37.419 --> 00:12:42.419
+want to validate the file name. And last
+
+00:12:40.459 --> 00:12:44.899
+but not least, we should validate the
+
+00:12:42.419 --> 00:12:46.939
+mime type and extension to ensure that
+
+00:12:44.899 --> 00:12:49.579
+the file that is being uploaded is
+
+00:12:46.939 --> 00:12:51.019
+actually one of the allowed types. So
+
+00:12:49.579 --> 00:12:53.379
+first we're going to check if the
+
+00:12:51.019 --> 00:12:55.739
+uploaded file is not null because if the
+
+00:12:53.379 --> 00:12:57.459
+receipt is not given within the data
+
+00:12:55.739 --> 00:12:59.779
+variable here, that means that maybe
+
+00:12:57.459 --> 00:13:02.579
+file was not uploaded or file was not
+
+00:12:59.779 --> 00:13:04.979
+selected or maybe file was uploaded
+
+00:13:02.579 --> 00:13:07.819
+under a different input name. So we'll
+
+00:13:04.979 --> 00:13:11.339
+check if not uploaded file, we'll throw
+
+00:13:07.819 --> 00:13:14.419
+a new validation exception. We'll pass
+
+00:13:11.339 --> 00:13:16.019
+in an array. The receipt is our key and
+
+00:13:14.419 --> 00:13:19.579
+for the error message we'll say
+
+00:13:16.019 --> 00:13:20.499
+something like, "Please select a receipt
+
+00:13:19.579 --> 00:13:23.539
+file."
+
+00:13:20.499 --> 00:13:26.219
+Then we also want to validate that there
+
+00:13:23.539 --> 00:13:29.059
+has been no upload errors, right? So we
+
+00:13:26.219 --> 00:13:31.139
+can do that by using get error from the
+
+00:13:29.059 --> 00:13:34.019
+uploaded file object. So we'll do
+
+00:13:31.139 --> 00:13:36.339
+uploaded file get error and if this
+
+00:13:34.019 --> 00:13:37.699
+doesn't equal to upload error okay,
+
+00:13:36.339 --> 00:13:39.819
+which means that the upload was
+
+00:13:37.699 --> 00:13:42.219
+successful, then we'll throw new
+
+00:13:39.819 --> 00:13:45.139
+validation exception again. And actually
+
+00:13:42.219 --> 00:13:47.739
+let's copy and paste it here and we'll
+
+00:13:45.139 --> 00:13:51.219
+change this around and say, "Failed to
+
+00:13:47.739 --> 00:13:53.299
+upload the receipt file." If we inspect
+
+00:13:51.219 --> 00:13:55.619
+the get error message here, we see that
+
+00:13:53.299 --> 00:13:57.899
+it retrieves the error associated with
+
+00:13:55.619 --> 00:14:00.859
+the uploaded file. The return value must
+
+00:13:57.899 --> 00:14:02.379
+be one of PHP's upload error constants
+
+00:14:00.859 --> 00:14:04.779
+and if the file was uploaded
+
+00:14:02.379 --> 00:14:07.419
+successfully, this method must return
+
+00:14:04.779 --> 00:14:09.419
+upload error okay. Implementations
+
+00:14:07.419 --> 00:14:12.739
+should return the value stored in the
+
+00:14:09.419 --> 00:14:14.941
+error key of the file in the files super
+
+00:14:12.739 --> 00:14:18.101
+global array. So as you can see, most of
+
+00:14:14.941 --> 00:14:20.621
+these methods return data from the files
+
+00:14:18.101 --> 00:14:22.181
+array. Now, if we inspect this constant,
+
+00:14:20.621 --> 00:14:24.941
+we see that we could use different
+
+00:14:22.181 --> 00:14:27.501
+constants to check for different types
+
+00:14:24.941 --> 00:14:29.821
+of errors if you wanted to have more
+
+00:14:27.501 --> 00:14:32.141
+specific error messages. But, for our
+
+00:14:29.821 --> 00:14:34.101
+use case, this should be good enough.
+
+00:14:32.141 --> 00:14:36.461
+And with that, I think we're done with
+
+00:14:34.101 --> 00:14:38.101
+the first validation step. Now, let's
+
+00:14:36.461 --> 00:14:40.781
+move on to the next one where we
+
+00:14:38.101 --> 00:14:43.581
+validate the file size. Please note that
+
+00:14:40.781 --> 00:14:46.141
+the server might also block uh large
+
+00:14:43.581 --> 00:14:49.221
+file uploads, but that should not be the
+
+00:14:46.141 --> 00:14:51.221
+only uh sort of validation that you can
+
+00:14:49.221 --> 00:14:53.541
+rely on. That's why we are adding an
+
+00:14:51.221 --> 00:14:56.221
+additional validation within the PHP
+
+00:14:53.541 --> 00:14:58.661
+code and not relying on the server
+
+00:14:56.221 --> 00:15:01.701
+settings. For example, if I open the
+
+00:14:58.661 --> 00:15:04.941
+Nginx config file here, I added client
+
+00:15:01.701 --> 00:15:07.741
+max body size to 20 MB to allow file
+
+00:15:04.941 --> 00:15:10.621
+uploads of up to 20 MB, and also the
+
+00:15:07.741 --> 00:15:13.741
+local INI here, I've added the upload
+
+00:15:10.621 --> 00:15:16.461
+max file size to 20 MB and post max size
+
+00:15:13.741 --> 00:15:18.701
+to 20 MB. Without these settings, if you
+
+00:15:16.461 --> 00:15:21.301
+try to upload a file that is greater
+
+00:15:18.701 --> 00:15:23.541
+than the default file size that's set on
+
+00:15:21.301 --> 00:15:26.101
+the server's default configuration
+
+00:15:23.541 --> 00:15:28.221
+files, then it will result in errors.
+
+00:15:26.101 --> 00:15:31.421
+So, that's why I've modified the Nginx
+
+00:15:28.221 --> 00:15:34.261
+configuration and also the local PHP INI
+
+00:15:31.421 --> 00:15:36.741
+file to support a little bit larger file
+
+00:15:34.261 --> 00:15:39.541
+uploads. Now, just because we have this
+
+00:15:36.741 --> 00:15:43.101
+limitation globally, meaning that we
+
+00:15:39.541 --> 00:15:45.301
+allow file uploads of up to 20 MB across
+
+00:15:43.101 --> 00:15:47.861
+our application, we may want to limit
+
+00:15:45.301 --> 00:15:50.421
+specific file uploads. So, in this case,
+
+00:15:47.861 --> 00:15:52.141
+we want to limit the receipt file. Now,
+
+00:15:50.421 --> 00:15:55.341
+to validate the file size, we need to
+
+00:15:52.141 --> 00:15:58.301
+define some sort of maximum file size,
+
+00:15:55.341 --> 00:16:00.981
+and we're going to allow files up to
+
+00:15:58.301 --> 00:16:02.661
+maybe 5 MB because I don't think
+
+00:16:00.981 --> 00:16:04.421
+receipts would be anything bigger than
+
+00:16:02.661 --> 00:16:06.901
+that. We could, of course, adjust it
+
+00:16:04.421 --> 00:16:09.861
+based on needs in future, but for now, 5
+
+00:16:06.901 --> 00:16:12.541
+MB should be enough. We can use the get
+
+00:16:09.861 --> 00:16:15.061
+size method on the uploaded file object
+
+00:16:12.541 --> 00:16:18.862
+to compare. So, we can do if uploaded
+
+00:16:15.061 --> 00:16:21.702
+file get size is greater than max file
+
+00:16:18.862 --> 00:16:23.982
+size, we'll throw the validation error.
+
+00:16:21.702 --> 00:16:25.462
+So, let's copy this, paste it here, and
+
+00:16:23.982 --> 00:16:30.102
+we'll change the error message to
+
+00:16:25.462 --> 00:16:33.062
+something like maximum allowed size is 5
+
+00:16:30.102 --> 00:16:35.982
+megabytes. Now, note that the get size
+
+00:16:33.062 --> 00:16:38.142
+returns size in bytes, and we have this
+
+00:16:35.982 --> 00:16:40.702
+in megabytes. So, we need to convert
+
+00:16:38.142 --> 00:16:43.702
+this into bytes. We can do that easily
+
+00:16:40.702 --> 00:16:45.742
+by multiplying this by 1024 to convert
+
+00:16:43.702 --> 00:16:47.382
+it to kilobytes, and multiply it again
+
+00:16:45.742 --> 00:16:49.822
+by 1024
+
+00:16:47.382 --> 00:16:51.742
+to convert it to bytes. And with that,
+
+00:16:49.822 --> 00:16:54.222
+we should be done with the second
+
+00:16:51.742 --> 00:16:56.702
+validation step. Let's move on to the
+
+00:16:54.222 --> 00:16:59.142
+third one, where we need to validate the
+
+00:16:56.702 --> 00:17:01.342
+file name. Let's store the file name in
+
+00:16:59.142 --> 00:17:04.022
+a variable, and we can get the file name
+
+00:17:01.342 --> 00:17:05.862
+by calling get client file name method.
+
+00:17:04.022 --> 00:17:08.102
+Now, as far as the validation goes, you
+
+00:17:05.862 --> 00:17:10.302
+can be as strict as you want. I
+
+00:17:08.102 --> 00:17:12.782
+personally like to be strict, and I
+
+00:17:10.302 --> 00:17:15.142
+either error out during the upload if
+
+00:17:12.782 --> 00:17:17.422
+the file name is invalid, or I sanitize
+
+00:17:15.142 --> 00:17:19.662
+the file name before saving it to
+
+00:17:17.422 --> 00:17:21.702
+storage. Since we're doing validation
+
+00:17:19.662 --> 00:17:23.942
+here, we can just throw a validation
+
+00:17:21.702 --> 00:17:26.022
+exception on invalid file name. But, if
+
+00:17:23.942 --> 00:17:28.182
+that causes a UX problem, then you can
+
+00:17:26.022 --> 00:17:30.702
+simply sanitize it and remove some
+
+00:17:28.182 --> 00:17:32.862
+special characters from it. We can use a
+
+00:17:30.702 --> 00:17:34.822
+simple regular expression to check for
+
+00:17:32.862 --> 00:17:37.382
+alphanumeric string with some special
+
+00:17:34.822 --> 00:17:39.622
+characters allowed like period, dash,
+
+00:17:37.382 --> 00:17:42.542
+and underscore. If the file validation
+
+00:17:39.622 --> 00:17:44.862
+fails, we'll again throw the validation
+
+00:17:42.542 --> 00:17:47.902
+exception here, and let's specify the
+
+00:17:44.862 --> 00:17:49.982
+error message here, invalid file name.
+
+00:17:47.902 --> 00:17:52.022
+Now, this part might be overkill here
+
+00:17:49.982 --> 00:17:54.222
+because we won't really be using the
+
+00:17:52.022 --> 00:17:56.302
+file name to store the physical file,
+
+00:17:54.222 --> 00:17:59.182
+but instead we'll be using generated
+
+00:17:56.302 --> 00:18:02.062
+unique IDs as file names. Next, we can
+
+00:17:59.182 --> 00:18:04.662
+move on to the part four here, where we
+
+00:18:02.062 --> 00:18:07.222
+need to validate the file type. And this
+
+00:18:04.662 --> 00:18:09.942
+is the fun part and the tricky one. We
+
+00:18:07.222 --> 00:18:12.982
+can get the mime type sent by the client
+
+00:18:09.942 --> 00:18:16.062
+using get client media type method. So,
+
+00:18:12.982 --> 00:18:19.862
+we can do something like if not in array
+
+00:18:16.062 --> 00:18:23.183
+uploaded file get client media type, and
+
+00:18:19.862 --> 00:18:26.063
+provide some kind of allowed mime types
+
+00:18:23.183 --> 00:18:28.303
+array here. If the given client mime
+
+00:18:26.063 --> 00:18:30.783
+type is not one of the allowed mime
+
+00:18:28.303 --> 00:18:33.583
+types, we can throw an exception. So,
+
+00:18:30.783 --> 00:18:36.463
+let's throw the exception here and we'll
+
+00:18:33.583 --> 00:18:41.183
+say something like receipt has to be
+
+00:18:36.463 --> 00:18:43.183
+either an image or a PDF document.
+
+00:18:41.183 --> 00:18:45.703
+Because I don't think we want to support
+
+00:18:43.183 --> 00:18:48.383
+any other types of receipts. For now, we
+
+00:18:45.703 --> 00:18:50.943
+can support just the receipt images or
+
+00:18:48.383 --> 00:18:53.943
+the PDF document. So, let's create this
+
+00:18:50.943 --> 00:18:59.703
+variable here and we'll set it to image
+
+00:18:53.943 --> 00:19:01.943
+JPEG, image PNG, and application PDF.
+
+00:18:59.703 --> 00:19:04.983
+Now, while this is a good option to
+
+00:19:01.943 --> 00:19:07.463
+check for mime type, notice that it's
+
+00:19:04.983 --> 00:19:09.103
+checking the client mime type, which
+
+00:19:07.463 --> 00:19:11.583
+means that since it's coming from the
+
+00:19:09.103 --> 00:19:14.463
+client side, it could be spoofed and
+
+00:19:11.583 --> 00:19:17.383
+changed. So, we cannot really rely on
+
+00:19:14.463 --> 00:19:20.703
+this value entirely. It's a good check
+
+00:19:17.383 --> 00:19:23.303
+as like a first type of check to simply
+
+00:19:20.703 --> 00:19:25.903
+error out right away if the mime type
+
+00:19:23.303 --> 00:19:27.943
+from the client doesn't match one of the
+
+00:19:25.903 --> 00:19:30.983
+available ones here. But, we need some
+
+00:19:27.943 --> 00:19:34.383
+additional checks to ensure that the
+
+00:19:30.983 --> 00:19:36.983
+mime type of the file is actually one of
+
+00:19:34.383 --> 00:19:39.183
+the allowed mime types. In fact, if we
+
+00:19:36.983 --> 00:19:41.423
+inspect this method, we see that even
+
+00:19:39.183 --> 00:19:43.503
+the documentation states not to trust
+
+00:19:41.423 --> 00:19:46.463
+the value returned by this method. A
+
+00:19:43.503 --> 00:19:48.783
+client could send a malicious media type
+
+00:19:46.463 --> 00:19:50.823
+with the intention to corrupt or hack
+
+00:19:48.783 --> 00:19:53.703
+your application. So, basically the
+
+00:19:50.823 --> 00:19:56.823
+value of this is the type key from the
+
+00:19:53.703 --> 00:19:59.503
+files array and we cannot rely on that
+
+00:19:56.823 --> 00:20:02.023
+entirely. All right, so we can add two
+
+00:19:59.503 --> 00:20:04.383
+additional checks here. One to check the
+
+00:20:02.023 --> 00:20:07.903
+extension and the other to check the
+
+00:20:04.383 --> 00:20:10.543
+mime type using PHP file info functions.
+
+00:20:07.903 --> 00:20:12.903
+If we open the PHP documentation, we see
+
+00:20:10.543 --> 00:20:15.423
+that the PHP file info functions try to
+
+00:20:12.903 --> 00:20:17.383
+guess the content type and encoding of
+
+00:20:15.423 --> 00:20:19.503
+the file. It should be installed by
+
+00:20:17.383 --> 00:20:21.623
+default, but for Windows, you might need
+
+00:20:19.503 --> 00:20:23.745
+to enable the extension if you're not
+
+00:20:21.623 --> 00:20:25.865
+using Docker and are using something
+
+00:20:23.745 --> 00:20:28.705
+like XAMPP. So, if you get errors
+
+00:20:25.865 --> 00:20:31.545
+related to file info not existing, try
+
+00:20:28.705 --> 00:20:34.305
+adding php_fileinfo.dll
+
+00:20:31.545 --> 00:20:35.865
+in the php.ini configuration file. All
+
+00:20:34.305 --> 00:20:38.985
+right, so we can either use the file
+
+00:20:35.865 --> 00:20:41.825
+info functions or we can use Finfo
+
+00:20:38.985 --> 00:20:44.145
+objects and then call the methods on it.
+
+00:20:41.825 --> 00:20:46.905
+So, let's go back to the code here and
+
+00:20:44.145 --> 00:20:50.505
+we're going to use the Finfo object, so
+
+00:20:46.905 --> 00:20:52.345
+we'll instantiate the new Finfo object
+
+00:20:50.505 --> 00:20:54.025
+here and we'll pass the flag in the
+
+00:20:52.345 --> 00:20:55.985
+constructor, which indicates the
+
+00:20:54.025 --> 00:20:57.945
+information that we need. These
+
+00:20:55.985 --> 00:20:59.745
+constants are in the documentation as
+
+00:20:57.945 --> 00:21:02.185
+well, so you can check them out, but for
+
+00:20:59.745 --> 00:21:04.345
+this check we need extension. Once we
+
+00:21:02.185 --> 00:21:06.785
+have this object, we can call the file
+
+00:21:04.345 --> 00:21:09.985
+method on it and pass the path to the
+
+00:21:06.785 --> 00:21:14.025
+file. So, we'll do extension equals file
+
+00:21:09.985 --> 00:21:17.105
+info file and pass the path to the file.
+
+00:21:14.025 --> 00:21:19.985
+So, we need tmp file path here and we
+
+00:21:17.105 --> 00:21:22.625
+can get the tmp file path from the
+
+00:21:19.985 --> 00:21:24.985
+uploaded file object. We also need to
+
+00:21:22.625 --> 00:21:27.625
+define allowed extensions the same way
+
+00:21:24.985 --> 00:21:30.865
+we defined allowed mime types in here.
+
+00:21:27.625 --> 00:21:35.665
+So, let's add allowed extensions here
+
+00:21:30.865 --> 00:21:37.865
+and we'll have PDF, PNG, JPEG and JPG.
+
+00:21:35.665 --> 00:21:40.625
+Then we can check if the given extension
+
+00:21:37.865 --> 00:21:43.625
+is part of the allowed extensions. If
+
+00:21:40.625 --> 00:21:45.745
+not, we'll throw a validation exception.
+
+00:21:43.625 --> 00:21:49.225
+So, let's throw that. Let's change the
+
+00:21:45.745 --> 00:21:55.385
+message to something like receipt has to
+
+00:21:49.225 --> 00:21:57.745
+be either PDF, PNG, JPG or JPEG. Now, if
+
+00:21:55.385 --> 00:21:59.425
+we inspect this file info extension
+
+00:21:57.745 --> 00:22:01.705
+constant here, we see that the
+
+00:21:59.425 --> 00:22:03.465
+documentation states that the three
+
+00:22:01.705 --> 00:22:05.705
+question marks will be returned for
+
+00:22:03.465 --> 00:22:07.985
+unknown types, which is good for our
+
+00:22:05.705 --> 00:22:10.625
+case because if the extension cannot be
+
+00:22:07.985 --> 00:22:12.585
+detected for whatever reason, then it
+
+00:22:10.625 --> 00:22:15.265
+will fail our validation because it's
+
+00:22:12.585 --> 00:22:17.785
+not one of the allowed extensions. We
+
+00:22:15.265 --> 00:22:21.785
+can add another validation to check the
+
+00:22:17.785 --> 00:22:23.785
+actual mime type using the Finfo object.
+
+00:22:21.785 --> 00:22:25.986
+So, in fact, before I do that, I kind of
+
+00:22:23.785 --> 00:22:28.386
+want to move this part into its own
+
+00:22:25.986 --> 00:22:30.506
+method called get extension so that we
+
+00:22:28.386 --> 00:22:32.466
+don't need to do all of this in here.
+
+00:22:30.506 --> 00:22:35.186
+So, let's remove this from here and
+
+00:22:32.466 --> 00:22:36.746
+instead of extension we'll do this get
+
+00:22:35.186 --> 00:22:39.866
+extension
+
+00:22:36.746 --> 00:22:42.346
+and we'll pass the TMP file path in
+
+00:22:39.866 --> 00:22:44.666
+here. So, we do still need the TMP file
+
+00:22:42.346 --> 00:22:47.466
+path so let's move this up here and
+
+00:22:44.666 --> 00:22:50.226
+let's take this. So, let's create this
+
+00:22:47.466 --> 00:22:53.466
+function here. Let's call this path and
+
+00:22:50.226 --> 00:22:55.626
+paste in this code and we'll simply
+
+00:22:53.466 --> 00:22:57.906
+return this this way. In fact, we can
+
+00:22:55.626 --> 00:23:00.666
+probably make this a one-liner here so
+
+00:22:57.906 --> 00:23:03.266
+we'll do something like this and that
+
+00:23:00.666 --> 00:23:06.386
+should be good. And the file method
+
+00:23:03.266 --> 00:23:09.666
+returns either string or false. So, if
+
+00:23:06.386 --> 00:23:11.866
+it returns false we can return an empty
+
+00:23:09.666 --> 00:23:14.226
+string. So, let's add a type here that
+
+00:23:11.866 --> 00:23:16.786
+it returns string. So, if for whatever
+
+00:23:14.226 --> 00:23:19.226
+reason this returns a falsy value we'll
+
+00:23:16.786 --> 00:23:21.906
+return an empty string. So, now that we
+
+00:23:19.226 --> 00:23:24.786
+have this method we can duplicate it and
+
+00:23:21.906 --> 00:23:27.426
+call it get mime type. And again, it's
+
+00:23:24.786 --> 00:23:29.546
+going to take in path as an argument and
+
+00:23:27.426 --> 00:23:31.746
+actually let's change this to strings.
+
+00:23:29.546 --> 00:23:33.946
+It should not be mixed. So, we'll change
+
+00:23:31.746 --> 00:23:35.866
+this to string and instead of passing in
+
+00:23:33.946 --> 00:23:38.706
+file info extension we'll pass in
+
+00:23:35.866 --> 00:23:42.026
+another constant here called file info
+
+00:23:38.706 --> 00:23:44.546
+mime type. Then we can do the same check
+
+00:23:42.026 --> 00:23:48.226
+in here. So, we'll do if not in array
+
+00:23:44.546 --> 00:23:50.386
+get mime type within the allowed mime
+
+00:23:48.226 --> 00:23:53.346
+types we can throw a validation
+
+00:23:50.386 --> 00:23:56.386
+exception with a message something like
+
+00:23:53.346 --> 00:23:57.986
+invalid file type. And I think this
+
+00:23:56.386 --> 00:24:00.266
+should be good enough. Now, this is
+
+00:23:57.986 --> 00:24:02.346
+probably not bulletproof but it's good
+
+00:24:00.266 --> 00:24:04.106
+enough for now. Another thing that I
+
+00:24:02.346 --> 00:24:06.026
+want you to note is that I would
+
+00:24:04.106 --> 00:24:08.666
+probably have some generic error
+
+00:24:06.026 --> 00:24:10.426
+messages in here instead of being too
+
+00:24:08.666 --> 00:24:13.146
+specific because I don't like to give
+
+00:24:10.426 --> 00:24:15.266
+away too much technical information to
+
+00:24:13.146 --> 00:24:17.306
+the user. I would probably create some
+
+00:24:15.266 --> 00:24:19.866
+sort of generic error message and then
+
+00:24:17.306 --> 00:24:21.626
+log additional information as needed.
+
+00:24:19.866 --> 00:24:24.106
+But for now I want to keep them
+
+00:24:21.626 --> 00:24:26.146
+different so that we can test each one
+
+00:24:24.106 --> 00:24:28.707
+of them in the browser. All right. So,
+
+00:24:26.146 --> 00:24:30.908
+now let's actually test this out to see
+
+00:24:28.707 --> 00:24:33.908
+if validation works. I've prepared some
+
+00:24:30.908 --> 00:24:35.947
+of the invalid file types ahead of time.
+
+00:24:33.908 --> 00:24:38.148
+So, we're going to try each one of them
+
+00:24:35.947 --> 00:24:41.307
+out. So, let's go to the browser. Let's
+
+00:24:38.148 --> 00:24:44.028
+try to upload the invalid file type. So,
+
+00:24:41.307 --> 00:24:46.467
+I'm going to upload the invalid receipt
+
+00:24:44.028 --> 00:24:49.067
+document here, which is a PDF document.
+
+00:24:46.467 --> 00:24:51.747
+So, let's upload that. Click upload, and
+
+00:24:49.067 --> 00:24:54.507
+we're getting invalid file name error,
+
+00:24:51.747 --> 00:24:56.788
+which I don't think is correct. Our file
+
+00:24:54.507 --> 00:24:58.747
+name is valid. Let's check here. Maybe
+
+00:24:56.788 --> 00:25:00.388
+my regular expression is wrong. Oh,
+
+00:24:58.747 --> 00:25:02.908
+because the file name contains the
+
+00:25:00.388 --> 00:25:05.587
+space, and I'm not allowing space here.
+
+00:25:02.908 --> 00:25:08.227
+So, let's add space. I think we should
+
+00:25:05.587 --> 00:25:10.547
+be good now. Let's try to do this again.
+
+00:25:08.227 --> 00:25:14.067
+Let's hit upload, and now we're getting
+
+00:25:10.547 --> 00:25:16.908
+receipt has to be either PDF, PNG, JPG,
+
+00:25:14.067 --> 00:25:19.707
+or JPEG. And even though our file has
+
+00:25:16.908 --> 00:25:21.668
+correct extension, the body of it or the
+
+00:25:19.707 --> 00:25:24.388
+content of it may be different. That's
+
+00:25:21.668 --> 00:25:26.947
+why we're getting this error, because
+
+00:25:24.388 --> 00:25:30.427
+essentially the extension returned by
+
+00:25:26.947 --> 00:25:32.587
+the file info is not the same extension
+
+00:25:30.427 --> 00:25:35.547
+as it is on the file. That's why it's
+
+00:25:32.587 --> 00:25:37.867
+good to use file info and not rely on
+
+00:25:35.547 --> 00:25:39.307
+the extension that comes with the file
+
+00:25:37.867 --> 00:25:41.788
+name. We could have validated the
+
+00:25:39.307 --> 00:25:43.908
+extension by extracting the extension
+
+00:25:41.788 --> 00:25:46.507
+from the file name, maybe by exploding
+
+00:25:43.908 --> 00:25:48.827
+on the dot and getting the last part of
+
+00:25:46.507 --> 00:25:51.307
+the array. But then again, that would
+
+00:25:48.827 --> 00:25:53.668
+not be the right way to validate it,
+
+00:25:51.307 --> 00:25:55.827
+because the client can change the
+
+00:25:53.668 --> 00:25:58.427
+extension the same way that I have done
+
+00:25:55.827 --> 00:26:01.148
+it for this file. Now, let's test the
+
+00:25:58.427 --> 00:26:03.347
+large file upload here. So, press that.
+
+00:26:01.148 --> 00:26:05.788
+We're getting maximum allowed size is 5
+
+00:26:03.347 --> 00:26:08.668
+MB. Let's upload unsupported
+
+00:26:05.788 --> 00:26:11.107
+extension.csv file, and we're getting
+
+00:26:08.668 --> 00:26:13.547
+receipt has to be either an image or PDF
+
+00:26:11.107 --> 00:26:16.148
+document. And this is the first check
+
+00:26:13.547 --> 00:26:18.148
+here that we have based on the client
+
+00:26:16.148 --> 00:26:20.467
+MIME type right here. So, it doesn't
+
+00:26:18.148 --> 00:26:22.467
+even get to this section here to check
+
+00:26:20.467 --> 00:26:25.067
+for the actual extension, but instead
+
+00:26:22.467 --> 00:26:27.867
+we're able to catch that early on using
+
+00:26:25.067 --> 00:26:30.067
+the client MIME type, because the file
+
+00:26:27.867 --> 00:26:32.869
+that is given is neither of these
+
+00:26:30.067 --> 00:26:34.709
+allowed MIME types. it's a CSV file.
+
+00:26:32.869 --> 00:26:36.509
+Now, I'm going to comment out this
+
+00:26:34.709 --> 00:26:39.349
+section here because this seems to be
+
+00:26:36.509 --> 00:26:41.669
+catching all the errors related to even
+
+00:26:39.349 --> 00:26:43.669
+the mime type difference. So, I'm just
+
+00:26:41.669 --> 00:26:46.549
+going to comment this out to simulate
+
+00:26:43.669 --> 00:26:49.189
+somehow where this passes and the file
+
+00:26:46.549 --> 00:26:51.589
+still has the wrong mime type to sort of
+
+00:26:49.189 --> 00:26:53.829
+test this section right here. So, let's
+
+00:26:51.589 --> 00:26:56.709
+go back to the browser. Let's select the
+
+00:26:53.829 --> 00:26:59.509
+invalid receipt image type here, which
+
+00:26:56.709 --> 00:27:01.989
+is a JPG file, which is supported by our
+
+00:26:59.509 --> 00:27:04.629
+application, but it is a file that I
+
+00:27:01.989 --> 00:27:06.629
+simply renamed, which was a text
+
+00:27:04.629 --> 00:27:08.949
+document beforehand. So, if I click on
+
+00:27:06.629 --> 00:27:11.349
+that, we see that we're getting invalid
+
+00:27:08.949 --> 00:27:14.629
+file type error, which is coming from
+
+00:27:11.349 --> 00:27:16.149
+this. If I uncomment this and I submit
+
+00:27:14.629 --> 00:27:18.429
+this, we're getting the
+
+00:27:16.149 --> 00:27:20.909
+extension-related error. Now, let's
+
+00:27:18.429 --> 00:27:23.029
+refresh the page and try to upload
+
+00:27:20.909 --> 00:27:24.909
+nothing. So, if I don't select any file
+
+00:27:23.029 --> 00:27:27.589
+and click upload, we're getting please
+
+00:27:24.909 --> 00:27:30.509
+select a receipt file, which is this
+
+00:27:27.589 --> 00:27:33.189
+section right here. The Flysystem has a
+
+00:27:30.509 --> 00:27:35.469
+built-in way to check for mime types. If
+
+00:27:33.189 --> 00:27:38.069
+you open the Flysystem documentation and
+
+00:27:35.469 --> 00:27:40.549
+search for mime here, we see that they
+
+00:27:38.069 --> 00:27:43.389
+have mime type detection section. If we
+
+00:27:40.549 --> 00:27:45.989
+click on that, we can install this
+
+00:27:43.389 --> 00:27:48.669
+composer dependency and then we can
+
+00:27:45.989 --> 00:27:51.029
+detect the mime type based on the file
+
+00:27:48.669 --> 00:27:54.789
+path and based on the content. So, let's
+
+00:27:51.029 --> 00:27:56.989
+take this and paste it in our terminal.
+
+00:27:54.789 --> 00:27:59.829
+Next, let's create the file info mime
+
+00:27:56.989 --> 00:28:02.829
+type detector objects. we'll copy this
+
+00:27:59.829 --> 00:28:05.389
+and we'll paste it somewhere here. Let's
+
+00:28:02.829 --> 00:28:08.509
+import this class and then we'll do
+
+00:28:05.389 --> 00:28:10.989
+detector detect mime type. We need to
+
+00:28:08.509 --> 00:28:12.989
+pass in the file path here and as the
+
+00:28:10.989 --> 00:28:14.909
+second argument, we can pass in the
+
+00:28:12.989 --> 00:28:17.149
+contents, which will basically try to
+
+00:28:14.909 --> 00:28:19.589
+detect the mime type from the contents
+
+00:28:17.149 --> 00:28:21.869
+and it will fall back to the extension
+
+00:28:19.589 --> 00:28:24.349
+if it cannot detect the mime type based
+
+00:28:21.869 --> 00:28:27.669
+on the content. So, we can get the file
+
+00:28:24.349 --> 00:28:30.949
+content by again using uploaded file get
+
+00:28:27.669 --> 00:28:34.910
+stream get contents and we'll set this
+
+00:28:30.949 --> 00:28:37.750
+to mime type here and let's replace this
+
+00:28:34.910 --> 00:28:40.590
+with mime type and actually let's move
+
+00:28:37.750 --> 00:28:43.390
+this detector part on the bottom here
+
+00:28:40.590 --> 00:28:45.350
+after this first part check because if
+
+00:28:43.390 --> 00:28:46.950
+this detects it on the client side
+
+00:28:45.350 --> 00:28:49.470
+that's good then we don't need to do any
+
+00:28:46.950 --> 00:28:51.430
+additional checks but if it doesn't then
+
+00:28:49.470 --> 00:28:53.750
+we'll do additional checks here and we
+
+00:28:51.430 --> 00:28:56.790
+can actually get rid of this and we can
+
+00:28:53.750 --> 00:28:59.630
+drop this custom methods here. Let's
+
+00:28:56.790 --> 00:29:01.870
+format the code and this should be good
+
+00:28:59.630 --> 00:29:05.430
+enough. Let's replace the error message
+
+00:29:01.870 --> 00:29:08.310
+with something like invalid file type.
+
+00:29:05.430 --> 00:29:10.710
+Let's go to browser. Let's try to test
+
+00:29:08.310 --> 00:29:13.310
+this out. Let's upload the invalid
+
+00:29:10.710 --> 00:29:15.830
+receipt image here. We click upload. We
+
+00:29:13.310 --> 00:29:18.550
+get invalid file type. Let's upload
+
+00:29:15.830 --> 00:29:21.070
+invalid PDF here. We get the same
+
+00:29:18.550 --> 00:29:23.550
+invalid file type error. Let's upload
+
+00:29:21.070 --> 00:29:26.510
+large file. That still works. Let's
+
+00:29:23.550 --> 00:29:29.110
+upload unsupported extension and that
+
+00:29:26.510 --> 00:29:31.270
+works from the client side detection and
+
+00:29:29.110 --> 00:29:34.870
+I think we're good to go. If I select
+
+00:29:31.270 --> 00:29:37.030
+valid receipt PDF and click upload, I
+
+00:29:34.870 --> 00:29:39.110
+think we may have a bug here. Let's go
+
+00:29:37.030 --> 00:29:41.150
+back. Yeah, so we were doing allowed
+
+00:29:39.110 --> 00:29:43.150
+extensions check instead of allowed mime
+
+00:29:41.150 --> 00:29:45.390
+types. So I need to replace this with
+
+00:29:43.150 --> 00:29:48.110
+this and get rid of that. That's a funny
+
+00:29:45.390 --> 00:29:49.950
+little bug. We need to retest this whole
+
+00:29:48.110 --> 00:29:52.790
+thing. So let's try it again. We're
+
+00:29:49.950 --> 00:29:54.790
+going to upload invalid PDF. That works.
+
+00:29:52.790 --> 00:29:57.750
+Let's try to upload unsupported
+
+00:29:54.790 --> 00:30:00.830
+extension. That works. Let's try invalid
+
+00:29:57.750 --> 00:30:04.150
+image. That works. Let's try large file.
+
+00:30:00.830 --> 00:30:07.710
+That works and now let's try the valid
+
+00:30:04.150 --> 00:30:09.990
+PDF and now it works. So as you can see
+
+00:30:07.710 --> 00:30:12.590
+we learned how to do the proper
+
+00:30:09.990 --> 00:30:15.030
+validation without using the package and
+
+00:30:12.590 --> 00:30:17.270
+then how to do the validation using the
+
+00:30:15.030 --> 00:30:19.110
+fly system package. As you can see it
+
+00:30:17.270 --> 00:30:21.910
+has multiple methods here that you can
+
+00:30:19.110 --> 00:30:24.270
+use from buffer, from file and so on.
+
+00:30:21.910 --> 00:30:27.230
+But anyways, now you know how to do it
+
+00:30:24.270 --> 00:30:29.910
+both ways. All right, so I think now we
+
+00:30:27.230 --> 00:30:32.270
+should be good with our validation. We
+
+00:30:29.910 --> 00:30:34.790
+can actually close this down and we can
+
+00:30:32.270 --> 00:30:37.392
+go back to the controller and let's now
+
+00:30:34.790 --> 00:30:39.752
+create the receipt entity record, and
+
+00:30:37.392 --> 00:30:42.072
+also let's generate the proper file name
+
+00:30:39.752 --> 00:30:44.472
+because storing the original file name
+
+00:30:42.072 --> 00:30:46.752
+is not recommended for various reasons.
+
+00:30:44.472 --> 00:30:49.351
+One of them being that it can conflict
+
+00:30:46.752 --> 00:30:51.152
+and override files with the same names.
+
+00:30:49.351 --> 00:30:52.832
+So, the first thing that we need to do
+
+00:30:51.152 --> 00:30:55.552
+is that we actually need to get the
+
+00:30:52.832 --> 00:30:58.072
+transaction entity from the transaction
+
+00:30:55.552 --> 00:31:00.072
+ID that we get as part of the route
+
+00:30:58.072 --> 00:31:01.992
+argument. We can actually do something
+
+00:31:00.072 --> 00:31:03.952
+similar to what we did in our
+
+00:31:01.992 --> 00:31:07.192
+transaction controller. If we scroll
+
+00:31:03.952 --> 00:31:09.712
+down here within the update method,
+
+00:31:07.192 --> 00:31:11.472
+we're getting the transaction this way,
+
+00:31:09.712 --> 00:31:14.312
+and if the transaction entity doesn't
+
+00:31:11.472 --> 00:31:16.832
+exist, then we respond with a 404. So,
+
+00:31:14.312 --> 00:31:19.312
+we can actually copy this and paste it
+
+00:31:16.832 --> 00:31:21.952
+here to do the same thing. Let's replace
+
+00:31:19.312 --> 00:31:23.912
+this with args, and this should be good.
+
+00:31:21.952 --> 00:31:26.032
+Now that we have the transaction entity,
+
+00:31:23.912 --> 00:31:29.112
+we can pass that as an argument to a
+
+00:31:26.032 --> 00:31:31.472
+method to create the receipt entity. We
+
+00:31:29.112 --> 00:31:34.032
+can create something like a receipt
+
+00:31:31.472 --> 00:31:35.592
+service to create the receipt entity.
+
+00:31:34.032 --> 00:31:37.832
+So, we can do something like this:
+
+00:31:35.592 --> 00:31:40.471
+receipt service,
+
+00:31:37.832 --> 00:31:43.152
+create, and pass the transaction as an
+
+00:31:40.471 --> 00:31:45.432
+argument, and also pass the file name as
+
+00:31:43.152 --> 00:31:48.632
+another argument. And this is the client
+
+00:31:45.432 --> 00:31:50.231
+original file name. Let's inject the
+
+00:31:48.632 --> 00:31:53.832
+receipt service here. So, we'll do
+
+00:31:50.231 --> 00:31:56.192
+private read only receipt service. We'll
+
+00:31:53.832 --> 00:31:59.072
+need to create this service class. We'll
+
+00:31:56.192 --> 00:32:01.512
+put it within the services namespace,
+
+00:31:59.072 --> 00:32:03.512
+and this is going to have the create
+
+00:32:01.512 --> 00:32:06.632
+method. So, let's add that, and it's
+
+00:32:03.512 --> 00:32:09.112
+going to return a receipt entity. Then
+
+00:32:06.632 --> 00:32:12.392
+we need to create the new receipt entity
+
+00:32:09.112 --> 00:32:15.112
+in here. Let's set the transaction
+
+00:32:12.392 --> 00:32:17.392
+this way. We also need to set the file
+
+00:32:15.112 --> 00:32:19.792
+name this way. And actually, let's be
+
+00:32:17.392 --> 00:32:23.632
+consistent and keep these lowercase
+
+00:32:19.792 --> 00:32:26.752
+here, and also within here. Let's do it
+
+00:32:23.632 --> 00:32:30.632
+this way, and let's continue. Next, we
+
+00:32:26.752 --> 00:32:32.231
+need to set the created at to new date
+
+00:32:30.632 --> 00:32:34.471
+time. And I think that's it. We don't
+
+00:32:32.231 --> 00:32:36.992
+have any more setters. Yeah. And then we
+
+00:32:34.471 --> 00:32:39.393
+need to persist and flash the entity
+
+00:32:36.992 --> 00:32:41.593
+manager. So, we need to inject the
+
+00:32:39.393 --> 00:32:45.513
+entity manager here. So, we'll do
+
+00:32:41.593 --> 00:32:49.993
+private read-only entity manager entity
+
+00:32:45.513 --> 00:32:51.553
+manager and this entity manager persist
+
+00:32:49.993 --> 00:32:55.513
+receipt
+
+00:32:51.553 --> 00:32:57.473
+and this entity manager flush and return
+
+00:32:55.513 --> 00:32:59.473
+receipt. All right, so now that we have
+
+00:32:57.473 --> 00:33:02.153
+the receipt service, we need to figure
+
+00:32:59.473 --> 00:33:04.673
+out uh how to generate the file name. In
+
+00:33:02.153 --> 00:33:07.033
+fact, let's move this down after the
+
+00:33:04.673 --> 00:33:09.033
+file upload here. So, first we'll upload
+
+00:33:07.033 --> 00:33:11.393
+the file and then we'll create the
+
+00:33:09.033 --> 00:33:13.513
+record in the database. Now, as far as
+
+00:33:11.393 --> 00:33:16.913
+the file name goes, some like to use
+
+00:33:13.513 --> 00:33:19.553
+UUIDs and some prefer to use hashes and
+
+00:33:16.913 --> 00:33:22.193
+some have other strategies of generating
+
+00:33:19.553 --> 00:33:24.913
+unique IDs. We could also use a
+
+00:33:22.193 --> 00:33:28.113
+randomizer class which was introduced in
+
+00:33:24.913 --> 00:33:30.833
+PHP 8.2, but we haven't upgraded to PHP
+
+00:33:28.113 --> 00:33:32.833
+8.2 yet, which we'll do soon. I first
+
+00:33:30.833 --> 00:33:34.473
+want to write some more code so that
+
+00:33:32.833 --> 00:33:36.673
+when we upgrade, we can follow the
+
+00:33:34.473 --> 00:33:39.513
+upgrade guide together to show you the
+
+00:33:36.673 --> 00:33:42.233
+usual process of upgrading versions. So,
+
+00:33:39.513 --> 00:33:44.753
+instead, we're going to use a a function
+
+00:33:42.233 --> 00:33:47.113
+called random bytes, which will generate
+
+00:33:44.753 --> 00:33:49.953
+cryptographically secure pseudo-random
+
+00:33:47.113 --> 00:33:52.953
+bytes for the given length. So, we can
+
+00:33:49.953 --> 00:33:56.593
+do something like random file name
+
+00:33:52.953 --> 00:33:59.673
+equals random bytes and then we'll need
+
+00:33:56.593 --> 00:34:02.233
+to use bin2hex function to convert
+
+00:33:59.673 --> 00:34:05.353
+binary to hex. Then, we can use this
+
+00:34:02.233 --> 00:34:08.833
+random file name to upload the file. So,
+
+00:34:05.353 --> 00:34:11.713
+we'll actually move this right here and
+
+00:34:08.833 --> 00:34:13.873
+let's pass this instead of the file name
+
+00:34:11.713 --> 00:34:15.793
+there and that should be good. Let's
+
+00:34:13.873 --> 00:34:17.713
+test this out now. Actually, before we
+
+00:34:15.793 --> 00:34:19.633
+test this out, uh we're getting a
+
+00:34:17.713 --> 00:34:21.753
+highlighting here. Oh, I think we didn't
+
+00:34:19.633 --> 00:34:25.233
+inject the transaction service. So,
+
+00:34:21.753 --> 00:34:28.073
+let's do private read-only transaction
+
+00:34:25.233 --> 00:34:30.353
+service transaction service and this
+
+00:34:28.073 --> 00:34:32.353
+should be good enough. Uh now, let's
+
+00:34:30.353 --> 00:34:34.793
+open the project file here and let's
+
+00:34:32.353 --> 00:34:36.553
+keep an eye on the storage receipts
+
+00:34:34.793 --> 00:34:38.713
+directory so that we can see the new
+
+00:34:36.553 --> 00:34:41.514
+file. Let's go back to the browser.
+
+00:34:38.713 --> 00:34:43.834
+Let's try to upload here. Let's select
+
+00:34:41.514 --> 00:34:48.314
+receipt, click upload. Let's go back
+
+00:34:43.834 --> 00:34:51.114
+here and it did not work. Are we getting
+
+00:34:48.314 --> 00:34:53.794
+a 500 error here? Let's inspect element,
+
+00:34:51.114 --> 00:34:55.594
+click upload. Yeah, we're getting 500.
+
+00:34:53.794 --> 00:34:57.674
+We don't see anything in response. This
+
+00:34:55.594 --> 00:35:00.474
+would probably go in the logs, but if
+
+00:34:57.674 --> 00:35:02.474
+you want to see it in the browser uh
+
+00:35:00.474 --> 00:35:04.074
+when you inspect element, uh I'll show
+
+00:35:02.474 --> 00:35:06.754
+you a trick that you can do that. So,
+
+00:35:04.074 --> 00:35:10.074
+you can go to the Ajax call that we're
+
+00:35:06.754 --> 00:35:12.034
+making and simply parse the response to
+
+00:35:10.074 --> 00:35:14.754
+JSON or to text or something like that.
+
+00:35:12.034 --> 00:35:18.354
+So, we'll do response JSON. Let's go
+
+00:35:14.754 --> 00:35:21.234
+back. Let's try to upload the file now
+
+00:35:18.354 --> 00:35:23.394
+and we're getting 500 and now we can see
+
+00:35:21.234 --> 00:35:25.834
+the actual error. So, the error states
+
+00:35:23.394 --> 00:35:28.794
+that call to a member function get file
+
+00:35:25.834 --> 00:35:31.234
+name on array receipt controller line
+
+00:35:28.794 --> 00:35:34.234
+32. So, let's go back to the receipt
+
+00:35:31.234 --> 00:35:36.274
+controller. Line 32 is this. Oh, yeah,
+
+00:35:34.234 --> 00:35:39.554
+that's right because this is returning
+
+00:35:36.274 --> 00:35:42.154
+an array and we need to get the actual
+
+00:35:39.554 --> 00:35:44.034
+file by accessing the receipt. And I
+
+00:35:42.154 --> 00:35:46.674
+think this should work. Let's click
+
+00:35:44.034 --> 00:35:48.834
+upload now and seems like that worked.
+
+00:35:46.674 --> 00:35:51.154
+We're getting 200. Let's check the
+
+00:35:48.834 --> 00:35:53.594
+storage and sure enough we see the new
+
+00:35:51.154 --> 00:35:55.994
+file that was uploaded with a random
+
+00:35:53.594 --> 00:35:58.434
+name. Notice that it has no extension,
+
+00:35:55.994 --> 00:36:00.234
+which is fine. We can add the extension
+
+00:35:58.434 --> 00:36:02.234
+when we're downloading the file or
+
+00:36:00.234 --> 00:36:03.954
+whenever we're loading it. If we are
+
+00:36:02.234 --> 00:36:06.674
+going to need the extension on the files
+
+00:36:03.954 --> 00:36:08.354
+later, maybe we'll circle back and we'll
+
+00:36:06.674 --> 00:36:10.194
+add it, but for now I don't think we
+
+00:36:08.354 --> 00:36:12.394
+need to add the extension to the actual
+
+00:36:10.194 --> 00:36:15.074
+files that are stored in the storage.
+
+00:36:12.394 --> 00:36:17.194
+Let's also check the database here and
+
+00:36:15.074 --> 00:36:19.234
+we see that the receipt record was
+
+00:36:17.194 --> 00:36:20.834
+created. Now, there is an issue here
+
+00:36:19.234 --> 00:36:22.834
+actually because we're storing the
+
+00:36:20.834 --> 00:36:25.354
+original file name, but we're not
+
+00:36:22.834 --> 00:36:28.194
+storing the actual name of the physical
+
+00:36:25.354 --> 00:36:30.314
+file that was uploaded in the storage.
+
+00:36:28.194 --> 00:36:32.754
+So, we have no way of loading it or
+
+00:36:30.314 --> 00:36:34.714
+downloading it later on. So, in addition
+
+00:36:32.754 --> 00:36:36.954
+to storing the original file name here,
+
+00:36:34.714 --> 00:36:39.234
+which we can use for display, we also
+
+00:36:36.954 --> 00:36:41.154
+need to store this random file name that
+
+00:36:39.234 --> 00:36:42.994
+was generated. You can also store some
+
+00:36:41.154 --> 00:36:45.276
+additional information if you want to
+
+00:36:42.994 --> 00:36:47.116
+like mime type, extension, file size,
+
+00:36:45.276 --> 00:36:49.036
+and so on, but I don't think we'll need
+
+00:36:47.116 --> 00:36:51.436
+those. If we do, we'll add them later
+
+00:36:49.036 --> 00:36:53.676
+on. Now, to add additional columns, we
+
+00:36:51.436 --> 00:36:56.036
+have to modify the entity and then run
+
+00:36:53.676 --> 00:36:59.196
+the diff command to generate the proper
+
+00:36:56.036 --> 00:37:01.516
+migration. So, let's open the receipt
+
+00:36:59.196 --> 00:37:03.156
+entity. And in addition to file name,
+
+00:37:01.516 --> 00:37:05.636
+then maybe we'll add another property
+
+00:37:03.156 --> 00:37:08.796
+here called something like storage file
+
+00:37:05.636 --> 00:37:10.956
+name. So, we'll do storage file name. In
+
+00:37:08.796 --> 00:37:14.156
+fact, why don't we change this file _
+
+00:37:10.956 --> 00:37:16.796
+name to just file name without _ so that
+
+00:37:14.156 --> 00:37:19.276
+we are consistent with not capitalizing
+
+00:37:16.796 --> 00:37:21.076
+the N and keeping the file name as one
+
+00:37:19.276 --> 00:37:23.316
+word. Let's generate the getter and
+
+00:37:21.076 --> 00:37:26.916
+setters here for the storage file name.
+
+00:37:23.316 --> 00:37:29.636
+This will return receipt and will return
+
+00:37:26.916 --> 00:37:31.716
+this here. And also, let's adjust the
+
+00:37:29.636 --> 00:37:34.396
+getter and setter for the file name
+
+00:37:31.716 --> 00:37:36.796
+because this will be file name and this
+
+00:37:34.396 --> 00:37:39.716
+will be file name, file name, file name,
+
+00:37:36.796 --> 00:37:41.436
+and let's change this to file name this
+
+00:37:39.716 --> 00:37:43.396
+way and this way. I don't think we use
+
+00:37:41.436 --> 00:37:45.796
+this anywhere. And we use this in one
+
+00:37:43.396 --> 00:37:48.476
+place here, so we'll change this here.
+
+00:37:45.796 --> 00:37:50.756
+And we'll also set the storage file name
+
+00:37:48.476 --> 00:37:53.236
+and we'll need to pass the storage file
+
+00:37:50.756 --> 00:37:57.196
+name as another argument here. So, we'll
+
+00:37:53.236 --> 00:37:59.076
+do string storage file name. And I don't
+
+00:37:57.196 --> 00:38:01.476
+know why this is nullable. This should
+
+00:37:59.076 --> 00:38:04.396
+not be. I think this was auto generated.
+
+00:38:01.476 --> 00:38:07.156
+Let's go back here and we'll pass the
+
+00:38:04.396 --> 00:38:09.196
+random file name here. All right, so now
+
+00:38:07.156 --> 00:38:11.276
+for this actually to work, we need to
+
+00:38:09.196 --> 00:38:13.316
+generate the migration and run it to
+
+00:38:11.276 --> 00:38:17.196
+update the database schema. So, let's
+
+00:38:13.316 --> 00:38:20.516
+open the terminal and run PHP Exp News
+
+00:38:17.196 --> 00:38:23.396
+diff. This generated a migration. Let's
+
+00:38:20.516 --> 00:38:25.356
+open the migration and review the SQL
+
+00:38:23.396 --> 00:38:27.116
+that it has generated. So, it's altering
+
+00:38:25.356 --> 00:38:29.356
+the receipts table. It's adding the
+
+00:38:27.116 --> 00:38:32.676
+storage file name. And it's also
+
+00:38:29.356 --> 00:38:35.396
+changing the file _ name to file name,
+
+00:38:32.676 --> 00:38:37.916
+which is correct. And for the down
+
+00:38:35.396 --> 00:38:41.236
+method, it's also altering the receipts
+
+00:38:37.916 --> 00:38:43.276
+table. It's adding file _ name. So, no,
+
+00:38:41.236 --> 00:38:47.317
+it should not be adding. This should be
+
+00:38:43.276 --> 00:38:49.237
+changing file name to file _ name. And
+
+00:38:47.317 --> 00:38:51.237
+then it should be dropping the storage
+
+00:38:49.237 --> 00:38:53.037
+file name, so we can get rid of that.
+
+00:38:51.237 --> 00:38:55.237
+That's why it's always good to inspect
+
+00:38:53.037 --> 00:38:57.557
+the auto-generated migrations and adjust
+
+00:38:55.237 --> 00:39:00.477
+them to our needs. All right, let's
+
+00:38:57.557 --> 00:39:04.237
+migrate. So, we'll do PHP Xpennies
+
+00:39:00.477 --> 00:39:06.117
+migrate. Let's inspect the database. And
+
+00:39:04.237 --> 00:39:08.197
+it seems like that worked. It renamed
+
+00:39:06.117 --> 00:39:10.037
+the file name to this, and it added
+
+00:39:08.197 --> 00:39:12.317
+storage file name at the end. Let's
+
+00:39:10.037 --> 00:39:15.397
+actually fix that and add the storage
+
+00:39:12.317 --> 00:39:18.277
+file name after the file name. So, we'll
+
+00:39:15.397 --> 00:39:20.957
+revert the migration by doing Xpennies
+
+00:39:18.277 --> 00:39:23.877
+migrate prev. This rolled back that
+
+00:39:20.957 --> 00:39:26.437
+migration. If we refresh, we're back to
+
+00:39:23.877 --> 00:39:30.717
+file underscore name. Let's adjust this
+
+00:39:26.437 --> 00:39:33.677
+migration now, and we'll say to add this
+
+00:39:30.717 --> 00:39:35.997
+after file underscore name. Let's run
+
+00:39:33.677 --> 00:39:38.997
+the migrations now. It says unknown
+
+00:39:35.997 --> 00:39:40.437
+column file underscore name. Maybe this
+
+00:39:38.997 --> 00:39:42.957
+has to be file name because we're
+
+00:39:40.437 --> 00:39:46.317
+changing it right here. Let's try it
+
+00:39:42.957 --> 00:39:48.837
+again. And that worked. Let's refresh
+
+00:39:46.317 --> 00:39:50.797
+the table here, and it seems like that
+
+00:39:48.837 --> 00:39:53.517
+has worked. So, let's close the
+
+00:39:50.797 --> 00:39:56.117
+terminal. Let's try to re-upload the
+
+00:39:53.517 --> 00:39:58.317
+file here. That works. The file was
+
+00:39:56.117 --> 00:40:00.557
+created within the storage. Let's
+
+00:39:58.317 --> 00:40:02.957
+refresh the table. And as you can see, a
+
+00:40:00.557 --> 00:40:04.997
+new receipt record was created with the
+
+00:40:02.957 --> 00:40:06.677
+correct storage file name. All right, so
+
+00:40:04.997 --> 00:40:08.557
+I think we're good here. We could clean
+
+00:40:06.677 --> 00:40:11.317
+this up a little bit and move the file
+
+00:40:08.557 --> 00:40:13.437
+upload part somewhere else, like in its
+
+00:40:11.317 --> 00:40:15.717
+own service, maybe. But I'm going to
+
+00:40:13.437 --> 00:40:17.677
+leave that for you to do as an exercise
+
+00:40:15.717 --> 00:40:19.637
+if you're up for it. So, thank you so
+
+00:40:17.677 --> 00:40:21.357
+much for watching. Pump the likes if you
+
+00:40:19.637 --> 00:40:23.357
+enjoy my videos, and subscribe to the
+
+00:40:21.357 --> 00:40:25.037
+channel if you haven't already done so.
+
+00:40:23.357 --> 00:40:27.597
+Thanks again, and I'll see you in the
+
+00:40:25.037 --> 00:40:27.597
+next one.

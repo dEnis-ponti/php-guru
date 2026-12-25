@@ -1,0 +1,1084 @@
+WEBVTT
+
+00:00:00.760 --> 00:00:05.200
+[Music]
+
+00:00:05.359 --> 00:00:09.360
+at some point you will need to work with
+
+00:00:07.120 --> 00:00:11.040
+forms in php or you might need to make
+
+00:00:09.360 --> 00:00:11.840
+other types of requests to your
+
+00:00:11.040 --> 00:00:14.240
+application
+
+00:00:11.840 --> 00:00:16.720
+these requests can come from javascript
+
+00:00:14.240 --> 00:00:18.400
+third-party apis mobile apps and so on
+
+00:00:16.720 --> 00:00:19.920
+in addition to the web forms
+
+00:00:18.400 --> 00:00:21.680
+right now based on the routing that
+
+00:00:19.920 --> 00:00:23.920
+we've set up in the previous lesson
+
+00:00:21.680 --> 00:00:25.760
+we technically only support get requests
+
+00:00:23.920 --> 00:00:27.599
+but what if we wanted to make a post
+
+00:00:25.760 --> 00:00:29.439
+request and access the data that's
+
+00:00:27.599 --> 00:00:30.880
+passed in within the request body
+
+00:00:29.439 --> 00:00:32.800
+before we get started please hit the
+
+00:00:30.880 --> 00:00:34.320
+like button if you enjoy my content and
+
+00:00:32.800 --> 00:00:35.920
+if you're new to the channel please
+
+00:00:34.320 --> 00:00:36.640
+subscribe so you don't miss any of the
+
+00:00:35.920 --> 00:00:38.399
+new videos
+
+00:00:36.640 --> 00:00:40.480
+you probably already know what get and
+
+00:00:38.399 --> 00:00:42.559
+post requests are when you visit a page
+
+00:00:40.480 --> 00:00:43.200
+like this home page on the localhost for
+
+00:00:42.559 --> 00:00:45.200
+example
+
+00:00:43.200 --> 00:00:46.800
+it makes a get request the data that's
+
+00:00:45.200 --> 00:00:48.800
+passed in with the get request
+
+00:00:46.800 --> 00:00:50.000
+is appended in the query string so if
+
+00:00:48.800 --> 00:00:51.840
+you go to google and search for
+
+00:00:50.000 --> 00:00:53.760
+something it will make a get request and
+
+00:00:51.840 --> 00:00:55.840
+append the search query along with other
+
+00:00:53.760 --> 00:00:57.680
+parameters in the query string so you
+
+00:00:55.840 --> 00:00:58.000
+will see them in the url you could of
+
+00:00:57.680 --> 00:00:59.760
+course
+
+00:00:58.000 --> 00:01:01.760
+change it right and you could also add
+
+00:00:59.760 --> 00:01:03.600
+more data or remove the data from the
+
+00:01:01.760 --> 00:01:04.720
+query string for example we could add in
+
+00:01:03.600 --> 00:01:06.320
+some full bar here
+
+00:01:04.720 --> 00:01:08.320
+now let's inspect the request let's
+
+00:01:06.320 --> 00:01:10.240
+refresh the page and if we inspect the
+
+00:01:08.320 --> 00:01:12.000
+request we see that request method is
+
+00:01:10.240 --> 00:01:13.920
+set to get and if we scroll all the way
+
+00:01:12.000 --> 00:01:15.920
+down we see that foo is set within the
+
+00:01:13.920 --> 00:01:18.080
+query string parameters with the value
+
+00:01:15.920 --> 00:01:20.720
+of bar we can add more values here
+
+00:01:18.080 --> 00:01:21.439
+something like amount equals to 10 and
+
+00:01:20.720 --> 00:01:23.360
+hit enter
+
+00:01:21.439 --> 00:01:24.799
+we inspect the request and we see the
+
+00:01:23.360 --> 00:01:26.000
+amount within the query string
+
+00:01:24.799 --> 00:01:27.759
+parameters so you would
+
+00:01:26.000 --> 00:01:29.680
+use the get request whenever you're
+
+00:01:27.759 --> 00:01:31.600
+retrieving the data or whenever you're
+
+00:01:29.680 --> 00:01:32.720
+viewing something so it's mainly meant
+
+00:01:31.600 --> 00:01:34.799
+for data fetching
+
+00:01:32.720 --> 00:01:36.000
+however if you need to store data or
+
+00:01:34.799 --> 00:01:37.759
+make changes to it
+
+00:01:36.000 --> 00:01:40.079
+then get requests should not really be
+
+00:01:37.759 --> 00:01:42.320
+used instead you would use post request
+
+00:01:40.079 --> 00:01:44.479
+in the case of post request the data is
+
+00:01:42.320 --> 00:01:46.560
+not appended in the query string but
+
+00:01:44.479 --> 00:01:48.799
+instead it's submitted within the body
+
+00:01:46.560 --> 00:01:51.119
+of the http request so it's hidden from
+
+00:01:48.799 --> 00:01:53.280
+the url but can still be accessed when
+
+00:01:51.119 --> 00:01:55.200
+inspecting the request just like we did
+
+00:01:53.280 --> 00:01:56.640
+right here to give you a few examples if
+
+00:01:55.200 --> 00:01:58.479
+you were submitting a form that
+
+00:01:56.640 --> 00:02:00.880
+performed some sort of searching or
+
+00:01:58.479 --> 00:02:03.280
+sorting to fetch some data you would use
+
+00:02:00.880 --> 00:02:03.920
+getrequest user also could bookmark the
+
+00:02:03.280 --> 00:02:06.240
+url
+
+00:02:03.920 --> 00:02:07.840
+and then visit it at later time and the
+
+00:02:06.240 --> 00:02:09.679
+search and sorting fields would be
+
+00:02:07.840 --> 00:02:12.160
+applied if you were retrieving user
+
+00:02:09.679 --> 00:02:14.319
+information by user id or the invoice
+
+00:02:12.160 --> 00:02:16.319
+information by invoice id then you would
+
+00:02:14.319 --> 00:02:18.160
+probably use get request as well however
+
+00:02:16.319 --> 00:02:20.480
+if you were making a request to log the
+
+00:02:18.160 --> 00:02:22.160
+user in or charge user's credit card to
+
+00:02:20.480 --> 00:02:22.480
+make a purchase for example then you
+
+00:02:22.160 --> 00:02:24.480
+would
+
+00:02:22.480 --> 00:02:26.560
+use the post request instead of the get
+
+00:02:24.480 --> 00:02:28.319
+request so how can we access the data
+
+00:02:26.560 --> 00:02:30.800
+that's passed in within this query
+
+00:02:28.319 --> 00:02:32.319
+string or within the request body if
+
+00:02:30.800 --> 00:02:34.400
+we're making a post request
+
+00:02:32.319 --> 00:02:36.959
+we can use the super global's get and
+
+00:02:34.400 --> 00:02:38.959
+post in php to access these data let's
+
+00:02:36.959 --> 00:02:41.599
+switch over to the home class here
+
+00:02:38.959 --> 00:02:43.280
+and simply var dump the get super global
+
+00:02:41.599 --> 00:02:45.200
+and then we can also var dump
+
+00:02:43.280 --> 00:02:47.120
+the post super global let's add some
+
+00:02:45.200 --> 00:02:48.800
+pre-tags here so that it looks nice and
+
+00:02:47.120 --> 00:02:50.640
+pretty and let's refresh the page
+
+00:02:48.800 --> 00:02:52.480
+as you can see the post super global is
+
+00:02:50.640 --> 00:02:54.400
+empty because we are not making a post
+
+00:02:52.480 --> 00:02:56.160
+request we are making a get request and
+
+00:02:54.400 --> 00:02:56.959
+the data from the query string within
+
+00:02:56.160 --> 00:02:59.440
+the url
+
+00:02:56.959 --> 00:03:01.280
+is available as an associative array
+
+00:02:59.440 --> 00:03:02.159
+within the get super global let's create
+
+00:03:01.280 --> 00:03:04.159
+a simple form
+
+00:03:02.159 --> 00:03:06.159
+and make a post request so that we can
+
+00:03:04.159 --> 00:03:07.760
+actually see the data within the post
+
+00:03:06.159 --> 00:03:09.760
+super global as well instead of
+
+00:03:07.760 --> 00:03:10.640
+returning this home string here we can
+
+00:03:09.760 --> 00:03:12.959
+simply return
+
+00:03:10.640 --> 00:03:14.640
+some kind of form with the label for the
+
+00:03:12.959 --> 00:03:17.599
+amount and an input type
+
+00:03:14.640 --> 00:03:18.400
+text with the name of amount and we can
+
+00:03:17.599 --> 00:03:20.720
+specify
+
+00:03:18.400 --> 00:03:22.480
+the method to be post because if we
+
+00:03:20.720 --> 00:03:24.480
+don't specify the method it will submit
+
+00:03:22.480 --> 00:03:26.480
+it as a get request but if we specify
+
+00:03:24.480 --> 00:03:28.239
+the method as post then it will submit
+
+00:03:26.480 --> 00:03:29.920
+it as a post request now we could also
+
+00:03:28.239 --> 00:03:31.680
+specify the action so in this case we
+
+00:03:29.920 --> 00:03:33.280
+can set it to the home page for now
+
+00:03:31.680 --> 00:03:34.159
+let's actually get rid of the query
+
+00:03:33.280 --> 00:03:36.640
+string from here
+
+00:03:34.159 --> 00:03:37.920
+and refresh the page and let's enter 100
+
+00:03:36.640 --> 00:03:39.760
+in the amount field and press
+
+00:03:37.920 --> 00:03:41.200
+enter and as you can see that amount is
+
+00:03:39.760 --> 00:03:43.200
+available within the
+
+00:03:41.200 --> 00:03:44.720
+super global and not within the get now
+
+00:03:43.200 --> 00:03:46.080
+even though we're submitting a post
+
+00:03:44.720 --> 00:03:48.000
+request here we can still
+
+00:03:46.080 --> 00:03:50.239
+have get parameters meaning that you can
+
+00:03:48.000 --> 00:03:52.000
+still have data within the query string
+
+00:03:50.239 --> 00:03:54.239
+so we could simply pass in some data
+
+00:03:52.000 --> 00:03:56.080
+here via the query string by appending
+
+00:03:54.239 --> 00:03:58.799
+it to the url so we can say
+
+00:03:56.080 --> 00:03:59.280
+who equals to bar and let's refresh the
+
+00:03:58.799 --> 00:04:01.519
+page
+
+00:03:59.280 --> 00:04:02.560
+and let's resubmit the form hit enter
+
+00:04:01.519 --> 00:04:05.120
+and as you can see
+
+00:04:02.560 --> 00:04:06.959
+now we have both get and post super
+
+00:04:05.120 --> 00:04:08.799
+globals populated with the data
+
+00:04:06.959 --> 00:04:10.959
+if we inspect the request here and
+
+00:04:08.799 --> 00:04:12.480
+scroll all the way down we see that full
+
+00:04:10.959 --> 00:04:14.879
+bar is within the query string
+
+00:04:12.480 --> 00:04:16.880
+parameters and amount 100 is within the
+
+00:04:14.879 --> 00:04:18.479
+form data now let me show you one thing
+
+00:04:16.880 --> 00:04:20.560
+here that you should be aware of let's
+
+00:04:18.479 --> 00:04:21.280
+say that we were passing in a value for
+
+00:04:20.560 --> 00:04:23.520
+the amount
+
+00:04:21.280 --> 00:04:26.160
+field through a query string as well so
+
+00:04:23.520 --> 00:04:27.360
+let's say we set this to 250 let's
+
+00:04:26.160 --> 00:04:29.680
+resubmit the form
+
+00:04:27.360 --> 00:04:31.759
+and sure enough now amount is submitted
+
+00:04:29.680 --> 00:04:34.160
+within the get request as well with the
+
+00:04:31.759 --> 00:04:36.320
+value of 250 and it's also submitted
+
+00:04:34.160 --> 00:04:38.160
+within the post request with a value of
+
+00:04:36.320 --> 00:04:38.720
+100 because that's what we entered in
+
+00:04:38.160 --> 00:04:40.960
+the field
+
+00:04:38.720 --> 00:04:42.000
+now this is not really a problem because
+
+00:04:40.960 --> 00:04:44.320
+the amount field
+
+00:04:42.000 --> 00:04:46.000
+exists in both get and post even though
+
+00:04:44.320 --> 00:04:47.520
+they have different values you would
+
+00:04:46.000 --> 00:04:49.520
+probably use the one from the post
+
+00:04:47.520 --> 00:04:51.600
+request and it's not conflicting right
+
+00:04:49.520 --> 00:04:52.720
+however there is a third super global
+
+00:04:51.600 --> 00:04:55.120
+called request
+
+00:04:52.720 --> 00:04:57.520
+which contains all the data from the get
+
+00:04:55.120 --> 00:04:59.120
+and post as well as the data from the
+
+00:04:57.520 --> 00:05:00.880
+cookie super global which we'll talk
+
+00:04:59.120 --> 00:05:02.000
+about later in the course so let's
+
+00:05:00.880 --> 00:05:04.479
+duplicate this
+
+00:05:02.000 --> 00:05:06.720
+and bar dump the request super global
+
+00:05:04.479 --> 00:05:08.320
+here let's refresh the page and as you
+
+00:05:06.720 --> 00:05:10.240
+can see the request super global
+
+00:05:08.320 --> 00:05:11.360
+contains the full bar which is coming
+
+00:05:10.240 --> 00:05:13.680
+from the query string
+
+00:05:11.360 --> 00:05:15.199
+it contains the amount 100 which is
+
+00:05:13.680 --> 00:05:17.440
+coming from the request body
+
+00:05:15.199 --> 00:05:19.199
+from the post super global right here
+
+00:05:17.440 --> 00:05:20.880
+and then it contains the cookie value
+
+00:05:19.199 --> 00:05:22.479
+here which you can ignore for now this
+
+00:05:20.880 --> 00:05:24.560
+is the cookie that i never cleared
+
+00:05:22.479 --> 00:05:26.320
+it's part of my other video that i
+
+00:05:24.560 --> 00:05:27.680
+worked on about laravel so you can
+
+00:05:26.320 --> 00:05:29.360
+ignore it for now but it's a good
+
+00:05:27.680 --> 00:05:31.199
+example that it shows you that it's
+
+00:05:29.360 --> 00:05:32.960
+including the cookies here as well now
+
+00:05:31.199 --> 00:05:35.360
+the problem here is that if you were
+
+00:05:32.960 --> 00:05:35.840
+using the request to access the amount
+
+00:05:35.360 --> 00:05:37.440
+field
+
+00:05:35.840 --> 00:05:39.919
+you would be accessing the value from
+
+00:05:37.440 --> 00:05:41.840
+the post data and not the get data
+
+00:05:39.919 --> 00:05:43.919
+in some cases that might be okay but in
+
+00:05:41.840 --> 00:05:45.919
+other cases it might cause some bugs so
+
+00:05:43.919 --> 00:05:47.919
+by default if the keys are the same in
+
+00:05:45.919 --> 00:05:50.080
+both post and get and you use the
+
+00:05:47.919 --> 00:05:51.759
+request data the data from the post will
+
+00:05:50.080 --> 00:05:52.000
+take precedence and that's the data that
+
+00:05:51.759 --> 00:05:54.639
+will
+
+00:05:52.000 --> 00:05:56.880
+be used within the request super global
+
+00:05:54.639 --> 00:05:58.639
+note that the order of variables as well
+
+00:05:56.880 --> 00:06:00.880
+as the presence of them in the request
+
+00:05:58.639 --> 00:06:03.280
+super global array is based on couple of
+
+00:06:00.880 --> 00:06:05.520
+php's configuration directives which are
+
+00:06:03.280 --> 00:06:07.120
+request order and variables order and i
+
+00:06:05.520 --> 00:06:08.720
+think we covered these in the first
+
+00:06:07.120 --> 00:06:10.160
+section of the course when we covered
+
+00:06:08.720 --> 00:06:12.000
+php's configuration
+
+00:06:10.160 --> 00:06:14.160
+also note that the cookies might not be
+
+00:06:12.000 --> 00:06:16.080
+included by default in the request so
+
+00:06:14.160 --> 00:06:17.759
+probable due to security i wouldn't
+
+00:06:16.080 --> 00:06:19.360
+worry about this too much though since
+
+00:06:17.759 --> 00:06:20.000
+you would probably never use request
+
+00:06:19.360 --> 00:06:21.759
+super global
+
+00:06:20.000 --> 00:06:23.840
+and simply use get and post super
+
+00:06:21.759 --> 00:06:24.479
+globals directly in fact i would advise
+
+00:06:23.840 --> 00:06:26.560
+to avoid
+
+00:06:24.479 --> 00:06:28.080
+using request super global unless you
+
+00:06:26.560 --> 00:06:29.919
+have a really good use case for it
+
+00:06:28.080 --> 00:06:31.919
+alright now that we know what the get
+
+00:06:29.919 --> 00:06:34.319
+post and request super globals are and
+
+00:06:31.919 --> 00:06:36.560
+how to access the data from the requests
+
+00:06:34.319 --> 00:06:38.720
+let's improve our routing because our
+
+00:06:36.560 --> 00:06:40.479
+routing currently only supports the get
+
+00:06:38.720 --> 00:06:42.400
+request right what if we wanted to make
+
+00:06:40.479 --> 00:06:44.080
+a post request to the same route here
+
+00:06:42.400 --> 00:06:45.919
+but execute a different method
+
+00:06:44.080 --> 00:06:47.199
+right now if we make a post request to
+
+00:06:45.919 --> 00:06:48.880
+this route it will work
+
+00:06:47.199 --> 00:06:50.720
+but it's going to execute the create
+
+00:06:48.880 --> 00:06:52.400
+method on the invoice class
+
+00:06:50.720 --> 00:06:54.240
+and that's not ideal right because the
+
+00:06:52.400 --> 00:06:56.000
+create method should probably render
+
+00:06:54.240 --> 00:06:58.319
+some kind of html form
+
+00:06:56.000 --> 00:07:00.080
+for user to fill in and submit it and
+
+00:06:58.319 --> 00:07:01.199
+then we might want to execute another
+
+00:07:00.080 --> 00:07:03.759
+method here called
+
+00:07:01.199 --> 00:07:05.360
+store to actually create that invoice so
+
+00:07:03.759 --> 00:07:07.360
+the first thing that we need to do is to
+
+00:07:05.360 --> 00:07:07.759
+actually return some kind of form from
+
+00:07:07.360 --> 00:07:09.680
+the
+
+00:07:07.759 --> 00:07:11.440
+create method that makes a post request
+
+00:07:09.680 --> 00:07:14.160
+to the same route we can simply
+
+00:07:11.440 --> 00:07:15.199
+copy the same form from here and let's
+
+00:07:14.160 --> 00:07:17.199
+get rid of this
+
+00:07:15.199 --> 00:07:18.800
+and let's bring this back to what it was
+
+00:07:17.199 --> 00:07:20.880
+before that looks good
+
+00:07:18.800 --> 00:07:22.639
+now let's switch over to the invoice and
+
+00:07:20.880 --> 00:07:24.639
+instead of returning create invoice
+
+00:07:22.639 --> 00:07:27.120
+let's return this form and we can make
+
+00:07:24.639 --> 00:07:30.160
+the post request to invoices create
+
+00:07:27.120 --> 00:07:32.720
+let's visit invoices create now let's
+
+00:07:30.160 --> 00:07:34.400
+enter some amount hit enter and as you
+
+00:07:32.720 --> 00:07:36.080
+can see it's making the post request to
+
+00:07:34.400 --> 00:07:38.240
+the same endpoint and it's just
+
+00:07:36.080 --> 00:07:39.840
+returning the empty form here and that's
+
+00:07:38.240 --> 00:07:41.680
+not ideal so let's fix that
+
+00:07:39.840 --> 00:07:43.840
+what we need to do is we need to make a
+
+00:07:41.680 --> 00:07:44.400
+request to another method here called
+
+00:07:43.840 --> 00:07:47.199
+store
+
+00:07:44.400 --> 00:07:48.319
+which simply accepts the amount from the
+
+00:07:47.199 --> 00:07:50.879
+post request
+
+00:07:48.319 --> 00:07:52.720
+like this and then we could simply var
+
+00:07:50.879 --> 00:07:53.280
+dump it so let's switch over to the
+
+00:07:52.720 --> 00:07:55.440
+index
+
+00:07:53.280 --> 00:07:56.319
+and instead of calling register what if
+
+00:07:55.440 --> 00:07:58.879
+we could simply
+
+00:07:56.319 --> 00:08:00.879
+call get in this case like this we're
+
+00:07:58.879 --> 00:08:01.440
+registering the get requests for these
+
+00:08:00.879 --> 00:08:03.280
+routes
+
+00:08:01.440 --> 00:08:05.199
+and then we could duplicate this and
+
+00:08:03.280 --> 00:08:06.800
+register a post request for the same
+
+00:08:05.199 --> 00:08:09.120
+route now we need to implement these
+
+00:08:06.800 --> 00:08:11.039
+methods within our router class right so
+
+00:08:09.120 --> 00:08:11.759
+let's open the router and right after
+
+00:08:11.039 --> 00:08:14.000
+register
+
+00:08:11.759 --> 00:08:16.240
+we can create a function called get
+
+00:08:14.000 --> 00:08:17.759
+which accepts and returns the same thing
+
+00:08:16.240 --> 00:08:20.080
+as the register method so we could
+
+00:08:17.759 --> 00:08:22.000
+actually copy this and paste it here
+
+00:08:20.080 --> 00:08:24.560
+and change this to get and now what we
+
+00:08:22.000 --> 00:08:27.919
+can do is that we can simply return
+
+00:08:24.560 --> 00:08:29.919
+this register and maybe pass in another
+
+00:08:27.919 --> 00:08:32.320
+argument in the register method that
+
+00:08:29.919 --> 00:08:33.760
+registers get request so maybe we can
+
+00:08:32.320 --> 00:08:36.080
+pass in a method here
+
+00:08:33.760 --> 00:08:37.440
+called get and then pass in the route
+
+00:08:36.080 --> 00:08:39.279
+and pass in the action
+
+00:08:37.440 --> 00:08:41.440
+that means that we need a third argument
+
+00:08:39.279 --> 00:08:43.200
+here called request method and we can
+
+00:08:41.440 --> 00:08:44.959
+simply use that as a key
+
+00:08:43.200 --> 00:08:46.800
+for the route so we can do something
+
+00:08:44.959 --> 00:08:48.880
+like this so now instead of just the
+
+00:08:46.800 --> 00:08:50.880
+route being the key in the routes array
+
+00:08:48.880 --> 00:08:52.640
+we have the request method that's a key
+
+00:08:50.880 --> 00:08:54.959
+in the routes array and then each
+
+00:08:52.640 --> 00:08:56.959
+request method contains its own routes
+
+00:08:54.959 --> 00:08:59.279
+let's do the same thing for the post
+
+00:08:56.959 --> 00:09:01.040
+change this to post and that should be
+
+00:08:59.279 --> 00:09:02.880
+it let's add another method here to
+
+00:09:01.040 --> 00:09:03.519
+retrieve all the routes so we can call
+
+00:09:02.880 --> 00:09:06.959
+this
+
+00:09:03.519 --> 00:09:08.959
+routes return this routes now this of
+
+00:09:06.959 --> 00:09:10.800
+course is not going to work if i refresh
+
+00:09:08.959 --> 00:09:11.680
+the page here we see that we're getting
+
+00:09:10.800 --> 00:09:14.320
+404
+
+00:09:11.680 --> 00:09:16.160
+not found that's because this line right
+
+00:09:14.320 --> 00:09:17.920
+here is trying to get the route
+
+00:09:16.160 --> 00:09:19.760
+using the route as the key and it
+
+00:09:17.920 --> 00:09:21.839
+doesn't exist right we need to retrieve
+
+00:09:19.760 --> 00:09:23.760
+this route from either a get or post
+
+00:09:21.839 --> 00:09:26.080
+that means that we need another argument
+
+00:09:23.760 --> 00:09:27.600
+here to get the requested method so we
+
+00:09:26.080 --> 00:09:30.080
+can accept the request
+
+00:09:27.600 --> 00:09:32.320
+method here and simply use that to
+
+00:09:30.080 --> 00:09:34.320
+retrieve the route now we need to
+
+00:09:32.320 --> 00:09:36.160
+pass in the request method here and as
+
+00:09:34.320 --> 00:09:36.720
+you remember from the last lesson the
+
+00:09:36.160 --> 00:09:39.120
+server
+
+00:09:36.720 --> 00:09:40.959
+super global contains the request method
+
+00:09:39.120 --> 00:09:41.440
+as one of its items so we could pass
+
+00:09:40.959 --> 00:09:43.440
+that in
+
+00:09:41.440 --> 00:09:45.040
+this way and let's refresh the page and
+
+00:09:43.440 --> 00:09:47.200
+we're still getting 404
+
+00:09:45.040 --> 00:09:48.320
+because the request method is all
+
+00:09:47.200 --> 00:09:50.720
+uppercase get
+
+00:09:48.320 --> 00:09:52.560
+and we are storing it as lowercase get
+
+00:09:50.720 --> 00:09:54.800
+and post so we can simply use
+
+00:09:52.560 --> 00:09:56.160
+string to lower function let's make this
+
+00:09:54.800 --> 00:09:58.480
+little bigger like this
+
+00:09:56.160 --> 00:10:00.959
+and refresh the page and sure enough now
+
+00:09:58.480 --> 00:10:02.160
+it works now we can change the method of
+
+00:10:00.959 --> 00:10:04.880
+the post request
+
+00:10:02.160 --> 00:10:05.680
+to execute the store method instead of
+
+00:10:04.880 --> 00:10:08.959
+the create
+
+00:10:05.680 --> 00:10:10.720
+so let's refresh let's submit amount 100
+
+00:10:08.959 --> 00:10:13.200
+and sure enough now it's hitting the
+
+00:10:10.720 --> 00:10:15.440
+store method and printing 100. so as you
+
+00:10:13.200 --> 00:10:17.839
+can see we have improved our routing to
+
+00:10:15.440 --> 00:10:19.120
+be able to register both get and post
+
+00:10:17.839 --> 00:10:21.839
+routes if you had
+
+00:10:19.120 --> 00:10:22.800
+other types of routes like put delete or
+
+00:10:21.839 --> 00:10:24.640
+patch you would
+
+00:10:22.800 --> 00:10:26.640
+register them the same way and just
+
+00:10:24.640 --> 00:10:28.800
+implement the support for it within your
+
+00:10:26.640 --> 00:10:30.640
+router class now as i mentioned before
+
+00:10:28.800 --> 00:10:31.760
+this is not to be used for production
+
+00:10:30.640 --> 00:10:33.760
+it's just for you to
+
+00:10:31.760 --> 00:10:35.680
+understand how it works this is it for
+
+00:10:33.760 --> 00:10:37.760
+this video i hope you enjoyed it we're
+
+00:10:35.680 --> 00:10:38.640
+getting close to the mvc pattern which
+
+00:10:37.760 --> 00:10:40.399
+we'll talk about
+
+00:10:38.640 --> 00:10:43.200
+in the third section of the course as
+
+00:10:40.399 --> 00:10:46.000
+you notice here we kind of rendered html
+
+00:10:43.200 --> 00:10:48.079
+and returned html directly from the
+
+00:10:46.000 --> 00:10:50.000
+classes and that is not the proper way
+
+00:10:48.079 --> 00:10:51.839
+the proper way would be to return or
+
+00:10:50.000 --> 00:10:53.519
+render some sort of views and that's
+
+00:10:51.839 --> 00:10:54.560
+something that we'll cover in the third
+
+00:10:53.519 --> 00:10:56.000
+section of the course
+
+00:10:54.560 --> 00:10:57.920
+thank you so much for watching if you
+
+00:10:56.000 --> 00:10:59.519
+enjoy my content please give my videos
+
+00:10:57.920 --> 00:11:01.279
+thumbs up if you have any feedback
+
+00:10:59.519 --> 00:11:02.880
+please post it in the comments it really
+
+00:11:01.279 --> 00:11:04.399
+helps with the youtube's algorithm
+
+00:11:02.880 --> 00:11:07.120
+share and subscribe and i'll see you
+
+00:11:04.399 --> 00:11:07.120
+next time

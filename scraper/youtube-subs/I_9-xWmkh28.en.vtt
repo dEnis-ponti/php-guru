@@ -1,0 +1,1381 @@
+WEBVTT
+
+00:00:05.359 --> 00:00:09.440
+so far we've been using xampp in this
+
+00:00:07.440 --> 00:00:11.120
+course and xampp is good if you want to
+
+00:00:09.440 --> 00:00:12.400
+quickly start a new project on your
+
+00:00:11.120 --> 00:00:14.639
+local and get to work
+
+00:00:12.400 --> 00:00:16.320
+though it lacks in features and also is
+
+00:00:14.639 --> 00:00:17.039
+not meant for production this can
+
+00:00:16.320 --> 00:00:18.480
+introduce
+
+00:00:17.039 --> 00:00:20.720
+issues where your development
+
+00:00:18.480 --> 00:00:22.720
+environment is different from production
+
+00:00:20.720 --> 00:00:24.640
+environment and what works on your local
+
+00:00:22.720 --> 00:00:26.800
+might not work in production and vice
+
+00:00:24.640 --> 00:00:28.400
+versa this is where docker can help you
+
+00:00:26.800 --> 00:00:30.160
+you can be sure that your local
+
+00:00:28.400 --> 00:00:32.079
+development environment is very
+
+00:00:30.160 --> 00:00:33.920
+close to your production environment
+
+00:00:32.079 --> 00:00:36.239
+docker also allows you to work on
+
+00:00:33.920 --> 00:00:38.399
+multiple projects at the same time even
+
+00:00:36.239 --> 00:00:40.079
+if the php versions are different
+
+00:00:38.399 --> 00:00:41.760
+it basically lets you bundle your
+
+00:00:40.079 --> 00:00:43.360
+development environment in isolated
+
+00:00:41.760 --> 00:00:45.520
+containers that are portable this is
+
+00:00:43.360 --> 00:00:47.120
+hard to achieve with xampp and sometimes
+
+00:00:45.520 --> 00:00:48.879
+it's impossible for example
+
+00:00:47.120 --> 00:00:50.879
+say that you have three clients or
+
+00:00:48.879 --> 00:00:51.920
+working on three different projects and
+
+00:00:50.879 --> 00:00:54.399
+all three of those
+
+00:00:51.920 --> 00:00:56.320
+use different versions of php as well as
+
+00:00:54.399 --> 00:00:57.840
+some other services docker can be used
+
+00:00:56.320 --> 00:00:59.920
+to set this up easily you can
+
+00:00:57.840 --> 00:01:02.079
+containerize your dependencies and your
+
+00:00:59.920 --> 00:01:02.559
+entire project which then can easily be
+
+00:01:02.079 --> 00:01:05.199
+shared
+
+00:01:02.559 --> 00:01:07.119
+deleted or ported over to another os as
+
+00:01:05.199 --> 00:01:08.880
+shown here we're bundling everything
+
+00:01:07.119 --> 00:01:10.720
+that a project needs in a single
+
+00:01:08.880 --> 00:01:13.360
+container so we have a container that
+
+00:01:10.720 --> 00:01:15.119
+has php web server database and so on
+
+00:01:13.360 --> 00:01:17.200
+this can work but it probably is not
+
+00:01:15.119 --> 00:01:19.280
+ideal because you're coupling all these
+
+00:01:17.200 --> 00:01:20.720
+services into a single container you
+
+00:01:19.280 --> 00:01:22.799
+could split these into multiple
+
+00:01:20.720 --> 00:01:24.880
+containers and have a separate container
+
+00:01:22.799 --> 00:01:26.000
+for web server a separate container for
+
+00:01:24.880 --> 00:01:27.759
+php a separate
+
+00:01:26.000 --> 00:01:30.240
+container for database and so on
+
+00:01:27.759 --> 00:01:31.759
+decoupling these services is always good
+
+00:01:30.240 --> 00:01:33.280
+because you can easily swap one
+
+00:01:31.759 --> 00:01:34.960
+container out with another
+
+00:01:33.280 --> 00:01:36.560
+instead of messing with the container
+
+00:01:34.960 --> 00:01:38.799
+that contains everything i'm not gonna
+
+00:01:36.560 --> 00:01:40.079
+go into a lot of detail about docker
+
+00:01:38.799 --> 00:01:42.479
+because this course is about
+
+00:01:40.079 --> 00:01:44.320
+php but i do want to cover the basics
+
+00:01:42.479 --> 00:01:46.159
+and explain the terms that you will hear
+
+00:01:44.320 --> 00:01:46.880
+and use when working with docker like
+
+00:01:46.159 --> 00:01:49.119
+containers
+
+00:01:46.880 --> 00:01:51.280
+images docker file docker compose and so
+
+00:01:49.119 --> 00:01:52.720
+on a container as mentioned before
+
+00:01:51.280 --> 00:01:54.000
+basically just bundles up the
+
+00:01:52.720 --> 00:01:56.079
+application with all of its
+
+00:01:54.000 --> 00:01:57.759
+dependencies and necessary configuration
+
+00:01:56.079 --> 00:01:59.680
+you could have all of your dependencies
+
+00:01:57.759 --> 00:02:01.600
+installed under one container or you
+
+00:01:59.680 --> 00:02:02.399
+could have separate containers for those
+
+00:02:01.600 --> 00:02:04.399
+dependencies
+
+00:02:02.399 --> 00:02:06.479
+docker container begins as a simple
+
+00:02:04.399 --> 00:02:08.239
+vanilla linux machine that does not have
+
+00:02:06.479 --> 00:02:10.080
+anything installed for the application
+
+00:02:08.239 --> 00:02:12.080
+then we tell the container what needs to
+
+00:02:10.080 --> 00:02:13.920
+be installed like all the dependencies
+
+00:02:12.080 --> 00:02:15.440
+that are needed to run the application
+
+00:02:13.920 --> 00:02:17.840
+this is done through a file called
+
+00:02:15.440 --> 00:02:18.560
+docker file a docker file is a text file
+
+00:02:17.840 --> 00:02:20.640
+where you write
+
+00:02:18.560 --> 00:02:22.080
+instructions on how to build a docker
+
+00:02:20.640 --> 00:02:24.160
+image and the docker image
+
+00:02:22.080 --> 00:02:26.000
+is a read-only executable package that
+
+00:02:24.160 --> 00:02:27.360
+includes everything needed to run your
+
+00:02:26.000 --> 00:02:28.879
+application like source code
+
+00:02:27.360 --> 00:02:30.879
+dependencies environment variables
+
+00:02:28.879 --> 00:02:32.640
+configurations and so on so docker
+
+00:02:30.879 --> 00:02:34.560
+images and containers are pretty much
+
+00:02:32.640 --> 00:02:36.480
+the same the difference is that the
+
+00:02:34.560 --> 00:02:38.959
+images are read-only and they can
+
+00:02:36.480 --> 00:02:40.239
+exist without containers however for
+
+00:02:38.959 --> 00:02:42.160
+containers to run
+
+00:02:40.239 --> 00:02:44.080
+they need an image in a way you can
+
+00:02:42.160 --> 00:02:46.319
+think of images like templates you
+
+00:02:44.080 --> 00:02:48.800
+cannot start or run these images but
+
+00:02:46.319 --> 00:02:51.040
+instead you can use them as a base or a
+
+00:02:48.800 --> 00:02:53.120
+template to build your containers so
+
+00:02:51.040 --> 00:02:53.760
+essentially a container is just a
+
+00:02:53.120 --> 00:02:56.000
+runtime
+
+00:02:53.760 --> 00:02:58.319
+instance of an image that can now be
+
+00:02:56.000 --> 00:03:00.400
+modified these images or containers are
+
+00:02:58.319 --> 00:03:02.720
+stored in repositories they might be
+
+00:03:00.400 --> 00:03:04.879
+stored on private or public repositories
+
+00:03:02.720 --> 00:03:07.040
+like docker hub for example you can then
+
+00:03:04.879 --> 00:03:09.200
+pull those images from the repository
+
+00:03:07.040 --> 00:03:09.760
+and use them to build your containers on
+
+00:03:09.200 --> 00:03:11.680
+local
+
+00:03:09.760 --> 00:03:13.280
+staging or in production now if this
+
+00:03:11.680 --> 00:03:15.280
+sounds confusing to you don't worry
+
+00:03:13.280 --> 00:03:17.599
+about it i'm not an expert in docker
+
+00:03:15.280 --> 00:03:19.200
+either i just learn as i go and
+
+00:03:17.599 --> 00:03:20.959
+google things and watch tutorials
+
+00:03:19.200 --> 00:03:22.959
+whenever i need to work on something
+
+00:03:20.959 --> 00:03:24.319
+related to docker so before getting up
+
+00:03:22.959 --> 00:03:26.080
+and running with docker we need to
+
+00:03:24.319 --> 00:03:27.599
+decide what web server to use
+
+00:03:26.080 --> 00:03:29.920
+in the first section of the course we
+
+00:03:27.599 --> 00:03:30.720
+used apache because that came by default
+
+00:03:29.920 --> 00:03:32.400
+with xampp
+
+00:03:30.720 --> 00:03:34.000
+in this case i'm going to use the
+
+00:03:32.400 --> 00:03:35.760
+opportunity to introduce
+
+00:03:34.000 --> 00:03:38.080
+nginx because you might want to use
+
+00:03:35.760 --> 00:03:39.840
+nginx instead of apache in some cases
+
+00:03:38.080 --> 00:03:40.560
+and it is a good idea to know a little
+
+00:03:39.840 --> 00:03:43.040
+bit of both
+
+00:03:40.560 --> 00:03:44.159
+we will be installing php with nginx and
+
+00:03:43.040 --> 00:03:46.879
+php fpm
+
+00:03:44.159 --> 00:03:47.519
+and i'll explain what fpm is apache by
+
+00:03:46.879 --> 00:03:50.239
+default
+
+00:03:47.519 --> 00:03:52.560
+comes with something called mod.php it
+
+00:03:50.239 --> 00:03:54.879
+basically means that php interpreter
+
+00:03:52.560 --> 00:03:57.200
+is embedded within apache web server and
+
+00:03:54.879 --> 00:03:59.280
+runs php as an apache module
+
+00:03:57.200 --> 00:04:00.239
+if you look at the php info dump from
+
+00:03:59.280 --> 00:04:02.319
+our application
+
+00:04:00.239 --> 00:04:05.200
+in the browser that is running apache
+
+00:04:02.319 --> 00:04:08.000
+with xampp we see that the server api
+
+00:04:05.200 --> 00:04:09.760
+says it's apache 2.0 handler so that's
+
+00:04:08.000 --> 00:04:10.720
+basically indicator that we are using
+
+00:04:09.760 --> 00:04:12.879
+mod php
+
+00:04:10.720 --> 00:04:14.879
+the downside of mod php is that the
+
+00:04:12.879 --> 00:04:16.799
+footprint for each apache process
+
+00:04:14.879 --> 00:04:19.120
+is larger because it requires more
+
+00:04:16.799 --> 00:04:21.359
+resources when the php interpreter is
+
+00:04:19.120 --> 00:04:23.840
+embedded within apache the process will
+
+00:04:21.359 --> 00:04:26.560
+still contain php interpreter even when
+
+00:04:23.840 --> 00:04:28.000
+the request is for non-php files like
+
+00:04:26.560 --> 00:04:29.759
+static files for example
+
+00:04:28.000 --> 00:04:32.479
+though this can be solved by using
+
+00:04:29.759 --> 00:04:33.280
+content delivery network or cdn to load
+
+00:04:32.479 --> 00:04:35.040
+your assets
+
+00:04:33.280 --> 00:04:38.720
+but that's a topic maybe for another
+
+00:04:35.040 --> 00:04:40.720
+lesson php fpm stands for php fast cgi
+
+00:04:38.720 --> 00:04:42.880
+process manager which is basically an
+
+00:04:40.720 --> 00:04:44.080
+alternative more advanced implementation
+
+00:04:42.880 --> 00:04:46.240
+of fast cgi
+
+00:04:44.080 --> 00:04:48.960
+it's a gateway that sits in between your
+
+00:04:46.240 --> 00:04:51.360
+web server and your php code so when the
+
+00:04:48.960 --> 00:04:53.440
+php file is requested nginx will
+
+00:04:51.360 --> 00:04:56.080
+communicate with php fpm
+
+00:04:53.440 --> 00:04:58.000
+and have it process only the php files
+
+00:04:56.080 --> 00:04:59.040
+and not the static files like style
+
+00:04:58.000 --> 00:05:01.280
+sheets or images
+
+00:04:59.040 --> 00:05:03.840
+note that you could use php fpm with
+
+00:05:01.280 --> 00:05:05.919
+apache as well as nginx but for this
+
+00:05:03.840 --> 00:05:06.639
+lesson we'll set it up with nginx so
+
+00:05:05.919 --> 00:05:09.600
+should you use
+
+00:05:06.639 --> 00:05:11.440
+nginx with php fpm instead of apache
+
+00:05:09.600 --> 00:05:12.479
+that really depends on your application
+
+00:05:11.440 --> 00:05:14.479
+and what you want to do
+
+00:05:12.479 --> 00:05:16.160
+if you're already working on apache you
+
+00:05:14.479 --> 00:05:17.840
+don't need to switch to nginx unless
+
+00:05:16.160 --> 00:05:20.160
+you're facing some issues and want to
+
+00:05:17.840 --> 00:05:22.080
+try nginx but usually it's not worth the
+
+00:05:20.160 --> 00:05:24.160
+time you would need to spend to switch
+
+00:05:22.080 --> 00:05:26.240
+from apache to nginx if you're starting
+
+00:05:24.160 --> 00:05:28.240
+a new application then maybe given genex
+
+00:05:26.240 --> 00:05:30.400
+a try so let's get started if you don't
+
+00:05:28.240 --> 00:05:32.080
+have docker and docker compose installed
+
+00:05:30.400 --> 00:05:33.759
+on your machine please go ahead and
+
+00:05:32.080 --> 00:05:35.280
+install them i'm going to leave links in
+
+00:05:33.759 --> 00:05:37.120
+the description where you can follow
+
+00:05:35.280 --> 00:05:39.120
+instructions on how to install them on
+
+00:05:37.120 --> 00:05:41.120
+your operating system i have created the
+
+00:05:39.120 --> 00:05:41.520
+necessary docker file in docker compose
+
+00:05:41.120 --> 00:05:43.280
+file
+
+00:05:41.520 --> 00:05:45.120
+and we can just go through them and i'll
+
+00:05:43.280 --> 00:05:47.120
+explain what it does so this is the
+
+00:05:45.120 --> 00:05:48.960
+project structure for this lesson i have
+
+00:05:47.120 --> 00:05:49.759
+the docker directory and the source
+
+00:05:48.960 --> 00:05:51.600
+directory
+
+00:05:49.759 --> 00:05:53.520
+source directory will contain all the
+
+00:05:51.600 --> 00:05:55.600
+source code and docker directory will
+
+00:05:53.520 --> 00:05:57.680
+contain all the things about docker
+
+00:05:55.600 --> 00:05:59.280
+nginx and so on you could structure them
+
+00:05:57.680 --> 00:06:01.440
+in any way you want you could have
+
+00:05:59.280 --> 00:06:02.240
+docker directory within your source code
+
+00:06:01.440 --> 00:06:03.919
+if you want to
+
+00:06:02.240 --> 00:06:05.600
+it's up to you how you want to structure
+
+00:06:03.919 --> 00:06:06.160
+it the source directory currently only
+
+00:06:05.600 --> 00:06:09.199
+contains
+
+00:06:06.160 --> 00:06:12.160
+public directory with index.php file an
+
+00:06:09.199 --> 00:06:13.919
+index.php file just dumps the php info
+
+00:06:12.160 --> 00:06:15.919
+to the screen so we can review it and
+
+00:06:13.919 --> 00:06:17.039
+then later we'll dump the server super
+
+00:06:15.919 --> 00:06:19.120
+global to see
+
+00:06:17.039 --> 00:06:21.520
+what values we have so let's open the
+
+00:06:19.120 --> 00:06:23.280
+docker file and the first line here this
+
+00:06:21.520 --> 00:06:25.120
+is where we're pulling the image from so
+
+00:06:23.280 --> 00:06:28.639
+we're using the php
+
+00:06:25.120 --> 00:06:30.160
+8.0 fpm image so if we go to docker hub
+
+00:06:28.639 --> 00:06:32.319
+and we search for php
+
+00:06:30.160 --> 00:06:34.160
+we see all the images that match to the
+
+00:06:32.319 --> 00:06:34.800
+search and then you can pick whichever
+
+00:06:34.160 --> 00:06:37.280
+you want
+
+00:06:34.800 --> 00:06:39.039
+we can go into the official php image
+
+00:06:37.280 --> 00:06:41.199
+and there we'll see all the available
+
+00:06:39.039 --> 00:06:43.520
+tags that we can use to pull from i'm
+
+00:06:41.199 --> 00:06:45.440
+using php fpm tag and you can use
+
+00:06:43.520 --> 00:06:47.360
+whatever you want you can even use the
+
+00:06:45.440 --> 00:06:49.039
+one with apache if you want to use
+
+00:06:47.360 --> 00:06:50.800
+apache instead of nginx
+
+00:06:49.039 --> 00:06:53.120
+let's go back to the docker file and
+
+00:06:50.800 --> 00:06:55.520
+here we see that we are installing some
+
+00:06:53.120 --> 00:06:56.800
+additional dependencies in our container
+
+00:06:55.520 --> 00:06:57.680
+now i don't really need these
+
+00:06:56.800 --> 00:06:59.440
+dependencies
+
+00:06:57.680 --> 00:07:01.120
+i just want to show you how you could
+
+00:06:59.440 --> 00:07:02.080
+install it because this is your docker
+
+00:07:01.120 --> 00:07:04.000
+file this is your
+
+00:07:02.080 --> 00:07:06.160
+container you could put your custom
+
+00:07:04.000 --> 00:07:07.840
+commands or dependencies that you need
+
+00:07:06.160 --> 00:07:10.000
+to have for your application
+
+00:07:07.840 --> 00:07:12.080
+you might also need to set up some user
+
+00:07:10.000 --> 00:07:12.400
+and group and permissions depending on
+
+00:07:12.080 --> 00:07:14.400
+what
+
+00:07:12.400 --> 00:07:16.000
+os you're working with but we'll stick
+
+00:07:14.400 --> 00:07:18.080
+with the simplest docker file
+
+00:07:16.000 --> 00:07:20.240
+for this lesson and finally we set the
+
+00:07:18.080 --> 00:07:22.000
+work directory so this docker file by
+
+00:07:20.240 --> 00:07:24.319
+itself will work and we will get
+
+00:07:22.000 --> 00:07:26.479
+php fpm up and running but this will
+
+00:07:24.319 --> 00:07:28.240
+launch a single container we also need a
+
+00:07:26.479 --> 00:07:30.639
+container for the web server right in
+
+00:07:28.240 --> 00:07:32.400
+this case we need a container for nginx
+
+00:07:30.639 --> 00:07:34.560
+we're going to need a container later
+
+00:07:32.400 --> 00:07:36.080
+for mysql database and so on
+
+00:07:34.560 --> 00:07:38.160
+so we will need to run multiple
+
+00:07:36.080 --> 00:07:40.400
+containers at the same time and we can
+
+00:07:38.160 --> 00:07:42.479
+do that by using docker cli and some
+
+00:07:40.400 --> 00:07:44.160
+shell scripting to fire off bunch of
+
+00:07:42.479 --> 00:07:46.240
+commands but there is a better way
+
+00:07:44.160 --> 00:07:48.160
+there is a tool called docker compose
+
+00:07:46.240 --> 00:07:50.800
+which makes managing this container
+
+00:07:48.160 --> 00:07:53.120
+simpler via yml files so let's open the
+
+00:07:50.800 --> 00:07:55.919
+docker compose yml file here
+
+00:07:53.120 --> 00:07:57.840
+we're using the version 3.8 and we only
+
+00:07:55.919 --> 00:07:59.840
+have two services right now we have the
+
+00:07:57.840 --> 00:08:00.400
+app service and we have the nginx
+
+00:07:59.840 --> 00:08:02.479
+service
+
+00:08:00.400 --> 00:08:03.599
+so this is our web server and this is
+
+00:08:02.479 --> 00:08:05.440
+our application
+
+00:08:03.599 --> 00:08:07.520
+in the app service we're telling you to
+
+00:08:05.440 --> 00:08:09.759
+use the docker file that we just created
+
+00:08:07.520 --> 00:08:11.599
+in the context of current directory so
+
+00:08:09.759 --> 00:08:12.000
+this is loading the docker file from
+
+00:08:11.599 --> 00:08:13.599
+here
+
+00:08:12.000 --> 00:08:15.039
+then we're setting the container name
+
+00:08:13.599 --> 00:08:17.360
+and few other parameters
+
+00:08:15.039 --> 00:08:19.840
+the important one here is the volumes
+
+00:08:17.360 --> 00:08:22.000
+docker volume is basically a file system
+
+00:08:19.840 --> 00:08:24.319
+that is mounted on the docker container
+
+00:08:22.000 --> 00:08:26.319
+the volume is stored on the host machine
+
+00:08:24.319 --> 00:08:27.840
+so in this case on my windows machine
+
+00:08:26.319 --> 00:08:30.080
+and it's referencing the source
+
+00:08:27.840 --> 00:08:30.319
+directory where the actual source code
+
+00:08:30.080 --> 00:08:32.399
+is
+
+00:08:30.319 --> 00:08:34.399
+so this basically maps and mounts the
+
+00:08:32.399 --> 00:08:37.279
+source directory on the host to
+
+00:08:34.399 --> 00:08:39.360
+var www directory in the container and
+
+00:08:37.279 --> 00:08:40.000
+then we have nginx service which is our
+
+00:08:39.360 --> 00:08:43.200
+web server
+
+00:08:40.000 --> 00:08:45.120
+and we're using nginx 1.19 alpine
+
+00:08:43.200 --> 00:08:47.120
+we give it a container name and then we
+
+00:08:45.120 --> 00:08:49.519
+map the port of the localhost
+
+00:08:47.120 --> 00:08:51.200
+to the port in the container so we can
+
+00:08:49.519 --> 00:08:53.440
+just go in the browser and type in
+
+00:08:51.200 --> 00:08:55.760
+localhost port 8000 and access the
+
+00:08:53.440 --> 00:08:56.320
+website but that port is being mapped to
+
+00:08:55.760 --> 00:08:58.560
+the port
+
+00:08:56.320 --> 00:09:00.880
+80 that's running in the container for
+
+00:08:58.560 --> 00:09:02.800
+nginx this allows you to have multiple
+
+00:09:00.880 --> 00:09:05.120
+projects running at the same time on
+
+00:09:02.800 --> 00:09:07.040
+different ports so if you had another
+
+00:09:05.120 --> 00:09:09.279
+project where you had a custom docker
+
+00:09:07.040 --> 00:09:11.920
+compose file for that you could set that
+
+00:09:09.279 --> 00:09:13.760
+port to be 8001 and then you could have
+
+00:09:11.920 --> 00:09:15.839
+both projects running at the same time
+
+00:09:13.760 --> 00:09:18.240
+one running on port 8000 and the other
+
+00:09:15.839 --> 00:09:19.920
+one running on port 8001 and same thing
+
+00:09:18.240 --> 00:09:22.080
+here for the volumes we're sharing the
+
+00:09:19.920 --> 00:09:24.000
+source code and also we're sharing the
+
+00:09:22.080 --> 00:09:25.839
+configuration file because we want to
+
+00:09:24.000 --> 00:09:28.080
+use a custom configuration file for the
+
+00:09:25.839 --> 00:09:29.440
+nginx let's open that and go over it
+
+00:09:28.080 --> 00:09:31.440
+quick so as you can see nginx
+
+00:09:29.440 --> 00:09:33.440
+configuration file looks a lot simpler
+
+00:09:31.440 --> 00:09:35.680
+than apache's configuration file we're
+
+00:09:33.440 --> 00:09:38.080
+saying that we're listening on port 80
+
+00:09:35.680 --> 00:09:40.720
+the index file is index.php
+
+00:09:38.080 --> 00:09:41.200
+we're setting the error and access log
+
+00:09:40.720 --> 00:09:42.880
+paths
+
+00:09:41.200 --> 00:09:45.279
+and then we're setting that error page
+
+00:09:42.880 --> 00:09:47.200
+should be loaded through index.php what
+
+00:09:45.279 --> 00:09:50.880
+this means is that we're saying
+
+00:09:47.200 --> 00:09:52.720
+if we have a 404 we let our index.php
+
+00:09:50.880 --> 00:09:54.240
+handle the 404 page for us
+
+00:09:52.720 --> 00:09:56.880
+because without this we would see the
+
+00:09:54.240 --> 00:09:58.720
+default nginx 404 page which is not so
+
+00:09:56.880 --> 00:10:01.040
+user friendly this way we can have
+
+00:09:58.720 --> 00:10:02.640
+custom logic in index.php that will
+
+00:10:01.040 --> 00:10:05.200
+bootstrap our application
+
+00:10:02.640 --> 00:10:06.959
+to decide how to display a 404 error
+
+00:10:05.200 --> 00:10:09.120
+page then we're setting the document
+
+00:10:06.959 --> 00:10:11.760
+root here which is var www
+
+00:10:09.120 --> 00:10:13.040
+public and then we're matching php files
+
+00:10:11.760 --> 00:10:15.920
+so here we're basically
+
+00:10:13.040 --> 00:10:18.000
+telling nginx to pass php requests to
+
+00:10:15.920 --> 00:10:19.760
+php fpm which runs in app
+
+00:10:18.000 --> 00:10:22.079
+service then we're setting the index
+
+00:10:19.760 --> 00:10:24.000
+file and including fast cgi params and
+
+00:10:22.079 --> 00:10:26.720
+setting script file name using the
+
+00:10:24.000 --> 00:10:28.720
+document root then for any non-php file
+
+00:10:26.720 --> 00:10:30.959
+we try to locate that file in the
+
+00:10:28.720 --> 00:10:32.160
+document root and if the file cannot be
+
+00:10:30.959 --> 00:10:35.360
+found then we let
+
+00:10:32.160 --> 00:10:36.560
+our index.php figure out how to load or
+
+00:10:35.360 --> 00:10:38.240
+handle that file
+
+00:10:36.560 --> 00:10:40.000
+and then we also turn on the gzip
+
+00:10:38.240 --> 00:10:40.720
+compression you can also look at the
+
+00:10:40.000 --> 00:10:43.200
+default
+
+00:10:40.720 --> 00:10:44.560
+nginx configuration file on nginx
+
+00:10:43.200 --> 00:10:46.480
+website and you can see
+
+00:10:44.560 --> 00:10:48.399
+what other options they provide that you
+
+00:10:46.480 --> 00:10:49.839
+could customize let's test this out so
+
+00:10:48.399 --> 00:10:52.880
+i'm going to open the terminal
+
+00:10:49.839 --> 00:10:53.680
+and run docker compose up and it's going
+
+00:10:52.880 --> 00:10:55.760
+to download
+
+00:10:53.680 --> 00:10:56.720
+all the necessary stuff and it has
+
+00:10:55.760 --> 00:10:59.040
+finished
+
+00:10:56.720 --> 00:11:00.000
+installing everything and the containers
+
+00:10:59.040 --> 00:11:02.560
+are up right now
+
+00:11:00.000 --> 00:11:03.920
+if i hit ctrl c it's going to stop the
+
+00:11:02.560 --> 00:11:05.680
+containers because the
+
+00:11:03.920 --> 00:11:07.760
+in this terminal that's where the docker
+
+00:11:05.680 --> 00:11:08.240
+is running right now you can run this by
+
+00:11:07.760 --> 00:11:10.880
+using
+
+00:11:08.240 --> 00:11:12.720
+docker compose up dash d so that it's
+
+00:11:10.880 --> 00:11:14.720
+not dependent on the terminal and it can
+
+00:11:12.720 --> 00:11:15.760
+run on the background if i open another
+
+00:11:14.720 --> 00:11:18.320
+terminal here and
+
+00:11:15.760 --> 00:11:20.160
+type in docker ps i can see the
+
+00:11:18.320 --> 00:11:22.399
+currently running containers we have the
+
+00:11:20.160 --> 00:11:23.760
+docker app and nginx so everything seems
+
+00:11:22.399 --> 00:11:25.920
+to be working and if i
+
+00:11:23.760 --> 00:11:27.440
+go to the browser this is the site on
+
+00:11:25.920 --> 00:11:29.279
+localhost which runs in
+
+00:11:27.440 --> 00:11:31.839
+xampp and as you can see this is the
+
+00:11:29.279 --> 00:11:34.240
+apache 2.0 handler so this is the one
+
+00:11:31.839 --> 00:11:36.320
+ran in xm now if i change this to
+
+00:11:34.240 --> 00:11:40.240
+localhost port 8000
+
+00:11:36.320 --> 00:11:43.040
+now we are in php version 8.0.2 and the
+
+00:11:40.240 --> 00:11:45.600
+server api says it's running through fpm
+
+00:11:43.040 --> 00:11:48.399
+fast cgi so seems like it's working now
+
+00:11:45.600 --> 00:11:50.880
+we did not use a custom php ini file
+
+00:11:48.399 --> 00:11:52.800
+if you want to use custom php info you
+
+00:11:50.880 --> 00:11:53.279
+could do that through the docker compose
+
+00:11:52.800 --> 00:11:55.920
+as well
+
+00:11:53.279 --> 00:11:56.399
+the same way we shared the custom nginx
+
+00:11:55.920 --> 00:11:58.240
+config
+
+00:11:56.399 --> 00:12:00.000
+you could do the same thing with the php
+
+00:11:58.240 --> 00:12:02.959
+i9 let's go back to the
+
+00:12:00.000 --> 00:12:04.880
+code and let's open index.php and
+
+00:12:02.959 --> 00:12:07.040
+comment out php info
+
+00:12:04.880 --> 00:12:08.800
+if we refresh the page we get bunch of
+
+00:12:07.040 --> 00:12:10.079
+data i know we haven't covered the super
+
+00:12:08.800 --> 00:12:12.399
+globals and the server
+
+00:12:10.079 --> 00:12:14.000
+super global variable but basically that
+
+00:12:12.399 --> 00:12:15.760
+contains all the necessary
+
+00:12:14.000 --> 00:12:17.360
+information about the server and the
+
+00:12:15.760 --> 00:12:18.240
+request for example it contains the
+
+00:12:17.360 --> 00:12:21.360
+server port
+
+00:12:18.240 --> 00:12:22.560
+software gateway interface document root
+
+00:12:21.360 --> 00:12:25.600
+document uri
+
+00:12:22.560 --> 00:12:27.600
+request uri script name and so on now
+
+00:12:25.600 --> 00:12:30.560
+the cool thing about whatever we did
+
+00:12:27.600 --> 00:12:31.360
+is that no matter what page we access if
+
+00:12:30.560 --> 00:12:34.240
+i go to
+
+00:12:31.360 --> 00:12:36.200
+posts post one it will still load this
+
+00:12:34.240 --> 00:12:38.880
+which means that it is still loading
+
+00:12:36.200 --> 00:12:41.560
+index.php no matter what page we access
+
+00:12:38.880 --> 00:12:44.079
+even if we go to something like
+
+00:12:41.560 --> 00:12:46.160
+hello.php and this file does not exist
+
+00:12:44.079 --> 00:12:47.040
+in the document root so typically this
+
+00:12:46.160 --> 00:12:50.079
+would return
+
+00:12:47.040 --> 00:12:50.720
+404 nginx default error page but if we
+
+00:12:50.079 --> 00:12:53.279
+hit this
+
+00:12:50.720 --> 00:12:53.760
+we're still getting index.php dump
+
+00:12:53.279 --> 00:12:56.000
+because
+
+00:12:53.760 --> 00:12:58.399
+we set it up that way now of course this
+
+00:12:56.000 --> 00:12:59.680
+is not ideal for the actual application
+
+00:12:58.399 --> 00:13:02.639
+we have to build out
+
+00:12:59.680 --> 00:13:04.959
+necessary logic to handle the url
+
+00:13:02.639 --> 00:13:06.639
+parsing and make sure that we direct the
+
+00:13:04.959 --> 00:13:08.639
+traffic properly which is called
+
+00:13:06.639 --> 00:13:10.480
+routing and we're going to cover routing
+
+00:13:08.639 --> 00:13:11.279
+very soon but this is a very good step
+
+00:13:10.480 --> 00:13:13.360
+towards that
+
+00:13:11.279 --> 00:13:15.440
+and that's how the most mvc frameworks
+
+00:13:13.360 --> 00:13:17.839
+work so as you can see we were able to
+
+00:13:15.440 --> 00:13:18.320
+get php up and running pretty quick with
+
+00:13:17.839 --> 00:13:20.240
+docker
+
+00:13:18.320 --> 00:13:23.120
+later in the course we're going to add
+
+00:13:20.240 --> 00:13:25.279
+on more services like mysql for database
+
+00:13:23.120 --> 00:13:27.120
+and so on a quick note that this setup
+
+00:13:25.279 --> 00:13:29.200
+is not production ready it is for
+
+00:13:27.120 --> 00:13:31.040
+development only and for production you
+
+00:13:29.200 --> 00:13:32.320
+would need to tweak some settings and
+
+00:13:31.040 --> 00:13:34.160
+adjust few things
+
+00:13:32.320 --> 00:13:36.320
+if you want to install apache with
+
+00:13:34.160 --> 00:13:38.320
+docker try to do it as an exercise by
+
+00:13:36.320 --> 00:13:40.240
+following installation guides online
+
+00:13:38.320 --> 00:13:41.920
+if you need help or have some questions
+
+00:13:40.240 --> 00:13:43.680
+post them down in the comments and i
+
+00:13:41.920 --> 00:13:45.680
+will do my best to help you out before
+
+00:13:43.680 --> 00:13:47.279
+we wrap up this video i also want to
+
+00:13:45.680 --> 00:13:49.519
+talk a little bit about another
+
+00:13:47.279 --> 00:13:52.240
+alternative to xampp which is laragon
+
+00:13:49.519 --> 00:13:53.040
+laragon is a modern replacement of xampp
+
+00:13:52.240 --> 00:13:54.560
+in my opinion
+
+00:13:53.040 --> 00:13:56.480
+it has more features and lets you
+
+00:13:54.560 --> 00:13:58.560
+quickly get up and running the same way
+
+00:13:56.480 --> 00:13:59.440
+xampp does it's also much easier to
+
+00:13:58.560 --> 00:14:01.360
+switch between
+
+00:13:59.440 --> 00:14:03.519
+versions and has more features like
+
+00:14:01.360 --> 00:14:05.519
+ngrok integrated to share your local
+
+00:14:03.519 --> 00:14:07.519
+website that being said you cannot run
+
+00:14:05.519 --> 00:14:09.519
+multiple projects on different versions
+
+00:14:07.519 --> 00:14:10.399
+at the same time at least i was not able
+
+00:14:09.519 --> 00:14:12.320
+to get it working
+
+00:14:10.399 --> 00:14:14.320
+i think laragon is great and you should
+
+00:14:12.320 --> 00:14:16.480
+give it a try if you're currently using
+
+00:14:14.320 --> 00:14:18.079
+xampp and don't want to use docker i
+
+00:14:16.480 --> 00:14:20.240
+personally prefer to have the
+
+00:14:18.079 --> 00:14:22.160
+flexibility of having multiple php
+
+00:14:20.240 --> 00:14:24.160
+projects with different versions running
+
+00:14:22.160 --> 00:14:25.839
+at the same time and more power over
+
+00:14:24.160 --> 00:14:27.199
+configuration and dependencies
+
+00:14:25.839 --> 00:14:28.959
+thank you so much for watching this
+
+00:14:27.199 --> 00:14:30.880
+video i hope it was helpful give this
+
+00:14:28.959 --> 00:14:32.560
+video a thumbs up if you liked it and
+
+00:14:30.880 --> 00:14:34.399
+would like to see more share and
+
+00:14:32.560 --> 00:14:35.519
+subscribe and i'll see you on the next
+
+00:14:34.399 --> 00:14:37.760
+one where we'll start with
+
+00:14:35.519 --> 00:14:40.160
+object-oriented php with classes and
+
+00:14:37.760 --> 00:14:40.160
+objects

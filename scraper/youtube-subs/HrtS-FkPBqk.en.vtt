@@ -1,0 +1,1153 @@
+WEBVTT
+
+00:00:00.760 --> 00:00:05.180
+[Music]
+
+00:00:05.520 --> 00:00:08.960
+let's write some php
+
+00:00:07.040 --> 00:00:11.440
+we need to open the project directory
+
+00:00:08.960 --> 00:00:13.599
+from the htdocs within our code editor
+
+00:00:11.440 --> 00:00:16.240
+so we'll need to click on the open here
+
+00:00:13.599 --> 00:00:17.680
+and then open the xm folder and then
+
+00:00:16.240 --> 00:00:19.359
+htdocs
+
+00:00:17.680 --> 00:00:22.160
+and this is the folder we'll be using
+
+00:00:19.359 --> 00:00:25.439
+for this video so we click on open
+
+00:00:22.160 --> 00:00:27.119
+and now we need to create index.php file
+
+00:00:25.439 --> 00:00:29.519
+and a quick note here is that if you
+
+00:00:27.119 --> 00:00:29.920
+want your file to be interpreted as php
+
+00:00:29.519 --> 00:00:32.880
+then
+
+00:00:29.920 --> 00:00:34.239
+your file must end with that php and not
+
+00:00:32.880 --> 00:00:37.440
+with that html
+
+00:00:34.239 --> 00:00:39.760
+the php files can also have html css and
+
+00:00:37.440 --> 00:00:42.239
+even javascript in them so it would work
+
+00:00:39.760 --> 00:00:44.399
+pretty much the same way the way php is
+
+00:00:42.239 --> 00:00:46.079
+parsed is that it looks for the opening
+
+00:00:44.399 --> 00:00:48.239
+and closing tags and interprets
+
+00:00:46.079 --> 00:00:50.239
+everything in between as php
+
+00:00:48.239 --> 00:00:52.160
+so the opening tag is less than sign
+
+00:00:50.239 --> 00:00:54.879
+question mark and then php
+
+00:00:52.160 --> 00:00:55.920
+and closing tag is question mark and
+
+00:00:54.879 --> 00:00:58.399
+greater than sign
+
+00:00:55.920 --> 00:01:00.800
+so basically anything in this code block
+
+00:00:58.399 --> 00:01:02.559
+here will be interpreted as php
+
+00:01:00.800 --> 00:01:04.400
+in some editors you might notice this
+
+00:01:02.559 --> 00:01:06.080
+squiggly line here and it tells you that
+
+00:01:04.400 --> 00:01:08.720
+it's redundant closing tag
+
+00:01:06.080 --> 00:01:09.360
+which means that if your file entirely
+
+00:01:08.720 --> 00:01:12.560
+contains
+
+00:01:09.360 --> 00:01:14.720
+php code meaning it's 100 php then you
+
+00:01:12.560 --> 00:01:16.880
+do not need the closing tag and in fact
+
+00:01:14.720 --> 00:01:17.759
+we should not have the closing tag in
+
+00:01:16.880 --> 00:01:19.600
+those files
+
+00:01:17.759 --> 00:01:21.840
+and that is to make sure that no
+
+00:01:19.600 --> 00:01:24.080
+accidental white space or new lines are
+
+00:01:21.840 --> 00:01:25.600
+added after the php closing tag which
+
+00:01:24.080 --> 00:01:26.080
+could mess up your website so for
+
+00:01:25.600 --> 00:01:28.400
+example
+
+00:01:26.080 --> 00:01:29.280
+if i were to put hello right here by
+
+00:01:28.400 --> 00:01:31.680
+mistake
+
+00:01:29.280 --> 00:01:33.439
+and then open the browser we'll say
+
+00:01:31.680 --> 00:01:35.759
+hello would be printed even though we
+
+00:01:33.439 --> 00:01:37.759
+might be processing some php here and
+
+00:01:35.759 --> 00:01:40.159
+then rendering some page in here
+
+00:01:37.759 --> 00:01:41.280
+you would just add that unwanted space
+
+00:01:40.159 --> 00:01:43.680
+and unwanted
+
+00:01:41.280 --> 00:01:46.320
+text right after it so the general rule
+
+00:01:43.680 --> 00:01:46.799
+is that if your php file is only php
+
+00:01:46.320 --> 00:01:49.200
+code
+
+00:01:46.799 --> 00:01:51.200
+then you should not have the closing tag
+
+00:01:49.200 --> 00:01:53.520
+if you're embedding your php within your
+
+00:01:51.200 --> 00:01:54.000
+html then you need to enclose your php
+
+00:01:53.520 --> 00:01:56.159
+code with
+
+00:01:54.000 --> 00:01:58.000
+the opening and closing tags so we'll
+
+00:01:56.159 --> 00:02:00.320
+remove that for now
+
+00:01:58.000 --> 00:02:02.399
+and let's print hello world to the
+
+00:02:00.320 --> 00:02:05.360
+screen so we're going to do that by
+
+00:02:02.399 --> 00:02:05.360
+using echo
+
+00:02:05.680 --> 00:02:10.000
+and end it with a semicolon so if we go
+
+00:02:08.080 --> 00:02:11.120
+and refresh the page we see hello world
+
+00:02:10.000 --> 00:02:13.360
+in the browser
+
+00:02:11.120 --> 00:02:15.599
+and if we inspect element here we only
+
+00:02:13.360 --> 00:02:17.680
+see the hello world and we don't see any
+
+00:02:15.599 --> 00:02:19.760
+of the actual php code that's because
+
+00:02:17.680 --> 00:02:21.840
+php is a server side language
+
+00:02:19.760 --> 00:02:23.680
+even though this seems simple it
+
+00:02:21.840 --> 00:02:24.239
+actually introduced us to three new
+
+00:02:23.680 --> 00:02:25.920
+things
+
+00:02:24.239 --> 00:02:28.400
+echo is what you would use to print
+
+00:02:25.920 --> 00:02:30.879
+something then we enclose the text
+
+00:02:28.400 --> 00:02:33.040
+within either a single or double quotes
+
+00:02:30.879 --> 00:02:34.480
+which indicates that it's a string and
+
+00:02:33.040 --> 00:02:35.280
+don't worry about the string or data
+
+00:02:34.480 --> 00:02:37.360
+types right now
+
+00:02:35.280 --> 00:02:38.879
+we'll talk more about the types later
+
+00:02:37.360 --> 00:02:40.879
+and finally the statement
+
+00:02:38.879 --> 00:02:42.879
+ends with the semicolon if you're coming
+
+00:02:40.879 --> 00:02:45.040
+from a python or a javascript background
+
+00:02:42.879 --> 00:02:46.480
+get used to writing semicolons because
+
+00:02:45.040 --> 00:02:47.760
+if you miss it this is where you're
+
+00:02:46.480 --> 00:02:50.560
+gonna get
+
+00:02:47.760 --> 00:02:52.239
+a parser so make sure to always have a
+
+00:02:50.560 --> 00:02:54.080
+semicolon there there are a couple of
+
+00:02:52.239 --> 00:02:56.319
+exceptions where a semicolon is not
+
+00:02:54.080 --> 00:02:58.800
+needed for example if you're closing the
+
+00:02:56.319 --> 00:03:00.959
+php tag it will automatically assume the
+
+00:02:58.800 --> 00:03:01.760
+semicolon on the last line before the
+
+00:03:00.959 --> 00:03:03.840
+closing time
+
+00:03:01.760 --> 00:03:04.800
+so if we close the tag right here and
+
+00:03:03.840 --> 00:03:07.040
+refresh the page
+
+00:03:04.800 --> 00:03:09.040
+it will work so basically you don't need
+
+00:03:07.040 --> 00:03:11.519
+the semicolon on the last line
+
+00:03:09.040 --> 00:03:12.800
+this is useful when you're embedding php
+
+00:03:11.519 --> 00:03:14.800
+within html
+
+00:03:12.800 --> 00:03:16.319
+and it's just a single line in those
+
+00:03:14.800 --> 00:03:18.080
+cases you don't need the
+
+00:03:16.319 --> 00:03:19.440
+semicolon if you have multiple lines
+
+00:03:18.080 --> 00:03:21.599
+though it's a good idea to stay
+
+00:03:19.440 --> 00:03:23.760
+consistent and just use the semicolons
+
+00:03:21.599 --> 00:03:24.720
+you could also execute this php script
+
+00:03:23.760 --> 00:03:27.599
+within your
+
+00:03:24.720 --> 00:03:29.680
+terminal so if we open uh xm control
+
+00:03:27.599 --> 00:03:31.599
+panel and click on shell here
+
+00:03:29.680 --> 00:03:32.959
+this will bring up the terminal we need
+
+00:03:31.599 --> 00:03:36.319
+to cd into
+
+00:03:32.959 --> 00:03:38.560
+our project directory which is htdocs
+
+00:03:36.319 --> 00:03:41.200
+program with geo and then you could run
+
+00:03:38.560 --> 00:03:42.680
+php files using the php command so
+
+00:03:41.200 --> 00:03:45.360
+that's php
+
+00:03:42.680 --> 00:03:46.799
+index.php and that prints hello world
+
+00:03:45.360 --> 00:03:48.560
+right here so you could basically
+
+00:03:46.799 --> 00:03:50.720
+execute your php scripts
+
+00:03:48.560 --> 00:03:51.920
+in command line if you want to another
+
+00:03:50.720 --> 00:03:55.120
+way to print something
+
+00:03:51.920 --> 00:03:56.159
+is you could use print which essentially
+
+00:03:55.120 --> 00:03:58.159
+is the same thing as
+
+00:03:56.159 --> 00:04:00.000
+echo it just has couple of differences
+
+00:03:58.159 --> 00:04:02.720
+and i'll mention those differences now
+
+00:04:00.000 --> 00:04:03.200
+for example print has a return value of
+
+00:04:02.720 --> 00:04:05.040
+1
+
+00:04:03.200 --> 00:04:06.799
+which means that this expression right
+
+00:04:05.040 --> 00:04:09.439
+here actually returns
+
+00:04:06.799 --> 00:04:10.159
+value and what i mean by that is that if
+
+00:04:09.439 --> 00:04:12.720
+i do
+
+00:04:10.159 --> 00:04:13.519
+echo and then print what this will do is
+
+00:04:12.720 --> 00:04:16.239
+that it will
+
+00:04:13.519 --> 00:04:16.639
+print out hello world and then append
+
+00:04:16.239 --> 00:04:18.239
+one
+
+00:04:16.639 --> 00:04:20.799
+at the end because this expression
+
+00:04:18.239 --> 00:04:22.720
+itself returns one so if we refresh the
+
+00:04:20.799 --> 00:04:24.400
+page here we see that one right here
+
+00:04:22.720 --> 00:04:26.560
+this means that print could be used
+
+00:04:24.400 --> 00:04:28.560
+within expressions while echo can't so
+
+00:04:26.560 --> 00:04:31.600
+for example if we did this the other way
+
+00:04:28.560 --> 00:04:33.759
+print echo this would not work and we
+
+00:04:31.600 --> 00:04:36.000
+would get the syntax error
+
+00:04:33.759 --> 00:04:38.639
+also you could call these like this with
+
+00:04:36.000 --> 00:04:38.639
+parentheses
+
+00:04:38.720 --> 00:04:43.840
+and it would still work and same goes
+
+00:04:41.120 --> 00:04:45.600
+with echo
+
+00:04:43.840 --> 00:04:47.199
+the other difference is that if you
+
+00:04:45.600 --> 00:04:49.440
+don't use parentheses
+
+00:04:47.199 --> 00:04:52.080
+and you're just echoing out text you
+
+00:04:49.440 --> 00:04:54.479
+could actually comma separate multiple
+
+00:04:52.080 --> 00:04:55.600
+words so for example you could do hello
+
+00:04:54.479 --> 00:04:58.560
+and then comma
+
+00:04:55.600 --> 00:05:00.479
+space and another comma and world and
+
+00:04:58.560 --> 00:05:01.840
+this would basically concatenate all
+
+00:05:00.479 --> 00:05:03.520
+these three into one
+
+00:05:01.840 --> 00:05:05.600
+and print that to the screen so if we
+
+00:05:03.520 --> 00:05:08.160
+refresh we get exactly same thing
+
+00:05:05.600 --> 00:05:10.320
+you cannot do this with print also echo
+
+00:05:08.160 --> 00:05:12.160
+is marginally faster than print so i
+
+00:05:10.320 --> 00:05:14.639
+would just suggest to stick with echo
+
+00:05:12.160 --> 00:05:16.639
+unless you have a specific reason to use
+
+00:05:14.639 --> 00:05:18.160
+print now before we move on to something
+
+00:05:16.639 --> 00:05:19.520
+else what if you wanted to print
+
+00:05:18.160 --> 00:05:22.720
+something like
+
+00:05:19.520 --> 00:05:23.360
+joe's invoice and as you can see editor
+
+00:05:22.720 --> 00:05:25.440
+is already
+
+00:05:23.360 --> 00:05:27.199
+warning us that there is something wrong
+
+00:05:25.440 --> 00:05:29.039
+here if we refresh the page we get
+
+00:05:27.199 --> 00:05:31.280
+syntax error and that means that we just
+
+00:05:29.039 --> 00:05:33.680
+need to escape this quote in here
+
+00:05:31.280 --> 00:05:34.320
+or we need to enclose it within double
+
+00:05:33.680 --> 00:05:37.600
+quotes
+
+00:05:34.320 --> 00:05:40.560
+so one way is we could use backslash
+
+00:05:37.600 --> 00:05:41.199
+and that will work the other way is we
+
+00:05:40.560 --> 00:05:44.080
+could
+
+00:05:41.199 --> 00:05:45.039
+enclose these in double quotes and that
+
+00:05:44.080 --> 00:05:46.800
+would still work
+
+00:05:45.039 --> 00:05:48.880
+so what if you wanted to assign these to
+
+00:05:46.800 --> 00:05:50.960
+a variable the variable should start
+
+00:05:48.880 --> 00:05:51.840
+with a dollar sign so we could define
+
+00:05:50.960 --> 00:05:54.720
+something like
+
+00:05:51.840 --> 00:05:56.560
+name and call it geo and then echo that
+
+00:05:54.720 --> 00:05:58.560
+variable out
+
+00:05:56.560 --> 00:06:00.240
+and if we refresh the page the name is
+
+00:05:58.560 --> 00:06:02.319
+printed correctly there are a few rules
+
+00:06:00.240 --> 00:06:04.720
+when creating variables in php
+
+00:06:02.319 --> 00:06:06.000
+they must either start with a letter or
+
+00:06:04.720 --> 00:06:08.240
+an underscore the letter
+
+00:06:06.000 --> 00:06:10.160
+can be either uppercase or lowercase but
+
+00:06:08.240 --> 00:06:11.440
+it cannot be a number or a special
+
+00:06:10.160 --> 00:06:13.680
+character for example
+
+00:06:11.440 --> 00:06:15.759
+you cannot start a variable with the
+
+00:06:13.680 --> 00:06:17.680
+number you'll get a syntax error
+
+00:06:15.759 --> 00:06:19.759
+but you could start with the underscore
+
+00:06:17.680 --> 00:06:22.639
+and then numbers and that would work
+
+00:06:19.759 --> 00:06:24.000
+so if we put it here that would work the
+
+00:06:22.639 --> 00:06:25.520
+other rule is that you cannot have
+
+00:06:24.000 --> 00:06:26.080
+special characters like these for
+
+00:06:25.520 --> 00:06:28.400
+example
+
+00:06:26.080 --> 00:06:29.919
+also you cannot assign a value to a
+
+00:06:28.400 --> 00:06:32.960
+variable called
+
+00:06:29.919 --> 00:06:35.280
+this and that's because this refers to
+
+00:06:32.960 --> 00:06:37.199
+the object and we'll talk about objects
+
+00:06:35.280 --> 00:06:39.120
+in later videos so don't worry about it
+
+00:06:37.199 --> 00:06:39.600
+now just know that you cannot set this
+
+00:06:39.120 --> 00:06:42.000
+to
+
+00:06:39.600 --> 00:06:43.440
+hello and as you see some editors will
+
+00:06:42.000 --> 00:06:44.880
+underline this and tell you that you
+
+00:06:43.440 --> 00:06:46.960
+cannot reassign this
+
+00:06:44.880 --> 00:06:49.360
+and if you refresh here we'll get a
+
+00:06:46.960 --> 00:06:51.280
+fatal error the variables in php by
+
+00:06:49.360 --> 00:06:52.960
+default are assigned by value
+
+00:06:51.280 --> 00:06:54.720
+let me show you what i mean so if we
+
+00:06:52.960 --> 00:06:56.800
+have a variable called x
+
+00:06:54.720 --> 00:06:57.919
+which equals to 1 and then we have a
+
+00:06:56.800 --> 00:07:01.199
+variable y
+
+00:06:57.919 --> 00:07:04.560
+which equals to x and then we
+
+00:07:01.199 --> 00:07:07.440
+change the value of x to 3
+
+00:07:04.560 --> 00:07:08.240
+and then we print y what will be printed
+
+00:07:07.440 --> 00:07:10.479
+is 1
+
+00:07:08.240 --> 00:07:11.840
+and not 3. that's because variables are
+
+00:07:10.479 --> 00:07:13.759
+assigned by a value
+
+00:07:11.840 --> 00:07:16.000
+on the other hand if you actually wanted
+
+00:07:13.759 --> 00:07:17.759
+y to change whenever x changes
+
+00:07:16.000 --> 00:07:20.000
+then we need to assign variables by
+
+00:07:17.759 --> 00:07:21.919
+reference instead of by value and this
+
+00:07:20.000 --> 00:07:22.800
+might sound confusing but it's actually
+
+00:07:21.919 --> 00:07:24.560
+pretty simple
+
+00:07:22.800 --> 00:07:26.560
+also don't worry about it too much we'll
+
+00:07:24.560 --> 00:07:28.560
+talk about this more in later videos and
+
+00:07:26.560 --> 00:07:31.120
+you'll see how we're going to use these
+
+00:07:28.560 --> 00:07:33.280
+but to assign a variable by reference
+
+00:07:31.120 --> 00:07:36.240
+you need to add the ampersand right here
+
+00:07:33.280 --> 00:07:37.120
+so now y is equal to the reference of
+
+00:07:36.240 --> 00:07:39.759
+variable x
+
+00:07:37.120 --> 00:07:40.160
+so anytime x changes the y will also
+
+00:07:39.759 --> 00:07:42.160
+change
+
+00:07:40.160 --> 00:07:43.599
+so right now if we refresh the page the
+
+00:07:42.160 --> 00:07:45.520
+y is equal to 3.
+
+00:07:43.599 --> 00:07:47.120
+so now that you know what variables are
+
+00:07:45.520 --> 00:07:49.680
+let's create a variable
+
+00:07:47.120 --> 00:07:50.720
+first name here and call that geo and
+
+00:07:49.680 --> 00:07:54.319
+let's echo
+
+00:07:50.720 --> 00:07:56.080
+hello first name let's see what we get
+
+00:07:54.319 --> 00:07:58.080
+and it's not what you would expect the
+
+00:07:56.080 --> 00:08:00.400
+first name here is just being printed
+
+00:07:58.080 --> 00:08:01.840
+as is and that's because we're enclosing
+
+00:08:00.400 --> 00:08:04.160
+it within single quotes
+
+00:08:01.840 --> 00:08:06.000
+with single quotes the text gets printed
+
+00:08:04.160 --> 00:08:07.120
+as is meaning that you cannot use
+
+00:08:06.000 --> 00:08:08.800
+variables inside
+
+00:08:07.120 --> 00:08:10.400
+if you want to get the value of the
+
+00:08:08.800 --> 00:08:12.000
+variable then you need to change the
+
+00:08:10.400 --> 00:08:14.800
+single quotes to double quotes
+
+00:08:12.000 --> 00:08:15.680
+and now if we refresh this page we see
+
+00:08:14.800 --> 00:08:18.400
+hello geo
+
+00:08:15.680 --> 00:08:19.919
+to me however this is not that readable
+
+00:08:18.400 --> 00:08:22.560
+it is entirely up to you
+
+00:08:19.919 --> 00:08:24.400
+but you will see some developers and
+
+00:08:22.560 --> 00:08:26.479
+close the variables with the
+
+00:08:24.400 --> 00:08:28.560
+curly braces like this which adds more
+
+00:08:26.479 --> 00:08:29.919
+clarity that it's a variable and if you
+
+00:08:28.560 --> 00:08:31.280
+refresh it still works
+
+00:08:29.919 --> 00:08:33.440
+another way is that you could
+
+00:08:31.280 --> 00:08:35.120
+concatenate text with a variable
+
+00:08:33.440 --> 00:08:36.719
+and we'll talk more about operators
+
+00:08:35.120 --> 00:08:39.599
+later so just bear with me here
+
+00:08:36.719 --> 00:08:40.880
+we can replace this with hello and then
+
+00:08:39.599 --> 00:08:43.279
+we use a dot
+
+00:08:40.880 --> 00:08:44.800
+and then first name and that here is a
+
+00:08:43.279 --> 00:08:46.480
+concatenation operator
+
+00:08:44.800 --> 00:08:48.720
+and if we refresh the page it still
+
+00:08:46.480 --> 00:08:49.519
+works so we have covered how to run php
+
+00:08:48.720 --> 00:08:52.480
+and command line
+
+00:08:49.519 --> 00:08:55.279
+how to run php in browser but how do we
+
+00:08:52.480 --> 00:08:55.839
+actually embed php within html so let's
+
+00:08:55.279 --> 00:08:59.839
+replace
+
+00:08:55.839 --> 00:08:59.839
+everything here with the basic html
+
+00:09:00.720 --> 00:09:05.200
+and refresh and we have the html so
+
+00:09:03.200 --> 00:09:05.680
+let's say we wanted to print a hello
+
+00:09:05.200 --> 00:09:08.080
+world
+
+00:09:05.680 --> 00:09:09.519
+instead of this heading here using php
+
+00:09:08.080 --> 00:09:11.920
+and as mentioned before
+
+00:09:09.519 --> 00:09:14.320
+if you want to execute php code you have
+
+00:09:11.920 --> 00:09:16.399
+to enclose it uh within the opening and
+
+00:09:14.320 --> 00:09:20.560
+closing tags so we're going to
+
+00:09:16.399 --> 00:09:23.680
+open php here and then echo hello world
+
+00:09:20.560 --> 00:09:25.680
+and close if you refresh that works now
+
+00:09:23.680 --> 00:09:28.640
+there is a shorter version to this
+
+00:09:25.680 --> 00:09:29.839
+which is less than sign question mark
+
+00:09:28.640 --> 00:09:31.600
+and then equal sign
+
+00:09:29.839 --> 00:09:33.760
+and that pretty much is the same thing
+
+00:09:31.600 --> 00:09:35.200
+as php echo and then
+
+00:09:33.760 --> 00:09:37.600
+whatever you want to echo and as you
+
+00:09:35.200 --> 00:09:39.279
+noticed i'm omitting the semicolon here
+
+00:09:37.600 --> 00:09:41.360
+because it's just a one-liner and there
+
+00:09:39.279 --> 00:09:43.519
+is no reason to have a semicolon here
+
+00:09:41.360 --> 00:09:44.800
+and that would still work so if you just
+
+00:09:43.519 --> 00:09:47.519
+need to print something
+
+00:09:44.800 --> 00:09:49.519
+you should use this shorthand version if
+
+00:09:47.519 --> 00:09:51.760
+you need to process some php then you
+
+00:09:49.519 --> 00:09:54.320
+need to enclose your php code block
+
+00:09:51.760 --> 00:09:56.320
+within the php opening and closing
+
+00:09:54.320 --> 00:09:57.440
+tags so for example you could assign a
+
+00:09:56.320 --> 00:10:00.480
+variable here
+
+00:09:57.440 --> 00:10:04.000
+equals 10 y equals 5
+
+00:10:00.480 --> 00:10:06.240
+and then you could echo x comma y
+
+00:10:04.000 --> 00:10:07.040
+and if you refresh it gets printed
+
+00:10:06.240 --> 00:10:09.600
+correctly
+
+00:10:07.040 --> 00:10:11.200
+now you could also echo out html
+
+00:10:09.600 --> 00:10:14.320
+directly from the php
+
+00:10:11.200 --> 00:10:17.360
+so for example let's move this
+
+00:10:14.320 --> 00:10:18.800
+right below and here we could print the
+
+00:10:17.360 --> 00:10:20.959
+content within
+
+00:10:18.800 --> 00:10:23.120
+a paragraph for example and this would
+
+00:10:20.959 --> 00:10:24.959
+still work if we refresh the page
+
+00:10:23.120 --> 00:10:26.959
+this is printed within paragraph because
+
+00:10:24.959 --> 00:10:28.240
+we can inspect element and we see that
+
+00:10:26.959 --> 00:10:29.920
+it's within the paragraph
+
+00:10:28.240 --> 00:10:32.560
+this can be useful for things like
+
+00:10:29.920 --> 00:10:34.880
+dynamically generated htmls for example
+
+00:10:32.560 --> 00:10:37.760
+but in general i would say that it's not
+
+00:10:34.880 --> 00:10:40.160
+good idea to mix html directly in your
+
+00:10:37.760 --> 00:10:42.000
+php we'll talk more about separating
+
+00:10:40.160 --> 00:10:43.839
+your presentation logic from your
+
+00:10:42.000 --> 00:10:45.760
+business logic in later videos
+
+00:10:43.839 --> 00:10:47.040
+so let's talk about comments how would
+
+00:10:45.760 --> 00:10:49.120
+you comment something out
+
+00:10:47.040 --> 00:10:50.800
+say that three months later you come
+
+00:10:49.120 --> 00:10:51.279
+back and you have no idea what this
+
+00:10:50.800 --> 00:10:53.519
+means
+
+00:10:51.279 --> 00:10:55.600
+for such cases you would probably leave
+
+00:10:53.519 --> 00:10:56.480
+comments on your code so one way to
+
+00:10:55.600 --> 00:10:59.120
+leave a comment
+
+00:10:56.480 --> 00:11:00.959
+is using double slash and then just type
+
+00:10:59.120 --> 00:11:02.720
+your comment and this is just a single
+
+00:11:00.959 --> 00:11:04.720
+line of a comment the other way of
+
+00:11:02.720 --> 00:11:05.360
+writing a single line of comment is
+
+00:11:04.720 --> 00:11:09.040
+using
+
+00:11:05.360 --> 00:11:09.600
+the hashtag if you want multi-line
+
+00:11:09.040 --> 00:11:11.360
+comments
+
+00:11:09.600 --> 00:11:12.880
+then you would write it like this so
+
+00:11:11.360 --> 00:11:13.680
+it's pretty much the same as other
+
+00:11:12.880 --> 00:11:15.519
+languages
+
+00:11:13.680 --> 00:11:17.839
+and you could have multiple lines here
+
+00:11:15.519 --> 00:11:19.680
+and if you've seen something like
+
+00:11:17.839 --> 00:11:21.360
+this before this is something called
+
+00:11:19.680 --> 00:11:23.600
+duck blocks which you would use to write
+
+00:11:21.360 --> 00:11:25.680
+the documentation for your source code
+
+00:11:23.600 --> 00:11:28.560
+and we'll cover those more once we move
+
+00:11:25.680 --> 00:11:29.760
+on to the object oriented php for now
+
+00:11:28.560 --> 00:11:31.279
+you don't need to worry about it
+
+00:11:29.760 --> 00:11:32.800
+now there is a couple of things you need
+
+00:11:31.279 --> 00:11:34.959
+to know about the comments
+
+00:11:32.800 --> 00:11:37.200
+if you put the comment on the same line
+
+00:11:34.959 --> 00:11:39.440
+as your closing php tag
+
+00:11:37.200 --> 00:11:41.440
+right here so if we were to put a
+
+00:11:39.440 --> 00:11:42.880
+comment right here it's not going to
+
+00:11:41.440 --> 00:11:45.839
+comment out this
+
+00:11:42.880 --> 00:11:46.560
+closing php tag so if you put something
+
+00:11:45.839 --> 00:11:49.440
+after it
+
+00:11:46.560 --> 00:11:51.519
+like hello you cannot expect that this
+
+00:11:49.440 --> 00:11:53.760
+would comment out the hello here
+
+00:11:51.519 --> 00:11:55.360
+it would still print hello another thing
+
+00:11:53.760 --> 00:11:56.000
+to note is that you should not nest
+
+00:11:55.360 --> 00:11:57.519
+multi-line
+
+00:11:56.000 --> 00:11:59.360
+comments so for example if you have a
+
+00:11:57.519 --> 00:12:00.240
+multi-line comment here you should not
+
+00:11:59.360 --> 00:12:02.000
+add another
+
+00:12:00.240 --> 00:12:04.160
+comment right here because this will
+
+00:12:02.000 --> 00:12:05.279
+result in error if we refresh we'll get
+
+00:12:04.160 --> 00:12:06.959
+a syntax error
+
+00:12:05.279 --> 00:12:08.480
+so this is it for this video we've
+
+00:12:06.959 --> 00:12:10.560
+covered the basic syntax
+
+00:12:08.480 --> 00:12:12.720
+you know how to echo something out to
+
+00:12:10.560 --> 00:12:13.040
+the browser you know how to run php in
+
+00:12:12.720 --> 00:12:15.600
+the
+
+00:12:13.040 --> 00:12:18.240
+command line you know how to embed php
+
+00:12:15.600 --> 00:12:20.240
+within the html you know about variables
+
+00:12:18.240 --> 00:12:21.920
+how to write comments and so on
+
+00:12:20.240 --> 00:12:24.320
+in the next video we'll talk about
+
+00:12:21.920 --> 00:12:26.000
+constants and variable variables
+
+00:12:24.320 --> 00:12:27.839
+and if variable variables sounds
+
+00:12:26.000 --> 00:12:29.360
+confusing to you it's not
+
+00:12:27.839 --> 00:12:30.800
+so thank you for watching please hit
+
+00:12:29.360 --> 00:12:33.360
+like and subscribe and i'll see you on
+
+00:12:30.800 --> 00:12:33.360
+the next one

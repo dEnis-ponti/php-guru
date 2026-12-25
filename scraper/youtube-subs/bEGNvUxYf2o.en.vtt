@@ -1,0 +1,916 @@
+WEBVTT
+
+00:00:05.440 --> 00:00:08.960
+we covered constants in the first
+
+00:00:07.200 --> 00:00:10.880
+section of this course i will leave the
+
+00:00:08.960 --> 00:00:12.559
+link to that video in the description so
+
+00:00:10.880 --> 00:00:14.960
+check it out if you want to you could
+
+00:00:12.559 --> 00:00:16.480
+also have constants defined per class
+
+00:00:14.960 --> 00:00:18.080
+and that is what we'll be covering in
+
+00:00:16.480 --> 00:00:19.279
+this video along with the scope
+
+00:00:18.080 --> 00:00:20.960
+resolution operator
+
+00:00:19.279 --> 00:00:22.960
+as you know constants are immutable
+
+00:00:20.960 --> 00:00:25.199
+meaning that you cannot change the value
+
+00:00:22.960 --> 00:00:27.119
+once it's defined we define constants
+
+00:00:25.199 --> 00:00:29.119
+similar to properties but we follow
+
+00:00:27.119 --> 00:00:31.279
+standard to keep all constant names
+
+00:00:29.119 --> 00:00:32.000
+uppercase and use underscores as the
+
+00:00:31.279 --> 00:00:33.600
+separator
+
+00:00:32.000 --> 00:00:35.280
+so for example if i go to the
+
+00:00:33.600 --> 00:00:35.840
+transaction class from the previous
+
+00:00:35.280 --> 00:00:37.600
+lesson
+
+00:00:35.840 --> 00:00:39.680
+let's define some constants to this
+
+00:00:37.600 --> 00:00:41.840
+class a transaction can have status
+
+00:00:39.680 --> 00:00:43.840
+right transaction can be in paid status
+
+00:00:41.840 --> 00:00:44.480
+or it could be in pending status or it
+
+00:00:43.840 --> 00:00:47.120
+could be in
+
+00:00:44.480 --> 00:00:48.879
+decline status etc so let's create some
+
+00:00:47.120 --> 00:00:50.000
+of those so to create constants we use
+
+00:00:48.879 --> 00:00:51.760
+the const keyword
+
+00:00:50.000 --> 00:00:53.280
+followed by the constant name and for
+
+00:00:51.760 --> 00:00:55.440
+the constant name we follow the
+
+00:00:53.280 --> 00:00:57.680
+standards and keep them in all uppercase
+
+00:00:55.440 --> 00:00:58.960
+and we use underscores as separators so
+
+00:00:57.680 --> 00:01:00.960
+we'll call it status
+
+00:00:58.960 --> 00:01:02.879
+paid and for the value we can either set
+
+00:01:00.960 --> 00:01:04.960
+it to integer or to string
+
+00:01:02.879 --> 00:01:06.240
+depending on how you want to store and
+
+00:01:04.960 --> 00:01:07.840
+keep these statuses
+
+00:01:06.240 --> 00:01:09.520
+in this case i'm just going to use all
+
+00:01:07.840 --> 00:01:11.360
+lowercase values so i'm
+
+00:01:09.520 --> 00:01:13.200
+just going to say paid for this and then
+
+00:01:11.360 --> 00:01:16.080
+we can duplicate this and say
+
+00:01:13.200 --> 00:01:17.680
+status pending and set this to pending
+
+00:01:16.080 --> 00:01:19.840
+and we set status declined
+
+00:01:17.680 --> 00:01:22.080
+you could also assign access modifiers
+
+00:01:19.840 --> 00:01:24.159
+or visibility to the class constant if
+
+00:01:22.080 --> 00:01:26.240
+you don't by default they will be set to
+
+00:01:24.159 --> 00:01:28.479
+public but i encourage and recommend
+
+00:01:26.240 --> 00:01:30.079
+to always define the visibility even if
+
+00:01:28.479 --> 00:01:31.119
+it's public so in this case i'm going to
+
+00:01:30.079 --> 00:01:33.200
+set them to public
+
+00:01:31.119 --> 00:01:35.040
+so now that we have defined constants
+
+00:01:33.200 --> 00:01:36.320
+how can we actually access them as you
+
+00:01:35.040 --> 00:01:38.320
+remember when we defined
+
+00:01:36.320 --> 00:01:40.720
+non-class constants we were able to
+
+00:01:38.320 --> 00:01:42.560
+access them by simply referring or using
+
+00:01:40.720 --> 00:01:44.320
+the constant name but to access the
+
+00:01:42.560 --> 00:01:46.520
+class constants we need to access them
+
+00:01:44.320 --> 00:01:47.680
+using the class name so if you go to
+
+00:01:46.520 --> 00:01:49.759
+index.php
+
+00:01:47.680 --> 00:01:51.360
+and let me comment this out for now we
+
+00:01:49.759 --> 00:01:53.119
+could use the class name which is
+
+00:01:51.360 --> 00:01:54.000
+transaction and then we use double
+
+00:01:53.119 --> 00:01:56.159
+columns which is
+
+00:01:54.000 --> 00:01:57.920
+called the scope resolution operator and
+
+00:01:56.159 --> 00:02:00.240
+then the constant name so we could
+
+00:01:57.920 --> 00:02:01.680
+start as paid and let's echo that out
+
+00:02:00.240 --> 00:02:03.920
+and if we refresh the page
+
+00:02:01.680 --> 00:02:04.799
+we see paid is printed class constants
+
+00:02:03.920 --> 00:02:07.280
+are allocated
+
+00:02:04.799 --> 00:02:08.640
+once per class and not per instance
+
+00:02:07.280 --> 00:02:10.560
+which means that we don't need to have
+
+00:02:08.640 --> 00:02:12.400
+the instance of the class to access the
+
+00:02:10.560 --> 00:02:14.480
+class constants now in addition to
+
+00:02:12.400 --> 00:02:15.280
+accessing constants on the class level
+
+00:02:14.480 --> 00:02:17.280
+you could actually
+
+00:02:15.280 --> 00:02:19.120
+access them on the object level as well
+
+00:02:17.280 --> 00:02:20.800
+so if i bring this back here where i
+
+00:02:19.120 --> 00:02:22.560
+have the transaction instance
+
+00:02:20.800 --> 00:02:24.400
+instead of doing transaction i could
+
+00:02:22.560 --> 00:02:26.400
+actually access it on the variable
+
+00:02:24.400 --> 00:02:28.400
+this way and this will still work so if
+
+00:02:26.400 --> 00:02:30.640
+i refresh it will still print paid
+
+00:02:28.400 --> 00:02:32.400
+if you set the class constant to private
+
+00:02:30.640 --> 00:02:33.200
+you will no longer be able to access
+
+00:02:32.400 --> 00:02:35.040
+that constant
+
+00:02:33.200 --> 00:02:36.640
+outside of the class the same way you
+
+00:02:35.040 --> 00:02:38.720
+wouldn't be able to access the class
+
+00:02:36.640 --> 00:02:40.879
+properties so let's change this to
+
+00:02:38.720 --> 00:02:42.879
+private and if i refresh the page we get
+
+00:02:40.879 --> 00:02:44.160
+the fatal layer however you could access
+
+00:02:42.879 --> 00:02:46.239
+them within the class
+
+00:02:44.160 --> 00:02:47.280
+and to access constants within the class
+
+00:02:46.239 --> 00:02:49.519
+you need to use
+
+00:02:47.280 --> 00:02:50.800
+the class name which is one way of doing
+
+00:02:49.519 --> 00:02:53.519
+it so let's var
+
+00:02:50.800 --> 00:02:55.440
+dump and let's comment this out for now
+
+00:02:53.519 --> 00:02:57.440
+let's refresh the page we get paid
+
+00:02:55.440 --> 00:02:59.680
+and another way to access it is by using
+
+00:02:57.440 --> 00:03:00.560
+the self keyword and self refers to the
+
+00:02:59.680 --> 00:03:03.280
+current class
+
+00:03:00.560 --> 00:03:05.519
+so it's similar to this variable which
+
+00:03:03.280 --> 00:03:07.519
+refers to the calling object but self
+
+00:03:05.519 --> 00:03:08.959
+refers to the current class or the class
+
+00:03:07.519 --> 00:03:10.319
+where it's called there are more
+
+00:03:08.959 --> 00:03:11.840
+differences between self
+
+00:03:10.319 --> 00:03:13.360
+and this and we'll talk about that in
+
+00:03:11.840 --> 00:03:15.360
+the next video once we get to the
+
+00:03:13.360 --> 00:03:18.080
+statics but if i refresh the page
+
+00:03:15.360 --> 00:03:19.200
+it still prints paid a class also has a
+
+00:03:18.080 --> 00:03:21.920
+magic constant
+
+00:03:19.200 --> 00:03:24.319
+called class which resolves at compile
+
+00:03:21.920 --> 00:03:25.840
+time and returns a fully qualified class
+
+00:03:24.319 --> 00:03:28.239
+name so for example
+
+00:03:25.840 --> 00:03:30.239
+in here we could do a transaction then
+
+00:03:28.239 --> 00:03:30.560
+use the scope resolution operator and
+
+00:03:30.239 --> 00:03:33.040
+then
+
+00:03:30.560 --> 00:03:34.959
+use class and if you refresh the page it
+
+00:03:33.040 --> 00:03:36.959
+prints the fully qualified class name
+
+00:03:34.959 --> 00:03:38.799
+now this can work on objects and you can
+
+00:03:36.959 --> 00:03:40.560
+also work on the class itself
+
+00:03:38.799 --> 00:03:42.720
+so we could do it this way and it will
+
+00:03:40.560 --> 00:03:44.799
+still print fully qualified class name
+
+00:03:42.720 --> 00:03:46.000
+there are many use cases for constants
+
+00:03:44.799 --> 00:03:47.760
+if you have data or
+
+00:03:46.000 --> 00:03:49.760
+information that does not change and
+
+00:03:47.760 --> 00:03:51.920
+keep referencing all over the code it's
+
+00:03:49.760 --> 00:03:54.080
+better to move it into a class constant
+
+00:03:51.920 --> 00:03:55.280
+so that way if it ever changes you only
+
+00:03:54.080 --> 00:03:57.519
+change it in one place
+
+00:03:55.280 --> 00:04:00.000
+another use case is to define constants
+
+00:03:57.519 --> 00:04:02.159
+as sort of enumerations or enums the
+
+00:04:00.000 --> 00:04:04.400
+same way i just did it for transaction
+
+00:04:02.159 --> 00:04:06.319
+it allows you to not hard code these
+
+00:04:04.400 --> 00:04:08.319
+values if you notice that you're hard
+
+00:04:06.319 --> 00:04:09.360
+coding some piece of data that does not
+
+00:04:08.319 --> 00:04:11.360
+change that often
+
+00:04:09.360 --> 00:04:12.879
+consider replacing them with constants
+
+00:04:11.360 --> 00:04:14.000
+and i'll show you an example let's
+
+00:04:12.879 --> 00:04:16.959
+create a method here
+
+00:04:14.000 --> 00:04:17.440
+called set status and it will accept a
+
+00:04:16.959 --> 00:04:19.519
+string
+
+00:04:17.440 --> 00:04:20.479
+status and it will set the property
+
+00:04:19.519 --> 00:04:22.800
+status and
+
+00:04:20.479 --> 00:04:24.560
+let's simply return this let's set the
+
+00:04:22.800 --> 00:04:26.800
+return type to
+
+00:04:24.560 --> 00:04:28.720
+self and as you remember previously when
+
+00:04:26.800 --> 00:04:31.040
+we set the return type to the current
+
+00:04:28.720 --> 00:04:32.000
+class we use the class name so like this
+
+00:04:31.040 --> 00:04:34.240
+transaction
+
+00:04:32.000 --> 00:04:36.000
+but you could also use the keyword self
+
+00:04:34.240 --> 00:04:37.680
+which refers to the current class
+
+00:04:36.000 --> 00:04:39.440
+so it would still work now we need to
+
+00:04:37.680 --> 00:04:41.520
+create the status property right so
+
+00:04:39.440 --> 00:04:44.400
+let's do private string
+
+00:04:41.520 --> 00:04:44.800
+status and let's set the default status
+
+00:04:44.400 --> 00:04:47.199
+to
+
+00:04:44.800 --> 00:04:49.360
+pending and let me comment these out for
+
+00:04:47.199 --> 00:04:51.280
+now so that i can show you both
+
+00:04:49.360 --> 00:04:53.280
+with and without constants now you could
+
+00:04:51.280 --> 00:04:53.759
+set the default status straight in here
+
+00:04:53.280 --> 00:04:55.759
+as well
+
+00:04:53.759 --> 00:04:57.840
+this way pending or you could set it in
+
+00:04:55.759 --> 00:04:59.600
+a constructor it's entirely up to you
+
+00:04:57.840 --> 00:05:02.639
+how you want to do it now let's say
+
+00:04:59.600 --> 00:05:03.440
+transaction set status and let's set it
+
+00:05:02.639 --> 00:05:06.000
+to paid
+
+00:05:03.440 --> 00:05:08.000
+now let's var dump transaction and we
+
+00:05:06.000 --> 00:05:09.840
+see that transaction status is set to
+
+00:05:08.000 --> 00:05:11.120
+paid right it's a private property and
+
+00:05:09.840 --> 00:05:13.199
+the value it's set to
+
+00:05:11.120 --> 00:05:15.520
+is paid now this is all good and it's
+
+00:05:13.199 --> 00:05:18.000
+working but imagine doing this all over
+
+00:05:15.520 --> 00:05:20.080
+your code you're essentially hard coding
+
+00:05:18.000 --> 00:05:21.680
+these and you might make a typo and pass
+
+00:05:20.080 --> 00:05:23.520
+something like this and it will still
+
+00:05:21.680 --> 00:05:24.560
+work right and even though this does not
+
+00:05:23.520 --> 00:05:26.560
+cause any errors
+
+00:05:24.560 --> 00:05:28.639
+you might introduce some bugs somewhere
+
+00:05:26.560 --> 00:05:30.560
+else in your code also you could pass
+
+00:05:28.639 --> 00:05:32.080
+any invalid status and it will still
+
+00:05:30.560 --> 00:05:34.160
+work right and again this could
+
+00:05:32.080 --> 00:05:34.560
+introduce bugs in another part of your
+
+00:05:34.160 --> 00:05:36.320
+code
+
+00:05:34.560 --> 00:05:38.639
+this is where constants can help you if
+
+00:05:36.320 --> 00:05:39.039
+we go back here we have these constants
+
+00:05:38.639 --> 00:05:41.120
+right
+
+00:05:39.039 --> 00:05:42.080
+so instead of hard coding this data we
+
+00:05:41.120 --> 00:05:45.680
+could simply
+
+00:05:42.080 --> 00:05:48.880
+set self status pending and on index
+
+00:05:45.680 --> 00:05:49.520
+we could pass transaction paid now if we
+
+00:05:48.880 --> 00:05:51.440
+refresh
+
+00:05:49.520 --> 00:05:52.720
+everything still works and we have
+
+00:05:51.440 --> 00:05:54.960
+solved one problem
+
+00:05:52.720 --> 00:05:57.120
+the problem we solved is with the typos
+
+00:05:54.960 --> 00:05:59.039
+now we are passing the constant so we
+
+00:05:57.120 --> 00:06:01.600
+know that we're not going to make typos
+
+00:05:59.039 --> 00:06:03.440
+however we could still pass any invalid
+
+00:06:01.600 --> 00:06:05.280
+status here and this still works to
+
+00:06:03.440 --> 00:06:07.600
+solve this second case we could simply
+
+00:06:05.280 --> 00:06:09.759
+introduce some kind of validation on the
+
+00:06:07.600 --> 00:06:10.080
+set status method so in here we could
+
+00:06:09.759 --> 00:06:12.639
+say
+
+00:06:10.080 --> 00:06:14.800
+if status is paid or status is pending
+
+00:06:12.639 --> 00:06:15.120
+or status is declined then everything is
+
+00:06:14.800 --> 00:06:16.960
+good
+
+00:06:15.120 --> 00:06:18.400
+otherwise maybe throw an exception or
+
+00:06:16.960 --> 00:06:20.000
+throw some kind of error but this would
+
+00:06:18.400 --> 00:06:21.280
+be bunch of conditionals here
+
+00:06:20.000 --> 00:06:23.039
+right and as you would add more
+
+00:06:21.280 --> 00:06:24.400
+constants and more statuses you would
+
+00:06:23.039 --> 00:06:26.000
+need to modify this method
+
+00:06:24.400 --> 00:06:28.240
+instead of this we could simply
+
+00:06:26.000 --> 00:06:31.039
+introduce another constant here
+
+00:06:28.240 --> 00:06:32.960
+called all statuses and set this to an
+
+00:06:31.039 --> 00:06:35.280
+array the keys can be the
+
+00:06:32.960 --> 00:06:36.319
+actual statuses so we could the self
+
+00:06:35.280 --> 00:06:38.160
+status paid
+
+00:06:36.319 --> 00:06:40.160
+and you could actually introduce some
+
+00:06:38.160 --> 00:06:41.759
+kind of friendly name to this status
+
+00:06:40.160 --> 00:06:44.000
+because you already have these values
+
+00:06:41.759 --> 00:06:45.520
+available as keys and for the values of
+
+00:06:44.000 --> 00:06:47.520
+this array you could give it a friendly
+
+00:06:45.520 --> 00:06:49.599
+name that you could later use to display
+
+00:06:47.520 --> 00:06:51.599
+to the user so in here we can say
+
+00:06:49.599 --> 00:06:53.680
+paid with the first letter capital then
+
+00:06:51.599 --> 00:06:54.639
+we could do pending and then we could do
+
+00:06:53.680 --> 00:06:56.639
+declined
+
+00:06:54.639 --> 00:06:58.560
+this way this is also something called a
+
+00:06:56.639 --> 00:07:00.800
+lookup table and we'll talk about lookup
+
+00:06:58.560 --> 00:07:02.960
+tables later in the course and now in
+
+00:07:00.800 --> 00:07:05.360
+the set status method we could simply
+
+00:07:02.960 --> 00:07:07.599
+check if the given status exists in the
+
+00:07:05.360 --> 00:07:09.680
+all statuses array and if it does not
+
+00:07:07.599 --> 00:07:11.919
+exist we can then maybe throw some kind
+
+00:07:09.680 --> 00:07:13.759
+of exception or an error and we'll cover
+
+00:07:11.919 --> 00:07:15.360
+the exceptions later in the course so
+
+00:07:13.759 --> 00:07:17.599
+don't worry about it now just bear with
+
+00:07:15.360 --> 00:07:19.599
+me here now if we refresh the page
+
+00:07:17.599 --> 00:07:21.840
+we're going to get this error that this
+
+00:07:19.599 --> 00:07:22.560
+transaction does not exist now we can go
+
+00:07:21.840 --> 00:07:24.560
+back here
+
+00:07:22.560 --> 00:07:26.560
+and fix this and pass the proper
+
+00:07:24.560 --> 00:07:28.560
+transaction all right so we've sold both
+
+00:07:26.560 --> 00:07:30.720
+problems but there is the one thing that
+
+00:07:28.560 --> 00:07:32.560
+bothers me we're kind of coupling these
+
+00:07:30.720 --> 00:07:32.880
+constants with the transaction class
+
+00:07:32.560 --> 00:07:35.120
+right
+
+00:07:32.880 --> 00:07:36.960
+transaction class should be responsible
+
+00:07:35.120 --> 00:07:38.720
+for processing and working with
+
+00:07:36.960 --> 00:07:41.280
+transactions i don't think it should be
+
+00:07:38.720 --> 00:07:43.120
+responsible for storing status constants
+
+00:07:41.280 --> 00:07:45.599
+it does not make sense to refer to
+
+00:07:43.120 --> 00:07:47.039
+transaction class outside of the object
+
+00:07:45.599 --> 00:07:49.120
+to access the constants
+
+00:07:47.039 --> 00:07:50.879
+imagine we had to access this constant
+
+00:07:49.120 --> 00:07:53.280
+somewhere else where transaction
+
+00:07:50.879 --> 00:07:55.039
+object wasn't needed maybe for display
+
+00:07:53.280 --> 00:07:57.039
+referencing a class that has
+
+00:07:55.039 --> 00:07:59.199
+other business logic in it just to get
+
+00:07:57.039 --> 00:08:00.639
+the constant values would not look good
+
+00:07:59.199 --> 00:08:02.479
+to me so what can we do
+
+00:08:00.639 --> 00:08:04.639
+notice how we are prepending our
+
+00:08:02.479 --> 00:08:06.479
+constants with the word status that's a
+
+00:08:04.639 --> 00:08:08.639
+pretty good indicator that we could
+
+00:08:06.479 --> 00:08:10.319
+extract these constants into its own
+
+00:08:08.639 --> 00:08:12.080
+class because right now we're prefixing
+
+00:08:10.319 --> 00:08:14.639
+all statuses with the status
+
+00:08:12.080 --> 00:08:16.879
+word but i think something like status
+
+00:08:14.639 --> 00:08:19.039
+paid would look much cleaner and more
+
+00:08:16.879 --> 00:08:21.759
+expressive so let's create this class
+
+00:08:19.039 --> 00:08:22.160
+within app directory and we can store
+
+00:08:21.759 --> 00:08:24.800
+this
+
+00:08:22.160 --> 00:08:26.479
+in app enums namespace and we could
+
+00:08:24.800 --> 00:08:28.720
+actually create that folder
+
+00:08:26.479 --> 00:08:29.520
+and it would be within app enums
+
+00:08:28.720 --> 00:08:31.840
+directory
+
+00:08:29.520 --> 00:08:32.719
+so let's add that and now we could move
+
+00:08:31.840 --> 00:08:34.959
+these four
+
+00:08:32.719 --> 00:08:36.159
+to here and we could get rid of the
+
+00:08:34.959 --> 00:08:38.399
+status prefix
+
+00:08:36.159 --> 00:08:39.200
+now we can go to transaction and instead
+
+00:08:38.399 --> 00:08:41.440
+of self
+
+00:08:39.200 --> 00:08:43.360
+we could reference the constant using
+
+00:08:41.440 --> 00:08:45.920
+status so we could do pending
+
+00:08:43.360 --> 00:08:47.040
+and change that to status and now if i
+
+00:08:45.920 --> 00:08:49.440
+refresh the page
+
+00:08:47.040 --> 00:08:51.519
+everything still works but this looks a
+
+00:08:49.440 --> 00:08:52.800
+lot more readable looks more expressive
+
+00:08:51.519 --> 00:08:54.800
+and we are not coupling
+
+00:08:52.800 --> 00:08:56.560
+our status data with the transaction
+
+00:08:54.800 --> 00:08:58.320
+class also something i want to let you
+
+00:08:56.560 --> 00:09:00.480
+know is that php will be adding
+
+00:08:58.320 --> 00:09:02.480
+native support to enum type so you could
+
+00:09:00.480 --> 00:09:03.200
+create enum classes so you wouldn't need
+
+00:09:02.480 --> 00:09:04.800
+to create
+
+00:09:03.200 --> 00:09:06.880
+a class like this where you set
+
+00:09:04.800 --> 00:09:08.800
+constants you would be able to create an
+
+00:09:06.880 --> 00:09:10.480
+enum class i will leave the link to the
+
+00:09:08.800 --> 00:09:12.000
+rfc in the description and you could
+
+00:09:10.480 --> 00:09:13.600
+check it out if you're interested but
+
+00:09:12.000 --> 00:09:15.920
+it's going to be a pretty cool feature
+
+00:09:13.600 --> 00:09:17.440
+that will be added in php 8.1
+
+00:09:15.920 --> 00:09:19.120
+this is it for this video thank you so
+
+00:09:17.440 --> 00:09:20.959
+much for watching please hit like and
+
+00:09:19.120 --> 00:09:22.240
+subscribe if you enjoyed this lesson
+
+00:09:20.959 --> 00:09:25.839
+and i'll see you next time where we'll
+
+00:09:22.240 --> 00:09:25.839
+cover static properties and methods

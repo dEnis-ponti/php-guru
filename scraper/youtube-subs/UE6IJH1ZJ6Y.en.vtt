@@ -1,0 +1,1519 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.279 --> 00:00:10.019
+let's talk about caching in simple terms
+
+00:00:07.740 --> 00:00:11.760
+caching is when we store some data in a
+
+00:00:10.019 --> 00:00:13.679
+place where we can get to it super fast
+
+00:00:11.760 --> 00:00:15.719
+it's like when you're studying for an
+
+00:00:13.679 --> 00:00:18.119
+exam and you keep the really important
+
+00:00:15.719 --> 00:00:19.980
+stuff nearby so that whenever you need
+
+00:00:18.119 --> 00:00:22.080
+that data you don't have to go to the
+
+00:00:19.980 --> 00:00:24.420
+source material instead you have the
+
+00:00:22.080 --> 00:00:26.699
+quick access to that information in our
+
+00:00:24.420 --> 00:00:28.619
+case the data is stored in database and
+
+00:00:26.699 --> 00:00:30.720
+we may not want to fetch the data from
+
+00:00:28.619 --> 00:00:32.820
+the database every single time we need
+
+00:00:30.720 --> 00:00:35.160
+if we are fetching the same data over
+
+00:00:32.820 --> 00:00:37.559
+and over again this is where redis or
+
+00:00:35.160 --> 00:00:39.840
+memcache to come in both of them are in
+
+00:00:37.559 --> 00:00:42.300
+memory key value data storage systems
+
+00:00:39.840 --> 00:00:45.000
+and can be used to implement caching
+
+00:00:42.300 --> 00:00:47.579
+we're going to be exploring redis in
+
+00:00:45.000 --> 00:00:50.039
+this episode redis keeps the data right
+
+00:00:47.579 --> 00:00:52.260
+in memory which is faster than having to
+
+00:00:50.039 --> 00:00:54.780
+fetch it from the hard drive it can
+
+00:00:52.260 --> 00:00:57.719
+handle all sorts of data from strings to
+
+00:00:54.780 --> 00:00:59.640
+lists to hashes and can also be used to
+
+00:00:57.719 --> 00:01:01.920
+implement other things as well aside
+
+00:00:59.640 --> 00:01:04.140
+from caching like messaging systems
+
+00:01:01.920 --> 00:01:06.299
+queues and so on so the first thing that
+
+00:01:04.140 --> 00:01:09.180
+we need to do is that we need to install
+
+00:01:06.299 --> 00:01:11.400
+redis the installation steps will depend
+
+00:01:09.180 --> 00:01:13.380
+on your environment and setup so it
+
+00:01:11.400 --> 00:01:15.360
+might be a little bit different based on
+
+00:01:13.380 --> 00:01:17.580
+how you have your local development set
+
+00:01:15.360 --> 00:01:19.680
+up we are going to install it using
+
+00:01:17.580 --> 00:01:21.600
+Docker since we've been using Docker in
+
+00:01:19.680 --> 00:01:23.159
+this series but if you're not using
+
+00:01:21.600 --> 00:01:24.780
+Docker then I would Google the
+
+00:01:23.159 --> 00:01:27.060
+installation steps for your specific
+
+00:01:24.780 --> 00:01:29.280
+setup and try to follow that I've
+
+00:01:27.060 --> 00:01:31.439
+already updated both the docker compose
+
+00:01:29.280 --> 00:01:33.659
+and the docker files behind the scenes
+
+00:01:31.439 --> 00:01:35.880
+and edit the redis container within the
+
+00:01:33.659 --> 00:01:38.159
+docker compose right here as you can see
+
+00:01:35.880 --> 00:01:40.860
+we are creating the new container named
+
+00:01:38.159 --> 00:01:44.340
+expandingus redis and are mapping it to
+
+00:01:40.860 --> 00:01:46.740
+the port 6379 this allows the PHP
+
+00:01:44.340 --> 00:01:50.520
+application to connect to redis at
+
+00:01:46.740 --> 00:01:52.560
+localhost Port 6379 now my containers
+
+00:01:50.520 --> 00:01:54.479
+have already been built and are running
+
+00:01:52.560 --> 00:01:56.960
+so if you're following along just make
+
+00:01:54.479 --> 00:01:59.939
+sure to run Docker compose
+
+00:01:56.960 --> 00:02:03.899
+app.dash build so if I open the terminal
+
+00:01:59.939 --> 00:02:06.299
+and run Docker PS we see that we have
+
+00:02:03.899 --> 00:02:08.399
+the redis contain container up and
+
+00:02:06.299 --> 00:02:10.020
+running now what we need to do is that
+
+00:02:08.399 --> 00:02:13.140
+we need to communicate with this
+
+00:02:10.020 --> 00:02:16.200
+container from within the PHP to do that
+
+00:02:13.140 --> 00:02:18.660
+we need PHP radius extension or a PHP
+
+00:02:16.200 --> 00:02:21.480
+client there is PHP radius extension for
+
+00:02:18.660 --> 00:02:24.540
+PHP which is a c extension basically and
+
+00:02:21.480 --> 00:02:27.060
+there is also a native PHP Library redis
+
+00:02:24.540 --> 00:02:29.160
+client called Pirates you can use either
+
+00:02:27.060 --> 00:02:32.040
+one of them although the extension is a
+
+00:02:29.160 --> 00:02:34.379
+bit more performant than the native PHP
+
+00:02:32.040 --> 00:02:36.120
+library but it is up to you which one
+
+00:02:34.379 --> 00:02:39.060
+you want to use it's easier to install
+
+00:02:36.120 --> 00:02:41.340
+the native PHP library from composer
+
+00:02:39.060 --> 00:02:43.200
+because it doesn't require you to set up
+
+00:02:41.340 --> 00:02:44.940
+any extensions or anything like that all
+
+00:02:43.200 --> 00:02:47.220
+you need to do is just compose a require
+
+00:02:44.940 --> 00:02:49.140
+that package however I'm going to go
+
+00:02:47.220 --> 00:02:51.180
+with the extension because that's what I
+
+00:02:49.140 --> 00:02:53.760
+usually use to install the extension
+
+00:02:51.180 --> 00:02:55.680
+I've modified the docker file behind the
+
+00:02:53.760 --> 00:02:58.200
+scenes as well so if we go back to the
+
+00:02:55.680 --> 00:03:00.720
+code and open the docker file we see
+
+00:02:58.200 --> 00:03:03.239
+that we have that installation command
+
+00:03:00.720 --> 00:03:05.819
+to install redis and to enable the
+
+00:03:03.239 --> 00:03:08.099
+extension again make sure to run Docker
+
+00:03:05.819 --> 00:03:09.660
+compose app dash dash dash build to
+
+00:03:08.099 --> 00:03:12.120
+rebuild your containers if you're
+
+00:03:09.660 --> 00:03:15.360
+following along and are using this code
+
+00:03:12.120 --> 00:03:18.180
+before we connect two redis from our PHP
+
+00:03:15.360 --> 00:03:21.420
+I want to actually Implement one of the
+
+00:03:18.180 --> 00:03:23.879
+psrs to show you how you can Implement a
+
+00:03:21.420 --> 00:03:27.420
+proper cache class there are actually
+
+00:03:23.879 --> 00:03:30.599
+two psrs related to caches one is psr6
+
+00:03:27.420 --> 00:03:32.580
+and the other one is psr16 psr16 is a
+
+00:03:30.599 --> 00:03:35.459
+simple cache that provides easy to use
+
+00:03:32.580 --> 00:03:38.459
+interface for caching while psr6 is a
+
+00:03:35.459 --> 00:03:40.739
+bit more complex but robust standard for
+
+00:03:38.459 --> 00:03:43.739
+our purposes I'm going to implement the
+
+00:03:40.739 --> 00:03:46.440
+basic psr16 interface just to show you
+
+00:03:43.739 --> 00:03:48.780
+as an example how we can use redis to
+
+00:03:46.440 --> 00:03:50.940
+get access to the psr610 interface we
+
+00:03:48.780 --> 00:03:54.540
+need to pull in another package and that
+
+00:03:50.940 --> 00:03:59.099
+package is PSR sample cache so we'll do
+
+00:03:54.540 --> 00:04:01.379
+composer require PSR simple cache once
+
+00:03:59.099 --> 00:04:03.959
+that's installed let's go ahead and
+
+00:04:01.379 --> 00:04:06.959
+create a new class here called redis
+
+00:04:03.959 --> 00:04:09.540
+cache and we're going to implement the
+
+00:04:06.959 --> 00:04:12.959
+cache interface from that simple cache
+
+00:04:09.540 --> 00:04:16.500
+namespace so we'll do Implement cache
+
+00:04:12.959 --> 00:04:18.780
+interface from PSR simple cache now we
+
+00:04:16.500 --> 00:04:21.180
+need to provide all of these methods and
+
+00:04:18.780 --> 00:04:24.479
+Implement them as well so we have the
+
+00:04:21.180 --> 00:04:26.699
+get method set method delete clear get
+
+00:04:24.479 --> 00:04:28.979
+multiple set multiple delete multiple
+
+00:04:26.699 --> 00:04:30.900
+and has now the way we're going to
+
+00:04:28.979 --> 00:04:34.320
+implement this is that we're going to
+
+00:04:30.900 --> 00:04:37.440
+inject the redis client class in the
+
+00:04:34.320 --> 00:04:39.780
+Constructor so we'll do construct and
+
+00:04:37.440 --> 00:04:44.160
+accept the redis client in here so we'll
+
+00:04:39.780 --> 00:04:46.259
+do private read-only redis reddis and
+
+00:04:44.160 --> 00:04:48.540
+this is the class that comes from the
+
+00:04:46.259 --> 00:04:51.360
+extension so first to implement the get
+
+00:04:48.540 --> 00:04:53.340
+method we're going to get the value from
+
+00:04:51.360 --> 00:04:57.780
+the redis client so we'll do value
+
+00:04:53.340 --> 00:05:00.120
+equals this redis get and pass the key
+
+00:04:57.780 --> 00:05:02.520
+because remember redis is a key value
+
+00:05:00.120 --> 00:05:05.340
+storage right we are storing values
+
+00:05:02.520 --> 00:05:07.199
+using the keys and to get the value we
+
+00:05:05.340 --> 00:05:09.419
+need to use the key as well if key
+
+00:05:07.199 --> 00:05:11.759
+doesn't exist then it's going to return
+
+00:05:09.419 --> 00:05:13.860
+false otherwise it will return whatever
+
+00:05:11.759 --> 00:05:16.139
+the value is stored there so if the
+
+00:05:13.860 --> 00:05:18.540
+returned value is false then we can
+
+00:05:16.139 --> 00:05:20.820
+return the default value otherwise we'll
+
+00:05:18.540 --> 00:05:22.919
+return whatever it found now you might
+
+00:05:20.820 --> 00:05:26.699
+have a question what happens when we
+
+00:05:22.919 --> 00:05:29.039
+store false as the value and by false I
+
+00:05:26.699 --> 00:05:31.259
+mean Boolean false what happens to this
+
+00:05:29.039 --> 00:05:34.440
+return statement so let's think about it
+
+00:05:31.259 --> 00:05:37.860
+let's say that we stored false as the
+
+00:05:34.440 --> 00:05:40.139
+value in redis when we get that value we
+
+00:05:37.860 --> 00:05:42.960
+are assuming that false means the key
+
+00:05:40.139 --> 00:05:44.759
+doesn't exist and we return default but
+
+00:05:42.960 --> 00:05:47.280
+you might expect that it would return
+
+00:05:44.759 --> 00:05:49.979
+false instead so the way this works is
+
+00:05:47.280 --> 00:05:52.680
+that in redis when you try to store a
+
+00:05:49.979 --> 00:05:54.960
+Boolean false it is going to store it as
+
+00:05:52.680 --> 00:05:58.320
+a string and when Boolean is converted
+
+00:05:54.960 --> 00:06:00.419
+to string in PHP false becomes empty
+
+00:05:58.320 --> 00:06:03.180
+string and true becomes one so
+
+00:06:00.419 --> 00:06:05.520
+essentially in red is the Boolean false
+
+00:06:03.180 --> 00:06:07.560
+is actually stored as an empty string so
+
+00:06:05.520 --> 00:06:09.840
+this would come back as an empty string
+
+00:06:07.560 --> 00:06:12.300
+and then this would of course fail and
+
+00:06:09.840 --> 00:06:14.400
+this would return an empty string as the
+
+00:06:12.300 --> 00:06:18.180
+value then let's move on to the set
+
+00:06:14.400 --> 00:06:21.479
+method so in here we'll do return this
+
+00:06:18.180 --> 00:06:24.539
+redis set and we'll set the value at
+
+00:06:21.479 --> 00:06:26.639
+this key and pass the TTL or a time to
+
+00:06:24.539 --> 00:06:29.580
+leave variable this time to leave
+
+00:06:26.639 --> 00:06:32.100
+variable is basically the time duration
+
+00:06:29.580 --> 00:06:34.860
+after which the stored key value pair
+
+00:06:32.100 --> 00:06:37.139
+will automatically be deleted from the
+
+00:06:34.860 --> 00:06:39.360
+redis database now as you can see this
+
+00:06:37.139 --> 00:06:41.220
+variable can also be an instance of date
+
+00:06:39.360 --> 00:06:44.220
+interval and we need to add some
+
+00:06:41.220 --> 00:06:46.560
+handling for that so if this variable is
+
+00:06:44.220 --> 00:06:49.919
+instance of date interval then we need
+
+00:06:46.560 --> 00:06:52.680
+to add that interval to the overall time
+
+00:06:49.919 --> 00:06:56.900
+to leave number of seconds so we can do
+
+00:06:52.680 --> 00:06:59.280
+something like if TTL is instance of
+
+00:06:56.900 --> 00:07:02.759
+date interval
+
+00:06:59.280 --> 00:07:06.660
+we'll do something like new date time
+
+00:07:02.759 --> 00:07:09.419
+and initialize it using at 0 which will
+
+00:07:06.660 --> 00:07:13.919
+return the Unix timestamp for January
+
+00:07:09.419 --> 00:07:17.039
+1st 1970 and we'll add the interval this
+
+00:07:13.919 --> 00:07:20.520
+way so we'll do add and pass the TTL
+
+00:07:17.039 --> 00:07:23.039
+here and then finally convert it to the
+
+00:07:20.520 --> 00:07:25.380
+number of seconds by using get timestamp
+
+00:07:23.039 --> 00:07:28.080
+let's continue next we're going to
+
+00:07:25.380 --> 00:07:30.000
+implement the delete method and this is
+
+00:07:28.080 --> 00:07:33.720
+pretty simple so we're just going to
+
+00:07:30.000 --> 00:07:35.940
+return this redis delete and pass the
+
+00:07:33.720 --> 00:07:38.460
+key now this method returns number of
+
+00:07:35.940 --> 00:07:40.620
+keys that it deleted so we can add a
+
+00:07:38.460 --> 00:07:43.259
+track here that if the number of keys
+
+00:07:40.620 --> 00:07:45.599
+deleted is 1 then the deletion was
+
+00:07:43.259 --> 00:07:47.819
+successful otherwise it was not then
+
+00:07:45.599 --> 00:07:50.340
+let's move on to clear method here we're
+
+00:07:47.819 --> 00:07:52.860
+just gonna call the flashdb method on
+
+00:07:50.340 --> 00:07:56.460
+the redis client so we'll return this
+
+00:07:52.860 --> 00:07:59.220
+redis flash DB and then let's Implement
+
+00:07:56.460 --> 00:08:02.280
+get multiple in here we need to get
+
+00:07:59.220 --> 00:08:04.740
+multiple values by using multiple keys
+
+00:08:02.280 --> 00:08:07.020
+and here keys are expected to be
+
+00:08:04.740 --> 00:08:10.380
+iterable so what we'll do is that we'll
+
+00:08:07.020 --> 00:08:14.099
+try to get the values using M get method
+
+00:08:10.380 --> 00:08:17.699
+from redis so we'll do this redis m get
+
+00:08:14.099 --> 00:08:20.699
+and we'll cast the case into array we'll
+
+00:08:17.699 --> 00:08:23.060
+create a new result variable set it to
+
+00:08:20.699 --> 00:08:27.780
+empty array then we'll do for each
+
+00:08:23.060 --> 00:08:33.180
+values as I equals to value and we'll do
+
+00:08:27.780 --> 00:08:35.459
+result keys I equals value and this
+
+00:08:33.180 --> 00:08:37.740
+value remember might be false so if it's
+
+00:08:35.459 --> 00:08:40.500
+false we need to set it to default so
+
+00:08:37.740 --> 00:08:42.839
+we'll do again if it's false we'll set
+
+00:08:40.500 --> 00:08:46.020
+it to default otherwise we'll set it to
+
+00:08:42.839 --> 00:08:48.300
+value and finally we'll return the
+
+00:08:46.020 --> 00:08:50.279
+result so again what's happening here is
+
+00:08:48.300 --> 00:08:52.440
+that we're getting all the values using
+
+00:08:50.279 --> 00:08:54.660
+these keys from redis then we are
+
+00:08:52.440 --> 00:08:57.000
+iterating over them and we are creating
+
+00:08:54.660 --> 00:08:59.700
+a new array using the keys that were
+
+00:08:57.000 --> 00:09:02.100
+given next let's implement the has
+
+00:08:59.700 --> 00:09:04.380
+method within the has method we can just
+
+00:09:02.100 --> 00:09:07.200
+call the exist method on redis and
+
+00:09:04.380 --> 00:09:09.540
+return that now we're left with just set
+
+00:09:07.200 --> 00:09:11.580
+multiple and delete multiple methods
+
+00:09:09.540 --> 00:09:13.920
+that are not implemented now delete
+
+00:09:11.580 --> 00:09:17.640
+multiple is pretty simple so first we're
+
+00:09:13.920 --> 00:09:21.420
+going to cast Keys into an array so this
+
+00:09:17.640 --> 00:09:25.380
+way and then we'll do return this redis
+
+00:09:21.420 --> 00:09:27.660
+delete keys and compare that to the
+
+00:09:25.380 --> 00:09:30.300
+number of keys that were given in the
+
+00:09:27.660 --> 00:09:32.640
+argument remember that delete returns
+
+00:09:30.300 --> 00:09:34.560
+number of keys that it has deleted so if
+
+00:09:32.640 --> 00:09:36.240
+we pass an array in here this will
+
+00:09:34.560 --> 00:09:38.399
+return number of keys that it has
+
+00:09:36.240 --> 00:09:40.620
+deleted and if that matches the number
+
+00:09:38.399 --> 00:09:43.200
+of keys that was given that means that
+
+00:09:40.620 --> 00:09:45.959
+deletion was successful and finally to
+
+00:09:43.200 --> 00:09:50.040
+set the multiple values in redis we're
+
+00:09:45.959 --> 00:09:53.880
+going to basically First cast values to
+
+00:09:50.040 --> 00:09:58.620
+array so we'll do Values cast into array
+
+00:09:53.880 --> 00:10:02.700
+values then we'll do result equals this
+
+00:09:58.620 --> 00:10:05.820
+redis and set nmset method accepts array
+
+00:10:02.700 --> 00:10:08.339
+so we can pass values this way and then
+
+00:10:05.820 --> 00:10:11.220
+we need to set the time to leave for
+
+00:10:08.339 --> 00:10:13.680
+each of these values in the redis and we
+
+00:10:11.220 --> 00:10:16.440
+can use the expire method on the redis
+
+00:10:13.680 --> 00:10:19.140
+client to set each individual entries
+
+00:10:16.440 --> 00:10:24.660
+expiration so we can do something like
+
+00:10:19.140 --> 00:10:27.899
+if TTL is not no we can Loop through the
+
+00:10:24.660 --> 00:10:32.519
+keys of the values so we can do array
+
+00:10:27.899 --> 00:10:36.839
+Keys values as key and then do this
+
+00:10:32.519 --> 00:10:38.640
+redis expire key and set the TTL this
+
+00:10:36.839 --> 00:10:41.399
+way now we do need to do the same thing
+
+00:10:38.640 --> 00:10:43.860
+that we did in here to check if it's
+
+00:10:41.399 --> 00:10:47.339
+instance of date interval so let's copy
+
+00:10:43.860 --> 00:10:49.860
+that and put it in here so if the given
+
+00:10:47.339 --> 00:10:52.380
+TTL is instance of date interval We'll
+
+00:10:49.860 --> 00:10:54.839
+add that interval and set the expiration
+
+00:10:52.380 --> 00:10:57.779
+now we do need to cast this to integer
+
+00:10:54.839 --> 00:11:00.500
+because expected the type is integer
+
+00:10:57.779 --> 00:11:03.420
+finally let's return turn the result
+
+00:11:00.500 --> 00:11:05.519
+alright so now that we have all of these
+
+00:11:03.420 --> 00:11:08.160
+methods implemented Let's test some of
+
+00:11:05.519 --> 00:11:10.740
+them out let's maybe go to home
+
+00:11:08.160 --> 00:11:13.320
+controller and inject our cache
+
+00:11:10.740 --> 00:11:16.620
+interface in here to play around with it
+
+00:11:13.320 --> 00:11:19.320
+so we'll do private read-only cache
+
+00:11:16.620 --> 00:11:22.800
+interface cache and then we'll do
+
+00:11:19.320 --> 00:11:27.120
+something like this cache set and we'll
+
+00:11:22.800 --> 00:11:33.120
+set key a with value 1 and then we'll
+
+00:11:27.120 --> 00:11:36.180
+set cache set multiple b equals two C
+
+00:11:33.120 --> 00:11:39.600
+equals three and then we'll dump the
+
+00:11:36.180 --> 00:11:43.620
+results so we'll do VAR dump this cache
+
+00:11:39.600 --> 00:11:48.000
+get a and then we'll also do this cache
+
+00:11:43.620 --> 00:11:50.399
+get multiple B and C now for this to
+
+00:11:48.000 --> 00:11:52.740
+work we of course need to add the entry
+
+00:11:50.399 --> 00:11:54.660
+in our container bindings for cache
+
+00:11:52.740 --> 00:11:58.019
+interface so let's open container
+
+00:11:54.660 --> 00:12:00.240
+bindings scroll down here we'll do cache
+
+00:11:58.019 --> 00:12:02.519
+interface we're going to to initialize
+
+00:12:00.240 --> 00:12:06.360
+the redis client here so we'll do redis
+
+00:12:02.519 --> 00:12:10.079
+equals new redis then we need to connect
+
+00:12:06.360 --> 00:12:12.240
+to redis so we'll do redis connect and
+
+00:12:10.079 --> 00:12:14.579
+we need the host and the port why don't
+
+00:12:12.240 --> 00:12:16.740
+we actually grab the host and Port from
+
+00:12:14.579 --> 00:12:19.320
+the configuration so we need to inject
+
+00:12:16.740 --> 00:12:21.720
+the config in here and we'll add the
+
+00:12:19.320 --> 00:12:24.420
+necessary entries in our config file but
+
+00:12:21.720 --> 00:12:28.260
+let's assume that we have the config all
+
+00:12:24.420 --> 00:12:34.079
+set up so we'll do config equals config
+
+00:12:28.260 --> 00:12:37.380
+get redis then we'll do config host cast
+
+00:12:34.079 --> 00:12:39.420
+the port to integer and we also need to
+
+00:12:37.380 --> 00:12:42.540
+authenticate because we have the
+
+00:12:39.420 --> 00:12:45.540
+password right so we'll do redis auth
+
+00:12:42.540 --> 00:12:48.420
+config password and finally we'll
+
+00:12:45.540 --> 00:12:51.660
+instantiate our redis cache class and
+
+00:12:48.420 --> 00:12:55.560
+pass down the redis instance so we'll do
+
+00:12:51.660 --> 00:12:58.800
+return new red is cache and pass redis
+
+00:12:55.560 --> 00:13:02.760
+this way let's import these classes now
+
+00:12:58.800 --> 00:13:06.779
+we need to to add the redis entry in our
+
+00:13:02.760 --> 00:13:10.500
+config file so we'll do app.php in here
+
+00:13:06.779 --> 00:13:13.380
+we'll add redis and we need host port
+
+00:13:10.500 --> 00:13:15.480
+and password and we'll get these from
+
+00:13:13.380 --> 00:13:18.180
+the environment variables so let's copy
+
+00:13:15.480 --> 00:13:22.200
+this and paste it in here post will be
+
+00:13:18.180 --> 00:13:25.079
+redis host Port will be redis port and
+
+00:13:22.200 --> 00:13:27.000
+the password will be redis password and
+
+00:13:25.079 --> 00:13:28.920
+as you can see I've already added these
+
+00:13:27.000 --> 00:13:32.100
+environment variables behind the scenes
+
+00:13:28.920 --> 00:13:34.920
+so if I open the EMV file here we have
+
+00:13:32.100 --> 00:13:37.019
+the redis host redisport and the redis
+
+00:13:34.920 --> 00:13:39.420
+password now you might be asking why not
+
+00:13:37.019 --> 00:13:42.420
+localhost and why redis this is the same
+
+00:13:39.420 --> 00:13:44.820
+reason as we did DB for the database
+
+00:13:42.420 --> 00:13:47.040
+host and not localhost basically it's
+
+00:13:44.820 --> 00:13:49.200
+because redis is not installed in the
+
+00:13:47.040 --> 00:13:51.060
+same container as our PHP application
+
+00:13:49.200 --> 00:13:53.700
+it's a separate container and the
+
+00:13:51.060 --> 00:13:56.399
+service name for that redis container is
+
+00:13:53.700 --> 00:13:59.100
+redis and that's why we're calling this
+
+00:13:56.399 --> 00:14:01.620
+host redis alright so let's now open the
+
+00:13:59.100 --> 00:14:04.260
+the browser and test this out we'll go
+
+00:14:01.620 --> 00:14:06.899
+to home page and sure enough we see that
+
+00:14:04.260 --> 00:14:09.420
+it's working it's printing one first and
+
+00:14:06.899 --> 00:14:11.880
+then it's printing two and three for B
+
+00:14:09.420 --> 00:14:14.880
+and C when getting multiple let's set
+
+00:14:11.880 --> 00:14:17.639
+this to expire in maybe five seconds and
+
+00:14:14.880 --> 00:14:20.700
+let's set this to expire in 15 seconds
+
+00:14:17.639 --> 00:14:22.920
+let's go back to the browser and we see
+
+00:14:20.700 --> 00:14:24.959
+that the values are still set let's go
+
+00:14:22.920 --> 00:14:28.380
+back here I'm going to comment these two
+
+00:14:24.959 --> 00:14:30.360
+out let's go back to the browser refresh
+
+00:14:28.380 --> 00:14:32.360
+and as you can see the first one has
+
+00:14:30.360 --> 00:14:35.519
+been expired because it was lower
+
+00:14:32.360 --> 00:14:38.639
+expiration time and if I keep refreshing
+
+00:14:35.519 --> 00:14:41.339
+the other two were expired two after a
+
+00:14:38.639 --> 00:14:43.800
+few more seconds alright so now that we
+
+00:14:41.339 --> 00:14:46.079
+know the basics of redis and the basics
+
+00:14:43.800 --> 00:14:49.079
+of cache and how to implement the cash
+
+00:14:46.079 --> 00:14:51.680
+class and psr16 on our own let's move on
+
+00:14:49.079 --> 00:14:54.060
+to something that already exists
+
+00:14:51.680 --> 00:14:56.040
+Frameworks like laravel and Symphony
+
+00:14:54.060 --> 00:14:58.079
+come with cache components out of the
+
+00:14:56.040 --> 00:15:00.420
+box so you don't have to reinvent the
+
+00:14:58.079 --> 00:15:02.279
+wheel and create these classes on your
+
+00:15:00.420 --> 00:15:04.199
+own I just created this class to
+
+00:15:02.279 --> 00:15:06.420
+basically show you how some of that
+
+00:15:04.199 --> 00:15:08.459
+works behind the scenes and get you
+
+00:15:06.420 --> 00:15:10.320
+familiar with it so that you know how
+
+00:15:08.459 --> 00:15:12.959
+you can interact with the redis client
+
+00:15:10.320 --> 00:15:15.540
+directly we already have Symphony cache
+
+00:15:12.959 --> 00:15:18.240
+as a dependency in our composer Json
+
+00:15:15.540 --> 00:15:21.540
+right here however I bumped the version
+
+00:15:18.240 --> 00:15:24.540
+from 6.1 I think to 6.2 the symphony
+
+00:15:21.540 --> 00:15:27.660
+cache component supports both psr6 and
+
+00:15:24.540 --> 00:15:30.000
+psr16 and has many adapters so it's up
+
+00:15:27.660 --> 00:15:32.339
+to you which adapter you want to use and
+
+00:15:30.000 --> 00:15:34.199
+which PSR you can refer to the symphony
+
+00:15:32.339 --> 00:15:36.839
+cache documentation for more information
+
+00:15:34.199 --> 00:15:39.360
+on that for now we're going to go to
+
+00:15:36.839 --> 00:15:41.760
+container bindings and adjust our cache
+
+00:15:39.360 --> 00:15:44.220
+interface entry in here to use the
+
+00:15:41.760 --> 00:15:46.920
+symphony cache now we can use the same
+
+00:15:44.220 --> 00:15:49.800
+cache interface from the PSR if we want
+
+00:15:46.920 --> 00:15:52.880
+to continue using the psr16 we just need
+
+00:15:49.800 --> 00:15:55.620
+to return a new instance of the psr16
+
+00:15:52.880 --> 00:15:58.019
+cache implementation from the symphony
+
+00:15:55.620 --> 00:15:59.760
+instead of our custom one and as I
+
+00:15:58.019 --> 00:16:02.339
+mentioned Symphony does have the
+
+00:15:59.760 --> 00:16:04.139
+implementation for psr16 so instead of
+
+00:16:02.339 --> 00:16:05.300
+returning redis cache we would be
+
+00:16:04.139 --> 00:16:08.760
+returning
+
+00:16:05.300 --> 00:16:10.860
+psr16 cache and this basically expects
+
+00:16:08.760 --> 00:16:12.959
+an adapter as an argument so we need to
+
+00:16:10.860 --> 00:16:16.980
+create the adapter here so we'll do
+
+00:16:12.959 --> 00:16:19.740
+adapter equals new redis adapter because
+
+00:16:16.980 --> 00:16:22.079
+we're using redis and we need to pass in
+
+00:16:19.740 --> 00:16:24.360
+the redis client as an argument so we'll
+
+00:16:22.079 --> 00:16:27.300
+pass in the redis client because we have
+
+00:16:24.360 --> 00:16:29.880
+it right here let's import that and pass
+
+00:16:27.300 --> 00:16:31.440
+the adapter here as an argument and
+
+00:16:29.880 --> 00:16:33.300
+that's pretty much it because we are
+
+00:16:31.440 --> 00:16:35.459
+using the cache interface in home
+
+00:16:33.300 --> 00:16:38.399
+controller this should still work the
+
+00:16:35.459 --> 00:16:40.079
+same way so let's uncomment that and we
+
+00:16:38.399 --> 00:16:42.600
+can actually drop our custom
+
+00:16:40.079 --> 00:16:45.180
+implementation so we no longer need that
+
+00:16:42.600 --> 00:16:48.240
+redis cache because we're using the
+
+00:16:45.180 --> 00:16:50.579
+symphony cache now let's go back to home
+
+00:16:48.240 --> 00:16:52.740
+page let's refresh the page and as you
+
+00:16:50.579 --> 00:16:54.899
+can see everything is still working as
+
+00:16:52.740 --> 00:16:57.420
+expected let's go back here let's
+
+00:16:54.899 --> 00:16:59.880
+comment these out go back refresh
+
+00:16:57.420 --> 00:17:02.220
+they're still set refresh again the
+
+00:16:59.880 --> 00:17:05.100
+first one expired keep refreshing few
+
+00:17:02.220 --> 00:17:07.439
+more times and after a few seconds these
+
+00:17:05.100 --> 00:17:09.480
+expired as well alright so now that
+
+00:17:07.439 --> 00:17:11.459
+we've played around with it using the
+
+00:17:09.480 --> 00:17:13.980
+simple examples let's see how we can
+
+00:17:11.459 --> 00:17:16.799
+apply that to our current existing
+
+00:17:13.980 --> 00:17:19.860
+expands app so let's go back to the code
+
+00:17:16.799 --> 00:17:23.880
+let's drop all of this let's get rid of
+
+00:17:19.860 --> 00:17:26.459
+that and let's open transaction import
+
+00:17:23.880 --> 00:17:29.100
+service within this service we're
+
+00:17:26.459 --> 00:17:31.380
+fetching all the categories keyed by
+
+00:17:29.100 --> 00:17:33.660
+name so we're calling this method to get
+
+00:17:31.380 --> 00:17:36.480
+all the categories and this is something
+
+00:17:33.660 --> 00:17:39.419
+that could be potentially cached because
+
+00:17:36.480 --> 00:17:42.299
+categories don't change that often and
+
+00:17:39.419 --> 00:17:44.580
+depending on how many times we need to
+
+00:17:42.299 --> 00:17:46.919
+get all the categories and store it in
+
+00:17:44.580 --> 00:17:49.500
+the variable storing that in the cache
+
+00:17:46.919 --> 00:17:52.740
+might be beneficial it basically depends
+
+00:17:49.500 --> 00:17:55.320
+on how heavy this method call is the
+
+00:17:52.740 --> 00:17:58.140
+size of the table and what sort of
+
+00:17:55.320 --> 00:18:01.140
+performance gain we would get by using
+
+00:17:58.140 --> 00:18:03.660
+caching so let's go in here and let's
+
+00:18:01.140 --> 00:18:06.260
+inject the cache interface in the
+
+00:18:03.660 --> 00:18:10.740
+Constructor so we'll do private
+
+00:18:06.260 --> 00:18:12.780
+read-only cache interface cache then
+
+00:18:10.740 --> 00:18:15.360
+let's scroll down and in here we'll
+
+00:18:12.780 --> 00:18:17.700
+check if the categories exist in the
+
+00:18:15.360 --> 00:18:19.980
+cache then we'll pull it from the cache
+
+00:18:17.700 --> 00:18:23.760
+and return it instead of making the
+
+00:18:19.980 --> 00:18:27.299
+database request so we'll do if this
+
+00:18:23.760 --> 00:18:32.280
+cache has some kind of key maybe like
+
+00:18:27.299 --> 00:18:34.740
+categories keyed by name if we have this
+
+00:18:32.280 --> 00:18:38.780
+then we'll simply return it so we'll do
+
+00:18:34.740 --> 00:18:41.520
+this cache get and get the same key
+
+00:18:38.780 --> 00:18:44.880
+otherwise if we don't have the
+
+00:18:41.520 --> 00:18:47.520
+categories kit by name in cash then we
+
+00:18:44.880 --> 00:18:50.400
+need to make the database uh request me
+
+00:18:47.520 --> 00:18:53.039
+to run the database query and then store
+
+00:18:50.400 --> 00:18:55.260
+the category map in Cache so that next
+
+00:18:53.039 --> 00:18:57.299
+time this method is called it is pulled
+
+00:18:55.260 --> 00:19:00.419
+from the cache and not from the database
+
+00:18:57.299 --> 00:19:02.880
+so in here after where we create this
+
+00:19:00.419 --> 00:19:06.780
+category map we can do something like
+
+00:19:02.880 --> 00:19:10.200
+this cache set categories keyed by name
+
+00:19:06.780 --> 00:19:12.480
+and set it to category map now while
+
+00:19:10.200 --> 00:19:15.419
+this looks good there is actually a big
+
+00:19:12.480 --> 00:19:18.419
+problem here and the problem is that we
+
+00:19:15.419 --> 00:19:21.480
+have per user categories and per user
+
+00:19:18.419 --> 00:19:24.179
+data in general in our app if categories
+
+00:19:21.480 --> 00:19:27.179
+are cached for user a then any other
+
+00:19:24.179 --> 00:19:28.559
+user would get user A's categories and
+
+00:19:27.179 --> 00:19:31.020
+that is not good right we would
+
+00:19:28.559 --> 00:19:33.360
+essentially be exposing another user's
+
+00:19:31.020 --> 00:19:35.400
+categories to other users so what we
+
+00:19:33.360 --> 00:19:38.039
+need to do is that we need to Cache the
+
+00:19:35.400 --> 00:19:40.200
+data specific to the user there are
+
+00:19:38.039 --> 00:19:42.419
+multiple ways that we can go about that
+
+00:19:40.200 --> 00:19:44.940
+and the simplest way in this case is to
+
+00:19:42.419 --> 00:19:48.539
+Simply accept the user ID as an argument
+
+00:19:44.940 --> 00:19:50.760
+here so we'll do int user ID and use
+
+00:19:48.539 --> 00:19:53.580
+that as part of the key so we can do
+
+00:19:50.760 --> 00:19:57.000
+something like concatenate this with the
+
+00:19:53.580 --> 00:19:59.160
+user ID and this should be Capital let's
+
+00:19:57.000 --> 00:20:00.900
+replace that and we would need to do do
+
+00:19:59.160 --> 00:20:03.419
+the same thing for these other two
+
+00:20:00.900 --> 00:20:05.340
+places why don't we remove this and
+
+00:20:03.419 --> 00:20:09.360
+store it in some kind of cache key
+
+00:20:05.340 --> 00:20:12.059
+variable so we'll do cash key equals
+
+00:20:09.360 --> 00:20:14.700
+this and then use that key everywhere
+
+00:20:12.059 --> 00:20:17.520
+else within here so we'll do it this way
+
+00:20:14.700 --> 00:20:19.679
+and this way now please note that you
+
+00:20:17.520 --> 00:20:22.140
+would have to make sure to remove this
+
+00:20:19.679 --> 00:20:24.419
+from Cache whenever the category is
+
+00:20:22.140 --> 00:20:25.679
+updated created or deleted so
+
+00:20:24.419 --> 00:20:28.620
+essentially you would have to delete
+
+00:20:25.679 --> 00:20:31.320
+this cache key from the cache whenever
+
+00:20:28.620 --> 00:20:33.240
+the category is updated or deleted I'm
+
+00:20:31.320 --> 00:20:35.100
+not going to spend time implementing all
+
+00:20:33.240 --> 00:20:37.320
+of that in here I just wanted to show it
+
+00:20:35.100 --> 00:20:39.720
+to you as an example I'm actually going
+
+00:20:37.320 --> 00:20:42.000
+to get rid of this from here because we
+
+00:20:39.720 --> 00:20:44.280
+don't really need caching for this
+
+00:20:42.000 --> 00:20:46.679
+specific category service I just want
+
+00:20:44.280 --> 00:20:48.660
+you to demonstrate an example of how
+
+00:20:46.679 --> 00:20:50.940
+this would work if you're implementing
+
+00:20:48.660 --> 00:20:53.100
+caching for some heavy operations just
+
+00:20:50.940 --> 00:20:55.620
+make sure that you're caching the data
+
+00:20:53.100 --> 00:20:57.840
+for the proper user and make sure that
+
+00:20:55.620 --> 00:21:00.720
+you're deleting the cache properly after
+
+00:20:57.840 --> 00:21:03.360
+the updates have been made now you might
+
+00:21:00.720 --> 00:21:05.520
+be asking how do you decide if you
+
+00:21:03.360 --> 00:21:07.380
+should use cash or not like how did I
+
+00:21:05.520 --> 00:21:09.840
+decide that I actually don't need
+
+00:21:07.380 --> 00:21:12.059
+caching for this the way I go about this
+
+00:21:09.840 --> 00:21:14.760
+is that I look at few key indicators
+
+00:21:12.059 --> 00:21:18.419
+number one is the frequency of access
+
+00:21:14.760 --> 00:21:21.240
+how often do we access this data second
+
+00:21:18.419 --> 00:21:23.400
+is how costly the operation is what's
+
+00:21:21.240 --> 00:21:26.280
+the performance basically how long does
+
+00:21:23.400 --> 00:21:29.640
+it take to execute this query as an
+
+00:21:26.280 --> 00:21:32.159
+example and third how often the data
+
+00:21:29.640 --> 00:21:34.440
+changes if we are keep on updating the
+
+00:21:32.159 --> 00:21:37.140
+categories pretty frequently then
+
+00:21:34.440 --> 00:21:39.179
+storing that in Cache may not be best
+
+00:21:37.140 --> 00:21:41.400
+because then you have to make sure that
+
+00:21:39.179 --> 00:21:43.740
+the data gets removed from the cache
+
+00:21:41.400 --> 00:21:46.260
+constantly every time you make updates
+
+00:21:43.740 --> 00:21:48.480
+but if you have somewhat static or data
+
+00:21:46.260 --> 00:21:50.700
+that doesn't change that often then it's
+
+00:21:48.480 --> 00:21:53.220
+probably a good candidate to be stored
+
+00:21:50.700 --> 00:21:55.559
+in cash I would say that just make sure
+
+00:21:53.220 --> 00:21:58.080
+you take the security into consideration
+
+00:21:55.559 --> 00:22:00.419
+to not leak data from one user to
+
+00:21:58.080 --> 00:22:03.059
+another user unless data doesn't belong
+
+00:22:00.419 --> 00:22:05.220
+to a specific user but in general you
+
+00:22:03.059 --> 00:22:07.919
+should always be cautious how you cache
+
+00:22:05.220 --> 00:22:10.080
+the data add necessary prefixes to Cache
+
+00:22:07.919 --> 00:22:11.940
+it for specific users make sure to
+
+00:22:10.080 --> 00:22:14.580
+delete the cache if the changes are made
+
+00:22:11.940 --> 00:22:16.260
+to the data and so on alright so this is
+
+00:22:14.580 --> 00:22:18.059
+it for this video thank you so much for
+
+00:22:16.260 --> 00:22:20.159
+watching please hit the like button and
+
+00:22:18.059 --> 00:22:23.780
+subscribe if you enjoyed the video until
+
+00:22:20.159 --> 00:22:23.780
+next time happy coding

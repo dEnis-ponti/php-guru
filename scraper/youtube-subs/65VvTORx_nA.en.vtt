@@ -1,0 +1,1678 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.400 --> 00:00:09.480
+let's implement the email verification
+
+00:00:07.440 --> 00:00:12.360
+logic where we generate signed
+
+00:00:09.480 --> 00:00:14.639
+verification URLs assigned URL is
+
+00:00:12.360 --> 00:00:16.619
+essentially a regular URL with added
+
+00:00:14.639 --> 00:00:18.660
+security measures it includes an
+
+00:00:16.619 --> 00:00:20.939
+expiration timestamp and a signature
+
+00:00:18.660 --> 00:00:23.340
+which can be thought of as a secure seal
+
+00:00:20.939 --> 00:00:25.920
+of authenticity this signature allows us
+
+00:00:23.340 --> 00:00:28.260
+to validate the Integrity of the URL
+
+00:00:25.920 --> 00:00:30.720
+ensuring that no part of it has been
+
+00:00:28.260 --> 00:00:33.420
+manipulated or tampered with during the
+
+00:00:30.720 --> 00:00:35.760
+transit it basically is a hash of the
+
+00:00:33.420 --> 00:00:38.100
+url's contents along with the secret key
+
+00:00:35.760 --> 00:00:40.559
+that is only known to the server so when
+
+00:00:38.100 --> 00:00:43.020
+server receives a request it can use the
+
+00:00:40.559 --> 00:00:45.420
+same secret key to generate a new hash
+
+00:00:43.020 --> 00:00:47.820
+from the url's contents and then check
+
+00:00:45.420 --> 00:00:49.920
+if the new hash matches the provided
+
+00:00:47.820 --> 00:00:51.780
+signature this way we can be sure that
+
+00:00:49.920 --> 00:00:53.760
+the URL has not been tampered with
+
+00:00:51.780 --> 00:00:56.160
+otherwise the hashes would not match
+
+00:00:53.760 --> 00:00:58.199
+Frameworks like laravel provide this
+
+00:00:56.160 --> 00:01:00.300
+functionality out of the box and make it
+
+00:00:58.199 --> 00:01:03.120
+easy to generate signed URLs our
+
+00:01:00.300 --> 00:01:05.339
+implementation will actually be similar
+
+00:01:03.120 --> 00:01:08.820
+to that so in our sign up email we're
+
+00:01:05.339 --> 00:01:11.340
+we're sending the email out we need this
+
+00:01:08.820 --> 00:01:14.060
+activation link so let's create some
+
+00:01:11.340 --> 00:01:17.100
+kind of variable here called activation
+
+00:01:14.060 --> 00:01:21.000
+link and maybe let's call some kind of
+
+00:01:17.100 --> 00:01:23.460
+method here called generate signed Euro
+
+00:01:21.000 --> 00:01:25.860
+and then we'll take this and replace
+
+00:01:23.460 --> 00:01:29.220
+this here now what pieces of information
+
+00:01:25.860 --> 00:01:32.100
+do we need to construct our signed URL
+
+00:01:29.220 --> 00:01:34.799
+first I guess let's decide on what our
+
+00:01:32.100 --> 00:01:37.500
+Euro should look like and then we can
+
+00:01:34.799 --> 00:01:40.759
+build it up step by step so we have some
+
+00:01:37.500 --> 00:01:42.900
+sort of Base URL right like https
+
+00:01:40.759 --> 00:01:45.600
+thedomain.com in our case that's
+
+00:01:42.900 --> 00:01:47.880
+localhost Port 8000 but for now let's
+
+00:01:45.600 --> 00:01:51.360
+just assume it's some kind of Base URL
+
+00:01:47.880 --> 00:01:53.399
+so we'll do base URL slash and then we
+
+00:01:51.360 --> 00:01:55.200
+need to have some sort of route now in
+
+00:01:53.399 --> 00:01:56.820
+our case we already have the slash
+
+00:01:55.200 --> 00:01:59.579
+verifier route so we could create
+
+00:01:56.820 --> 00:02:01.740
+another route here with a slash verify
+
+00:01:59.579 --> 00:02:04.619
+and some additional information so let's
+
+00:02:01.740 --> 00:02:07.380
+put verify here and we also need to
+
+00:02:04.619 --> 00:02:09.119
+identify the the user somehow whoever is
+
+00:02:07.380 --> 00:02:11.340
+making the request or whoever is
+
+00:02:09.119 --> 00:02:13.379
+clicking on that link so maybe we can
+
+00:02:11.340 --> 00:02:15.959
+include something like the user ID in
+
+00:02:13.379 --> 00:02:18.720
+here so we'll do user ID and I know that
+
+00:02:15.959 --> 00:02:21.000
+exposing user ID in the email is not a
+
+00:02:18.720 --> 00:02:23.280
+good practice because it can expose some
+
+00:02:21.000 --> 00:02:25.440
+internal information like how many users
+
+00:02:23.280 --> 00:02:27.000
+there are in the system but this is a
+
+00:02:25.440 --> 00:02:28.860
+small application and I don't really
+
+00:02:27.000 --> 00:02:31.319
+care for that so we're just going to
+
+00:02:28.860 --> 00:02:33.540
+stick with the user IDs if you don't
+
+00:02:31.319 --> 00:02:36.120
+want to expose the user ID you can use
+
+00:02:33.540 --> 00:02:38.160
+something like uuid and add that column
+
+00:02:36.120 --> 00:02:40.920
+to the users table and the user entity
+
+00:02:38.160 --> 00:02:42.599
+and use that to identify the user I
+
+00:02:40.920 --> 00:02:44.760
+don't want to spend more time on that so
+
+00:02:42.599 --> 00:02:47.220
+we'll just stick with the user ID for
+
+00:02:44.760 --> 00:02:49.980
+additional security however we can also
+
+00:02:47.220 --> 00:02:53.879
+include the email hash in the URL so
+
+00:02:49.980 --> 00:02:55.920
+we'll do slash and do email hash next we
+
+00:02:53.879 --> 00:02:57.959
+need the expiration timestamp right we
+
+00:02:55.920 --> 00:03:00.200
+can include that as part of the query
+
+00:02:57.959 --> 00:03:05.220
+string so we can have something like
+
+00:03:00.200 --> 00:03:07.920
+expiration equals expiration timestamp
+
+00:03:05.220 --> 00:03:10.140
+and the final piece of this URL is the
+
+00:03:07.920 --> 00:03:12.480
+signature which can also be part of the
+
+00:03:10.140 --> 00:03:16.200
+query string so we can do Ampersand
+
+00:03:12.480 --> 00:03:18.060
+signature equals signature alright so
+
+00:03:16.200 --> 00:03:20.280
+the final URL that we need to construct
+
+00:03:18.060 --> 00:03:22.620
+looks like this now we can accept the
+
+00:03:20.280 --> 00:03:24.900
+user ID email and the expiration as
+
+00:03:22.620 --> 00:03:29.720
+arguments in this method so we can do
+
+00:03:24.900 --> 00:03:33.239
+int user ID string email and date time
+
+00:03:29.720 --> 00:03:35.159
+expiration date all right so the first
+
+00:03:33.239 --> 00:03:37.319
+thing that we're gonna do here is that
+
+00:03:35.159 --> 00:03:39.480
+we're going to convert expiration date
+
+00:03:37.319 --> 00:03:41.580
+into timestamp because we need the
+
+00:03:39.480 --> 00:03:44.819
+timestamp for the URL so we'll do
+
+00:03:41.580 --> 00:03:47.580
+expiration equals expiration date get
+
+00:03:44.819 --> 00:03:49.560
+timestamp next we need to construct the
+
+00:03:47.580 --> 00:03:51.599
+route and the query parameters because
+
+00:03:49.560 --> 00:03:53.940
+we have these route parameters right
+
+00:03:51.599 --> 00:03:55.980
+here and the query parameters right here
+
+00:03:53.940 --> 00:03:58.319
+before we do that let's actually create
+
+00:03:55.980 --> 00:04:01.379
+this route in our routes file so let's
+
+00:03:58.319 --> 00:04:06.959
+open our web.php let's duplicate this
+
+00:04:01.379 --> 00:04:09.000
+we'll have verify slash ID slash hash we
+
+00:04:06.959 --> 00:04:11.040
+can use the same verify controller and
+
+00:04:09.000 --> 00:04:13.620
+for the method we can call something
+
+00:04:11.040 --> 00:04:15.659
+like verify let's actually create this
+
+00:04:13.620 --> 00:04:19.680
+method within this controller so we'll
+
+00:04:15.659 --> 00:04:23.759
+do public function verify server request
+
+00:04:19.680 --> 00:04:26.759
+interface request and response interface
+
+00:04:23.759 --> 00:04:29.240
+response and this returns a response
+
+00:04:26.759 --> 00:04:31.740
+interface as well and let's just return
+
+00:04:29.240 --> 00:04:34.440
+response for now we'll implement this
+
+00:04:31.740 --> 00:04:37.199
+later on so let's go back here let's
+
+00:04:34.440 --> 00:04:40.680
+create the route and the query params
+
+00:04:37.199 --> 00:04:43.380
+variables so we have route params and
+
+00:04:40.680 --> 00:04:46.680
+for the route we need the ID which is
+
+00:04:43.380 --> 00:04:50.460
+user ID and the hash is the email hash
+
+00:04:46.680 --> 00:04:53.460
+so we can use sha1 email and that's it
+
+00:04:50.460 --> 00:04:55.440
+for the query params we have the
+
+00:04:53.460 --> 00:04:57.360
+expiration and we'll add the signature
+
+00:04:55.440 --> 00:04:59.040
+later on because we haven't figured out
+
+00:04:57.360 --> 00:05:01.080
+how to generate the signature yet
+
+00:04:59.040 --> 00:05:03.000
+alright so we now have pretty much all
+
+00:05:01.080 --> 00:05:05.580
+the components we need to generate our
+
+00:05:03.000 --> 00:05:08.340
+URL except for the signature and the the
+
+00:05:05.580 --> 00:05:10.500
+bay cro we could parse the request URI
+
+00:05:08.340 --> 00:05:13.020
+and get the base URL from there but
+
+00:05:10.500 --> 00:05:15.120
+easier thing to do is to store it in the
+
+00:05:13.020 --> 00:05:16.919
+config and get it from there I've
+
+00:05:15.120 --> 00:05:19.080
+actually already done that behind the
+
+00:05:16.919 --> 00:05:21.180
+scenes and stored the base URL in
+
+00:05:19.080 --> 00:05:24.320
+environment variable and pulled it in
+
+00:05:21.180 --> 00:05:27.780
+the app config file so if I open the
+
+00:05:24.320 --> 00:05:30.840
+app.php we have this app URL right here
+
+00:05:27.780 --> 00:05:34.199
+and if I open the EnV file we have the
+
+00:05:30.840 --> 00:05:37.020
+app URL set to localhost Port 8000 so we
+
+00:05:34.199 --> 00:05:40.340
+can pull this in from the config file so
+
+00:05:37.020 --> 00:05:44.639
+we can do base URL equals this config
+
+00:05:40.340 --> 00:05:46.740
+get up underscore URL let's also trim
+
+00:05:44.639 --> 00:05:49.620
+off any trailing slashes from the base
+
+00:05:46.740 --> 00:05:52.740
+URL alright now to generate the
+
+00:05:49.620 --> 00:05:55.080
+signature we need to have the full URL
+
+00:05:52.740 --> 00:05:57.479
+because as I mentioned before signature
+
+00:05:55.080 --> 00:06:00.240
+is basically a hash of the route
+
+00:05:57.479 --> 00:06:02.759
+contents or the URL contents in this
+
+00:06:00.240 --> 00:06:05.039
+case we need to have this whole URL and
+
+00:06:02.759 --> 00:06:08.039
+then hash that to generate the signature
+
+00:06:05.039 --> 00:06:10.259
+a route parser has a method called Euro
+
+00:06:08.039 --> 00:06:12.780
+4 that generates the URL based on the
+
+00:06:10.259 --> 00:06:14.400
+named route and accepts the route params
+
+00:06:12.780 --> 00:06:16.259
+as well as the query programs as
+
+00:06:14.400 --> 00:06:18.660
+arguments so we don't have to build up
+
+00:06:16.259 --> 00:06:20.580
+the URL manually so the first thing that
+
+00:06:18.660 --> 00:06:23.340
+we need to do is that we need to name
+
+00:06:20.580 --> 00:06:26.280
+our route right now we have verify slash
+
+00:06:23.340 --> 00:06:30.240
+ID slash hash but we need to give it a
+
+00:06:26.280 --> 00:06:33.660
+name we can name this verify and then in
+
+00:06:30.240 --> 00:06:36.300
+our sign up email we can inject the
+
+00:06:33.660 --> 00:06:41.000
+route parser interface so we'll do
+
+00:06:36.300 --> 00:06:44.940
+private read-only route parser interface
+
+00:06:41.000 --> 00:06:49.199
+and then in here we can do this route
+
+00:06:44.940 --> 00:06:51.780
+parser Euro 4. the first argument is the
+
+00:06:49.199 --> 00:06:54.900
+route name which is verify the second
+
+00:06:51.780 --> 00:06:57.360
+argument is the data or the route
+
+00:06:54.900 --> 00:06:59.819
+parameters so we'll pass the route
+
+00:06:57.360 --> 00:07:02.460
+parameters right here and the third
+
+00:06:59.819 --> 00:07:04.979
+argument is the query parameters which
+
+00:07:02.460 --> 00:07:07.560
+we have it as well now this generates
+
+00:07:04.979 --> 00:07:09.780
+the URL without the base URL and because
+
+00:07:07.560 --> 00:07:12.020
+we have the base 0 here we can just
+
+00:07:09.780 --> 00:07:15.120
+prepend it in here so base 0
+
+00:07:12.020 --> 00:07:17.580
+concatenated with the generated URL for
+
+00:07:15.120 --> 00:07:20.819
+the route so this URL right here covers
+
+00:07:17.580 --> 00:07:23.340
+this part of the URL the final piece is
+
+00:07:20.819 --> 00:07:25.620
+to generate the signature before we do
+
+00:07:23.340 --> 00:07:27.900
+that we actually need to create an entry
+
+00:07:25.620 --> 00:07:31.080
+in the container bindings for the route
+
+00:07:27.900 --> 00:07:34.680
+parser interface so let's open container
+
+00:07:31.080 --> 00:07:37.979
+bindings scroll down we'll do route
+
+00:07:34.680 --> 00:07:40.860
+parser interface we can get the route
+
+00:07:37.979 --> 00:07:43.500
+parser instance from the app instance so
+
+00:07:40.860 --> 00:07:48.060
+we can inject the app instance in here
+
+00:07:43.500 --> 00:07:50.940
+and do app get route collector and then
+
+00:07:48.060 --> 00:07:53.639
+call get route parser on it let's import
+
+00:07:50.940 --> 00:07:55.979
+this class format the code and close
+
+00:07:53.639 --> 00:07:58.800
+that out alright so at this point as I
+
+00:07:55.979 --> 00:08:01.800
+mentioned before we have a fully formed
+
+00:07:58.800 --> 00:08:04.259
+but not yet signed URL the last step is
+
+00:08:01.800 --> 00:08:06.840
+to generate a signature for our Euro and
+
+00:08:04.259 --> 00:08:10.199
+append it as as a query parameter to the
+
+00:08:06.840 --> 00:08:12.419
+entire URL we can do this by using hash
+
+00:08:10.199 --> 00:08:16.560
+hmac function so we can do something
+
+00:08:12.419 --> 00:08:18.599
+like signature equals hash hmac the
+
+00:08:16.560 --> 00:08:22.319
+first argument here we need to pass is
+
+00:08:18.599 --> 00:08:24.300
+the algorithm we'll use sha-256 and the
+
+00:08:22.319 --> 00:08:26.460
+second argument is the data or the
+
+00:08:24.300 --> 00:08:28.919
+string that we want to hash and in this
+
+00:08:26.460 --> 00:08:31.620
+case that's the URL that we want to hash
+
+00:08:28.919 --> 00:08:33.539
+and the third argument is the secret key
+
+00:08:31.620 --> 00:08:35.399
+and I'll explain what that is in a
+
+00:08:33.539 --> 00:08:38.399
+second so let's just assume that we have
+
+00:08:35.399 --> 00:08:41.279
+some kind of secret key in here so hash
+
+00:08:38.399 --> 00:08:43.200
+hmac basically creates a hash of the
+
+00:08:41.279 --> 00:08:46.260
+data string which is zero in this case
+
+00:08:43.200 --> 00:08:49.320
+using the shot 256 algorithm and the
+
+00:08:46.260 --> 00:08:51.600
+secret key now the secret key is just a
+
+00:08:49.320 --> 00:08:54.180
+random string that is stored within our
+
+00:08:51.600 --> 00:08:56.100
+apps config you can think of it as a
+
+00:08:54.180 --> 00:08:58.320
+special password that would not be
+
+00:08:56.100 --> 00:09:00.839
+shared now I've created a Doctrine
+
+00:08:58.320 --> 00:09:03.720
+command behind the scenes to allow you
+
+00:09:00.839 --> 00:09:07.440
+to generate a secret key so first let's
+
+00:09:03.720 --> 00:09:10.200
+open the app dot PHP as you can see we
+
+00:09:07.440 --> 00:09:11.940
+have a new entry here called app key and
+
+00:09:10.200 --> 00:09:14.580
+this pulls in the value from the
+
+00:09:11.940 --> 00:09:18.180
+environment variables now in my EnV file
+
+00:09:14.580 --> 00:09:19.980
+I don't have app key defined yet and you
+
+00:09:18.180 --> 00:09:22.320
+can either Define it manually or
+
+00:09:19.980 --> 00:09:24.480
+generate it using the command that I
+
+00:09:22.320 --> 00:09:27.240
+created command that you can run is
+
+00:09:24.480 --> 00:09:29.760
+defined right here so it's app colon
+
+00:09:27.240 --> 00:09:33.420
+generate key so let's copy that open
+
+00:09:29.760 --> 00:09:35.940
+Terminal we'll do PHP expense paste in
+
+00:09:33.420 --> 00:09:38.339
+the command and we see message stating
+
+00:09:35.940 --> 00:09:41.339
+that new app key has been generated and
+
+00:09:38.339 --> 00:09:43.680
+saved now if we open the EMV file we see
+
+00:09:41.339 --> 00:09:45.360
+that app key has been added in here so
+
+00:09:43.680 --> 00:09:47.459
+if you're following along make sure to
+
+00:09:45.360 --> 00:09:50.160
+run this command to generate your app
+
+00:09:47.459 --> 00:09:52.500
+key alright so let's close this out go
+
+00:09:50.160 --> 00:09:56.880
+back here and we'll replace this with
+
+00:09:52.500 --> 00:09:59.640
+this config get app key and now we have
+
+00:09:56.880 --> 00:10:02.399
+our signature now the final step is to
+
+00:09:59.640 --> 00:10:04.800
+construct the assigned URL we can again
+
+00:10:02.399 --> 00:10:07.200
+use the URL for method to connect
+
+00:10:04.800 --> 00:10:10.980
+construct the URL so we can do something
+
+00:10:07.200 --> 00:10:16.080
+like Return base URL concatenated with
+
+00:10:10.980 --> 00:10:19.380
+this route parser 04 for verify then
+
+00:10:16.080 --> 00:10:22.200
+we'll pass route params query params and
+
+00:10:19.380 --> 00:10:24.060
+we need to append the signature as part
+
+00:10:22.200 --> 00:10:26.399
+of the query params because right now
+
+00:10:24.060 --> 00:10:29.660
+the query params contains only the
+
+00:10:26.399 --> 00:10:33.120
+expiration so we can do plus signature
+
+00:10:29.660 --> 00:10:36.180
+equals signature and now this should
+
+00:10:33.120 --> 00:10:38.459
+return an URL that looks like this now
+
+00:10:36.180 --> 00:10:41.040
+to make this more versatile we can put
+
+00:10:38.459 --> 00:10:43.440
+this into a dedicated class and modify
+
+00:10:41.040 --> 00:10:45.660
+it a little bit to allow sine DRL
+
+00:10:43.440 --> 00:10:47.940
+generation for any given route because
+
+00:10:45.660 --> 00:10:50.040
+right now this is sort of hard coded to
+
+00:10:47.940 --> 00:10:52.500
+verify what if we wanted to generate a
+
+00:10:50.040 --> 00:10:54.480
+signed URL for another route so what we
+
+00:10:52.500 --> 00:10:56.760
+can do is that we can copy this code
+
+00:10:54.480 --> 00:10:58.860
+actually so let me take that and let's
+
+00:10:56.760 --> 00:11:01.140
+create a new class we'll create that
+
+00:10:58.860 --> 00:11:03.600
+class within the app namespace so we'll
+
+00:11:01.140 --> 00:11:06.959
+do create a new PHP class we'll call it
+
+00:11:03.600 --> 00:11:10.320
+signed 0 0 Let's create a method here
+
+00:11:06.959 --> 00:11:12.959
+called public function from Route
+
+00:11:10.320 --> 00:11:15.600
+because essentially we are creating a
+
+00:11:12.959 --> 00:11:18.120
+URL from a route and let's paste in the
+
+00:11:15.600 --> 00:11:20.519
+code in here now the first step here is
+
+00:11:18.120 --> 00:11:23.100
+to get rid of this right so we need to
+
+00:11:20.519 --> 00:11:25.740
+accept the route name as an argument so
+
+00:11:23.100 --> 00:11:28.680
+we'll do string route name and then
+
+00:11:25.740 --> 00:11:31.560
+we'll replace this with this and the
+
+00:11:28.680 --> 00:11:34.320
+same thing in here then we should also
+
+00:11:31.560 --> 00:11:35.700
+accept the route parameters as an
+
+00:11:34.320 --> 00:11:37.920
+argument here because these route
+
+00:11:35.700 --> 00:11:40.140
+parameters are sort of specific to the
+
+00:11:37.920 --> 00:11:43.500
+verify route and we want it to be
+
+00:11:40.140 --> 00:11:46.320
+reusable and flexible so instead we can
+
+00:11:43.500 --> 00:11:49.019
+accept the route params as an argument
+
+00:11:46.320 --> 00:11:51.240
+here let's make this array get rid of it
+
+00:11:49.019 --> 00:11:53.899
+from here and we should also accept the
+
+00:11:51.240 --> 00:11:58.140
+expiration date so we'll do date time
+
+00:11:53.899 --> 00:12:01.320
+expiration date and finally we need the
+
+00:11:58.140 --> 00:12:03.300
+config and Route parser injected in the
+
+00:12:01.320 --> 00:12:08.640
+Constructor so we'll do construct
+
+00:12:03.300 --> 00:12:12.720
+private read-only config config and
+
+00:12:08.640 --> 00:12:15.720
+private read-only route parser interface
+
+00:12:12.720 --> 00:12:17.760
+let's add the return type in here and
+
+00:12:15.720 --> 00:12:20.880
+let's call this method from sign up
+
+00:12:17.760 --> 00:12:24.420
+email so we can actually get rid of this
+
+00:12:20.880 --> 00:12:27.420
+let's scroll up we need to inject the
+
+00:12:24.420 --> 00:12:30.779
+signed Euro as an argument here
+
+00:12:27.420 --> 00:12:34.920
+and we'll replace this with signed Euro
+
+00:12:30.779 --> 00:12:37.140
+from Route will pass verify we need to
+
+00:12:34.920 --> 00:12:40.740
+pass the route params here so we need
+
+00:12:37.140 --> 00:12:44.040
+the user ID and the email hash so it
+
+00:12:40.740 --> 00:12:46.019
+will be sha1 email and we need the
+
+00:12:44.040 --> 00:12:48.180
+expiration date and we have the
+
+00:12:46.019 --> 00:12:51.959
+expiration date right here so let's take
+
+00:12:48.180 --> 00:12:54.720
+that put it here expiration date let's
+
+00:12:51.959 --> 00:12:57.420
+pass that in here and pass that in here
+
+00:12:54.720 --> 00:12:59.639
+as well now we do need the user ID and
+
+00:12:57.420 --> 00:13:02.399
+the email we do have the email here as
+
+00:12:59.639 --> 00:13:05.160
+an argument but we don't have the user
+
+00:13:02.399 --> 00:13:07.920
+ID so instead of accepting just an email
+
+00:13:05.160 --> 00:13:10.620
+why don't we accept the user entity as
+
+00:13:07.920 --> 00:13:13.800
+an argument so we'll do user and we can
+
+00:13:10.620 --> 00:13:17.700
+replace this with user get ID and
+
+00:13:13.800 --> 00:13:19.380
+replace this with user get email we
+
+00:13:17.700 --> 00:13:21.959
+actually need to call get email second
+
+00:13:19.380 --> 00:13:24.380
+time in here so why don't we just revert
+
+00:13:21.959 --> 00:13:27.959
+this back to email change this to email
+
+00:13:24.380 --> 00:13:31.260
+and Define that variable in here let's
+
+00:13:27.959 --> 00:13:33.480
+format the code let's update it here to
+
+00:13:31.260 --> 00:13:35.880
+pass the user entity instead of email
+
+00:13:33.480 --> 00:13:39.000
+all right so let's test this out let's
+
+00:13:35.880 --> 00:13:41.040
+open the browser register a new user the
+
+00:13:39.000 --> 00:13:42.660
+user has been registered we see this
+
+00:13:41.040 --> 00:13:46.019
+message that we need to check the email
+
+00:13:42.660 --> 00:13:48.720
+to verify it let's switch to mail hog we
+
+00:13:46.019 --> 00:13:51.480
+have the email and sure enough we have
+
+00:13:48.720 --> 00:13:54.120
+that link right here and we also have
+
+00:13:51.480 --> 00:13:56.760
+the expiration time let's click on this
+
+00:13:54.120 --> 00:13:58.320
+link and we're getting blank page which
+
+00:13:56.760 --> 00:14:01.019
+is expected because we haven't
+
+00:13:58.320 --> 00:14:03.540
+implemented that part yet great so the
+
+00:14:01.019 --> 00:14:05.820
+next step is to build the verification
+
+00:14:03.540 --> 00:14:08.339
+part now we should probably split the
+
+00:14:05.820 --> 00:14:10.560
+verification into two parts first we
+
+00:14:08.339 --> 00:14:12.480
+should verify the validity of the
+
+00:14:10.560 --> 00:14:15.180
+signature in the URL and the second
+
+00:14:12.480 --> 00:14:17.040
+verify the actual user the reason for
+
+00:14:15.180 --> 00:14:19.019
+this is to have reusable signature
+
+00:14:17.040 --> 00:14:21.480
+verification so that we can verify
+
+00:14:19.019 --> 00:14:23.760
+signatures of other URLs that we might
+
+00:14:21.480 --> 00:14:25.920
+have in future aside from the user
+
+00:14:23.760 --> 00:14:28.380
+verification emails so for the first
+
+00:14:25.920 --> 00:14:30.779
+part we can create a new where to
+
+00:14:28.380 --> 00:14:32.519
+validate the signature we can call that
+
+00:14:30.779 --> 00:14:35.160
+middleware something like validate
+
+00:14:32.519 --> 00:14:38.100
+signature middleware so let's open the
+
+00:14:35.160 --> 00:14:40.800
+project files let's go to middleware
+
+00:14:38.100 --> 00:14:43.740
+we'll maybe duplicate one of this so
+
+00:14:40.800 --> 00:14:45.540
+we'll call it validate signature
+
+00:14:43.740 --> 00:14:48.480
+middleware
+
+00:14:45.540 --> 00:14:50.699
+let's close that out uh we'll change the
+
+00:14:48.480 --> 00:14:53.100
+implementation here so let's get rid of
+
+00:14:50.699 --> 00:14:55.740
+this and we'll get rid of this as well
+
+00:14:53.100 --> 00:14:57.600
+and let's grab the URI and the query
+
+00:14:55.740 --> 00:15:00.000
+parameters from the request and store
+
+00:14:57.600 --> 00:15:05.420
+them in variables so we'll have URI
+
+00:15:00.000 --> 00:15:09.360
+equals request get ERI and query params
+
+00:15:05.420 --> 00:15:11.399
+equals request get query params then
+
+00:15:09.360 --> 00:15:13.620
+let's grab the signature and expiration
+
+00:15:11.399 --> 00:15:17.300
+from the query params and store those in
+
+00:15:13.620 --> 00:15:21.660
+variables as well so we have original
+
+00:15:17.300 --> 00:15:23.699
+signature equals query params signature
+
+00:15:21.660 --> 00:15:26.839
+and if it's not set for whatever reason
+
+00:15:23.699 --> 00:15:31.680
+we'll set it to empty and the expiration
+
+00:15:26.839 --> 00:15:34.320
+is query params expiration and if that's
+
+00:15:31.680 --> 00:15:36.540
+not set we'll set it to Zero by default
+
+00:15:34.320 --> 00:15:38.519
+then we should generate a new signature
+
+00:15:36.540 --> 00:15:41.040
+using the Euro and compare that
+
+00:15:38.519 --> 00:15:42.959
+signature with the original signature to
+
+00:15:41.040 --> 00:15:45.120
+see if it's valid if they don't match
+
+00:15:42.959 --> 00:15:47.399
+that means that URL might have been
+
+00:15:45.120 --> 00:15:49.740
+tampered with now to generate the
+
+00:15:47.399 --> 00:15:52.680
+signature we again need to use the hash
+
+00:15:49.740 --> 00:15:55.500
+hmac function similar to how we did in
+
+00:15:52.680 --> 00:15:59.040
+our signed URL class right here so let's
+
+00:15:55.500 --> 00:16:02.579
+copy this and let's paste it in here and
+
+00:15:59.040 --> 00:16:04.980
+for the URL we have the URI and this URI
+
+00:16:02.579 --> 00:16:07.440
+is actually an object of the URI
+
+00:16:04.980 --> 00:16:09.240
+interface so we need to cast it to
+
+00:16:07.440 --> 00:16:11.699
+string because it implements the two
+
+00:16:09.240 --> 00:16:14.160
+string magic method it's important to
+
+00:16:11.699 --> 00:16:17.160
+note that when the original signed URL
+
+00:16:14.160 --> 00:16:19.260
+was generated the signature part was not
+
+00:16:17.160 --> 00:16:22.320
+included in the URL that was being
+
+00:16:19.260 --> 00:16:25.380
+hashed so in here when we're hashing or
+
+00:16:22.320 --> 00:16:27.839
+creating the signature the URL here does
+
+00:16:25.380 --> 00:16:31.440
+not contain the signature it only has
+
+00:16:27.839 --> 00:16:33.660
+the expiration right here however in our
+
+00:16:31.440 --> 00:16:36.240
+validation signature middleware when
+
+00:16:33.660 --> 00:16:38.820
+we're generating the signature this URL
+
+00:16:36.240 --> 00:16:41.220
+is the full URL of the request which
+
+00:16:38.820 --> 00:16:43.800
+contains the signature as part of its
+
+00:16:41.220 --> 00:16:45.959
+query string so hashing the entire URL
+
+00:16:43.800 --> 00:16:48.060
+including the signature part will not
+
+00:16:45.959 --> 00:16:49.680
+match the original signature so to fix
+
+00:16:48.060 --> 00:16:51.959
+this we need to exclude the original
+
+00:16:49.680 --> 00:16:54.540
+signature from the query params when
+
+00:16:51.959 --> 00:16:56.579
+generating a new signature in here now
+
+00:16:54.540 --> 00:16:58.800
+since we are already assigning this to a
+
+00:16:56.579 --> 00:17:00.600
+variable we no longer need that within
+
+00:16:58.800 --> 00:17:04.620
+the query params so we can do something
+
+00:17:00.600 --> 00:17:06.419
+like unset query params signature and
+
+00:17:04.620 --> 00:17:08.760
+that should remove the signature from
+
+00:17:06.419 --> 00:17:11.400
+the query params and leave us with just
+
+00:17:08.760 --> 00:17:14.040
+expiration which basically mirrors the
+
+00:17:11.400 --> 00:17:16.919
+original query params of the URL that we
+
+00:17:14.040 --> 00:17:19.260
+used to create the original signature we
+
+00:17:16.919 --> 00:17:22.740
+can use the with query method on the URI
+
+00:17:19.260 --> 00:17:25.260
+object to reconstruct the URL using the
+
+00:17:22.740 --> 00:17:29.880
+new query params so we can do something
+
+00:17:25.260 --> 00:17:32.700
+like URL equals URI with query and pass
+
+00:17:29.880 --> 00:17:36.000
+the new query params then we can take
+
+00:17:32.700 --> 00:17:38.100
+this and replace this in here now as you
+
+00:17:36.000 --> 00:17:39.960
+can see it's highlighting here and if we
+
+00:17:38.100 --> 00:17:42.900
+inspect it it's letting us know that
+
+00:17:39.960 --> 00:17:45.360
+expected parameter type is string but
+
+00:17:42.900 --> 00:17:48.000
+we're providing an array so with query
+
+00:17:45.360 --> 00:17:50.039
+method expects a query string and we're
+
+00:17:48.000 --> 00:17:52.559
+basically giving it an array we need to
+
+00:17:50.039 --> 00:17:56.280
+construct a proper query string we can
+
+00:17:52.559 --> 00:17:58.260
+use HTTP build query to do that which
+
+00:17:56.280 --> 00:18:00.419
+accepts an array and builds the query
+
+00:17:58.260 --> 00:18:02.640
+string from an array finally let's
+
+00:18:00.419 --> 00:18:05.520
+inject the config in the Constructor
+
+00:18:02.640 --> 00:18:09.720
+here so that we can grab the app key so
+
+00:18:05.520 --> 00:18:11.820
+we'll do private read-only config config
+
+00:18:09.720 --> 00:18:14.340
+and now that we have the signature
+
+00:18:11.820 --> 00:18:16.559
+generated correctly we can use the hash
+
+00:18:14.340 --> 00:18:19.200
+equals function to compare the generated
+
+00:18:16.559 --> 00:18:21.059
+signature with the original signature if
+
+00:18:19.200 --> 00:18:23.400
+they don't match we can throw some kind
+
+00:18:21.059 --> 00:18:25.799
+of exception like failed to verify
+
+00:18:23.400 --> 00:18:28.919
+signature in this conditional we should
+
+00:18:25.799 --> 00:18:31.380
+also check if the link has expired so we
+
+00:18:28.919 --> 00:18:33.600
+can do something like if expiration
+
+00:18:31.380 --> 00:18:37.440
+which is a timestamp less than or equal
+
+00:18:33.600 --> 00:18:39.600
+to time or the hash is unequal then
+
+00:18:37.440 --> 00:18:41.760
+throw the exception we could also handle
+
+00:18:39.600 --> 00:18:43.860
+this more gracefully by maybe throwing a
+
+00:18:41.760 --> 00:18:46.020
+custom exception and adding some kind of
+
+00:18:43.860 --> 00:18:47.940
+error Handler that would display an
+
+00:18:46.020 --> 00:18:49.919
+error message to the user or just a
+
+00:18:47.940 --> 00:18:51.539
+redirect with the message to the user
+
+00:18:49.919 --> 00:18:54.000
+but we're not going to go down that
+
+00:18:51.539 --> 00:18:56.280
+rabbit hole for now now otherwise if
+
+00:18:54.000 --> 00:18:58.799
+everything checks out and the signature
+
+00:18:56.280 --> 00:19:02.280
+is valid we can move on with the request
+
+00:18:58.799 --> 00:19:05.400
+so we can do return Handler handle
+
+00:19:02.280 --> 00:19:08.760
+request now let's add this middleware to
+
+00:19:05.400 --> 00:19:11.340
+our route so let's open web.php We'll
+
+00:19:08.760 --> 00:19:14.220
+add this middleware in here so we'll do
+
+00:19:11.340 --> 00:19:16.260
+add validate signature middleware
+
+00:19:14.220 --> 00:19:18.360
+alright with the signature verification
+
+00:19:16.260 --> 00:19:20.880
+out of the way let's move on to the
+
+00:19:18.360 --> 00:19:23.640
+controller method to actually verify the
+
+00:19:20.880 --> 00:19:26.760
+user so let's close this out close that
+
+00:19:23.640 --> 00:19:29.400
+out open verify controller and let's
+
+00:19:26.760 --> 00:19:31.380
+implement this logic first we need to
+
+00:19:29.400 --> 00:19:33.660
+retrieve the logged in user object from
+
+00:19:31.380 --> 00:19:37.740
+the request so we'll do user equals
+
+00:19:33.660 --> 00:19:39.660
+request get attribute user then let's
+
+00:19:37.740 --> 00:19:42.480
+verify that the logged in user ID
+
+00:19:39.660 --> 00:19:44.940
+matches with the user ID that's given in
+
+00:19:42.480 --> 00:19:47.700
+the URL and we also need to verify the
+
+00:19:44.940 --> 00:19:50.100
+email hash that's given in the URL so
+
+00:19:47.700 --> 00:19:52.380
+let's add the args in this method
+
+00:19:50.100 --> 00:19:54.960
+because this contains the route
+
+00:19:52.380 --> 00:19:57.360
+arguments right which is the user ID and
+
+00:19:54.960 --> 00:19:59.280
+the email hash we're going to use hash
+
+00:19:57.360 --> 00:20:01.620
+equals function to do the comparison
+
+00:19:59.280 --> 00:20:03.600
+here because it's timing attack safe
+
+00:20:01.620 --> 00:20:05.340
+string comparison imagine you're trying
+
+00:20:03.600 --> 00:20:07.200
+to guess a secret password and the
+
+00:20:05.340 --> 00:20:09.720
+system tells you how close you are to
+
+00:20:07.200 --> 00:20:11.460
+the right answer each time you guess you
+
+00:20:09.720 --> 00:20:14.100
+could use that information to basically
+
+00:20:11.460 --> 00:20:16.200
+figure out the password bit by bit a
+
+00:20:14.100 --> 00:20:18.179
+timing attack is just like that it's
+
+00:20:16.200 --> 00:20:19.919
+when someone tries to figure out a
+
+00:20:18.179 --> 00:20:22.620
+secret piece of information like a
+
+00:20:19.919 --> 00:20:25.080
+password or in our case hash or ID by
+
+00:20:22.620 --> 00:20:26.880
+measuring how long it takes a system to
+
+00:20:25.080 --> 00:20:29.100
+check whether the guess is right or
+
+00:20:26.880 --> 00:20:31.260
+wrong that's why we use hash equals for
+
+00:20:29.100 --> 00:20:34.020
+hash or sensitive field comparisons even
+
+00:20:31.260 --> 00:20:36.539
+if it's Overkill in some cases so we'll
+
+00:20:34.020 --> 00:20:39.000
+do if the ID of the currently logged in
+
+00:20:36.539 --> 00:20:41.820
+user doesn't equal to the ID that's
+
+00:20:39.000 --> 00:20:43.500
+given in the route or hashed email of
+
+00:20:41.820 --> 00:20:46.140
+the currently logged in user doesn't
+
+00:20:43.500 --> 00:20:48.299
+equal to the hash that is given in the
+
+00:20:46.140 --> 00:20:50.640
+route then we'll throw some kind of
+
+00:20:48.299 --> 00:20:52.919
+exception stating that verification has
+
+00:20:50.640 --> 00:20:55.440
+failed otherwise if both of these things
+
+00:20:52.919 --> 00:20:57.240
+match then we have the correct user
+
+00:20:55.440 --> 00:20:59.280
+alright now that we have sort of
+
+00:20:57.240 --> 00:21:01.740
+verified both the signature through the
+
+00:20:59.280 --> 00:21:04.440
+middleware and the user we need to set
+
+00:21:01.740 --> 00:21:07.320
+the verified at date of the user so that
+
+00:21:04.440 --> 00:21:09.660
+they can move on and use the site so we
+
+00:21:07.320 --> 00:21:13.559
+can check here if the user has no
+
+00:21:09.660 --> 00:21:16.860
+verified at date so we'll do if user get
+
+00:21:13.559 --> 00:21:19.919
+verified at and negate this then we'll
+
+00:21:16.860 --> 00:21:21.840
+verify the user by using verify user
+
+00:21:19.919 --> 00:21:24.419
+method on the user provider service
+
+00:21:21.840 --> 00:21:27.740
+which I added behind the scenes so we'll
+
+00:21:24.419 --> 00:21:31.020
+do user provider service
+
+00:21:27.740 --> 00:21:33.900
+verify user and pass the user entity
+
+00:21:31.020 --> 00:21:36.539
+let's inject the user provider interface
+
+00:21:33.900 --> 00:21:40.620
+in here so we'll do private read-only
+
+00:21:36.539 --> 00:21:43.380
+user provider service interface format
+
+00:21:40.620 --> 00:21:45.299
+the code and let's inspect this method I
+
+00:21:43.380 --> 00:21:47.460
+added this method behind the scenes so I
+
+00:21:45.299 --> 00:21:49.919
+wouldn't waste time doing it in the
+
+00:21:47.460 --> 00:21:52.380
+video it's a simple method that accepts
+
+00:21:49.919 --> 00:21:55.440
+the user entity and if we inspect the
+
+00:21:52.380 --> 00:21:57.600
+user provider service class we see that
+
+00:21:55.440 --> 00:21:59.520
+it just sets the verified at date which
+
+00:21:57.600 --> 00:22:01.980
+I also added behind the scenes it's just
+
+00:21:59.520 --> 00:22:04.740
+the setter on the user entity and then
+
+00:22:01.980 --> 00:22:07.500
+it syncs it with the database alright so
+
+00:22:04.740 --> 00:22:09.900
+finally let's close this out we can
+
+00:22:07.500 --> 00:22:12.480
+basically redirect the user to the home
+
+00:22:09.900 --> 00:22:15.659
+page because at this point the user is
+
+00:22:12.480 --> 00:22:19.080
+verified so we can do response with
+
+00:22:15.659 --> 00:22:22.980
+header location slash which is the home
+
+00:22:19.080 --> 00:22:25.140
+page with status 302 alright so let's
+
+00:22:22.980 --> 00:22:27.600
+test this out let's refresh the page
+
+00:22:25.140 --> 00:22:30.360
+here and as you can see we are now
+
+00:22:27.600 --> 00:22:32.340
+verified it was blank before because
+
+00:22:30.360 --> 00:22:34.260
+that's when we initially hit that page
+
+00:22:32.340 --> 00:22:36.659
+we didn't have the implementation but
+
+00:22:34.260 --> 00:22:38.640
+after refreshing the page it redirect us
+
+00:22:36.659 --> 00:22:41.220
+to the home page that means that this
+
+00:22:38.640 --> 00:22:43.740
+user is now verified Let's test this out
+
+00:22:41.220 --> 00:22:47.159
+again so I'm going to log out sign up
+
+00:22:43.740 --> 00:22:49.020
+fill in the form click register the user
+
+00:22:47.159 --> 00:22:51.179
+has been registered and we redirected
+
+00:22:49.020 --> 00:22:53.640
+here asking us to check the email to
+
+00:22:51.179 --> 00:22:56.820
+verify the user let's switch to mail hog
+
+00:22:53.640 --> 00:22:59.159
+we have the email let's open it up I'm
+
+00:22:56.820 --> 00:23:01.200
+going to copy this link and I'm going to
+
+00:22:59.159 --> 00:23:03.659
+exit the full screen so we can see the
+
+00:23:01.200 --> 00:23:05.520
+URL let me paste it in here and this
+
+00:23:03.659 --> 00:23:08.460
+time I'm going to actually modify the
+
+00:23:05.520 --> 00:23:11.400
+URL so that we can see what happens when
+
+00:23:08.460 --> 00:23:14.520
+the URL is modified so we'll change 231
+
+00:23:11.400 --> 00:23:16.679
+user ID to something like 230 hit enter
+
+00:23:14.520 --> 00:23:19.020
+and we're getting an exception stating
+
+00:23:16.679 --> 00:23:21.600
+that it has failed to verify the
+
+00:23:19.020 --> 00:23:23.940
+signature let's change it back to 231
+
+00:23:21.600 --> 00:23:27.240
+but change something like the expiration
+
+00:23:23.940 --> 00:23:29.820
+maybe we'll pump this up to 8 hit enter
+
+00:23:27.240 --> 00:23:32.220
+and again we're getting this error let's
+
+00:23:29.820 --> 00:23:35.039
+change this back to the original URL hit
+
+00:23:32.220 --> 00:23:37.620
+enter and we're verified successfully
+
+00:23:35.039 --> 00:23:40.200
+alright so as an exercise I want you to
+
+00:23:37.620 --> 00:23:42.780
+do one thing now let's log out here I'm
+
+00:23:40.200 --> 00:23:45.000
+going to log in with my user which
+
+00:23:42.780 --> 00:23:46.980
+hasn't been verified yet and I don't
+
+00:23:45.000 --> 00:23:49.380
+have an email for this account because
+
+00:23:46.980 --> 00:23:51.780
+this user was created before we
+
+00:23:49.380 --> 00:23:53.400
+implemented this verification email we
+
+00:23:51.780 --> 00:23:56.100
+need to have some kind of button here
+
+00:23:53.400 --> 00:23:59.280
+that basically resends the verification
+
+00:23:56.100 --> 00:24:00.720
+email with a new verification URL why
+
+00:23:59.280 --> 00:24:02.760
+don't you do that as an exercise
+
+00:24:00.720 --> 00:24:04.740
+everything is pretty much already done
+
+00:24:02.760 --> 00:24:07.020
+all you have to do is put a button in
+
+00:24:04.740 --> 00:24:09.419
+here and send an email when it's clicked
+
+00:24:07.020 --> 00:24:11.400
+alright so that concludes this lesson
+
+00:24:09.419 --> 00:24:13.620
+thank you so much for watching hope you
+
+00:24:11.400 --> 00:24:15.360
+found this helpful if you did please hit
+
+00:24:13.620 --> 00:24:17.100
+the like button and subscribe to the
+
+00:24:15.360 --> 00:24:21.080
+channel if you haven't already done so
+
+00:24:17.100 --> 00:24:21.080
+until next time happy coding

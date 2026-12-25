@@ -1,0 +1,1468 @@
+WEBVTT
+
+00:00:05.279 --> 00:00:08.880
+php has a lot of built-in array
+
+00:00:07.040 --> 00:00:10.800
+functions to work with arrays and you
+
+00:00:08.880 --> 00:00:12.559
+already seen me use some of these array
+
+00:00:10.800 --> 00:00:14.320
+functions in previous lessons but in
+
+00:00:12.559 --> 00:00:16.000
+this lesson let's go over some of the
+
+00:00:14.320 --> 00:00:17.680
+other important functions that i think
+
+00:00:16.000 --> 00:00:19.680
+will come in handy later and you will
+
+00:00:17.680 --> 00:00:21.039
+see me use from time to time i will also
+
+00:00:19.680 --> 00:00:22.640
+leave the link to this page in the
+
+00:00:21.039 --> 00:00:24.160
+description where you can check the rest
+
+00:00:22.640 --> 00:00:25.599
+of the built-in array functions
+
+00:00:24.160 --> 00:00:27.680
+as you can see there are a lot of them
+
+00:00:25.599 --> 00:00:29.679
+first we have array chunk sometimes you
+
+00:00:27.680 --> 00:00:31.519
+might want to split an array into chunks
+
+00:00:29.679 --> 00:00:33.520
+of arrays with specified length the
+
+00:00:31.519 --> 00:00:34.320
+first argument that array chunk accepts
+
+00:00:33.520 --> 00:00:36.320
+is the array
+
+00:00:34.320 --> 00:00:38.320
+the second argument is length and then
+
+00:00:36.320 --> 00:00:39.760
+the third argument is optional which is
+
+00:00:38.320 --> 00:00:41.680
+whether you want to preserve
+
+00:00:39.760 --> 00:00:43.760
+keys or not so let's see what happens as
+
+00:00:41.680 --> 00:00:45.600
+you notice i'm using here a pretty print
+
+00:00:43.760 --> 00:00:47.440
+array function and this is a custom
+
+00:00:45.600 --> 00:00:49.360
+function that i built and created for
+
+00:00:47.440 --> 00:00:51.840
+this demonstration and i put that under
+
+00:00:49.360 --> 00:00:53.920
+the helpers.php so if i go into it it
+
+00:00:51.840 --> 00:00:55.600
+simply just echoes out the pre-tags and
+
+00:00:53.920 --> 00:00:56.000
+prints the array so if we refresh the
+
+00:00:55.600 --> 00:00:58.320
+page
+
+00:00:56.000 --> 00:01:00.399
+we see the array of size three and each
+
+00:00:58.320 --> 00:01:02.320
+of that array contains two elements from
+
+00:01:00.399 --> 00:01:04.400
+the original array now as you notice the
+
+00:01:02.320 --> 00:01:06.240
+keys were not preserved right because
+
+00:01:04.400 --> 00:01:08.400
+this is zero one and we have
+
+00:01:06.240 --> 00:01:10.080
+a and b in here if you want to preserve
+
+00:01:08.400 --> 00:01:11.280
+the keys you need to pass in the third
+
+00:01:10.080 --> 00:01:13.360
+argument as true
+
+00:01:11.280 --> 00:01:14.640
+and now if you refresh the page we get a
+
+00:01:13.360 --> 00:01:16.799
+b c d
+
+00:01:14.640 --> 00:01:18.960
+and e next we have array combined this
+
+00:01:16.799 --> 00:01:20.000
+function creates an array from the given
+
+00:01:18.960 --> 00:01:21.600
+keys and values
+
+00:01:20.000 --> 00:01:23.439
+it will throw an error if the number of
+
+00:01:21.600 --> 00:01:24.960
+elements in the first array don't match
+
+00:01:23.439 --> 00:01:26.640
+the number of elements in the second
+
+00:01:24.960 --> 00:01:28.080
+array so basically it will use the
+
+00:01:26.640 --> 00:01:30.079
+values from the array 1
+
+00:01:28.080 --> 00:01:31.920
+as the keys and it will use the values
+
+00:01:30.079 --> 00:01:34.000
+from the array 2 as the values and it
+
+00:01:31.920 --> 00:01:35.920
+will create the new array if we refresh
+
+00:01:34.000 --> 00:01:37.360
+the page here we are getting an array
+
+00:01:35.920 --> 00:01:39.920
+where the keys are a b
+
+00:01:37.360 --> 00:01:41.680
+and c and values are 5 10 and 15. if
+
+00:01:39.920 --> 00:01:43.439
+size did not match you would throw an
+
+00:01:41.680 --> 00:01:43.759
+error so for example if i add the value
+
+00:01:43.439 --> 00:01:45.680
+d
+
+00:01:43.759 --> 00:01:47.920
+here and i refresh we're going to get an
+
+00:01:45.680 --> 00:01:48.560
+error note that prior to php 8 this
+
+00:01:47.920 --> 00:01:51.200
+would throw
+
+00:01:48.560 --> 00:01:52.799
+just a warning and return false instead
+
+00:01:51.200 --> 00:01:54.880
+but in php 8 most
+
+00:01:52.799 --> 00:01:56.640
+internal functions now throw an error
+
+00:01:54.880 --> 00:01:57.759
+instead of the warning when parameter
+
+00:01:56.640 --> 00:01:59.920
+validation fails
+
+00:01:57.759 --> 00:02:02.079
+next we have array filter array filter
+
+00:01:59.920 --> 00:02:04.240
+iterates over each array value and it
+
+00:02:02.079 --> 00:02:06.560
+passes the value to the given callback
+
+00:02:04.240 --> 00:02:08.239
+if the return of that callback is true
+
+00:02:06.560 --> 00:02:10.160
+then the value is returned into the
+
+00:02:08.239 --> 00:02:11.840
+resulting array otherwise the element
+
+00:02:10.160 --> 00:02:13.680
+will be discarded for example let's say
+
+00:02:11.840 --> 00:02:15.440
+that we wanted to filter out the odd
+
+00:02:13.680 --> 00:02:17.040
+numbers from this array and only keep
+
+00:02:15.440 --> 00:02:17.840
+the even numbers we could create a
+
+00:02:17.040 --> 00:02:20.319
+variable called
+
+00:02:17.840 --> 00:02:22.160
+even and call array filter pass the
+
+00:02:20.319 --> 00:02:24.000
+array as the first argument and then the
+
+00:02:22.160 --> 00:02:25.040
+second argument is a callable or a
+
+00:02:24.000 --> 00:02:26.879
+callback function
+
+00:02:25.040 --> 00:02:28.480
+and we could just inline that using the
+
+00:02:26.879 --> 00:02:30.879
+shorter row function syntax
+
+00:02:28.480 --> 00:02:33.040
+and by default the array value is passed
+
+00:02:30.879 --> 00:02:34.720
+to the callback as the argument so we
+
+00:02:33.040 --> 00:02:37.200
+could accept the number here
+
+00:02:34.720 --> 00:02:38.400
+and then here we can check if number is
+
+00:02:37.200 --> 00:02:40.319
+divisible by two
+
+00:02:38.400 --> 00:02:41.920
+then keep that in their array otherwise
+
+00:02:40.319 --> 00:02:44.319
+filter it out so if we
+
+00:02:41.920 --> 00:02:46.319
+create a print that array now we refresh
+
+00:02:44.319 --> 00:02:46.800
+the page we only see the even numbers in
+
+00:02:46.319 --> 00:02:49.120
+the list
+
+00:02:46.800 --> 00:02:50.000
+as mentioned before by default the value
+
+00:02:49.120 --> 00:02:52.160
+is passed to the
+
+00:02:50.000 --> 00:02:54.080
+callback as the argument but it could
+
+00:02:52.160 --> 00:02:56.080
+change that by specifying the mode
+
+00:02:54.080 --> 00:02:58.000
+flag as the third parameter so you could
+
+00:02:56.080 --> 00:03:00.879
+specify array filter
+
+00:02:58.000 --> 00:03:02.879
+use key and now instead of number being
+
+00:03:00.879 --> 00:03:03.680
+passed as the value you will be passed
+
+00:03:02.879 --> 00:03:05.840
+as the key
+
+00:03:03.680 --> 00:03:07.599
+or you could use the array filter use
+
+00:03:05.840 --> 00:03:08.159
+both and now the first argument is the
+
+00:03:07.599 --> 00:03:09.680
+value
+
+00:03:08.159 --> 00:03:11.440
+and the second argument is the key
+
+00:03:09.680 --> 00:03:13.200
+notice how the keys of these elements
+
+00:03:11.440 --> 00:03:15.280
+have gaps in between them that's because
+
+00:03:13.200 --> 00:03:17.280
+array keys are not preserved so it might
+
+00:03:15.280 --> 00:03:19.040
+result in gaps like this if the array is
+
+00:03:17.280 --> 00:03:20.000
+numerically indexed if you want to
+
+00:03:19.040 --> 00:03:21.840
+re-index array
+
+00:03:20.000 --> 00:03:23.920
+after filtering it you need to use a
+
+00:03:21.840 --> 00:03:26.080
+function called array underscore values
+
+00:03:23.920 --> 00:03:28.319
+which will simply return all values of
+
+00:03:26.080 --> 00:03:28.720
+array indexed numerically and now if we
+
+00:03:28.319 --> 00:03:30.400
+print
+
+00:03:28.720 --> 00:03:32.159
+it's indexed correctly note that the
+
+00:03:30.400 --> 00:03:34.239
+callback is optional and if you don't
+
+00:03:32.159 --> 00:03:36.480
+pass a callback then it will just filter
+
+00:03:34.239 --> 00:03:38.159
+out all false values from the array so
+
+00:03:36.480 --> 00:03:39.760
+for example if we remove this
+
+00:03:38.159 --> 00:03:41.440
+and we change some of the values to
+
+00:03:39.760 --> 00:03:45.280
+falsie values like zero
+
+00:03:41.440 --> 00:03:46.400
+false empty array 0.0 and so on if we
+
+00:03:45.280 --> 00:03:48.959
+refresh the page
+
+00:03:46.400 --> 00:03:49.680
+those falsie values will be filtered out
+
+00:03:48.959 --> 00:03:51.840
+from the array
+
+00:03:49.680 --> 00:03:53.680
+similar to array values which returns
+
+00:03:51.840 --> 00:03:56.080
+the values of the arrays we could use
+
+00:03:53.680 --> 00:03:57.760
+array keys to get the keys of the array
+
+00:03:56.080 --> 00:03:59.920
+you could also search for specific
+
+00:03:57.760 --> 00:04:00.959
+values and only return the keys for the
+
+00:03:59.920 --> 00:04:02.640
+values that match
+
+00:04:00.959 --> 00:04:04.560
+for example we could create a variable
+
+00:04:02.640 --> 00:04:07.760
+called keys and set that to
+
+00:04:04.560 --> 00:04:10.560
+array keys array and pretty print keys
+
+00:04:07.760 --> 00:04:12.720
+and if we refresh we get a b c d if we
+
+00:04:10.560 --> 00:04:14.159
+specify the search value here and say
+
+00:04:12.720 --> 00:04:16.639
+that we want to search for
+
+00:04:14.159 --> 00:04:18.560
+10 is going to return b and e because
+
+00:04:16.639 --> 00:04:21.199
+that's where the value 10 is found
+
+00:04:18.560 --> 00:04:23.040
+if we search for 15 it will return c
+
+00:04:21.199 --> 00:04:24.800
+note that it does the loose comparison
+
+00:04:23.040 --> 00:04:26.560
+by default but it could do the strict
+
+00:04:24.800 --> 00:04:28.400
+comparison by passing the true as the
+
+00:04:26.560 --> 00:04:30.560
+third argument so we could do true
+
+00:04:28.400 --> 00:04:32.400
+this will still return c but if we set
+
+00:04:30.560 --> 00:04:32.960
+this to quotes it will no longer find
+
+00:04:32.400 --> 00:04:34.880
+our value
+
+00:04:32.960 --> 00:04:36.000
+array map is one of the other functions
+
+00:04:34.880 --> 00:04:38.080
+that you will probably use
+
+00:04:36.000 --> 00:04:39.840
+more often like array filter it simply
+
+00:04:38.080 --> 00:04:40.720
+applies the callback to each element of
+
+00:04:39.840 --> 00:04:42.720
+the given array
+
+00:04:40.720 --> 00:04:44.639
+for example let's say we had an array of
+
+00:04:42.720 --> 00:04:46.639
+numbers and we want to multiply each of
+
+00:04:44.639 --> 00:04:48.960
+these values by three we could do that
+
+00:04:46.639 --> 00:04:51.280
+by using arraymap and pass the callback
+
+00:04:48.960 --> 00:04:53.600
+here which takes the argument of value
+
+00:04:51.280 --> 00:04:55.280
+and then we could say number times three
+
+00:04:53.600 --> 00:04:57.040
+and the second argument is array and
+
+00:04:55.280 --> 00:04:59.680
+then we can create a print array
+
+00:04:57.040 --> 00:05:01.840
+and if we refresh the page we get 3 6 9
+
+00:04:59.680 --> 00:05:03.840
+12 15 and 18. now let me show you an
+
+00:05:01.840 --> 00:05:06.160
+example with multiple arrays where we
+
+00:05:03.840 --> 00:05:07.600
+also have custom keys so let's say we
+
+00:05:06.160 --> 00:05:09.520
+set the keys here
+
+00:05:07.600 --> 00:05:11.199
+like that let's remove the rest let's
+
+00:05:09.520 --> 00:05:13.840
+put a second array
+
+00:05:11.199 --> 00:05:15.360
+and let's pass array one and array two
+
+00:05:13.840 --> 00:05:17.120
+we're getting the number one
+
+00:05:15.360 --> 00:05:18.800
+and number two and now instead of
+
+00:05:17.120 --> 00:05:20.960
+multiplying by three we can simply
+
+00:05:18.800 --> 00:05:23.120
+multiply number one by number two
+
+00:05:20.960 --> 00:05:24.960
+so this should do one times four two
+
+00:05:23.120 --> 00:05:26.560
+times five and three times six
+
+00:05:24.960 --> 00:05:28.560
+if we refresh the page we get the
+
+00:05:26.560 --> 00:05:30.639
+expected result but note that now array
+
+00:05:28.560 --> 00:05:32.720
+has been re-indexed numerically and it
+
+00:05:30.639 --> 00:05:34.240
+no longer has the string keys that's
+
+00:05:32.720 --> 00:05:36.160
+because we're passing more than one
+
+00:05:34.240 --> 00:05:38.240
+array note that if you're passing only a
+
+00:05:36.160 --> 00:05:40.160
+single array to the array map function
+
+00:05:38.240 --> 00:05:41.840
+it will preserve the keys however if you
+
+00:05:40.160 --> 00:05:43.360
+are passing more than one array
+
+00:05:41.840 --> 00:05:45.360
+then it will re-index the array
+
+00:05:43.360 --> 00:05:47.600
+numerically also note that when doing
+
+00:05:45.360 --> 00:05:49.440
+array map on multiple arrays it is best
+
+00:05:47.600 --> 00:05:51.280
+to have a race of the same length
+
+00:05:49.440 --> 00:05:53.440
+because the callback will be applied in
+
+00:05:51.280 --> 00:05:55.360
+parallel if you had uneven length then
+
+00:05:53.440 --> 00:05:56.960
+the shorter array will be extended with
+
+00:05:55.360 --> 00:05:59.120
+the empty elements so in this case
+
+00:05:56.960 --> 00:06:01.039
+0 will be multiplied by 6 for the third
+
+00:05:59.120 --> 00:06:03.199
+element and we're going to get 0. if we
+
+00:06:01.039 --> 00:06:05.680
+did addition instead we would get 6.
+
+00:06:03.199 --> 00:06:07.120
+you could also pass null as the callback
+
+00:06:05.680 --> 00:06:09.360
+and what they will do is that it will
+
+00:06:07.120 --> 00:06:09.919
+simply build up an array from the given
+
+00:06:09.360 --> 00:06:11.680
+arrays
+
+00:06:09.919 --> 00:06:14.080
+next we have array merge that allows you
+
+00:06:11.680 --> 00:06:16.080
+to merge multiple arrays if arrays have
+
+00:06:14.080 --> 00:06:17.759
+the same numeric keys then it will not
+
+00:06:16.080 --> 00:06:19.919
+overwrite the values but instead they
+
+00:06:17.759 --> 00:06:20.800
+will be appended also numeric keys will
+
+00:06:19.919 --> 00:06:22.720
+be re-indexed
+
+00:06:20.800 --> 00:06:24.319
+starting from zero so for example in
+
+00:06:22.720 --> 00:06:26.240
+this case i have three arrays
+
+00:06:24.319 --> 00:06:27.840
+where i don't specify the keys it's just
+
+00:06:26.240 --> 00:06:30.160
+the values and when i merge
+
+00:06:27.840 --> 00:06:32.080
+and i refresh it will simply append at
+
+00:06:30.160 --> 00:06:33.039
+the end and we're going to get old items
+
+00:06:32.080 --> 00:06:35.039
+from all the arrays
+
+00:06:33.039 --> 00:06:37.360
+even though this key is 0 and this is
+
+00:06:35.039 --> 00:06:37.840
+also 0 it is not going to overwrite even
+
+00:06:37.360 --> 00:06:40.720
+if i
+
+00:06:37.840 --> 00:06:41.199
+for example had this as the key 6 or
+
+00:06:40.720 --> 00:06:43.759
+index
+
+00:06:41.199 --> 00:06:46.000
+6 and had this index 7 and had this
+
+00:06:43.759 --> 00:06:47.919
+index 8 when we refresh the page they
+
+00:06:46.000 --> 00:06:49.840
+will be reordered if however you have
+
+00:06:47.919 --> 00:06:51.840
+the same string keys then the later
+
+00:06:49.840 --> 00:06:54.160
+value will overwrite the previous one so
+
+00:06:51.840 --> 00:06:57.120
+for example if instead of 6 here we had
+
+00:06:54.160 --> 00:06:59.680
+a and here we had b and here we had c
+
+00:06:57.120 --> 00:07:02.000
+now when we refresh we see abc here but
+
+00:06:59.680 --> 00:07:04.639
+if we added another one here like b
+
+00:07:02.000 --> 00:07:05.840
+equals to 10 now this b is going to
+
+00:07:04.639 --> 00:07:08.080
+override this b
+
+00:07:05.840 --> 00:07:09.280
+and instead of 5 it will equal to 10 so
+
+00:07:08.080 --> 00:07:11.360
+if we refresh now b
+
+00:07:09.280 --> 00:07:13.680
+is equal to 10. another really useful
+
+00:07:11.360 --> 00:07:16.080
+function is array reduce which will
+
+00:07:13.680 --> 00:07:18.080
+reduce the array to a single value using
+
+00:07:16.080 --> 00:07:19.599
+the callback function that you passed so
+
+00:07:18.080 --> 00:07:21.759
+for example let's say we had this
+
+00:07:19.599 --> 00:07:23.680
+invoice items array and we wanted to run
+
+00:07:21.759 --> 00:07:25.680
+some calculations where we multiply the
+
+00:07:23.680 --> 00:07:27.759
+price by quantity and sum it all
+
+00:07:25.680 --> 00:07:29.360
+up to get the total invoice price now of
+
+00:07:27.759 --> 00:07:30.319
+course you could do that many other ways
+
+00:07:29.360 --> 00:07:32.560
+but one way
+
+00:07:30.319 --> 00:07:33.759
+is to use array reduce so we can call
+
+00:07:32.560 --> 00:07:36.080
+total equals
+
+00:07:33.759 --> 00:07:37.759
+array reduce and the first argument is
+
+00:07:36.080 --> 00:07:39.520
+the array the second argument is the
+
+00:07:37.759 --> 00:07:41.440
+callback and the first argument that's
+
+00:07:39.520 --> 00:07:43.360
+passed into the callback is
+
+00:07:41.440 --> 00:07:45.599
+the return value of the previous
+
+00:07:43.360 --> 00:07:47.599
+iteration so we can call that sum and
+
+00:07:45.599 --> 00:07:49.680
+the second argument that's passed is the
+
+00:07:47.599 --> 00:07:51.840
+current iteration value so we can call
+
+00:07:49.680 --> 00:07:55.039
+this item and then within here we can do
+
+00:07:51.840 --> 00:07:56.319
+item quantity times item price and we
+
+00:07:55.039 --> 00:07:58.800
+need to add all this
+
+00:07:56.319 --> 00:08:00.960
+to the sum or the previous iteration and
+
+00:07:58.800 --> 00:08:03.199
+on each iteration whatever the value we
+
+00:08:00.960 --> 00:08:05.440
+return from here gets passed as the
+
+00:08:03.199 --> 00:08:06.720
+first argument on to the next iteration
+
+00:08:05.440 --> 00:08:08.479
+initially on the first
+
+00:08:06.720 --> 00:08:10.639
+iteration so when we're at this
+
+00:08:08.479 --> 00:08:12.000
+iteration right the sum will equal to
+
+00:08:10.639 --> 00:08:14.080
+nothing or null but you could
+
+00:08:12.000 --> 00:08:16.319
+customize that by passing the third
+
+00:08:14.080 --> 00:08:18.000
+argument which is the initial value and
+
+00:08:16.319 --> 00:08:19.759
+you could start off initial value with
+
+00:08:18.000 --> 00:08:21.440
+some other value instead of the null so
+
+00:08:19.759 --> 00:08:23.280
+let's do it without the initial value
+
+00:08:21.440 --> 00:08:26.479
+first let's echo out total and we
+
+00:08:23.280 --> 00:08:28.000
+refresh the page we get 258
+
+00:08:26.479 --> 00:08:30.240
+and that seems accurate now you could
+
+00:08:28.000 --> 00:08:31.039
+also start off the initial value with
+
+00:08:30.240 --> 00:08:33.880
+something like
+
+00:08:31.039 --> 00:08:35.039
+500 so if you refresh it's going to be
+
+00:08:33.880 --> 00:08:37.039
+758.9
+
+00:08:35.039 --> 00:08:39.120
+you could search array by using array
+
+00:08:37.039 --> 00:08:40.080
+underscore search which will return the
+
+00:08:39.120 --> 00:08:42.080
+key of the first
+
+00:08:40.080 --> 00:08:43.680
+matching value so let's take this array
+
+00:08:42.080 --> 00:08:45.279
+as an example and let's say we want to
+
+00:08:43.680 --> 00:08:48.320
+find the key of the letter b
+
+00:08:45.279 --> 00:08:50.000
+we can do key equals array search and
+
+00:08:48.320 --> 00:08:51.839
+the first argument is the needle
+
+00:08:50.000 --> 00:08:53.839
+and in our case that's b and second
+
+00:08:51.839 --> 00:08:55.519
+argument is the haystack and in our case
+
+00:08:53.839 --> 00:08:56.800
+that's array and the third argument is
+
+00:08:55.519 --> 00:08:59.200
+whether you want to do the strict
+
+00:08:56.800 --> 00:09:01.200
+comparison or lose and let's var dump
+
+00:08:59.200 --> 00:09:03.519
+key we refresh and we get one note the
+
+00:09:01.200 --> 00:09:05.360
+letter b also appears right here towards
+
+00:09:03.519 --> 00:09:07.600
+the end of the array but it only returns
+
+00:09:05.360 --> 00:09:09.440
+the key of the first matching value and
+
+00:09:07.600 --> 00:09:11.600
+in this case that's one the search is
+
+00:09:09.440 --> 00:09:12.480
+also case sensitive so searching for
+
+00:09:11.600 --> 00:09:14.800
+uppercase d
+
+00:09:12.480 --> 00:09:17.040
+will print three and not nine for
+
+00:09:14.800 --> 00:09:19.040
+example so if we search for uppercase d
+
+00:09:17.040 --> 00:09:19.600
+we're going to get three and not the key
+
+00:09:19.040 --> 00:09:21.760
+for this
+
+00:09:19.600 --> 00:09:23.839
+lowercase d here array search will
+
+00:09:21.760 --> 00:09:26.160
+return false if you cannot find the
+
+00:09:23.839 --> 00:09:28.000
+value but it can return zero if it finds
+
+00:09:26.160 --> 00:09:29.680
+the matching value at the zeroth
+
+00:09:28.000 --> 00:09:31.120
+position so you should be careful when
+
+00:09:29.680 --> 00:09:32.880
+you're doing comparisons you should
+
+00:09:31.120 --> 00:09:34.399
+always use the strict comparison for
+
+00:09:32.880 --> 00:09:37.040
+example if we were searching for
+
+00:09:34.399 --> 00:09:38.560
+lowercase a this returns zero right but
+
+00:09:37.040 --> 00:09:41.519
+if we did something like
+
+00:09:38.560 --> 00:09:42.720
+if key equals false with double equal
+
+00:09:41.519 --> 00:09:45.120
+and we printed
+
+00:09:42.720 --> 00:09:47.120
+letter not found we refresh the page we
+
+00:09:45.120 --> 00:09:48.959
+get letter not found but the letter a
+
+00:09:47.120 --> 00:09:51.040
+is actually found so this is what i mean
+
+00:09:48.959 --> 00:09:51.760
+by always using strict comparison you
+
+00:09:51.040 --> 00:09:53.920
+need to do
+
+00:09:51.760 --> 00:09:55.920
+triple equals here and if we refresh now
+
+00:09:53.920 --> 00:09:57.920
+we get nothing printed because letter a
+
+00:09:55.920 --> 00:09:58.320
+is found alternatively you could also
+
+00:09:57.920 --> 00:10:00.720
+use
+
+00:09:58.320 --> 00:10:02.800
+function called in array to check if the
+
+00:10:00.720 --> 00:10:04.720
+value exists in an array and instead of
+
+00:10:02.800 --> 00:10:06.240
+returning the key it will just return
+
+00:10:04.720 --> 00:10:08.800
+boolean true or false
+
+00:10:06.240 --> 00:10:10.720
+so you could do something like in array
+
+00:10:08.800 --> 00:10:12.320
+and first argument is the needle so in
+
+00:10:10.720 --> 00:10:14.560
+our case that's letter a
+
+00:10:12.320 --> 00:10:16.480
+and the haystack array and in this case
+
+00:10:14.560 --> 00:10:18.480
+we will do if not in array so if we
+
+00:10:16.480 --> 00:10:20.720
+refresh the page nothing is printed but
+
+00:10:18.480 --> 00:10:22.800
+if we do in array and we change this to
+
+00:10:20.720 --> 00:10:23.519
+letter found we refresh the page we get
+
+00:10:22.800 --> 00:10:24.959
+letter found
+
+00:10:23.519 --> 00:10:26.720
+sometimes you might want to find the
+
+00:10:24.959 --> 00:10:28.399
+difference between the arrays there are
+
+00:10:26.720 --> 00:10:30.320
+quite a few functions that can help you
+
+00:10:28.399 --> 00:10:32.079
+do that for example one of them is array
+
+00:10:30.320 --> 00:10:34.160
+underscore diff and what it will do
+
+00:10:32.079 --> 00:10:36.000
+is that it will compare the first array
+
+00:10:34.160 --> 00:10:37.760
+against the rest of the given arrays
+
+00:10:36.000 --> 00:10:39.040
+and will return the values from the
+
+00:10:37.760 --> 00:10:40.959
+first array that are not
+
+00:10:39.040 --> 00:10:42.880
+present in any of the other arrays for
+
+00:10:40.959 --> 00:10:45.120
+example if we uncomment the first one
+
+00:10:42.880 --> 00:10:47.440
+here and we refresh the page we get 1
+
+00:10:45.120 --> 00:10:49.839
+and two so four and five from the first
+
+00:10:47.440 --> 00:10:52.079
+array also appear in the second array
+
+00:10:49.839 --> 00:10:53.760
+right here and the number three appears
+
+00:10:52.079 --> 00:10:55.760
+in the third array so therefore
+
+00:10:53.760 --> 00:10:57.519
+three four and five are discarded
+
+00:10:55.760 --> 00:10:58.000
+because they're found in the other
+
+00:10:57.519 --> 00:10:59.920
+arrays
+
+00:10:58.000 --> 00:11:01.440
+and only one and two are kept and that's
+
+00:10:59.920 --> 00:11:03.519
+what we see on the screen note that
+
+00:11:01.440 --> 00:11:05.360
+array diff only checks the values and
+
+00:11:03.519 --> 00:11:06.720
+not the keys if you want to also check
+
+00:11:05.360 --> 00:11:08.320
+for the keys you will need to use
+
+00:11:06.720 --> 00:11:10.240
+another function called array diff
+
+00:11:08.320 --> 00:11:12.399
+associative and if we uncomment that
+
+00:11:10.240 --> 00:11:14.720
+and refresh the page now we're getting a
+
+00:11:12.399 --> 00:11:16.560
+b c d e so right now we're getting all
+
+00:11:14.720 --> 00:11:18.800
+of the elements from the array because
+
+00:11:16.560 --> 00:11:20.320
+none of these appear in the other arrays
+
+00:11:18.800 --> 00:11:22.959
+as the q value pair
+
+00:11:20.320 --> 00:11:23.920
+meaning we do have the number 4 in here
+
+00:11:22.959 --> 00:11:25.920
+but the key is
+
+00:11:23.920 --> 00:11:27.519
+f and therefore it doesn't match if we
+
+00:11:25.920 --> 00:11:29.760
+change this key to d
+
+00:11:27.519 --> 00:11:31.839
+now this is matching with this and
+
+00:11:29.760 --> 00:11:33.120
+therefore this line should no longer be
+
+00:11:31.839 --> 00:11:35.360
+there and if we refresh
+
+00:11:33.120 --> 00:11:37.360
+it is gone you could also use array diff
+
+00:11:35.360 --> 00:11:39.200
+key to compute the difference only on
+
+00:11:37.360 --> 00:11:40.160
+keys instead of the values so you could
+
+00:11:39.200 --> 00:11:43.279
+do array
+
+00:11:40.160 --> 00:11:46.240
+diff key and we refresh we get a b c
+
+00:11:43.279 --> 00:11:48.160
+and e because d again appears here there
+
+00:11:46.240 --> 00:11:50.320
+are also plenty of functions available
+
+00:11:48.160 --> 00:11:52.160
+to help you sort arrays here are some of
+
+00:11:50.320 --> 00:11:54.160
+them we have a function called asort
+
+00:11:52.160 --> 00:11:56.079
+which will sort array by values and you
+
+00:11:54.160 --> 00:11:58.240
+can pass a different sorting flag if
+
+00:11:56.079 --> 00:11:59.760
+needed so we can pass the array here
+
+00:11:58.240 --> 00:12:01.600
+and let's keep the sorting flag as
+
+00:11:59.760 --> 00:12:04.320
+default and let's pretty print
+
+00:12:01.600 --> 00:12:06.560
+array let's also print it before sorting
+
+00:12:04.320 --> 00:12:08.720
+and we refresh before it was three one
+
+00:12:06.560 --> 00:12:10.880
+four two now it's one two three four if
+
+00:12:08.720 --> 00:12:11.760
+you wanted to sort by keys we have a
+
+00:12:10.880 --> 00:12:14.160
+function called
+
+00:12:11.760 --> 00:12:16.240
+k sort and this will now sort by keys
+
+00:12:14.160 --> 00:12:17.680
+instead of the values and if we refresh
+
+00:12:16.240 --> 00:12:19.440
+now it's sorted by keys
+
+00:12:17.680 --> 00:12:21.680
+note that some of these array functions
+
+00:12:19.440 --> 00:12:22.240
+don't return a new array instead they
+
+00:12:21.680 --> 00:12:24.560
+return
+
+00:12:22.240 --> 00:12:26.880
+boolean and they take the array argument
+
+00:12:24.560 --> 00:12:27.360
+as reference so it modifies the original
+
+00:12:26.880 --> 00:12:29.120
+variable
+
+00:12:27.360 --> 00:12:31.200
+another useful sorting function is u
+
+00:12:29.120 --> 00:12:32.959
+sort where you can pass custom callback
+
+00:12:31.200 --> 00:12:35.120
+and sort it whichever way you want so
+
+00:12:32.959 --> 00:12:36.959
+for example we could do u sort here
+
+00:12:35.120 --> 00:12:38.320
+and as the second argument it accepts
+
+00:12:36.959 --> 00:12:40.320
+callback so we can do
+
+00:12:38.320 --> 00:12:42.000
+fn and he gets two values as the
+
+00:12:40.320 --> 00:12:44.399
+arguments and we'll call them a
+
+00:12:42.000 --> 00:12:45.920
+and b we need to return zero if a and b
+
+00:12:44.399 --> 00:12:48.079
+are equal we need to return a number
+
+00:12:45.920 --> 00:12:48.800
+less than zero or minus one when a is
+
+00:12:48.079 --> 00:12:50.560
+less than b
+
+00:12:48.800 --> 00:12:51.920
+and we need to return number greater
+
+00:12:50.560 --> 00:12:53.920
+than zero or 1
+
+00:12:51.920 --> 00:12:55.519
+when a is greater than b now you can do
+
+00:12:53.920 --> 00:12:57.279
+this manually of course but there is a
+
+00:12:55.519 --> 00:12:57.760
+spaceship operator which we covered
+
+00:12:57.279 --> 00:12:59.600
+before
+
+00:12:57.760 --> 00:13:01.360
+and it's a perfect use case for this so
+
+00:12:59.600 --> 00:13:03.440
+we can do a spaceship
+
+00:13:01.360 --> 00:13:05.120
+b and now if we refresh the page it's
+
+00:13:03.440 --> 00:13:06.720
+going to sort it numerically we could
+
+00:13:05.120 --> 00:13:08.880
+also replace this with b
+
+00:13:06.720 --> 00:13:10.639
+spaceship a and it's going to sort in
+
+00:13:08.880 --> 00:13:12.560
+reverse order so it should be four in
+
+00:13:10.639 --> 00:13:14.399
+the beginning and three to one notice
+
+00:13:12.560 --> 00:13:16.399
+that the keys were removed and it is
+
+00:13:14.399 --> 00:13:18.240
+numeric now that's because u sort will
+
+00:13:16.399 --> 00:13:20.320
+remove custom keys and it will use the
+
+00:13:18.240 --> 00:13:21.839
+numeric keys instead and finally let's
+
+00:13:20.320 --> 00:13:23.920
+move on to array destructure
+
+00:13:21.839 --> 00:13:25.839
+you can pull variables out of array or
+
+00:13:23.920 --> 00:13:27.760
+destructure the array into separate
+
+00:13:25.839 --> 00:13:30.160
+variables for example let's say that we
+
+00:13:27.760 --> 00:13:31.920
+have this array of numbers 1 2 3 4
+
+00:13:30.160 --> 00:13:33.920
+we could destructure this and assign
+
+00:13:31.920 --> 00:13:35.839
+them two variables in one line and we
+
+00:13:33.920 --> 00:13:38.000
+could use a language construct called
+
+00:13:35.839 --> 00:13:39.920
+list or a shorthand version of it which
+
+00:13:38.000 --> 00:13:41.920
+is just the square brackets like that
+
+00:13:39.920 --> 00:13:43.360
+and remove the list now even though list
+
+00:13:41.920 --> 00:13:45.199
+is not a built-in function
+
+00:13:43.360 --> 00:13:47.120
+and instead it's a language construct i
+
+00:13:45.199 --> 00:13:48.160
+still wanted to cover this in this video
+
+00:13:47.120 --> 00:13:51.600
+so now we can do
+
+00:13:48.160 --> 00:13:53.279
+echo a b c and d if we refresh the page
+
+00:13:51.600 --> 00:13:55.360
+we get one two three four so as you
+
+00:13:53.279 --> 00:13:57.199
+notice it destructure the array into
+
+00:13:55.360 --> 00:13:58.959
+separate variables you could also skip
+
+00:13:57.199 --> 00:13:59.839
+elements by simply removing them and
+
+00:13:58.959 --> 00:14:02.240
+keeping the
+
+00:13:59.839 --> 00:14:03.279
+comma so right now b is skipped so we
+
+00:14:02.240 --> 00:14:05.360
+can remove the b
+
+00:14:03.279 --> 00:14:06.959
+and if we refresh we get one three and
+
+00:14:05.360 --> 00:14:08.639
+four you could also skip d
+
+00:14:06.959 --> 00:14:10.720
+we refresh we get one and three you
+
+00:14:08.639 --> 00:14:12.880
+could also destructure nested arrays
+
+00:14:10.720 --> 00:14:15.040
+so for example if instead three and four
+
+00:14:12.880 --> 00:14:15.680
+were within an array here we can bring
+
+00:14:15.040 --> 00:14:17.600
+the b
+
+00:14:15.680 --> 00:14:19.519
+and d back and c and d we could put
+
+00:14:17.600 --> 00:14:20.480
+within the bracket if we refresh we get
+
+00:14:19.519 --> 00:14:22.399
+one two three four
+
+00:14:20.480 --> 00:14:24.079
+you could also specify keys so for
+
+00:14:22.399 --> 00:14:26.160
+example if i get rid of this
+
+00:14:24.079 --> 00:14:27.360
+and i just put one two and three and we
+
+00:14:26.160 --> 00:14:29.920
+have a b and c
+
+00:14:27.360 --> 00:14:30.639
+we can say that a is the value for the
+
+00:14:29.920 --> 00:14:33.680
+key one
+
+00:14:30.639 --> 00:14:34.880
+b is the value for the key 0 and c is
+
+00:14:33.680 --> 00:14:37.040
+the value for key
+
+00:14:34.880 --> 00:14:39.360
+2. let's remove this from here and we
+
+00:14:37.040 --> 00:14:40.800
+refresh the page we get 2 1 and 3. and
+
+00:14:39.360 --> 00:14:42.560
+you could do this with the string keys
+
+00:14:40.800 --> 00:14:44.160
+as well there are more array functions
+
+00:14:42.560 --> 00:14:45.680
+but i cannot cover them all so i
+
+00:14:44.160 --> 00:14:46.399
+encourage you to check the link in the
+
+00:14:45.680 --> 00:14:47.839
+description
+
+00:14:46.399 --> 00:14:49.760
+if you want to know more but you will
+
+00:14:47.839 --> 00:14:51.440
+eventually get to use them as you work
+
+00:14:49.760 --> 00:14:53.279
+on projects so i wouldn't worry about it
+
+00:14:51.440 --> 00:14:54.959
+too much thanks for watching i hope you
+
+00:14:53.279 --> 00:14:56.320
+enjoyed this lesson if you did please
+
+00:14:54.959 --> 00:14:57.760
+give this video a thumbs up
+
+00:14:56.320 --> 00:14:59.760
+it will help me with the youtube's
+
+00:14:57.760 --> 00:15:01.440
+algorithm and if you're not a subscriber
+
+00:14:59.760 --> 00:15:03.360
+yet make sure you subscribe so you don't
+
+00:15:01.440 --> 00:15:05.120
+miss any of my new videos we are very
+
+00:15:03.360 --> 00:15:06.399
+close to ending the first section of
+
+00:15:05.120 --> 00:15:10.480
+this course and begin the
+
+00:15:06.399 --> 00:15:10.480
+object-oriented php so stay tuned

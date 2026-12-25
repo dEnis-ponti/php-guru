@@ -1,0 +1,1126 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:04.470 --> 00:00:09.360
+[Music]
+
+00:00:06.140 --> 00:00:12.300
+and filtering features to our categories
+
+00:00:09.360 --> 00:00:14.759
+data table let's wire dump the params
+
+00:00:12.300 --> 00:00:17.760
+here so that we can see what sort of
+
+00:00:14.759 --> 00:00:20.000
+data we can use for sorting let's open
+
+00:00:17.760 --> 00:00:23.580
+the browser let's open the dev tools
+
+00:00:20.000 --> 00:00:26.939
+let's switch a page here let's inspect
+
+00:00:23.580 --> 00:00:29.519
+the response and we get the response in
+
+00:00:26.939 --> 00:00:31.980
+here let's scroll down so we have the
+
+00:00:29.519 --> 00:00:34.559
+order option here that contains the
+
+00:00:31.980 --> 00:00:36.960
+column that we are sorting by as well as
+
+00:00:34.559 --> 00:00:39.300
+the direction of the sort we can
+
+00:00:36.960 --> 00:00:43.140
+actually get the proper column name
+
+00:00:39.300 --> 00:00:47.280
+using this column index because this is
+
+00:00:43.140 --> 00:00:49.620
+an index that references to the keys of
+
+00:00:47.280 --> 00:00:52.440
+the columns right here so that zero
+
+00:00:49.620 --> 00:00:55.440
+refers to this zero so basically right
+
+00:00:52.440 --> 00:00:58.140
+now we are sorting by the name of the
+
+00:00:55.440 --> 00:01:01.079
+category if we scroll up here and sort
+
+00:00:58.140 --> 00:01:03.719
+by updated that for example and inspect
+
+00:01:01.079 --> 00:01:07.020
+this let's scroll down we see that the
+
+00:01:03.719 --> 00:01:10.680
+order column is now set to 2 and index 2
+
+00:01:07.020 --> 00:01:14.400
+is updated at column so we can basically
+
+00:01:10.680 --> 00:01:17.340
+access this updated at name or the
+
+00:01:14.400 --> 00:01:19.560
+column Name by using that index so let's
+
+00:01:17.340 --> 00:01:22.320
+go back to the code here let's create a
+
+00:01:19.560 --> 00:01:25.439
+variable here called order by and this
+
+00:01:22.320 --> 00:01:28.200
+is going to be params columns and we'll
+
+00:01:25.439 --> 00:01:30.659
+access the order column here which is an
+
+00:01:28.200 --> 00:01:33.659
+array so we'll get the first one and
+
+00:01:30.659 --> 00:01:36.540
+then column key this should be params
+
+00:01:33.659 --> 00:01:38.759
+and finally we'll get the data because
+
+00:01:36.540 --> 00:01:42.000
+this is actually what contains the
+
+00:01:38.759 --> 00:01:44.460
+column name so again we're accessing the
+
+00:01:42.000 --> 00:01:46.740
+columns on the params and then we're
+
+00:01:44.460 --> 00:01:48.900
+accessing the specific index of the
+
+00:01:46.740 --> 00:01:51.540
+column and that index we get from the
+
+00:01:48.900 --> 00:01:53.759
+order option we're getting the first
+
+00:01:51.540 --> 00:01:56.759
+element in that array and then the
+
+00:01:53.759 --> 00:01:59.280
+column key this equals to the index on
+
+00:01:56.759 --> 00:02:01.259
+which column we are sorting by and then
+
+00:01:59.280 --> 00:02:03.840
+we're getting the data element of it
+
+00:02:01.259 --> 00:02:06.840
+which is the name of the column then we
+
+00:02:03.840 --> 00:02:08.940
+can get the order there Direction and we
+
+00:02:06.840 --> 00:02:11.879
+can just copy this section right here
+
+00:02:08.940 --> 00:02:14.459
+and instead of column this will be dir
+
+00:02:11.879 --> 00:02:17.700
+now let's wired up the order by and
+
+00:02:14.459 --> 00:02:20.340
+Order Direction let's open the browser
+
+00:02:17.700 --> 00:02:22.739
+let's sort by creating that let's
+
+00:02:20.340 --> 00:02:25.920
+inspect the response and sure enough we
+
+00:02:22.739 --> 00:02:28.500
+get created at ascending let's sort by
+
+00:02:25.920 --> 00:02:30.840
+updated that and let's do descending
+
+00:02:28.500 --> 00:02:33.180
+order let's inspect this and sure enough
+
+00:02:30.840 --> 00:02:35.760
+we get updated at this ending the
+
+00:02:33.180 --> 00:02:37.920
+previous one was updated at ascending so
+
+00:02:35.760 --> 00:02:40.800
+now that we have the order by an order
+
+00:02:37.920 --> 00:02:43.379
+Direction columns let's pass them to
+
+00:02:40.800 --> 00:02:45.360
+this uh get paginated categories method
+
+00:02:43.379 --> 00:02:48.900
+so let's put these on its own lines
+
+00:02:45.360 --> 00:02:52.080
+let's pass order by and Order Direction
+
+00:02:48.900 --> 00:02:56.040
+let's go in here we'll accept string
+
+00:02:52.080 --> 00:02:58.500
+order by and string order Direction now
+
+00:02:56.040 --> 00:03:02.220
+we can do the Sorting on the query by
+
+00:02:58.500 --> 00:03:04.680
+simply doing order by Method here and
+
+00:03:02.220 --> 00:03:08.340
+we'll concatenate it with the table
+
+00:03:04.680 --> 00:03:11.040
+alias which is C so C Dot and then the
+
+00:03:08.340 --> 00:03:13.560
+column which is order by and then order
+
+00:03:11.040 --> 00:03:16.080
+Direction now let's open the browser
+
+00:03:13.560 --> 00:03:18.900
+let's refresh the page we see that by
+
+00:03:16.080 --> 00:03:21.360
+default it's sorted by the name let's
+
+00:03:18.900 --> 00:03:23.819
+sort it by name descending order that
+
+00:03:21.360 --> 00:03:26.459
+works let's sort by created it that
+
+00:03:23.819 --> 00:03:28.800
+works sorted by descending that also
+
+00:03:26.459 --> 00:03:31.860
+works let's sort by updated that that
+
+00:03:28.800 --> 00:03:34.140
+works let's do updated at descending and
+
+00:03:31.860 --> 00:03:35.819
+that also works now there is one problem
+
+00:03:34.140 --> 00:03:38.340
+here even though this might look
+
+00:03:35.819 --> 00:03:40.620
+harmless at first glance it's actually
+
+00:03:38.340 --> 00:03:42.959
+dangerous and you should not do this
+
+00:03:40.620 --> 00:03:45.239
+this way because it can be vulnerable to
+
+00:03:42.959 --> 00:03:47.220
+SQL injection let me show you what I
+
+00:03:45.239 --> 00:03:49.440
+mean let's go back to the browser let's
+
+00:03:47.220 --> 00:03:52.799
+open the dev tools let's refresh the
+
+00:03:49.440 --> 00:03:55.860
+page let's copy this URL right here so
+
+00:03:52.799 --> 00:03:58.500
+we'll copy this entire request ero and
+
+00:03:55.860 --> 00:04:01.500
+we'll paste it in a new tab here let's
+
+00:03:58.500 --> 00:04:04.860
+enter and we get the Json response which
+
+00:04:01.500 --> 00:04:06.959
+is expected now let's inspect this query
+
+00:04:04.860 --> 00:04:09.780
+string right here and let's change
+
+00:04:06.959 --> 00:04:12.120
+around the order by column or order
+
+00:04:09.780 --> 00:04:14.400
+Direction Let's mess with the order
+
+00:04:12.120 --> 00:04:16.500
+Direction here which is set to ascending
+
+00:04:14.400 --> 00:04:18.959
+by default if we change this to
+
+00:04:16.500 --> 00:04:21.180
+descending of course the data changes to
+
+00:04:18.959 --> 00:04:23.520
+descending order now let's modify this
+
+00:04:21.180 --> 00:04:25.979
+order Direction and pass some malicious
+
+00:04:23.520 --> 00:04:28.800
+script for now I'm just going to add a
+
+00:04:25.979 --> 00:04:30.720
+simple quote and then do ascending and
+
+00:04:28.800 --> 00:04:33.240
+hit enter and as you see that our
+
+00:04:30.720 --> 00:04:35.280
+application breaks and we get the slim
+
+00:04:33.240 --> 00:04:37.620
+application error notice that we're
+
+00:04:35.280 --> 00:04:39.840
+getting a query exception and it's a
+
+00:04:37.620 --> 00:04:42.600
+syntax exception which means that the
+
+00:04:39.840 --> 00:04:44.340
+quote was injected into the query this
+
+00:04:42.600 --> 00:04:46.500
+means that the user could form a
+
+00:04:44.340 --> 00:04:49.380
+malicious input containing a
+
+00:04:46.500 --> 00:04:51.780
+well-composed SQL injection now since we
+
+00:04:49.380 --> 00:04:54.120
+can't use parameters or placeholders in
+
+00:04:51.780 --> 00:04:56.340
+the order by Clause here we need to use
+
+00:04:54.120 --> 00:04:58.740
+something else called an allow list
+
+00:04:56.340 --> 00:05:01.199
+where we basically validate and check
+
+00:04:58.740 --> 00:05:03.360
+the order by column to ensure that it's
+
+00:05:01.199 --> 00:05:06.180
+one of the accepted values and filter
+
+00:05:03.360 --> 00:05:09.780
+out the rest so to fix this we'll do
+
+00:05:06.180 --> 00:05:12.780
+order by equals in Array and let's do
+
+00:05:09.780 --> 00:05:15.479
+order by and we'll have some allow list
+
+00:05:12.780 --> 00:05:18.000
+here and this will be name created at
+
+00:05:15.479 --> 00:05:20.639
+and updated at and these are the only
+
+00:05:18.000 --> 00:05:23.039
+three columns we want our categories to
+
+00:05:20.639 --> 00:05:26.400
+be sorted by and if the given order by
+
+00:05:23.039 --> 00:05:29.639
+is one of these values then we'll accept
+
+00:05:26.400 --> 00:05:32.280
+the order by otherwise we'll set it to a
+
+00:05:29.639 --> 00:05:34.139
+default updated it now in this case
+
+00:05:32.280 --> 00:05:36.600
+instead of setting it to default you can
+
+00:05:34.139 --> 00:05:38.759
+throw an exception that is up to you how
+
+00:05:36.600 --> 00:05:40.440
+you want to handle this case and we'll
+
+00:05:38.759 --> 00:05:42.720
+do the same thing with the order
+
+00:05:40.440 --> 00:05:45.300
+Direction the order Direction can either
+
+00:05:42.720 --> 00:05:47.520
+be ascending or descending so we'll do
+
+00:05:45.300 --> 00:05:49.919
+something like string to lower order
+
+00:05:47.520 --> 00:05:52.259
+Direction and I'm using string to lower
+
+00:05:49.919 --> 00:05:55.199
+here just in case to make sure that we
+
+00:05:52.259 --> 00:05:58.080
+have a lowercase order Direction and
+
+00:05:55.199 --> 00:06:00.240
+then we'll compare this to ascending and
+
+00:05:58.080 --> 00:06:02.759
+if it's an ascending order then we'll
+
+00:06:00.240 --> 00:06:05.400
+just use ascending otherwise we'll do
+
+00:06:02.759 --> 00:06:07.259
+descending by default and now this is is
+
+00:06:05.400 --> 00:06:09.419
+much safer and if we go back to the
+
+00:06:07.259 --> 00:06:12.479
+browser and refresh the page which was
+
+00:06:09.419 --> 00:06:15.000
+causing an application error before this
+
+00:06:12.479 --> 00:06:17.639
+no longer causes any errors let's go
+
+00:06:15.000 --> 00:06:20.220
+back to the table here let's close this
+
+00:06:17.639 --> 00:06:23.460
+out refresh the page and sorting works
+
+00:06:20.220 --> 00:06:26.100
+as expected alright next let's add the
+
+00:06:23.460 --> 00:06:29.160
+filtering option to our table so let's
+
+00:06:26.100 --> 00:06:32.699
+accept another argument here called
+
+00:06:29.160 --> 00:06:35.699
+search so we'll do a string search let's
+
+00:06:32.699 --> 00:06:39.000
+uh format the code here then let's check
+
+00:06:35.699 --> 00:06:42.360
+if the given search is not empty so if
+
+00:06:39.000 --> 00:06:44.940
+not empty search because search might be
+
+00:06:42.360 --> 00:06:47.100
+empty given that user may not be
+
+00:06:44.940 --> 00:06:49.740
+searching for anything so it can be set
+
+00:06:47.100 --> 00:06:52.560
+to an empty string so if the given
+
+00:06:49.740 --> 00:06:57.419
+search is not empty then we can do query
+
+00:06:52.560 --> 00:07:00.840
+where C dot name like name and we'll set
+
+00:06:57.419 --> 00:07:03.720
+the name parameter to wildcard search
+
+00:07:00.840 --> 00:07:06.600
+now let's go to controller and let's
+
+00:07:03.720 --> 00:07:09.180
+pass the search term here the search
+
+00:07:06.600 --> 00:07:12.419
+term that we get from the params is
+
+00:07:09.180 --> 00:07:15.240
+within search value and this should be
+
+00:07:12.419 --> 00:07:17.699
+good enough let's open the browser let's
+
+00:07:15.240 --> 00:07:20.039
+try to search for internet and sure
+
+00:07:17.699 --> 00:07:22.380
+enough that works now there is one
+
+00:07:20.039 --> 00:07:24.300
+problem here and I'll show you what so
+
+00:07:22.380 --> 00:07:26.759
+let's remove the search here and let's
+
+00:07:24.300 --> 00:07:29.880
+edit one of the categories let's say
+
+00:07:26.759 --> 00:07:32.580
+that tuition and let's add percent sign
+
+00:07:29.880 --> 00:07:35.460
+at the end so let's save that and now
+
+00:07:32.580 --> 00:07:37.919
+let's search for categories that contain
+
+00:07:35.460 --> 00:07:40.020
+the percent sign now if I enter the
+
+00:07:37.919 --> 00:07:42.419
+percent sign here you can see that
+
+00:07:40.020 --> 00:07:44.880
+nothing really happens however on the
+
+00:07:42.419 --> 00:07:47.460
+background we see that the query is
+
+00:07:44.880 --> 00:07:50.160
+actually being made and this is being
+
+00:07:47.460 --> 00:07:52.440
+passed as the search term but it's
+
+00:07:50.160 --> 00:07:54.599
+returning all the results so it's not
+
+00:07:52.440 --> 00:07:56.520
+actually doing any search on this
+
+00:07:54.599 --> 00:07:58.620
+percent sign as you can see I can keep
+
+00:07:56.520 --> 00:08:00.360
+on entering more percent signs and it's
+
+00:07:58.620 --> 00:08:02.699
+actually not doing anything that's
+
+00:08:00.360 --> 00:08:04.440
+because percent sign as well as an
+
+00:08:02.699 --> 00:08:06.539
+underscore are special Wild Card
+
+00:08:04.440 --> 00:08:09.120
+character errors that need to be escaped
+
+00:08:06.539 --> 00:08:11.099
+if we want to use them as literals and
+
+00:08:09.120 --> 00:08:13.860
+search for them properly as you can see
+
+00:08:11.099 --> 00:08:15.840
+if I type in the underscore here again
+
+00:08:13.860 --> 00:08:17.759
+nothing happens on the screen even
+
+00:08:15.840 --> 00:08:20.039
+though the query is executed it's
+
+00:08:17.759 --> 00:08:22.560
+actually returning all the categories
+
+00:08:20.039 --> 00:08:25.259
+back to us instead of doing search by
+
+00:08:22.560 --> 00:08:27.660
+the percent and underscore because these
+
+00:08:25.259 --> 00:08:30.060
+again are wild card characters that have
+
+00:08:27.660 --> 00:08:32.339
+special meaning in the queries now to
+
+00:08:30.060 --> 00:08:34.320
+escape them we can either use string
+
+00:08:32.339 --> 00:08:37.260
+replace and then replace the percent
+
+00:08:34.320 --> 00:08:38.760
+sign and underscores with backslashes so
+
+00:08:37.260 --> 00:08:42.719
+basically we would do something like
+
+00:08:38.760 --> 00:08:46.080
+search equals string replace percent and
+
+00:08:42.719 --> 00:08:48.779
+underscore backslash percent backslash
+
+00:08:46.080 --> 00:08:51.720
+underscore and this would work so if we
+
+00:08:48.779 --> 00:08:53.580
+go back here and now search we see that
+
+00:08:51.720 --> 00:08:56.160
+now it doesn't find anything because
+
+00:08:53.580 --> 00:08:58.980
+nothing contains more than one percent
+
+00:08:56.160 --> 00:09:01.019
+sign if I remove this we see that now
+
+00:08:58.980 --> 00:09:03.120
+this works however instead of doing
+
+00:09:01.019 --> 00:09:05.519
+string replace there is an easier way
+
+00:09:03.120 --> 00:09:08.519
+let's get rid of this and then that is
+
+00:09:05.519 --> 00:09:10.920
+called add C slashes function this
+
+00:09:08.519 --> 00:09:13.080
+basically adds backslashes to the given
+
+00:09:10.920 --> 00:09:15.180
+characters so we'll pass the search here
+
+00:09:13.080 --> 00:09:17.820
+and the characters will pass are the
+
+00:09:15.180 --> 00:09:20.279
+percent and underscore let's go back to
+
+00:09:17.820 --> 00:09:22.560
+the browser let's try to search again as
+
+00:09:20.279 --> 00:09:25.140
+you can see that still works and this
+
+00:09:22.560 --> 00:09:27.839
+still works as well great so we have
+
+00:09:25.140 --> 00:09:30.540
+pagination sorting and filtering working
+
+00:09:27.839 --> 00:09:34.019
+properly let's now do a little bit of
+
+00:09:30.540 --> 00:09:36.360
+cleanup first I sort of want to refactor
+
+00:09:34.019 --> 00:09:38.880
+uh this part right here I don't like
+
+00:09:36.360 --> 00:09:41.279
+accessing these array keys and passing
+
+00:09:38.880 --> 00:09:43.380
+them as arguments to the category
+
+00:09:41.279 --> 00:09:45.300
+service it would be nice if we had
+
+00:09:43.380 --> 00:09:47.880
+something like a generic data table
+
+00:09:45.300 --> 00:09:50.040
+filters dto class or something like that
+
+00:09:47.880 --> 00:09:52.740
+so instead of all this what I want to do
+
+00:09:50.040 --> 00:09:56.279
+is that I'm going to comment these out
+
+00:09:52.740 --> 00:10:00.540
+and I'm gonna do params equals this
+
+00:09:56.279 --> 00:10:03.180
+request service get data table query
+
+00:10:00.540 --> 00:10:06.240
+parameters and this will take the
+
+00:10:03.180 --> 00:10:09.899
+request as an argument and and then this
+
+00:10:06.240 --> 00:10:12.360
+method will return a dto object and then
+
+00:10:09.899 --> 00:10:15.060
+we'll simply pass that detail object
+
+00:10:12.360 --> 00:10:17.700
+into this method so we'll get rid of
+
+00:10:15.060 --> 00:10:20.459
+this from here and we'll pass params
+
+00:10:17.700 --> 00:10:23.339
+this way I think this looks a lot more
+
+00:10:20.459 --> 00:10:25.440
+cleaner let's also get rid of this and
+
+00:10:23.339 --> 00:10:28.260
+this looks good we do have the request
+
+00:10:25.440 --> 00:10:30.300
+service class so we can inject that in
+
+00:10:28.260 --> 00:10:33.180
+the Constructor so let's go up here
+
+00:10:30.300 --> 00:10:36.540
+we'll do private read-only request
+
+00:10:33.180 --> 00:10:39.120
+service request service and then we need
+
+00:10:36.540 --> 00:10:42.060
+to create this method let's add that
+
+00:10:39.120 --> 00:10:44.339
+method and let's paste in the code that
+
+00:10:42.060 --> 00:10:47.640
+I removed from the controller let's
+
+00:10:44.339 --> 00:10:51.839
+uncomment this and let's return some
+
+00:10:47.640 --> 00:10:54.300
+sort of new data table query params dtl
+
+00:10:51.839 --> 00:10:56.220
+and in here we'll pass the arguments
+
+00:10:54.300 --> 00:10:58.980
+that we were passing to the category
+
+00:10:56.220 --> 00:11:01.500
+service method so let's paste this in
+
+00:10:58.980 --> 00:11:04.140
+right here and this looks good and the
+
+00:11:01.500 --> 00:11:07.440
+other thing that we'll need is this draw
+
+00:11:04.140 --> 00:11:10.980
+parameter matter so let's pass this in
+
+00:11:07.440 --> 00:11:13.560
+in here as well as one parameter and
+
+00:11:10.980 --> 00:11:16.019
+let's create this dto let's add this as
+
+00:11:13.560 --> 00:11:19.320
+a return type let's create this class
+
+00:11:16.019 --> 00:11:22.320
+we'll do it within app data objects
+
+00:11:19.320 --> 00:11:25.200
+let's make them public read-only
+
+00:11:22.320 --> 00:11:27.540
+properties let's format the code let's
+
+00:11:25.200 --> 00:11:30.180
+change the names here so this is going
+
+00:11:27.540 --> 00:11:33.839
+to be start length order by order
+
+00:11:30.180 --> 00:11:37.079
+Direction This will be search value or
+
+00:11:33.839 --> 00:11:39.899
+search term and this will be draw now
+
+00:11:37.079 --> 00:11:42.899
+these are actually strings so let's do
+
+00:11:39.899 --> 00:11:44.940
+string instead and this looks good now
+
+00:11:42.899 --> 00:11:48.120
+the only other thing that we need to do
+
+00:11:44.940 --> 00:11:50.579
+is that we need to modify this method
+
+00:11:48.120 --> 00:11:54.660
+right here we can actually change this
+
+00:11:50.579 --> 00:11:57.120
+from here and do params draw and let's
+
+00:11:54.660 --> 00:11:58.860
+do the same thing within this method so
+
+00:11:57.120 --> 00:12:02.100
+now instead of accepting all of this
+
+00:11:58.860 --> 00:12:04.880
+we'll accept data table query params
+
+00:12:02.100 --> 00:12:07.740
+let's format the code and this will be
+
+00:12:04.880 --> 00:12:11.760
+params start and we'll do the same thing
+
+00:12:07.740 --> 00:12:14.700
+here as well params length order by an
+
+00:12:11.760 --> 00:12:17.760
+order Direction same thing here same
+
+00:12:14.700 --> 00:12:21.120
+goes to the search we'll do params
+
+00:12:17.760 --> 00:12:23.519
+search term and I think we're good to go
+
+00:12:21.120 --> 00:12:25.440
+actually before we test let's go back to
+
+00:12:23.519 --> 00:12:27.180
+the controller see if we can improve
+
+00:12:25.440 --> 00:12:29.760
+something else I think I want to
+
+00:12:27.180 --> 00:12:33.000
+refactor this part as well I don't like
+
+00:12:29.760 --> 00:12:35.579
+this array right here instead maybe we
+
+00:12:33.000 --> 00:12:38.160
+can have some kind of method on the
+
+00:12:35.579 --> 00:12:40.680
+response formatter class so instead of
+
+00:12:38.160 --> 00:12:43.860
+response formatter as Json maybe we can
+
+00:12:40.680 --> 00:12:46.440
+do something like s data table now this
+
+00:12:43.860 --> 00:12:48.959
+will accept the same response and then
+
+00:12:46.440 --> 00:12:51.959
+maybe we'll copy this and instead we'll
+
+00:12:48.959 --> 00:12:54.959
+just pass the data this way we'll pass
+
+00:12:51.959 --> 00:12:57.839
+the draw this way and we'll pass the
+
+00:12:54.959 --> 00:13:00.360
+total categories this way I think we can
+
+00:12:57.839 --> 00:13:04.800
+get rid of this let's create this method
+
+00:13:00.360 --> 00:13:07.320
+and let's return this as Json response
+
+00:13:04.800 --> 00:13:09.839
+and we'll pass this array now instead of
+
+00:13:07.320 --> 00:13:12.180
+having array map here we'll assume that
+
+00:13:09.839 --> 00:13:14.880
+the data already comes properly
+
+00:13:12.180 --> 00:13:17.820
+formatted we are accepting the draw and
+
+00:13:14.880 --> 00:13:20.399
+we're also accepting the total so we'll
+
+00:13:17.820 --> 00:13:22.860
+replace this with total let's add the
+
+00:13:20.399 --> 00:13:24.720
+type hint here and I think we're good to
+
+00:13:22.860 --> 00:13:27.240
+go now I know that we could have made
+
+00:13:24.720 --> 00:13:30.000
+this even better and we could have
+
+00:13:27.240 --> 00:13:31.740
+extracted the transformer in its own
+
+00:13:30.000 --> 00:13:34.200
+class or something like that or maybe
+
+00:13:31.740 --> 00:13:36.720
+create a complete like a data table
+
+00:13:34.200 --> 00:13:39.540
+dedicated class that handles all the
+
+00:13:36.720 --> 00:13:41.339
+requests and response stuff but for now
+
+00:13:39.540 --> 00:13:43.920
+I don't want to over complicated I think
+
+00:13:41.339 --> 00:13:45.959
+what we have is pretty good for now so
+
+00:13:43.920 --> 00:13:47.760
+let's format the code and let's open the
+
+00:13:45.959 --> 00:13:50.339
+browser to confirm everything still
+
+00:13:47.760 --> 00:13:52.620
+works uh the page loads that's good
+
+00:13:50.339 --> 00:13:55.980
+let's test the pagination that still
+
+00:13:52.620 --> 00:13:58.620
+works let's test this that works test
+
+00:13:55.980 --> 00:14:01.500
+the sorting and that works as well
+
+00:13:58.620 --> 00:14:04.019
+alright so I think we're done as far as
+
+00:14:01.500 --> 00:14:06.540
+the categories until it goes I think
+
+00:14:04.019 --> 00:14:09.060
+we've added everything that we wanted to
+
+00:14:06.540 --> 00:14:11.519
+add to the categories page we have
+
+00:14:09.060 --> 00:14:13.139
+ability to create new category here we
+
+00:14:11.519 --> 00:14:15.480
+have ability to delete and edit
+
+00:14:13.139 --> 00:14:17.880
+categories we have a data table where we
+
+00:14:15.480 --> 00:14:20.760
+can filter categories we have pagination
+
+00:14:17.880 --> 00:14:24.180
+and so on we basically have the full
+
+00:14:20.760 --> 00:14:26.940
+crowd operations working next step is to
+
+00:14:24.180 --> 00:14:29.880
+do the same but for the transactions
+
+00:14:26.940 --> 00:14:32.220
+page now instead of me doing that I want
+
+00:14:29.880 --> 00:14:34.260
+you to do that on your own as an
+
+00:14:32.220 --> 00:14:36.779
+exercise it should be pretty simple
+
+00:14:34.260 --> 00:14:39.180
+because for the most part it will be
+
+00:14:36.779 --> 00:14:41.399
+duplicating code from the categories and
+
+00:14:39.180 --> 00:14:43.560
+adjusting it to work for transactions
+
+00:14:41.399 --> 00:14:45.540
+the main difference will be that the
+
+00:14:43.560 --> 00:14:47.639
+transactions will have a little bit more
+
+00:14:45.540 --> 00:14:50.459
+input Fields than the categories because
+
+00:14:47.639 --> 00:14:52.980
+for categories we only have the category
+
+00:14:50.459 --> 00:14:57.060
+name but the transaction also has
+
+00:14:52.980 --> 00:14:59.579
+description category amount and date as
+
+00:14:57.060 --> 00:15:01.860
+well as any receipts that you might want
+
+00:14:59.579 --> 00:15:04.019
+to upload now don't worry about the
+
+00:15:01.860 --> 00:15:06.540
+actual file upload and the receipt part
+
+00:15:04.019 --> 00:15:09.000
+we can do the that together but try to
+
+00:15:06.540 --> 00:15:11.459
+implement the same crowd operations for
+
+00:15:09.000 --> 00:15:13.620
+the transactions page so basically you
+
+00:15:11.459 --> 00:15:16.260
+will be implementing this transactions
+
+00:15:13.620 --> 00:15:18.899
+page the same way we implemented the
+
+00:15:16.260 --> 00:15:22.320
+categories page so basically ability to
+
+00:15:18.899 --> 00:15:25.019
+create view search sort edit update and
+
+00:15:22.320 --> 00:15:27.120
+delete transactions it will really help
+
+00:15:25.019 --> 00:15:29.639
+you put things that you've learned into
+
+00:15:27.120 --> 00:15:31.800
+practice if you need help or have any
+
+00:15:29.639 --> 00:15:33.959
+questions please feel free to post them
+
+00:15:31.800 --> 00:15:35.820
+down in the comments note that I'll
+
+00:15:33.959 --> 00:15:37.920
+still make a video showing you an
+
+00:15:35.820 --> 00:15:40.440
+already implemented solution and go over
+
+00:15:37.920 --> 00:15:43.380
+it so don't worry if you get stuck you
+
+00:15:40.440 --> 00:15:45.060
+will be able to see my solution it's
+
+00:15:43.380 --> 00:15:47.399
+just that we are not going to be
+
+00:15:45.060 --> 00:15:49.560
+spending the time to implement the same
+
+00:15:47.399 --> 00:15:51.360
+crowd operations over the course of
+
+00:15:49.560 --> 00:15:53.279
+multiple videos because I don't think
+
+00:15:51.360 --> 00:15:55.800
+that's needed I think we covered
+
+00:15:53.279 --> 00:15:58.440
+whatever was needed to be covered within
+
+00:15:55.800 --> 00:16:00.839
+this categories page the rest is just
+
+00:15:58.440 --> 00:16:03.600
+applying the same concept to the other
+
+00:16:00.839 --> 00:16:05.760
+Pages like transactions page so I'm
+
+00:16:03.600 --> 00:16:08.399
+going to do that behind the scenes and
+
+00:16:05.760 --> 00:16:09.959
+then go over it in the new video so this
+
+00:16:08.399 --> 00:16:11.820
+is it for this video thank you so much
+
+00:16:09.959 --> 00:16:13.500
+for watching smash the like button if
+
+00:16:11.820 --> 00:16:15.300
+you enjoyed it and subscribe to the
+
+00:16:13.500 --> 00:16:17.820
+channel if you haven't already done so
+
+00:16:15.300 --> 00:16:20.839
+good luck please give it a try and I'll
+
+00:16:17.820 --> 00:16:20.839
+see you in the next one

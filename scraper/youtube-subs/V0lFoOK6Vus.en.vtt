@@ -1,0 +1,1327 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.839 --> 00:00:10.559
+we did some optimizations and added
+
+00:00:08.580 --> 00:00:13.019
+eager loading to get rid of the M plus
+
+00:00:10.559 --> 00:00:14.880
+one problem today let's continue with
+
+00:00:13.019 --> 00:00:17.160
+our optimizations and fix the flash
+
+00:00:14.880 --> 00:00:19.080
+method calls for every persist because
+
+00:00:17.160 --> 00:00:21.000
+it seems to be running every insert
+
+00:00:19.080 --> 00:00:23.640
+statement within its own database
+
+00:00:21.000 --> 00:00:25.920
+transaction for example if we try to
+
+00:00:23.640 --> 00:00:28.800
+import the transactions here I'm going
+
+00:00:25.920 --> 00:00:31.439
+to import 1000 transactions and let's
+
+00:00:28.800 --> 00:00:34.079
+open the Clockwork here let's do import
+
+00:00:31.439 --> 00:00:36.360
+and after waiting for some time we see
+
+00:00:34.079 --> 00:00:39.660
+that the transactions are imported and
+
+00:00:36.360 --> 00:00:41.640
+the import took over 43 seconds if we
+
+00:00:39.660 --> 00:00:44.219
+inspect this we see that it's running
+
+00:00:41.640 --> 00:00:46.620
+every insert within the database
+
+00:00:44.219 --> 00:00:48.960
+transaction and the Flash method call is
+
+00:00:46.620 --> 00:00:50.700
+the bottleneck here to fix this we
+
+00:00:48.960 --> 00:00:53.100
+should try and group these insert
+
+00:00:50.700 --> 00:00:56.340
+statements and invoke flash only a few
+
+00:00:53.100 --> 00:00:58.620
+times so maybe like persist 250
+
+00:00:56.340 --> 00:01:01.320
+transactions invoke flash then do
+
+00:00:58.620 --> 00:01:04.080
+another 250 transactions invoke Flash
+
+00:01:01.320 --> 00:01:05.820
+and so on now before we implement the
+
+00:01:04.080 --> 00:01:07.799
+solution I want to mention that that
+
+00:01:05.820 --> 00:01:10.080
+there was a bug that slipped in the last
+
+00:01:07.799 --> 00:01:12.060
+lesson that I forgot to mention I forgot
+
+00:01:10.080 --> 00:01:14.460
+to add this string to lower function
+
+00:01:12.060 --> 00:01:17.159
+call in here to find the correct
+
+00:01:14.460 --> 00:01:19.860
+category so it resulted in transactions
+
+00:01:17.159 --> 00:01:22.020
+being imported without categories the
+
+00:01:19.860 --> 00:01:24.119
+fix is simple we just need to add this
+
+00:01:22.020 --> 00:01:26.400
+string to lower function call to this
+
+00:01:24.119 --> 00:01:28.380
+category name because when we get all
+
+00:01:26.400 --> 00:01:31.080
+the categories from the category service
+
+00:01:28.380 --> 00:01:33.420
+we are doing string to lower on the keys
+
+00:01:31.080 --> 00:01:35.640
+here and to properly compare them and
+
+00:01:33.420 --> 00:01:37.979
+find them we need to do the same here as
+
+00:01:35.640 --> 00:01:41.040
+well alright so with that out of the way
+
+00:01:37.979 --> 00:01:43.560
+let's try to fix our Flash problem since
+
+00:01:41.040 --> 00:01:46.200
+we'll be doing inserts in batches we
+
+00:01:43.560 --> 00:01:48.840
+need some sort of counter to count how
+
+00:01:46.200 --> 00:01:51.420
+many transactions have been persisted So
+
+00:01:48.840 --> 00:01:54.299
+Far So before the loop let's add count
+
+00:01:51.420 --> 00:01:56.939
+equals one and then increment it after
+
+00:01:54.299 --> 00:01:59.880
+the create method so we'll do count plus
+
+00:01:56.939 --> 00:02:02.280
+plus in here we also need a batch size
+
+00:01:59.880 --> 00:02:04.860
+so how many rows are we going to process
+
+00:02:02.280 --> 00:02:08.340
+at the same time so let's put the batch
+
+00:02:04.860 --> 00:02:10.619
+size at 250 for now and we can adjust it
+
+00:02:08.340 --> 00:02:12.300
+later on if it's too much or too little
+
+00:02:10.619 --> 00:02:14.099
+you don't want to put too big number
+
+00:02:12.300 --> 00:02:16.680
+here because the bigger the number here
+
+00:02:14.099 --> 00:02:19.379
+means more work flash method has to do
+
+00:02:16.680 --> 00:02:22.260
+and it can actually cause memory issues
+
+00:02:19.379 --> 00:02:24.720
+now in here before incrementing we need
+
+00:02:22.260 --> 00:02:27.780
+to check if the number of transactions
+
+00:02:24.720 --> 00:02:30.780
+imported so far is a multiple of this
+
+00:02:27.780 --> 00:02:32.520
+batch size and by multiple I mean a
+
+00:02:30.780 --> 00:02:35.400
+number of transactions that can be
+
+00:02:32.520 --> 00:02:38.099
+evenly divided by this number without a
+
+00:02:35.400 --> 00:02:40.140
+remainder we can use a module operator
+
+00:02:38.099 --> 00:02:42.300
+to do that because module operator
+
+00:02:40.140 --> 00:02:45.540
+Returns the remainder of a division
+
+00:02:42.300 --> 00:02:49.739
+operation so we can do something like if
+
+00:02:45.540 --> 00:02:51.780
+count modulo operator batch size equals
+
+00:02:49.739 --> 00:02:54.900
+to zero meaning there is no reminder
+
+00:02:51.780 --> 00:02:56.819
+then we can do the flash method call
+
+00:02:54.900 --> 00:02:58.680
+alright so before we do that let's
+
+00:02:56.819 --> 00:03:01.379
+actually get rid of The Flash method
+
+00:02:58.680 --> 00:03:03.180
+call from within the create method So
+
+00:03:01.379 --> 00:03:05.220
+within the create method we call this
+
+00:03:03.180 --> 00:03:07.980
+update method and the update method does
+
+00:03:05.220 --> 00:03:10.140
+the persist and flush so let's get rid
+
+00:03:07.980 --> 00:03:12.120
+of this from here and this means that we
+
+00:03:10.140 --> 00:03:14.940
+actually need to make adjustments to
+
+00:03:12.120 --> 00:03:16.980
+other parts of the code that use these
+
+00:03:14.940 --> 00:03:19.019
+same methods for now let's get the
+
+00:03:16.980 --> 00:03:21.300
+Importer working and then we'll fix the
+
+00:03:19.019 --> 00:03:23.459
+rest after now let's go back to the
+
+00:03:21.300 --> 00:03:26.400
+controller and we need to call the flash
+
+00:03:23.459 --> 00:03:28.560
+method from here I think our controller
+
+00:03:26.400 --> 00:03:31.560
+actually is becoming a little bit
+
+00:03:28.560 --> 00:03:33.659
+bloated so I don't want to do all of
+
+00:03:31.560 --> 00:03:35.580
+these things within the controller why
+
+00:03:33.659 --> 00:03:38.400
+don't we instead extract all of this
+
+00:03:35.580 --> 00:03:40.980
+into a service class that handles our
+
+00:03:38.400 --> 00:03:44.159
+Imports maybe something like transaction
+
+00:03:40.980 --> 00:03:47.120
+import service so let's take all of this
+
+00:03:44.159 --> 00:03:51.420
+code and we're going to inject some
+
+00:03:47.120 --> 00:03:55.440
+read-only transaction import service
+
+00:03:51.420 --> 00:03:57.319
+class and let's create this class we'll
+
+00:03:55.440 --> 00:04:00.180
+create this within the services
+
+00:03:57.319 --> 00:04:02.519
+namespace and let's create a new method
+
+00:04:00.180 --> 00:04:05.159
+called import from file and this method
+
+00:04:02.519 --> 00:04:08.580
+will need to either accept a file path
+
+00:04:05.159 --> 00:04:11.640
+or resource for now let's accept a file
+
+00:04:08.580 --> 00:04:13.620
+path so we'll do a string file and we
+
+00:04:11.640 --> 00:04:15.420
+also need to accept the user entity
+
+00:04:13.620 --> 00:04:17.459
+because we need to associate the
+
+00:04:15.420 --> 00:04:21.060
+transactions with the user so we'll do
+
+00:04:17.459 --> 00:04:23.280
+user user and it will return nothing so
+
+00:04:21.060 --> 00:04:25.560
+we'll set the return type to void and
+
+00:04:23.280 --> 00:04:28.259
+let's paste in the code in here and
+
+00:04:25.560 --> 00:04:30.660
+we'll actually take this thing away from
+
+00:04:28.259 --> 00:04:32.940
+here because the file is now the file
+
+00:04:30.660 --> 00:04:35.220
+path and let's call this method from
+
+00:04:32.940 --> 00:04:38.520
+within the controller so we'll do this
+
+00:04:35.220 --> 00:04:42.060
+transaction import service import from
+
+00:04:38.520 --> 00:04:45.000
+file and pass the path this way as well
+
+00:04:42.060 --> 00:04:47.340
+as the user instance let's get rid of
+
+00:04:45.000 --> 00:04:50.580
+these two from here because we no longer
+
+00:04:47.340 --> 00:04:52.800
+need them let's remove these things and
+
+00:04:50.580 --> 00:04:55.259
+let's go back to the import from file
+
+00:04:52.800 --> 00:04:57.419
+method and now we can call the flash
+
+00:04:55.259 --> 00:05:00.479
+method here from The Entity manager so
+
+00:04:57.419 --> 00:05:03.419
+we'll need to inject The Entity manager
+
+00:05:00.479 --> 00:05:05.759
+in here and do flash method call this
+
+00:05:03.419 --> 00:05:07.979
+way we also need to add the Flash method
+
+00:05:05.759 --> 00:05:10.740
+call after the loop for any remaining
+
+00:05:07.979 --> 00:05:12.900
+records so let's copy this code and
+
+00:05:10.740 --> 00:05:15.000
+paste it here as well now we don't want
+
+00:05:12.900 --> 00:05:17.520
+to call the flash method just like that
+
+00:05:15.000 --> 00:05:20.820
+we want to call it only if there are any
+
+00:05:17.520 --> 00:05:24.479
+remainders because uh let's say if the
+
+00:05:20.820 --> 00:05:26.100
+file only contained 250 rows then this
+
+00:05:24.479 --> 00:05:28.199
+would take care of calling the flash
+
+00:05:26.100 --> 00:05:30.240
+method and this would be redundant to
+
+00:05:28.199 --> 00:05:32.580
+call now there are multiple ways we can
+
+00:05:30.240 --> 00:05:35.220
+do that the way I'm going to do it is
+
+00:05:32.580 --> 00:05:37.919
+that we're going to reset the counter
+
+00:05:35.220 --> 00:05:42.000
+every time we flash here so we'll do
+
+00:05:37.919 --> 00:05:44.820
+count equals to one and otherwise we'll
+
+00:05:42.000 --> 00:05:47.220
+increment the count so what's going to
+
+00:05:44.820 --> 00:05:49.259
+happen here is that every time we create
+
+00:05:47.220 --> 00:05:51.919
+a transaction we're going to increment
+
+00:05:49.259 --> 00:05:55.259
+the count then if we reach the number
+
+00:05:51.919 --> 00:05:58.259
+250 we call the flash method and we
+
+00:05:55.259 --> 00:06:01.560
+reset the count back to 1. then in here
+
+00:05:58.259 --> 00:06:05.039
+we're going to do if count is greater
+
+00:06:01.560 --> 00:06:07.380
+than 1 only then call the flash method
+
+00:06:05.039 --> 00:06:09.720
+all right so let's test this out now
+
+00:06:07.380 --> 00:06:12.539
+let's open the browser let's clean this
+
+00:06:09.720 --> 00:06:15.060
+up and let's import the same 1000
+
+00:06:12.539 --> 00:06:17.460
+transactions before it took over 43
+
+00:06:15.060 --> 00:06:20.100
+seconds and let's do the import and we
+
+00:06:17.460 --> 00:06:22.740
+see that now it takes under one second
+
+00:06:20.100 --> 00:06:26.100
+if we inspect this we see the database
+
+00:06:22.740 --> 00:06:27.900
+transactions run for every 250 insert
+
+00:06:26.100 --> 00:06:30.360
+statements so if we keep scrolling here
+
+00:06:27.900 --> 00:06:32.759
+somewhere on the bottom we're going to
+
+00:06:30.360 --> 00:06:34.380
+see another database transaction so
+
+00:06:32.759 --> 00:06:36.840
+let's keep scrolling and we see the
+
+00:06:34.380 --> 00:06:38.699
+commit and then it starts a new database
+
+00:06:36.840 --> 00:06:42.060
+transaction so this is where the flash
+
+00:06:38.699 --> 00:06:44.460
+method is called after 250 transactions
+
+00:06:42.060 --> 00:06:46.500
+have been persisted so that's what
+
+00:06:44.460 --> 00:06:48.300
+increases the performance because we're
+
+00:06:46.500 --> 00:06:50.520
+not calling flash method for every
+
+00:06:48.300 --> 00:06:52.800
+single persist there is still one issue
+
+00:06:50.520 --> 00:06:55.680
+here though and is related to a memory
+
+00:06:52.800 --> 00:06:57.960
+leak which is also hard to track now
+
+00:06:55.680 --> 00:07:00.120
+this may not be a problem for small
+
+00:06:57.960 --> 00:07:02.220
+applications and you may not even notice
+
+00:07:00.120 --> 00:07:04.199
+it but I'm going to show you how you can
+
+00:07:02.220 --> 00:07:06.479
+track this down in case you encounter
+
+00:07:04.199 --> 00:07:08.759
+memory issues on a larger or medium
+
+00:07:06.479 --> 00:07:10.860
+applications let's inject the Clockwork
+
+00:07:08.759 --> 00:07:13.080
+instance within the Constructor so that
+
+00:07:10.860 --> 00:07:15.900
+we can log some things then we're going
+
+00:07:13.080 --> 00:07:18.360
+to log the memory usage before the loop
+
+00:07:15.900 --> 00:07:21.780
+and after the loop so before the loop
+
+00:07:18.360 --> 00:07:24.180
+we're going to do this Clockwork log log
+
+00:07:21.780 --> 00:07:28.740
+level debug and then we'll add the
+
+00:07:24.180 --> 00:07:31.560
+message memory usage before and we'll do
+
+00:07:28.740 --> 00:07:34.440
+memory get usage and then we'll copy
+
+00:07:31.560 --> 00:07:37.500
+this and paste it after the loop and
+
+00:07:34.440 --> 00:07:39.960
+change this to after let's also log the
+
+00:07:37.500 --> 00:07:43.560
+unit of work size before and after the
+
+00:07:39.960 --> 00:07:47.940
+loop as well so we're going to duplicate
+
+00:07:43.560 --> 00:07:50.460
+this and we'll do unit of work before
+
+00:07:47.940 --> 00:07:52.740
+and we can get this from The Entity
+
+00:07:50.460 --> 00:07:57.120
+manager so we'll do this entity manager
+
+00:07:52.740 --> 00:07:59.880
+get unit of work size let's copy this
+
+00:07:57.120 --> 00:08:02.340
+paste it here as well and we'll change
+
+00:07:59.880 --> 00:08:04.440
+this to after if you need a refresher on
+
+00:08:02.340 --> 00:08:06.960
+what unit of work is refer back to the
+
+00:08:04.440 --> 00:08:08.940
+doctrine last in third section it
+
+00:08:06.960 --> 00:08:11.400
+basically is a central object that
+
+00:08:08.940 --> 00:08:13.560
+tracks entity changes and manages the
+
+00:08:11.400 --> 00:08:16.319
+persistence the bigger the unit of work
+
+00:08:13.560 --> 00:08:18.780
+the more memory is used so let's go back
+
+00:08:16.319 --> 00:08:21.000
+to the browser let's do the import now
+
+00:08:18.780 --> 00:08:24.240
+it again takes less than one second
+
+00:08:21.000 --> 00:08:27.000
+let's inspect the logs and that you can
+
+00:08:24.240 --> 00:08:29.099
+see the memory usage went up quite a bit
+
+00:08:27.000 --> 00:08:31.379
+now some of it may be due to the fact
+
+00:08:29.099 --> 00:08:33.779
+that we have query logging enabled
+
+00:08:31.379 --> 00:08:36.180
+because of the Clockwork so Doctrine is
+
+00:08:33.779 --> 00:08:37.740
+probably using up the memory for that in
+
+00:08:36.180 --> 00:08:39.719
+production there would not be a problem
+
+00:08:37.740 --> 00:08:42.000
+because we wouldn't be running Clockwork
+
+00:08:39.719 --> 00:08:44.459
+there so let's disable the query logging
+
+00:08:42.000 --> 00:08:47.459
+for now to get the clear picture let's
+
+00:08:44.459 --> 00:08:50.100
+go back to the code let's open container
+
+00:08:47.459 --> 00:08:52.740
+bindings let's scroll down and we'll
+
+00:08:50.100 --> 00:08:55.260
+comment out the doctrine data source in
+
+00:08:52.740 --> 00:08:58.260
+here let's go back to the browser
+
+00:08:55.260 --> 00:09:00.540
+let's do another import let's inspect
+
+00:08:58.260 --> 00:09:02.339
+and we see that the memory usage dropped
+
+00:09:00.540 --> 00:09:05.399
+a little bit but it's still a lot more
+
+00:09:02.339 --> 00:09:08.940
+than before also notice the unit of work
+
+00:09:05.399 --> 00:09:10.820
+usage here it says before it was 62 and
+
+00:09:08.940 --> 00:09:13.680
+after the loop it's
+
+00:09:10.820 --> 00:09:16.800
+1062. so seems like the size of unit of
+
+00:09:13.680 --> 00:09:19.920
+work increased by 1000 and that relates
+
+00:09:16.800 --> 00:09:21.600
+to us importing a file with 1000
+
+00:09:19.920 --> 00:09:24.120
+transactions in it so as you can imagine
+
+00:09:21.600 --> 00:09:26.640
+this can grow quite a bit if we import
+
+00:09:24.120 --> 00:09:28.740
+larger files maybe it's something that
+
+00:09:26.640 --> 00:09:30.839
+contains 10 000 transactions or one
+
+00:09:28.740 --> 00:09:33.180
+hundred thousand so we can see that we
+
+00:09:30.839 --> 00:09:35.459
+do have a memory problem we are not
+
+00:09:33.180 --> 00:09:38.580
+clearing out the memory and the unit of
+
+00:09:35.459 --> 00:09:41.399
+work size is not decreasing either so
+
+00:09:38.580 --> 00:09:44.220
+while this may be okay for 1000 records
+
+00:09:41.399 --> 00:09:45.959
+it may not be okay for larger files so
+
+00:09:44.220 --> 00:09:48.660
+let me explain what is happening here
+
+00:09:45.959 --> 00:09:51.240
+when we persist an entity The Entity is
+
+00:09:48.660 --> 00:09:53.459
+added to the unit of work the unit of
+
+00:09:51.240 --> 00:09:55.200
+work is responsible for tracking changes
+
+00:09:53.459 --> 00:09:57.240
+to entities and synchronizing those
+
+00:09:55.200 --> 00:09:59.519
+changes with the database when we call
+
+00:09:57.240 --> 00:10:01.980
+the flash method when we call the flash
+
+00:09:59.519 --> 00:10:04.019
+the entitymanager runs the queries but
+
+00:10:01.980 --> 00:10:06.360
+it still keeps the reference to the
+
+00:10:04.019 --> 00:10:08.760
+managed entities in memory which causes
+
+00:10:06.360 --> 00:10:11.459
+this sort of leak to free up the memory
+
+00:10:08.760 --> 00:10:14.220
+we need to call the Clear method on the
+
+00:10:11.459 --> 00:10:16.260
+entitymanager after calling Flash the
+
+00:10:14.220 --> 00:10:18.120
+clear method detaches all the managed
+
+00:10:16.260 --> 00:10:20.100
+entities from The Entity manager's
+
+00:10:18.120 --> 00:10:22.200
+persistence context and clears The
+
+00:10:20.100 --> 00:10:24.899
+Entity manager's internal state so let's
+
+00:10:22.200 --> 00:10:27.959
+go back to the code and go back to the
+
+00:10:24.899 --> 00:10:30.899
+service here and we'll do clear and
+
+00:10:27.959 --> 00:10:33.480
+we'll also call clear right here now
+
+00:10:30.899 --> 00:10:35.880
+Colin clear is not always needed and it
+
+00:10:33.480 --> 00:10:37.800
+may have some side effects it depends on
+
+00:10:35.880 --> 00:10:40.800
+how many entities are being persisted
+
+00:10:37.800 --> 00:10:43.260
+and the size of unit work as well as the
+
+00:10:40.800 --> 00:10:45.300
+available memory so I would say avoid
+
+00:10:43.260 --> 00:10:47.700
+premature optimizations and use
+
+00:10:45.300 --> 00:10:50.160
+profilers and logs to determine if
+
+00:10:47.700 --> 00:10:52.200
+optimizations are really needed in this
+
+00:10:50.160 --> 00:10:54.120
+case it makes sense to call it to free
+
+00:10:52.200 --> 00:10:56.279
+up some of the memory because we may be
+
+00:10:54.120 --> 00:10:58.140
+importing large file else Let's test
+
+00:10:56.279 --> 00:11:01.500
+this out so let's go back to the browser
+
+00:10:58.140 --> 00:11:03.660
+let's import 1000 transactions again and
+
+00:11:01.500 --> 00:11:06.360
+seems like we are getting an error it's
+
+00:11:03.660 --> 00:11:08.100
+a 500 error let's open the error log
+
+00:11:06.360 --> 00:11:10.320
+file and we see the error message
+
+00:11:08.100 --> 00:11:12.660
+stating that multiple non-persisted new
+
+00:11:10.320 --> 00:11:14.940
+entities were found through the given
+
+00:11:12.660 --> 00:11:17.399
+Association graph now let's read through
+
+00:11:14.940 --> 00:11:19.860
+some of these relationship messages we
+
+00:11:17.399 --> 00:11:22.860
+see that a new entity was found through
+
+00:11:19.860 --> 00:11:25.140
+the relationship transaction user that
+
+00:11:22.860 --> 00:11:28.560
+was not configured to Cascade persist
+
+00:11:25.140 --> 00:11:30.420
+operations for entity user to solve this
+
+00:11:28.560 --> 00:11:32.579
+issue either explicitly call
+
+00:11:30.420 --> 00:11:35.000
+entitymanager persist on this unknown
+
+00:11:32.579 --> 00:11:37.320
+entry or configure Cascade persist
+
+00:11:35.000 --> 00:11:39.480
+disassociation in the mapping for
+
+00:11:37.320 --> 00:11:41.880
+example many to one so what is happening
+
+00:11:39.480 --> 00:11:43.980
+is that the clear method detaches all
+
+00:11:41.880 --> 00:11:46.140
+the entities then the transaction entity
+
+00:11:43.980 --> 00:11:47.640
+is persisted but the user and the
+
+00:11:46.140 --> 00:11:49.560
+category entities have also been
+
+00:11:47.640 --> 00:11:51.300
+detached by the clear method and
+
+00:11:49.560 --> 00:11:53.579
+therefore they need to be persisted
+
+00:11:51.300 --> 00:11:55.920
+again for this to work that's basically
+
+00:11:53.579 --> 00:11:58.079
+what that error message is saying the
+
+00:11:55.920 --> 00:12:00.420
+solution suggested by the error message
+
+00:11:58.079 --> 00:12:02.459
+could work but I don't want to do them I
+
+00:12:00.420 --> 00:12:04.440
+don't want to add the Cascade option to
+
+00:12:02.459 --> 00:12:07.260
+The Entity and I also don't want to
+
+00:12:04.440 --> 00:12:09.000
+persist them manually again the reason I
+
+00:12:07.260 --> 00:12:11.279
+don't want to add the Cascade option to
+
+00:12:09.000 --> 00:12:13.680
+The Entity is because I don't want that
+
+00:12:11.279 --> 00:12:15.600
+Cascade to be enabled for every
+
+00:12:13.680 --> 00:12:18.000
+operation that we're going to do that
+
+00:12:15.600 --> 00:12:20.399
+deals with that entity instead I want to
+
+00:12:18.000 --> 00:12:23.160
+just make this importer work without
+
+00:12:20.399 --> 00:12:25.860
+applying the Cascade globally to that
+
+00:12:23.160 --> 00:12:28.140
+entity so what we can do instead is that
+
+00:12:25.860 --> 00:12:30.360
+we can just clear the transactions from
+
+00:12:28.140 --> 00:12:32.339
+the identity map instead of clearing
+
+00:12:30.360 --> 00:12:34.680
+everything this clear method actually
+
+00:12:32.339 --> 00:12:36.779
+accepts an argument here and we can
+
+00:12:34.680 --> 00:12:39.300
+specify the entity that we want to clear
+
+00:12:36.779 --> 00:12:41.339
+from the identity map since we are
+
+00:12:39.300 --> 00:12:43.380
+persisting bunch of transactions and
+
+00:12:41.339 --> 00:12:45.660
+then we're doing the flush we can clear
+
+00:12:43.380 --> 00:12:46.980
+just the transaction entity and that
+
+00:12:45.660 --> 00:12:50.060
+should help with the memory management
+
+00:12:46.980 --> 00:12:52.920
+as well so we'll do clear transaction
+
+00:12:50.060 --> 00:12:54.959
+entity and I'm not going to do the same
+
+00:12:52.920 --> 00:12:57.240
+for the second clear method call in here
+
+00:12:54.959 --> 00:12:59.639
+because at this point we should be safe
+
+00:12:57.240 --> 00:13:01.380
+to clear everything out so let's try the
+
+00:12:59.639 --> 00:13:04.500
+import now let's go back to the browser
+
+00:13:01.380 --> 00:13:06.899
+click import and we're still getting 500
+
+00:13:04.500 --> 00:13:09.899
+error seems like so let's open the error
+
+00:13:06.899 --> 00:13:12.360
+logs again let's scroll down to see the
+
+00:13:09.899 --> 00:13:14.279
+new error and the new error has the
+
+00:13:12.360 --> 00:13:16.380
+similar error message it says multiple
+
+00:13:14.279 --> 00:13:18.600
+non-persisted new entities were found
+
+00:13:16.380 --> 00:13:20.820
+through the given Association graph and
+
+00:13:18.600 --> 00:13:23.160
+that's the same error as before however
+
+00:13:20.820 --> 00:13:25.260
+if you pay attention to the individual
+
+00:13:23.160 --> 00:13:26.880
+error messages in here it states that a
+
+00:13:25.260 --> 00:13:30.240
+new entity was found through the
+
+00:13:26.880 --> 00:13:33.720
+relationship category transactions and
+
+00:13:30.240 --> 00:13:36.480
+in here it was saying transaction user
+
+00:13:33.720 --> 00:13:38.040
+and transaction category oh it's
+
+00:13:36.480 --> 00:13:40.740
+probably because we are adding the
+
+00:13:38.040 --> 00:13:43.440
+transaction to the category within the
+
+00:13:40.740 --> 00:13:46.200
+category entity if we open the category
+
+00:13:43.440 --> 00:13:49.200
+entry we have this inverse relationship
+
+00:13:46.200 --> 00:13:51.480
+here so if we go here where we add the
+
+00:13:49.200 --> 00:13:54.000
+transaction we see that within the
+
+00:13:51.480 --> 00:13:56.700
+category we are adding the transaction
+
+00:13:54.000 --> 00:13:59.339
+to the transactions by rate and we may
+
+00:13:56.700 --> 00:14:02.100
+not want to do that in some cases this
+
+00:13:59.339 --> 00:14:04.500
+is a cold within the set category on the
+
+00:14:02.100 --> 00:14:07.019
+transaction entity so we may not want to
+
+00:14:04.500 --> 00:14:08.579
+do this from here essentially what's
+
+00:14:07.019 --> 00:14:10.860
+happening is that it's going to keep all
+
+00:14:08.579 --> 00:14:12.779
+the transactions of the category in the
+
+00:14:10.860 --> 00:14:15.540
+identity map and that can increase
+
+00:14:12.779 --> 00:14:17.579
+memory usage as well so it is important
+
+00:14:15.540 --> 00:14:19.680
+to pay attention to this inverse
+
+00:14:17.579 --> 00:14:22.200
+relationships and you may not need to do
+
+00:14:19.680 --> 00:14:24.540
+that for every single case if we set the
+
+00:14:22.200 --> 00:14:26.100
+category on the transaction this way we
+
+00:14:24.540 --> 00:14:27.899
+may not be accessing all the
+
+00:14:26.100 --> 00:14:30.300
+transactions on the category entity
+
+00:14:27.899 --> 00:14:33.120
+anyways if we want to load transactions
+
+00:14:30.300 --> 00:14:35.399
+of a specific category we'll use a
+
+00:14:33.120 --> 00:14:37.680
+specific query Builder to build the
+
+00:14:35.399 --> 00:14:39.660
+query and load the transactions that way
+
+00:14:37.680 --> 00:14:42.120
+so what I'm going to do is that I'm
+
+00:14:39.660 --> 00:14:44.399
+going to comment this out and in fact
+
+00:14:42.120 --> 00:14:46.500
+we're doing the same thing on the user
+
+00:14:44.399 --> 00:14:48.660
+entity as well if we open the user
+
+00:14:46.500 --> 00:14:51.480
+entity we have this add transaction
+
+00:14:48.660 --> 00:14:53.399
+method in here if we see where this is
+
+00:14:51.480 --> 00:14:56.160
+used we see that it's used within the
+
+00:14:53.399 --> 00:14:58.560
+set user of the transaction and it's the
+
+00:14:56.160 --> 00:15:01.199
+same reason as we did here we can just
+
+00:14:58.560 --> 00:15:03.720
+comment this part out now let's try the
+
+00:15:01.199 --> 00:15:06.060
+import now and hopefully it works this
+
+00:15:03.720 --> 00:15:07.560
+time and sure enough it does and it
+
+00:15:06.060 --> 00:15:10.880
+actually took less time than before
+
+00:15:07.560 --> 00:15:14.459
+before it was 650 milliseconds now it's
+
+00:15:10.880 --> 00:15:17.399
+488 let's inspect the logs and we see
+
+00:15:14.459 --> 00:15:20.820
+that the unit of work size has decreased
+
+00:15:17.399 --> 00:15:22.680
+by a lot before the loop it was 62 then
+
+00:15:20.820 --> 00:15:25.620
+we did the import and after the loop
+
+00:15:22.680 --> 00:15:27.899
+it's back to 62. if we compare that to
+
+00:15:25.620 --> 00:15:31.079
+previous import we see that after the
+
+00:15:27.899 --> 00:15:33.360
+loopy was at 1062. in this case it's
+
+00:15:31.079 --> 00:15:36.180
+back to 62. so it should have cleared
+
+00:15:33.360 --> 00:15:38.820
+out some memory the memory usage is also
+
+00:15:36.180 --> 00:15:40.980
+a little bit less than before compared
+
+00:15:38.820 --> 00:15:43.079
+to this but it's still quite a lot so
+
+00:15:40.980 --> 00:15:45.300
+what's happening in here is that most of
+
+00:15:43.079 --> 00:15:47.639
+this memory is actually eligible for
+
+00:15:45.300 --> 00:15:49.740
+garbage collection it simply means that
+
+00:15:47.639 --> 00:15:51.899
+the memory has been cleared by the clear
+
+00:15:49.740 --> 00:15:54.360
+method but it hasn't been garbage
+
+00:15:51.899 --> 00:15:56.459
+collected yet however it's available to
+
+00:15:54.360 --> 00:15:59.160
+be allocated we can prove that by
+
+00:15:56.459 --> 00:16:01.199
+calling a PHP function called GC collect
+
+00:15:59.160 --> 00:16:03.120
+Cycles which is going to force the
+
+00:16:01.199 --> 00:16:04.740
+garbage collection so let's go back to
+
+00:16:03.120 --> 00:16:07.500
+the code let's go back to the
+
+00:16:04.740 --> 00:16:10.800
+transaction import service and after the
+
+00:16:07.500 --> 00:16:13.560
+loop in here we'll call GC collect
+
+00:16:10.800 --> 00:16:16.139
+cycles and let's try the import now so
+
+00:16:13.560 --> 00:16:18.540
+let's click import let's open the logs
+
+00:16:16.139 --> 00:16:21.060
+and as you can see now it looks a lot
+
+00:16:18.540 --> 00:16:23.459
+better than before now if you scale this
+
+00:16:21.060 --> 00:16:25.980
+up to 10 000 transactions 100 000
+
+00:16:23.459 --> 00:16:28.560
+transactions the memory usage is going
+
+00:16:25.980 --> 00:16:31.019
+to be much better than before this may
+
+00:16:28.560 --> 00:16:32.820
+not look like a big Improvement but I'll
+
+00:16:31.019 --> 00:16:35.279
+show it to you now when I'm going to
+
+00:16:32.820 --> 00:16:38.279
+import 10 000 transactions so let's
+
+00:16:35.279 --> 00:16:40.440
+import 10 000 transactions we say that
+
+00:16:38.279 --> 00:16:43.380
+it did take about 4 seconds to import
+
+00:16:40.440 --> 00:16:46.500
+but as you can see the memory didn't go
+
+00:16:43.380 --> 00:16:49.320
+up by a lot it's almost same as before
+
+00:16:46.500 --> 00:16:52.560
+when we did 1000 transaction import if
+
+00:16:49.320 --> 00:16:55.380
+we compare it to this it was 111 now
+
+00:16:52.560 --> 00:16:58.019
+it's 113. so it didn't go up by a lot
+
+00:16:55.380 --> 00:17:01.380
+now let me comment out this clear method
+
+00:16:58.019 --> 00:17:03.480
+here and here and let's import 10 000
+
+00:17:01.380 --> 00:17:06.000
+transactions again and see what the
+
+00:17:03.480 --> 00:17:08.640
+memory usage looks like so let's go back
+
+00:17:06.000 --> 00:17:11.100
+here let's import 10 000 transactions
+
+00:17:08.640 --> 00:17:13.020
+and this is going to take a while the
+
+00:17:11.100 --> 00:17:16.260
+import has finished it took about 14
+
+00:17:13.020 --> 00:17:18.720
+seconds let's inspect the logs and now
+
+00:17:16.260 --> 00:17:21.540
+we see how big the memory usage
+
+00:17:18.720 --> 00:17:24.540
+difference is it's about four times more
+
+00:17:21.540 --> 00:17:26.459
+memory usage than before and compared to
+
+00:17:24.540 --> 00:17:28.439
+the previous import where we used the
+
+00:17:26.459 --> 00:17:30.900
+clear method we see that the memory
+
+00:17:28.439 --> 00:17:32.580
+usage increase is negligible note that
+
+00:17:30.900 --> 00:17:35.160
+we don't need to call the GC collect
+
+00:17:32.580 --> 00:17:37.860
+Cycles method here PHP will reclaim the
+
+00:17:35.160 --> 00:17:39.720
+memory whenever it needs to on its own I
+
+00:17:37.860 --> 00:17:42.120
+just used it here to show you that the
+
+00:17:39.720 --> 00:17:44.160
+memory was actually available and has
+
+00:17:42.120 --> 00:17:46.500
+been cleared so let's get rid of that
+
+00:17:44.160 --> 00:17:48.660
+alright so hope this video was helpful
+
+00:17:46.500 --> 00:17:50.760
+in the next video we're going to do a
+
+00:17:48.660 --> 00:17:52.860
+little bit of refactoring because since
+
+00:17:50.760 --> 00:17:54.780
+we removed the flash method from the
+
+00:17:52.860 --> 00:17:56.580
+transaction update method adding
+
+00:17:54.780 --> 00:17:59.160
+transaction man manually or updating
+
+00:17:56.580 --> 00:18:01.559
+that from the controller will not work
+
+00:17:59.160 --> 00:18:03.840
+so we have to adjust the code there as
+
+00:18:01.559 --> 00:18:05.280
+well we'll do that in the next video so
+
+00:18:03.840 --> 00:18:06.900
+thank you so much for watching please
+
+00:18:05.280 --> 00:18:08.520
+click the like button and subscribe to
+
+00:18:06.900 --> 00:18:11.840
+the channel if you haven't already done
+
+00:18:08.520 --> 00:18:11.840
+so I'll see you in the next one

@@ -1,0 +1,1603 @@
+WEBVTT
+
+00:00:05.440 --> 00:00:08.720
+let's say you needed a variable to store
+
+00:00:07.440 --> 00:00:10.320
+programming languages
+
+00:00:08.720 --> 00:00:12.080
+you might define each programming
+
+00:00:10.320 --> 00:00:16.880
+language as a separate variable like
+
+00:00:12.080 --> 00:00:19.119
+this for example
+
+00:00:16.880 --> 00:00:20.880
+and this is fine if you only have one or
+
+00:00:19.119 --> 00:00:22.720
+two programming languages but then it
+
+00:00:20.880 --> 00:00:24.480
+does not look or feel right because
+
+00:00:22.720 --> 00:00:26.000
+we're kind of repeating the variable
+
+00:00:24.480 --> 00:00:28.400
+name programming language
+
+00:00:26.000 --> 00:00:30.560
+and then appending the index to it one
+
+00:00:28.400 --> 00:00:32.160
+two three and then later if we get more
+
+00:00:30.560 --> 00:00:33.360
+programming languages then we're gonna
+
+00:00:32.160 --> 00:00:35.440
+have four five six
+
+00:00:33.360 --> 00:00:36.960
+and so on when you notice a repetition
+
+00:00:35.440 --> 00:00:38.480
+like that in your variable names
+
+00:00:36.960 --> 00:00:40.480
+it usually means that you need to
+
+00:00:38.480 --> 00:00:42.559
+structure your data in a different way
+
+00:00:40.480 --> 00:00:43.680
+there is a better way of doing this and
+
+00:00:42.559 --> 00:00:45.760
+it's called arrays
+
+00:00:43.680 --> 00:00:47.840
+arrays are just a list of values where
+
+00:00:45.760 --> 00:00:50.000
+those values can be of multiple data
+
+00:00:47.840 --> 00:00:51.440
+types so let's refactor this into an
+
+00:00:50.000 --> 00:00:52.399
+array and let's call the variable
+
+00:00:51.440 --> 00:00:54.480
+programming
+
+00:00:52.399 --> 00:00:56.079
+languages and we define an array by
+
+00:00:54.480 --> 00:00:58.000
+using square brackets so this
+
+00:00:56.079 --> 00:01:00.399
+is an empty array and then we could put
+
+00:00:58.000 --> 00:01:03.440
+any values in here so i'm going to put
+
+00:01:00.399 --> 00:01:05.439
+php comma java comma
+
+00:01:03.440 --> 00:01:06.960
+python now i put them in single quotes
+
+00:01:05.439 --> 00:01:08.960
+but you could also put them in double
+
+00:01:06.960 --> 00:01:10.560
+quotes it is up to you but i personally
+
+00:01:08.960 --> 00:01:12.400
+prefer single quotes unless i need to
+
+00:01:10.560 --> 00:01:14.240
+use a variable within the quotes there's
+
+00:01:12.400 --> 00:01:16.159
+also another way to define an array
+
+00:01:14.240 --> 00:01:17.439
+which is an older way and that is by
+
+00:01:16.159 --> 00:01:19.200
+using array keyword
+
+00:01:17.439 --> 00:01:21.439
+and then parentheses instead of the
+
+00:01:19.200 --> 00:01:23.280
+brackets so we could do it like this
+
+00:01:21.439 --> 00:01:24.720
+and this would work i prefer the bracket
+
+00:01:23.280 --> 00:01:26.000
+syntax though so that's what i'll be
+
+00:01:24.720 --> 00:01:27.840
+using throughout this course
+
+00:01:26.000 --> 00:01:29.680
+let's get rid of this and let's talk
+
+00:01:27.840 --> 00:01:30.320
+about how you would access each element
+
+00:01:29.680 --> 00:01:32.720
+in the array
+
+00:01:30.320 --> 00:01:33.840
+just like strings arrays by default are
+
+00:01:32.720 --> 00:01:35.920
+indexed by numbers
+
+00:01:33.840 --> 00:01:38.159
+starting at 0. so that means that this
+
+00:01:35.920 --> 00:01:40.560
+is at index 0 this is at index
+
+00:01:38.159 --> 00:01:42.320
+1 and this is at index 2. as you may
+
+00:01:40.560 --> 00:01:44.079
+remember in the previous video about
+
+00:01:42.320 --> 00:01:46.640
+strings we were able to access
+
+00:01:44.079 --> 00:01:48.640
+individual characters using the 0 based
+
+00:01:46.640 --> 00:01:49.600
+index and square brackets so if we had
+
+00:01:48.640 --> 00:01:52.720
+something like
+
+00:01:49.600 --> 00:01:53.200
+name equals geo we were able to do echo
+
+00:01:52.720 --> 00:01:55.520
+name
+
+00:01:53.200 --> 00:01:57.680
+square bracket 1 and this would print
+
+00:01:55.520 --> 00:01:58.479
+out the second character in the string
+
+00:01:57.680 --> 00:02:00.399
+which is i
+
+00:01:58.479 --> 00:02:02.159
+same applies to arrays you're able to
+
+00:02:00.399 --> 00:02:03.439
+access individual elements using the
+
+00:02:02.159 --> 00:02:05.200
+zero based indexes
+
+00:02:03.439 --> 00:02:06.960
+so if you wanted to access the first
+
+00:02:05.200 --> 00:02:09.520
+element in the array you could do
+
+00:02:06.960 --> 00:02:10.879
+echo programming languages zero and this
+
+00:02:09.520 --> 00:02:12.480
+would print php
+
+00:02:10.879 --> 00:02:14.640
+it could access the second element and
+
+00:02:12.480 --> 00:02:15.360
+that would print java and so on note
+
+00:02:14.640 --> 00:02:17.520
+that unlike
+
+00:02:15.360 --> 00:02:19.280
+strings in arrays you can't access
+
+00:02:17.520 --> 00:02:20.640
+elements from the back of the array
+
+00:02:19.280 --> 00:02:22.640
+using negative numbers
+
+00:02:20.640 --> 00:02:24.560
+so going back to the string example we
+
+00:02:22.640 --> 00:02:27.280
+were able to do something like
+
+00:02:24.560 --> 00:02:28.560
+echo name -1 and this would give us the
+
+00:02:27.280 --> 00:02:30.400
+last character which is
+
+00:02:28.560 --> 00:02:32.319
+o now you cannot do the same thing with
+
+00:02:30.400 --> 00:02:34.160
+arrays if we try to do the same thing
+
+00:02:32.319 --> 00:02:36.160
+here we would get undefined array key
+
+00:02:34.160 --> 00:02:36.959
+warning and that's because a value does
+
+00:02:36.160 --> 00:02:39.440
+not exist
+
+00:02:36.959 --> 00:02:40.080
+at index negative one we only have index
+
+00:02:39.440 --> 00:02:41.920
+zero one
+
+00:02:40.080 --> 00:02:43.519
+and two so the number right here in the
+
+00:02:41.920 --> 00:02:46.080
+brackets is what we call
+
+00:02:43.519 --> 00:02:48.720
+index or a key you're able to define
+
+00:02:46.080 --> 00:02:50.080
+your own keys in arrays in php and we'll
+
+00:02:48.720 --> 00:02:52.480
+talk about that in a minute
+
+00:02:50.080 --> 00:02:54.480
+but if you don't define the keys php
+
+00:02:52.480 --> 00:02:56.000
+will automatically assign the numeric
+
+00:02:54.480 --> 00:02:58.239
+keys starting at zero
+
+00:02:56.000 --> 00:03:00.319
+you are basically able to treat arrays
+
+00:02:58.239 --> 00:03:00.720
+as different types of data structures
+
+00:03:00.319 --> 00:03:03.200
+like
+
+00:03:00.720 --> 00:03:05.280
+stacks queues collections hash tables
+
+00:03:03.200 --> 00:03:05.840
+and so on which makes arrays very
+
+00:03:05.280 --> 00:03:08.239
+powerful
+
+00:03:05.840 --> 00:03:10.400
+if you try to access a key that does not
+
+00:03:08.239 --> 00:03:12.319
+exist in array you will get a warning
+
+00:03:10.400 --> 00:03:13.200
+and you saw that before when we try to
+
+00:03:12.319 --> 00:03:15.280
+echo out at
+
+00:03:13.200 --> 00:03:17.200
+index negative one and if we try to do
+
+00:03:15.280 --> 00:03:19.120
+that again we get warning now same will
+
+00:03:17.200 --> 00:03:21.120
+happen if you try to access a
+
+00:03:19.120 --> 00:03:22.480
+index three for example because even
+
+00:03:21.120 --> 00:03:25.120
+though we have three elements
+
+00:03:22.480 --> 00:03:27.200
+it starts at zero so we have zero one
+
+00:03:25.120 --> 00:03:29.280
+two and the third key does not exist so
+
+00:03:27.200 --> 00:03:30.720
+this will result in the same error also
+
+00:03:29.280 --> 00:03:33.040
+note that that even though you get
+
+00:03:30.720 --> 00:03:36.000
+warning the value returned from
+
+00:03:33.040 --> 00:03:37.920
+accessing undefined key is actually no
+
+00:03:36.000 --> 00:03:39.760
+so if you var dump this or you assigned
+
+00:03:37.920 --> 00:03:41.680
+it to a variable you would get a null
+
+00:03:39.760 --> 00:03:43.760
+along with the warning to avoid such
+
+00:03:41.680 --> 00:03:46.560
+errors we can actually check if the item
+
+00:03:43.760 --> 00:03:49.040
+exists at that specific key or an index
+
+00:03:46.560 --> 00:03:49.760
+using eset functions so for example we
+
+00:03:49.040 --> 00:03:52.560
+could do
+
+00:03:49.760 --> 00:03:54.959
+var dump eset programming languages and
+
+00:03:52.560 --> 00:03:55.599
+let's do 0 and this will print true now
+
+00:03:54.959 --> 00:03:57.599
+if we did
+
+00:03:55.599 --> 00:03:59.040
+3 this would return false if you don't
+
+00:03:57.599 --> 00:04:01.120
+exactly know that an item
+
+00:03:59.040 --> 00:04:03.360
+exists in an array at that index you
+
+00:04:01.120 --> 00:04:05.439
+could check first if it exists and then
+
+00:04:03.360 --> 00:04:08.000
+try to access it you can mutate the
+
+00:04:05.439 --> 00:04:10.239
+array and update the value at a specific
+
+00:04:08.000 --> 00:04:11.680
+index for example what if we wanted to
+
+00:04:10.239 --> 00:04:13.680
+change java to c
+
+00:04:11.680 --> 00:04:15.920
+plus for example we can do programming
+
+00:04:13.680 --> 00:04:17.120
+languages and then specify the index of
+
+00:04:15.920 --> 00:04:19.759
+java which is one
+
+00:04:17.120 --> 00:04:21.680
+and then set that to c plus plus and if
+
+00:04:19.759 --> 00:04:23.919
+we refresh it will print nothing because
+
+00:04:21.680 --> 00:04:25.840
+i forgot to echo that out so let's echo
+
+00:04:23.919 --> 00:04:26.960
+programming languages one and this will
+
+00:04:25.840 --> 00:04:29.759
+print c plus plus
+
+00:04:26.960 --> 00:04:31.680
+we can also use var dump or print r to
+
+00:04:29.759 --> 00:04:32.720
+see the contents of the array so we
+
+00:04:31.680 --> 00:04:34.400
+could do vardhan
+
+00:04:32.720 --> 00:04:36.240
+programming languages and this will
+
+00:04:34.400 --> 00:04:38.479
+print an entire array and this also
+
+00:04:36.240 --> 00:04:40.639
+includes the types so a less verbose way
+
+00:04:38.479 --> 00:04:42.560
+to do this is by using print r
+
+00:04:40.639 --> 00:04:44.160
+and let's remove this echo from here and
+
+00:04:42.560 --> 00:04:46.240
+this looks better if you want to get
+
+00:04:44.160 --> 00:04:46.720
+extra fancy and make it look even better
+
+00:04:46.240 --> 00:04:50.240
+you can
+
+00:04:46.720 --> 00:04:51.919
+surround it with html pre-tags
+
+00:04:50.240 --> 00:04:54.479
+and now it looks more readable to get
+
+00:04:51.919 --> 00:04:57.520
+the length of the array we can use
+
+00:04:54.479 --> 00:04:59.919
+function called count and we can do echo
+
+00:04:57.520 --> 00:05:01.360
+count and pass the array variable here
+
+00:04:59.919 --> 00:05:02.639
+and this will give you number of
+
+00:05:01.360 --> 00:05:04.160
+elements in that array
+
+00:05:02.639 --> 00:05:06.320
+so this should give us three let's
+
+00:05:04.160 --> 00:05:06.800
+remove c plus plus from here and just
+
+00:05:06.320 --> 00:05:08.960
+add c
+
+00:05:06.800 --> 00:05:10.880
+plus plus as a new element to the array
+
+00:05:08.960 --> 00:05:12.960
+we can do that by using square bracket
+
+00:05:10.880 --> 00:05:15.199
+syntax again but instead of assignment
+
+00:05:12.960 --> 00:05:17.199
+we do that before the assignments so
+
+00:05:15.199 --> 00:05:18.720
+programming languages square brackets
+
+00:05:17.199 --> 00:05:20.880
+and then put the value that you want to
+
+00:05:18.720 --> 00:05:24.080
+push to an array so we can do
+
+00:05:20.880 --> 00:05:25.680
+c plus plus here and now if we repeated
+
+00:05:24.080 --> 00:05:27.520
+the same thing right after
+
+00:05:25.680 --> 00:05:30.400
+let's add some break line here we
+
+00:05:27.520 --> 00:05:31.280
+refresh and now we have c plus plus as
+
+00:05:30.400 --> 00:05:33.360
+the last element
+
+00:05:31.280 --> 00:05:35.199
+and the count of array is four so this
+
+00:05:33.360 --> 00:05:37.360
+syntax here basically just pushes
+
+00:05:35.199 --> 00:05:39.520
+elements to the end of the array another
+
+00:05:37.360 --> 00:05:40.080
+way of pushing element to an array is
+
+00:05:39.520 --> 00:05:43.199
+using
+
+00:05:40.080 --> 00:05:45.199
+array underscore push an array push just
+
+00:05:43.199 --> 00:05:47.280
+mutates the array it means that
+
+00:05:45.199 --> 00:05:48.240
+the variable we pass here is passed by
+
+00:05:47.280 --> 00:05:50.639
+reference so
+
+00:05:48.240 --> 00:05:52.000
+anything array push does to that array
+
+00:05:50.639 --> 00:05:54.080
+will actually modify
+
+00:05:52.000 --> 00:05:55.759
+the original array which is here so we
+
+00:05:54.080 --> 00:05:57.440
+could pass that array as the first
+
+00:05:55.759 --> 00:05:59.520
+argument and then we could pass multiple
+
+00:05:57.440 --> 00:06:00.160
+arguments here to push multiple elements
+
+00:05:59.520 --> 00:06:02.479
+to array
+
+00:06:00.160 --> 00:06:04.720
+and let's remove that if we refresh we
+
+00:06:02.479 --> 00:06:06.400
+have c plus plus c and go right here
+
+00:06:04.720 --> 00:06:08.560
+as mentioned before you are able to
+
+00:06:06.400 --> 00:06:10.880
+define and name your keys the key has to
+
+00:06:08.560 --> 00:06:12.960
+be either a string or an integer when
+
+00:06:10.880 --> 00:06:14.880
+you have named keys in an array it's
+
+00:06:12.960 --> 00:06:16.800
+called an associative array so for
+
+00:06:14.880 --> 00:06:18.560
+example instead of doing var dom
+
+00:06:16.800 --> 00:06:20.560
+programming language is zero wouldn't it
+
+00:06:18.560 --> 00:06:23.199
+be nice if we could do something like
+
+00:06:20.560 --> 00:06:25.120
+vardon programming languages php which
+
+00:06:23.199 --> 00:06:27.199
+would give us some more information
+
+00:06:25.120 --> 00:06:29.440
+about that specific language and that is
+
+00:06:27.199 --> 00:06:31.600
+entirely possible in php because you're
+
+00:06:29.440 --> 00:06:33.759
+able to define your own keys so let's
+
+00:06:31.600 --> 00:06:35.919
+refactor the above array to contain
+
+00:06:33.759 --> 00:06:37.919
+custom keys so we're going to redefine
+
+00:06:35.919 --> 00:06:40.400
+that array called programming languages
+
+00:06:37.919 --> 00:06:41.919
+and we defined the key before the value
+
+00:06:40.400 --> 00:06:44.000
+so we said php
+
+00:06:41.919 --> 00:06:45.919
+and then equal sign and a greater than
+
+00:06:44.000 --> 00:06:46.479
+sign and then the value so we can set
+
+00:06:45.919 --> 00:06:48.160
+this to
+
+00:06:46.479 --> 00:06:50.560
+the current stable version of the
+
+00:06:48.160 --> 00:06:54.479
+language so this would be 8.0
+
+00:06:50.560 --> 00:06:55.360
+and then python would be 3.9 let's print
+
+00:06:54.479 --> 00:06:56.880
+the array
+
+00:06:55.360 --> 00:06:59.039
+and it prints the array and these are
+
+00:06:56.880 --> 00:07:01.360
+the keys now so now you're able to
+
+00:06:59.039 --> 00:07:02.000
+access the array elements using those
+
+00:07:01.360 --> 00:07:04.400
+keys so
+
+00:07:02.000 --> 00:07:07.360
+programming languages php will print the
+
+00:07:04.400 --> 00:07:08.639
+version of the php and that is 8.0 if
+
+00:07:07.360 --> 00:07:10.639
+you try to access
+
+00:07:08.639 --> 00:07:12.720
+a key that does not exist you'll again
+
+00:07:10.639 --> 00:07:14.560
+get the warning we could also add other
+
+00:07:12.720 --> 00:07:16.880
+programming languages to this array by
+
+00:07:14.560 --> 00:07:18.560
+assigning the value to the specific key
+
+00:07:16.880 --> 00:07:20.240
+so let's add a programming language go
+
+00:07:18.560 --> 00:07:21.199
+with this version number so we could
+
+00:07:20.240 --> 00:07:22.960
+print this out
+
+00:07:21.199 --> 00:07:25.280
+and we get it right there this would of
+
+00:07:22.960 --> 00:07:25.599
+course work for indexed arrays as well
+
+00:07:25.280 --> 00:07:27.759
+where
+
+00:07:25.599 --> 00:07:29.680
+instead of specifying the string keys
+
+00:07:27.759 --> 00:07:31.280
+you would specify the numeric case
+
+00:07:29.680 --> 00:07:33.039
+another cool thing about arrays is that
+
+00:07:31.280 --> 00:07:35.360
+you could access elements by
+
+00:07:33.039 --> 00:07:37.599
+specifying the keys into variables so
+
+00:07:35.360 --> 00:07:39.919
+for example instead of hard coding this
+
+00:07:37.599 --> 00:07:41.120
+here you could put this into a variable
+
+00:07:39.919 --> 00:07:43.680
+called new language
+
+00:07:41.120 --> 00:07:45.280
+and then define new language as go and
+
+00:07:43.680 --> 00:07:47.360
+this will return the same result
+
+00:07:45.280 --> 00:07:49.440
+also as i mentioned before arrays can
+
+00:07:47.360 --> 00:07:49.919
+have values of multiple different data
+
+00:07:49.440 --> 00:07:51.919
+types
+
+00:07:49.919 --> 00:07:53.919
+it can have strings booleans integers
+
+00:07:51.919 --> 00:07:55.879
+floats and you can even have arrays as
+
+00:07:53.919 --> 00:07:57.440
+values which makes it possible to have
+
+00:07:55.879 --> 00:07:59.360
+multi-dimensional arrays
+
+00:07:57.440 --> 00:08:01.360
+let's refactor this code to have a bit
+
+00:07:59.360 --> 00:08:03.039
+more information than a version number
+
+00:08:01.360 --> 00:08:04.639
+because you could have multiple versions
+
+00:08:03.039 --> 00:08:07.520
+right so let's get rid of this
+
+00:08:04.639 --> 00:08:09.440
+and instead of setting php to a specific
+
+00:08:07.520 --> 00:08:09.919
+version number we can set it to another
+
+00:08:09.440 --> 00:08:11.759
+array
+
+00:08:09.919 --> 00:08:13.520
+and then this array can have its keys
+
+00:08:11.759 --> 00:08:15.440
+and values and now i'm just going to
+
+00:08:13.520 --> 00:08:17.039
+fill in these fields
+
+00:08:15.440 --> 00:08:18.960
+all right so let's print this on the
+
+00:08:17.039 --> 00:08:19.919
+screen and we get this detailed
+
+00:08:18.960 --> 00:08:21.919
+information now
+
+00:08:19.919 --> 00:08:24.160
+let me zoom out a bit and we see the
+
+00:08:21.919 --> 00:08:26.080
+creator extension website whether it's
+
+00:08:24.160 --> 00:08:28.000
+open source or not so as you notice here
+
+00:08:26.080 --> 00:08:29.919
+we have multiple data types we have
+
+00:08:28.000 --> 00:08:32.080
+strings we have booleans we have
+
+00:08:29.919 --> 00:08:32.719
+integers we have floats and we also have
+
+00:08:32.080 --> 00:08:34.640
+arrays
+
+00:08:32.719 --> 00:08:37.120
+itself so as you can see representing
+
+00:08:34.640 --> 00:08:39.039
+data in such form can be very powerful
+
+00:08:37.120 --> 00:08:40.320
+and even more powerful when you learn
+
+00:08:39.039 --> 00:08:42.479
+how to work with arrays
+
+00:08:40.320 --> 00:08:43.360
+using loops and built-in functions which
+
+00:08:42.479 --> 00:08:45.200
+will be covered
+
+00:08:43.360 --> 00:08:46.880
+in later videos accessing
+
+00:08:45.200 --> 00:08:48.880
+multi-dimensional arrays are actually
+
+00:08:46.880 --> 00:08:50.560
+pretty simple you just specify the key
+
+00:08:48.880 --> 00:08:52.560
+of the dimension you want to
+
+00:08:50.560 --> 00:08:54.880
+go into so for example if you want to
+
+00:08:52.560 --> 00:08:56.959
+access the extension or the website you
+
+00:08:54.880 --> 00:08:59.839
+just need to change the keys so you have
+
+00:08:56.959 --> 00:09:01.440
+php and then website so we would go here
+
+00:08:59.839 --> 00:09:03.200
+and we will do echo programming
+
+00:09:01.440 --> 00:09:06.080
+languages and php
+
+00:09:03.200 --> 00:09:08.160
+and then specify another key website and
+
+00:09:06.080 --> 00:09:09.920
+this will print the website right here
+
+00:09:08.160 --> 00:09:11.680
+same goes for the sub array here we
+
+00:09:09.920 --> 00:09:12.560
+could access the first version in the
+
+00:09:11.680 --> 00:09:15.839
+list and print
+
+00:09:12.560 --> 00:09:18.000
+its release date we could do echo php
+
+00:09:15.839 --> 00:09:20.080
+versions and then we could access the
+
+00:09:18.000 --> 00:09:21.839
+first element by using the zero based
+
+00:09:20.080 --> 00:09:22.560
+keys because we don't have the keys
+
+00:09:21.839 --> 00:09:24.560
+specified
+
+00:09:22.560 --> 00:09:26.399
+and php assigns the numeric indexes by
+
+00:09:24.560 --> 00:09:27.519
+default so they would be zero and then
+
+00:09:26.399 --> 00:09:29.680
+we could access
+
+00:09:27.519 --> 00:09:30.880
+the release date using the release date
+
+00:09:29.680 --> 00:09:32.480
+key and if we
+
+00:09:30.880 --> 00:09:34.320
+print that on the screen we get the
+
+00:09:32.480 --> 00:09:36.640
+correct date if you mess this up and you
+
+00:09:34.320 --> 00:09:38.640
+put a key that does not exist in any of
+
+00:09:36.640 --> 00:09:40.240
+these arrays so for example if you put
+
+00:09:38.640 --> 00:09:41.839
+three in here instead of zero
+
+00:09:40.240 --> 00:09:43.680
+you'll get warning and now you're
+
+00:09:41.839 --> 00:09:45.600
+getting two warnings because the first
+
+00:09:43.680 --> 00:09:46.720
+warning is telling you that array key
+
+00:09:45.600 --> 00:09:48.240
+three does not exist
+
+00:09:46.720 --> 00:09:50.240
+and then second warning is telling you
+
+00:09:48.240 --> 00:09:52.480
+that you're trying to access release
+
+00:09:50.240 --> 00:09:54.399
+date on something that is not an array
+
+00:09:52.480 --> 00:09:56.160
+because when you get this error right
+
+00:09:54.399 --> 00:09:58.480
+when you're getting undefined array
+
+00:09:56.160 --> 00:09:59.920
+uh error the value of it is actually no
+
+00:09:58.480 --> 00:10:02.560
+if we've already done this
+
+00:09:59.920 --> 00:10:03.519
+you'll see that the value of it is no if
+
+00:10:02.560 --> 00:10:05.839
+you have multiple
+
+00:10:03.519 --> 00:10:07.920
+keys that are the same the last one will
+
+00:10:05.839 --> 00:10:09.200
+overwrite the others so for example if
+
+00:10:07.920 --> 00:10:12.399
+we have array
+
+00:10:09.200 --> 00:10:15.040
+and then we do print r array we see that
+
+00:10:12.399 --> 00:10:15.920
+the element at index 1 is actually baz
+
+00:10:15.040 --> 00:10:18.640
+and not bar
+
+00:10:15.920 --> 00:10:19.120
+that's because baz had the same key as
+
+00:10:18.640 --> 00:10:21.600
+bar
+
+00:10:19.120 --> 00:10:23.360
+and it overrode also the keys have to be
+
+00:10:21.600 --> 00:10:26.160
+either strings or integers
+
+00:10:23.360 --> 00:10:28.399
+though php will try to cast the keys
+
+00:10:26.160 --> 00:10:28.880
+when possible so let's change this array
+
+00:10:28.399 --> 00:10:31.040
+a bit
+
+00:10:28.880 --> 00:10:33.360
+and what's going to happen here is that
+
+00:10:31.040 --> 00:10:34.079
+there will only be one value and it will
+
+00:10:33.360 --> 00:10:36.000
+equal to d
+
+00:10:34.079 --> 00:10:37.920
+and if we refresh the page we get that
+
+00:10:36.000 --> 00:10:39.839
+one value and the key is one that's
+
+00:10:37.920 --> 00:10:43.120
+because true gets cast into one
+
+00:10:39.839 --> 00:10:45.680
+one is one and overwrites a with b then
+
+00:10:43.120 --> 00:10:48.560
+string one overrides the integer 1 with
+
+00:10:45.680 --> 00:10:50.240
+c and then 1.8 gets cast to integer and
+
+00:10:48.560 --> 00:10:52.000
+when floats get cast to integer
+
+00:10:50.240 --> 00:10:53.760
+the decimal gets removed and this also
+
+00:10:52.000 --> 00:10:56.079
+equals to 1. and therefore it
+
+00:10:53.760 --> 00:10:57.120
+overwrites everything before and the
+
+00:10:56.079 --> 00:10:58.880
+value is just d
+
+00:10:57.120 --> 00:11:00.560
+that's why we get only a single element
+
+00:10:58.880 --> 00:11:03.440
+here also nulls
+
+00:11:00.560 --> 00:11:05.360
+as keys are cast into empty strings so
+
+00:11:03.440 --> 00:11:07.680
+for example if we set this to
+
+00:11:05.360 --> 00:11:09.680
+e and we refresh this is just an empty
+
+00:11:07.680 --> 00:11:12.480
+string and then we can access that
+
+00:11:09.680 --> 00:11:14.000
+the same way echo array empty string and
+
+00:11:12.480 --> 00:11:16.640
+this will print e or
+
+00:11:14.000 --> 00:11:17.440
+we can access it echo array null and it
+
+00:11:16.640 --> 00:11:20.560
+will print e
+
+00:11:17.440 --> 00:11:22.640
+so these keys in php are not required
+
+00:11:20.560 --> 00:11:24.079
+as you saw before you could have arrays
+
+00:11:22.640 --> 00:11:26.399
+without defining keys
+
+00:11:24.079 --> 00:11:28.560
+it even allows you to only have keys on
+
+00:11:26.399 --> 00:11:30.079
+some elements when there is no key php
+
+00:11:28.560 --> 00:11:32.000
+will automatically assign the integer
+
+00:11:30.079 --> 00:11:34.240
+key which is just an increment of the
+
+00:11:32.000 --> 00:11:36.079
+largest previous integer key and if
+
+00:11:34.240 --> 00:11:38.320
+there was no previous integer key then
+
+00:11:36.079 --> 00:11:40.160
+it starts at 0 which is what we see
+
+00:11:38.320 --> 00:11:42.000
+here is happening and that's the default
+
+00:11:40.160 --> 00:11:42.560
+behavior let's change these two letters
+
+00:11:42.000 --> 00:11:44.480
+and again
+
+00:11:42.560 --> 00:11:46.560
+the indexes are automatically assigned
+
+00:11:44.480 --> 00:11:47.519
+but if we were to define a key for one
+
+00:11:46.560 --> 00:11:50.639
+of them for example
+
+00:11:47.519 --> 00:11:53.760
+define 50 here and assign it now we have
+
+00:11:50.639 --> 00:11:57.360
+0 1 50 and this is the biggest integer
+
+00:11:53.760 --> 00:11:59.040
+key so the next one will be 51 52 and so
+
+00:11:57.360 --> 00:12:00.399
+on and if you refresh the page that's
+
+00:11:59.040 --> 00:12:01.920
+exactly what's happening so it's
+
+00:12:00.399 --> 00:12:04.000
+something to be aware of when you're
+
+00:12:01.920 --> 00:12:05.600
+setting the numeric keys on only some of
+
+00:12:04.000 --> 00:12:07.360
+the elements of the array there are a
+
+00:12:05.600 --> 00:12:08.240
+few ways you could remove elements from
+
+00:12:07.360 --> 00:12:10.399
+arrays one way
+
+00:12:08.240 --> 00:12:12.240
+is by using a function called arraypop
+
+00:12:10.399 --> 00:12:14.320
+which basically just removes the last
+
+00:12:12.240 --> 00:12:14.880
+element from an array and returns it so
+
+00:12:14.320 --> 00:12:18.000
+if we did
+
+00:12:14.880 --> 00:12:20.240
+echo array pop array this would return
+
+00:12:18.000 --> 00:12:22.000
+e and remove it from the original array
+
+00:12:20.240 --> 00:12:24.800
+so if we refresh we get e
+
+00:12:22.000 --> 00:12:25.600
+and then if we print our array here we
+
+00:12:24.800 --> 00:12:27.680
+see that e
+
+00:12:25.600 --> 00:12:29.760
+is no longer there it could also remove
+
+00:12:27.680 --> 00:12:30.639
+the first element of the array by using
+
+00:12:29.760 --> 00:12:32.880
+a function called
+
+00:12:30.639 --> 00:12:35.360
+array shift which will remove the letter
+
+00:12:32.880 --> 00:12:35.760
+a from the array so if we refresh we get
+
+00:12:35.360 --> 00:12:37.920
+a
+
+00:12:35.760 --> 00:12:39.519
+and a is no longer in the array notice
+
+00:12:37.920 --> 00:12:40.079
+here that when we removed it from the
+
+00:12:39.519 --> 00:12:42.160
+beginning
+
+00:12:40.079 --> 00:12:43.760
+the array got re-indexed and we're going
+
+00:12:42.160 --> 00:12:46.079
+to talk about re-indexing next but
+
+00:12:43.760 --> 00:12:48.240
+before removing element we saw that a's
+
+00:12:46.079 --> 00:12:49.920
+index was zero so when we remove this
+
+00:12:48.240 --> 00:12:50.880
+you would think that value b would
+
+00:12:49.920 --> 00:12:52.800
+retain the
+
+00:12:50.880 --> 00:12:54.480
+index 1 but that's not what's happening
+
+00:12:52.800 --> 00:12:55.360
+when you use array shift it will
+
+00:12:54.480 --> 00:12:57.920
+re-index the
+
+00:12:55.360 --> 00:12:59.120
+array also note that there is no longer
+
+00:12:57.920 --> 00:13:01.519
+50 as the key
+
+00:12:59.120 --> 00:13:02.800
+for the c because array got re-indexed
+
+00:13:01.519 --> 00:13:05.440
+and the key of the c
+
+00:13:02.800 --> 00:13:07.519
+is 1. it will only re-index the numeric
+
+00:13:05.440 --> 00:13:08.399
+key so if you had a non-numeric key here
+
+00:13:07.519 --> 00:13:10.880
+for example
+
+00:13:08.399 --> 00:13:12.800
+fu equals to e this would not get
+
+00:13:10.880 --> 00:13:14.800
+re-indexed so if you refresh
+
+00:13:12.800 --> 00:13:16.480
+this will remain same another way of
+
+00:13:14.800 --> 00:13:18.800
+removing element from an array
+
+00:13:16.480 --> 00:13:20.639
+is by using a function called onset and
+
+00:13:18.800 --> 00:13:22.560
+you already know what onset is because
+
+00:13:20.639 --> 00:13:24.639
+we use that to destroy variables but
+
+00:13:22.560 --> 00:13:25.600
+when used on array and you specify the
+
+00:13:24.639 --> 00:13:27.279
+index it will
+
+00:13:25.600 --> 00:13:28.800
+remove that element from the array if
+
+00:13:27.279 --> 00:13:30.800
+you don't specify the index it will
+
+00:13:28.800 --> 00:13:32.160
+destroy entire array so for example if
+
+00:13:30.800 --> 00:13:34.480
+we do onset array
+
+00:13:32.160 --> 00:13:36.720
+and then print our array right after we
+
+00:13:34.480 --> 00:13:38.000
+get undefined variable array because the
+
+00:13:36.720 --> 00:13:40.000
+variable gets destroyed
+
+00:13:38.000 --> 00:13:42.959
+if we specify the key here so let's
+
+00:13:40.000 --> 00:13:43.360
+specify 50 this will remove the element
+
+00:13:42.959 --> 00:13:45.519
+c
+
+00:13:43.360 --> 00:13:47.519
+from the array and if we refresh we no
+
+00:13:45.519 --> 00:13:49.519
+longer see the element c we could also
+
+00:13:47.519 --> 00:13:51.199
+remove multiple elements by specifying
+
+00:13:49.519 --> 00:13:54.480
+multiple arguments so you could do
+
+00:13:51.199 --> 00:13:55.920
+onset array 50 and then unset array 1
+
+00:13:54.480 --> 00:13:58.480
+and this should remove
+
+00:13:55.920 --> 00:13:59.199
+c and b from the array if we refresh
+
+00:13:58.480 --> 00:14:00.800
+that works
+
+00:13:59.199 --> 00:14:02.959
+note that when you're removing elements
+
+00:14:00.800 --> 00:14:05.199
+from array using onset the array will
+
+00:14:02.959 --> 00:14:07.440
+not be re-indexed so for example if we
+
+00:14:05.199 --> 00:14:08.560
+were to remove just the second element
+
+00:14:07.440 --> 00:14:10.720
+in the array which is b
+
+00:14:08.560 --> 00:14:12.720
+the maximum integer on the key will be
+
+00:14:10.720 --> 00:14:14.800
+retained and it will now be re-indexed
+
+00:14:12.720 --> 00:14:16.959
+so if we do that and we do print r
+
+00:14:14.800 --> 00:14:20.240
+we say the first element is at zero the
+
+00:14:16.959 --> 00:14:21.920
+next one is at 50 then 51 52 and so on
+
+00:14:20.240 --> 00:14:22.639
+let me show you a better example so if
+
+00:14:21.920 --> 00:14:25.120
+we have
+
+00:14:22.639 --> 00:14:25.920
+one two and three as array elements and
+
+00:14:25.120 --> 00:14:28.800
+we remove
+
+00:14:25.920 --> 00:14:30.079
+all of them and we print the array now
+
+00:14:28.800 --> 00:14:32.480
+we have an empty array
+
+00:14:30.079 --> 00:14:33.279
+but if we were to push another element
+
+00:14:32.480 --> 00:14:35.360
+to an array
+
+00:14:33.279 --> 00:14:36.320
+using the square bracket syntax for
+
+00:14:35.360 --> 00:14:37.600
+example one
+
+00:14:36.320 --> 00:14:39.680
+you would think that this would get
+
+00:14:37.600 --> 00:14:41.519
+pushed at the zeroth index but it will
+
+00:14:39.680 --> 00:14:43.920
+actually get pushed at the third
+
+00:14:41.519 --> 00:14:46.240
+index in the array the maximum integer
+
+00:14:43.920 --> 00:14:47.839
+key is retained and the maximum integer
+
+00:14:46.240 --> 00:14:50.079
+key in this case is two
+
+00:14:47.839 --> 00:14:51.920
+and when we add another element to array
+
+00:14:50.079 --> 00:14:54.160
+the next integer key would be
+
+00:14:51.920 --> 00:14:55.920
+two plus one which is three and this is
+
+00:14:54.160 --> 00:14:58.160
+essentially same thing as setting the
+
+00:14:55.920 --> 00:14:58.800
+value to three and if we refresh we see
+
+00:14:58.160 --> 00:15:01.279
+that the key
+
+00:14:58.800 --> 00:15:03.279
+of the value one is three so let's talk
+
+00:15:01.279 --> 00:15:04.560
+about casting now let's delete all this
+
+00:15:03.279 --> 00:15:06.720
+and create a variable
+
+00:15:04.560 --> 00:15:08.880
+with some scalar value like five for
+
+00:15:06.720 --> 00:15:10.800
+example and then try to cast that to an
+
+00:15:08.880 --> 00:15:12.160
+array and this will actually turn this
+
+00:15:10.800 --> 00:15:14.160
+value into an array
+
+00:15:12.160 --> 00:15:16.160
+and this will become the first element
+
+00:15:14.160 --> 00:15:17.920
+in the array so if we refresh that we
+
+00:15:16.160 --> 00:15:19.600
+see that the value 5 is the first
+
+00:15:17.920 --> 00:15:22.000
+element if we change this to
+
+00:15:19.600 --> 00:15:24.000
+a string the same thing will happen if
+
+00:15:22.000 --> 00:15:24.720
+you're casting a null to array it will
+
+00:15:24.000 --> 00:15:26.639
+just create an
+
+00:15:24.720 --> 00:15:28.560
+empty array so if we refresh we have an
+
+00:15:26.639 --> 00:15:30.480
+empty array and before we wrap up this
+
+00:15:28.560 --> 00:15:31.680
+video i want to show you another way you
+
+00:15:30.480 --> 00:15:34.160
+could check if key
+
+00:15:31.680 --> 00:15:35.440
+exists in an array and that is by using
+
+00:15:34.160 --> 00:15:38.880
+a function called
+
+00:15:35.440 --> 00:15:40.639
+array key exists and you specify the key
+
+00:15:38.880 --> 00:15:42.320
+as the first argument and then pass the
+
+00:15:40.639 --> 00:15:43.759
+array as the second argument so let's
+
+00:15:42.320 --> 00:15:47.440
+define an array here
+
+00:15:43.759 --> 00:15:51.040
+called a equals one and b equals to null
+
+00:15:47.440 --> 00:15:52.880
+and let's do var dump array key exists a
+
+00:15:51.040 --> 00:15:55.120
+an array and this will print true
+
+00:15:52.880 --> 00:15:57.199
+because it exists and on the bottom
+
+00:15:55.120 --> 00:15:58.160
+let's also use eset and i will show you
+
+00:15:57.199 --> 00:16:00.399
+what the difference is
+
+00:15:58.160 --> 00:16:01.600
+let's do var dump and this is also true
+
+00:16:00.399 --> 00:16:04.079
+so the difference here
+
+00:16:01.600 --> 00:16:06.560
+is that array key exists will tell you
+
+00:16:04.079 --> 00:16:07.199
+if the key actually exists in the array
+
+00:16:06.560 --> 00:16:09.279
+or not
+
+00:16:07.199 --> 00:16:11.600
+while eset will tell you if the key
+
+00:16:09.279 --> 00:16:12.480
+exists and it's not null so in the case
+
+00:16:11.600 --> 00:16:16.079
+of the key
+
+00:16:12.480 --> 00:16:18.160
+b here the b's value is no if we were to
+
+00:16:16.079 --> 00:16:19.360
+check that with array key exist this
+
+00:16:18.160 --> 00:16:21.440
+would return true
+
+00:16:19.360 --> 00:16:22.639
+but if we were to check it with the eset
+
+00:16:21.440 --> 00:16:25.519
+it would actually return
+
+00:16:22.639 --> 00:16:26.320
+false because the value is no so if we
+
+00:16:25.519 --> 00:16:28.480
+refresh this
+
+00:16:26.320 --> 00:16:30.240
+we get true and we get false so it's
+
+00:16:28.480 --> 00:16:32.160
+just something to be aware of and be
+
+00:16:30.240 --> 00:16:34.079
+cautious when you're using eset but
+
+00:16:32.160 --> 00:16:36.720
+sometimes you may want to know if the
+
+00:16:34.079 --> 00:16:38.079
+key truly exists in the array whether
+
+00:16:36.720 --> 00:16:40.480
+it's null or not and
+
+00:16:38.079 --> 00:16:41.920
+in that case eset would not work and it
+
+00:16:40.480 --> 00:16:44.320
+may result in some
+
+00:16:41.920 --> 00:16:46.079
+mysterious bugs that are hard to find
+
+00:16:44.320 --> 00:16:47.519
+thank you so much for watching please
+
+00:16:46.079 --> 00:16:49.199
+give this video a thumbs up
+
+00:16:47.519 --> 00:16:50.959
+share and subscribe and i will see you
+
+00:16:49.199 --> 00:16:53.600
+on the next video where we'll talk about
+
+00:16:50.959 --> 00:16:53.600
+operators

@@ -1,0 +1,1318 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.339 --> 00:00:09.599
+in the previous video we learned about
+
+00:00:07.200 --> 00:00:11.460
+caching and redis if you haven't watched
+
+00:00:09.599 --> 00:00:13.500
+that yet I strongly recommend that you
+
+00:00:11.460 --> 00:00:16.139
+do so as it sets the foundation for
+
+00:00:13.500 --> 00:00:18.060
+today's topic rate limiting using redis
+
+00:00:16.139 --> 00:00:19.859
+rate limiting is a technique for
+
+00:00:18.060 --> 00:00:22.800
+controlling the raid at which an
+
+00:00:19.859 --> 00:00:24.660
+application or API processes requests in
+
+00:00:22.800 --> 00:00:27.359
+simple terms it's a way of controlling
+
+00:00:24.660 --> 00:00:29.820
+how often a client like a user or a
+
+00:00:27.359 --> 00:00:31.859
+specific IP address can make requests to
+
+00:00:29.820 --> 00:00:33.899
+the server it's a great way to protect
+
+00:00:31.859 --> 00:00:36.660
+your application from being overwhelmed
+
+00:00:33.899 --> 00:00:38.340
+by too many requests at once this can be
+
+00:00:36.660 --> 00:00:40.140
+especially important if you are dealing
+
+00:00:38.340 --> 00:00:42.180
+with limited resources or if you're
+
+00:00:40.140 --> 00:00:44.100
+trying to prevent denial of service
+
+00:00:42.180 --> 00:00:46.079
+attacks before we move on to the
+
+00:00:44.100 --> 00:00:48.000
+implementation I think it's important to
+
+00:00:46.079 --> 00:00:49.559
+discuss a common question whether we
+
+00:00:48.000 --> 00:00:51.780
+should Implement rate limiting for every
+
+00:00:49.559 --> 00:00:54.719
+single request or not the short answer
+
+00:00:51.780 --> 00:00:56.640
+to that is it depends rate limiting is
+
+00:00:54.719 --> 00:00:58.680
+important but it may not always be the
+
+00:00:56.640 --> 00:01:00.420
+best fit for every situation you don't
+
+00:00:58.680 --> 00:01:02.460
+need to rate limit every single request
+
+00:01:00.420 --> 00:01:04.260
+instead you should focus on the parts of
+
+00:01:02.460 --> 00:01:06.900
+your application that are resource
+
+00:01:04.260 --> 00:01:08.460
+intensive or sensitive to abuse resource
+
+00:01:06.900 --> 00:01:10.500
+intensive routes are the ones that
+
+00:01:08.460 --> 00:01:12.659
+perform complex operations that may
+
+00:01:10.500 --> 00:01:15.119
+involve complex database queries heavy
+
+00:01:12.659 --> 00:01:17.220
+computations and so on routes that are
+
+00:01:15.119 --> 00:01:19.920
+sensitive to abuse are ones that if
+
+00:01:17.220 --> 00:01:22.500
+misused could lead to harmful outcomes
+
+00:01:19.920 --> 00:01:24.119
+like spamming or security breaches for
+
+00:01:22.500 --> 00:01:26.340
+example login routes or account
+
+00:01:24.119 --> 00:01:28.920
+registration and password reset routes
+
+00:01:26.340 --> 00:01:30.840
+and so on please note to also keep in
+
+00:01:28.920 --> 00:01:32.820
+mind the legitimate users of your
+
+00:01:30.840 --> 00:01:35.280
+application if a user encounters rate
+
+00:01:32.820 --> 00:01:37.500
+limiting errors during normal usage it
+
+00:01:35.280 --> 00:01:39.960
+could lead to a negative user experience
+
+00:01:37.500 --> 00:01:41.939
+so there should always be a balance you
+
+00:01:39.960 --> 00:01:45.420
+want to prevent misuse but at the same
+
+00:01:41.939 --> 00:01:47.280
+time you want to avoid bad ux alright so
+
+00:01:45.420 --> 00:01:49.740
+enough talking let's Implement a simple
+
+00:01:47.280 --> 00:01:51.659
+rate limiter using redis first let's
+
+00:01:49.740 --> 00:01:53.579
+create a new middleware called rate
+
+00:01:51.659 --> 00:01:55.680
+limit middleware so we'll open the
+
+00:01:53.579 --> 00:01:58.500
+middleware directory let's create a new
+
+00:01:55.680 --> 00:02:01.140
+class here called rate limit middleware
+
+00:01:58.500 --> 00:02:03.119
+this needs to implement the middleware
+
+00:02:01.140 --> 00:02:06.060
+interface so we'll do implements
+
+00:02:03.119 --> 00:02:08.520
+middleware interface let's to implement
+
+00:02:06.060 --> 00:02:10.860
+the method now within this method we
+
+00:02:08.520 --> 00:02:13.319
+basically need to obtain the client or
+
+00:02:10.860 --> 00:02:15.540
+user IP address and store it in Cache
+
+00:02:13.319 --> 00:02:17.520
+with incremental value so every time we
+
+00:02:15.540 --> 00:02:19.680
+get a request we basically increment the
+
+00:02:17.520 --> 00:02:21.840
+number by one for that IP address if
+
+00:02:19.680 --> 00:02:24.000
+request is coming from the same IP then
+
+00:02:21.840 --> 00:02:26.700
+we can have a check to see if the number
+
+00:02:24.000 --> 00:02:29.099
+of total requests stored in cash for the
+
+00:02:26.700 --> 00:02:31.319
+user's IP address is greater than some
+
+00:02:29.099 --> 00:02:33.660
+threshold and if it is then we'll throw
+
+00:02:31.319 --> 00:02:36.420
+an exception or return an empty response
+
+00:02:33.660 --> 00:02:38.520
+with some status code like 429 so let's
+
+00:02:36.420 --> 00:02:41.459
+do that we're going to obtain the client
+
+00:02:38.520 --> 00:02:43.920
+IP address from the server parameters
+
+00:02:41.459 --> 00:02:48.300
+using the remote address option so we'll
+
+00:02:43.920 --> 00:02:51.120
+do client IP equals request get server
+
+00:02:48.300 --> 00:02:53.760
+params remote address then let's create
+
+00:02:51.120 --> 00:02:57.000
+a cache key and store it within the
+
+00:02:53.760 --> 00:03:00.120
+redis cache so we'll do cache key equals
+
+00:02:57.000 --> 00:03:02.879
+rate underscore limit underscore and
+
+00:03:00.120 --> 00:03:04.920
+concatenate it with client IP then we
+
+00:03:02.879 --> 00:03:07.440
+need the redis cache so let's inject
+
+00:03:04.920 --> 00:03:11.760
+that that in the Constructor we'll do
+
+00:03:07.440 --> 00:03:16.200
+private read-only cache interface cache
+
+00:03:11.760 --> 00:03:18.480
+and we'll do this cache set cache key we
+
+00:03:16.200 --> 00:03:20.400
+need to increment a count of number of
+
+00:03:18.480 --> 00:03:22.739
+requests so we'll assume that we are
+
+00:03:20.400 --> 00:03:25.080
+storing number of requests count in some
+
+00:03:22.739 --> 00:03:27.120
+variable called requests and we'll
+
+00:03:25.080 --> 00:03:29.760
+increment it by just adding one to it
+
+00:03:27.120 --> 00:03:32.280
+and we'll store this for maybe 60
+
+00:03:29.760 --> 00:03:34.739
+seconds or one minute for now what this
+
+00:03:32.280 --> 00:03:37.379
+variable is it's actually the value that
+
+00:03:34.739 --> 00:03:39.480
+was saved in the cache beforehand so
+
+00:03:37.379 --> 00:03:41.700
+it's essentially the value that we're
+
+00:03:39.480 --> 00:03:43.860
+going to get from the cache using the
+
+00:03:41.700 --> 00:03:49.140
+same cache key so we'll do something
+
+00:03:43.860 --> 00:03:51.840
+like requests equals this cache get cash
+
+00:03:49.140 --> 00:03:54.120
+key and this is going to be our number
+
+00:03:51.840 --> 00:03:56.280
+of requests because if we're storing it
+
+00:03:54.120 --> 00:03:58.860
+in here the next request that comes in
+
+00:03:56.280 --> 00:04:01.140
+we get that number of requests and we
+
+00:03:58.860 --> 00:04:02.879
+increment it we can cast this to an
+
+00:04:01.140 --> 00:04:05.099
+integer so if there is nothing set
+
+00:04:02.879 --> 00:04:07.620
+initially this will be zero and will
+
+00:04:05.099 --> 00:04:10.319
+incremented to one now in here we need
+
+00:04:07.620 --> 00:04:12.480
+to have some kind of check to see if the
+
+00:04:10.319 --> 00:04:15.000
+number of requests has crossed a set
+
+00:04:12.480 --> 00:04:17.160
+threshold so after we get the number of
+
+00:04:15.000 --> 00:04:19.079
+requests from the cache and before we
+
+00:04:17.160 --> 00:04:21.299
+set it to the cache before we do the
+
+00:04:19.079 --> 00:04:23.520
+increment we can do something like if
+
+00:04:21.299 --> 00:04:25.680
+number of requests is greater than some
+
+00:04:23.520 --> 00:04:28.620
+kind of threshold maybe we'll do three
+
+00:04:25.680 --> 00:04:32.040
+then return an empty response so we'll
+
+00:04:28.620 --> 00:04:33.660
+do return this response Factory which
+
+00:04:32.040 --> 00:04:37.919
+we're going to inject in the Constructor
+
+00:04:33.660 --> 00:04:39.720
+in just a moment create response 429 is
+
+00:04:37.919 --> 00:04:43.380
+the status we'll use and the message
+
+00:04:39.720 --> 00:04:45.900
+will be too many requests now let's
+
+00:04:43.380 --> 00:04:48.540
+inject the response Factory interface so
+
+00:04:45.900 --> 00:04:51.120
+we'll do private read-only response
+
+00:04:48.540 --> 00:04:53.220
+Factory interface response Factory
+
+00:04:51.120 --> 00:04:56.639
+alright now we can add this middleware
+
+00:04:53.220 --> 00:04:57.800
+to the login route in our web.php so
+
+00:04:56.639 --> 00:05:00.300
+let's open
+
+00:04:57.800 --> 00:05:02.880
+web.php we're going to add the rate
+
+00:05:00.300 --> 00:05:04.320
+limiting to the post request to slash
+
+00:05:02.880 --> 00:05:06.720
+login because that's what actually
+
+00:05:04.320 --> 00:05:08.040
+triggers the logo again right so we'll
+
+00:05:06.720 --> 00:05:11.460
+do add
+
+00:05:08.040 --> 00:05:13.680
+rate limit middleware and before we test
+
+00:05:11.460 --> 00:05:15.740
+this out we need to add the return
+
+00:05:13.680 --> 00:05:19.440
+statement here so we'll do return
+
+00:05:15.740 --> 00:05:21.720
+Handler handle request now let's open
+
+00:05:19.440 --> 00:05:23.460
+the browser let's open the dev tools
+
+00:05:21.720 --> 00:05:25.320
+let's try to log in with invalid
+
+00:05:23.460 --> 00:05:27.419
+credentials we're getting the proper
+
+00:05:25.320 --> 00:05:29.639
+validation error let's try a few more
+
+00:05:27.419 --> 00:05:32.160
+times because our threshold is set to
+
+00:05:29.639 --> 00:05:33.900
+greater than 3 and as you can see after
+
+00:05:32.160 --> 00:05:37.020
+a few more tries instead of the
+
+00:05:33.900 --> 00:05:39.600
+validation error we're getting the 429
+
+00:05:37.020 --> 00:05:41.400
+status code too many attempts we don't
+
+00:05:39.600 --> 00:05:43.500
+have handling in the front end for such
+
+00:05:41.400 --> 00:05:45.780
+status which is why the error message is
+
+00:05:43.500 --> 00:05:48.360
+gone but this means that our very basic
+
+00:05:45.780 --> 00:05:50.160
+rate limiter works now of course the
+
+00:05:48.360 --> 00:05:52.380
+expiration as well as the threshold
+
+00:05:50.160 --> 00:05:54.240
+depends on your implementation and your
+
+00:05:52.380 --> 00:05:56.100
+application you might decide to set it
+
+00:05:54.240 --> 00:05:59.220
+to an hour instead of a minute and you
+
+00:05:56.100 --> 00:06:00.960
+might increase the threshold to 100 or
+
+00:05:59.220 --> 00:06:03.000
+something like that you might also have
+
+00:06:00.960 --> 00:06:05.400
+more complex requirements to only rate
+
+00:06:03.000 --> 00:06:07.740
+limit in a given window or intervals
+
+00:06:05.400 --> 00:06:09.960
+this implementation is very naive I just
+
+00:06:07.740 --> 00:06:12.240
+showed it to you so that you are aware
+
+00:06:09.960 --> 00:06:14.220
+how it works on the basic level we'll
+
+00:06:12.240 --> 00:06:16.560
+actually use a package that is more
+
+00:06:14.220 --> 00:06:18.960
+robust from Symphony called Symphony
+
+00:06:16.560 --> 00:06:20.940
+rate limiter before we replace this with
+
+00:06:18.960 --> 00:06:23.639
+Symphony rate limiter we should work on
+
+00:06:20.940 --> 00:06:25.560
+the client IEP variable in here in our
+
+00:06:23.639 --> 00:06:28.080
+current approach we are fetching the IP
+
+00:06:25.560 --> 00:06:29.759
+address using this server variable on
+
+00:06:28.080 --> 00:06:31.979
+the surface this seems straightforward
+
+00:06:29.759 --> 00:06:34.259
+enough and works as expected but what
+
+00:06:31.979 --> 00:06:36.479
+happens when there is a proxy or a load
+
+00:06:34.259 --> 00:06:38.940
+balancer involved in that scenario
+
+00:06:36.479 --> 00:06:40.740
+remote address will only give us the IP
+
+00:06:38.940 --> 00:06:42.720
+address of the proxy or the load
+
+00:06:40.740 --> 00:06:44.759
+balancer there are a few steps involved
+
+00:06:42.720 --> 00:06:46.620
+in getting the IP address properly and
+
+00:06:44.759 --> 00:06:48.600
+I've implemented a method behind the
+
+00:06:46.620 --> 00:06:51.180
+scenes which I'll explain what it does
+
+00:06:48.600 --> 00:06:54.240
+the method is within the request service
+
+00:06:51.180 --> 00:06:57.120
+class so if we scroll down here we have
+
+00:06:54.240 --> 00:06:59.580
+this get client IP method it expects the
+
+00:06:57.120 --> 00:07:03.240
+request object and the list of trusted
+
+00:06:59.580 --> 00:07:05.160
+proxies HTTP X forwarded 4 is a header
+
+00:07:03.240 --> 00:07:07.380
+that could contain the original client's
+
+00:07:05.160 --> 00:07:10.259
+IP address and it is usually used by
+
+00:07:07.380 --> 00:07:13.259
+proxies to pass the original Ip that
+
+00:07:10.259 --> 00:07:15.660
+being said though HTTP X forwarded 4 can
+
+00:07:13.259 --> 00:07:17.639
+easily be manipulated by the client a
+
+00:07:15.660 --> 00:07:19.740
+malicious client can set this header to
+
+00:07:17.639 --> 00:07:22.020
+any value they want in an attempt to
+
+00:07:19.740 --> 00:07:25.259
+spoof their IP address that's why we
+
+00:07:22.020 --> 00:07:27.900
+can't trust HTTP X forwarded 4 directly
+
+00:07:25.259 --> 00:07:30.120
+we only consider it if the request comes
+
+00:07:27.900 --> 00:07:32.280
+from a known trusted proxy so that's
+
+00:07:30.120 --> 00:07:34.259
+what this first step does here we first
+
+00:07:32.280 --> 00:07:36.900
+check if the remote address is in the
+
+00:07:34.259 --> 00:07:39.300
+list of trusted proxies if it is and the
+
+00:07:36.900 --> 00:07:41.220
+HTTP forwarded 4 is set then we'll
+
+00:07:39.300 --> 00:07:43.740
+return that this header can have
+
+00:07:41.220 --> 00:07:45.780
+multiple addresses in that case we
+
+00:07:43.740 --> 00:07:48.060
+simply take the first one as the
+
+00:07:45.780 --> 00:07:50.699
+original sender and return it right here
+
+00:07:48.060 --> 00:07:53.340
+if we can't trust the proxy or if there
+
+00:07:50.699 --> 00:07:55.680
+is no HTTP X forwarded for header we
+
+00:07:53.340 --> 00:07:57.539
+fall back to the remote address now this
+
+00:07:55.680 --> 00:07:59.520
+may not be the best implementation out
+
+00:07:57.539 --> 00:08:01.380
+there but it's good enough for our use
+
+00:07:59.520 --> 00:08:03.120
+case popular Frameworks have this
+
+00:08:01.380 --> 00:08:05.340
+already built in so you won't have to
+
+00:08:03.120 --> 00:08:06.960
+worry about implementing it yourself so
+
+00:08:05.340 --> 00:08:09.060
+what we're gonna do is that we're going
+
+00:08:06.960 --> 00:08:10.979
+to inject the request service in here
+
+00:08:09.060 --> 00:08:13.199
+and we're going to call that method to
+
+00:08:10.979 --> 00:08:16.680
+get the client IP so we'll do private
+
+00:08:13.199 --> 00:08:19.319
+read-only request service request
+
+00:08:16.680 --> 00:08:22.080
+service let's format the code and we'll
+
+00:08:19.319 --> 00:08:25.740
+replace this with this request service
+
+00:08:22.080 --> 00:08:28.259
+get client IP and pass the request and
+
+00:08:25.740 --> 00:08:30.599
+we also need to pass trusted proxies
+
+00:08:28.259 --> 00:08:32.940
+array now I don't have any trusted
+
+00:08:30.599 --> 00:08:34.560
+proxies already defined yet but this is
+
+00:08:32.940 --> 00:08:36.419
+something that can come from the
+
+00:08:34.560 --> 00:08:40.740
+configuration so we can do something
+
+00:08:36.419 --> 00:08:43.080
+like private read-only config config and
+
+00:08:40.740 --> 00:08:45.420
+we can store the trusted proxies in our
+
+00:08:43.080 --> 00:08:50.760
+configuration file so we can do this
+
+00:08:45.420 --> 00:08:53.700
+config get trusted proxies let's open up
+
+00:08:50.760 --> 00:08:57.839
+that PHP scroll down and in here we'll
+
+00:08:53.700 --> 00:09:00.060
+add trusted proxies entry and we'll set
+
+00:08:57.839 --> 00:09:02.339
+it to empty array for now alright so
+
+00:09:00.060 --> 00:09:04.860
+let's move on to replacing our simple
+
+00:09:02.339 --> 00:09:07.260
+rate limiter with Symphonies package
+
+00:09:04.860 --> 00:09:09.360
+Symphony rate limiter implements a few
+
+00:09:07.260 --> 00:09:11.160
+common policies you can have fixed
+
+00:09:09.360 --> 00:09:13.440
+window rate limiter sliding window rate
+
+00:09:11.160 --> 00:09:15.720
+limiter and token bucket rate limiter
+
+00:09:13.440 --> 00:09:17.820
+we're going to be using the fixed window
+
+00:09:15.720 --> 00:09:19.920
+rate limiter which is the simplest one
+
+00:09:17.820 --> 00:09:22.080
+and is basically setting up limits for a
+
+00:09:19.920 --> 00:09:24.000
+given time interval like 100 requests
+
+00:09:22.080 --> 00:09:26.160
+per minute or five login attempts every
+
+00:09:24.000 --> 00:09:28.019
+10 minutes and so on you can check the
+
+00:09:26.160 --> 00:09:29.760
+documentation for more information on
+
+00:09:28.019 --> 00:09:31.620
+these policies to better decide which
+
+00:09:29.760 --> 00:09:33.360
+rate limiting policy fits your
+
+00:09:31.620 --> 00:09:35.640
+application I've already added the
+
+00:09:33.360 --> 00:09:38.160
+symphony rate limiter as a dependency to
+
+00:09:35.640 --> 00:09:40.800
+our composer Json so make sure to add it
+
+00:09:38.160 --> 00:09:43.200
+to your end and run composer install if
+
+00:09:40.800 --> 00:09:45.839
+you're following along so let's open our
+
+00:09:43.200 --> 00:09:48.240
+rate limiter middleware and let's inject
+
+00:09:45.839 --> 00:09:52.019
+the rate limit factor in here so we'll
+
+00:09:48.240 --> 00:09:54.480
+do private read-only rate limit Factory
+
+00:09:52.019 --> 00:09:57.300
+then within the process method we're
+
+00:09:54.480 --> 00:09:59.160
+going to create the limiter object by
+
+00:09:57.300 --> 00:10:02.220
+calling the create method on that
+
+00:09:59.160 --> 00:10:05.160
+factory so we'll do limiter equals this
+
+00:10:02.220 --> 00:10:07.560
+rate limiter Factory create and we need
+
+00:10:05.160 --> 00:10:10.380
+to pass the key as an argument which in
+
+00:10:07.560 --> 00:10:12.839
+our our case is the client IP so let's
+
+00:10:10.380 --> 00:10:14.279
+pass the client IEP then in here we're
+
+00:10:12.839 --> 00:10:16.200
+going to get rid of the number of
+
+00:10:14.279 --> 00:10:17.940
+requests variable because we don't need
+
+00:10:16.200 --> 00:10:20.160
+it and instead we're going to call
+
+00:10:17.940 --> 00:10:22.500
+within the if conditional consume method
+
+00:10:20.160 --> 00:10:24.660
+on the limiter object which basically
+
+00:10:22.500 --> 00:10:27.120
+consumes the number of tries or number
+
+00:10:24.660 --> 00:10:28.860
+of Tokens The Token essentially can be
+
+00:10:27.120 --> 00:10:31.260
+considered as a request so we're
+
+00:10:28.860 --> 00:10:33.000
+consuming a single request if you wanted
+
+00:10:31.260 --> 00:10:35.040
+to consume more than one request you
+
+00:10:33.000 --> 00:10:37.620
+could do that but in this specific
+
+00:10:35.040 --> 00:10:39.839
+scenario we're consuming one request
+
+00:10:37.620 --> 00:10:42.300
+then this method returns rate limit
+
+00:10:39.839 --> 00:10:45.300
+object and on that we can call a method
+
+00:10:42.300 --> 00:10:47.959
+called is accepted to check if we've
+
+00:10:45.300 --> 00:10:51.360
+reached the limit or not so we can do
+
+00:10:47.959 --> 00:10:53.579
+equals false so if it's not accepted
+
+00:10:51.360 --> 00:10:56.760
+then we'll return an empty response with
+
+00:10:53.579 --> 00:11:00.000
+429 status code so let's open the
+
+00:10:56.760 --> 00:11:03.720
+container bindings scroll down we'll do
+
+00:11:00.000 --> 00:11:06.240
+rate limiter Factory and in here we're
+
+00:11:03.720 --> 00:11:08.399
+just going to return a new object of
+
+00:11:06.240 --> 00:11:11.820
+that array limiter Factory so the return
+
+00:11:08.399 --> 00:11:14.399
+new rate limiter Factory and this class
+
+00:11:11.820 --> 00:11:16.500
+expects the config as the first argument
+
+00:11:14.399 --> 00:11:19.079
+and the storage as the second argument
+
+00:11:16.500 --> 00:11:21.420
+we can use redis as our storage so let's
+
+00:11:19.079 --> 00:11:24.180
+create the cache storage object that we
+
+00:11:21.420 --> 00:11:26.339
+can pass here and cache storage expects
+
+00:11:24.180 --> 00:11:28.500
+cash item pull interface object as an
+
+00:11:26.339 --> 00:11:31.140
+argument which is basically the adapter
+
+00:11:28.500 --> 00:11:33.060
+our redis adapter class here implements
+
+00:11:31.140 --> 00:11:35.940
+that interface so essentially we could
+
+00:11:33.060 --> 00:11:38.279
+pass that redis adapter instance as an
+
+00:11:35.940 --> 00:11:40.380
+argument right here there's a typo here
+
+00:11:38.279 --> 00:11:42.779
+this should be storage and we can pass
+
+00:11:40.380 --> 00:11:44.640
+that storage as the second argument and
+
+00:11:42.779 --> 00:11:46.740
+we do need some kind of configuration
+
+00:11:44.640 --> 00:11:49.200
+array which we'll talk about in a minute
+
+00:11:46.740 --> 00:11:51.839
+now I want to avoid recreating the redis
+
+00:11:49.200 --> 00:11:53.760
+adapter class within this entry as well
+
+00:11:51.839 --> 00:11:56.579
+so why don't we instead add another
+
+00:11:53.760 --> 00:12:00.000
+entry for the redis adapter so we'll do
+
+00:11:56.579 --> 00:12:02.760
+something like redis adapter and this is
+
+00:12:00.000 --> 00:12:05.700
+going to return essentially this part
+
+00:12:02.760 --> 00:12:08.279
+right here so we'll take that let's do
+
+00:12:05.700 --> 00:12:11.459
+return and we need the radius instance
+
+00:12:08.279 --> 00:12:14.459
+so we'll take this put it in here we
+
+00:12:11.459 --> 00:12:16.260
+need to inject the config and this will
+
+00:12:14.459 --> 00:12:18.540
+become simpler now because instead of
+
+00:12:16.260 --> 00:12:22.260
+injecting config we'll just inject redis
+
+00:12:18.540 --> 00:12:24.360
+adapter and pass that in this way we can
+
+00:12:22.260 --> 00:12:27.000
+actually simplify this to an arrow
+
+00:12:24.360 --> 00:12:29.640
+function so we'll do it this way change
+
+00:12:27.000 --> 00:12:31.079
+that to FN and I think that's good
+
+00:12:29.640 --> 00:12:32.640
+enough well of course you could use
+
+00:12:31.079 --> 00:12:34.380
+interfaces but for the sake of
+
+00:12:32.640 --> 00:12:36.660
+Simplicity I'm just going to stick with
+
+00:12:34.380 --> 00:12:39.060
+the concrete class now we should be able
+
+00:12:36.660 --> 00:12:41.640
+to inject the redis adapter within here
+
+00:12:39.060 --> 00:12:44.820
+as well and pass that as an argument
+
+00:12:41.640 --> 00:12:46.680
+let's import the classes and I think we
+
+00:12:44.820 --> 00:12:47.880
+should be good to go now there is one
+
+00:12:46.680 --> 00:12:49.980
+more thing that we need to configure
+
+00:12:47.880 --> 00:12:52.019
+here and that is the configuration array
+
+00:12:49.980 --> 00:12:54.420
+for the rate limiter Factory we need to
+
+00:12:52.019 --> 00:12:57.060
+set the ID option we'll set this to
+
+00:12:54.420 --> 00:13:00.120
+default for now then we need to set the
+
+00:12:57.060 --> 00:13:02.639
+policy so for policy we're going to use
+
+00:13:00.120 --> 00:13:04.740
+fixed window and we need to set the
+
+00:13:02.639 --> 00:13:07.019
+interval for Interval we're going to set
+
+00:13:04.740 --> 00:13:10.500
+it to one minute so we'll do interval
+
+00:13:07.019 --> 00:13:13.139
+equals one minute and the limit is going
+
+00:13:10.500 --> 00:13:15.420
+to be three so we'll do limit equals
+
+00:13:13.139 --> 00:13:17.519
+three all right so let's test this out
+
+00:13:15.420 --> 00:13:19.380
+I'm going to format the code in here
+
+00:13:17.519 --> 00:13:22.440
+let's go back to the browser let's show
+
+00:13:19.380 --> 00:13:24.480
+try to log in again so we're getting 422
+
+00:13:22.440 --> 00:13:28.440
+on the first try on the second time
+
+00:13:24.480 --> 00:13:30.540
+again 422 on the third time again for 22
+
+00:13:28.440 --> 00:13:33.600
+but on the fourth time now we choose the
+
+00:13:30.540 --> 00:13:36.480
+fail with 429 and sure enough it does
+
+00:13:33.600 --> 00:13:38.339
+Let's uh now add the same middleware to
+
+00:13:36.480 --> 00:13:41.100
+some of the other routes so let's go
+
+00:13:38.339 --> 00:13:43.980
+back to the code let's open web.php
+
+00:13:41.100 --> 00:13:46.740
+we're going to import that and let's add
+
+00:13:43.980 --> 00:13:49.680
+this middleware to maybe post register
+
+00:13:46.740 --> 00:13:52.019
+route we can also add it to the post 2
+
+00:13:49.680 --> 00:13:54.540
+factor and we can also add it to the
+
+00:13:52.019 --> 00:13:57.300
+forgot password Handler post request
+
+00:13:54.540 --> 00:13:59.279
+right here and also to the actual
+
+00:13:57.300 --> 00:14:01.800
+password reset action maybe we could
+
+00:13:59.279 --> 00:14:04.260
+also add it to the verify route and here
+
+00:14:01.800 --> 00:14:06.959
+when we are resending the verification
+
+00:14:04.260 --> 00:14:09.120
+email and I think that's about it now
+
+00:14:06.959 --> 00:14:11.160
+one issue that we are going to have here
+
+00:14:09.120 --> 00:14:13.740
+is that we're using the same rate
+
+00:14:11.160 --> 00:14:16.380
+limiter for all of these routes we can
+
+00:14:13.740 --> 00:14:19.320
+append some kind of string key in our
+
+00:14:16.380 --> 00:14:21.240
+middleware here to the client IP based
+
+00:14:19.320 --> 00:14:22.980
+basically the way it works right now is
+
+00:14:21.240 --> 00:14:26.579
+that if we reach a rate limit on the
+
+00:14:22.980 --> 00:14:29.100
+login page when I try to log in then if
+
+00:14:26.579 --> 00:14:31.260
+I try to register it's going to have
+
+00:14:29.100 --> 00:14:33.720
+that same rate limit applied so for
+
+00:14:31.260 --> 00:14:36.120
+example if I open the browser and try to
+
+00:14:33.720 --> 00:14:38.160
+log in we're getting 422 because one
+
+00:14:36.120 --> 00:14:41.880
+minute has passed so let's try to log in
+
+00:14:38.160 --> 00:14:44.519
+again we hit the 429 status code now
+
+00:14:41.880 --> 00:14:46.260
+let's try to go to the register or
+
+00:14:44.519 --> 00:14:48.779
+forgot password let's do the forgot
+
+00:14:46.260 --> 00:14:50.760
+password we'll enter the email and if we
+
+00:14:48.779 --> 00:14:53.579
+click continue we see that we'll keep on
+
+00:14:50.760 --> 00:14:56.760
+getting 429 even though this is the
+
+00:14:53.579 --> 00:14:58.500
+first request to this route so ideally
+
+00:14:56.760 --> 00:15:00.779
+what we should do is that we should
+
+00:14:58.500 --> 00:15:03.120
+apply the rate limiting to specific
+
+00:15:00.779 --> 00:15:06.000
+routes so the rate limiting to the login
+
+00:15:03.120 --> 00:15:08.579
+route should not have effect to the rate
+
+00:15:06.000 --> 00:15:10.680
+limiting of this route and so on so
+
+00:15:08.579 --> 00:15:13.380
+let's go back to the code and what we
+
+00:15:10.680 --> 00:15:16.320
+can do is that we can maybe append the
+
+00:15:13.380 --> 00:15:18.660
+route name to the client IP address that
+
+00:15:16.320 --> 00:15:20.699
+way it will sort of be unique per route
+
+00:15:18.660 --> 00:15:22.560
+so first thing that we need to do is
+
+00:15:20.699 --> 00:15:24.720
+that we need to define the names to
+
+00:15:22.560 --> 00:15:27.440
+these routes so let's add a name here
+
+00:15:24.720 --> 00:15:31.079
+the verify name will be resend
+
+00:15:27.440 --> 00:15:34.500
+verification we need to add the name to
+
+00:15:31.079 --> 00:15:37.019
+this this is going to be log in let's
+
+00:15:34.500 --> 00:15:40.199
+add it to the register this will be
+
+00:15:37.019 --> 00:15:43.560
+register then we need to add it to this
+
+00:15:40.199 --> 00:15:45.480
+this is going to be two-factor login we
+
+00:15:43.560 --> 00:15:48.680
+also need it for the password reset so
+
+00:15:45.480 --> 00:15:53.279
+let's set it here handle forgot password
+
+00:15:48.680 --> 00:15:55.680
+and this will be reset password great
+
+00:15:53.279 --> 00:15:58.260
+now let's go back to the middleware and
+
+00:15:55.680 --> 00:16:00.420
+in here we need to access the route name
+
+00:15:58.260 --> 00:16:02.880
+so that we can concatenate it with the
+
+00:16:00.420 --> 00:16:04.920
+client IP now to do that we can use the
+
+00:16:02.880 --> 00:16:07.320
+route context class from the slim PHP
+
+00:16:04.920 --> 00:16:09.180
+framework to get the route context from
+
+00:16:07.320 --> 00:16:11.699
+the request and then get the route and
+
+00:16:09.180 --> 00:16:14.639
+its name from that object so we can do
+
+00:16:11.699 --> 00:16:18.720
+something like route context equals
+
+00:16:14.639 --> 00:16:21.420
+route context from request request and
+
+00:16:18.720 --> 00:16:24.120
+then we can and get the route using the
+
+00:16:21.420 --> 00:16:25.980
+route context so we'll do get row and
+
+00:16:24.120 --> 00:16:28.260
+then we can get the route name and
+
+00:16:25.980 --> 00:16:31.440
+concatenate it with the client IP in
+
+00:16:28.260 --> 00:16:33.839
+here so we'll do route get name and
+
+00:16:31.440 --> 00:16:36.180
+concatenate it with the client IP let's
+
+00:16:33.839 --> 00:16:38.759
+format the code and let's try to test
+
+00:16:36.180 --> 00:16:40.980
+this out let's open the browser let's go
+
+00:16:38.759 --> 00:16:43.860
+back to login we're going to log in with
+
+00:16:40.980 --> 00:16:47.519
+invalid credentials again one time two
+
+00:16:43.860 --> 00:16:49.920
+three four we hit the rate limit let's
+
+00:16:47.519 --> 00:16:52.320
+try to do the forgot password now click
+
+00:16:49.920 --> 00:16:55.500
+continue and as you can see we're not
+
+00:16:52.320 --> 00:16:58.019
+getting 429 on this route even though we
+
+00:16:55.500 --> 00:16:59.759
+are really limited to login alright as I
+
+00:16:58.019 --> 00:17:02.220
+mentioned before you should configure
+
+00:16:59.759 --> 00:17:05.040
+this based on your needs this probably
+
+00:17:02.220 --> 00:17:07.439
+will be set to maybe something higher or
+
+00:17:05.040 --> 00:17:09.120
+lower and the limit probably should be
+
+00:17:07.439 --> 00:17:12.120
+more than three you don't want to limit
+
+00:17:09.120 --> 00:17:14.579
+your users uh login attempts or you know
+
+00:17:12.120 --> 00:17:16.620
+register attempts to three maybe you can
+
+00:17:14.579 --> 00:17:18.780
+do like 100 requests per minute or
+
+00:17:16.620 --> 00:17:21.660
+something like that but again that it
+
+00:17:18.780 --> 00:17:23.520
+depends on your application needs and
+
+00:17:21.660 --> 00:17:25.679
+you should figure that out on your own
+
+00:17:23.520 --> 00:17:27.240
+so with that I think we're done with
+
+00:17:25.679 --> 00:17:29.520
+this lesson in the last lesson you
+
+00:17:27.240 --> 00:17:31.320
+learned basics of caching redis you saw
+
+00:17:29.520 --> 00:17:32.880
+some examples on where you could cache
+
+00:17:31.320 --> 00:17:35.520
+and in this lesson you learned another
+
+00:17:32.880 --> 00:17:37.860
+use case of redis cache by using it as a
+
+00:17:35.520 --> 00:17:39.360
+storage to add rate limiting so thank
+
+00:17:37.860 --> 00:17:41.100
+you so much for watching hit the like
+
+00:17:39.360 --> 00:17:42.660
+button if you enjoyed it and subscribe
+
+00:17:41.100 --> 00:17:47.179
+to the channel if you haven't already
+
+00:17:42.660 --> 00:17:47.179
+done so until next time happy coding

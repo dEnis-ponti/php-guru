@@ -1,0 +1,1066 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:03.240
+foreign
+
+00:00:05.279 --> 00:00:10.679
+let's continue with our file upload and
+
+00:00:08.160 --> 00:00:12.780
+work on the ability to download the
+
+00:00:10.679 --> 00:00:14.580
+files before we do that I want to
+
+00:00:12.780 --> 00:00:16.560
+mention that in the last video we
+
+00:00:14.580 --> 00:00:18.840
+introduced the bug towards the end of
+
+00:00:16.560 --> 00:00:21.359
+the video where we did the refactoring
+
+00:00:18.840 --> 00:00:23.699
+to use the fly system to detect the mime
+
+00:00:21.359 --> 00:00:25.980
+type this caused an issue where if you
+
+00:00:23.699 --> 00:00:28.199
+try to upload a file it would upload it
+
+00:00:25.980 --> 00:00:30.539
+as an empty file and I'll show that to
+
+00:00:28.199 --> 00:00:32.640
+you right now so if we go to the page
+
+00:00:30.539 --> 00:00:34.140
+here and you might notice this new UI
+
+00:00:32.640 --> 00:00:36.600
+here I'll talk about that in a minute
+
+00:00:34.140 --> 00:00:39.420
+but if I try to upload the receipt here
+
+00:00:36.600 --> 00:00:42.540
+we see that the upload works and then if
+
+00:00:39.420 --> 00:00:45.000
+we go and open the storage and try to
+
+00:00:42.540 --> 00:00:46.800
+open the file that was just uploaded and
+
+00:00:45.000 --> 00:00:49.500
+this is the file that was just uploaded
+
+00:00:46.800 --> 00:00:51.719
+if we try to open this file we see that
+
+00:00:49.500 --> 00:00:53.879
+it's an empty file and the reason this
+
+00:00:51.719 --> 00:00:56.100
+is happening is because within the
+
+00:00:53.879 --> 00:00:58.260
+request validator here we're opening the
+
+00:00:56.100 --> 00:01:00.780
+stream and we're getting the contents
+
+00:00:58.260 --> 00:01:02.280
+which essentially puts the pointer at
+
+00:01:00.780 --> 00:01:04.559
+the end of the file because we're
+
+00:01:02.280 --> 00:01:06.420
+getting all the contents of the file and
+
+00:01:04.559 --> 00:01:08.340
+then within the controller when we
+
+00:01:06.420 --> 00:01:10.320
+actually do the upload we are again
+
+00:01:08.340 --> 00:01:12.780
+reading the stream and we're trying to
+
+00:01:10.320 --> 00:01:15.360
+get the contents again but at that point
+
+00:01:12.780 --> 00:01:17.939
+there is no more content to read from
+
+00:01:15.360 --> 00:01:20.340
+the stream and therefore it's blank to
+
+00:01:17.939 --> 00:01:22.320
+fix this we either need to rewind the
+
+00:01:20.340 --> 00:01:24.420
+Stream So it puts the pointer in the
+
+00:01:22.320 --> 00:01:27.060
+beginning of the stream or we need to
+
+00:01:24.420 --> 00:01:29.400
+not read the contents of the stream in
+
+00:01:27.060 --> 00:01:31.799
+request validator either way would work
+
+00:01:29.400 --> 00:01:34.200
+but I think I'm just going to change
+
+00:01:31.799 --> 00:01:36.479
+this method to instead of detecting the
+
+00:01:34.200 --> 00:01:38.939
+mime type using the contents will detect
+
+00:01:36.479 --> 00:01:41.100
+the mime type from the file so we'll
+
+00:01:38.939 --> 00:01:43.380
+just pass the TMP file path and we'll
+
+00:01:41.100 --> 00:01:46.020
+get rid of this and now it should work
+
+00:01:43.380 --> 00:01:48.840
+as expected if we go here and try to
+
+00:01:46.020 --> 00:01:51.119
+upload it again let's open the storage
+
+00:01:48.840 --> 00:01:53.159
+and I think this is the one that was
+
+00:01:51.119 --> 00:01:56.820
+just uploaded let's double check let's
+
+00:01:53.159 --> 00:02:00.540
+open the table the last one is the one
+
+00:01:56.820 --> 00:02:03.119
+that ends at d22 so yeah it's this one
+
+00:02:00.540 --> 00:02:05.700
+if I try to open it now it doesn't open
+
+00:02:03.119 --> 00:02:08.759
+as a blank file which means that it is
+
+00:02:05.700 --> 00:02:11.039
+actually a valid PDF file if I add the
+
+00:02:08.759 --> 00:02:14.040
+extension here to that PDF and try to
+
+00:02:11.039 --> 00:02:15.840
+open it we see that it works also I want
+
+00:02:14.040 --> 00:02:18.360
+to mention that we did not add any
+
+00:02:15.840 --> 00:02:20.220
+client-side validation mainly because I
+
+00:02:18.360 --> 00:02:22.500
+don't want to get held up working on
+
+00:02:20.220 --> 00:02:25.620
+JavaScript and HTML validation too much
+
+00:02:22.500 --> 00:02:27.840
+I'm trying to focus mainly on PHP so if
+
+00:02:25.620 --> 00:02:30.120
+you want to you can go ahead and add
+
+00:02:27.840 --> 00:02:32.700
+some client-side validation on your own
+
+00:02:30.120 --> 00:02:34.440
+alright so let's move on I've made a
+
+00:02:32.700 --> 00:02:36.540
+couple of changes behind the scenes
+
+00:02:34.440 --> 00:02:38.280
+related to the UI as you might have
+
+00:02:36.540 --> 00:02:41.160
+noticed here as you can see when we
+
+00:02:38.280 --> 00:02:43.980
+uploaded the file a new receipt document
+
+00:02:41.160 --> 00:02:46.260
+icon gets created in here and this is a
+
+00:02:43.980 --> 00:02:48.660
+new column that we added to the table
+
+00:02:46.260 --> 00:02:51.000
+here which basically displays the
+
+00:02:48.660 --> 00:02:53.280
+receipt files and then you can delete it
+
+00:02:51.000 --> 00:02:56.040
+or if you click on it it's supposed to
+
+00:02:53.280 --> 00:02:58.920
+open that file so if I click on it now
+
+00:02:56.040 --> 00:03:00.420
+it takes us to a blank page because I
+
+00:02:58.920 --> 00:03:01.860
+haven't implemented that yet that's
+
+00:03:00.420 --> 00:03:04.200
+something that we're going to do
+
+00:03:01.860 --> 00:03:06.660
+together let's review the code changes
+
+00:03:04.200 --> 00:03:08.940
+quick here so if we go back to the code
+
+00:03:06.660 --> 00:03:11.340
+let's open the transaction controller
+
+00:03:08.940 --> 00:03:13.500
+where we are loading the transactions
+
+00:03:11.340 --> 00:03:15.120
+for the data table you will see a new
+
+00:03:13.500 --> 00:03:17.819
+field here that we're passing called
+
+00:03:15.120 --> 00:03:19.560
+receipts which basically Maps over or
+
+00:03:17.819 --> 00:03:22.500
+Loops over all the receipts and just
+
+00:03:19.560 --> 00:03:24.900
+returns name and ID of the receipt
+
+00:03:22.500 --> 00:03:27.420
+entity then within the transactions
+
+00:03:24.900 --> 00:03:30.000
+wherever we're instantiating the table
+
+00:03:27.420 --> 00:03:33.120
+we have this new section to handle the
+
+00:03:30.000 --> 00:03:34.980
+rendering of the receipt column and in
+
+00:03:33.120 --> 00:03:38.580
+there we have custom rendering because
+
+00:03:34.980 --> 00:03:40.799
+we have to load the icon for each
+
+00:03:38.580 --> 00:03:42.900
+receipt and that's why we're iterating
+
+00:03:40.799 --> 00:03:44.760
+over the receipts here and for each
+
+00:03:42.900 --> 00:03:47.940
+receipt we're creating an anchor element
+
+00:03:44.760 --> 00:03:49.799
+the span icon the delete icon and then
+
+00:03:47.940 --> 00:03:52.799
+we're putting them all together and
+
+00:03:49.799 --> 00:03:55.379
+returning them as HTML we also have the
+
+00:03:52.799 --> 00:03:57.599
+click event handler in here for the
+
+00:03:55.379 --> 00:03:59.580
+delete receipt button that doesn't
+
+00:03:57.599 --> 00:04:02.099
+really do much at the moment it just
+
+00:03:59.580 --> 00:04:04.140
+makes a delete request to this endpoint
+
+00:04:02.099 --> 00:04:06.780
+and then reloads the table if the
+
+00:04:04.140 --> 00:04:08.519
+response is okay Okay then if we go to
+
+00:04:06.780 --> 00:04:11.819
+the receipt controller we have two
+
+00:04:08.519 --> 00:04:13.680
+endpoints download and delete and these
+
+00:04:11.819 --> 00:04:15.659
+are the ones that are not implemented
+
+00:04:13.680 --> 00:04:18.419
+and we're going to be implementing the
+
+00:04:15.659 --> 00:04:20.519
+download endpoint in this lesson so the
+
+00:04:18.419 --> 00:04:22.500
+first thing that we need to do here is
+
+00:04:20.519 --> 00:04:24.900
+that we should get the receipt and
+
+00:04:22.500 --> 00:04:26.820
+transaction IDs from the arguments and
+
+00:04:24.900 --> 00:04:29.340
+then check to ensure that the both
+
+00:04:26.820 --> 00:04:31.740
+transaction and receipt actually exist
+
+00:04:29.340 --> 00:04:34.740
+now if I open the web routes file here
+
+00:04:31.740 --> 00:04:37.919
+we see those two new uh routes in here
+
+00:04:34.740 --> 00:04:40.620
+and these are our endpoints so for the
+
+00:04:37.919 --> 00:04:42.840
+download endpoint we are passing the
+
+00:04:40.620 --> 00:04:45.540
+transaction ID as first and then the
+
+00:04:42.840 --> 00:04:48.720
+receipt ID as the second so transaction
+
+00:04:45.540 --> 00:04:50.699
+ID is our first argument and then ID is
+
+00:04:48.720 --> 00:04:53.460
+the second argument so let's go back in
+
+00:04:50.699 --> 00:04:57.979
+here and we'll do a transaction ID
+
+00:04:53.460 --> 00:05:03.300
+equals args transaction ID and then
+
+00:04:57.979 --> 00:05:06.240
+receipt ID equals args receipt ID then
+
+00:05:03.300 --> 00:05:08.160
+we are going to copy this in here to
+
+00:05:06.240 --> 00:05:10.560
+check the transaction and we'll
+
+00:05:08.160 --> 00:05:13.320
+duplicate that and we'll check the
+
+00:05:10.560 --> 00:05:16.259
+receipt as well so let's replace this in
+
+00:05:13.320 --> 00:05:19.020
+here and then we'll replace this in here
+
+00:05:16.259 --> 00:05:20.340
+let's change this to receipt and I think
+
+00:05:19.020 --> 00:05:23.039
+that's good I don't think we actually
+
+00:05:20.340 --> 00:05:25.020
+gonna need the transaction in here so
+
+00:05:23.039 --> 00:05:27.360
+let's get rid of that we should also
+
+00:05:25.020 --> 00:05:30.060
+replace the transaction service with
+
+00:05:27.360 --> 00:05:32.580
+receipt service here and that should be
+
+00:05:30.060 --> 00:05:34.620
+good next we also need to check to make
+
+00:05:32.580 --> 00:05:36.780
+sure that the receipt that user is
+
+00:05:34.620 --> 00:05:39.000
+trying to download actually belongs to
+
+00:05:36.780 --> 00:05:40.979
+the given transaction otherwise we
+
+00:05:39.000 --> 00:05:44.639
+should respond with some kind of error
+
+00:05:40.979 --> 00:05:48.740
+so we'll do if receipt get transaction
+
+00:05:44.639 --> 00:05:51.840
+get ID doesn't equal to transaction ID
+
+00:05:48.740 --> 00:05:55.919
+will return a response maybe with status
+
+00:05:51.840 --> 00:05:58.620
+401 great so now we can use the file
+
+00:05:55.919 --> 00:06:00.780
+system to read the stream using the
+
+00:05:58.620 --> 00:06:03.840
+storage file name that we have on the
+
+00:06:00.780 --> 00:06:06.419
+receipt entity and then we can return it
+
+00:06:03.840 --> 00:06:09.900
+as part of the body so we can do
+
+00:06:06.419 --> 00:06:13.979
+something like file equals this file
+
+00:06:09.900 --> 00:06:16.680
+system read stream the path is receipts
+
+00:06:13.979 --> 00:06:19.080
+slash and then the storage file name
+
+00:06:16.680 --> 00:06:21.660
+which is on the receipt entity so we'll
+
+00:06:19.080 --> 00:06:23.819
+do get storage file name and to return
+
+00:06:21.660 --> 00:06:28.020
+it with the response we can do something
+
+00:06:23.819 --> 00:06:30.180
+like with body and pass the file body as
+
+00:06:28.020 --> 00:06:32.280
+part of the stream now to do that we
+
+00:06:30.180 --> 00:06:35.880
+need to instantiate a new stream object
+
+00:06:32.280 --> 00:06:38.520
+so we'll do new stream and pass the file
+
+00:06:35.880 --> 00:06:40.919
+Resource as an argument we should also
+
+00:06:38.520 --> 00:06:44.160
+set some headers like the content type
+
+00:06:40.919 --> 00:06:46.620
+and content disposition so that the
+
+00:06:44.160 --> 00:06:49.080
+browser understands what sort of content
+
+00:06:46.620 --> 00:06:51.120
+we are sending back so let's set the
+
+00:06:49.080 --> 00:06:53.039
+contents disposition first and if you
+
+00:06:51.120 --> 00:06:54.960
+don't know content disposition header is
+
+00:06:53.039 --> 00:06:57.300
+basically used to specify the
+
+00:06:54.960 --> 00:06:59.340
+presentation style of the contents that
+
+00:06:57.300 --> 00:07:01.380
+we're returning so that browser knows
+
+00:06:59.340 --> 00:07:04.860
+how to handle it so we can do something
+
+00:07:01.380 --> 00:07:09.240
+like response equals response with
+
+00:07:04.860 --> 00:07:11.160
+better and set content disposition and
+
+00:07:09.240 --> 00:07:13.020
+we can set this to either be an
+
+00:07:11.160 --> 00:07:15.419
+attachment for example so that it
+
+00:07:13.020 --> 00:07:17.460
+downloads the file or we can set it to
+
+00:07:15.419 --> 00:07:20.400
+be inline to display the content
+
+00:07:17.460 --> 00:07:23.039
+directly in the browser window using
+
+00:07:20.400 --> 00:07:25.620
+inline is useful for things like PDF and
+
+00:07:23.039 --> 00:07:27.960
+image files for example because it opens
+
+00:07:25.620 --> 00:07:30.479
+them directly in the browser instead of
+
+00:07:27.960 --> 00:07:32.220
+forcing to download if you want to force
+
+00:07:30.479 --> 00:07:34.680
+the download then you would use the
+
+00:07:32.220 --> 00:07:37.680
+attachment option we're going to go with
+
+00:07:34.680 --> 00:07:39.960
+the inline option for our use case so
+
+00:07:37.680 --> 00:07:42.720
+we'll do inline and then we'll set the
+
+00:07:39.960 --> 00:07:45.060
+file name to be the actual original file
+
+00:07:42.720 --> 00:07:47.940
+name of the receipt which we also store
+
+00:07:45.060 --> 00:07:50.220
+on the receipts table so let's set that
+
+00:07:47.940 --> 00:07:52.680
+and the next header that we need to set
+
+00:07:50.220 --> 00:07:55.319
+is the content type header so that the
+
+00:07:52.680 --> 00:07:57.539
+browser knows what type of content it
+
+00:07:55.319 --> 00:08:00.419
+needs to serve so we'll add another with
+
+00:07:57.539 --> 00:08:04.259
+header call here and we'll set content
+
+00:08:00.419 --> 00:08:06.840
+type and we need to set this to the
+
+00:08:04.259 --> 00:08:08.580
+media type type of the file now the
+
+00:08:06.840 --> 00:08:10.800
+thing is we don't actually have the
+
+00:08:08.580 --> 00:08:13.440
+media type saved on the received record
+
+00:08:10.800 --> 00:08:15.419
+one way we can get the media type is to
+
+00:08:13.440 --> 00:08:17.280
+detect it again using the file system
+
+00:08:15.419 --> 00:08:20.099
+but I don't think we should do that
+
+00:08:17.280 --> 00:08:22.560
+again we validated the file when it was
+
+00:08:20.099 --> 00:08:25.259
+uploaded so I think it's safe to store
+
+00:08:22.560 --> 00:08:27.720
+it as another column in the receipts
+
+00:08:25.259 --> 00:08:30.419
+table that we can reference later on so
+
+00:08:27.720 --> 00:08:32.760
+let's open the receipt entity here let's
+
+00:08:30.419 --> 00:08:35.339
+scroll up we're going to add a new
+
+00:08:32.760 --> 00:08:38.399
+property here called private string
+
+00:08:35.339 --> 00:08:42.120
+media type and this is going to be
+
+00:08:38.399 --> 00:08:44.760
+column with name media underscore type
+
+00:08:42.120 --> 00:08:46.860
+then we need to run the div command so
+
+00:08:44.760 --> 00:08:51.839
+that it generates the proper migration
+
+00:08:46.860 --> 00:08:55.080
+for it so let's do PHP expands diff it
+
+00:08:51.839 --> 00:08:58.140
+generated the migration let's open this
+
+00:08:55.080 --> 00:09:00.420
+migration here and review the SQL that
+
+00:08:58.140 --> 00:09:02.940
+was generated it's adding a new column
+
+00:09:00.420 --> 00:09:06.300
+here which is correct but I want this to
+
+00:09:02.940 --> 00:09:08.160
+be added after the storage file name
+
+00:09:06.300 --> 00:09:11.100
+that's how we have it here so let me
+
+00:09:08.160 --> 00:09:13.500
+copy this and we'll do after storage
+
+00:09:11.100 --> 00:09:16.080
+file name this looks good let's run the
+
+00:09:13.500 --> 00:09:19.320
+migration so we'll do PHP explain Ace
+
+00:09:16.080 --> 00:09:21.180
+migrate that worked let's review the
+
+00:09:19.320 --> 00:09:23.880
+receipts table to make sure that it's
+
+00:09:21.180 --> 00:09:26.760
+there and sure enough we have the media
+
+00:09:23.880 --> 00:09:28.860
+type there let's close that out and we
+
+00:09:26.760 --> 00:09:31.380
+need to generate the setter and Getters
+
+00:09:28.860 --> 00:09:34.200
+for this so let's press alt insert on
+
+00:09:31.380 --> 00:09:36.839
+phpstorm let's generate Getters and
+
+00:09:34.200 --> 00:09:39.600
+Setters and let's take them to the end
+
+00:09:36.839 --> 00:09:42.600
+of the file so let's put it in here and
+
+00:09:39.600 --> 00:09:45.600
+the set media type should return this
+
+00:09:42.600 --> 00:09:47.160
+and we'll change this to receipt now we
+
+00:09:45.600 --> 00:09:49.680
+need to set the media type when
+
+00:09:47.160 --> 00:09:51.959
+uploading the receipt which we're doing
+
+00:09:49.680 --> 00:09:55.440
+within the receipt controller store
+
+00:09:51.959 --> 00:09:57.600
+method so in here we need to pass the
+
+00:09:55.440 --> 00:10:00.000
+media type of the file and we can get
+
+00:09:57.600 --> 00:10:02.040
+the media type here from the file object
+
+00:10:00.000 --> 00:10:04.680
+because we know the file has been
+
+00:10:02.040 --> 00:10:07.200
+already validated by our request
+
+00:10:04.680 --> 00:10:08.940
+validator and actually we should not be
+
+00:10:07.200 --> 00:10:11.279
+passing this to the right we should be
+
+00:10:08.940 --> 00:10:13.860
+passing this to the create method here
+
+00:10:11.279 --> 00:10:15.720
+let's go into the create method and
+
+00:10:13.860 --> 00:10:18.540
+we'll add a new parameter here called
+
+00:10:15.720 --> 00:10:21.600
+media type and then we'll simply set
+
+00:10:18.540 --> 00:10:24.360
+that in here so we see set media type
+
+00:10:21.600 --> 00:10:27.000
+media type and now we should be saving
+
+00:10:24.360 --> 00:10:28.860
+the media type correctly now if we go
+
+00:10:27.000 --> 00:10:31.080
+back to the receipt controller and
+
+00:10:28.860 --> 00:10:33.000
+scroll down to the download method we
+
+00:10:31.080 --> 00:10:35.940
+should be able to grab the media type
+
+00:10:33.000 --> 00:10:37.620
+from the receipt entity now of course
+
+00:10:35.940 --> 00:10:40.019
+this is not going to work for the
+
+00:10:37.620 --> 00:10:43.260
+existing records that we have because
+
+00:10:40.019 --> 00:10:45.420
+these records don't have the media type
+
+00:10:43.260 --> 00:10:47.700
+set so I'm just going to set them
+
+00:10:45.420 --> 00:10:50.399
+manually so that we can test it out but
+
+00:10:47.700 --> 00:10:53.040
+any new upload should work as expected
+
+00:10:50.399 --> 00:10:57.000
+so we're going to set this since this is
+
+00:10:53.040 --> 00:11:00.120
+a PDF to application PDF and let's do
+
+00:10:57.000 --> 00:11:03.420
+the same thing here same thing here and
+
+00:11:00.120 --> 00:11:06.540
+this is going to be image PNG I think
+
+00:11:03.420 --> 00:11:08.399
+and this is going to to be image PNG as
+
+00:11:06.540 --> 00:11:11.040
+well I have these files as like a
+
+00:11:08.399 --> 00:11:13.380
+screenshot of the original receipt PDF
+
+00:11:11.040 --> 00:11:16.140
+file that I downloaded from Google and
+
+00:11:13.380 --> 00:11:19.380
+now if I click on this receipt PDF it is
+
+00:11:16.140 --> 00:11:23.700
+giving us a warning undefined array key
+
+00:11:19.380 --> 00:11:26.339
+receipt ID on line 53 so let's take a
+
+00:11:23.700 --> 00:11:29.279
+look receive controller oh yeah this is
+
+00:11:26.339 --> 00:11:32.339
+just ID not receipt ID because in the
+
+00:11:29.279 --> 00:11:34.500
+web.php we have that as ID let's try
+
+00:11:32.339 --> 00:11:37.380
+this one more time and now we're getting
+
+00:11:34.500 --> 00:11:40.440
+slim application error so it says get by
+
+00:11:37.380 --> 00:11:42.660
+ID argument one ID must be of type int
+
+00:11:40.440 --> 00:11:45.060
+yeah I forgot to cast this to integers
+
+00:11:42.660 --> 00:11:47.579
+so we need to cast them to integers
+
+00:11:45.060 --> 00:11:49.560
+let's give it a try again seems like
+
+00:11:47.579 --> 00:11:52.320
+it's working now let's test the image
+
+00:11:49.560 --> 00:11:54.480
+file so I think this is an image we see
+
+00:11:52.320 --> 00:11:57.480
+it underscore image let's click on that
+
+00:11:54.480 --> 00:11:59.700
+and it's opening as blank oh I think it
+
+00:11:57.480 --> 00:12:02.279
+doesn't work because the files that I
+
+00:11:59.700 --> 00:12:05.220
+uploaded were empty uh because of the
+
+00:12:02.279 --> 00:12:08.220
+bug let's upload a new PNG file file
+
+00:12:05.220 --> 00:12:11.160
+let's open it and sure enough that works
+
+00:12:08.220 --> 00:12:13.260
+and it opens the PNG file now let's talk
+
+00:12:11.160 --> 00:12:15.540
+about an exercise that I want you to do
+
+00:12:13.260 --> 00:12:17.880
+on your own if you remember at the end
+
+00:12:15.540 --> 00:12:20.339
+of Section 1 we built a very basic
+
+00:12:17.880 --> 00:12:23.339
+transaction importer using procedural
+
+00:12:20.339 --> 00:12:26.579
+PHP then in section 2 I asked you to
+
+00:12:23.339 --> 00:12:28.320
+convert it to object oriented PHP now I
+
+00:12:26.579 --> 00:12:30.899
+want you to add that feature to the
+
+00:12:28.320 --> 00:12:33.180
+expense project note that you will not
+
+00:12:30.899 --> 00:12:35.399
+be able to just simply copy and paste
+
+00:12:33.180 --> 00:12:38.279
+the code that you wrote before into this
+
+00:12:35.399 --> 00:12:40.500
+project because it won't work but I
+
+00:12:38.279 --> 00:12:43.620
+think you will be able to implement the
+
+00:12:40.500 --> 00:12:45.720
+same idea into this project so here are
+
+00:12:43.620 --> 00:12:47.519
+the instructions first you need to add
+
+00:12:45.720 --> 00:12:50.220
+the new button here next to the new
+
+00:12:47.519 --> 00:12:53.040
+transaction called import transactions
+
+00:12:50.220 --> 00:12:56.100
+which when clicked should show a model
+
+00:12:53.040 --> 00:12:58.560
+where you can select scsv file so pretty
+
+00:12:56.100 --> 00:13:00.660
+much similar to the receipt file upload
+
+00:12:58.560 --> 00:13:03.480
+model you need to make sure to implement
+
+00:13:00.660 --> 00:13:05.820
+the proper file validation to only allow
+
+00:13:03.480 --> 00:13:08.579
+CSV file clothes you don't need to worry
+
+00:13:05.820 --> 00:13:11.040
+about the format of the CSV file you can
+
+00:13:08.579 --> 00:13:13.440
+assume that the users will use some sort
+
+00:13:11.040 --> 00:13:15.839
+of template to do their Imports I've
+
+00:13:13.440 --> 00:13:18.120
+added the sample CSV template file
+
+00:13:15.839 --> 00:13:20.519
+within the Resources directory so check
+
+00:13:18.120 --> 00:13:22.620
+that out and use that for your Imports
+
+00:13:20.519 --> 00:13:25.260
+it should be pretty similar to the one
+
+00:13:22.620 --> 00:13:27.720
+that we used in the first exercise then
+
+00:13:25.260 --> 00:13:30.600
+you should read the uploaded file parse
+
+00:13:27.720 --> 00:13:32.399
+it and create transaction records a
+
+00:13:30.600 --> 00:13:35.220
+couple of things to keep in mind while
+
+00:13:32.399 --> 00:13:37.980
+working on this project first the CSV
+
+00:13:35.220 --> 00:13:39.720
+template file contains a category column
+
+00:13:37.980 --> 00:13:41.940
+this means that when creating
+
+00:13:39.720 --> 00:13:44.519
+transactions you need to associate them
+
+00:13:41.940 --> 00:13:46.680
+with the proper category you can assume
+
+00:13:44.519 --> 00:13:49.139
+that the category cells contain the
+
+00:13:46.680 --> 00:13:51.899
+category name so you can find the proper
+
+00:13:49.139 --> 00:13:54.240
+category using the category name if
+
+00:13:51.899 --> 00:13:56.100
+category is not found by the name then
+
+00:13:54.240 --> 00:13:58.500
+just create the transactions without
+
+00:13:56.100 --> 00:14:01.380
+category you don't need to actually
+
+00:13:58.500 --> 00:14:03.720
+store the uploaded CSV file because we
+
+00:14:01.380 --> 00:14:06.480
+don't have an entity or table like we
+
+00:14:03.720 --> 00:14:08.760
+have for receipt seats so for now that
+
+00:14:06.480 --> 00:14:10.560
+is not required however if you want to
+
+00:14:08.760 --> 00:14:12.899
+challenge yourself then feel free to
+
+00:14:10.560 --> 00:14:14.940
+create a new entity a new table and
+
+00:14:12.899 --> 00:14:17.220
+store the imported file and then use
+
+00:14:14.940 --> 00:14:20.100
+that imported file from the storage to
+
+00:14:17.220 --> 00:14:21.480
+do your Imports and finally as a bonus
+
+00:14:20.100 --> 00:14:24.000
+exercise if you want to challenge
+
+00:14:21.480 --> 00:14:26.279
+yourself even more add the ability to
+
+00:14:24.000 --> 00:14:28.320
+delete these receipts half the job is
+
+00:14:26.279 --> 00:14:30.180
+already done I've provided you with the
+
+00:14:28.320 --> 00:14:32.040
+UI as well as the endpoint and
+
+00:14:30.180 --> 00:14:34.320
+controller method so you just have to
+
+00:14:32.040 --> 00:14:36.839
+fill that controller method in and
+
+00:14:34.320 --> 00:14:38.820
+delete the receipt record as well as the
+
+00:14:36.839 --> 00:14:40.740
+physical file so this is it for this
+
+00:14:38.820 --> 00:14:42.600
+video thank you so much for watching if
+
+00:14:40.740 --> 00:14:44.880
+you have any questions feel free to post
+
+00:14:42.600 --> 00:14:46.980
+them down below in the comments smash
+
+00:14:44.880 --> 00:14:48.839
+the like button and subscribe and I'll
+
+00:14:46.980 --> 00:14:51.860
+see you in the next video where we'll go
+
+00:14:48.839 --> 00:14:51.860
+over the solution

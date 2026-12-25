@@ -1,0 +1,1648 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:04.560 --> 00:00:08.880
+[Music]
+
+00:00:05.960 --> 00:00:11.400
+I gave you an exercise to build a simple
+
+00:00:08.880 --> 00:00:13.920
+profile page to allow a user to update
+
+00:00:11.400 --> 00:00:15.599
+the username and the two-factor flag I
+
+00:00:13.920 --> 00:00:17.160
+implemented the basic profile page
+
+00:00:15.599 --> 00:00:19.140
+behind the scenes and I'm going to
+
+00:00:17.160 --> 00:00:21.119
+quickly go over the changes within the
+
+00:00:19.140 --> 00:00:23.279
+UI that being said though I recommend
+
+00:00:21.119 --> 00:00:25.380
+you to do the branch comparison to see
+
+00:00:23.279 --> 00:00:29.220
+the difference in code you can compare
+
+00:00:25.380 --> 00:00:31.740
+the p33 start Branch with the p32 and to
+
+00:00:29.220 --> 00:00:33.239
+compare to your solution or apply it to
+
+00:00:31.740 --> 00:00:35.640
+your code if you're following along
+
+00:00:33.239 --> 00:00:38.100
+alright so once you're logged into the
+
+00:00:35.640 --> 00:00:40.980
+expense app if you click on the username
+
+00:00:38.100 --> 00:00:43.079
+right here you should see a new link to
+
+00:00:40.980 --> 00:00:45.719
+the profile and if we click on that we
+
+00:00:43.079 --> 00:00:48.480
+see a very basic profile page we have
+
+00:00:45.719 --> 00:00:51.360
+the name and enable 2fa via email
+
+00:00:48.480 --> 00:00:54.480
+checkbox to enable or disable the 2fa
+
+00:00:51.360 --> 00:00:56.160
+via email the email field is disabled
+
+00:00:54.480 --> 00:00:58.680
+it's just there for informational
+
+00:00:56.160 --> 00:01:00.480
+purposes we're not allowing the user to
+
+00:00:58.680 --> 00:01:02.940
+change the email because if we allow the
+
+00:01:00.480 --> 00:01:04.920
+user to update the email and because we
+
+00:01:02.940 --> 00:01:07.080
+use email as the username then we would
+
+00:01:04.920 --> 00:01:09.299
+have to do some email confirmation or
+
+00:01:07.080 --> 00:01:11.760
+verification and some other checks to
+
+00:01:09.299 --> 00:01:13.740
+ensure that no two users exist with the
+
+00:01:11.760 --> 00:01:15.900
+same email so to keep it simple we're
+
+00:01:13.740 --> 00:01:17.760
+not going to allow the user to update
+
+00:01:15.900 --> 00:01:20.939
+their email now if I change the name
+
+00:01:17.760 --> 00:01:22.920
+here and toggle the 2fa click save the
+
+00:01:20.939 --> 00:01:25.320
+profile has been updated then if I
+
+00:01:22.920 --> 00:01:27.060
+refresh you can see that the name has
+
+00:01:25.320 --> 00:01:29.820
+been updated here and the checkbox
+
+00:01:27.060 --> 00:01:32.820
+remains checked we can change it back
+
+00:01:29.820 --> 00:01:35.460
+save changes refresh and sure enough
+
+00:01:32.820 --> 00:01:37.740
+changes were saved you probably noticed
+
+00:01:35.460 --> 00:01:39.780
+this update password button here which
+
+00:01:37.740 --> 00:01:41.939
+when clicked prompts the user with the
+
+00:01:39.780 --> 00:01:43.680
+model to enter the current password and
+
+00:01:41.939 --> 00:01:45.720
+the new password it does not work
+
+00:01:43.680 --> 00:01:48.060
+currently and this will be your next
+
+00:01:45.720 --> 00:01:49.799
+exercise to implement but before you can
+
+00:01:48.060 --> 00:01:52.500
+work on that exercise let's first
+
+00:01:49.799 --> 00:01:55.380
+implement the forgot password feature so
+
+00:01:52.500 --> 00:01:57.299
+let's close that out let's log out and
+
+00:01:55.380 --> 00:02:00.180
+now if you click on the forgot password
+
+00:01:57.299 --> 00:02:02.340
+link it renders this basic forgot
+
+00:02:00.180 --> 00:02:04.439
+password page where you have to enter
+
+00:02:02.340 --> 00:02:07.200
+the email address to continue the
+
+00:02:04.439 --> 00:02:09.179
+password reset process I added this UI
+
+00:02:07.200 --> 00:02:11.280
+behind the scenes as well but have not
+
+00:02:09.179 --> 00:02:13.379
+implemented the actual reset password
+
+00:02:11.280 --> 00:02:15.720
+logic so we're going to actually build
+
+00:02:13.379 --> 00:02:17.520
+that up right now so whenever user
+
+00:02:15.720 --> 00:02:19.800
+enters the email address here and
+
+00:02:17.520 --> 00:02:22.080
+presses continue we should prepare and
+
+00:02:19.800 --> 00:02:24.000
+send an email with instructions to reset
+
+00:02:22.080 --> 00:02:27.000
+the password so let's open the code
+
+00:02:24.000 --> 00:02:28.920
+editor within the web.php we have these
+
+00:02:27.000 --> 00:02:30.959
+two routes right here one is the get
+
+00:02:28.920 --> 00:02:32.459
+route for the forgot password and the
+
+00:02:30.959 --> 00:02:34.860
+other one is the post route for the
+
+00:02:32.459 --> 00:02:37.680
+forgot password the get route is what
+
+00:02:34.860 --> 00:02:39.300
+renders that forgot password page and
+
+00:02:37.680 --> 00:02:41.280
+the post route actually handles the
+
+00:02:39.300 --> 00:02:43.800
+forgot password request whenever that
+
+00:02:41.280 --> 00:02:45.900
+continue button is clicked if we inspect
+
+00:02:43.800 --> 00:02:48.060
+this method we see that it hasn't been
+
+00:02:45.900 --> 00:02:50.099
+implemented yet which we need to fill it
+
+00:02:48.060 --> 00:02:52.140
+in I did provide the proper request
+
+00:02:50.099 --> 00:02:54.780
+validator class for this request which
+
+00:02:52.140 --> 00:02:57.000
+contains the single required field which
+
+00:02:54.780 --> 00:02:59.160
+is the email field so in here basically
+
+00:02:57.000 --> 00:03:01.319
+we need to send the email with the reset
+
+00:02:59.160 --> 00:03:03.239
+password instructions first thing that
+
+00:03:01.319 --> 00:03:06.120
+we need to do is that we need to find
+
+00:03:03.239 --> 00:03:08.519
+the user with the given email on the
+
+00:03:06.120 --> 00:03:12.599
+request so we can do something like user
+
+00:03:08.519 --> 00:03:14.340
+equals this user provider service which
+
+00:03:12.599 --> 00:03:17.239
+we're going to inject in the Constructor
+
+00:03:14.340 --> 00:03:19.800
+in just a moment we'll call get by
+
+00:03:17.239 --> 00:03:21.900
+credentials method because we have that
+
+00:03:19.800 --> 00:03:24.360
+method available on that service if you
+
+00:03:21.900 --> 00:03:26.459
+remember and we'll pass the data as an
+
+00:03:24.360 --> 00:03:28.620
+argument because data contains the email
+
+00:03:26.459 --> 00:03:31.019
+and that's all that's needed to get the
+
+00:03:28.620 --> 00:03:34.319
+user by credentials now let's inject
+
+00:03:31.019 --> 00:03:36.959
+that class private read-only user
+
+00:03:34.319 --> 00:03:39.480
+provider service interface then we need
+
+00:03:36.959 --> 00:03:41.879
+to check if the user is found or not now
+
+00:03:39.480 --> 00:03:44.640
+here's the important part if user is not
+
+00:03:41.879 --> 00:03:46.560
+found by the email we should not respond
+
+00:03:44.640 --> 00:03:48.959
+with error message letting them know
+
+00:03:46.560 --> 00:03:51.360
+that we could not find any user with the
+
+00:03:48.959 --> 00:03:53.400
+given email that would open us up to the
+
+00:03:51.360 --> 00:03:55.379
+user enumeration vulnerability where
+
+00:03:53.400 --> 00:03:57.659
+attacker could basically figure out
+
+00:03:55.379 --> 00:03:59.580
+which email is valid and which one is
+
+00:03:57.659 --> 00:04:01.500
+not basically they could use the forgot
+
+00:03:59.580 --> 00:04:04.140
+password feature to determine if the
+
+00:04:01.500 --> 00:04:06.180
+user they're trying to hack into exists
+
+00:04:04.140 --> 00:04:08.159
+within the system so that is why it's
+
+00:04:06.180 --> 00:04:10.560
+important to not reveal that information
+
+00:04:08.159 --> 00:04:13.019
+that the user doesn't exist with this
+
+00:04:10.560 --> 00:04:15.360
+email instead try to show a generic
+
+00:04:13.019 --> 00:04:17.040
+message something like we've sent the
+
+00:04:15.360 --> 00:04:19.380
+password reset instructions to the
+
+00:04:17.040 --> 00:04:22.139
+provided email so what we can do here is
+
+00:04:19.380 --> 00:04:24.360
+that if the user is found then we'll
+
+00:04:22.139 --> 00:04:26.400
+simply send the email here and otherwise
+
+00:04:24.360 --> 00:04:28.740
+if the user is not found then we'll just
+
+00:04:26.400 --> 00:04:31.139
+return the empty response this way
+
+00:04:28.740 --> 00:04:33.300
+regardless if the email was sent or not
+
+00:04:31.139 --> 00:04:35.759
+we're going to show the same generic
+
+00:04:33.300 --> 00:04:37.620
+message to the user that we've sent the
+
+00:04:35.759 --> 00:04:39.960
+password reset instructions to the
+
+00:04:37.620 --> 00:04:41.759
+provided email now to actually send the
+
+00:04:39.960 --> 00:04:43.860
+email what I'm going to do is that I'm
+
+00:04:41.759 --> 00:04:47.460
+going to duplicate the existing
+
+00:04:43.860 --> 00:04:50.100
+two-factor auth email so let's go to the
+
+00:04:47.460 --> 00:04:54.000
+mail folder we'll duplicate this and
+
+00:04:50.100 --> 00:04:56.400
+call it forgot password email now
+
+00:04:54.000 --> 00:04:58.860
+similar to the 2fa codes we need some
+
+00:04:56.400 --> 00:05:01.560
+sort of token with expiration time this
+
+00:04:58.860 --> 00:05:04.440
+way we can generate and sign a reset URL
+
+00:05:01.560 --> 00:05:06.240
+and include the token within it I prefer
+
+00:05:04.440 --> 00:05:08.400
+a separate password word resets table
+
+00:05:06.240 --> 00:05:10.740
+for better ordering and flexibility
+
+00:05:08.400 --> 00:05:13.560
+basically the same reason I decided to
+
+00:05:10.740 --> 00:05:15.840
+have the 2fa code stored within its own
+
+00:05:13.560 --> 00:05:18.419
+separate table so in here instead of
+
+00:05:15.840 --> 00:05:20.400
+accepting user login code or the user
+
+00:05:18.419 --> 00:05:24.720
+entity we can accept something like
+
+00:05:20.400 --> 00:05:26.759
+password reset entity and we can get the
+
+00:05:24.720 --> 00:05:28.740
+email from the password reset so instead
+
+00:05:26.759 --> 00:05:30.600
+of getting the user relationship and
+
+00:05:28.740 --> 00:05:33.240
+then getting the email from the user
+
+00:05:30.600 --> 00:05:35.520
+we're simply going to get the email from
+
+00:05:33.240 --> 00:05:37.199
+the password reset entity because I
+
+00:05:35.520 --> 00:05:39.720
+don't want to associate the password
+
+00:05:37.199 --> 00:05:42.000
+resets with any specific users we're
+
+00:05:39.720 --> 00:05:44.160
+just going to store the email within the
+
+00:05:42.000 --> 00:05:46.380
+password reset entity next we need to
+
+00:05:44.160 --> 00:05:48.720
+generate assigned URL we can actually
+
+00:05:46.380 --> 00:05:51.060
+grab the snippet of code from the sign
+
+00:05:48.720 --> 00:05:53.340
+up email where we already generate the
+
+00:05:51.060 --> 00:05:56.580
+assigned URL so let's open the sign up
+
+00:05:53.340 --> 00:06:00.720
+email we can copy this activation link
+
+00:05:56.580 --> 00:06:03.660
+and paste it here we'll rename this to
+
+00:06:00.720 --> 00:06:06.240
+reset link we'll need to create a route
+
+00:06:03.660 --> 00:06:09.300
+with the name so we'll call that route
+
+00:06:06.240 --> 00:06:12.240
+something like password reset and then
+
+00:06:09.300 --> 00:06:14.820
+we also need to pass the token as the
+
+00:06:12.240 --> 00:06:17.039
+route parameter so we can get rid of the
+
+00:06:14.820 --> 00:06:19.979
+ID since we don't need it and instead of
+
+00:06:17.039 --> 00:06:22.680
+hash we'll have token and we can get the
+
+00:06:19.979 --> 00:06:25.500
+token from the password reset entity so
+
+00:06:22.680 --> 00:06:28.620
+we can do get token we also need the
+
+00:06:25.500 --> 00:06:32.580
+expiration date so we can actually do
+
+00:06:28.620 --> 00:06:35.160
+password reset get expiration and we
+
+00:06:32.580 --> 00:06:37.500
+should adjust our subject and the HTML
+
+00:06:35.160 --> 00:06:40.020
+template so the subject can be something
+
+00:06:37.500 --> 00:06:43.259
+like your expense password reset
+
+00:06:40.020 --> 00:06:46.740
+instructions the HTML template will be
+
+00:06:43.259 --> 00:06:48.840
+password reset and I've created this
+
+00:06:46.740 --> 00:06:51.660
+behind the scenes if we open it we see
+
+00:06:48.840 --> 00:06:53.280
+that it's very generic email template we
+
+00:06:51.660 --> 00:06:55.500
+are letting the user know that they've
+
+00:06:53.280 --> 00:06:57.419
+requested to reset the password and to
+
+00:06:55.500 --> 00:07:01.139
+proceed they need to click this reset
+
+00:06:57.419 --> 00:07:03.900
+link URL now we can take this and pass
+
+00:07:01.139 --> 00:07:07.139
+that as a placeholder here so our
+
+00:07:03.900 --> 00:07:10.020
+context will just be reset link and this
+
+00:07:07.139 --> 00:07:11.819
+is going to be this link right here now
+
+00:07:10.020 --> 00:07:14.220
+to make this work we need to implement
+
+00:07:11.819 --> 00:07:16.319
+the password reset entity before we do
+
+00:07:14.220 --> 00:07:18.600
+that let's inject the assigned URL
+
+00:07:16.319 --> 00:07:23.580
+service here so we'll do private
+
+00:07:18.600 --> 00:07:25.800
+read-only signed URL and I have double
+
+00:07:23.580 --> 00:07:28.860
+dollar sign here let's get rid of one
+
+00:07:25.800 --> 00:07:31.319
+and I think this looks good we should be
+
+00:07:28.860 --> 00:07:34.020
+good to move on with the password reset
+
+00:07:31.319 --> 00:07:36.979
+entity so let's actually duplicate the
+
+00:07:34.020 --> 00:07:39.960
+user login code and call it password
+
+00:07:36.979 --> 00:07:41.880
+reset and we're just going to change
+
+00:07:39.960 --> 00:07:45.300
+things around here so the table name
+
+00:07:41.880 --> 00:07:48.300
+will be password resets we have the ID
+
+00:07:45.300 --> 00:07:51.240
+instead of code this will be token we
+
+00:07:48.300 --> 00:07:54.660
+can get rid of the length six we'll keep
+
+00:07:51.240 --> 00:07:56.940
+the is active we need expiration we
+
+00:07:54.660 --> 00:07:59.759
+don't need the user and instead we need
+
+00:07:56.940 --> 00:08:01.860
+an email so we'll duplicate that and
+
+00:07:59.759 --> 00:08:04.440
+call this email and it would also be
+
+00:08:01.860 --> 00:08:07.080
+good to store some timestamps when this
+
+00:08:04.440 --> 00:08:09.120
+password reset was created or updated or
+
+00:08:07.080 --> 00:08:11.639
+something like that so we already have
+
+00:08:09.120 --> 00:08:13.620
+the trade for that that we use in other
+
+00:08:11.639 --> 00:08:17.099
+entities so we could use it here as well
+
+00:08:13.620 --> 00:08:19.259
+so we can do use has timestamps and for
+
+00:08:17.099 --> 00:08:21.660
+this to work we need to add the has
+
+00:08:19.259 --> 00:08:24.840
+lifecycle callbacks attribute so we'll
+
+00:08:21.660 --> 00:08:26.940
+do has life cycle callbacks and I think
+
+00:08:24.840 --> 00:08:30.080
+we're good to adjust the Getters and
+
+00:08:26.940 --> 00:08:33.719
+Setters so this will be get email email
+
+00:08:30.080 --> 00:08:37.080
+this will be set email change it to
+
+00:08:33.719 --> 00:08:39.899
+email email and set email will keep the
+
+00:08:37.080 --> 00:08:42.959
+ease active expiration stays the same
+
+00:08:39.899 --> 00:08:45.779
+instead of get user we'll have get token
+
+00:08:42.959 --> 00:08:48.560
+and this will return string change this
+
+00:08:45.779 --> 00:08:53.700
+to token and this will be set token
+
+00:08:48.560 --> 00:08:55.980
+string token token and token and I think
+
+00:08:53.700 --> 00:08:58.380
+that's about it so now that we have the
+
+00:08:55.980 --> 00:09:01.380
+entity let's create the service class
+
+00:08:58.380 --> 00:09:04.740
+that we can use to generate or create
+
+00:09:01.380 --> 00:09:07.019
+the new password reset record so we can
+
+00:09:04.740 --> 00:09:09.480
+go to the services and we can actually
+
+00:09:07.019 --> 00:09:12.420
+again duplicate the user login code
+
+00:09:09.480 --> 00:09:15.899
+service we'll call it password reset
+
+00:09:12.420 --> 00:09:18.240
+service let's adjust this code here we
+
+00:09:15.899 --> 00:09:21.720
+need the entity manager for the generate
+
+00:09:18.240 --> 00:09:24.959
+we'll have password reset we're going to
+
+00:09:21.720 --> 00:09:28.680
+accept the email only let's change that
+
+00:09:24.959 --> 00:09:31.320
+to password reset and we're going to set
+
+00:09:28.680 --> 00:09:34.440
+the expiration to 30 minutes and we're
+
+00:09:31.320 --> 00:09:36.720
+going to set the email to email and
+
+00:09:34.440 --> 00:09:38.459
+we're going to set the token now to
+
+00:09:36.720 --> 00:09:43.380
+generate the token I'm going to use
+
+00:09:38.459 --> 00:09:46.740
+random bytes so we'll do random bytes 32
+
+00:09:43.380 --> 00:09:49.740
+and we'll need to apply bin to hacks to
+
+00:09:46.740 --> 00:09:52.320
+this we can get rid of this replace user
+
+00:09:49.740 --> 00:09:55.140
+login code with the password reset and
+
+00:09:52.320 --> 00:09:57.000
+return it let's adjust this as well and
+
+00:09:55.140 --> 00:09:59.519
+let's go back to the controller so that
+
+00:09:57.000 --> 00:10:01.260
+we can actually send that email out so
+
+00:09:59.519 --> 00:10:04.140
+in here what we're going to do is that
+
+00:10:01.260 --> 00:10:06.660
+we're going to inject the password reset
+
+00:10:04.140 --> 00:10:09.720
+service so we'll do password reset
+
+00:10:06.660 --> 00:10:12.600
+service password reset service and we
+
+00:10:09.720 --> 00:10:16.260
+also need the email so private read-only
+
+00:10:12.600 --> 00:10:19.140
+forgot password email and in here we'll
+
+00:10:16.260 --> 00:10:21.920
+first generate the password reset record
+
+00:10:19.140 --> 00:10:25.560
+so we'll use password reset service
+
+00:10:21.920 --> 00:10:27.360
+generate past the email and then we'll
+
+00:10:25.560 --> 00:10:30.120
+just send it out using the forgot
+
+00:10:27.360 --> 00:10:32.700
+password email class so we'll do send
+
+00:10:30.120 --> 00:10:34.920
+and pass the password reset now we do
+
+00:10:32.700 --> 00:10:37.680
+need to import that class in here so
+
+00:10:34.920 --> 00:10:40.500
+let's import password reset and finally
+
+00:10:37.680 --> 00:10:42.839
+we need to add this route to be able to
+
+00:10:40.500 --> 00:10:45.779
+generate the signed URL so let's open
+
+00:10:42.839 --> 00:10:48.240
+the web.php let's duplicate the get
+
+00:10:45.779 --> 00:10:51.720
+route to the forgot password this will
+
+00:10:48.240 --> 00:10:54.600
+be called reset password and we're going
+
+00:10:51.720 --> 00:10:56.519
+to accept token as part of the route and
+
+00:10:54.600 --> 00:10:59.100
+we can call a method that will render
+
+00:10:56.519 --> 00:11:01.740
+the reset password form so we can
+
+00:10:59.100 --> 00:11:04.980
+actually change this to show reset
+
+00:11:01.740 --> 00:11:07.019
+password form and let's add the name to
+
+00:11:04.980 --> 00:11:10.200
+this route so this is going to be
+
+00:11:07.019 --> 00:11:12.180
+password reset and we also need to add
+
+00:11:10.200 --> 00:11:14.760
+the middleware here to validate the
+
+00:11:12.180 --> 00:11:17.339
+signature so we'll do add validate
+
+00:11:14.760 --> 00:11:20.220
+signature middleware and let's create
+
+00:11:17.339 --> 00:11:22.440
+this show reset password form method so
+
+00:11:20.220 --> 00:11:25.680
+let's go to this controller we'll do to
+
+00:11:22.440 --> 00:11:29.519
+public function show reset password form
+
+00:11:25.680 --> 00:11:32.339
+we need a request we need response this
+
+00:11:29.519 --> 00:11:34.200
+will return response and in here we
+
+00:11:32.339 --> 00:11:36.899
+basically need to find the password
+
+00:11:34.200 --> 00:11:39.240
+reset record using the token that's
+
+00:11:36.899 --> 00:11:41.640
+passed to the route so we actually need
+
+00:11:39.240 --> 00:11:44.820
+the arguments here so this will be array
+
+00:11:41.640 --> 00:11:47.940
+args and we have the token on the
+
+00:11:44.820 --> 00:11:50.459
+arguments so we'll do orgs token and now
+
+00:11:47.940 --> 00:11:53.279
+we need to find the password reset
+
+00:11:50.459 --> 00:11:55.320
+record using this token so we can maybe
+
+00:11:53.279 --> 00:11:58.680
+add a method on the password reset
+
+00:11:55.320 --> 00:12:02.040
+service to find the record by token so
+
+00:11:58.680 --> 00:12:05.760
+we can do something like password reset
+
+00:12:02.040 --> 00:12:08.700
+equals this password reset service find
+
+00:12:05.760 --> 00:12:11.220
+by token and pass the token as an
+
+00:12:08.700 --> 00:12:13.980
+argument we can actually just pass this
+
+00:12:11.220 --> 00:12:17.399
+directly instead of creating a variable
+
+00:12:13.980 --> 00:12:19.620
+and then in here we can check if the
+
+00:12:17.399 --> 00:12:21.720
+password reset is not found then we'll
+
+00:12:19.620 --> 00:12:24.060
+simply redirect the user to the homepage
+
+00:12:21.720 --> 00:12:25.980
+page which will redirect the user to the
+
+00:12:24.060 --> 00:12:28.800
+login page if they're not logged in so
+
+00:12:25.980 --> 00:12:33.620
+we can do return response with header
+
+00:12:28.800 --> 00:12:36.779
+location home page with status 302
+
+00:12:33.620 --> 00:12:39.420
+otherwise if the password reset is found
+
+00:12:36.779 --> 00:12:42.120
+by the token then we'll render The View
+
+00:12:39.420 --> 00:12:44.519
+that will show the form to the user to
+
+00:12:42.120 --> 00:12:48.540
+update the password so we can do this
+
+00:12:44.519 --> 00:12:51.120
+twig render response and The Tweak
+
+00:12:48.540 --> 00:12:54.120
+template for that is auth reset
+
+00:12:51.120 --> 00:12:56.040
+passwords twig and I've created this
+
+00:12:54.120 --> 00:12:58.260
+behind the scenes as well so if we open
+
+00:12:56.040 --> 00:13:01.260
+that up here I think it's called reset
+
+00:12:58.260 --> 00:13:03.320
+password yeah not reset passwords and
+
+00:13:01.260 --> 00:13:06.540
+it's just a basic template with the form
+
+00:13:03.320 --> 00:13:09.000
+that contains two input Fields one is
+
+00:13:06.540 --> 00:13:11.399
+the new password and the other one is to
+
+00:13:09.000 --> 00:13:14.279
+confirm that password alright so let's
+
+00:13:11.399 --> 00:13:16.500
+now implement this find by token method
+
+00:13:14.279 --> 00:13:19.320
+we're going to use the query Builder so
+
+00:13:16.500 --> 00:13:22.860
+we'll do this entity manager service get
+
+00:13:19.320 --> 00:13:26.579
+repository password reset that create
+
+00:13:22.860 --> 00:13:32.100
+query Builder and Alias it to PR then
+
+00:13:26.579 --> 00:13:37.079
+we'll do select PR where PR token is
+
+00:13:32.100 --> 00:13:41.940
+equal to token and where PR is active is
+
+00:13:37.079 --> 00:13:45.360
+equal to active and where PR expiration
+
+00:13:41.940 --> 00:13:48.180
+is greater than now and we'll set the
+
+00:13:45.360 --> 00:13:52.260
+parameters so let's pass an array the
+
+00:13:48.180 --> 00:13:55.800
+token is token active is going to be
+
+00:13:52.260 --> 00:13:58.560
+true and now is going to be a new date
+
+00:13:55.800 --> 00:14:01.680
+time object now let's call the getquery
+
+00:13:58.560 --> 00:14:03.720
+method and then get one or new result to
+
+00:14:01.680 --> 00:14:06.180
+get the actual result if it's not found
+
+00:14:03.720 --> 00:14:09.180
+it's just going to return no so let's
+
+00:14:06.180 --> 00:14:12.120
+return this here we're going to adjust
+
+00:14:09.180 --> 00:14:14.820
+this to string and the return type will
+
+00:14:12.120 --> 00:14:17.220
+be nullable password reset and this is
+
+00:14:14.820 --> 00:14:19.380
+highlighting here for some reason all
+
+00:14:17.220 --> 00:14:22.200
+because I'm doing set parameter not set
+
+00:14:19.380 --> 00:14:24.060
+parameters all right notice that I'm
+
+00:14:22.200 --> 00:14:26.579
+doing all the comparison within the
+
+00:14:24.060 --> 00:14:29.220
+query Builder here while for the 2fa
+
+00:14:26.579 --> 00:14:30.899
+codes we had this verify method and we
+
+00:14:29.220 --> 00:14:33.000
+were not doing everything within the
+
+00:14:30.899 --> 00:14:35.160
+query we were getting the record and
+
+00:14:33.000 --> 00:14:37.200
+then we were checking if it exists if
+
+00:14:35.160 --> 00:14:39.660
+not return false and then we were
+
+00:14:37.200 --> 00:14:41.399
+checking the expiration this way now we
+
+00:14:39.660 --> 00:14:43.440
+could have also done the same thing here
+
+00:14:41.399 --> 00:14:45.480
+and done the check for the expiration
+
+00:14:43.440 --> 00:14:48.000
+within the query as well I just wanted
+
+00:14:45.480 --> 00:14:49.800
+to show you the both options it really
+
+00:14:48.000 --> 00:14:51.360
+depends on how you structure your
+
+00:14:49.800 --> 00:14:53.279
+application and the needs of your
+
+00:14:51.360 --> 00:14:55.500
+application you might want to have a
+
+00:14:53.279 --> 00:14:57.660
+special handling for the expiration part
+
+00:14:55.500 --> 00:14:59.519
+so I just wanted to show you that you
+
+00:14:57.660 --> 00:15:01.980
+have multiple options when building
+
+00:14:59.519 --> 00:15:03.839
+these methods so in our case we can
+
+00:15:01.980 --> 00:15:06.180
+actually get rid of this verify method
+
+00:15:03.839 --> 00:15:08.519
+because we don't need it and we do need
+
+00:15:06.180 --> 00:15:10.980
+to deactivate all active codes but
+
+00:15:08.519 --> 00:15:14.760
+instead it's going to be deactivate all
+
+00:15:10.980 --> 00:15:17.519
+password resets we're going to pass the
+
+00:15:14.760 --> 00:15:20.880
+email so this will be password reset
+
+00:15:17.519 --> 00:15:24.060
+let's change that to PR we'll set the is
+
+00:15:20.880 --> 00:15:27.779
+active to zero so let's replace C with
+
+00:15:24.060 --> 00:15:32.699
+PR and this will be where the email is
+
+00:15:27.779 --> 00:15:35.279
+equal to email and where PR is active is
+
+00:15:32.699 --> 00:15:36.779
+equal to one let's change that to email
+
+00:15:35.279 --> 00:15:39.480
+as well
+
+00:15:36.779 --> 00:15:41.820
+and I think that's good enough now let's
+
+00:15:39.480 --> 00:15:43.740
+call this deactivate all password resets
+
+00:15:41.820 --> 00:15:46.680
+from within the controller before
+
+00:15:43.740 --> 00:15:49.560
+generating a new code So within here
+
+00:15:46.680 --> 00:15:51.240
+before we generate a new code we can
+
+00:15:49.560 --> 00:15:54.660
+call it right here so we'll do this
+
+00:15:51.240 --> 00:15:56.760
+password reset service deactivate all by
+
+00:15:54.660 --> 00:15:58.860
+this email and I think we're good to
+
+00:15:56.760 --> 00:16:00.839
+test this part out we do still need to
+
+00:15:58.860 --> 00:16:03.240
+build the actual password update part
+
+00:16:00.839 --> 00:16:05.579
+but we can do that in just a little bit
+
+00:16:03.240 --> 00:16:07.560
+first let's test this to make sure that
+
+00:16:05.579 --> 00:16:10.260
+email is sent properly and the password
+
+00:16:07.560 --> 00:16:12.600
+reset record is created let's run the
+
+00:16:10.260 --> 00:16:15.000
+div command to generate the migration to
+
+00:16:12.600 --> 00:16:17.459
+create the password resets table let's
+
+00:16:15.000 --> 00:16:20.220
+migrate the database let's open the
+
+00:16:17.459 --> 00:16:22.800
+browser let's enter our email click
+
+00:16:20.220 --> 00:16:25.019
+continue let's click OK we'll redirect
+
+00:16:22.800 --> 00:16:27.899
+it to the login page let's check the
+
+00:16:25.019 --> 00:16:30.420
+email we do have the email in here and
+
+00:16:27.899 --> 00:16:33.180
+we do have that link let's click on that
+
+00:16:30.420 --> 00:16:34.920
+link and we're getting an error unable
+
+00:16:33.180 --> 00:16:37.680
+to find template oh yeah I forgot to
+
+00:16:34.920 --> 00:16:39.959
+update this from plural to singular so
+
+00:16:37.680 --> 00:16:43.139
+let's go back to code we're going to
+
+00:16:39.959 --> 00:16:46.199
+change this to reset password let's go
+
+00:16:43.139 --> 00:16:48.240
+back refresh and sure enough we see the
+
+00:16:46.199 --> 00:16:50.339
+form to enter the new password and
+
+00:16:48.240 --> 00:16:52.800
+confirm alright so now the final piece
+
+00:16:50.339 --> 00:16:55.019
+of the puzzle is to implement this post
+
+00:16:52.800 --> 00:16:56.880
+route whenever that update button is
+
+00:16:55.019 --> 00:17:00.660
+clicked so let's go back to the code
+
+00:16:56.880 --> 00:17:03.180
+open the web.php routes file and here we
+
+00:17:00.660 --> 00:17:06.120
+need to basically duplicate this route
+
+00:17:03.180 --> 00:17:07.679
+and we'll have this as a post route we
+
+00:17:06.120 --> 00:17:10.140
+don't need the name and we don't need
+
+00:17:07.679 --> 00:17:13.260
+this middleware and this is going to
+
+00:17:10.140 --> 00:17:15.120
+call reset password method and we're
+
+00:17:13.260 --> 00:17:17.280
+going to implement that within the
+
+00:17:15.120 --> 00:17:21.620
+controller so let's add that in here
+
+00:17:17.280 --> 00:17:26.339
+public function reset password request
+
+00:17:21.620 --> 00:17:29.100
+request response response and we do have
+
+00:17:26.339 --> 00:17:31.860
+the token in the arguments and this will
+
+00:17:29.100 --> 00:17:34.919
+return response as well so let's do
+
+00:17:31.860 --> 00:17:36.539
+return response and we actually donate
+
+00:17:34.919 --> 00:17:38.940
+the request in here so let's get rid of
+
+00:17:36.539 --> 00:17:41.400
+that and in here we can do the same
+
+00:17:38.940 --> 00:17:44.520
+thing we're doing here so let's find the
+
+00:17:41.400 --> 00:17:46.799
+password reset record the same way using
+
+00:17:44.520 --> 00:17:49.860
+the token so let's actually scroll up
+
+00:17:46.799 --> 00:17:53.460
+let's copy this from here and let's
+
+00:17:49.860 --> 00:17:57.299
+paste it here and we'll call this reset
+
+00:17:53.460 --> 00:17:59.880
+password request validator and we do
+
+00:17:57.299 --> 00:18:02.039
+need to implement that so let's open the
+
+00:17:59.880 --> 00:18:04.320
+request validators here we're going to
+
+00:18:02.039 --> 00:18:06.360
+duplicate the register user request
+
+00:18:04.320 --> 00:18:09.240
+validator because that contains that
+
+00:18:06.360 --> 00:18:12.440
+password and confirm password rule so
+
+00:18:09.240 --> 00:18:15.600
+let's rename this to reset password
+
+00:18:12.440 --> 00:18:17.880
+request validator let's adjust it we're
+
+00:18:15.600 --> 00:18:20.100
+not going to need the entity manager
+
+00:18:17.880 --> 00:18:22.559
+here so let's get rid of that we won't
+
+00:18:20.100 --> 00:18:24.720
+need this rule we don't need the name
+
+00:18:22.559 --> 00:18:27.660
+and email rules here we just need
+
+00:18:24.720 --> 00:18:30.419
+password and confirm password so let's
+
+00:18:27.660 --> 00:18:33.240
+get rid of that and I think this is good
+
+00:18:30.419 --> 00:18:35.760
+enough then let's close that out in here
+
+00:18:33.240 --> 00:18:37.860
+what we're gonna do is that if the
+
+00:18:35.760 --> 00:18:40.500
+password reset is not found and instead
+
+00:18:37.860 --> 00:18:42.860
+of redirecting will throw maybe a
+
+00:18:40.500 --> 00:18:46.140
+validation error so we'll do throw new
+
+00:18:42.860 --> 00:18:48.720
+validation exception confirm password
+
+00:18:46.140 --> 00:18:50.640
+and that's the name of the field then to
+
+00:18:48.720 --> 00:18:53.039
+reset the password we actually need the
+
+00:18:50.640 --> 00:18:55.440
+user entity and we can get the user by
+
+00:18:53.039 --> 00:18:57.900
+using the email from the password reset
+
+00:18:55.440 --> 00:19:00.720
+record let's actually import this first
+
+00:18:57.900 --> 00:19:03.900
+then in here we'll do user equals this
+
+00:19:00.720 --> 00:19:07.080
+user provider service get by credentials
+
+00:19:03.900 --> 00:19:10.620
+and pass the email this way so we'll
+
+00:19:07.080 --> 00:19:12.960
+have password reset get email if the
+
+00:19:10.620 --> 00:19:15.660
+user is not found we can throw another
+
+00:19:12.960 --> 00:19:18.059
+validation exception and then finally in
+
+00:19:15.660 --> 00:19:20.760
+here we can call some kind of reset
+
+00:19:18.059 --> 00:19:23.100
+password method to actually update the
+
+00:19:20.760 --> 00:19:25.919
+user password we can add that within the
+
+00:19:23.100 --> 00:19:29.400
+password reset service class so we can
+
+00:19:25.919 --> 00:19:32.640
+do this password reset service update
+
+00:19:29.400 --> 00:19:34.679
+password pass the user entity and the
+
+00:19:32.640 --> 00:19:38.520
+new password so there will be data
+
+00:19:34.679 --> 00:19:41.039
+password so let's create that method on
+
+00:19:38.520 --> 00:19:43.679
+the password reset service and in here
+
+00:19:41.039 --> 00:19:46.799
+we just need to do user set password and
+
+00:19:43.679 --> 00:19:48.539
+we need to Hash this password again now
+
+00:19:46.799 --> 00:19:50.880
+if we open the user provider service
+
+00:19:48.539 --> 00:19:53.039
+class we see that we have the create
+
+00:19:50.880 --> 00:19:55.320
+user method and we are setting the
+
+00:19:53.039 --> 00:19:58.020
+password in here and are hashing it this
+
+00:19:55.320 --> 00:19:59.640
+way why don't we extract this into its
+
+00:19:58.020 --> 00:20:04.500
+own class maybe we can have something
+
+00:19:59.640 --> 00:20:07.260
+like this hash service hash password and
+
+00:20:04.500 --> 00:20:09.419
+pass the raw password this way and have
+
+00:20:07.260 --> 00:20:11.640
+this method be responsible to Hash the
+
+00:20:09.419 --> 00:20:13.799
+password so let's add a new service
+
+00:20:11.640 --> 00:20:19.020
+we'll scroll up here let's inject
+
+00:20:13.799 --> 00:20:21.960
+private read-only hash service class
+
+00:20:19.020 --> 00:20:24.179
+so let's create this class we're going
+
+00:20:21.960 --> 00:20:27.240
+to add that method in so let's create
+
+00:20:24.179 --> 00:20:30.179
+that method and this will return string
+
+00:20:27.240 --> 00:20:33.419
+and we'll simply do return password hash
+
+00:20:30.179 --> 00:20:35.820
+and replace that with password now we
+
+00:20:33.419 --> 00:20:38.280
+can inject the same hash service within
+
+00:20:35.820 --> 00:20:42.600
+the password reset service so we'll do
+
+00:20:38.280 --> 00:20:46.559
+private read-only hash service hash
+
+00:20:42.600 --> 00:20:50.280
+service scroll down and do this hash
+
+00:20:46.559 --> 00:20:53.340
+service hash password password
+
+00:20:50.280 --> 00:20:56.700
+and we'll do this entity manager service
+
+00:20:53.340 --> 00:20:59.100
+sync user now as part of this method we
+
+00:20:56.700 --> 00:21:01.860
+should also probably deactivate all the
+
+00:20:59.100 --> 00:21:04.020
+previous password reset records so we
+
+00:21:01.860 --> 00:21:06.720
+could either call the deactivate method
+
+00:21:04.020 --> 00:21:08.760
+within this method or outside within the
+
+00:21:06.720 --> 00:21:10.500
+controller now I'm going to show you an
+
+00:21:08.760 --> 00:21:12.179
+example where you can call it within
+
+00:21:10.500 --> 00:21:13.980
+this example and actually wrap the
+
+00:21:12.179 --> 00:21:16.620
+entire thing within the database
+
+00:21:13.980 --> 00:21:18.539
+transaction which we should be doing in
+
+00:21:16.620 --> 00:21:20.460
+other places as well I just haven't been
+
+00:21:18.539 --> 00:21:22.080
+doing it to keep things simple but I
+
+00:21:20.460 --> 00:21:24.299
+want to show you that to you as an
+
+00:21:22.080 --> 00:21:26.520
+example so that you know how you can do
+
+00:21:24.299 --> 00:21:28.679
+it so in here what we can do is that we
+
+00:21:26.520 --> 00:21:31.260
+can call the deactivate all password
+
+00:21:28.679 --> 00:21:33.900
+resets method and pass the user email
+
+00:21:31.260 --> 00:21:36.000
+this way and then we can wrap this whole
+
+00:21:33.900 --> 00:21:37.440
+thing within the database transaction so
+
+00:21:36.000 --> 00:21:39.780
+we can do something like this
+
+00:21:37.440 --> 00:21:42.539
+entitymanager service wrap in
+
+00:21:39.780 --> 00:21:45.780
+transaction and this will be a closure
+
+00:21:42.539 --> 00:21:49.260
+so let's wrap it this way let's provide
+
+00:21:45.780 --> 00:21:51.659
+the user and password and I think that's
+
+00:21:49.260 --> 00:21:53.820
+it let's finally test this out to make
+
+00:21:51.659 --> 00:21:56.419
+sure that it works so let's go back to
+
+00:21:53.820 --> 00:21:59.820
+the page let's enter a new password
+
+00:21:56.419 --> 00:22:03.360
+click update and we're getting not found
+
+00:21:59.820 --> 00:22:06.299
+error that means it's 404 let's open the
+
+00:22:03.360 --> 00:22:09.179
+dev tools click update again and we're
+
+00:22:06.299 --> 00:22:11.580
+getting 404 oh because the token is not
+
+00:22:09.179 --> 00:22:14.880
+being passed to the route now let's go
+
+00:22:11.580 --> 00:22:17.640
+back to the code let's open the reset
+
+00:22:14.880 --> 00:22:19.799
+password template the token needs to be
+
+00:22:17.640 --> 00:22:21.780
+passed to this view from the controller
+
+00:22:19.799 --> 00:22:23.640
+so maybe we're not passing it in the
+
+00:22:21.780 --> 00:22:25.679
+controller so let's go to controller
+
+00:22:23.640 --> 00:22:28.140
+yeah we're not passing the token in here
+
+00:22:25.679 --> 00:22:31.860
+so what we'll do is that we'll pass the
+
+00:22:28.140 --> 00:22:34.620
+token this way args token let's go back
+
+00:22:31.860 --> 00:22:36.600
+to the browser click update password has
+
+00:22:34.620 --> 00:22:39.059
+been updated successfully I'm going to
+
+00:22:36.600 --> 00:22:41.460
+try to log in with my old password that
+
+00:22:39.059 --> 00:22:43.799
+no longer works let's try to log in with
+
+00:22:41.460 --> 00:22:45.960
+the new password and that works as
+
+00:22:43.799 --> 00:22:48.000
+expected alright so now you should be
+
+00:22:45.960 --> 00:22:49.980
+able to implement this update password
+
+00:22:48.000 --> 00:22:52.200
+feature all you really need to do in
+
+00:22:49.980 --> 00:22:54.120
+here here is that you need to compare
+
+00:22:52.200 --> 00:22:56.400
+the current password to the user's
+
+00:22:54.120 --> 00:22:58.320
+hashed password if they match then that
+
+00:22:56.400 --> 00:23:01.679
+passes the validation if it doesn't
+
+00:22:58.320 --> 00:23:04.020
+match then don't allow the user to reset
+
+00:23:01.679 --> 00:23:06.000
+and then hash the new password and set
+
+00:23:04.020 --> 00:23:07.679
+it on the user entity now as you can
+
+00:23:06.000 --> 00:23:10.740
+imagine you could add some password
+
+00:23:07.679 --> 00:23:12.659
+validation to ensure that the user is
+
+00:23:10.740 --> 00:23:14.340
+not reusing the same password you can
+
+00:23:12.659 --> 00:23:16.440
+Implement that as an exercise as well
+
+00:23:14.340 --> 00:23:18.960
+you could also add some validation
+
+00:23:16.440 --> 00:23:21.360
+around the password rules maybe you
+
+00:23:18.960 --> 00:23:23.340
+require minimum characters of Aid and
+
+00:23:21.360 --> 00:23:25.679
+maybe you require special characters and
+
+00:23:23.340 --> 00:23:28.200
+so on so you could build that in within
+
+00:23:25.679 --> 00:23:29.880
+the request validator class alright so
+
+00:23:28.200 --> 00:23:31.559
+this is it for this video thank you so
+
+00:23:29.880 --> 00:23:33.360
+much for watching smash the like button
+
+00:23:31.559 --> 00:23:34.980
+if you enjoyed it and subscribe to the
+
+00:23:33.360 --> 00:23:38.960
+channel if you haven't already done so
+
+00:23:34.980 --> 00:23:38.960
+until next time happy coding

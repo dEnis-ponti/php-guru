@@ -1,0 +1,907 @@
+WEBVTT
+
+00:00:05.440 --> 00:00:09.519
+you will need to work with the files and
+
+00:00:07.120 --> 00:00:10.960
+file system in php at some point so
+
+00:00:09.519 --> 00:00:13.440
+let's cover the basics
+
+00:00:10.960 --> 00:00:15.040
+the first function is the scan dir and
+
+00:00:13.440 --> 00:00:17.119
+that will just list all files and
+
+00:00:15.040 --> 00:00:17.680
+directories within the given path so if
+
+00:00:17.119 --> 00:00:20.720
+we do
+
+00:00:17.680 --> 00:00:22.720
+dir equals scan dir
+
+00:00:20.720 --> 00:00:25.039
+and here we'll specify the directory i
+
+00:00:22.720 --> 00:00:27.119
+will use the magic constant to specify
+
+00:00:25.039 --> 00:00:27.599
+the current directory and now let's var
+
+00:00:27.119 --> 00:00:29.840
+dump
+
+00:00:27.599 --> 00:00:31.840
+dir and see what we get and we get that
+
+00:00:29.840 --> 00:00:33.920
+which refers to the current directory we
+
+00:00:31.840 --> 00:00:35.239
+get two dots which refers to the parent
+
+00:00:33.920 --> 00:00:37.920
+directory and we get
+
+00:00:35.239 --> 00:00:38.640
+index.php which is the only file in this
+
+00:00:37.920 --> 00:00:40.320
+directory
+
+00:00:38.640 --> 00:00:42.320
+you could then use a loop to loop
+
+00:00:40.320 --> 00:00:43.760
+through these files and determine what
+
+00:00:42.320 --> 00:00:44.320
+you want to do with them you could use
+
+00:00:43.760 --> 00:00:47.120
+things like
+
+00:00:44.320 --> 00:00:49.039
+is file or sdir to check whether file is
+
+00:00:47.120 --> 00:00:50.520
+directory or a file we could access the
+
+00:00:49.039 --> 00:00:52.879
+third element of the array which is
+
+00:00:50.520 --> 00:00:53.440
+index.php and here we can check if it's
+
+00:00:52.879 --> 00:00:55.600
+a file
+
+00:00:53.440 --> 00:00:57.920
+and it will print true and we can check
+
+00:00:55.600 --> 00:00:58.399
+if it's directory and it will print
+
+00:00:57.920 --> 00:01:00.160
+false
+
+00:00:58.399 --> 00:01:02.960
+you could create a new directory using
+
+00:01:00.160 --> 00:01:03.440
+mkdir function and delete a directory
+
+00:01:02.960 --> 00:01:07.360
+using
+
+00:01:03.440 --> 00:01:09.280
+rmdir so for example we could do mkdir
+
+00:01:07.360 --> 00:01:10.799
+and the first argument is the directory
+
+00:01:09.280 --> 00:01:12.400
+name so we could do foo
+
+00:01:10.799 --> 00:01:14.000
+and then you could pass the permissions
+
+00:01:12.400 --> 00:01:14.560
+as a second argument and the third
+
+00:01:14.000 --> 00:01:16.000
+argument
+
+00:01:14.560 --> 00:01:18.159
+is whether you want to create
+
+00:01:16.000 --> 00:01:19.520
+directories recursively or not so let's
+
+00:01:18.159 --> 00:01:22.000
+create a directory foo
+
+00:01:19.520 --> 00:01:24.000
+and we refresh we open the project we
+
+00:01:22.000 --> 00:01:25.600
+see the directory who is created we can
+
+00:01:24.000 --> 00:01:29.200
+then delete the directory
+
+00:01:25.600 --> 00:01:31.119
+full using rmdir and we refresh the page
+
+00:01:29.200 --> 00:01:32.960
+and the directory is gone just a quick
+
+00:01:31.119 --> 00:01:34.720
+note that when deleting a directory it
+
+00:01:32.960 --> 00:01:36.320
+has to be an empty directory otherwise
+
+00:01:34.720 --> 00:01:38.479
+you'll get a warning as mentioned you
+
+00:01:36.320 --> 00:01:40.240
+could create directories recursively so
+
+00:01:38.479 --> 00:01:43.680
+you could do mkdir foo
+
+00:01:40.240 --> 00:01:44.320
+slash bar and specify recursive as named
+
+00:01:43.680 --> 00:01:47.680
+argument
+
+00:01:44.320 --> 00:01:49.280
+to true and now if we refresh the page
+
+00:01:47.680 --> 00:01:52.560
+and we open project we have
+
+00:01:49.280 --> 00:01:54.399
+full and bar so let's delete bar
+
+00:01:52.560 --> 00:01:56.399
+and this will just delete the directory
+
+00:01:54.399 --> 00:01:58.880
+bar so let's comment this out
+
+00:01:56.399 --> 00:02:00.640
+we refresh the directory bar is gone and
+
+00:01:58.880 --> 00:02:02.320
+let's delete the directory full
+
+00:02:00.640 --> 00:02:04.399
+and that's gone as well you could check
+
+00:02:02.320 --> 00:02:05.360
+if the file or directory exists by using
+
+00:02:04.399 --> 00:02:07.759
+a function called
+
+00:02:05.360 --> 00:02:08.520
+file exists so we could do if file
+
+00:02:07.759 --> 00:02:11.760
+exists
+
+00:02:08.520 --> 00:02:13.440
+boot.txt then let's print out the size
+
+00:02:11.760 --> 00:02:14.319
+of the file so we could use another
+
+00:02:13.440 --> 00:02:17.520
+function called
+
+00:02:14.319 --> 00:02:20.239
+file size food.txt and otherwise
+
+00:02:17.520 --> 00:02:22.080
+let's print file not found if we refresh
+
+00:02:20.239 --> 00:02:25.120
+the page we'll get file not found
+
+00:02:22.080 --> 00:02:27.280
+let's create a food.txt and put hello
+
+00:02:25.120 --> 00:02:27.760
+world in there and we refresh now we get
+
+00:02:27.280 --> 00:02:29.680
+12.
+
+00:02:27.760 --> 00:02:32.239
+something to be aware of here is that
+
+00:02:29.680 --> 00:02:34.400
+php will cache the return values of some
+
+00:02:32.239 --> 00:02:35.120
+of the file related functions for better
+
+00:02:34.400 --> 00:02:36.720
+performance
+
+00:02:35.120 --> 00:02:38.239
+and i'm going to post the link in the
+
+00:02:36.720 --> 00:02:40.319
+description for the full list
+
+00:02:38.239 --> 00:02:41.840
+but the function file size is one of
+
+00:02:40.319 --> 00:02:44.319
+them for example let's clear
+
+00:02:41.840 --> 00:02:46.560
+out the content from food.txt and
+
+00:02:44.319 --> 00:02:49.040
+refresh the page we get zero now let's
+
+00:02:46.560 --> 00:02:51.040
+try to put some content into the file
+
+00:02:49.040 --> 00:02:52.480
+and we can use a function called file
+
+00:02:51.040 --> 00:02:54.640
+put contents to do that
+
+00:02:52.480 --> 00:02:55.760
+so i'm going to call file put contents
+
+00:02:54.640 --> 00:02:58.400
+and let's put
+
+00:02:55.760 --> 00:02:59.280
+some text from here like hello world and
+
+00:02:58.400 --> 00:03:01.040
+let's echo out
+
+00:02:59.280 --> 00:03:02.800
+file size again so if we refresh the
+
+00:03:01.040 --> 00:03:05.040
+page we're going to get 0
+
+00:03:02.800 --> 00:03:06.640
+and zero and that's because the result
+
+00:03:05.040 --> 00:03:09.120
+of the first file size
+
+00:03:06.640 --> 00:03:11.200
+call was cached and when we call it
+
+00:03:09.120 --> 00:03:12.080
+again it's just printing the previous
+
+00:03:11.200 --> 00:03:14.239
+cached value
+
+00:03:12.080 --> 00:03:16.000
+you can clear cache by using a function
+
+00:03:14.239 --> 00:03:17.840
+called clearstat cache which will get
+
+00:03:16.000 --> 00:03:19.519
+you the correct results so before i
+
+00:03:17.840 --> 00:03:21.200
+refresh the page we need to clear the
+
+00:03:19.519 --> 00:03:23.680
+food.txt file again
+
+00:03:21.200 --> 00:03:26.000
+save and now if we refresh we get the 0
+
+00:03:23.680 --> 00:03:26.400
+the first time and we get 11 the second
+
+00:03:26.000 --> 00:03:28.080
+time
+
+00:03:26.400 --> 00:03:29.519
+so just something to keep in mind when
+
+00:03:28.080 --> 00:03:31.120
+working with these functions
+
+00:03:29.519 --> 00:03:33.200
+all right so let's actually move on to
+
+00:03:31.120 --> 00:03:35.440
+opening the file and reading the file
+
+00:03:33.200 --> 00:03:38.959
+line by line so let's try to open
+
+00:03:35.440 --> 00:03:42.879
+food.txt so let's do file equals
+
+00:03:38.959 --> 00:03:43.280
+f open u.txd and we can specify the mode
+
+00:03:42.879 --> 00:03:44.640
+here
+
+00:03:43.280 --> 00:03:46.400
+and i'm going to leave the link in the
+
+00:03:44.640 --> 00:03:48.400
+description where you can check all the
+
+00:03:46.400 --> 00:03:50.560
+available modes but we could open file
+
+00:03:48.400 --> 00:03:52.560
+for reading for writing for both reading
+
+00:03:50.560 --> 00:03:54.159
+and writing and so on so let's open that
+
+00:03:52.560 --> 00:03:56.720
+file for reading for now
+
+00:03:54.159 --> 00:03:57.920
+and the result of f open is what's
+
+00:03:56.720 --> 00:03:59.680
+called the resource
+
+00:03:57.920 --> 00:04:01.840
+and resource is a data type that we
+
+00:03:59.680 --> 00:04:03.920
+haven't covered yet resource is just a
+
+00:04:01.840 --> 00:04:05.920
+variable that refers to an external
+
+00:04:03.920 --> 00:04:08.159
+resource it is a reference to that
+
+00:04:05.920 --> 00:04:10.239
+external resource which can be a stream
+
+00:04:08.159 --> 00:04:11.519
+file and so on there are functions in
+
+00:04:10.239 --> 00:04:13.840
+php that create
+
+00:04:11.519 --> 00:04:15.760
+return and work with resources and f
+
+00:04:13.840 --> 00:04:17.919
+open is one of them in addition to
+
+00:04:15.760 --> 00:04:20.479
+opening local files you could also open
+
+00:04:17.919 --> 00:04:22.560
+remote files by specifying url but that
+
+00:04:20.479 --> 00:04:24.800
+might not always work because opening
+
+00:04:22.560 --> 00:04:25.360
+files remotely might be disabled by the
+
+00:04:24.800 --> 00:04:27.600
+server
+
+00:04:25.360 --> 00:04:29.600
+f open will return false and emit
+
+00:04:27.600 --> 00:04:31.759
+warning if the file is not found
+
+00:04:29.600 --> 00:04:33.759
+sometimes developers use error control
+
+00:04:31.759 --> 00:04:36.000
+operator to suppress this warning and
+
+00:04:33.759 --> 00:04:38.000
+you may or may not have seen this before
+
+00:04:36.000 --> 00:04:39.199
+but you might come across it eventually
+
+00:04:38.000 --> 00:04:41.440
+in some code bases
+
+00:04:39.199 --> 00:04:44.000
+so if we try to open a file that doesn't
+
+00:04:41.440 --> 00:04:45.360
+exist something like fullbar.txt
+
+00:04:44.000 --> 00:04:47.680
+you're going to get a warning and it
+
+00:04:45.360 --> 00:04:50.000
+will return false so if we try to
+
+00:04:47.680 --> 00:04:51.199
+bar down file we'll get false and what
+
+00:04:50.000 --> 00:04:53.360
+they do is that they
+
+00:04:51.199 --> 00:04:55.360
+suppress this warning so the warning is
+
+00:04:53.360 --> 00:04:57.040
+gone and they check if their return is
+
+00:04:55.360 --> 00:04:58.160
+false to see if the file was opened
+
+00:04:57.040 --> 00:04:59.919
+successfully or not
+
+00:04:58.160 --> 00:05:01.199
+this is not good and you should avoid
+
+00:04:59.919 --> 00:05:03.280
+suppressing any errors
+
+00:05:01.199 --> 00:05:04.960
+instead consider building a better error
+
+00:05:03.280 --> 00:05:06.720
+handling so instead of suppressing
+
+00:05:04.960 --> 00:05:08.560
+errors what you can do is you could use
+
+00:05:06.720 --> 00:05:10.720
+one of the other functions to check if
+
+00:05:08.560 --> 00:05:14.160
+the file actually exists so you could do
+
+00:05:10.720 --> 00:05:14.720
+if file does not exist print file not
+
+00:05:14.160 --> 00:05:17.280
+found
+
+00:05:14.720 --> 00:05:19.039
+and return otherwise open the file so if
+
+00:05:17.280 --> 00:05:20.720
+we refresh we're going to get file not
+
+00:05:19.039 --> 00:05:23.919
+found so let's change this back to
+
+00:05:20.720 --> 00:05:25.759
+food.txt which exists and we refresh
+
+00:05:23.919 --> 00:05:27.919
+we're going to get resource so let's
+
+00:05:25.759 --> 00:05:30.479
+actually now read this file line by line
+
+00:05:27.919 --> 00:05:31.840
+we can put a loop here and we can say
+
+00:05:30.479 --> 00:05:35.120
+line equals to
+
+00:05:31.840 --> 00:05:37.520
+fgets file and compare that to false
+
+00:05:35.120 --> 00:05:38.080
+with strict equals and we can print out
+
+00:05:37.520 --> 00:05:40.160
+line
+
+00:05:38.080 --> 00:05:42.000
+with a break line if we refresh the page
+
+00:05:40.160 --> 00:05:44.160
+we say hello world because that's the
+
+00:05:42.000 --> 00:05:46.240
+only line in the file let's split that
+
+00:05:44.160 --> 00:05:48.000
+line into two lines and if we refresh
+
+00:05:46.240 --> 00:05:50.320
+again now we see two lines
+
+00:05:48.000 --> 00:05:52.000
+so what's happening here is that we read
+
+00:05:50.320 --> 00:05:54.080
+line from the file using
+
+00:05:52.000 --> 00:05:55.440
+fget's function and assign it to a
+
+00:05:54.080 --> 00:05:57.680
+variable called line
+
+00:05:55.440 --> 00:05:59.120
+and then we loop for every line until
+
+00:05:57.680 --> 00:06:01.759
+the returned value from
+
+00:05:59.120 --> 00:06:03.680
+f gets is false note the use of a strict
+
+00:06:01.759 --> 00:06:06.080
+comparison here because the returned
+
+00:06:03.680 --> 00:06:08.560
+value from fgets might be a value that
+
+00:06:06.080 --> 00:06:10.720
+could evaluate to a false so doing loose
+
+00:06:08.560 --> 00:06:11.199
+comparison could result in unexpected
+
+00:06:10.720 --> 00:06:13.039
+bugs
+
+00:06:11.199 --> 00:06:15.120
+and finally after we're done working
+
+00:06:13.039 --> 00:06:16.560
+with the resource or with the file we
+
+00:06:15.120 --> 00:06:18.720
+just close that file
+
+00:06:16.560 --> 00:06:20.639
+using the fclose function you could also
+
+00:06:18.720 --> 00:06:22.400
+write into a file using a function
+
+00:06:20.639 --> 00:06:24.800
+f write and you could also read from a
+
+00:06:22.400 --> 00:06:27.919
+csv file using fget csv
+
+00:06:24.800 --> 00:06:30.560
+f get csv is similar to f gets but f get
+
+00:06:27.919 --> 00:06:32.800
+csv parses the line when it reads it and
+
+00:06:30.560 --> 00:06:34.000
+it returns an array that contains the
+
+00:06:32.800 --> 00:06:36.240
+fields it has red
+
+00:06:34.000 --> 00:06:38.000
+the default delimiter for fields is
+
+00:06:36.240 --> 00:06:40.080
+comma but you could change that by
+
+00:06:38.000 --> 00:06:42.319
+specifying it as one of the arguments so
+
+00:06:40.080 --> 00:06:44.880
+if we change this f gets to fget
+
+00:06:42.319 --> 00:06:45.919
+csv and let's put this as comma
+
+00:06:44.880 --> 00:06:48.720
+separated here
+
+00:06:45.919 --> 00:06:49.120
+let's save that and now we can do print
+
+00:06:48.720 --> 00:06:51.680
+r
+
+00:06:49.120 --> 00:06:52.319
+line let's remove the break line and we
+
+00:06:51.680 --> 00:06:55.039
+refresh
+
+00:06:52.319 --> 00:06:56.160
+and we see that the zeroth index is a
+
+00:06:55.039 --> 00:06:59.280
+one is b
+
+00:06:56.160 --> 00:07:02.560
+and two is c and then the second line is
+
+00:06:59.280 --> 00:07:04.319
+the f and third line is g h i
+
+00:07:02.560 --> 00:07:06.160
+another way of reading file content is
+
+00:07:04.319 --> 00:07:08.240
+by using file get contents function
+
+00:07:06.160 --> 00:07:10.400
+which will store the file content into a
+
+00:07:08.240 --> 00:07:11.919
+variable so we could do content equals
+
+00:07:10.400 --> 00:07:13.840
+to file get contents
+
+00:07:11.919 --> 00:07:15.919
+and specify the file name which is
+
+00:07:13.840 --> 00:07:17.120
+full.txt and you could specify the full
+
+00:07:15.919 --> 00:07:19.599
+path here and then
+
+00:07:17.120 --> 00:07:20.479
+echo out content and if we refresh we
+
+00:07:19.599 --> 00:07:22.560
+got hello world
+
+00:07:20.479 --> 00:07:24.560
+you could also specify the offset and
+
+00:07:22.560 --> 00:07:25.280
+length to get the content at specific
+
+00:07:24.560 --> 00:07:27.120
+location
+
+00:07:25.280 --> 00:07:28.560
+so we could use named arguments for that
+
+00:07:27.120 --> 00:07:31.599
+and we could do offset
+
+00:07:28.560 --> 00:07:32.319
+three length two and if we refresh we
+
+00:07:31.599 --> 00:07:34.319
+get l
+
+00:07:32.319 --> 00:07:36.639
+and o you could also get the content of
+
+00:07:34.319 --> 00:07:38.319
+a remote file by specifying the url
+
+00:07:36.639 --> 00:07:40.479
+though this might not always work
+
+00:07:38.319 --> 00:07:40.960
+depending on the configuration on that
+
+00:07:40.479 --> 00:07:43.199
+server
+
+00:07:40.960 --> 00:07:44.080
+and i would not necessarily use file get
+
+00:07:43.199 --> 00:07:46.000
+contents to
+
+00:07:44.080 --> 00:07:47.919
+get the content of a remote file there
+
+00:07:46.000 --> 00:07:50.560
+is a better way to get the content of a
+
+00:07:47.919 --> 00:07:52.720
+file from a remote server and make http
+
+00:07:50.560 --> 00:07:54.960
+requests by using a library called
+
+00:07:52.720 --> 00:07:56.879
+curl and we'll cover curl in a separate
+
+00:07:54.960 --> 00:07:58.080
+video so don't worry about it now you
+
+00:07:56.879 --> 00:08:00.479
+can write content
+
+00:07:58.080 --> 00:08:02.400
+into a file by using file put contents
+
+00:08:00.479 --> 00:08:02.800
+function which basically does the same
+
+00:08:02.400 --> 00:08:05.840
+thing
+
+00:08:02.800 --> 00:08:08.240
+as f open f write and f close combined
+
+00:08:05.840 --> 00:08:09.840
+if file does not exist it will create it
+
+00:08:08.240 --> 00:08:11.840
+otherwise it will overwrite you could
+
+00:08:09.840 --> 00:08:13.840
+also have content appended instead of
+
+00:08:11.840 --> 00:08:15.440
+overwriting it by specifying the flag
+
+00:08:13.840 --> 00:08:17.520
+for it as the third argument
+
+00:08:15.440 --> 00:08:20.720
+in this case we're trying to put hello
+
+00:08:17.520 --> 00:08:23.120
+into bar.txt and because bar.txt does
+
+00:08:20.720 --> 00:08:25.520
+not exist they will create that file and
+
+00:08:23.120 --> 00:08:27.759
+put hello in it so if we refresh page we
+
+00:08:25.520 --> 00:08:29.360
+see that bar.txt was created
+
+00:08:27.759 --> 00:08:30.800
+and it contains the content that we
+
+00:08:29.360 --> 00:08:33.120
+passed let's call it again
+
+00:08:30.800 --> 00:08:34.159
+and now let's put the word world and if
+
+00:08:33.120 --> 00:08:36.719
+we refresh the page
+
+00:08:34.159 --> 00:08:38.880
+we open bar.txt and as you can see the
+
+00:08:36.719 --> 00:08:39.599
+hello was overwritten by world we could
+
+00:08:38.880 --> 00:08:42.560
+append this
+
+00:08:39.599 --> 00:08:44.800
+instead of overwriting by specifying the
+
+00:08:42.560 --> 00:08:47.279
+third argument which is a constant file
+
+00:08:44.800 --> 00:08:49.519
+append and now if we refresh the page
+
+00:08:47.279 --> 00:08:51.920
+we'll get hello world let's delete the
+
+00:08:49.519 --> 00:08:54.000
+file bar.txt to delete files you could
+
+00:08:51.920 --> 00:08:55.600
+use a function called unlink so we could
+
+00:08:54.000 --> 00:08:58.720
+do bar.txt
+
+00:08:55.600 --> 00:09:01.040
+and refresh we see that bar.txt is gone
+
+00:08:58.720 --> 00:09:01.440
+you could copy a file using a function
+
+00:09:01.040 --> 00:09:05.160
+called
+
+00:09:01.440 --> 00:09:08.080
+copy so let's copy food.txt into
+
+00:09:05.160 --> 00:09:10.720
+bar.txt so if we refresh the page
+
+00:09:08.080 --> 00:09:12.480
+we see that bar.txt was created which is
+
+00:09:10.720 --> 00:09:14.480
+identical to food.txt
+
+00:09:12.480 --> 00:09:16.320
+if the file already existed at the
+
+00:09:14.480 --> 00:09:18.320
+destination it would overwrite it
+
+00:09:16.320 --> 00:09:19.839
+instead if you want to move the file
+
+00:09:18.320 --> 00:09:21.839
+instead of copying you could use a
+
+00:09:19.839 --> 00:09:24.080
+function called rename and rename will
+
+00:09:21.839 --> 00:09:25.480
+work for both the files and directories
+
+00:09:24.080 --> 00:09:28.800
+so we could do rename
+
+00:09:25.480 --> 00:09:31.519
+food.txt to bar.txt and if we refresh
+
+00:09:28.800 --> 00:09:34.000
+the page we see that food.txt is gone
+
+00:09:31.519 --> 00:09:36.000
+and we're just left with bar.txt and
+
+00:09:34.000 --> 00:09:37.839
+finally to get the information about
+
+00:09:36.000 --> 00:09:40.080
+a file you could use a function called
+
+00:09:37.839 --> 00:09:41.519
+path info which will return an array
+
+00:09:40.080 --> 00:09:44.160
+containing things like
+
+00:09:41.519 --> 00:09:45.760
+file name extension base name and so on
+
+00:09:44.160 --> 00:09:47.040
+this is it for this video thank you so
+
+00:09:45.760 --> 00:09:48.720
+much for watching if you like my
+
+00:09:47.040 --> 00:09:50.080
+tutorials please give this video a
+
+00:09:48.720 --> 00:09:53.360
+thumbs up share and subscribe
+
+00:09:50.080 --> 00:09:53.360
+and i will see you on the next one

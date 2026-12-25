@@ -1,0 +1,1954 @@
+WEBVTT
+
+00:00:00.780 --> 00:00:05.190
+[Music]
+
+00:00:05.359 --> 00:00:09.760
+in the last lesson we learned about
+
+00:00:07.279 --> 00:00:12.240
+database abstraction layer and doctrine
+
+00:00:09.760 --> 00:00:14.400
+dba library in today's lesson we're
+
+00:00:12.240 --> 00:00:17.119
+going to learn about orm more
+
+00:00:14.400 --> 00:00:20.320
+specifically doctrine orm and related
+
+00:00:17.119 --> 00:00:22.560
+terms orm stands for object relational
+
+00:00:20.320 --> 00:00:25.119
+mapping and is a layer that sits in
+
+00:00:22.560 --> 00:00:27.119
+between your application and the storage
+
+00:00:25.119 --> 00:00:29.519
+layer like database the formal
+
+00:00:27.119 --> 00:00:31.599
+definition of orm states that it's a
+
+00:00:29.519 --> 00:00:34.320
+programming technique for converting
+
+00:00:31.599 --> 00:00:36.399
+data between incompatible type systems
+
+00:00:34.320 --> 00:00:39.200
+using object-oriented programming
+
+00:00:36.399 --> 00:00:41.120
+basically orm lets us map database
+
+00:00:39.200 --> 00:00:43.600
+records with the relationships for
+
+00:00:41.120 --> 00:00:45.760
+example to class objects it will make
+
+00:00:43.600 --> 00:00:48.000
+more sense once we actually write some
+
+00:00:45.760 --> 00:00:50.000
+code and create objects that will be
+
+00:00:48.000 --> 00:00:52.320
+mapped to database tables and its
+
+00:00:50.000 --> 00:00:54.719
+columns when it comes to orms there are
+
+00:00:52.320 --> 00:00:56.800
+several patterns among them different
+
+00:00:54.719 --> 00:00:58.879
+frameworks might implement orms
+
+00:00:56.800 --> 00:01:01.440
+differently two of the common ones are
+
+00:00:58.879 --> 00:01:03.280
+active record and data mapper patterns
+
+00:01:01.440 --> 00:01:05.280
+laravel's eloquent for example
+
+00:01:03.280 --> 00:01:08.159
+implements active record pattern to
+
+00:01:05.280 --> 00:01:11.040
+power its orm while doctrine orm which
+
+00:01:08.159 --> 00:01:12.960
+is used by symphony framework uses data
+
+00:01:11.040 --> 00:01:14.960
+mapper pattern let's open the doctrine
+
+00:01:12.960 --> 00:01:17.119
+documentation and then we can either
+
+00:01:14.960 --> 00:01:19.680
+click on get started or we can click on
+
+00:01:17.119 --> 00:01:22.479
+object relational mapper orm or we can
+
+00:01:19.680 --> 00:01:24.400
+go to projects and select orm from there
+
+00:01:22.479 --> 00:01:27.520
+we're going to click on get started and
+
+00:01:24.400 --> 00:01:29.680
+then scroll down to project setup as you
+
+00:01:27.520 --> 00:01:32.560
+can see doctrine orm is a separate
+
+00:01:29.680 --> 00:01:34.479
+library and it includes the dbal as a
+
+00:01:32.560 --> 00:01:37.119
+dependency along with few other
+
+00:01:34.479 --> 00:01:39.840
+dependencies so it kind of sits on top
+
+00:01:37.119 --> 00:01:42.720
+of dbal now you might be asking why do
+
+00:01:39.840 --> 00:01:46.000
+we need to include the dbal along with
+
+00:01:42.720 --> 00:01:49.040
+the orm if orm already comes with the
+
+00:01:46.000 --> 00:01:51.600
+dbal as a dependency if we scroll a bit
+
+00:01:49.040 --> 00:01:54.799
+down here we can see a node where it is
+
+00:01:51.600 --> 00:01:57.119
+recommended to require the dbal as well
+
+00:01:54.799 --> 00:01:59.520
+since it gives us more control towards
+
+00:01:57.119 --> 00:02:02.240
+version upgrades and so on now since we
+
+00:01:59.520 --> 00:02:04.640
+already installed the dba library in the
+
+00:02:02.240 --> 00:02:07.360
+last lesson we only need to install the
+
+00:02:04.640 --> 00:02:09.200
+orm and the symphony cache in this
+
+00:02:07.360 --> 00:02:11.680
+lesson we're not going to install the
+
+00:02:09.200 --> 00:02:13.599
+annotations or yaml since we won't need
+
+00:02:11.680 --> 00:02:16.160
+them for our examples instead of
+
+00:02:13.599 --> 00:02:17.760
+annotations we'll be using attributes
+
+00:02:16.160 --> 00:02:20.080
+and we'll talk more about that in a few
+
+00:02:17.760 --> 00:02:24.239
+minutes so let's open the terminal and
+
+00:02:20.080 --> 00:02:27.120
+let's do composer require doctrine orm
+
+00:02:24.239 --> 00:02:28.800
+space symphony cache just like in
+
+00:02:27.120 --> 00:02:31.840
+previous lesson we'll work with the
+
+00:02:28.800 --> 00:02:35.599
+dedicated php file called doctrine orm
+
+00:02:31.840 --> 00:02:37.519
+example php as kind of our playground to
+
+00:02:35.599 --> 00:02:40.319
+test out some of the features of
+
+00:02:37.519 --> 00:02:42.959
+doctrine orm so i mentioned datamapper
+
+00:02:40.319 --> 00:02:45.440
+pattern earlier what exactly is a
+
+00:02:42.959 --> 00:02:47.840
+datamapper datamapper is a layer that
+
+00:02:45.440 --> 00:02:50.080
+simplifies data transfer between the
+
+00:02:47.840 --> 00:02:52.640
+in-memory objects and the persistent
+
+00:02:50.080 --> 00:02:55.120
+storage like database this allows the
+
+00:02:52.640 --> 00:02:57.680
+persistence layer to be decoupled and
+
+00:02:55.120 --> 00:03:00.480
+isolated from the domain or the business
+
+00:02:57.680 --> 00:03:02.879
+layer in doctrine orm the mapping can be
+
+00:03:00.480 --> 00:03:05.440
+done via attributes annotations
+
+00:03:02.879 --> 00:03:07.680
+configuration files or custom php
+
+00:03:05.440 --> 00:03:10.400
+mappers attributes and annotations are
+
+00:03:07.680 --> 00:03:12.640
+metadata that's added to the entities to
+
+00:03:10.400 --> 00:03:15.120
+create the mappings entities are just
+
+00:03:12.640 --> 00:03:17.840
+php objects that have an identity some
+
+00:03:15.120 --> 00:03:19.760
+kind of unique identifier like a primary
+
+00:03:17.840 --> 00:03:21.680
+key for example so let's create an
+
+00:03:19.760 --> 00:03:24.080
+entity class we were working with
+
+00:03:21.680 --> 00:03:26.480
+invoices table in the last lesson so
+
+00:03:24.080 --> 00:03:28.799
+let's create an invoice entity under the
+
+00:03:26.480 --> 00:03:31.120
+entity directory entities are just
+
+00:03:28.799 --> 00:03:33.440
+regular php classes though there are a
+
+00:03:31.120 --> 00:03:35.760
+few rules to keep in mind for example
+
+00:03:33.440 --> 00:03:38.000
+entity classes should not be final and
+
+00:03:35.760 --> 00:03:40.159
+should not have any final methods we're
+
+00:03:38.000 --> 00:03:42.879
+going to create a property for each
+
+00:03:40.159 --> 00:03:45.200
+column that we need to map to our table
+
+00:03:42.879 --> 00:03:47.840
+so if we open the database here and
+
+00:03:45.200 --> 00:03:50.640
+expand the invoices table we see that we
+
+00:03:47.840 --> 00:03:52.799
+have id amount invoice number status and
+
+00:03:50.640 --> 00:03:55.519
+created at columns so let's create
+
+00:03:52.799 --> 00:03:59.280
+property for each of those so we have
+
+00:03:55.519 --> 00:04:01.360
+private int id we have private flow
+
+00:03:59.280 --> 00:04:03.519
+amount and a quick note on this
+
+00:04:01.360 --> 00:04:06.080
+depending on your application using
+
+00:04:03.519 --> 00:04:08.799
+floats in general for money or storing
+
+00:04:06.080 --> 00:04:11.360
+monetary values as decimal or flow types
+
+00:04:08.799 --> 00:04:14.080
+in table may not be a good idea due to
+
+00:04:11.360 --> 00:04:16.560
+rounding and usual float issues instead
+
+00:04:14.080 --> 00:04:18.560
+for a serious app that deals with money
+
+00:04:16.560 --> 00:04:21.280
+you should consider storing it as a
+
+00:04:18.560 --> 00:04:23.520
+string or integer like sense again it
+
+00:04:21.280 --> 00:04:25.520
+depends on the application and what it
+
+00:04:23.520 --> 00:04:28.560
+needs we'll stick with float here to
+
+00:04:25.520 --> 00:04:31.040
+keep things simple we also need a string
+
+00:04:28.560 --> 00:04:33.120
+invoice number and we'll use camelcase
+
+00:04:31.040 --> 00:04:36.240
+for the property name even though the
+
+00:04:33.120 --> 00:04:38.400
+table column is in snake case we'll see
+
+00:04:36.240 --> 00:04:41.520
+how that can be mapped properly in a
+
+00:04:38.400 --> 00:04:44.000
+minute then we have invoice status and
+
+00:04:41.520 --> 00:04:47.040
+invoice status is an enum right so we
+
+00:04:44.000 --> 00:04:49.600
+want to map that to an enum class called
+
+00:04:47.040 --> 00:04:52.080
+invoice status so we'll type hinted as
+
+00:04:49.600 --> 00:04:54.800
+invoice status and call the property
+
+00:04:52.080 --> 00:04:57.120
+status and finally we have created a
+
+00:04:54.800 --> 00:04:59.919
+date datetime where type should be a
+
+00:04:57.120 --> 00:05:03.280
+daytime object so we'll do datetime and
+
+00:04:59.919 --> 00:05:05.840
+call it created at we can add behaviors
+
+00:05:03.280 --> 00:05:08.240
+to our entities either by providing
+
+00:05:05.840 --> 00:05:11.280
+getter and setter methods or can use
+
+00:05:08.240 --> 00:05:13.199
+something called dtos and mutators we'll
+
+00:05:11.280 --> 00:05:15.440
+use getter and setter methods for this
+
+00:05:13.199 --> 00:05:18.240
+example to keep things simpler so let's
+
+00:05:15.440 --> 00:05:20.880
+generate them with the help of our ide
+
+00:05:18.240 --> 00:05:22.639
+we only need a getter for the id because
+
+00:05:20.880 --> 00:05:25.199
+that will be the primary key and we
+
+00:05:22.639 --> 00:05:27.360
+shouldn't allow id to be set since it
+
+00:05:25.199 --> 00:05:30.080
+will be auto generated so we'll press
+
+00:05:27.360 --> 00:05:32.960
+alt enter here and we'll add getter we
+
+00:05:30.080 --> 00:05:35.360
+can then press alt insert and generate
+
+00:05:32.960 --> 00:05:37.919
+getters and setters we'll select all of
+
+00:05:35.360 --> 00:05:40.160
+them here and we'll generate fluent
+
+00:05:37.919 --> 00:05:42.400
+setters and then i'm simply going to
+
+00:05:40.160 --> 00:05:44.479
+remove the redundant duct blocks from
+
+00:05:42.400 --> 00:05:46.720
+here and this is good enough so as you
+
+00:05:44.479 --> 00:05:49.759
+can see we basically just have a plain
+
+00:05:46.720 --> 00:05:52.240
+php class this is not an entity yet how
+
+00:05:49.759 --> 00:05:54.560
+can we turn this into an entity and map
+
+00:05:52.240 --> 00:05:56.880
+it to the database table columns i
+
+00:05:54.560 --> 00:05:59.199
+mentioned metadata via attributes or
+
+00:05:56.880 --> 00:06:01.600
+annotations earlier so we need to add
+
+00:05:59.199 --> 00:06:03.680
+some kind of metadata to our entity
+
+00:06:01.600 --> 00:06:06.400
+class as well as its properties to
+
+00:06:03.680 --> 00:06:08.080
+properly map to the correct table and
+
+00:06:06.400 --> 00:06:10.080
+its columns we're going to use
+
+00:06:08.080 --> 00:06:12.720
+attributes but you could use annotations
+
+00:06:10.080 --> 00:06:13.759
+or config files or php mappers if you
+
+00:06:12.720 --> 00:06:16.000
+wanted to you can check the
+
+00:06:13.759 --> 00:06:18.160
+documentation for more information on
+
+00:06:16.000 --> 00:06:20.400
+that but we'll be using attributes so
+
+00:06:18.160 --> 00:06:22.720
+first we need to identify the class as
+
+00:06:20.400 --> 00:06:24.800
+an entity so we'll add entity attribute
+
+00:06:22.720 --> 00:06:27.520
+here and then we need to map this to a
+
+00:06:24.800 --> 00:06:29.520
+table name so we'll use table attribute
+
+00:06:27.520 --> 00:06:31.520
+and in a constructor we can pass few
+
+00:06:29.520 --> 00:06:34.160
+arguments here now we just care about
+
+00:06:31.520 --> 00:06:36.720
+the name for this example so we'll pass
+
+00:06:34.160 --> 00:06:39.280
+invoices as the table name and we can
+
+00:06:36.720 --> 00:06:41.919
+move on to mapping the properties to the
+
+00:06:39.280 --> 00:06:43.919
+columns so first here we have the id
+
+00:06:41.919 --> 00:06:46.960
+property which should be mapped to the
+
+00:06:43.919 --> 00:06:49.520
+id primary key on the invoices table now
+
+00:06:46.960 --> 00:06:52.639
+since this is a primary key and it's an
+
+00:06:49.520 --> 00:06:55.280
+id we can use the id attribute and
+
+00:06:52.639 --> 00:06:57.919
+because it's mapped to a table column we
+
+00:06:55.280 --> 00:06:59.759
+are going to use the column attribute as
+
+00:06:57.919 --> 00:07:02.319
+well and within the parenthesis we can
+
+00:06:59.759 --> 00:07:04.400
+pass few arguments as well we can pass
+
+00:07:02.319 --> 00:07:07.039
+the column name if it's different and
+
+00:07:04.400 --> 00:07:09.039
+this is where you would pass snake case
+
+00:07:07.039 --> 00:07:10.800
+name if you were changing the name of
+
+00:07:09.039 --> 00:07:12.960
+the property so in the case of invoice
+
+00:07:10.800 --> 00:07:14.880
+number we could pass invoice underscore
+
+00:07:12.960 --> 00:07:17.120
+number instead of invoice number in the
+
+00:07:14.880 --> 00:07:20.000
+camo case another thing that we can set
+
+00:07:17.120 --> 00:07:22.479
+here is the type of the column and in
+
+00:07:20.000 --> 00:07:24.479
+this case uh the type of id is integer
+
+00:07:22.479 --> 00:07:26.800
+but we don't actually need to do that
+
+00:07:24.479 --> 00:07:28.400
+because we're using type hints so if
+
+00:07:26.800 --> 00:07:30.720
+you're not using tie pins then you need
+
+00:07:28.400 --> 00:07:33.599
+to specify the type or if you want to be
+
+00:07:30.720 --> 00:07:35.840
+explicit on what type you want then you
+
+00:07:33.599 --> 00:07:37.840
+would specify the type otherwise you can
+
+00:07:35.840 --> 00:07:40.160
+just stick to the type hinting and it
+
+00:07:37.840 --> 00:07:42.400
+should work for the most cases one other
+
+00:07:40.160 --> 00:07:45.319
+thing that we need to do is that we need
+
+00:07:42.400 --> 00:07:47.599
+to mark this id as auto-incremented or
+
+00:07:45.319 --> 00:07:50.400
+auto-generated column we can use
+
+00:07:47.599 --> 00:07:52.400
+generated value attribute for that case
+
+00:07:50.400 --> 00:07:54.560
+and in the parenthesis we can pass a
+
+00:07:52.400 --> 00:07:56.879
+strategy now the strategy by default is
+
+00:07:54.560 --> 00:07:58.960
+set to auto which is good enough for our
+
+00:07:56.879 --> 00:08:01.120
+case let's move on to the amount we'll
+
+00:07:58.960 --> 00:08:03.599
+do the same thing here this is a column
+
+00:08:01.120 --> 00:08:05.759
+but the type in database is not float
+
+00:08:03.599 --> 00:08:08.639
+it's decimal so we're going to set the
+
+00:08:05.759 --> 00:08:11.039
+type to decimal and then we also need to
+
+00:08:08.639 --> 00:08:13.680
+set the precision and the scale because
+
+00:08:11.039 --> 00:08:16.800
+precision is 10 and scale is 2. so we'll
+
+00:08:13.680 --> 00:08:19.039
+do precision 10 and scale 2. next we
+
+00:08:16.800 --> 00:08:20.800
+need to do the invoice number and for
+
+00:08:19.039 --> 00:08:22.800
+this case the type we don't need to
+
+00:08:20.800 --> 00:08:24.720
+specify because we are type hinting but
+
+00:08:22.800 --> 00:08:26.720
+we do need to specify the name of the
+
+00:08:24.720 --> 00:08:30.000
+column because we're mapping it to
+
+00:08:26.720 --> 00:08:32.399
+invoice underscore number and for the
+
+00:08:30.000 --> 00:08:34.719
+invoice status we'll do the same thing
+
+00:08:32.399 --> 00:08:37.440
+column and again the type we don't need
+
+00:08:34.719 --> 00:08:40.320
+to specify but since we're mapping this
+
+00:08:37.440 --> 00:08:42.159
+to an enum type if you were not using
+
+00:08:40.320 --> 00:08:45.360
+type hints you would have to specify
+
+00:08:42.159 --> 00:08:47.839
+enum type and set the invoice status
+
+00:08:45.360 --> 00:08:50.160
+enum class here but again we don't need
+
+00:08:47.839 --> 00:08:52.800
+to do that because we are using typings
+
+00:08:50.160 --> 00:08:55.279
+so we'll move on to the created at
+
+00:08:52.800 --> 00:08:57.680
+column we'll add the column attribute
+
+00:08:55.279 --> 00:08:59.279
+here as well and we need to set the name
+
+00:08:57.680 --> 00:09:02.480
+here since the name in the database
+
+00:08:59.279 --> 00:09:04.399
+table is created underscore at one thing
+
+00:09:02.480 --> 00:09:06.160
+i want to mention is that if you're
+
+00:09:04.399 --> 00:09:08.640
+specifying the types you don't actually
+
+00:09:06.160 --> 00:09:10.959
+have to hard code the types in this way
+
+00:09:08.640 --> 00:09:13.760
+you can use constants instead so we can
+
+00:09:10.959 --> 00:09:16.399
+do types decimal in this case one of the
+
+00:09:13.760 --> 00:09:18.959
+cool features of orm is the ability to
+
+00:09:16.399 --> 00:09:20.959
+set up the associations or relationships
+
+00:09:18.959 --> 00:09:23.279
+between the entities there are different
+
+00:09:20.959 --> 00:09:25.600
+types of associations that can be set up
+
+00:09:23.279 --> 00:09:28.399
+like one two one one too many many to
+
+00:09:25.600 --> 00:09:31.519
+one and many too many now one too many
+
+00:09:28.399 --> 00:09:34.320
+and many to one is one association type
+
+00:09:31.519 --> 00:09:37.120
+it is just two sides of the relation so
+
+00:09:34.320 --> 00:09:38.800
+one too many is like an inverse of many
+
+00:09:37.120 --> 00:09:41.040
+to one so let's see what we can
+
+00:09:38.800 --> 00:09:43.920
+associate the invoice with typically
+
+00:09:41.040 --> 00:09:46.560
+invoices have items or rows right each
+
+00:09:43.920 --> 00:09:49.440
+item usually consists of description
+
+00:09:46.560 --> 00:09:51.360
+quantity and price per unit it may also
+
+00:09:49.440 --> 00:09:53.279
+have things like sales tax but we're
+
+00:09:51.360 --> 00:09:55.839
+going to keep it simple i've already
+
+00:09:53.279 --> 00:09:58.000
+created a table called invoice items
+
+00:09:55.839 --> 00:10:01.200
+here and if we open the columns we see
+
+00:09:58.000 --> 00:10:04.160
+that we have id invoice id description
+
+00:10:01.200 --> 00:10:06.880
+quantity and unit price invoice id is
+
+00:10:04.160 --> 00:10:09.440
+the foreign key that references the id
+
+00:10:06.880 --> 00:10:11.600
+column on the invoices table so let's
+
+00:10:09.440 --> 00:10:13.760
+create an entity for that so i'm going
+
+00:10:11.600 --> 00:10:16.560
+to open the project again and we're
+
+00:10:13.760 --> 00:10:19.040
+going to create a new php class called
+
+00:10:16.560 --> 00:10:21.200
+invoice item we'll mark this as an
+
+00:10:19.040 --> 00:10:23.760
+entity and we'll add the table attribute
+
+00:10:21.200 --> 00:10:27.279
+with the invoice items table name then
+
+00:10:23.760 --> 00:10:30.800
+we have private int id we have private
+
+00:10:27.279 --> 00:10:34.320
+int invoice id private string
+
+00:10:30.800 --> 00:10:36.959
+description private int quantity and
+
+00:10:34.320 --> 00:10:40.000
+private float unit price let's map these
+
+00:10:36.959 --> 00:10:43.120
+to the table columns so this is the id
+
+00:10:40.000 --> 00:10:45.519
+and it's the column and it is generated
+
+00:10:43.120 --> 00:10:48.560
+value the invoice id will just set it to
+
+00:10:45.519 --> 00:10:50.800
+column attribute description also just a
+
+00:10:48.560 --> 00:10:52.959
+column so let's copy that we'll do the
+
+00:10:50.800 --> 00:10:55.920
+same thing for these we need to change
+
+00:10:52.959 --> 00:10:58.079
+the name of the invoice id to invoice
+
+00:10:55.920 --> 00:11:00.000
+underscore id and we'll do the same
+
+00:10:58.079 --> 00:11:01.839
+thing for the unit price and we also
+
+00:11:00.000 --> 00:11:04.320
+need to specify the precision and the
+
+00:11:01.839 --> 00:11:07.920
+scale here so we'll do name unit
+
+00:11:04.320 --> 00:11:10.320
+underscore price precision 10 scale 2.
+
+00:11:07.920 --> 00:11:14.000
+we also need to set the type here so
+
+00:11:10.320 --> 00:11:16.160
+we'll do type types decimal now this
+
+00:11:14.000 --> 00:11:18.320
+entity is not associated with the
+
+00:11:16.160 --> 00:11:20.640
+invoice yet what kind of relationship
+
+00:11:18.320 --> 00:11:23.440
+makes more sense for the invoice entity
+
+00:11:20.640 --> 00:11:25.839
+to have invoice items is it one to one
+
+00:11:23.440 --> 00:11:28.399
+many too many one too many or many to
+
+00:11:25.839 --> 00:11:31.360
+one we can think about it this way each
+
+00:11:28.399 --> 00:11:34.399
+invoice can have many items but each
+
+00:11:31.360 --> 00:11:37.839
+invoice item can only be associated or
+
+00:11:34.399 --> 00:11:40.320
+belong to a single or one invoice so it
+
+00:11:37.839 --> 00:11:42.880
+sounds like one-to-many relationship
+
+00:11:40.320 --> 00:11:45.440
+from the invoice perspective and many to
+
+00:11:42.880 --> 00:11:47.440
+one relationship from the invoice items
+
+00:11:45.440 --> 00:11:49.120
+perspective it's easier to understand
+
+00:11:47.440 --> 00:11:51.200
+and think about it when reading the
+
+00:11:49.120 --> 00:11:53.440
+relationship from left to right where
+
+00:11:51.200 --> 00:11:56.000
+the left side refers to the current
+
+00:11:53.440 --> 00:11:58.959
+entity and the right side refers to the
+
+00:11:56.000 --> 00:12:01.600
+related entity for example from invoice
+
+00:11:58.959 --> 00:12:04.000
+perspective we established that it's
+
+00:12:01.600 --> 00:12:06.480
+one-to-many relationship and the one
+
+00:12:04.000 --> 00:12:09.440
+here refers to the current entity which
+
+00:12:06.480 --> 00:12:11.760
+is invoice entity in this case many part
+
+00:12:09.440 --> 00:12:14.000
+refers to the related entity which is
+
+00:12:11.760 --> 00:12:16.720
+the invoice item then if we switch over
+
+00:12:14.000 --> 00:12:19.519
+to the invoice item entity we establish
+
+00:12:16.720 --> 00:12:21.839
+that it's many-to-one relationship where
+
+00:12:19.519 --> 00:12:24.160
+again if we go from left to right the
+
+00:12:21.839 --> 00:12:27.120
+many refers to the current entity or
+
+00:12:24.160 --> 00:12:29.040
+invoice item in this case and one refers
+
+00:12:27.120 --> 00:12:30.880
+to the invoice so we're going to create
+
+00:12:29.040 --> 00:12:33.600
+the association on the invoice side
+
+00:12:30.880 --> 00:12:35.760
+first so we'll create a private items
+
+00:12:33.600 --> 00:12:37.360
+property we're going to add one too many
+
+00:12:35.760 --> 00:12:39.760
+attribute here and within the
+
+00:12:37.360 --> 00:12:42.720
+parenthesis we need to pass the target
+
+00:12:39.760 --> 00:12:45.680
+entity which in our case is invoice item
+
+00:12:42.720 --> 00:12:47.519
+so we'll do target entity invoice item
+
+00:12:45.680 --> 00:12:50.639
+now since we're dealing with multiple
+
+00:12:47.519 --> 00:12:53.120
+items here or collection of items we can
+
+00:12:50.639 --> 00:12:55.440
+type hint this to collection interface
+
+00:12:53.120 --> 00:12:57.680
+which is available as part of the
+
+00:12:55.440 --> 00:12:59.600
+doctrine orm so we'll type in these two
+
+00:12:57.680 --> 00:13:01.519
+collection we also need to initialize
+
+00:12:59.600 --> 00:13:03.680
+the collection in our constructor so
+
+00:13:01.519 --> 00:13:07.360
+we'll create a constructor and we'll do
+
+00:13:03.680 --> 00:13:09.279
+these items equals new array collection
+
+00:13:07.360 --> 00:13:11.600
+and as i mentioned the collection is the
+
+00:13:09.279 --> 00:13:13.920
+interface an array collection is the
+
+00:13:11.600 --> 00:13:16.320
+simple collection implementation that we
+
+00:13:13.920 --> 00:13:18.480
+can use now that we have the association
+
+00:13:16.320 --> 00:13:21.360
+set up on the invoice side let's set up
+
+00:13:18.480 --> 00:13:24.639
+association on the invoice item side so
+
+00:13:21.360 --> 00:13:27.120
+we need to add private invoice property
+
+00:13:24.639 --> 00:13:29.360
+and we can type hint this to invoice
+
+00:13:27.120 --> 00:13:31.279
+entity this association as mentioned
+
+00:13:29.360 --> 00:13:33.680
+before has to be many to one
+
+00:13:31.279 --> 00:13:35.839
+relationship so we'll add the many to
+
+00:13:33.680 --> 00:13:38.160
+one attribute here and we don't need to
+
+00:13:35.839 --> 00:13:40.800
+specify the target entity here to be
+
+00:13:38.160 --> 00:13:42.639
+invoice class because we are type
+
+00:13:40.800 --> 00:13:45.040
+hinting it here so we can get rid of
+
+00:13:42.639 --> 00:13:47.839
+that so now we have created what's
+
+00:13:45.040 --> 00:13:49.519
+called a bi-directional relationship
+
+00:13:47.839 --> 00:13:51.360
+relationships can be uni or
+
+00:13:49.519 --> 00:13:53.920
+bi-directional bi-directional
+
+00:13:51.360 --> 00:13:56.000
+relationships simply means it has both
+
+00:13:53.920 --> 00:13:58.399
+sides the owning and the inverse
+
+00:13:56.000 --> 00:14:01.120
+unidirectional means it just has the
+
+00:13:58.399 --> 00:14:03.760
+owning side owning side is the one that
+
+00:14:01.120 --> 00:14:06.240
+owns or holds the foreign key so in our
+
+00:14:03.760 --> 00:14:08.800
+case the foreign key is the invoice id
+
+00:14:06.240 --> 00:14:11.199
+so the invoice item is the owning site
+
+00:14:08.800 --> 00:14:13.920
+in bi-directional associations many to
+
+00:14:11.199 --> 00:14:16.800
+one is always the owning side and one
+
+00:14:13.920 --> 00:14:19.600
+too many is always the inverse side the
+
+00:14:16.800 --> 00:14:22.079
+owning side has to have the inversed by
+
+00:14:19.600 --> 00:14:24.560
+attribute which refers to the mapping of
+
+00:14:22.079 --> 00:14:26.639
+the inverse relationship so in here
+
+00:14:24.560 --> 00:14:29.279
+within many to one parenthesis we need
+
+00:14:26.639 --> 00:14:31.839
+to pass an inverse by argument and we
+
+00:14:29.279 --> 00:14:34.480
+need to set this to the name of the
+
+00:14:31.839 --> 00:14:36.639
+mapping on the inverse relationship so
+
+00:14:34.480 --> 00:14:39.519
+if we go back to the invoice the
+
+00:14:36.639 --> 00:14:42.480
+property name here is the items so
+
+00:14:39.519 --> 00:14:44.880
+that's the name we put in the inverse by
+
+00:14:42.480 --> 00:14:46.880
+so this is items and then the inverse
+
+00:14:44.880 --> 00:14:49.680
+side which is the invoice entity in this
+
+00:14:46.880 --> 00:14:51.680
+case has to pass the mapped by argument
+
+00:14:49.680 --> 00:14:54.480
+to the one to many attribute the mapped
+
+00:14:51.680 --> 00:14:57.199
+by argument refers to the name of the
+
+00:14:54.480 --> 00:14:59.279
+mapped field on the owning side so if we
+
+00:14:57.199 --> 00:15:02.079
+go to the invoice item this is the
+
+00:14:59.279 --> 00:15:04.079
+owning side and the name of the property
+
+00:15:02.079 --> 00:15:06.560
+is invoice so this is the name that we
+
+00:15:04.079 --> 00:15:08.959
+pass for the mapped by argument so we'll
+
+00:15:06.560 --> 00:15:11.519
+do invoice now i know this may seem and
+
+00:15:08.959 --> 00:15:13.519
+sound confusing but with time and
+
+00:15:11.519 --> 00:15:15.440
+practice it will make more sense
+
+00:15:13.519 --> 00:15:17.760
+doctrine's documentation has great
+
+00:15:15.440 --> 00:15:20.160
+examples so i encourage you to check it
+
+00:15:17.760 --> 00:15:22.240
+out to see how other relationships can
+
+00:15:20.160 --> 00:15:24.399
+be set up and how they work so let's
+
+00:15:22.240 --> 00:15:26.800
+generate some getters and setters for
+
+00:15:24.399 --> 00:15:29.279
+the invoice item as well including the
+
+00:15:26.800 --> 00:15:31.360
+invoice relationship and we're good to
+
+00:15:29.279 --> 00:15:34.079
+go all right let's open our playground
+
+00:15:31.360 --> 00:15:36.160
+php file and create the entity so that
+
+00:15:34.079 --> 00:15:38.240
+we can actually test this out i'm going
+
+00:15:36.160 --> 00:15:40.560
+to quickly create an array of items that
+
+00:15:38.240 --> 00:15:42.720
+will loop over to create the invoice
+
+00:15:40.560 --> 00:15:45.040
+items so we have three items here and
+
+00:15:42.720 --> 00:15:47.440
+each item contains the description the
+
+00:15:45.040 --> 00:15:49.839
+quantity and amount next let's create
+
+00:15:47.440 --> 00:15:52.880
+the invoice entity so we'll do invoice
+
+00:15:49.839 --> 00:15:54.880
+equals new invoice and we'll just chain
+
+00:15:52.880 --> 00:15:58.880
+some method calls here so we'll do set
+
+00:15:54.880 --> 00:16:01.120
+amount 45 set invoice number one set
+
+00:15:58.880 --> 00:16:03.759
+status we'll set it to
+
+00:16:01.120 --> 00:16:05.279
+pending by default and we'll set create
+
+00:16:03.759 --> 00:16:07.680
+it at to
+
+00:16:05.279 --> 00:16:09.920
+new date time an invoice number has to
+
+00:16:07.680 --> 00:16:11.839
+be string so we'll put this in quotes
+
+00:16:09.920 --> 00:16:14.320
+and this is good enough let's create the
+
+00:16:11.839 --> 00:16:18.160
+invoice item entities now so forage
+
+00:16:14.320 --> 00:16:20.399
+items as description quantity and unit
+
+00:16:18.160 --> 00:16:22.560
+price and as you can see i'm using array
+
+00:16:20.399 --> 00:16:25.279
+destructuring within the loop so we'll
+
+00:16:22.560 --> 00:16:26.639
+create item entity here we'll do item
+
+00:16:25.279 --> 00:16:29.199
+equals new
+
+00:16:26.639 --> 00:16:30.880
+invoice item and we'll chain some method
+
+00:16:29.199 --> 00:16:34.320
+calls here as well so we'll do set
+
+00:16:30.880 --> 00:16:36.959
+description description set quantity and
+
+00:16:34.320 --> 00:16:39.440
+unit price now we need to associate the
+
+00:16:36.959 --> 00:16:42.399
+invoice and items entities somehow so
+
+00:16:39.440 --> 00:16:44.399
+we'll do invoice add item and pass the
+
+00:16:42.399 --> 00:16:46.560
+item as an argument now let's create
+
+00:16:44.399 --> 00:16:48.880
+this method within the invoice entity
+
+00:16:46.560 --> 00:16:52.000
+and we can add this item to the items
+
+00:16:48.880 --> 00:16:54.639
+collection so we'll do items add item
+
+00:16:52.000 --> 00:16:56.880
+and return this since we're doing
+
+00:16:54.639 --> 00:16:59.199
+bi-directional association we need to
+
+00:16:56.880 --> 00:17:00.720
+associate the item with the invoice as
+
+00:16:59.199 --> 00:17:03.680
+well because right now we are
+
+00:17:00.720 --> 00:17:05.360
+associating the invoice with the invoice
+
+00:17:03.680 --> 00:17:08.319
+item but we don't have the invoice
+
+00:17:05.360 --> 00:17:10.880
+association to each item what i mean is
+
+00:17:08.319 --> 00:17:13.280
+that if we had an object of item entity
+
+00:17:10.880 --> 00:17:16.079
+and we called get invoice this would
+
+00:17:13.280 --> 00:17:18.480
+fail because we haven't associated the
+
+00:17:16.079 --> 00:17:21.199
+item with the invoice all we did is that
+
+00:17:18.480 --> 00:17:23.919
+we added this item to the invoice entity
+
+00:17:21.199 --> 00:17:27.360
+so we can do that here we can do item
+
+00:17:23.919 --> 00:17:30.240
+set invoice and pass this as an argument
+
+00:17:27.360 --> 00:17:32.640
+so we have created the entity objects we
+
+00:17:30.240 --> 00:17:35.280
+have associated them with each other how
+
+00:17:32.640 --> 00:17:37.039
+can we actually persist it and sync them
+
+00:17:35.280 --> 00:17:39.360
+with the database because remember
+
+00:17:37.039 --> 00:17:41.840
+persistence layer like database is
+
+00:17:39.360 --> 00:17:44.160
+separated in here these entities are
+
+00:17:41.840 --> 00:17:46.320
+just php objects and they're associated
+
+00:17:44.160 --> 00:17:48.160
+with each other but we haven't actually
+
+00:17:46.320 --> 00:17:50.240
+synced them with the database if i run
+
+00:17:48.160 --> 00:17:51.919
+this code it's not going to create any
+
+00:17:50.240 --> 00:17:53.679
+records in the database to actually
+
+00:17:51.919 --> 00:17:56.000
+persist them and save them to the
+
+00:17:53.679 --> 00:17:57.679
+database we need to use something called
+
+00:17:56.000 --> 00:18:00.240
+entitymanager you can think of
+
+00:17:57.679 --> 00:18:03.280
+entitymanager as like a main access
+
+00:18:00.240 --> 00:18:05.919
+point to orm or like an interface or an
+
+00:18:03.280 --> 00:18:08.480
+api it lets us manage entities in
+
+00:18:05.919 --> 00:18:11.440
+different states and the s entities have
+
+00:18:08.480 --> 00:18:14.320
+states entity can be in new managed
+
+00:18:11.440 --> 00:18:17.120
+detached or removed state when entities
+
+00:18:14.320 --> 00:18:19.840
+are just created like in here they are
+
+00:18:17.120 --> 00:18:22.400
+in new state to move them to manage
+
+00:18:19.840 --> 00:18:24.559
+state we need to persist them and to do
+
+00:18:22.400 --> 00:18:26.720
+that we need an entity manager let's
+
+00:18:24.559 --> 00:18:28.880
+create an instance of entitymanager we
+
+00:18:26.720 --> 00:18:31.360
+can call the create static method on the
+
+00:18:28.880 --> 00:18:33.440
+entitymanager class entitymanager as you
+
+00:18:31.360 --> 00:18:35.840
+can see requires two parameters
+
+00:18:33.440 --> 00:18:37.919
+connection and configuration connection
+
+00:18:35.840 --> 00:18:39.919
+is the database configuration parameters
+
+00:18:37.919 --> 00:18:42.080
+which we did in the last lesson when
+
+00:18:39.919 --> 00:18:44.640
+working with the dbal so what i'm going
+
+00:18:42.080 --> 00:18:47.200
+to do is i'm going to copy the snippet
+
+00:18:44.640 --> 00:18:49.679
+from last time and pass it here so as
+
+00:18:47.200 --> 00:18:51.919
+you can see we're accessing the database
+
+00:18:49.679 --> 00:18:54.160
+credentials using the env super global
+
+00:18:51.919 --> 00:18:56.000
+and we're storing them in a params array
+
+00:18:54.160 --> 00:18:57.919
+and we can simply pass that as the
+
+00:18:56.000 --> 00:19:00.320
+connection for the second argument we
+
+00:18:57.919 --> 00:19:02.240
+can create the configuration by calling
+
+00:19:00.320 --> 00:19:04.720
+the create attribute metadata
+
+00:19:02.240 --> 00:19:06.640
+configuration method on the setup class
+
+00:19:04.720 --> 00:19:08.880
+and note that if you wanted to use
+
+00:19:06.640 --> 00:19:11.280
+annotations or config files you could
+
+00:19:08.880 --> 00:19:13.200
+call appropriate methods for that since
+
+00:19:11.280 --> 00:19:15.600
+we're using attributes we're going to
+
+00:19:13.200 --> 00:19:17.360
+create attribute metadata configuration
+
+00:19:15.600 --> 00:19:19.280
+we need to give this method the path
+
+00:19:17.360 --> 00:19:22.480
+where the entities are stored so we'll
+
+00:19:19.280 --> 00:19:24.880
+do dir constant slash entity let's
+
+00:19:22.480 --> 00:19:27.360
+assign this to a variable here we'll
+
+00:19:24.880 --> 00:19:30.320
+call this entitymanager and let's move
+
+00:19:27.360 --> 00:19:32.880
+this somewhere on top so we'll put it
+
+00:19:30.320 --> 00:19:35.280
+right here and then we can persist our
+
+00:19:32.880 --> 00:19:37.280
+entities by calling the persist method
+
+00:19:35.280 --> 00:19:39.520
+on the entitymanager which will put
+
+00:19:37.280 --> 00:19:41.440
+entities in a managed state so we'll
+
+00:19:39.520 --> 00:19:43.840
+call persist for the invoice and we'll
+
+00:19:41.440 --> 00:19:46.400
+call persist for each invoice item
+
+00:19:43.840 --> 00:19:48.880
+within the loop note that the persist
+
+00:19:46.400 --> 00:19:51.360
+does not actually create a record in the
+
+00:19:48.880 --> 00:19:53.280
+database or run any queries it simply
+
+00:19:51.360 --> 00:19:55.919
+gives the control of entities
+
+00:19:53.280 --> 00:19:58.000
+persistence to the entity manager we can
+
+00:19:55.919 --> 00:19:59.679
+easily test this by executing this code
+
+00:19:58.000 --> 00:20:01.840
+and checking the table so i'm going to
+
+00:19:59.679 --> 00:20:04.799
+open the terminal here let's clear this
+
+00:20:01.840 --> 00:20:07.600
+out i'm going to run php app doctrine
+
+00:20:04.799 --> 00:20:09.840
+orm example no errors so that's a good
+
+00:20:07.600 --> 00:20:12.080
+sign let's open the database and as you
+
+00:20:09.840 --> 00:20:14.240
+can see both of them are empty to
+
+00:20:12.080 --> 00:20:16.880
+actually sync it with the database we
+
+00:20:14.240 --> 00:20:19.600
+need to call a method called flash so
+
+00:20:16.880 --> 00:20:22.080
+let's call flash on the entity manager
+
+00:20:19.600 --> 00:20:24.240
+here and let's run the code again no
+
+00:20:22.080 --> 00:20:26.720
+errors so that's a good sign let's open
+
+00:20:24.240 --> 00:20:28.480
+the tables refresh and as you can see
+
+00:20:26.720 --> 00:20:31.039
+there is an invoice created with the
+
+00:20:28.480 --> 00:20:33.200
+amount 45 let's refresh the invoice
+
+00:20:31.039 --> 00:20:35.760
+items and as you can see we have three
+
+00:20:33.200 --> 00:20:38.240
+items created here so how does this work
+
+00:20:35.760 --> 00:20:40.559
+exactly or how does doctrine keep track
+
+00:20:38.240 --> 00:20:42.960
+of which entities need to be synced with
+
+00:20:40.559 --> 00:20:45.679
+the database and which are not doctrine
+
+00:20:42.960 --> 00:20:47.919
+internally implements and uses something
+
+00:20:45.679 --> 00:20:50.000
+called the unit of work unit of work
+
+00:20:47.919 --> 00:20:52.559
+basically is responsible for keeping
+
+00:20:50.000 --> 00:20:54.559
+track of changes it handles the entity
+
+00:20:52.559 --> 00:20:56.960
+states in which order things need to
+
+00:20:54.559 --> 00:20:59.600
+execute and so on so when we call the
+
+00:20:56.960 --> 00:21:02.320
+persist for example it basically cues
+
+00:20:59.600 --> 00:21:04.799
+the operation to be executed whenever
+
+00:21:02.320 --> 00:21:07.360
+the flash method is called same goes for
+
+00:21:04.799 --> 00:21:09.840
+deleting entities we can call the remove
+
+00:21:07.360 --> 00:21:13.039
+method on entitymanager which puts
+
+00:21:09.840 --> 00:21:15.039
+entity in a remote state so after saving
+
+00:21:13.039 --> 00:21:18.080
+the invoice what we can do is that we
+
+00:21:15.039 --> 00:21:20.559
+can do entity manager remove now if we
+
+00:21:18.080 --> 00:21:22.799
+run the code again the remove is not
+
+00:21:20.559 --> 00:21:25.520
+going to run any queries because we
+
+00:21:22.799 --> 00:21:28.320
+haven't ran the flash after so let's run
+
+00:21:25.520 --> 00:21:30.880
+this code and refresh the table we see
+
+00:21:28.320 --> 00:21:33.200
+that we have second invoice here and we
+
+00:21:30.880 --> 00:21:35.280
+have six items here because the last
+
+00:21:33.200 --> 00:21:37.679
+three is for the second invoice if we
+
+00:21:35.280 --> 00:21:40.640
+wanted to remove the invoice we need to
+
+00:21:37.679 --> 00:21:43.440
+run flash so we'll do flash and run it
+
+00:21:40.640 --> 00:21:45.679
+again and as you can see no new invoice
+
+00:21:43.440 --> 00:21:48.559
+was created if we refresh the invoice
+
+00:21:45.679 --> 00:21:50.559
+items we still have six items so this
+
+00:21:48.559 --> 00:21:53.280
+actually means that we can create
+
+00:21:50.559 --> 00:21:55.360
+entities delete them do some updates and
+
+00:21:53.280 --> 00:21:57.600
+at the end of all of that invoke the
+
+00:21:55.360 --> 00:22:00.400
+flash method once to run all the
+
+00:21:57.600 --> 00:22:03.280
+necessary queries efficiently so unit of
+
+00:22:00.400 --> 00:22:05.440
+work is responsible for figuring out
+
+00:22:03.280 --> 00:22:07.679
+what to do when the flash method is
+
+00:22:05.440 --> 00:22:09.919
+called what queries to run in what order
+
+00:22:07.679 --> 00:22:12.080
+to run and so on note that the more
+
+00:22:09.919 --> 00:22:14.480
+entities you manage the bigger the unit
+
+00:22:12.080 --> 00:22:16.720
+of work gets and the bigger it gets the
+
+00:22:14.480 --> 00:22:18.720
+heavier the execution becomes we can
+
+00:22:16.720 --> 00:22:21.200
+check the size of unit of work by
+
+00:22:18.720 --> 00:22:23.440
+calling get unit of work method on the
+
+00:22:21.200 --> 00:22:25.840
+entitymanager and then calling the size
+
+00:22:23.440 --> 00:22:28.320
+on that let's run the code and as you
+
+00:22:25.840 --> 00:22:30.720
+can see it prints four because that's
+
+00:22:28.320 --> 00:22:33.200
+the number of entities it is managing we
+
+00:22:30.720 --> 00:22:35.600
+are managing one invoice entity and
+
+00:22:33.200 --> 00:22:37.520
+we're managing three invoice items
+
+00:22:35.600 --> 00:22:39.760
+entities and that's the size that it
+
+00:22:37.520 --> 00:22:43.120
+prints now notice how we're calling
+
+00:22:39.760 --> 00:22:46.000
+persist for each invoice item within the
+
+00:22:43.120 --> 00:22:48.400
+loop we can add something called cascade
+
+00:22:46.000 --> 00:22:50.320
+attribute to the invoice entity on the
+
+00:22:48.400 --> 00:22:52.480
+items property and get rid of the
+
+00:22:50.320 --> 00:22:55.440
+persist call from here so we're going to
+
+00:22:52.480 --> 00:22:57.440
+go to invoice entity scroll up to the
+
+00:22:55.440 --> 00:22:59.919
+items property and there is another
+
+00:22:57.440 --> 00:23:02.720
+argument here called cascade and we can
+
+00:22:59.919 --> 00:23:05.440
+pass an array of actions that we want to
+
+00:23:02.720 --> 00:23:07.919
+cascade whenever that action happens on
+
+00:23:05.440 --> 00:23:10.640
+the invoice entity so we can cascade on
+
+00:23:07.919 --> 00:23:13.440
+persist and we can cascade on remove for
+
+00:23:10.640 --> 00:23:16.240
+example now let's get rid of persist
+
+00:23:13.440 --> 00:23:19.520
+from here let's open the terminal run
+
+00:23:16.240 --> 00:23:21.919
+the code no errors so that's a good sign
+
+00:23:19.520 --> 00:23:24.559
+let's refresh the table and sure enough
+
+00:23:21.919 --> 00:23:26.720
+we have an invoice we refresh the items
+
+00:23:24.559 --> 00:23:29.600
+and we have the items there as well now
+
+00:23:26.720 --> 00:23:32.320
+if we remove the cascade part from the
+
+00:23:29.600 --> 00:23:34.880
+invoice here we're going to get an error
+
+00:23:32.320 --> 00:23:37.440
+so let's say that i removed persist and
+
+00:23:34.880 --> 00:23:39.280
+we're only cascading remove when we run
+
+00:23:37.440 --> 00:23:41.279
+this code we're going to get an
+
+00:23:39.280 --> 00:23:43.520
+exception and the exception will give
+
+00:23:41.279 --> 00:23:45.360
+you ways to solve it for example it
+
+00:23:43.520 --> 00:23:48.080
+tells you that this relationship was not
+
+00:23:45.360 --> 00:23:51.200
+configured to cascade persist operation
+
+00:23:48.080 --> 00:23:54.480
+so either we have to call persist within
+
+00:23:51.200 --> 00:23:57.279
+the loop or we have to add the cascade
+
+00:23:54.480 --> 00:23:59.120
+persist option we can find entities by
+
+00:23:57.279 --> 00:24:01.600
+calling the find method on the
+
+00:23:59.120 --> 00:24:03.760
+entitymanager note that when we fetch an
+
+00:24:01.600 --> 00:24:05.679
+entity we don't need to call the persist
+
+00:24:03.760 --> 00:24:08.000
+method to make it managed because
+
+00:24:05.679 --> 00:24:10.000
+entities that are fetched are already in
+
+00:24:08.000 --> 00:24:12.400
+manage state so what we can do is that
+
+00:24:10.000 --> 00:24:14.480
+instead of doing any of this we're going
+
+00:24:12.400 --> 00:24:17.679
+to comment this out for now and instead
+
+00:24:14.480 --> 00:24:20.400
+we'll do entitymanager find and pass the
+
+00:24:17.679 --> 00:24:22.799
+invoice entity class here and then the
+
+00:24:20.400 --> 00:24:25.919
+id of the invoice now let's see what
+
+00:24:22.799 --> 00:24:28.159
+some of the ids are we have 8 9 14 15
+
+00:24:25.919 --> 00:24:30.240
+let's do the latest one so let's do 15
+
+00:24:28.159 --> 00:24:32.559
+and this is going to return the invoice
+
+00:24:30.240 --> 00:24:34.400
+entity and then what we can do is that
+
+00:24:32.559 --> 00:24:36.480
+we can change the status to something
+
+00:24:34.400 --> 00:24:38.080
+like paid now we don't need to persist
+
+00:24:36.480 --> 00:24:40.480
+the invoice entity here because it's
+
+00:24:38.080 --> 00:24:42.799
+already in the manage state if we call
+
+00:24:40.480 --> 00:24:44.400
+flash it's actually going to save this
+
+00:24:42.799 --> 00:24:46.559
+in the database so let's open the
+
+00:24:44.400 --> 00:24:48.640
+terminal around the code let's open the
+
+00:24:46.559 --> 00:24:51.200
+table and we should see this status
+
+00:24:48.640 --> 00:24:53.440
+update on refresh so let's refresh and
+
+00:24:51.200 --> 00:24:56.799
+sure enough the status was updated let's
+
+00:24:53.440 --> 00:24:58.480
+do the same thing for invoice id14 and
+
+00:24:56.799 --> 00:25:01.200
+we're also going to change one of its
+
+00:24:58.480 --> 00:25:03.279
+items so we'll do invoice get items and
+
+00:25:01.200 --> 00:25:06.240
+we'll get the first item and we'll
+
+00:25:03.279 --> 00:25:08.000
+simply set description to something like
+
+00:25:06.240 --> 00:25:10.320
+fubar now as you can see we're not
+
+00:25:08.000 --> 00:25:12.400
+calling persist here when we call the
+
+00:25:10.320 --> 00:25:14.159
+flash doctrine is going to figure out
+
+00:25:12.400 --> 00:25:16.320
+that we're updating the invoice and
+
+00:25:14.159 --> 00:25:18.720
+we're also updating one of its items so
+
+00:25:16.320 --> 00:25:20.799
+let's run the code no errors so that's a
+
+00:25:18.720 --> 00:25:22.960
+good sign let's refresh the invoices
+
+00:25:20.799 --> 00:25:25.200
+table we see that status was updated
+
+00:25:22.960 --> 00:25:27.679
+let's refresh the invoice items and the
+
+00:25:25.200 --> 00:25:28.880
+item that's going to be updated is this
+
+00:25:27.679 --> 00:25:31.520
+one right here because that's the
+
+00:25:28.880 --> 00:25:33.679
+invoice id 14 and the first one is this
+
+00:25:31.520 --> 00:25:35.919
+so this should be changed to full bar so
+
+00:25:33.679 --> 00:25:38.159
+let's refresh and as you can see it was
+
+00:25:35.919 --> 00:25:40.640
+changed to fubar so this was a bit of an
+
+00:25:38.159 --> 00:25:42.960
+overview of doctrine orm to get you
+
+00:25:40.640 --> 00:25:45.360
+familiar with the doctrine orm and how
+
+00:25:42.960 --> 00:25:47.840
+orm works in general and teach you what
+
+00:25:45.360 --> 00:25:50.320
+entities are how to create them what
+
+00:25:47.840 --> 00:25:52.559
+data mapper is how to map them to table
+
+00:25:50.320 --> 00:25:54.559
+and columns and so on in the next lesson
+
+00:25:52.559 --> 00:25:57.039
+we're going to learn some of the other
+
+00:25:54.559 --> 00:25:59.840
+features of doctrine orm like its query
+
+00:25:57.039 --> 00:26:02.320
+builder something called dql lifecycle
+
+00:25:59.840 --> 00:26:04.159
+methods and so on so stay tuned for that
+
+00:26:02.320 --> 00:26:06.080
+thank you so much for watching the video
+
+00:26:04.159 --> 00:26:08.320
+smash the like button if you enjoy my
+
+00:26:06.080 --> 00:26:10.159
+content and subscribe to the channel if
+
+00:26:08.320 --> 00:26:12.159
+you haven't already done so it really
+
+00:26:10.159 --> 00:26:14.400
+helps the youtube's algorithm recommend
+
+00:26:12.159 --> 00:26:16.240
+my videos to more developers so thank
+
+00:26:14.400 --> 00:26:19.480
+you again and as always i'll see you
+
+00:26:16.240 --> 00:26:19.480
+next time

@@ -1,0 +1,1408 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.400 --> 00:00:10.080
+let's Implement larval's route model
+
+00:00:07.379 --> 00:00:12.360
+binding in our slim application route
+
+00:00:10.080 --> 00:00:14.519
+model binding is basically a convenient
+
+00:00:12.360 --> 00:00:17.400
+way to automatically inject the model
+
+00:00:14.519 --> 00:00:19.680
+instance directly in the routes and in
+
+00:00:17.400 --> 00:00:22.020
+controller methods in our case there
+
+00:00:19.680 --> 00:00:23.520
+would be entities and not the models so
+
+00:00:22.020 --> 00:00:25.560
+for example in the transaction
+
+00:00:23.520 --> 00:00:27.779
+controller within the get method here
+
+00:00:25.560 --> 00:00:29.640
+instead of injecting the array of
+
+00:00:27.779 --> 00:00:32.040
+arguments we could inject the
+
+00:00:29.640 --> 00:00:35.460
+transaction entity directly something
+
+00:00:32.040 --> 00:00:37.320
+like transaction transaction and then we
+
+00:00:35.460 --> 00:00:39.780
+wouldn't need to do this anymore because
+
+00:00:37.320 --> 00:00:41.579
+we already have the transaction entity
+
+00:00:39.780 --> 00:00:44.399
+so we would be able to get rid of this
+
+00:00:41.579 --> 00:00:46.739
+boilerplate code well this works out of
+
+00:00:44.399 --> 00:00:49.260
+the box in laravel but in our slim
+
+00:00:46.739 --> 00:00:51.360
+application it does not we need to
+
+00:00:49.260 --> 00:00:53.399
+define a custom route strategy to be
+
+00:00:51.360 --> 00:00:56.160
+able to inject custom things in
+
+00:00:53.399 --> 00:00:58.199
+controllers like entities in slim PHP
+
+00:00:56.160 --> 00:01:00.480
+route callback signature or the
+
+00:00:58.199 --> 00:01:03.120
+controller signature is determined by
+
+00:01:00.480 --> 00:01:05.100
+the route strategy we're currently using
+
+00:01:03.120 --> 00:01:08.040
+the default strategy which provides the
+
+00:01:05.100 --> 00:01:10.020
+request Quest response and arguments as
+
+00:01:08.040 --> 00:01:12.119
+you can see in the documentation here we
+
+00:01:10.020 --> 00:01:14.700
+could change the default strategy and
+
+00:01:12.119 --> 00:01:17.760
+use either another built-in strategy or
+
+00:01:14.700 --> 00:01:20.400
+create our own this example here changes
+
+00:01:17.760 --> 00:01:23.220
+the default strategy to request response
+
+00:01:20.400 --> 00:01:25.619
+args strategy which is similar to the
+
+00:01:23.220 --> 00:01:28.380
+default one that is set in slim which is
+
+00:01:25.619 --> 00:01:29.880
+just a request response strategy the
+
+00:01:28.380 --> 00:01:31.680
+main difference between the two is that
+
+00:01:29.880 --> 00:01:35.280
+the default strategy provides route
+
+00:01:31.680 --> 00:01:37.860
+arguments as one array while the request
+
+00:01:35.280 --> 00:01:40.439
+response ARG strategy puts each route
+
+00:01:37.860 --> 00:01:42.659
+placeholder as a separate argument we
+
+00:01:40.439 --> 00:01:45.060
+can create custom strategy and Implement
+
+00:01:42.659 --> 00:01:47.460
+invocation strategy interface and set
+
+00:01:45.060 --> 00:01:49.259
+that as our default so let's create a
+
+00:01:47.460 --> 00:01:51.420
+new class we're going to create it
+
+00:01:49.259 --> 00:01:56.159
+within the app namespace so we'll call
+
+00:01:51.420 --> 00:01:59.340
+this route entity binding strategy
+
+00:01:56.159 --> 00:02:01.619
+we're going to implement the invocation
+
+00:01:59.340 --> 00:02:04.380
+strategy interface and we're going to
+
+00:02:01.619 --> 00:02:06.780
+provide the invoke method implementation
+
+00:02:04.380 --> 00:02:09.360
+for now let's just call this callable
+
+00:02:06.780 --> 00:02:13.040
+function and return its value so we'll
+
+00:02:09.360 --> 00:02:16.560
+do return callable pass the request
+
+00:02:13.040 --> 00:02:19.200
+response and Route arguments this
+
+00:02:16.560 --> 00:02:21.780
+basically is pretty much the same as our
+
+00:02:19.200 --> 00:02:24.180
+default request response strategy we're
+
+00:02:21.780 --> 00:02:26.879
+providing request response and then
+
+00:02:24.180 --> 00:02:29.340
+route arguments as single array let's
+
+00:02:26.879 --> 00:02:31.140
+set this as our default strategy so
+
+00:02:29.340 --> 00:02:33.720
+we're going to open the container
+
+00:02:31.140 --> 00:02:37.920
+bindings and right after creating our
+
+00:02:33.720 --> 00:02:40.319
+app we'll do app get route collector set
+
+00:02:37.920 --> 00:02:43.319
+default invocation strategy and we'll
+
+00:02:40.319 --> 00:02:45.959
+instantiate the route entity binding
+
+00:02:43.319 --> 00:02:48.239
+strategy this way let's import the code
+
+00:02:45.959 --> 00:02:50.760
+and let's test this out so let's open
+
+00:02:48.239 --> 00:02:53.040
+the browser let's refresh the page and
+
+00:02:50.760 --> 00:02:55.200
+everything is still loading the same way
+
+00:02:53.040 --> 00:02:57.540
+great so now we can continue the
+
+00:02:55.200 --> 00:02:59.700
+implementation we need a way to inspect
+
+00:02:57.540 --> 00:03:02.700
+the arguments that a controller method
+
+00:02:59.700 --> 00:03:04.560
+is expecting this callable right here is
+
+00:03:02.700 --> 00:03:06.239
+basically the method call to a
+
+00:03:04.560 --> 00:03:08.760
+controller method or a callback
+
+00:03:06.239 --> 00:03:10.440
+whichever is defined for the route so we
+
+00:03:08.760 --> 00:03:12.900
+need to be able to inspect the
+
+00:03:10.440 --> 00:03:15.540
+definition to see what arguments it is
+
+00:03:12.900 --> 00:03:18.300
+expecting for example in our get method
+
+00:03:15.540 --> 00:03:20.879
+here we're expecting request response
+
+00:03:18.300 --> 00:03:23.459
+and transaction and we need to be able
+
+00:03:20.879 --> 00:03:26.099
+to inspect this and know that this
+
+00:03:23.459 --> 00:03:28.440
+method is expecting request response and
+
+00:03:26.099 --> 00:03:30.480
+transaction entity to do that we're
+
+00:03:28.440 --> 00:03:33.360
+going to use a little bit of reflection
+
+00:03:30.480 --> 00:03:37.140
+magic so let's create a new method here
+
+00:03:33.360 --> 00:03:39.659
+called create reflection for callable
+
+00:03:37.140 --> 00:03:42.180
+which will accept callable as an
+
+00:03:39.659 --> 00:03:44.159
+argument so we'll do callable callable
+
+00:03:42.180 --> 00:03:45.959
+and it's going to return a new
+
+00:03:44.159 --> 00:03:48.599
+reflection method instance if the
+
+00:03:45.959 --> 00:03:50.879
+callable is array or it will return the
+
+00:03:48.599 --> 00:03:55.200
+reflection function instance otherwise
+
+00:03:50.879 --> 00:03:56.760
+so we'll do return either a callable if
+
+00:03:55.200 --> 00:03:59.879
+it is array then we'll simply
+
+00:03:56.760 --> 00:04:01.739
+instantiate the reflection method and
+
+00:03:59.879 --> 00:04:03.720
+pass the first element of the array
+
+00:04:01.739 --> 00:04:06.659
+which is the class name or the object
+
+00:04:03.720 --> 00:04:09.120
+and pass the method name as the second
+
+00:04:06.659 --> 00:04:11.340
+argument which is the second element of
+
+00:04:09.120 --> 00:04:13.319
+the callable array otherwise if the
+
+00:04:11.340 --> 00:04:15.360
+callable is not array then we'll simply
+
+00:04:13.319 --> 00:04:18.180
+instantiate the reflection function
+
+00:04:15.360 --> 00:04:20.280
+instance and pass the callable as an
+
+00:04:18.180 --> 00:04:22.620
+argument basically What's Happening Here
+
+00:04:20.280 --> 00:04:25.620
+is that we're checking if this callable
+
+00:04:22.620 --> 00:04:27.840
+that is passed here is actually an array
+
+00:04:25.620 --> 00:04:30.360
+if it is an array then we need to
+
+00:04:27.840 --> 00:04:32.820
+extract the controller name or the class
+
+00:04:30.360 --> 00:04:36.060
+name and then the method name that we're
+
+00:04:32.820 --> 00:04:38.520
+invoking so if we open our web.php
+
+00:04:36.060 --> 00:04:40.680
+routes file we see that we are using the
+
+00:04:38.520 --> 00:04:43.199
+array syntax here so this is our
+
+00:04:40.680 --> 00:04:45.120
+controller class name and this is our
+
+00:04:43.199 --> 00:04:47.580
+method name another way we could Define
+
+00:04:45.120 --> 00:04:49.740
+a route is to just use a function here
+
+00:04:47.580 --> 00:04:51.960
+instead of the array syntax so that's
+
+00:04:49.740 --> 00:04:54.240
+what this basically handles here it
+
+00:04:51.960 --> 00:04:56.759
+handles both cases one with the array
+
+00:04:54.240 --> 00:04:59.340
+syntax and the one with just a closure
+
+00:04:56.759 --> 00:05:01.639
+or a function syntax we can actually add
+
+00:04:59.340 --> 00:05:04.740
+a return type here as reflection
+
+00:05:01.639 --> 00:05:07.259
+function abstract all right so let's
+
+00:05:04.740 --> 00:05:11.220
+import these and then create a variable
+
+00:05:07.259 --> 00:05:13.919
+here called callable reflection and call
+
+00:05:11.220 --> 00:05:16.860
+that method here and pass the callable
+
+00:05:13.919 --> 00:05:19.940
+variable next we need to resolve the
+
+00:05:16.860 --> 00:05:23.100
+argument so we need to create resolved
+
+00:05:19.940 --> 00:05:25.080
+arguments array and set it to an empty
+
+00:05:23.100 --> 00:05:27.600
+array and we're going to fill this in
+
+00:05:25.080 --> 00:05:29.639
+one by one as we resolve the arguments
+
+00:05:27.600 --> 00:05:31.320
+then what we can do is that we can Loop
+
+00:05:29.639 --> 00:05:33.060
+through all the parameters of the
+
+00:05:31.320 --> 00:05:35.400
+callable function or the controller
+
+00:05:33.060 --> 00:05:37.979
+method which we have captured via
+
+00:05:35.400 --> 00:05:40.620
+reflection in here so we can do
+
+00:05:37.979 --> 00:05:44.220
+something like for each callable
+
+00:05:40.620 --> 00:05:47.160
+reflection get parameters as parameter
+
+00:05:44.220 --> 00:05:49.560
+then for each parameter we can get the
+
+00:05:47.160 --> 00:05:53.039
+type of the parameter so we can do
+
+00:05:49.560 --> 00:05:55.860
+parameter get type and we can also get
+
+00:05:53.039 --> 00:05:58.380
+the name of the parameter and store it
+
+00:05:55.860 --> 00:06:01.500
+in here get name
+
+00:05:58.380 --> 00:06:03.840
+and here we can check if the type is not
+
+00:06:01.500 --> 00:06:06.120
+provided we can simply skip that because
+
+00:06:03.840 --> 00:06:08.160
+if the parameter has no type then we
+
+00:06:06.120 --> 00:06:10.680
+can't really do much about it then we
+
+00:06:08.160 --> 00:06:14.340
+can check if the type is a built-in type
+
+00:06:10.680 --> 00:06:17.460
+so we'll do if type is built in
+
+00:06:14.340 --> 00:06:20.220
+and also check if the type is array and
+
+00:06:17.460 --> 00:06:22.500
+if the parameter name is args that way
+
+00:06:20.220 --> 00:06:25.199
+we still have the support of injecting
+
+00:06:22.500 --> 00:06:27.840
+the route placeholders as a single array
+
+00:06:25.199 --> 00:06:30.720
+so basically we want to make this to be
+
+00:06:27.840 --> 00:06:33.840
+supported as well so we can check if the
+
+00:06:30.720 --> 00:06:38.880
+type name is array this way so if type
+
+00:06:33.840 --> 00:06:43.259
+get name is array and the parameter name
+
+00:06:38.880 --> 00:06:46.380
+which we have it right here is args then
+
+00:06:43.259 --> 00:06:48.780
+we'll simply inject the route arguments
+
+00:06:46.380 --> 00:06:51.060
+to the resolved arguments because route
+
+00:06:48.780 --> 00:06:52.860
+arguments is being passed here as a
+
+00:06:51.060 --> 00:06:55.560
+single array so we'll just pass that
+
+00:06:52.860 --> 00:06:57.660
+along this way now to make this a little
+
+00:06:55.560 --> 00:06:59.639
+bit more explicit what I'm going to do
+
+00:06:57.660 --> 00:07:02.639
+is that I'm going to take this and
+
+00:06:59.639 --> 00:07:06.240
+create a variable here called type name
+
+00:07:02.639 --> 00:07:09.060
+and I'll actually rename this to param
+
+00:07:06.240 --> 00:07:11.460
+name so that way we know what name we're
+
+00:07:09.060 --> 00:07:14.039
+dealing with and change this to type
+
+00:07:11.460 --> 00:07:17.580
+name that way it's a bit more clear also
+
+00:07:14.039 --> 00:07:19.919
+since type can be no this needs to go
+
+00:07:17.580 --> 00:07:22.560
+after this conditional so why don't we
+
+00:07:19.919 --> 00:07:24.660
+move these two right below here and
+
+00:07:22.560 --> 00:07:27.060
+format the code all right the next thing
+
+00:07:24.660 --> 00:07:29.880
+that we need to check is that if the
+
+00:07:27.060 --> 00:07:32.160
+type is not built in then we need the
+
+00:07:29.880 --> 00:07:34.620
+handling for the request and response
+
+00:07:32.160 --> 00:07:37.020
+objects so that we are still able to
+
+00:07:34.620 --> 00:07:39.539
+inject the request and response this way
+
+00:07:37.020 --> 00:07:42.300
+so we can add else case here and we'll
+
+00:07:39.539 --> 00:07:44.699
+check if the type name is the server
+
+00:07:42.300 --> 00:07:47.099
+request interface which is the request
+
+00:07:44.699 --> 00:07:49.440
+class then we'll simply add the request
+
+00:07:47.099 --> 00:07:51.599
+to the list of arguments and we have the
+
+00:07:49.440 --> 00:07:54.419
+request and response right here so we'll
+
+00:07:51.599 --> 00:07:56.340
+copy this and we'll put it here then we
+
+00:07:54.419 --> 00:07:58.620
+can do the same thing with the else if
+
+00:07:56.340 --> 00:08:01.860
+conditional here and we'll check if it's
+
+00:07:58.620 --> 00:08:04.680
+the response interface and if it is then
+
+00:08:01.860 --> 00:08:07.199
+we'll pass the response and otherwise if
+
+00:08:04.680 --> 00:08:09.479
+it's neither request nor response then
+
+00:08:07.199 --> 00:08:11.699
+we need to add a custom handling for
+
+00:08:09.479 --> 00:08:13.919
+things like entities that we are
+
+00:08:11.699 --> 00:08:16.020
+injecting in here before we implement
+
+00:08:13.919 --> 00:08:18.539
+this though let's confirm that our app
+
+00:08:16.020 --> 00:08:20.819
+didn't break so I'm going to change this
+
+00:08:18.539 --> 00:08:23.099
+and instead of passing request response
+
+00:08:20.819 --> 00:08:25.680
+and Route arguments in this order we're
+
+00:08:23.099 --> 00:08:28.440
+simply going to unpack the resolved
+
+00:08:25.680 --> 00:08:30.539
+arguments this way and pass them in this
+
+00:08:28.440 --> 00:08:32.580
+is also good because now we can inject
+
+00:08:30.539 --> 00:08:35.039
+the requests and response in any order
+
+00:08:32.580 --> 00:08:37.140
+that we want and we also don't need to
+
+00:08:35.039 --> 00:08:39.360
+inject them if we don't need them so in
+
+00:08:37.140 --> 00:08:41.520
+this case for the get method the request
+
+00:08:39.360 --> 00:08:43.380
+is redundant and we don't need so we can
+
+00:08:41.520 --> 00:08:45.480
+get rid of it let's go back to the
+
+00:08:43.380 --> 00:08:47.220
+browser let's refresh the page and
+
+00:08:45.480 --> 00:08:49.560
+everything is loading as expected
+
+00:08:47.220 --> 00:08:51.839
+clicking on edit is not going to work
+
+00:08:49.560 --> 00:08:54.240
+because we haven't finished implementing
+
+00:08:51.839 --> 00:08:56.820
+the transaction entity injection so
+
+00:08:54.240 --> 00:08:58.860
+let's go back to code and let's dump the
+
+00:08:56.820 --> 00:09:01.080
+route arguments array as well as the
+
+00:08:58.860 --> 00:09:03.779
+type name and the param name let's go
+
+00:09:01.080 --> 00:09:06.959
+back to the browser open Dev tools click
+
+00:09:03.779 --> 00:09:08.940
+on edit let's inspect the request and as
+
+00:09:06.959 --> 00:09:11.160
+you can see we have the route arguments
+
+00:09:08.940 --> 00:09:13.200
+array containing the ID of the
+
+00:09:11.160 --> 00:09:15.660
+transaction the type name is the
+
+00:09:13.200 --> 00:09:18.240
+transaction entity class name and param
+
+00:09:15.660 --> 00:09:21.180
+name is the transaction now we need to
+
+00:09:18.240 --> 00:09:24.120
+map the transaction argument to this ID
+
+00:09:21.180 --> 00:09:26.399
+value somehow we can do the mapping by
+
+00:09:24.120 --> 00:09:28.860
+the name we can change the ID in the
+
+00:09:26.399 --> 00:09:31.200
+placeholder to be transaction instead of
+
+00:09:28.860 --> 00:09:33.660
+being ID and if the placeholder name
+
+00:09:31.200 --> 00:09:36.300
+matches the parameter name then we can
+
+00:09:33.660 --> 00:09:39.959
+load the proper entity object so let's
+
+00:09:36.300 --> 00:09:42.839
+open the web.php and in here for the get
+
+00:09:39.959 --> 00:09:45.660
+method we'll replace the ID placeholder
+
+00:09:42.839 --> 00:09:48.300
+with transaction now if we go back to
+
+00:09:45.660 --> 00:09:50.519
+the browser and click on edit again we
+
+00:09:48.300 --> 00:09:52.980
+see that now the arguments array
+
+00:09:50.519 --> 00:09:55.500
+contains transaction as the key and not
+
+00:09:52.980 --> 00:09:57.839
+the ID and this matches to the parameter
+
+00:09:55.500 --> 00:10:00.240
+name this basically allows us to do
+
+00:09:57.839 --> 00:10:03.300
+something like this we can create entity
+
+00:10:00.240 --> 00:10:05.760
+ID variable here and get the proper
+
+00:10:03.300 --> 00:10:08.399
+entity ID from the route arguments array
+
+00:10:05.760 --> 00:10:10.680
+by using the program name and if it's
+
+00:10:08.399 --> 00:10:12.600
+not set then we'll set it to null by
+
+00:10:10.680 --> 00:10:15.000
+default the reason we are doing this
+
+00:10:12.600 --> 00:10:18.060
+mapping by using the parameter her name
+
+00:10:15.000 --> 00:10:20.399
+to map to the placeholder name is
+
+00:10:18.060 --> 00:10:22.680
+because we may have multiple resources
+
+00:10:20.399 --> 00:10:25.140
+or entities injected in the controller
+
+00:10:22.680 --> 00:10:27.540
+method this way we know which ID to
+
+00:10:25.140 --> 00:10:29.279
+associate with which parameter now we
+
+00:10:27.540 --> 00:10:32.360
+can throw some exception if there is no
+
+00:10:29.279 --> 00:10:36.360
+entity ID so we'll do if no entity ID
+
+00:10:32.360 --> 00:10:40.380
+throw new invalid argument exception
+
+00:10:36.360 --> 00:10:43.680
+with message unable to resolve argument
+
+00:10:40.380 --> 00:10:46.260
+param name in the callable we can also
+
+00:10:43.680 --> 00:10:50.100
+throw this exception if the parameter
+
+00:10:46.260 --> 00:10:52.260
+allows null types because we cannot have
+
+00:10:50.100 --> 00:10:55.019
+notable entity injections it just
+
+00:10:52.260 --> 00:10:59.040
+doesn't make sense so if the entity ID
+
+00:10:55.019 --> 00:11:01.200
+is not given or parameter allows null
+
+00:10:59.040 --> 00:11:04.019
+then we can throw this exception
+
+00:11:01.200 --> 00:11:06.899
+otherwise if we have the entity ID and
+
+00:11:04.019 --> 00:11:09.420
+the parameter does not allow no then we
+
+00:11:06.899 --> 00:11:11.399
+can look up the proper entity by using
+
+00:11:09.420 --> 00:11:13.860
+the default repository from the
+
+00:11:11.399 --> 00:11:16.440
+entitymanager so let's inject The Entity
+
+00:11:13.860 --> 00:11:18.480
+manager major service interface in the
+
+00:11:16.440 --> 00:11:22.200
+Constructor here so we'll do construct
+
+00:11:18.480 --> 00:11:24.839
+and we'll do private read-only entity
+
+00:11:22.200 --> 00:11:28.140
+manager service interface
+
+00:11:24.839 --> 00:11:30.959
+scroll down and we'll do entity equals
+
+00:11:28.140 --> 00:11:33.480
+this entitymanager service and we can
+
+00:11:30.959 --> 00:11:36.000
+either call get repository and then call
+
+00:11:33.480 --> 00:11:38.160
+find on it or we can simply call find
+
+00:11:36.000 --> 00:11:40.500
+and pass the class name because we have
+
+00:11:38.160 --> 00:11:44.040
+the class name which is the type name
+
+00:11:40.500 --> 00:11:45.839
+and pass the ID using the entity ID once
+
+00:11:44.040 --> 00:11:48.480
+we have the entity then we can add that
+
+00:11:45.839 --> 00:11:50.579
+to the resolved arguments list let's get
+
+00:11:48.480 --> 00:11:52.980
+rid of this VAR dump and we also need to
+
+00:11:50.579 --> 00:11:54.480
+add the handling if the entity is not
+
+00:11:52.980 --> 00:11:57.360
+found this is where we're going to
+
+00:11:54.480 --> 00:12:00.060
+trigger that 404 response if the entity
+
+00:11:57.360 --> 00:12:03.420
+is not found so we'll do if no entity is
+
+00:12:00.060 --> 00:12:05.640
+found then we'll simply return a new
+
+00:12:03.420 --> 00:12:07.740
+response Now to create a new response we
+
+00:12:05.640 --> 00:12:10.680
+need the response Factory so we need to
+
+00:12:07.740 --> 00:12:12.420
+inject the response Factory interface in
+
+00:12:10.680 --> 00:12:15.240
+the Constructor so we'll do private
+
+00:12:12.420 --> 00:12:18.480
+read-only response Factory interface
+
+00:12:15.240 --> 00:12:21.240
+let's format the code scroll down and
+
+00:12:18.480 --> 00:12:24.540
+we'll do this response Factory create
+
+00:12:21.240 --> 00:12:26.880
+response with status 404. now before we
+
+00:12:24.540 --> 00:12:28.740
+test this out we do need to adjust our
+
+00:12:26.880 --> 00:12:31.200
+container bindings because we're
+
+00:12:28.740 --> 00:12:33.060
+introducing two dependencies in the
+
+00:12:31.200 --> 00:12:35.820
+Constructor here but in the container
+
+00:12:33.060 --> 00:12:38.820
+bindings we're instantiating this class
+
+00:12:35.820 --> 00:12:41.339
+this way so we need to pass down these
+
+00:12:38.820 --> 00:12:43.019
+dependencies manually we have access to
+
+00:12:41.339 --> 00:12:45.420
+the container so we should be able to
+
+00:12:43.019 --> 00:12:48.839
+resolve those without any issues so
+
+00:12:45.420 --> 00:12:52.800
+we'll do a container get entity manager
+
+00:12:48.839 --> 00:12:54.600
+service interface and will also pass the
+
+00:12:52.800 --> 00:12:56.519
+response Factory now we can get the
+
+00:12:54.600 --> 00:12:59.519
+response Factory from the app instance
+
+00:12:56.519 --> 00:13:01.860
+so we'll do app get response Factory and
+
+00:12:59.519 --> 00:13:03.959
+let's format the code now we could use
+
+00:13:01.860 --> 00:13:06.600
+the container to just resolve the route
+
+00:13:03.959 --> 00:13:08.940
+entity binding strategy but the issue
+
+00:13:06.600 --> 00:13:11.459
+with that is that it causes the circle
+
+00:13:08.940 --> 00:13:13.320
+references error because of the response
+
+00:13:11.459 --> 00:13:15.779
+Factory interface because on the
+
+00:13:13.320 --> 00:13:17.760
+response Factor interface in here we are
+
+00:13:15.779 --> 00:13:19.920
+injecting the app instance and then it
+
+00:13:17.760 --> 00:13:22.079
+causes the circular reference error
+
+00:13:19.920 --> 00:13:24.240
+that's why we're getting the response
+
+00:13:22.079 --> 00:13:26.579
+Factory from the app instance in here
+
+00:13:24.240 --> 00:13:28.860
+and not resolving it from the container
+
+00:13:26.579 --> 00:13:31.139
+so let's go back to the browser let's
+
+00:13:28.860 --> 00:13:33.899
+refresh the page everything is loading
+
+00:13:31.139 --> 00:13:36.060
+fine let's click edit and guess what it
+
+00:13:33.899 --> 00:13:38.639
+works it is loading the correct
+
+00:13:36.060 --> 00:13:41.100
+transaction we can click on the edit on
+
+00:13:38.639 --> 00:13:43.200
+the transaction 10 it is loading the
+
+00:13:41.100 --> 00:13:45.120
+correct transaction so let's clean up
+
+00:13:43.200 --> 00:13:47.579
+the transaction controller now to use
+
+00:13:45.120 --> 00:13:50.100
+the route entity binding wherever we can
+
+00:13:47.579 --> 00:13:51.839
+and get rid of that boilerplate code so
+
+00:13:50.100 --> 00:13:54.000
+let's open the transaction controller
+
+00:13:51.839 --> 00:13:56.700
+let's start from the top we'll remove
+
+00:13:54.000 --> 00:13:59.040
+this request because it's redundant this
+
+00:13:56.700 --> 00:14:01.620
+one looks good and the delete will get
+
+00:13:59.040 --> 00:14:03.480
+rid of the request and we'll inject the
+
+00:14:01.620 --> 00:14:06.120
+transaction in here so we'll do
+
+00:14:03.480 --> 00:14:09.000
+transaction transaction we can get rid
+
+00:14:06.120 --> 00:14:11.040
+of this let's scroll down in the update
+
+00:14:09.000 --> 00:14:13.740
+we'll do the same we'll inject
+
+00:14:11.040 --> 00:14:16.620
+transaction transaction we'll also
+
+00:14:13.740 --> 00:14:19.200
+remove the orgs from here and we'll get
+
+00:14:16.620 --> 00:14:21.959
+rid of this part from here let's keep
+
+00:14:19.200 --> 00:14:24.060
+scrolling the load can stay the same and
+
+00:14:21.959 --> 00:14:27.060
+in the toggle reviewed we'll get rid of
+
+00:14:24.060 --> 00:14:29.459
+this request and we'll also inject the
+
+00:14:27.060 --> 00:14:31.920
+transaction here and we can get rid of
+
+00:14:29.459 --> 00:14:33.899
+this code as well and this looks much
+
+00:14:31.920 --> 00:14:36.300
+cleaner so as you can see we've removed
+
+00:14:33.899 --> 00:14:38.160
+a lot of the boilerplate code here we no
+
+00:14:36.300 --> 00:14:41.040
+longer need to load the transaction
+
+00:14:38.160 --> 00:14:42.839
+entity manually under each method and we
+
+00:14:41.040 --> 00:14:44.760
+no longer need to check if the
+
+00:14:42.839 --> 00:14:48.000
+transaction entity was found and if not
+
+00:14:44.760 --> 00:14:50.699
+respond with 404 that is now handled by
+
+00:14:48.000 --> 00:14:52.800
+our custom route entity binding strategy
+
+00:14:50.699 --> 00:14:55.139
+before we test this out we also need to
+
+00:14:52.800 --> 00:14:57.120
+adjust the routing here we need to
+
+00:14:55.139 --> 00:14:59.399
+replace these placeholders with the
+
+00:14:57.120 --> 00:15:02.519
+transaction so let's replace this
+
+00:14:59.399 --> 00:15:05.100
+replace this and I think we need to
+
+00:15:02.519 --> 00:15:07.079
+replace one more yeah the review let's
+
+00:15:05.100 --> 00:15:09.899
+test this out now so let's refresh the
+
+00:15:07.079 --> 00:15:14.399
+page toggle works as expected let's do
+
+00:15:09.899 --> 00:15:17.820
+the edit we'll change this to 999 save
+
+00:15:14.399 --> 00:15:20.279
+scroll down that works as expected Let's
+
+00:15:17.820 --> 00:15:23.399
+test the delete let's delete transaction
+
+00:15:20.279 --> 00:15:26.339
+10 and sure enough that works as well
+
+00:15:23.399 --> 00:15:28.620
+let's test the 404 part so I'm going to
+
+00:15:26.339 --> 00:15:31.139
+inspect the element here and we're going
+
+00:15:28.620 --> 00:15:34.019
+to change this ID to something like this
+
+00:15:31.139 --> 00:15:37.380
+now let's try to toggle this and sure
+
+00:15:34.019 --> 00:15:39.420
+enough we get 404 response we would need
+
+00:15:37.380 --> 00:15:41.459
+to add some front-end handling to maybe
+
+00:15:39.420 --> 00:15:43.920
+alert the user with some error message
+
+00:15:41.459 --> 00:15:46.260
+let's do that quick in here we're just
+
+00:15:43.920 --> 00:15:48.839
+going to add a very basic and generic
+
+00:15:46.260 --> 00:15:52.500
+one so let's open our Ajax Javascript
+
+00:15:48.839 --> 00:15:54.240
+file we have the handling for status 422
+
+00:15:52.500 --> 00:15:56.459
+in here so what we'll do is that we'll
+
+00:15:54.240 --> 00:16:01.220
+simply add another case here so we'll do
+
+00:15:56.459 --> 00:16:04.560
+else if response status is 404 alert
+
+00:16:01.220 --> 00:16:07.019
+response status text and then in our
+
+00:16:04.560 --> 00:16:09.060
+route entity binding strategy we can set
+
+00:16:07.019 --> 00:16:10.860
+the err message to be something like
+
+00:16:09.060 --> 00:16:13.800
+resource not found or something like
+
+00:16:10.860 --> 00:16:17.279
+that so let's open this in here scroll
+
+00:16:13.800 --> 00:16:19.620
+down and here we can do resource not
+
+00:16:17.279 --> 00:16:22.500
+found alright so let's test this out
+
+00:16:19.620 --> 00:16:24.959
+don't forget to run npm run Dev or npm
+
+00:16:22.500 --> 00:16:27.240
+run watch will open the browser with
+
+00:16:24.959 --> 00:16:29.940
+refresh the page let's inspect the
+
+00:16:27.240 --> 00:16:32.220
+element again we'll change this ID to
+
+00:16:29.940 --> 00:16:34.860
+something that doesn't exist click on
+
+00:16:32.220 --> 00:16:37.500
+toggle again and sure enough we get the
+
+00:16:34.860 --> 00:16:39.899
+resource not found alert now ideally we
+
+00:16:37.500 --> 00:16:42.000
+would have the 404 response generation
+
+00:16:39.899 --> 00:16:43.860
+part to be responsibility of a
+
+00:16:42.000 --> 00:16:46.079
+middleware instead of the routing
+
+00:16:43.860 --> 00:16:48.180
+strategy but for now I think this is
+
+00:16:46.079 --> 00:16:50.100
+good enough I might refactor it later
+
+00:16:48.180 --> 00:16:52.800
+into a middleware once we start
+
+00:16:50.100 --> 00:16:54.720
+implementing authorization so let's now
+
+00:16:52.800 --> 00:16:57.060
+adjust the rest of the controllers and
+
+00:16:54.720 --> 00:16:59.880
+remove the duplicated code so let's open
+
+00:16:57.060 --> 00:17:02.940
+the receipt controller here the store
+
+00:16:59.880 --> 00:17:04.980
+method expects the transaction entity so
+
+00:17:02.940 --> 00:17:08.699
+we can get rid of this and we'll inject
+
+00:17:04.980 --> 00:17:11.939
+transaction entity this way we can get
+
+00:17:08.699 --> 00:17:14.040
+rid of this code let's scroll down for
+
+00:17:11.939 --> 00:17:16.559
+the download we need both the
+
+00:17:14.040 --> 00:17:20.160
+transaction and receipt so we'll inject
+
+00:17:16.559 --> 00:17:22.919
+both transaction transaction and receipt
+
+00:17:20.160 --> 00:17:24.720
+receipt we can remove the request
+
+00:17:22.919 --> 00:17:27.059
+because we no longer need that and we
+
+00:17:24.720 --> 00:17:29.520
+can actually get rid of this get rid of
+
+00:17:27.059 --> 00:17:32.040
+this and get rid of this we can keep
+
+00:17:29.520 --> 00:17:33.780
+this one for now we'll do a transaction
+
+00:17:32.040 --> 00:17:36.660
+get ID
+
+00:17:33.780 --> 00:17:39.660
+let's scroll down we can remove the
+
+00:17:36.660 --> 00:17:42.299
+request we'll replace this again with
+
+00:17:39.660 --> 00:17:45.539
+transaction transaction and receipt
+
+00:17:42.299 --> 00:17:48.240
+receipt we can get rid of these two and
+
+00:17:45.539 --> 00:17:51.000
+replace this with transaction get ID
+
+00:17:48.240 --> 00:17:53.100
+again as you can see we've removed a lot
+
+00:17:51.000 --> 00:17:55.020
+of the duplicated code now we do need to
+
+00:17:53.100 --> 00:17:58.620
+adjust the routes here so let's switch
+
+00:17:55.020 --> 00:18:01.500
+to the web.php we'll replace the ID here
+
+00:17:58.620 --> 00:18:03.720
+with transaction and we'll replace this
+
+00:18:01.500 --> 00:18:06.660
+with transaction as well and replace
+
+00:18:03.720 --> 00:18:09.539
+this with receipt we'll do the same
+
+00:18:06.660 --> 00:18:12.059
+thing in here so let's replace this with
+
+00:18:09.539 --> 00:18:14.160
+the receipt and this with transaction
+
+00:18:12.059 --> 00:18:17.100
+let's test this out quick so I'm going
+
+00:18:14.160 --> 00:18:19.679
+to try to upload the receipt here click
+
+00:18:17.100 --> 00:18:22.620
+upload that worked let's try to delete
+
+00:18:19.679 --> 00:18:25.260
+it and that worked as well let's adjust
+
+00:18:22.620 --> 00:18:28.320
+the category controller next so let's
+
+00:18:25.260 --> 00:18:30.840
+open category controller let's scroll up
+
+00:18:28.320 --> 00:18:32.880
+we'll remove this request we'll remove
+
+00:18:30.840 --> 00:18:35.720
+the request from the delete method as
+
+00:18:32.880 --> 00:18:39.120
+well and replay is this with category
+
+00:18:35.720 --> 00:18:42.240
+category and get rid of this we'll do
+
+00:18:39.120 --> 00:18:45.179
+the same thing here category category
+
+00:18:42.240 --> 00:18:47.220
+get rid of this in the update method
+
+00:18:45.179 --> 00:18:50.039
+we'll do the same thing we'll get
+
+00:18:47.220 --> 00:18:52.320
+category category and we'll remove the
+
+00:18:50.039 --> 00:18:55.020
+args from here but we do need to adjust
+
+00:18:52.320 --> 00:18:58.320
+our update category request validator
+
+00:18:55.020 --> 00:19:00.480
+because this has ID as required we can
+
+00:18:58.320 --> 00:19:03.000
+actually remove that from here and we
+
+00:19:00.480 --> 00:19:06.179
+can remove this as well we can get rid
+
+00:19:03.000 --> 00:19:08.820
+of this and I think we're good with
+
+00:19:06.179 --> 00:19:10.799
+category controller before we test this
+
+00:19:08.820 --> 00:19:13.980
+out we need to adjust the routing as
+
+00:19:10.799 --> 00:19:16.500
+well so let's switch to web.php scroll
+
+00:19:13.980 --> 00:19:19.620
+up to categories we'll replace these
+
+00:19:16.500 --> 00:19:22.919
+with categories so let's replace them
+
+00:19:19.620 --> 00:19:25.320
+with category and we should be good to
+
+00:19:22.919 --> 00:19:27.960
+test this out let's open the browser go
+
+00:19:25.320 --> 00:19:30.240
+to categories click edit that works
+
+00:19:27.960 --> 00:19:33.419
+let's change it to airplane tickets test
+
+00:19:30.240 --> 00:19:35.820
+that works let's change it back that
+
+00:19:33.419 --> 00:19:38.520
+works let's add a new category called
+
+00:19:35.820 --> 00:19:41.220
+test we'll search for that here let's
+
+00:19:38.520 --> 00:19:43.679
+delete it that works as well alright so
+
+00:19:41.220 --> 00:19:46.080
+I think now our code looks a bit cleaner
+
+00:19:43.679 --> 00:19:48.539
+and we found a good use case for
+
+00:19:46.080 --> 00:19:50.520
+reflection API so this is it for this
+
+00:19:48.539 --> 00:19:52.679
+video thanks for watching if you enjoyed
+
+00:19:50.520 --> 00:19:55.140
+it be sure to hit that like button and
+
+00:19:52.679 --> 00:19:58.760
+subscribe for more awesome content until
+
+00:19:55.140 --> 00:19:58.760
+next time happy coding

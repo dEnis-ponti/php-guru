@@ -1,0 +1,1081 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.779 --> 00:00:11.040
+we did some optimizations speeding up
+
+00:00:08.700 --> 00:00:13.320
+our transaction import process while
+
+00:00:11.040 --> 00:00:15.299
+also reducing the memory usage by
+
+00:00:13.320 --> 00:00:17.820
+removing the flash method call for every
+
+00:00:15.299 --> 00:00:20.100
+persist because of that our manual
+
+00:00:17.820 --> 00:00:22.859
+transaction creation process is broken
+
+00:00:20.100 --> 00:00:25.019
+because we are now only persisting and
+
+00:00:22.859 --> 00:00:27.300
+not flushing for example if we open the
+
+00:00:25.019 --> 00:00:29.160
+browser and try to create a new
+
+00:00:27.300 --> 00:00:32.460
+transaction manually here so I'm going
+
+00:00:29.160 --> 00:00:36.120
+to do test let's select some date enter
+
+00:00:32.460 --> 00:00:38.640
+amount category click create we see that
+
+00:00:36.120 --> 00:00:42.059
+it seems like it worked because we got
+
+00:00:38.640 --> 00:00:44.399
+the 200 status but nothing is showing on
+
+00:00:42.059 --> 00:00:46.860
+the table the reason for that is because
+
+00:00:44.399 --> 00:00:48.780
+we removed the flash method call from
+
+00:00:46.860 --> 00:00:50.700
+within the update method on the
+
+00:00:48.780 --> 00:00:52.559
+transaction service so where we call
+
+00:00:50.700 --> 00:00:54.780
+this create here we also call this
+
+00:00:52.559 --> 00:00:57.000
+create on the transaction controller
+
+00:00:54.780 --> 00:00:59.280
+where we manually create the transaction
+
+00:00:57.000 --> 00:01:01.739
+and then this method calls the update
+
+00:00:59.280 --> 00:01:04.199
+method and we had the flash method call
+
+00:01:01.739 --> 00:01:06.540
+here that was syncing with the database
+
+00:01:04.199 --> 00:01:09.000
+and we removed that to optimize the
+
+00:01:06.540 --> 00:01:10.680
+performance in the last lesson so now we
+
+00:01:09.000 --> 00:01:12.960
+need to fix the store method on the
+
+00:01:10.680 --> 00:01:15.600
+transaction controller as well as the
+
+00:01:12.960 --> 00:01:17.700
+update method because these two use the
+
+00:01:15.600 --> 00:01:20.220
+same update method on the transaction
+
+00:01:17.700 --> 00:01:22.439
+service now there are multiple ways that
+
+00:01:20.220 --> 00:01:24.960
+we could refactor this to fix the issue
+
+00:01:22.439 --> 00:01:27.000
+one way is that we could create a
+
+00:01:24.960 --> 00:01:28.979
+middleware that basically wraps the
+
+00:01:27.000 --> 00:01:31.140
+entire request within a database
+
+00:01:28.979 --> 00:01:34.320
+transaction and does The Flash at the
+
+00:01:31.140 --> 00:01:36.000
+end but that may not be ideal because we
+
+00:01:34.320 --> 00:01:38.100
+may not want to run database
+
+00:01:36.000 --> 00:01:40.020
+transactions and call flash method for
+
+00:01:38.100 --> 00:01:42.420
+every single request because not all
+
+00:01:40.020 --> 00:01:45.119
+requests may need to sync with database
+
+00:01:42.420 --> 00:01:47.220
+another way is that we could inject The
+
+00:01:45.119 --> 00:01:49.079
+Entity manager in the Constructor of
+
+00:01:47.220 --> 00:01:51.360
+this controller and then call the flash
+
+00:01:49.079 --> 00:01:53.280
+method after the create and update
+
+00:01:51.360 --> 00:01:55.020
+method calls that would work but then
+
+00:01:53.280 --> 00:01:57.540
+the controller would know about the
+
+00:01:55.020 --> 00:02:00.240
+persistence and database which I want to
+
+00:01:57.540 --> 00:02:01.979
+avoid there are a few more options and
+
+00:02:00.240 --> 00:02:04.979
+the solution mainly depends on
+
+00:02:01.979 --> 00:02:07.200
+preference we could create a base entity
+
+00:02:04.979 --> 00:02:10.200
+service is class within the services
+
+00:02:07.200 --> 00:02:13.319
+directory so let's add a new class here
+
+00:02:10.200 --> 00:02:16.560
+we'll call it entity service or rather
+
+00:02:13.319 --> 00:02:19.440
+entity manager service this is going to
+
+00:02:16.560 --> 00:02:22.800
+inject The Entity manager in the
+
+00:02:19.440 --> 00:02:25.800
+Constructor so we'll do protected entity
+
+00:02:22.800 --> 00:02:28.080
+manager entity manager and let's set
+
+00:02:25.800 --> 00:02:30.300
+this to read-only and then we can Define
+
+00:02:28.080 --> 00:02:32.940
+the flush method here so we'll do public
+
+00:02:30.300 --> 00:02:35.760
+function flush and this will simply
+
+00:02:32.940 --> 00:02:37.500
+proxy or defer the call to The Entity
+
+00:02:35.760 --> 00:02:39.840
+manager so we'll just call the flash
+
+00:02:37.500 --> 00:02:42.540
+method on it let's set the return type
+
+00:02:39.840 --> 00:02:44.879
+to void here and this looks good now our
+
+00:02:42.540 --> 00:02:47.300
+transaction service can extend this
+
+00:02:44.879 --> 00:02:50.099
+entitymanager service so let's go to
+
+00:02:47.300 --> 00:02:53.400
+transaction service let's scroll up
+
+00:02:50.099 --> 00:02:55.680
+we'll extend the entity manager service
+
+00:02:53.400 --> 00:02:58.140
+and let's get rid of this Constructor
+
+00:02:55.680 --> 00:03:00.000
+because we no longer need it so within
+
+00:02:58.140 --> 00:03:02.459
+the controller we could call the flash
+
+00:03:00.000 --> 00:03:04.980
+method on the transaction service so
+
+00:03:02.459 --> 00:03:07.260
+we'll do this transaction service flush
+
+00:03:04.980 --> 00:03:09.720
+and and we can do the same thing on the
+
+00:03:07.260 --> 00:03:11.760
+update method and in fact we can do the
+
+00:03:09.720 --> 00:03:13.560
+same thing on the delete method as well
+
+00:03:11.760 --> 00:03:15.780
+so let's get rid of The Flash method
+
+00:03:13.560 --> 00:03:18.000
+called from here so let's do the same
+
+00:03:15.780 --> 00:03:20.340
+thing for the category and the receipt
+
+00:03:18.000 --> 00:03:23.159
+service classes as well so let's open
+
+00:03:20.340 --> 00:03:25.620
+category service and we're doing flash
+
+00:03:23.159 --> 00:03:28.440
+method calls here as well so let's get
+
+00:03:25.620 --> 00:03:31.640
+rid of it from here and also from the
+
+00:03:28.440 --> 00:03:34.500
+delete method and then we'll extend the
+
+00:03:31.640 --> 00:03:36.720
+entitymanager service let's get rid of
+
+00:03:34.500 --> 00:03:39.780
+this let's also do the same thing to the
+
+00:03:36.720 --> 00:03:42.239
+receipt service so we'll extend entity
+
+00:03:39.780 --> 00:03:44.340
+manager service let's get rid of this
+
+00:03:42.239 --> 00:03:46.560
+Constructor and we'll get rid of this
+
+00:03:44.340 --> 00:03:49.019
+flash method call let's search for flush
+
+00:03:46.560 --> 00:03:51.480
+we have it in the delete and let's
+
+00:03:49.019 --> 00:03:53.280
+adjust our category and receipt
+
+00:03:51.480 --> 00:03:56.580
+controllers so let's do the category
+
+00:03:53.280 --> 00:03:59.159
+controller first we'll do this category
+
+00:03:56.580 --> 00:04:01.980
+service Flash and we'll do the same
+
+00:03:59.159 --> 00:04:05.159
+thing to the store and also to the
+
+00:04:01.980 --> 00:04:08.099
+update let's open the receipt controller
+
+00:04:05.159 --> 00:04:10.500
+and let's do the same thing here within
+
+00:04:08.099 --> 00:04:14.459
+the delete so we'll do receipt service
+
+00:04:10.500 --> 00:04:16.680
+Flash and we'll do the same within the
+
+00:04:14.459 --> 00:04:18.900
+store Method All right so one thing I
+
+00:04:16.680 --> 00:04:22.079
+want to mention is that this will also
+
+00:04:18.900 --> 00:04:24.300
+depend on your application and the
+
+00:04:22.079 --> 00:04:27.479
+structure of your application so it is
+
+00:04:24.300 --> 00:04:29.400
+not necessarily the only way to do this
+
+00:04:27.479 --> 00:04:30.960
+thing you can do it in any other way
+
+00:04:29.400 --> 00:04:33.479
+that you feel comfortable with another
+
+00:04:30.960 --> 00:04:35.639
+way that you could do it is by passing a
+
+00:04:33.479 --> 00:04:37.740
+flag here like true or false that
+
+00:04:35.639 --> 00:04:41.280
+basically determines if it should also
+
+00:04:37.740 --> 00:04:43.080
+flush or not but I prefer not to do that
+
+00:04:41.280 --> 00:04:45.419
+in methods because then we need to have
+
+00:04:43.080 --> 00:04:48.360
+that extra parameter on every method
+
+00:04:45.419 --> 00:04:50.639
+that needs to do persist and flush as
+
+00:04:48.360 --> 00:04:53.460
+well I prefer it this way because now
+
+00:04:50.639 --> 00:04:56.520
+flash is sort of decoupled from the
+
+00:04:53.460 --> 00:04:58.800
+create update and delete methods within
+
+00:04:56.520 --> 00:05:00.479
+the service you could also have slightly
+
+00:04:58.800 --> 00:05:02.460
+different structure you might be using
+
+00:05:00.479 --> 00:05:04.800
+repositories or you might be using
+
+00:05:02.460 --> 00:05:06.419
+entitymanager directly in the controller
+
+00:05:04.800 --> 00:05:08.160
+if you do then you don't need to
+
+00:05:06.419 --> 00:05:09.900
+abstract anything away this way you
+
+00:05:08.160 --> 00:05:12.479
+could just call the flash method on that
+
+00:05:09.900 --> 00:05:14.400
+entity manager so again like I said it
+
+00:05:12.479 --> 00:05:16.380
+depends on your app and your structure
+
+00:05:14.400 --> 00:05:18.540
+you need to see what makes sense for
+
+00:05:16.380 --> 00:05:20.759
+your specific application and also for
+
+00:05:18.540 --> 00:05:22.680
+your own preference before we test
+
+00:05:20.759 --> 00:05:24.600
+things out there is one more thing that
+
+00:05:22.680 --> 00:05:27.539
+I want to do instead of injecting the
+
+00:05:24.600 --> 00:05:30.720
+entity manager in entitymanager service
+
+00:05:27.539 --> 00:05:33.180
+I want to inject entitymanager interface
+
+00:05:30.720 --> 00:05:35.460
+because I just prefer interfaces and
+
+00:05:33.180 --> 00:05:38.220
+that way we are not injecting a concrete
+
+00:05:35.460 --> 00:05:39.979
+class but an interface instead so what
+
+00:05:38.220 --> 00:05:42.720
+we'll do is we'll change this with
+
+00:05:39.979 --> 00:05:45.539
+entitymanager interface and this means
+
+00:05:42.720 --> 00:05:48.240
+that we need to adjust our container
+
+00:05:45.539 --> 00:05:51.000
+bindings entry for the entity manager so
+
+00:05:48.240 --> 00:05:53.699
+let's open container bindings let's
+
+00:05:51.000 --> 00:05:55.759
+search for entity manager and we need to
+
+00:05:53.699 --> 00:05:58.680
+replace this with entitymanager
+
+00:05:55.759 --> 00:06:01.380
+interface and now we need to adjust the
+
+00:05:58.680 --> 00:06:03.539
+code everywhere where entity manager is
+
+00:06:01.380 --> 00:06:06.120
+injected in the Constructor instead we
+
+00:06:03.539 --> 00:06:08.880
+need to inject the interface so let's
+
+00:06:06.120 --> 00:06:11.100
+search for entity manager and then maybe
+
+00:06:08.880 --> 00:06:13.680
+dollar sign to see where it's injected
+
+00:06:11.100 --> 00:06:15.720
+we have transaction import service so
+
+00:06:13.680 --> 00:06:18.419
+we'll replace this with the entity
+
+00:06:15.720 --> 00:06:21.180
+manager interface let's get rid of that
+
+00:06:18.419 --> 00:06:25.139
+next we have register user request
+
+00:06:21.180 --> 00:06:28.319
+validator let's replace it there let's
+
+00:06:25.139 --> 00:06:31.319
+remove this next we have user provider
+
+00:06:28.319 --> 00:06:33.539
+service let's inject it there and we
+
+00:06:31.319 --> 00:06:36.060
+also have it within the container
+
+00:06:33.539 --> 00:06:38.880
+bindings so let's replace it there as
+
+00:06:36.060 --> 00:06:41.100
+well within the Clockwork entry and
+
+00:06:38.880 --> 00:06:44.340
+there is one more place where we use
+
+00:06:41.100 --> 00:06:46.319
+which is within the expense console app
+
+00:06:44.340 --> 00:06:48.660
+we are getting the entitymanager
+
+00:06:46.319 --> 00:06:51.000
+instance through the container this way
+
+00:06:48.660 --> 00:06:53.100
+so we can replace this with entity
+
+00:06:51.000 --> 00:06:57.139
+manager interface and we need to import
+
+00:06:53.100 --> 00:06:59.639
+it here so we'll do use Doctrine or
+
+00:06:57.139 --> 00:07:01.500
+entitymanager interface all right so
+
+00:06:59.639 --> 00:07:03.660
+let's test this out let's close all of
+
+00:07:01.500 --> 00:07:05.940
+these things here let's open the browser
+
+00:07:03.660 --> 00:07:09.000
+let's try to create the the test
+
+00:07:05.940 --> 00:07:11.639
+transaction again and this time it works
+
+00:07:09.000 --> 00:07:14.520
+as expected let's edit it we'll change
+
+00:07:11.639 --> 00:07:17.160
+it to test 2. that works let's delete
+
+00:07:14.520 --> 00:07:20.759
+that works as well let's create it again
+
+00:07:17.160 --> 00:07:23.759
+and this time I'll upload a receipt that
+
+00:07:20.759 --> 00:07:26.460
+works as well let's delete the receipt
+
+00:07:23.759 --> 00:07:29.039
+and that works as well let's create a
+
+00:07:26.460 --> 00:07:32.220
+new category here we'll call it test
+
+00:07:29.039 --> 00:07:34.620
+that seems to have worked Let's uh sort
+
+00:07:32.220 --> 00:07:37.380
+it by created it and sure enough we have
+
+00:07:34.620 --> 00:07:39.960
+it right there let's edit it here so
+
+00:07:37.380 --> 00:07:42.900
+we'll do test two that works let's
+
+00:07:39.960 --> 00:07:45.660
+delete it that also works and finally
+
+00:07:42.900 --> 00:07:48.419
+let's also test the user registration so
+
+00:07:45.660 --> 00:07:50.639
+let's log out let's do sign up let's
+
+00:07:48.419 --> 00:07:53.819
+fill in the form with fake data I'm
+
+00:07:50.639 --> 00:07:56.819
+using a fake filler browser plugin let's
+
+00:07:53.819 --> 00:07:59.940
+click register and that seems to work as
+
+00:07:56.819 --> 00:08:02.039
+well alright so our little refactor was
+
+00:07:59.940 --> 00:08:03.960
+successful as I said before there are
+
+00:08:02.039 --> 00:08:06.120
+different ways this could be achieved I
+
+00:08:03.960 --> 00:08:08.160
+just wanted to show you and use
+
+00:08:06.120 --> 00:08:10.800
+inheritance as an example since we
+
+00:08:08.160 --> 00:08:13.139
+covered that in the series cool so let's
+
+00:08:10.800 --> 00:08:15.960
+see what else we can refactor in the
+
+00:08:13.139 --> 00:08:18.120
+transaction import service we're calling
+
+00:08:15.960 --> 00:08:20.460
+this clear method and passing the
+
+00:08:18.120 --> 00:08:23.580
+transaction entity class as an argument
+
+00:08:20.460 --> 00:08:26.580
+this works and is not an issue in the
+
+00:08:23.580 --> 00:08:29.220
+version of doctrine orm that we use but
+
+00:08:26.580 --> 00:08:31.860
+it has actually been deprecated and will
+
+00:08:29.220 --> 00:08:34.680
+no longer be supported in Doctrine orm
+
+00:08:31.860 --> 00:08:37.020
+version 3. the suggested alternative is
+
+00:08:34.680 --> 00:08:38.760
+to detach entities directly from the
+
+00:08:37.020 --> 00:08:42.300
+unit of work if we open the
+
+00:08:38.760 --> 00:08:44.880
+entitymanager class and search for the
+
+00:08:42.300 --> 00:08:47.760
+clear method we see that if the entity
+
+00:08:44.880 --> 00:08:50.580
+name is given it triggers this
+
+00:08:47.760 --> 00:08:53.519
+deprecation notice if we open this
+
+00:08:50.580 --> 00:08:56.220
+GitHub issue link here we see that the
+
+00:08:53.519 --> 00:08:58.680
+alternative is suggested right here it
+
+00:08:56.220 --> 00:09:00.959
+basically gets the unit of work gets the
+
+00:08:58.680 --> 00:09:02.880
+entities from the identity map and then
+
+00:09:00.959 --> 00:09:04.500
+Loops through all the entities and then
+
+00:09:02.880 --> 00:09:06.660
+calls the detach method on the
+
+00:09:04.500 --> 00:09:08.940
+entitymanager for for each entity so
+
+00:09:06.660 --> 00:09:11.100
+let's copy this and put it into a method
+
+00:09:08.940 --> 00:09:13.980
+within the entitymanager service class
+
+00:09:11.100 --> 00:09:16.080
+so let's go back to the code let's close
+
+00:09:13.980 --> 00:09:18.600
+this out instead of calling the clear
+
+00:09:16.080 --> 00:09:21.959
+method on the entitymanager what we can
+
+00:09:18.600 --> 00:09:24.540
+do is that we can inject entity manager
+
+00:09:21.959 --> 00:09:26.880
+service directly because we have that
+
+00:09:24.540 --> 00:09:29.519
+class and then we can replace this with
+
+00:09:26.880 --> 00:09:31.680
+entitymanager service let's change it
+
+00:09:29.519 --> 00:09:34.440
+here as well and we just need to
+
+00:09:31.680 --> 00:09:36.959
+implement this clear method now so let's
+
+00:09:34.440 --> 00:09:39.899
+create this method let's change this to
+
+00:09:36.959 --> 00:09:42.600
+entity name and let's paste in the code
+
+00:09:39.899 --> 00:09:45.600
+that we copied from that GitHub issue
+
+00:09:42.600 --> 00:09:49.140
+let's change this to this entity manager
+
+00:09:45.600 --> 00:09:51.720
+we'll change this to entity name and
+
+00:09:49.140 --> 00:09:55.080
+let's change this to this entity manager
+
+00:09:51.720 --> 00:09:58.320
+as well now we should make this nullable
+
+00:09:55.080 --> 00:10:01.080
+because we may not always get the entity
+
+00:09:58.320 --> 00:10:03.480
+passed to this clear method so let's set
+
+00:10:01.080 --> 00:10:05.700
+this to null by default because we're
+
+00:10:03.480 --> 00:10:07.019
+calling this twice here right 1 from
+
+00:10:05.700 --> 00:10:09.540
+here where we pass the transaction
+
+00:10:07.019 --> 00:10:11.700
+entity class name and one where we're
+
+00:10:09.540 --> 00:10:13.320
+not passing anything so we need to have
+
+00:10:11.700 --> 00:10:15.839
+this support where we don't pass
+
+00:10:13.320 --> 00:10:18.240
+anything if the entity name is null then
+
+00:10:15.839 --> 00:10:20.360
+we can simply defer the call to The
+
+00:10:18.240 --> 00:10:23.700
+Entity manager so we can do this
+
+00:10:20.360 --> 00:10:26.040
+entitymanager clear and return Let's
+
+00:10:23.700 --> 00:10:28.740
+test the import of 1000 transactions
+
+00:10:26.040 --> 00:10:31.200
+let's select the file here import and
+
+00:10:28.740 --> 00:10:33.540
+sure enough import works as expected
+
+00:10:31.200 --> 00:10:35.640
+great so before we wrap this up I want
+
+00:10:33.540 --> 00:10:38.279
+to add a quick little Improvement to our
+
+00:10:35.640 --> 00:10:40.560
+transactions table this involves a new
+
+00:10:38.279 --> 00:10:42.839
+column and a property on the transaction
+
+00:10:40.560 --> 00:10:44.820
+entity right now we have no way of
+
+00:10:42.839 --> 00:10:47.279
+knowing if the transaction was reviewed
+
+00:10:44.820 --> 00:10:49.920
+by user or not and I think user should
+
+00:10:47.279 --> 00:10:52.079
+be able to mark transactions as reviewed
+
+00:10:49.920 --> 00:10:54.240
+or not reviewed maybe they want to edit
+
+00:10:52.079 --> 00:10:56.279
+the category and Mark it as reviewed so
+
+00:10:54.240 --> 00:10:58.500
+they need to be able to distinguish
+
+00:10:56.279 --> 00:11:00.660
+between reviewed and not reviewed
+
+00:10:58.500 --> 00:11:03.540
+transactions so let's add a new property
+
+00:11:00.660 --> 00:11:06.060
+we'll open the transaction entity let's
+
+00:11:03.540 --> 00:11:10.860
+scroll up here we'll add it right after
+
+00:11:06.060 --> 00:11:13.800
+ID called private bull was reviewed and
+
+00:11:10.860 --> 00:11:17.279
+we'll mark this as a column with name
+
+00:11:13.800 --> 00:11:20.240
+was reviewed let's also set the default
+
+00:11:17.279 --> 00:11:24.360
+value to zero here so we'll do options
+
+00:11:20.240 --> 00:11:26.579
+default zero let's create the getter and
+
+00:11:24.360 --> 00:11:29.459
+Setter methods for this so we're going
+
+00:11:26.579 --> 00:11:33.240
+to scroll down and do public function
+
+00:11:29.459 --> 00:11:36.540
+was reviewed returns bull so this will
+
+00:11:33.240 --> 00:11:39.300
+simply return was reviewed properly and
+
+00:11:36.540 --> 00:11:41.640
+then we need to have a method called set
+
+00:11:39.300 --> 00:11:44.820
+reviewed so we'll do this was reviewed
+
+00:11:41.640 --> 00:11:48.060
+equals was reviewed and returned this
+
+00:11:44.820 --> 00:11:50.640
+next let's add the new controller method
+
+00:11:48.060 --> 00:11:53.160
+to toggle the review status so let's
+
+00:11:50.640 --> 00:11:55.260
+open the transaction controller scroll
+
+00:11:53.160 --> 00:11:58.040
+all the way down and we'll add a new
+
+00:11:55.260 --> 00:12:02.820
+method here called public function
+
+00:11:58.040 --> 00:12:06.720
+toggle reviewed request request response
+
+00:12:02.820 --> 00:12:09.300
+response this will return response then
+
+00:12:06.720 --> 00:12:10.980
+we need to get the ID from the arguments
+
+00:12:09.300 --> 00:12:14.120
+which means that we need to inject the
+
+00:12:10.980 --> 00:12:17.339
+arguments as well so we'll do args ID
+
+00:12:14.120 --> 00:12:20.820
+let's inject that in here we can
+
+00:12:17.339 --> 00:12:23.399
+actually copy this part right here so
+
+00:12:20.820 --> 00:12:25.680
+let's put it here then we can call some
+
+00:12:23.399 --> 00:12:28.140
+sort of toggle reviewed method on the
+
+00:12:25.680 --> 00:12:31.740
+transaction service so we'll do this
+
+00:12:28.140 --> 00:12:33.839
+transaction service toggle reviewed and
+
+00:12:31.740 --> 00:12:35.880
+pass the transaction entity as an
+
+00:12:33.839 --> 00:12:38.720
+argument then we'll do a transaction
+
+00:12:35.880 --> 00:12:41.940
+service Flash and finally return
+
+00:12:38.720 --> 00:12:43.920
+response let's create this method this
+
+00:12:41.940 --> 00:12:46.500
+will return nothing so let's set the
+
+00:12:43.920 --> 00:12:49.320
+return type to void next let's just set
+
+00:12:46.500 --> 00:12:52.440
+the review to the inverse of current was
+
+00:12:49.320 --> 00:12:54.420
+reviewed value great so next we also
+
+00:12:52.440 --> 00:12:57.420
+need to pass the was reviewed flag to
+
+00:12:54.420 --> 00:12:59.459
+our UI when loading the transactions so
+
+00:12:57.420 --> 00:13:01.500
+let's open transaction controller let's
+
+00:12:59.459 --> 00:13:04.079
+scroll up to the load method and let's
+
+00:13:01.500 --> 00:13:06.480
+add a new line here passing was reviewed
+
+00:13:04.079 --> 00:13:09.480
+flag so we'll do one was reviewed
+
+00:13:06.480 --> 00:13:11.760
+transaction was reviewed then let's add
+
+00:13:09.480 --> 00:13:15.720
+a new route for this toggle reviewed
+
+00:13:11.760 --> 00:13:18.959
+method so let's open web.php scroll down
+
+00:13:15.720 --> 00:13:21.779
+here and we'll just duplicate this and
+
+00:13:18.959 --> 00:13:24.240
+add slash review here and call toggle
+
+00:13:21.779 --> 00:13:26.399
+reviewed method let's now generate the
+
+00:13:24.240 --> 00:13:29.100
+migration and run it so that we actually
+
+00:13:26.399 --> 00:13:32.279
+have the was reviewed column on the
+
+00:13:29.100 --> 00:13:34.860
+table so we'll do PHP explain is diff
+
+00:13:32.279 --> 00:13:37.500
+that worked let's open that migration
+
+00:13:34.860 --> 00:13:41.100
+and let's adjust the query so that was
+
+00:13:37.500 --> 00:13:44.880
+reviewed is added after the ID field so
+
+00:13:41.100 --> 00:13:48.180
+we'll do after ID so let's do PHP expand
+
+00:13:44.880 --> 00:13:51.480
+is migrate and that worked let's open
+
+00:13:48.180 --> 00:13:53.639
+the table to confirm it's there and sure
+
+00:13:51.480 --> 00:13:56.220
+enough we have the was reviewed column
+
+00:13:53.639 --> 00:13:58.380
+and the value is set to 0 by default
+
+00:13:56.220 --> 00:14:01.260
+alright so the final step is to build
+
+00:13:58.380 --> 00:14:03.899
+the UI components to basically load the
+
+00:14:01.260 --> 00:14:05.760
+new column in the table and maybe add a
+
+00:14:03.899 --> 00:14:08.100
+new button to be able to toggle the
+
+00:14:05.760 --> 00:14:10.320
+transaction as reviewed or not reviewed
+
+00:14:08.100 --> 00:14:12.420
+I don't want to spend time writing UI
+
+00:14:10.320 --> 00:14:14.700
+code in the video so I'm going to do it
+
+00:14:12.420 --> 00:14:17.100
+off the recording and show you the final
+
+00:14:14.700 --> 00:14:20.040
+result
+
+00:14:17.100 --> 00:14:22.560
+and we're back as you can see I made a
+
+00:14:20.040 --> 00:14:25.019
+couple of adjustments in the UI I merged
+
+00:14:22.560 --> 00:14:28.560
+some of the action buttons into this one
+
+00:14:25.019 --> 00:14:30.839
+gear icon button so that when clicked it
+
+00:14:28.560 --> 00:14:32.820
+opens up this way giving us all the
+
+00:14:30.839 --> 00:14:34.860
+three options so we can still do edit
+
+00:14:32.820 --> 00:14:36.660
+delete and upload receipts and
+
+00:14:34.860 --> 00:14:39.480
+everything should still work the same
+
+00:14:36.660 --> 00:14:41.820
+way then next to it we have a new button
+
+00:14:39.480 --> 00:14:44.459
+that allows us to toggle the review
+
+00:14:41.820 --> 00:14:46.620
+status by default all transactions are
+
+00:14:44.459 --> 00:14:48.839
+not reviewed as you saw before in the
+
+00:14:46.620 --> 00:14:51.959
+database so that's why you see the text
+
+00:14:48.839 --> 00:14:54.660
+all bold in here but if I toggle one of
+
+00:14:51.959 --> 00:14:56.820
+them you see that the Bold text goes
+
+00:14:54.660 --> 00:14:59.339
+away and the check mark becomes green
+
+00:14:56.820 --> 00:15:01.620
+this indicates basically that this
+
+00:14:59.339 --> 00:15:04.680
+transaction has been reviewed by the
+
+00:15:01.620 --> 00:15:07.019
+user if I click it again then we mark it
+
+00:15:04.680 --> 00:15:09.120
+as not reviewed you can of course adjust
+
+00:15:07.019 --> 00:15:11.940
+the UI to your liking you don't have to
+
+00:15:09.120 --> 00:15:13.980
+use the same UI alright so this is it
+
+00:15:11.940 --> 00:15:15.839
+for this video thanks for watching if
+
+00:15:13.980 --> 00:15:17.820
+you enjoyed it be sure to hit that like
+
+00:15:15.839 --> 00:15:22.279
+button and subscribe for more awesome
+
+00:15:17.820 --> 00:15:22.279
+content until next time happy coding

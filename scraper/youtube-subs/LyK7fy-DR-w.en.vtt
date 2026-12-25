@@ -1,0 +1,1198 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:04.560 --> 00:00:09.840
+[Music]
+
+00:00:06.740 --> 00:00:12.059
+about M plus one problems how to spot it
+
+00:00:09.840 --> 00:00:14.400
+and how to fix them the N plus one
+
+00:00:12.059 --> 00:00:16.680
+problem occurs when an orm for example
+
+00:00:14.400 --> 00:00:18.900
+executes too many SQL queries to
+
+00:00:16.680 --> 00:00:21.060
+retrieve data from relations instead of
+
+00:00:18.900 --> 00:00:22.859
+fetching all of the necessary data in a
+
+00:00:21.060 --> 00:00:24.840
+single query this can lead to
+
+00:00:22.859 --> 00:00:27.180
+Performance issues especially when
+
+00:00:24.840 --> 00:00:29.939
+working with large data sets or complex
+
+00:00:27.180 --> 00:00:31.920
+object graphs sometimes it's pretty easy
+
+00:00:29.939 --> 00:00:34.200
+to spot in Plus One problems but
+
+00:00:31.920 --> 00:00:36.540
+sometimes it can be hard to track it
+
+00:00:34.200 --> 00:00:38.340
+down especially when working with orms
+
+00:00:36.540 --> 00:00:40.920
+that abstract a lot of the things away
+
+00:00:38.340 --> 00:00:43.260
+for example we actually have an N plus
+
+00:00:40.920 --> 00:00:45.780
+one problem on the transactions table
+
+00:00:43.260 --> 00:00:48.239
+right here for each transaction we are
+
+00:00:45.780 --> 00:00:50.640
+loading the category name and then we're
+
+00:00:48.239 --> 00:00:52.680
+also loading the receipt files if there
+
+00:00:50.640 --> 00:00:54.780
+are any this means that for each
+
+00:00:52.680 --> 00:00:57.239
+transaction row we could be executing
+
+00:00:54.780 --> 00:00:59.579
+two additional queries some and plus one
+
+00:00:57.239 --> 00:01:02.039
+problems won't be that obvious to spot
+
+00:00:59.579 --> 00:01:04.320
+that's why it's better to use some tool
+
+00:01:02.039 --> 00:01:06.960
+like a profiler to analyze the
+
+00:01:04.320 --> 00:01:08.640
+application runtime we will be using a
+
+00:01:06.960 --> 00:01:10.619
+tool called Clockwork but some
+
+00:01:08.640 --> 00:01:12.720
+Frameworks have other available tools as
+
+00:01:10.619 --> 00:01:15.180
+well Symphony for example has a great
+
+00:01:12.720 --> 00:01:17.159
+profiler larval has the bug bar as well
+
+00:01:15.180 --> 00:01:20.280
+as the first party package telescope
+
+00:01:17.159 --> 00:01:22.259
+there also is X debug profiler and so on
+
+00:01:20.280 --> 00:01:24.360
+Clockwork which is the package that
+
+00:01:22.259 --> 00:01:26.640
+we'll be using also has support for
+
+00:01:24.360 --> 00:01:29.700
+these Frameworks it also works with slim
+
+00:01:26.640 --> 00:01:32.220
+PHP framework Doctrine or even vanilla
+
+00:01:29.700 --> 00:01:34.920
+PHP Clockwork also integrates straight
+
+00:01:32.220 --> 00:01:37.259
+into the browser giving us insight into
+
+00:01:34.920 --> 00:01:39.420
+the application runtime it can track
+
+00:01:37.259 --> 00:01:42.000
+things like request data performance
+
+00:01:39.420 --> 00:01:44.340
+metrics logs database queries and so on
+
+00:01:42.000 --> 00:01:47.100
+so let's install Clockwork we need to
+
+00:01:44.340 --> 00:01:50.280
+first composer require it so let's copy
+
+00:01:47.100 --> 00:01:53.399
+this let's open the terminal paste that
+
+00:01:50.280 --> 00:01:55.500
+in and install next if we go back to the
+
+00:01:53.399 --> 00:01:57.240
+documentation we can choose the
+
+00:01:55.500 --> 00:01:59.040
+framework that we're working on or
+
+00:01:57.240 --> 00:02:01.680
+choose vanilla if you're working on
+
+00:01:59.040 --> 00:02:03.840
+vanilla PHP we are using slim so we'll
+
+00:02:01.680 --> 00:02:05.939
+click on that and as you can see we need
+
+00:02:03.840 --> 00:02:08.520
+to basically add the clock work
+
+00:02:05.939 --> 00:02:10.860
+middleware to the app middleware stack
+
+00:02:08.520 --> 00:02:12.900
+now I'm going to set it up a little bit
+
+00:02:10.860 --> 00:02:14.879
+differently than what's stated in here
+
+00:02:12.900 --> 00:02:17.280
+we will still do this but there is one
+
+00:02:14.879 --> 00:02:19.379
+additional thing that we need to do to
+
+00:02:17.280 --> 00:02:22.020
+make this work properly because we want
+
+00:02:19.379 --> 00:02:24.660
+to add a new data source to track
+
+00:02:22.020 --> 00:02:26.700
+Doctrine orm queries so let's open
+
+00:02:24.660 --> 00:02:28.860
+container bindings and create a new
+
+00:02:26.700 --> 00:02:31.020
+entry for Clockwork so that we can
+
+00:02:28.860 --> 00:02:33.780
+customize some of the things as needed
+
+00:02:31.020 --> 00:02:35.819
+also a quick note here I did update some
+
+00:02:33.780 --> 00:02:38.340
+of the dependencies behind the scenes
+
+00:02:35.819 --> 00:02:40.680
+basically I ran composer update which
+
+00:02:38.340 --> 00:02:42.660
+bumped up some of the versions so if
+
+00:02:40.680 --> 00:02:45.300
+you're following along make sure to run
+
+00:02:42.660 --> 00:02:48.120
+composer install because of that update
+
+00:02:45.300 --> 00:02:50.400
+I had to make another adjustment to our
+
+00:02:48.120 --> 00:02:53.280
+entity manager entry here because
+
+00:02:50.400 --> 00:02:55.860
+creating entity manager by calling the
+
+00:02:53.280 --> 00:02:58.739
+static create method was deprecated and
+
+00:02:55.860 --> 00:03:01.019
+I had to replace it with this basically
+
+00:02:58.739 --> 00:03:03.239
+to properly instantiate The Entity
+
+00:03:01.019 --> 00:03:05.400
+manager so let's scroll down and add a
+
+00:03:03.239 --> 00:03:08.879
+new entry for Clockwork we will install
+
+00:03:05.400 --> 00:03:11.580
+initiate a new Clockwork object here so
+
+00:03:08.879 --> 00:03:13.440
+we'll do new clock work let's actually
+
+00:03:11.580 --> 00:03:15.659
+import this I don't know why it's not
+
+00:03:13.440 --> 00:03:17.760
+giving me an option to import I'm just
+
+00:03:15.659 --> 00:03:22.019
+going to import it manually for now so
+
+00:03:17.760 --> 00:03:25.140
+we'll do use Clockwork Clockwork and
+
+00:03:22.019 --> 00:03:27.000
+then replace it here next we need to set
+
+00:03:25.140 --> 00:03:30.900
+the storage so we'll do Clockwork
+
+00:03:27.000 --> 00:03:34.019
+storage and we'll instantiate a new file
+
+00:03:30.900 --> 00:03:36.659
+storage object here and we'll pass the
+
+00:03:34.019 --> 00:03:38.819
+storage path Clockwork as an argument
+
+00:03:36.659 --> 00:03:41.340
+that way all the data it collects will
+
+00:03:38.819 --> 00:03:43.560
+be stored within that directory let's
+
+00:03:41.340 --> 00:03:46.140
+import this class as well and we will
+
+00:03:43.560 --> 00:03:48.659
+also add Doctrine data source because
+
+00:03:46.140 --> 00:03:50.819
+we're using Doctrine and want to see the
+
+00:03:48.659 --> 00:03:53.879
+queries that are being executed so will
+
+00:03:50.819 --> 00:03:58.080
+the Clockwork add the data source
+
+00:03:53.879 --> 00:04:00.959
+and instantiate new doctrine data source
+
+00:03:58.080 --> 00:04:03.060
+and this expects entity manager as an
+
+00:04:00.959 --> 00:04:05.819
+argument which means that we need to
+
+00:04:03.060 --> 00:04:08.040
+inject The Entity manager in here and
+
+00:04:05.819 --> 00:04:10.319
+pass it down to this Constructor now we
+
+00:04:08.040 --> 00:04:13.500
+can add the proper middleware so let's
+
+00:04:10.319 --> 00:04:16.739
+open the middleware.php and let's go
+
+00:04:13.500 --> 00:04:19.919
+back to the documentation and we'll copy
+
+00:04:16.739 --> 00:04:23.160
+this line right here let's go back to
+
+00:04:19.919 --> 00:04:26.160
+code and add it in here now we're now
+
+00:04:23.160 --> 00:04:28.979
+going to specify the path here to the
+
+00:04:26.160 --> 00:04:31.440
+storage because the second argument is
+
+00:04:28.979 --> 00:04:33.780
+either the storage path or the Clockwork
+
+00:04:31.440 --> 00:04:35.580
+instance we are already instantiating
+
+00:04:33.780 --> 00:04:37.680
+the Clockwork within our container
+
+00:04:35.580 --> 00:04:39.960
+bindings so we can retrieve it from the
+
+00:04:37.680 --> 00:04:42.540
+container and pass that as an argument
+
+00:04:39.960 --> 00:04:44.759
+if we inspect this we see that if it's
+
+00:04:42.540 --> 00:04:46.979
+instance of clockwork it will just use
+
+00:04:44.759 --> 00:04:49.800
+that otherwise it will create the
+
+00:04:46.979 --> 00:04:52.020
+default Clockwork instance using the
+
+00:04:49.800 --> 00:04:53.820
+storage path that's why I wanted to add
+
+00:04:52.020 --> 00:04:55.800
+this new entry within our container by
+
+00:04:53.820 --> 00:04:58.440
+finding so that we have a little bit
+
+00:04:55.800 --> 00:05:03.300
+more control so let's go back to here
+
+00:04:58.440 --> 00:05:05.160
+and we'll do container get Clockwork and
+
+00:05:03.300 --> 00:05:07.199
+we should only add this middleware for
+
+00:05:05.160 --> 00:05:09.360
+development environment because it
+
+00:05:07.199 --> 00:05:12.060
+collects sensitive data and we don't
+
+00:05:09.360 --> 00:05:14.580
+want this to run in production so we're
+
+00:05:12.060 --> 00:05:17.940
+going to add a simple condition here so
+
+00:05:14.580 --> 00:05:19.680
+we'll do if app environment is
+
+00:05:17.940 --> 00:05:21.780
+development and we'll get the
+
+00:05:19.680 --> 00:05:26.400
+environment from the config so we'll do
+
+00:05:21.780 --> 00:05:28.560
+config get app environment only then add
+
+00:05:26.400 --> 00:05:32.039
+this middleware to the stack let's
+
+00:05:28.560 --> 00:05:34.440
+import this class we'll import the
+
+00:05:32.039 --> 00:05:36.720
+environment and we're good to go the
+
+00:05:34.440 --> 00:05:38.880
+next step that we need to do is we need
+
+00:05:36.720 --> 00:05:41.039
+to install the browser extension called
+
+00:05:38.880 --> 00:05:42.720
+Clockwork so if you open the Chrome web
+
+00:05:41.039 --> 00:05:44.880
+store for example you can search for
+
+00:05:42.720 --> 00:05:47.160
+Clockwork and then add it to your
+
+00:05:44.880 --> 00:05:49.199
+browser I'm going to add it to my Brave
+
+00:05:47.160 --> 00:05:52.440
+browser here and then open the
+
+00:05:49.199 --> 00:05:54.180
+transactions Page open the dev tools and
+
+00:05:52.440 --> 00:05:57.120
+as you can see there is a new tab tab
+
+00:05:54.180 --> 00:05:59.460
+here called Clockwork switch into it and
+
+00:05:57.120 --> 00:06:01.620
+you should see this nice UI showing us
+
+00:05:59.460 --> 00:06:03.479
+what's happening in our app how long the
+
+00:06:01.620 --> 00:06:05.699
+request took how many queries it
+
+00:06:03.479 --> 00:06:07.919
+executed and so on so if we pay
+
+00:06:05.699 --> 00:06:10.259
+attention to this endpoint we choose to
+
+00:06:07.919 --> 00:06:13.139
+load the transactions we see that it's
+
+00:06:10.259 --> 00:06:15.720
+executing some 21 events if we click on
+
+00:06:13.139 --> 00:06:18.180
+that we see a bunch of queries now this
+
+00:06:15.720 --> 00:06:21.180
+may not be that easy to go through
+
+00:06:18.180 --> 00:06:23.160
+because it's condensed so we can uncheck
+
+00:06:21.180 --> 00:06:25.440
+that and we see the beginning of the
+
+00:06:23.160 --> 00:06:27.240
+query is listed this way this might be a
+
+00:06:25.440 --> 00:06:29.639
+bit easier to understand what's going on
+
+00:06:27.240 --> 00:06:31.440
+as you can see we see queries for each
+
+00:06:29.639 --> 00:06:33.780
+transaction we have the select form
+
+00:06:31.440 --> 00:06:36.780
+category select from receipts and this
+
+00:06:33.780 --> 00:06:39.000
+repeats multiple times we can also
+
+00:06:36.780 --> 00:06:41.880
+toggle the details here so if we click
+
+00:06:39.000 --> 00:06:43.860
+on that we see the full queries so if we
+
+00:06:41.880 --> 00:06:46.259
+click on condense again we see that it's
+
+00:06:43.860 --> 00:06:48.900
+basically executing 21 queries out of
+
+00:06:46.259 --> 00:06:51.840
+that 21 these are okay so we have one
+
+00:06:48.900 --> 00:06:53.400
+two three four and then rest are
+
+00:06:51.840 --> 00:06:55.860
+basically not okay we shouldn't be
+
+00:06:53.400 --> 00:06:57.720
+execute during that many queries this is
+
+00:06:55.860 --> 00:07:00.900
+what M plus 1 basically looks like
+
+00:06:57.720 --> 00:07:02.759
+because for every transaction row we are
+
+00:07:00.900 --> 00:07:05.039
+executing a query to get the category
+
+00:07:02.759 --> 00:07:07.560
+name and then retrieve the receipt ID
+
+00:07:05.039 --> 00:07:09.660
+and the name from the receipt table now
+
+00:07:07.560 --> 00:07:12.300
+in some cases it may not execute the
+
+00:07:09.660 --> 00:07:14.400
+category query for every transaction row
+
+00:07:12.300 --> 00:07:16.919
+if the categories are the same because
+
+00:07:14.400 --> 00:07:20.160
+Doctrine handles that behind the scenes
+
+00:07:16.919 --> 00:07:23.280
+for example in this case we have one two
+
+00:07:20.160 --> 00:07:26.039
+three four five six seven eight nine
+
+00:07:23.280 --> 00:07:28.500
+nine categories but the entertainment is
+
+00:07:26.039 --> 00:07:31.199
+repeated twice so it's not going to
+
+00:07:28.500 --> 00:07:33.000
+execute nine different queries it will
+
+00:07:31.199 --> 00:07:35.580
+actually execute eight queries because
+
+00:07:33.000 --> 00:07:37.380
+this repeats actually it will execute
+
+00:07:35.580 --> 00:07:39.360
+seven queries because the groceries
+
+00:07:37.380 --> 00:07:41.160
+repeat as well so if you open the dev
+
+00:07:39.360 --> 00:07:43.979
+tools again we can actually see how many
+
+00:07:41.160 --> 00:07:48.180
+categories query it executes so we have
+
+00:07:43.979 --> 00:07:49.919
+one two three four five six and there
+
+00:07:48.180 --> 00:07:52.380
+should be one more and there we go seven
+
+00:07:49.919 --> 00:07:54.780
+so yeah it's executing seven categories
+
+00:07:52.380 --> 00:07:57.780
+queries and then one bunch of receipt
+
+00:07:54.780 --> 00:08:00.240
+queries to fix this we need to basically
+
+00:07:57.780 --> 00:08:02.699
+eager load the relationships in this
+
+00:08:00.240 --> 00:08:05.520
+case category and receipts in simple
+
+00:08:02.699 --> 00:08:07.500
+terms eager loading allows us to load
+
+00:08:05.520 --> 00:08:09.479
+all the data that we need in a single
+
+00:08:07.500 --> 00:08:11.699
+query rather than issuing multiple
+
+00:08:09.479 --> 00:08:14.039
+queries to fetch the related data think
+
+00:08:11.699 --> 00:08:16.139
+of it as joins basically there are a
+
+00:08:14.039 --> 00:08:18.780
+couple of ways that we can add eager
+
+00:08:16.139 --> 00:08:21.539
+loading in here one is at the entity
+
+00:08:18.780 --> 00:08:23.460
+level we can specify a fetch program on
+
+00:08:21.539 --> 00:08:25.919
+the category and receipt relationships
+
+00:08:23.460 --> 00:08:28.199
+and set it to eager but that is not
+
+00:08:25.919 --> 00:08:30.660
+ideal in some cases because it will
+
+00:08:28.199 --> 00:08:32.700
+basically eager load every single time
+
+00:08:30.660 --> 00:08:35.459
+and you may not want to do that another
+
+00:08:32.700 --> 00:08:37.919
+way is to do it at the query level so
+
+00:08:35.459 --> 00:08:40.020
+only you go loaded from the queries that
+
+00:08:37.919 --> 00:08:43.039
+have the M plus one problem and need
+
+00:08:40.020 --> 00:08:46.020
+that data so let's open the transaction
+
+00:08:43.039 --> 00:08:48.959
+controller and within the load method
+
+00:08:46.020 --> 00:08:51.540
+this is where we have this issue right
+
+00:08:48.959 --> 00:08:53.399
+here we're getting the category name and
+
+00:08:51.540 --> 00:08:55.320
+then we are getting the receipts we are
+
+00:08:53.399 --> 00:08:57.899
+fact change the transactions from the
+
+00:08:55.320 --> 00:09:01.019
+get paginated transactions method so
+
+00:08:57.899 --> 00:09:04.260
+let's inspect this and we do have a left
+
+00:09:01.019 --> 00:09:06.959
+join to the category but we are not
+
+00:09:04.260 --> 00:09:09.480
+selecting the category information so
+
+00:09:06.959 --> 00:09:11.580
+the fix to eager load the categories is
+
+00:09:09.480 --> 00:09:14.820
+actually pretty simple we'll just add
+
+00:09:11.580 --> 00:09:17.459
+select in here and we'll say we select
+
+00:09:14.820 --> 00:09:19.860
+everything from the transactions as well
+
+00:09:17.459 --> 00:09:21.839
+as from the categories now if you go
+
+00:09:19.860 --> 00:09:25.920
+back to the page let's open the dev
+
+00:09:21.839 --> 00:09:28.560
+tools switch to Clockwork we see that in
+
+00:09:25.920 --> 00:09:31.620
+here it executed 21 queries let's
+
+00:09:28.560 --> 00:09:34.200
+refresh and now it executed only 14
+
+00:09:31.620 --> 00:09:36.839
+queries so we're getting better if we
+
+00:09:34.200 --> 00:09:39.839
+expand it we see that for categories
+
+00:09:36.839 --> 00:09:42.000
+we're no longer running any queries but
+
+00:09:39.839 --> 00:09:44.279
+we're running the receipts queries to
+
+00:09:42.000 --> 00:09:48.180
+fix this we can add another left join
+
+00:09:44.279 --> 00:09:52.320
+here to receipts so we'll do T receipts
+
+00:09:48.180 --> 00:09:54.899
+and Alias it to R and then select it in
+
+00:09:52.320 --> 00:09:58.560
+here as well let's go back to the
+
+00:09:54.899 --> 00:10:00.779
+browser let's refresh the page and as
+
+00:09:58.560 --> 00:10:03.420
+you can see we are no longer running
+
+00:10:00.779 --> 00:10:05.940
+additional queries for receipts either
+
+00:10:03.420 --> 00:10:09.120
+if we condense this we brought our
+
+00:10:05.940 --> 00:10:11.040
+number of queries from 21 to just three
+
+00:10:09.120 --> 00:10:13.019
+and as you can imagine if we were
+
+00:10:11.040 --> 00:10:15.660
+loading a lot more data on this table
+
+00:10:13.019 --> 00:10:18.480
+like maybe we had set it to 100 and we
+
+00:10:15.660 --> 00:10:20.580
+had 100 transactions in 100 different
+
+00:10:18.480 --> 00:10:23.220
+categories it would be running hundreds
+
+00:10:20.580 --> 00:10:25.620
+of queries so eager loading category and
+
+00:10:23.220 --> 00:10:28.200
+receipts tremendously reduces the number
+
+00:10:25.620 --> 00:10:30.660
+of queries it needs to run all right so
+
+00:10:28.200 --> 00:10:32.700
+the other side of that is depending on
+
+00:10:30.660 --> 00:10:34.320
+what sort of data you are storing in
+
+00:10:32.700 --> 00:10:36.720
+your tables and the size of your
+
+00:10:34.320 --> 00:10:38.880
+entities doing eager loads this way can
+
+00:10:36.720 --> 00:10:40.980
+also cause some performance issues
+
+00:10:38.880 --> 00:10:43.200
+because essentially we're hydrating or
+
+00:10:40.980 --> 00:10:45.300
+loading data from all of these tables
+
+00:10:43.200 --> 00:10:47.880
+even though we only need the category
+
+00:10:45.300 --> 00:10:50.579
+name and the receipt ID and the name one
+
+00:10:47.880 --> 00:10:52.560
+way to fix that is to select only the
+
+00:10:50.579 --> 00:10:54.480
+properties that you need here but then
+
+00:10:52.560 --> 00:10:56.880
+it will no longer hide hydrate and
+
+00:10:54.480 --> 00:10:58.260
+return as objects it will return as an
+
+00:10:56.880 --> 00:11:00.899
+array so you would have to make some
+
+00:10:58.260 --> 00:11:03.240
+adjustments in your code that expect the
+
+00:11:00.899 --> 00:11:05.700
+object including the transformer in our
+
+00:11:03.240 --> 00:11:08.339
+transaction controller another way is to
+
+00:11:05.700 --> 00:11:09.959
+use custom details and hydrate those I
+
+00:11:08.339 --> 00:11:11.640
+don't think we need to worry about that
+
+00:11:09.959 --> 00:11:13.620
+at this stage if we Face some
+
+00:11:11.640 --> 00:11:15.899
+performance issues related to this then
+
+00:11:13.620 --> 00:11:18.300
+we can think of ways to optimize it but
+
+00:11:15.899 --> 00:11:20.459
+in general basically keep in mind that
+
+00:11:18.300 --> 00:11:22.560
+sometimes eager loading can also cause
+
+00:11:20.459 --> 00:11:24.660
+performance problem and executing a
+
+00:11:22.560 --> 00:11:26.880
+couple more additional queries might be
+
+00:11:24.660 --> 00:11:29.220
+better than eager loading everything so
+
+00:11:26.880 --> 00:11:31.680
+it is really important to inspect and
+
+00:11:29.220 --> 00:11:33.959
+profile your application and see where
+
+00:11:31.680 --> 00:11:36.240
+things can be improved and optimized
+
+00:11:33.959 --> 00:11:39.720
+alright so let's see what else we can
+
+00:11:36.240 --> 00:11:41.579
+optimize Let's do an import and see what
+
+00:11:39.720 --> 00:11:43.920
+queries get executed so I'm going to
+
+00:11:41.579 --> 00:11:47.279
+open the dev tools again let's clear
+
+00:11:43.920 --> 00:11:49.920
+this out let's do an import of 1000
+
+00:11:47.279 --> 00:11:52.140
+transactions I've prepared this file
+
+00:11:49.920 --> 00:11:54.540
+behind the scenes so I'm going to click
+
+00:11:52.140 --> 00:11:56.940
+import and it's take taking a while as
+
+00:11:54.540 --> 00:11:59.160
+you can see here and the execution has
+
+00:11:56.940 --> 00:12:02.700
+finished and as you can see it took over
+
+00:11:59.160 --> 00:12:04.560
+42 seconds to perform this import and if
+
+00:12:02.700 --> 00:12:07.019
+I click on it it's taking a while to
+
+00:12:04.560 --> 00:12:11.220
+load because it has executed a lot of
+
+00:12:07.019 --> 00:12:14.760
+queries so it executed 4001 events let's
+
+00:12:11.220 --> 00:12:17.519
+remove the details and let's uncheck the
+
+00:12:14.760 --> 00:12:19.440
+condense so we can actually see the
+
+00:12:17.519 --> 00:12:21.779
+queries that it's executing so we're
+
+00:12:19.440 --> 00:12:23.459
+doing users categories then it starts
+
+00:12:21.779 --> 00:12:25.620
+the transaction this is the database
+
+00:12:23.459 --> 00:12:28.320
+transaction it inserts into the
+
+00:12:25.620 --> 00:12:30.360
+transactions and then commits then it
+
+00:12:28.320 --> 00:12:32.040
+selects the categories again starts the
+
+00:12:30.360 --> 00:12:34.440
+transaction inserts into the
+
+00:12:32.040 --> 00:12:36.800
+transactions table commit and then it's
+
+00:12:34.440 --> 00:12:39.600
+doing that over and over again
+
+00:12:36.800 --> 00:12:42.540
+1000 times so there are a couple of
+
+00:12:39.600 --> 00:12:44.880
+issues here the first issue is this
+
+00:12:42.540 --> 00:12:47.220
+selects here the select categories is
+
+00:12:44.880 --> 00:12:49.500
+being executed multiple times the other
+
+00:12:47.220 --> 00:12:51.180
+issue is the database transactions here
+
+00:12:49.500 --> 00:12:53.399
+so it seems to start the database
+
+00:12:51.180 --> 00:12:56.160
+transaction and commit it for each
+
+00:12:53.399 --> 00:12:57.779
+transaction that we create in database
+
+00:12:56.160 --> 00:12:59.700
+so it's running every single insert
+
+00:12:57.779 --> 00:13:01.980
+statement within a database transaction
+
+00:12:59.700 --> 00:13:04.320
+and that's not good that's affecting the
+
+00:13:01.980 --> 00:13:06.779
+performance let's fix the select query
+
+00:13:04.320 --> 00:13:09.180
+problem first this select from
+
+00:13:06.779 --> 00:13:11.639
+categories first so let's go back to the
+
+00:13:09.180 --> 00:13:14.579
+code let's open the transaction importer
+
+00:13:11.639 --> 00:13:17.220
+controller and in here We're looping
+
+00:13:14.579 --> 00:13:19.800
+through every Row in the file and we're
+
+00:13:17.220 --> 00:13:21.839
+doing a lookup of the category by name
+
+00:13:19.800 --> 00:13:24.240
+so this is the place where it's running
+
+00:13:21.839 --> 00:13:26.100
+that select query one way we can fix
+
+00:13:24.240 --> 00:13:28.560
+this is by loading all the categories
+
+00:13:26.100 --> 00:13:30.899
+before the loop and then we can do a
+
+00:13:28.560 --> 00:13:33.060
+simple array lookup by the name since
+
+00:13:30.899 --> 00:13:35.339
+categories is relatively smaller table
+
+00:13:33.060 --> 00:13:37.079
+we can store them in memory and
+
+00:13:35.339 --> 00:13:38.940
+shouldn't really have any problems with
+
+00:13:37.079 --> 00:13:42.920
+it so we can do something like
+
+00:13:38.940 --> 00:13:47.459
+categories equals this category service
+
+00:13:42.920 --> 00:13:51.720
+and call some method like get all keyed
+
+00:13:47.459 --> 00:13:54.899
+by name and kid by name means that we
+
+00:13:51.720 --> 00:13:57.180
+need to return an array where the keys
+
+00:13:54.899 --> 00:13:59.100
+are the category names so that we can do
+
+00:13:57.180 --> 00:14:00.860
+something like this in here so instead
+
+00:13:59.100 --> 00:14:03.959
+of running a query here we'll do
+
+00:14:00.860 --> 00:14:06.300
+categories look up the category by the
+
+00:14:03.959 --> 00:14:08.579
+category name so like this and then if
+
+00:14:06.300 --> 00:14:10.860
+it's not set then we'll set it to null
+
+00:14:08.579 --> 00:14:13.440
+so let's go ahead and implement this
+
+00:14:10.860 --> 00:14:15.120
+method in here this should return an
+
+00:14:13.440 --> 00:14:17.220
+array then we'll fetch all the
+
+00:14:15.120 --> 00:14:20.820
+categories from The Entity manager so
+
+00:14:17.220 --> 00:14:23.639
+we'll do get repository category and
+
+00:14:20.820 --> 00:14:26.940
+then find all then we also need a
+
+00:14:23.639 --> 00:14:30.600
+category map variable which basically
+
+00:14:26.940 --> 00:14:34.500
+will contain the categories keyed by the
+
+00:14:30.600 --> 00:14:37.440
+name so we'll do for each categories as
+
+00:14:34.500 --> 00:14:40.680
+category and then we'll add the category
+
+00:14:37.440 --> 00:14:44.100
+ID to the category map by the name so
+
+00:14:40.680 --> 00:14:48.120
+we'll do category get name equals
+
+00:14:44.100 --> 00:14:50.459
+category get ID now let's also apply
+
+00:14:48.120 --> 00:14:52.920
+string to lower function on this so that
+
+00:14:50.459 --> 00:14:55.380
+it finds matches regardless of the
+
+00:14:52.920 --> 00:14:59.220
+casings so we'll do a string to lower
+
+00:14:55.380 --> 00:15:01.019
+and then finally return the category map
+
+00:14:59.220 --> 00:15:03.660
+actually I don't think this will work
+
+00:15:01.019 --> 00:15:05.820
+because if we return only the ID then
+
+00:15:03.660 --> 00:15:08.639
+our transaction data will fail because
+
+00:15:05.820 --> 00:15:11.040
+this expects a category entity as an
+
+00:15:08.639 --> 00:15:12.839
+argument not an integer if there are two
+
+00:15:11.040 --> 00:15:15.000
+categories with the same name for
+
+00:15:12.839 --> 00:15:18.120
+whatever reason we should not care about
+
+00:15:15.000 --> 00:15:20.040
+that we may add some handling in the
+
+00:15:18.120 --> 00:15:21.720
+category page so that we don't allow
+
+00:15:20.040 --> 00:15:24.240
+more than one category with the same
+
+00:15:21.720 --> 00:15:25.980
+name or give the user warning that they
+
+00:15:24.240 --> 00:15:28.620
+have two categories with the same name
+
+00:15:25.980 --> 00:15:30.839
+so let's go back to the browser let's
+
+00:15:28.620 --> 00:15:33.480
+try the import now and see how many
+
+00:15:30.839 --> 00:15:36.899
+queries it executes this time so before
+
+00:15:33.480 --> 00:15:38.699
+it was at 4001 events and let's see what
+
+00:15:36.899 --> 00:15:40.680
+it's going to be now it's still taking
+
+00:15:38.699 --> 00:15:43.139
+long because again it's running through
+
+00:15:40.680 --> 00:15:45.180
+that database transactions which we'll
+
+00:15:43.139 --> 00:15:47.399
+fix later but let's see if the select
+
+00:15:45.180 --> 00:15:50.459
+queries at least have been fixed alright
+
+00:15:47.399 --> 00:15:52.560
+so it has finished the execution and it
+
+00:15:50.459 --> 00:15:54.899
+is a bit faster than previously about
+
+00:15:52.560 --> 00:15:59.040
+two seconds faster seems like let's
+
+00:15:54.899 --> 00:16:01.800
+inspect condense let's show details and
+
+00:15:59.040 --> 00:16:05.160
+as you can see it has executed now 3002
+
+00:16:01.800 --> 00:16:07.320
+events instead of 4001 so we are on the
+
+00:16:05.160 --> 00:16:09.420
+right track obviously we still have an
+
+00:16:07.320 --> 00:16:11.339
+issue here as you can see it's executing
+
+00:16:09.420 --> 00:16:13.560
+insert statements within database
+
+00:16:11.339 --> 00:16:15.420
+transactions this is the problem with us
+
+00:16:13.560 --> 00:16:17.880
+calling the flash method for every
+
+00:16:15.420 --> 00:16:19.980
+persist which is an anti-pattern we're
+
+00:16:17.880 --> 00:16:21.899
+going to tackle that and fix it in the
+
+00:16:19.980 --> 00:16:23.639
+next video so this is it for this video
+
+00:16:21.899 --> 00:16:25.500
+thank you so much for watching smash the
+
+00:16:23.639 --> 00:16:28.100
+like button and subscribe and I'll see
+
+00:16:25.500 --> 00:16:28.100
+you in the next one

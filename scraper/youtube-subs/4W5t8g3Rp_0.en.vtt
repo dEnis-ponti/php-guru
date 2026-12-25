@@ -1,0 +1,823 @@
+WEBVTT
+
+00:00:05.539 --> 00:00:09.819
+We covered static properties and methods
+
+00:00:07.500 --> 00:00:12.100
+in lesson 2.7, but we haven't talked
+
+00:00:09.819 --> 00:00:13.500
+about using them with inheritance. Let's
+
+00:00:12.100 --> 00:00:15.699
+get into that. And if you've heard the
+
+00:00:13.500 --> 00:00:17.819
+term late static binding but sounded
+
+00:00:15.699 --> 00:00:19.780
+confusing or it didn't make sense, stick
+
+00:00:17.819 --> 00:00:21.620
+around and watch this lesson because I
+
+00:00:19.780 --> 00:00:23.459
+hope to make that clearer by the end of
+
+00:00:21.620 --> 00:00:25.700
+this video. To better understand what
+
+00:00:23.459 --> 00:00:27.500
+late static binding is and how it works,
+
+00:00:25.700 --> 00:00:29.860
+we need to first understand what the
+
+00:00:27.500 --> 00:00:31.860
+problem is and what problem it solves.
+
+00:00:29.860 --> 00:00:34.099
+There are two types of bindings: early
+
+00:00:31.860 --> 00:00:36.060
+binding, which happens at compile time,
+
+00:00:34.099 --> 00:00:38.740
+and late binding, which happens at
+
+00:00:36.060 --> 00:00:40.779
+runtime. And yes, PHP gets compiled on
+
+00:00:38.740 --> 00:00:42.819
+demand, and even though it is abstracted
+
+00:00:40.779 --> 00:00:45.099
+away from us, it is still there. Let's
+
+00:00:42.819 --> 00:00:46.680
+see examples so it makes more sense. I
+
+00:00:45.099 --> 00:00:48.959
+have two classes right here. I have
+
+00:00:46.680 --> 00:00:50.520
+class A and class B. On the class A, I
+
+00:00:48.959 --> 00:00:52.639
+have a property called name with the
+
+00:00:50.520 --> 00:00:54.119
+value A. I have a single method get
+
+00:00:52.639 --> 00:00:56.680
+name, which simply returns that
+
+00:00:54.119 --> 00:00:59.319
+property. And class B simply extends
+
+00:00:56.680 --> 00:01:00.840
+class A and overrides the name property
+
+00:00:59.319 --> 00:01:03.279
+with the value B. And then on the
+
+00:01:00.840 --> 00:01:05.360
+index.php, I'm instantiating both of
+
+00:01:03.279 --> 00:01:07.279
+those classes and printing out the name
+
+00:01:05.360 --> 00:01:09.519
+properties. So let's run the code and
+
+00:01:07.279 --> 00:01:11.440
+make sure that this works. And it does.
+
+00:01:09.519 --> 00:01:13.120
+It prints A and B, which is expected,
+
+00:01:11.440 --> 00:01:15.279
+right? Because on the first case, we
+
+00:01:13.120 --> 00:01:17.760
+have an object which is an instance of
+
+00:01:15.279 --> 00:01:19.900
+class A, and therefore it prints A
+
+00:01:17.760 --> 00:01:21.879
+because the property value is set to A.
+
+00:01:19.900 --> 00:01:24.360
+And in the second case, we have an
+
+00:01:21.879 --> 00:01:26.559
+object of class B, which overrides the
+
+00:01:24.360 --> 00:01:28.360
+property with the value of B. This is
+
+00:01:26.559 --> 00:01:30.879
+late binding, where the class is
+
+00:01:28.360 --> 00:01:32.879
+resolved at runtime using the runtime
+
+00:01:30.879 --> 00:01:34.839
+information. As you know, the this
+
+00:01:32.879 --> 00:01:36.879
+variable right here refers to the
+
+00:01:34.839 --> 00:01:39.080
+calling object. And in the case of the
+
+00:01:36.879 --> 00:01:41.599
+second object here, this refers to the
+
+00:01:39.080 --> 00:01:44.519
+class B. The method calls here will
+
+00:01:41.599 --> 00:01:46.760
+depend on the type of the object that
+
+00:01:44.519 --> 00:01:48.440
+we're calling that method on. So, in the
+
+00:01:46.760 --> 00:01:50.360
+case of class A, we're calling that
+
+00:01:48.440 --> 00:01:52.199
+method on class A, and in the case of
+
+00:01:50.360 --> 00:01:53.800
+class B, we're calling that method on
+
+00:01:52.199 --> 00:01:56.400
+the class B. And because we're
+
+00:01:53.800 --> 00:01:58.800
+inheriting class A in class B, it just
+
+00:01:56.400 --> 00:02:00.732
+calls that method on class A, but the
+
+00:01:58.800 --> 00:02:03.252
+"this" variable still refers to the
+
+00:02:00.732 --> 00:02:05.492
+calling object, which is class B. So,
+
+00:02:03.252 --> 00:02:07.732
+this class and method resolving and
+
+00:02:05.492 --> 00:02:09.212
+binding happens at runtime because it
+
+00:02:07.732 --> 00:02:11.772
+needs that additional runtime
+
+00:02:09.212 --> 00:02:13.852
+information to figure out on which class
+
+00:02:11.772 --> 00:02:15.572
+to call the method and on which class to
+
+00:02:13.852 --> 00:02:17.612
+access the certain properties and
+
+00:02:15.572 --> 00:02:19.772
+constants and so on. This is basically
+
+00:02:17.612 --> 00:02:22.772
+what late binding is. To prove this, we
+
+00:02:19.772 --> 00:02:25.452
+can simply go to class A and vardump the
+
+00:02:22.772 --> 00:02:27.372
+class of the this object and let's see
+
+00:02:25.452 --> 00:02:29.572
+what we get. Let's run the code and we
+
+00:02:27.372 --> 00:02:32.052
+see the first time it's set to class A
+
+00:02:29.572 --> 00:02:34.332
+and the second time it's set to class B
+
+00:02:32.052 --> 00:02:37.012
+because we're calling the method on the
+
+00:02:34.332 --> 00:02:39.212
+object of class B right here. Let's make
+
+00:02:37.012 --> 00:02:41.212
+the property and method static and try
+
+00:02:39.212 --> 00:02:43.332
+to call the method statically from both
+
+00:02:41.212 --> 00:02:45.412
+class A and class B. So I'm going to
+
+00:02:43.332 --> 00:02:46.972
+change this to static and same thing on
+
+00:02:45.412 --> 00:02:48.852
+class B.
+
+00:02:46.972 --> 00:02:50.812
+And we need to change this method to
+
+00:02:48.852 --> 00:02:52.692
+static as well. And as you know, we
+
+00:02:50.812 --> 00:02:55.012
+cannot use this within the static
+
+00:02:52.692 --> 00:02:56.972
+context. We could use the self keyword
+
+00:02:55.012 --> 00:02:58.892
+instead. So I'm going to change this to
+
+00:02:56.972 --> 00:03:00.892
+self and let's get rid of that. And on
+
+00:02:58.892 --> 00:03:02.692
+the index.php, I'm simply going to
+
+00:03:00.892 --> 00:03:05.172
+comment these out and let's call the
+
+00:03:02.692 --> 00:03:07.612
+method statically directly on the class.
+
+00:03:05.172 --> 00:03:10.452
+Let's do the same thing for class B and
+
+00:03:07.612 --> 00:03:13.092
+let's run the code and we get AA, which
+
+00:03:10.452 --> 00:03:15.412
+is the value from class A. And this is
+
+00:03:13.092 --> 00:03:17.652
+the problem, right? Because the expected
+
+00:03:15.412 --> 00:03:19.572
+output was AB. That's what it was
+
+00:03:17.652 --> 00:03:21.692
+printing before when we were using the
+
+00:03:19.572 --> 00:03:24.452
+this variable. But in the case when we
+
+00:03:21.692 --> 00:03:26.492
+use the self keyword, it's printing AA.
+
+00:03:24.452 --> 00:03:28.292
+This is early binding. Each time this
+
+00:03:26.492 --> 00:03:30.332
+line of code runs here, it will
+
+00:03:28.292 --> 00:03:32.852
+reference the same class. It resolves
+
+00:03:30.332 --> 00:03:35.232
+the class at compile time. This is also
+
+00:03:32.852 --> 00:03:37.552
+the limitation of the self keyword.
+
+00:03:35.232 --> 00:03:39.592
+Unlike this variable, self keyword does
+
+00:03:37.552 --> 00:03:41.632
+not follow the same inheritance rules
+
+00:03:39.592 --> 00:03:43.912
+and it resolves the class to which the
+
+00:03:41.632 --> 00:03:47.352
+method belongs to or where it was
+
+00:03:43.912 --> 00:03:50.032
+defined. So we can vardump here self
+
+00:03:47.352 --> 00:03:52.352
+class to see what the class is. So if I
+
+00:03:50.032 --> 00:03:54.952
+run the code again, we see that in both
+
+00:03:52.352 --> 00:03:57.072
+cases it's printing class A. Where
+
+00:03:54.952 --> 00:03:59.952
+previously when we did get class on the
+
+00:03:57.072 --> 00:04:01.512
+this object, it was printing class B on
+
+00:03:59.952 --> 00:04:04.134
+the second one because we were calling
+
+00:04:01.512 --> 00:04:05.774
+the method on the of class B. But in
+
+00:04:04.134 --> 00:04:08.774
+this case, even though we're calling the
+
+00:04:05.774 --> 00:04:11.054
+method on class B directly, it still
+
+00:04:08.774 --> 00:04:13.014
+resolves to class A when using the self
+
+00:04:11.054 --> 00:04:14.974
+keyword. This is the problem that late
+
+00:04:13.014 --> 00:04:17.094
+static binding solves, which we'll talk
+
+00:04:14.974 --> 00:04:18.894
+about in a minute. One way to solve this
+
+00:04:17.094 --> 00:04:21.334
+is to override the method in the child
+
+00:04:18.894 --> 00:04:23.214
+class and print self name there. So if
+
+00:04:21.334 --> 00:04:25.894
+we go to class B, we could simply
+
+00:04:23.214 --> 00:04:28.654
+override the get name method here and
+
+00:04:25.894 --> 00:04:30.934
+simply return self name. Now, if we run
+
+00:04:28.654 --> 00:04:33.734
+the code, we see that now it's returning
+
+00:04:30.934 --> 00:04:35.774
+AB, which is expected. But this is not
+
+00:04:33.734 --> 00:04:37.254
+ideal because it defeats the purpose of
+
+00:04:35.774 --> 00:04:39.434
+inheritance, right? We don't want to
+
+00:04:37.254 --> 00:04:41.394
+keep on overriding the methods this way.
+
+00:04:39.434 --> 00:04:43.954
+We want to have the base class and base
+
+00:04:41.394 --> 00:04:45.954
+functionality that can be inherited into
+
+00:04:43.954 --> 00:04:48.154
+the child classes. So this is not a
+
+00:04:45.954 --> 00:04:50.594
+great solution. In old school PHP,
+
+00:04:48.154 --> 00:04:52.954
+before the proper solution was added, a
+
+00:04:50.594 --> 00:04:55.194
+function called get called class was
+
+00:04:52.954 --> 00:04:57.514
+used to figure out which is the calling
+
+00:04:55.194 --> 00:04:59.994
+class and then forward the static calls
+
+00:04:57.514 --> 00:05:02.314
+to that. So if we var dump this right
+
+00:04:59.994 --> 00:05:04.874
+here, instead of the self class, and we
+
+00:05:02.314 --> 00:05:06.674
+run the code, we see that it's giving us
+
+00:05:04.874 --> 00:05:08.694
+class A for the first time and it's
+
+00:05:06.674 --> 00:05:10.834
+giving us class B for the second time.
+
+00:05:08.694 --> 00:05:12.714
+So developers used to use this function
+
+00:05:10.834 --> 00:05:14.354
+to figure out which was the calling
+
+00:05:12.714 --> 00:05:16.914
+class and then they would forward the
+
+00:05:14.354 --> 00:05:19.954
+calls to that class. But then in PHP
+
+00:05:16.914 --> 00:05:21.874
+5.3, a better solution was introduced
+
+00:05:19.954 --> 00:05:24.514
+called late static binding, where the
+
+00:05:21.874 --> 00:05:27.074
+class is resolved using late binding at
+
+00:05:24.514 --> 00:05:28.834
+runtime instead of early binding at
+
+00:05:27.074 --> 00:05:31.514
+compile time. Instead of adding a new
+
+00:05:28.834 --> 00:05:33.594
+keyword, PHP maintainers decided to use
+
+00:05:31.514 --> 00:05:35.354
+an already existing reserved keyword
+
+00:05:33.594 --> 00:05:37.474
+called static that could be used with
+
+00:05:35.354 --> 00:05:39.514
+the scope resolution operator to access
+
+00:05:37.474 --> 00:05:41.434
+static properties and constants and call
+
+00:05:39.514 --> 00:05:43.834
+static methods using late static
+
+00:05:41.434 --> 00:05:45.954
+binding. So we can replace self keyword
+
+00:05:43.834 --> 00:05:47.994
+here with the static keyword and let's
+
+00:05:45.954 --> 00:05:50.074
+clear this out and run the code again.
+
+00:05:47.994 --> 00:05:52.234
+And we're getting AB, which is the
+
+00:05:50.074 --> 00:05:54.434
+expected output. Late static binding
+
+00:05:52.234 --> 00:05:56.674
+basically uses runtime information to
+
+00:05:54.434 --> 00:05:58.674
+determine how to call the method or how
+
+00:05:56.674 --> 00:06:00.554
+to access the property or the constant.
+
+00:05:58.674 --> 00:06:03.034
+And the way this works is that when the
+
+00:06:00.554 --> 00:06:05.295
+method is called right here, PHP stores
+
+00:06:03.034 --> 00:06:07.335
+the original class name of the
+
+00:06:05.295 --> 00:06:09.215
+non-forwarding call, and then when it
+
+00:06:07.335 --> 00:06:11.415
+encounters the static keyword, it
+
+00:06:09.215 --> 00:06:13.215
+resolves to the original class that it
+
+00:06:11.415 --> 00:06:15.055
+had stored before. I mentioned
+
+00:06:13.215 --> 00:06:16.935
+non-forwarding call, and the example of
+
+00:06:15.055 --> 00:06:19.255
+non-forwarding call is this when you
+
+00:06:16.935 --> 00:06:21.535
+directly specify the class name and it's
+
+00:06:19.255 --> 00:06:23.695
+usually before the scope resolution
+
+00:06:21.535 --> 00:06:25.375
+operator. However, when you use keywords
+
+00:06:23.695 --> 00:06:27.535
+like self and parent to access
+
+00:06:25.375 --> 00:06:29.495
+properties or call methods, those are
+
+00:06:27.535 --> 00:06:31.535
+called forwarding calls because it might
+
+00:06:29.495 --> 00:06:33.575
+forward the call to the parent class.
+
+00:06:31.535 --> 00:06:35.815
+You could also use static keyword in a
+
+00:06:33.575 --> 00:06:37.295
+non-static context. This is the static
+
+00:06:35.815 --> 00:06:39.455
+context here, right? Because we're
+
+00:06:37.295 --> 00:06:41.415
+calling this method statically. However,
+
+00:06:39.455 --> 00:06:43.775
+you could also use the static keyword
+
+00:06:41.415 --> 00:06:45.495
+when you are in a non-static context.
+
+00:06:43.775 --> 00:06:47.415
+For example, in this case, where we have
+
+00:06:45.495 --> 00:06:49.595
+the object and we're calling the methods
+
+00:06:47.415 --> 00:06:51.155
+on the object. The difference is that as
+
+00:06:49.595 --> 00:06:53.235
+I mentioned before, in the static
+
+00:06:51.155 --> 00:06:55.355
+context, the class name is explicitly
+
+00:06:53.235 --> 00:06:56.875
+specified on the left side of the scope
+
+00:06:55.355 --> 00:06:59.115
+resolution operator, and that's the
+
+00:06:56.875 --> 00:07:01.555
+class name that gets stored by PHP and
+
+00:06:59.115 --> 00:07:03.755
+then used at runtime when static keyword
+
+00:07:01.555 --> 00:07:05.995
+is encountered. But in the context of
+
+00:07:03.755 --> 00:07:07.995
+objects, when we're not within static
+
+00:07:05.995 --> 00:07:09.875
+calls, so if we do something like this,
+
+00:07:07.995 --> 00:07:12.395
+it will resolve to the class of the
+
+00:07:09.875 --> 00:07:15.075
+calling object. So if we go back to get
+
+00:07:12.395 --> 00:07:17.115
+name and we change this to be non-static
+
+00:07:15.075 --> 00:07:19.355
+and we run the code, everything still
+
+00:07:17.115 --> 00:07:21.235
+works. It prints A and B. So now you
+
+00:07:19.355 --> 00:07:23.395
+might be saying, why can't you simply
+
+00:07:21.235 --> 00:07:25.395
+just use this variable here and why do
+
+00:07:23.395 --> 00:07:27.755
+you need the static keyword? The answer
+
+00:07:25.395 --> 00:07:29.875
+to that is, first of all, we cannot use
+
+00:07:27.755 --> 00:07:31.575
+this variable here because we're working
+
+00:07:29.875 --> 00:07:33.015
+with the static properties. But even if
+
+00:07:31.575 --> 00:07:34.775
+we were not working with the static
+
+00:07:33.015 --> 00:07:37.575
+properties, the difference between the
+
+00:07:34.775 --> 00:07:40.095
+static and this variable in a non-static
+
+00:07:37.575 --> 00:07:42.375
+context is that if you call the method
+
+00:07:40.095 --> 00:07:44.935
+using the this variable, it could call a
+
+00:07:42.375 --> 00:07:47.135
+private method from the same scope while
+
+00:07:44.935 --> 00:07:49.095
+using static could result in a different
+
+00:07:47.135 --> 00:07:51.215
+method call. And another difference is
+
+00:07:49.095 --> 00:07:53.495
+that you cannot use static keyword to
+
+00:07:51.215 --> 00:07:55.295
+access non-static properties. The same
+
+00:07:53.495 --> 00:07:57.175
+rules apply to constants. You could use
+
+00:07:55.295 --> 00:07:59.295
+static keyword to use late static
+
+00:07:57.175 --> 00:08:01.175
+binding to access overridden constants
+
+00:07:59.295 --> 00:08:03.495
+as well. Before we wrap up this video, I
+
+00:08:01.175 --> 00:08:05.855
+want to mention that as of PHP 8, you
+
+00:08:03.495 --> 00:08:08.017
+can also use the static keyword as a
+
+00:08:05.855 --> 00:08:10.377
+return type. You could already use the
+
+00:08:08.017 --> 00:08:12.537
+self or parent as return types before,
+
+00:08:10.377 --> 00:08:14.577
+but since PHP 8, you could also use the
+
+00:08:12.537 --> 00:08:16.697
+static keyword. This can be useful when
+
+00:08:14.577 --> 00:08:18.737
+you're creating a new instance using the
+
+00:08:16.697 --> 00:08:20.657
+static keyword and returning that, for
+
+00:08:18.737 --> 00:08:22.537
+example, to implement something like a
+
+00:08:20.657 --> 00:08:24.057
+factory pattern. Let's do an example
+
+00:08:22.537 --> 00:08:26.937
+quick. Let's say that we had a public
+
+00:08:24.057 --> 00:08:29.777
+static function make here that simply
+
+00:08:26.937 --> 00:08:32.497
+returned the new object of class A. One
+
+00:08:29.777 --> 00:08:35.297
+way we would do this would be return new
+
+00:08:32.497 --> 00:08:37.497
+class A, right? And this is fine, but in
+
+00:08:35.297 --> 00:08:40.017
+the case of class B, this would not be
+
+00:08:37.497 --> 00:08:42.617
+fine. If we go to index.php and let's
+
+00:08:40.017 --> 00:08:45.557
+comment this out, let's simply vardump
+
+00:08:42.617 --> 00:08:47.717
+class A make and see what we get. We run
+
+00:08:45.557 --> 00:08:50.517
+the code and we get an object of A,
+
+00:08:47.717 --> 00:08:52.317
+which is fine. Let's call that on class
+
+00:08:50.517 --> 00:08:54.397
+B and run the code and we're still
+
+00:08:52.317 --> 00:08:55.997
+getting the object of class A. That's
+
+00:08:54.397 --> 00:08:58.197
+because we're being explicit right here.
+
+00:08:55.997 --> 00:09:00.437
+We're returning a new object of class A.
+
+00:08:58.197 --> 00:09:02.357
+If we returned a new object of class B,
+
+00:09:00.437 --> 00:09:04.397
+for example, when we run the code, this
+
+00:09:02.357 --> 00:09:07.077
+would return object of class B. Instead
+
+00:09:04.397 --> 00:09:09.037
+of being specific, you could also do new
+
+00:09:07.077 --> 00:09:10.837
+self, right? Or you could do new parent
+
+00:09:09.037 --> 00:09:12.557
+if you were in a child class, and that
+
+00:09:10.837 --> 00:09:14.637
+would also work. But again, this would
+
+00:09:12.557 --> 00:09:16.357
+result in the same problem. If I run the
+
+00:09:14.637 --> 00:09:18.437
+code, we're still going to get the
+
+00:09:16.357 --> 00:09:20.677
+object of class A even when we're
+
+00:09:18.437 --> 00:09:23.837
+calling the make method on class B. To
+
+00:09:20.677 --> 00:09:26.077
+solve that problem is to use static
+
+00:09:23.837 --> 00:09:28.197
+keyword and when we run the code, now it
+
+00:09:26.077 --> 00:09:31.077
+returns an object of B. So what was
+
+00:09:28.197 --> 00:09:33.517
+added in PHP is that in the return type,
+
+00:09:31.077 --> 00:09:34.957
+you were before able to specify self,
+
+00:09:33.517 --> 00:09:37.717
+but as you know, self would always
+
+00:09:34.957 --> 00:09:39.917
+resolve to class A. But since PHP 8, now
+
+00:09:37.717 --> 00:09:42.317
+you could specify static and now this
+
+00:09:39.917 --> 00:09:44.237
+will match the actual returned class
+
+00:09:42.317 --> 00:09:46.277
+type. So if we run the code, everything
+
+00:09:44.237 --> 00:09:48.877
+still works. And if we change this back
+
+00:09:46.277 --> 00:09:50.573
+to class A and run the code, it returns
+
+00:09:48.877 --> 00:09:51.709
+the object of class A. All right, that's
+
+00:09:50.573 --> 00:09:52.735
+it for this video. Thank you so much for
+
+00:09:51.709 --> 00:09:53.834
+watching. Please give this video a
+
+00:09:52.735 --> 00:09:56.897
+thumbs up if you enjoyed it, share and
+
+00:09:53.834 --> 00:09:56.897
+subscribe, and I'll see you next time.

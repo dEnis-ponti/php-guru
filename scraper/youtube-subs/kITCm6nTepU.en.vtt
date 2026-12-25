@@ -1,0 +1,1642 @@
+WEBVTT
+
+00:00:00.299 --> 00:00:03.299
+foreign
+
+00:00:05.520 --> 00:00:10.260
+let's start building some of the crud
+
+00:00:07.740 --> 00:00:13.920
+components of our expense application
+
+00:00:10.260 --> 00:00:16.560
+crud stands for create read update and
+
+00:00:13.920 --> 00:00:19.440
+delete and our set of basic actions that
+
+00:00:16.560 --> 00:00:21.480
+can be performed on data so for example
+
+00:00:19.440 --> 00:00:24.300
+things like creating categories
+
+00:00:21.480 --> 00:00:26.400
+transactions edit and delete actions and
+
+00:00:24.300 --> 00:00:28.859
+so on are all part of the crud
+
+00:00:26.400 --> 00:00:30.779
+operations we're going to start with the
+
+00:00:28.859 --> 00:00:33.059
+categories in this lesson because I
+
+00:00:30.779 --> 00:00:35.640
+think it is simpler and it will help us
+
+00:00:33.059 --> 00:00:38.399
+set the right foundation for the other
+
+00:00:35.640 --> 00:00:40.559
+components like transactions before we
+
+00:00:38.399 --> 00:00:42.840
+get started though I want to go over a
+
+00:00:40.559 --> 00:00:45.239
+few changes I made behind the scenes to
+
+00:00:42.840 --> 00:00:48.000
+sort of set us up for this lesson first
+
+00:00:45.239 --> 00:00:50.039
+let's log into our expands app we can
+
+00:00:48.000 --> 00:00:52.800
+now click on the categories here and
+
+00:00:50.039 --> 00:00:55.079
+open the categories management page I
+
+00:00:52.800 --> 00:00:57.180
+know that the current page is not being
+
+00:00:55.079 --> 00:01:00.000
+highlighted correctly here which is okay
+
+00:00:57.180 --> 00:01:02.160
+for now we're going to fix that later so
+
+00:01:00.000 --> 00:01:04.860
+on this page we have the ability to add
+
+00:01:02.160 --> 00:01:07.320
+a new category so if we click on that it
+
+00:01:04.860 --> 00:01:10.200
+opens a model with a form and our form
+
+00:01:07.320 --> 00:01:12.479
+contains just a single input field which
+
+00:01:10.200 --> 00:01:14.640
+is a category name because that's all is
+
+00:01:12.479 --> 00:01:17.159
+needed for the category to be created
+
+00:01:14.640 --> 00:01:20.159
+also on this page right now it's now
+
+00:01:17.159 --> 00:01:22.140
+visible but when we add new categories a
+
+00:01:20.159 --> 00:01:24.600
+table should show here which will
+
+00:01:22.140 --> 00:01:27.720
+display the categories and it will allow
+
+00:01:24.600 --> 00:01:29.640
+us to edit and delete the categories so
+
+00:01:27.720 --> 00:01:32.220
+let's open the code and go over the
+
+00:01:29.640 --> 00:01:35.100
+changes there first we have these new
+
+00:01:32.220 --> 00:01:37.020
+categories controller with three methods
+
+00:01:35.100 --> 00:01:39.180
+on it we have the index method that
+
+00:01:37.020 --> 00:01:41.700
+renders the categories page and then we
+
+00:01:39.180 --> 00:01:43.680
+have the store and delete methods that
+
+00:01:41.700 --> 00:01:46.079
+should allow us to create a new category
+
+00:01:43.680 --> 00:01:48.119
+and delete a category as you can see
+
+00:01:46.079 --> 00:01:50.640
+these are empty methods and we're going
+
+00:01:48.119 --> 00:01:52.799
+to fill them in next let's open the web
+
+00:01:50.640 --> 00:01:54.720
+routes file and you might notice here
+
+00:01:52.799 --> 00:01:57.899
+that I have grouped some of the routes
+
+00:01:54.720 --> 00:01:59.759
+together slim PHP routing has a feature
+
+00:01:57.899 --> 00:02:03.720
+that allows us to group routes together
+
+00:01:59.759 --> 00:02:05.820
+either by some logic or by a prefix so
+
+00:02:03.720 --> 00:02:08.280
+for example in this case right right
+
+00:02:05.820 --> 00:02:10.679
+here we're grouping the routes by the
+
+00:02:08.280 --> 00:02:13.140
+categories prefix but in this case right
+
+00:02:10.679 --> 00:02:15.959
+here we're grouping the routes by Logic
+
+00:02:13.140 --> 00:02:18.420
+and not a specific prefix because login
+
+00:02:15.959 --> 00:02:21.360
+and register routes both get and post
+
+00:02:18.420 --> 00:02:23.940
+routes don't have any prefix that's why
+
+00:02:21.360 --> 00:02:26.700
+prefix here is blank but we're grouping
+
+00:02:23.940 --> 00:02:29.580
+them by Logic because they all require
+
+00:02:26.700 --> 00:02:31.620
+the guest middleware that's why we add
+
+00:02:29.580 --> 00:02:33.599
+the guest middleware here one time and
+
+00:02:31.620 --> 00:02:36.120
+we don't have to add it to every single
+
+00:02:33.599 --> 00:02:38.040
+route that needs that guest middleware
+
+00:02:36.120 --> 00:02:40.860
+for the categories on the other hand
+
+00:02:38.040 --> 00:02:43.620
+we're grouping them both by Logic and
+
+00:02:40.860 --> 00:02:46.319
+also by prefix by logic meaning that
+
+00:02:43.620 --> 00:02:47.940
+they all require the oauth middleware
+
+00:02:46.319 --> 00:02:50.280
+and we don't have to add the auth
+
+00:02:47.940 --> 00:02:52.620
+middleware individually and we're also
+
+00:02:50.280 --> 00:02:55.200
+grouping them by prefix which means that
+
+00:02:52.620 --> 00:02:57.840
+all of these routes will start with
+
+00:02:55.200 --> 00:03:00.840
+Slash categories this route is just a
+
+00:02:57.840 --> 00:03:02.580
+get request to the slash categories this
+
+00:03:00.840 --> 00:03:04.500
+one is a post request to the slash
+
+00:03:02.580 --> 00:03:06.300
+categories and that's why these are
+
+00:03:04.500 --> 00:03:08.280
+empty here because it doesn't have any
+
+00:03:06.300 --> 00:03:10.920
+continuation and then we have a delete
+
+00:03:08.280 --> 00:03:13.560
+route on the slash category so the route
+
+00:03:10.920 --> 00:03:16.920
+for this is going to be slash categories
+
+00:03:13.560 --> 00:03:19.260
+slash the ID of the category that we're
+
+00:03:16.920 --> 00:03:22.260
+deleting all right so now let's move on
+
+00:03:19.260 --> 00:03:24.360
+to the categories index twig template
+
+00:03:22.260 --> 00:03:27.080
+that we are rendering from the index
+
+00:03:24.360 --> 00:03:29.640
+method right here so let's open
+
+00:03:27.080 --> 00:03:31.680
+index.twig we're extending the layout
+
+00:03:29.640 --> 00:03:34.140
+and loading the necessary JavaScript
+
+00:03:31.680 --> 00:03:36.720
+then within the content this is where we
+
+00:03:34.140 --> 00:03:39.360
+have the new category button that opens
+
+00:03:36.720 --> 00:03:41.879
+the new model to create the new category
+
+00:03:39.360 --> 00:03:44.459
+when clicked and then we have the form
+
+00:03:41.879 --> 00:03:47.700
+within that model right here which
+
+00:03:44.459 --> 00:03:49.920
+contains a single input form then on the
+
+00:03:47.700 --> 00:03:52.560
+bottom you will see we are checking if
+
+00:03:49.920 --> 00:03:55.560
+categories are set and if they are set
+
+00:03:52.560 --> 00:03:58.019
+we are rendering a div which contains
+
+00:03:55.560 --> 00:04:00.180
+the table with list of categories and
+
+00:03:58.019 --> 00:04:02.760
+then We're looping over the category
+
+00:04:00.180 --> 00:04:05.280
+that we get from the controller and
+
+00:04:02.760 --> 00:04:07.620
+we're rendering a row for each category
+
+00:04:05.280 --> 00:04:09.780
+already displaying the category name the
+
+00:04:07.620 --> 00:04:12.000
+created and updated dates and some
+
+00:04:09.780 --> 00:04:14.879
+actions we have two buttons within the
+
+00:04:12.000 --> 00:04:16.680
+actions one is to edit the category and
+
+00:04:14.879 --> 00:04:19.440
+the other one is to delete the category
+
+00:04:16.680 --> 00:04:21.419
+the delete action has a form around it
+
+00:04:19.440 --> 00:04:23.699
+and it's a post request but we are
+
+00:04:21.419 --> 00:04:25.620
+adding this hidden input field with the
+
+00:04:23.699 --> 00:04:28.740
+method delete now I haven't actually
+
+00:04:25.620 --> 00:04:30.660
+tested the delete requests on the slim
+
+00:04:28.740 --> 00:04:32.820
+PHP framework yet and we're going to
+
+00:04:30.660 --> 00:04:34.500
+test that together once we get to it
+
+00:04:32.820 --> 00:04:37.020
+alright so now let's check the
+
+00:04:34.500 --> 00:04:39.479
+JavaScript site notice that we are using
+
+00:04:37.020 --> 00:04:42.419
+these icons here and this is something
+
+00:04:39.479 --> 00:04:44.699
+that I had to install as a dependency to
+
+00:04:42.419 --> 00:04:47.460
+be able to use these icons it's called
+
+00:04:44.699 --> 00:04:50.160
+push strap icons I also had to pull in
+
+00:04:47.460 --> 00:04:52.080
+the core JS as a dependency which is a
+
+00:04:50.160 --> 00:04:54.300
+collection of JavaScript libraries that
+
+00:04:52.080 --> 00:04:57.120
+includes polyfills for features that are
+
+00:04:54.300 --> 00:04:59.759
+not yet supported in all modern browsers
+
+00:04:57.120 --> 00:05:02.280
+within the categories.js file we are
+
+00:04:59.759 --> 00:05:04.680
+adding this event listener which is dumb
+
+00:05:02.280 --> 00:05:06.600
+content loaded to the window and once
+
+00:05:04.680 --> 00:05:09.479
+the content has been loaded we are
+
+00:05:06.600 --> 00:05:11.880
+adding a click event listener on all the
+
+00:05:09.479 --> 00:05:13.919
+edit category buttons as you can see we
+
+00:05:11.880 --> 00:05:16.680
+are looping over all the edit category
+
+00:05:13.919 --> 00:05:18.900
+buttons here using the class query
+
+00:05:16.680 --> 00:05:21.479
+selector and then whenever any of the
+
+00:05:18.900 --> 00:05:24.180
+edit category buttons are clicked we are
+
+00:05:21.479 --> 00:05:26.520
+extracting the category ID from the data
+
+00:05:24.180 --> 00:05:29.280
+ID attribute and we're simply logging
+
+00:05:26.520 --> 00:05:31.400
+the category ID in the console and
+
+00:05:29.280 --> 00:05:33.720
+finally within the
+
+00:05:31.400 --> 00:05:36.720
+webpack.config.js we are adding a new
+
+00:05:33.720 --> 00:05:38.759
+entry for the categories right here just
+
+00:05:36.720 --> 00:05:41.280
+a quick note here if you're coding and
+
+00:05:38.759 --> 00:05:44.820
+following along make sure to run npm
+
+00:05:41.280 --> 00:05:47.400
+install and npm run Dev or npm run watch
+
+00:05:44.820 --> 00:05:49.620
+alright so let's get started to
+
+00:05:47.400 --> 00:05:52.139
+implement the store method we need to do
+
+00:05:49.620 --> 00:05:54.180
+three things well actually two things
+
+00:05:52.139 --> 00:05:56.340
+because we are already doing the third
+
+00:05:54.180 --> 00:05:59.280
+step right here when we're redirecting
+
+00:05:56.340 --> 00:06:02.880
+the user back to the categories page so
+
+00:05:59.280 --> 00:06:05.160
+we can do number one validate request
+
+00:06:02.880 --> 00:06:08.220
+data and number two create a new
+
+00:06:05.160 --> 00:06:09.600
+category record in the database now as
+
+00:06:08.220 --> 00:06:12.000
+you might remember in some of the
+
+00:06:09.600 --> 00:06:14.820
+previous lessons first I wrote a
+
+00:06:12.000 --> 00:06:17.280
+somewhat ugly code and then refactored
+
+00:06:14.820 --> 00:06:19.020
+it to a more cleaner code this time
+
+00:06:17.280 --> 00:06:20.759
+we're not going to do that and we're
+
+00:06:19.020 --> 00:06:23.160
+going to start with the clean code
+
+00:06:20.759 --> 00:06:25.860
+because we already have experience from
+
+00:06:23.160 --> 00:06:28.080
+our auth controller where we build the
+
+00:06:25.860 --> 00:06:29.699
+register method so if we open the auth
+
+00:06:28.080 --> 00:06:31.919
+controller and scroll to the register
+
+00:06:29.699 --> 00:06:34.500
+method here you might remember how ugly
+
+00:06:31.919 --> 00:06:36.840
+this looked before we refactored it to
+
+00:06:34.500 --> 00:06:39.300
+this so we're going to copy this part
+
+00:06:36.840 --> 00:06:42.419
+right here and paste it within the store
+
+00:06:39.300 --> 00:06:44.940
+method right here so this is the step
+
+00:06:42.419 --> 00:06:47.280
+number one and this is the step number
+
+00:06:44.940 --> 00:06:49.259
+two we of course need to adjust this to
+
+00:06:47.280 --> 00:06:52.259
+make it work for the categories because
+
+00:06:49.259 --> 00:06:54.060
+this is for the registration first let's
+
+00:06:52.259 --> 00:06:56.479
+change the register user request
+
+00:06:54.060 --> 00:07:00.060
+validator to something like create
+
+00:06:56.479 --> 00:07:02.460
+category request validator let's create
+
+00:07:00.060 --> 00:07:04.680
+this class by simply duplicating the
+
+00:07:02.460 --> 00:07:07.199
+register user request validator let's
+
+00:07:04.680 --> 00:07:09.780
+change the class name here and we need
+
+00:07:07.199 --> 00:07:11.940
+to adjust the validate method we're now
+
+00:07:09.780 --> 00:07:13.440
+going to need the entity manager here so
+
+00:07:11.940 --> 00:07:16.080
+let's get rid of the Constructor
+
+00:07:13.440 --> 00:07:18.900
+entirely and we'll get rid of these
+
+00:07:16.080 --> 00:07:22.319
+rules and I think we'll just validate
+
+00:07:18.900 --> 00:07:25.020
+the name to be required and maybe we can
+
+00:07:22.319 --> 00:07:28.080
+add another validation rule here to set
+
+00:07:25.020 --> 00:07:31.319
+the maximum length of the category name
+
+00:07:28.080 --> 00:07:33.599
+to 50 characters alright so let's clean
+
+00:07:31.319 --> 00:07:36.539
+this up and close this out and import
+
+00:07:33.599 --> 00:07:38.460
+this class within the controller next we
+
+00:07:36.539 --> 00:07:40.979
+need to add the request validator
+
+00:07:38.460 --> 00:07:43.979
+Factory in the Constructor as a
+
+00:07:40.979 --> 00:07:47.639
+dependency so we'll do private read-only
+
+00:07:43.979 --> 00:07:50.819
+request validator Factory interface
+
+00:07:47.639 --> 00:07:53.880
+let's format the code scroll down and
+
+00:07:50.819 --> 00:07:57.000
+we're done with step one with the Step 2
+
+00:07:53.880 --> 00:07:59.400
+we need to create a new category in the
+
+00:07:57.000 --> 00:08:02.099
+database now to do that we can introduce
+
+00:07:59.400 --> 00:08:05.280
+some sort of service class where we can
+
+00:08:02.099 --> 00:08:07.560
+abstract the way the entity manager part
+
+00:08:05.280 --> 00:08:09.660
+where we actually create a new category
+
+00:08:07.560 --> 00:08:12.900
+entity and then persist and flush it
+
+00:08:09.660 --> 00:08:15.960
+using the entitymanager so we'll replace
+
+00:08:12.900 --> 00:08:19.379
+the auth with something like category
+
+00:08:15.960 --> 00:08:21.780
+service and instead of register we'll
+
+00:08:19.379 --> 00:08:24.479
+have a create method and we're not going
+
+00:08:21.780 --> 00:08:26.520
+to use a dto because we only have a
+
+00:08:24.479 --> 00:08:28.560
+single input field which is just the
+
+00:08:26.520 --> 00:08:30.840
+name if we had like more than one field
+
+00:08:28.560 --> 00:08:32.880
+then maybe I would consider dto but for
+
+00:08:30.840 --> 00:08:35.760
+this I think it's simpler to just pass
+
+00:08:32.880 --> 00:08:38.700
+the name directly if we'll need a dto
+
+00:08:35.760 --> 00:08:40.860
+We'll add it later on let's inject the
+
+00:08:38.700 --> 00:08:44.099
+category service in the Constructor now
+
+00:08:40.860 --> 00:08:47.700
+so we'll do private read-only category
+
+00:08:44.099 --> 00:08:51.420
+service let's create this class Within
+
+00:08:47.700 --> 00:08:54.360
+the services namespace and we need to
+
+00:08:51.420 --> 00:08:57.600
+add the create method so let's add that
+
+00:08:54.360 --> 00:09:00.300
+in this is going to accept the name of
+
+00:08:57.600 --> 00:09:02.760
+the category and it's going to return a
+
+00:09:00.300 --> 00:09:05.459
+new category entity So within the create
+
+00:09:02.760 --> 00:09:07.740
+method we need to create a new category
+
+00:09:05.459 --> 00:09:10.800
+entity and then return it we have an
+
+00:09:07.740 --> 00:09:13.980
+example of that within the user provider
+
+00:09:10.800 --> 00:09:16.140
+service because we have the create user
+
+00:09:13.980 --> 00:09:18.360
+method right here so we need to do
+
+00:09:16.140 --> 00:09:21.120
+something similar within the category
+
+00:09:18.360 --> 00:09:25.140
+service so let's do that in here we'll
+
+00:09:21.120 --> 00:09:28.740
+do category equals new category category
+
+00:09:25.140 --> 00:09:31.080
+set name name and we also need to set
+
+00:09:28.740 --> 00:09:33.660
+the user I think because categories
+
+00:09:31.080 --> 00:09:36.240
+belong to user which means we need to
+
+00:09:33.660 --> 00:09:39.600
+accept the user as an argument here so
+
+00:09:36.240 --> 00:09:42.240
+we'll do user user and then we'll copy
+
+00:09:39.600 --> 00:09:44.519
+these two lines here put it here and
+
+00:09:42.240 --> 00:09:47.160
+we'll also copy The Constructor because
+
+00:09:44.519 --> 00:09:50.279
+we need the entity manager and finally
+
+00:09:47.160 --> 00:09:53.820
+we'll turn the category let's change
+
+00:09:50.279 --> 00:09:56.220
+this user to category here now let's go
+
+00:09:53.820 --> 00:09:58.620
+back to the categories controller and we
+
+00:09:56.220 --> 00:10:00.899
+need to pass the user as an argument
+
+00:09:58.620 --> 00:10:03.300
+here we can get the user from the
+
+00:10:00.899 --> 00:10:06.540
+request object so we can the request get
+
+00:10:03.300 --> 00:10:09.360
+attribute user and that should be good
+
+00:10:06.540 --> 00:10:11.459
+enough we're also done with step number
+
+00:10:09.360 --> 00:10:13.500
+two so we can get rid of this and get
+
+00:10:11.459 --> 00:10:16.620
+rid of this and we have three simple
+
+00:10:13.500 --> 00:10:19.200
+steps validate data create the entity
+
+00:10:16.620 --> 00:10:21.360
+redirect the user let's test this out
+
+00:10:19.200 --> 00:10:24.300
+now to make sure that it actually works
+
+00:10:21.360 --> 00:10:27.180
+so let's open the browser click add new
+
+00:10:24.300 --> 00:10:30.600
+category let's enter the category name
+
+00:10:27.180 --> 00:10:33.360
+click create and we're getting an error
+
+00:10:30.600 --> 00:10:35.820
+the error states that column created at
+
+00:10:33.360 --> 00:10:38.940
+cannot be no which makes sense because
+
+00:10:35.820 --> 00:10:41.580
+we haven't set the created at date when
+
+00:10:38.940 --> 00:10:43.800
+creating the category we don't have set
+
+00:10:41.580 --> 00:10:46.560
+created at date and we're not using
+
+00:10:43.800 --> 00:10:49.079
+lifecycle methods within the category
+
+00:10:46.560 --> 00:10:51.060
+entity like we did it with the user
+
+00:10:49.079 --> 00:10:53.579
+entity if we open the user entity here
+
+00:10:51.060 --> 00:10:55.980
+we are using the haslifecycle callbacks
+
+00:10:53.579 --> 00:10:57.779
+attribute here and we have the update
+
+00:10:55.980 --> 00:11:00.420
+timestamps that get triggered on
+
+00:10:57.779 --> 00:11:02.640
+pre-persist and pre-update events and
+
+00:11:00.420 --> 00:11:04.860
+then we are setting the created at an
+
+00:11:02.640 --> 00:11:07.980
+updated ad right here so we need to do
+
+00:11:04.860 --> 00:11:10.200
+the same for the category and today or
+
+00:11:07.980 --> 00:11:12.540
+we need to manually set the created at
+
+00:11:10.200 --> 00:11:15.300
+and update it at dates now instead of
+
+00:11:12.540 --> 00:11:17.640
+copying this and duplicating over to the
+
+00:11:15.300 --> 00:11:19.380
+category entity and then possibly to the
+
+00:11:17.640 --> 00:11:22.019
+other entities because we have created
+
+00:11:19.380 --> 00:11:24.000
+that and updated at daytime columns in
+
+00:11:22.019 --> 00:11:26.040
+other entities as well like the
+
+00:11:24.000 --> 00:11:29.100
+transaction entity so I don't want to
+
+00:11:26.040 --> 00:11:31.200
+have to duplicate this over and over we
+
+00:11:29.100 --> 00:11:35.040
+can introduce some sort of obstruction
+
+00:11:31.200 --> 00:11:37.740
+where we can reuse this code now I don't
+
+00:11:35.040 --> 00:11:40.380
+want to use inheritance here to create
+
+00:11:37.740 --> 00:11:42.839
+some sort of Base entity class and have
+
+00:11:40.380 --> 00:11:46.560
+this as a method there instead I think
+
+00:11:42.839 --> 00:11:49.440
+we can leverage the usefulness of Trades
+
+00:11:46.560 --> 00:11:51.779
+we can extract this into a trade so let
+
+00:11:49.440 --> 00:11:54.360
+me cut this out of here and let's create
+
+00:11:51.779 --> 00:11:56.640
+a trades directory here
+
+00:11:54.360 --> 00:12:00.300
+within the entity directory and we'll
+
+00:11:56.640 --> 00:12:03.060
+create a new class called has timestamps
+
+00:12:00.300 --> 00:12:06.300
+let's change this to a trait and paste
+
+00:12:03.060 --> 00:12:09.000
+that method in here now we can also move
+
+00:12:06.300 --> 00:12:12.180
+the created at and updated at columns
+
+00:12:09.000 --> 00:12:15.240
+from The Entity into this trade and then
+
+00:12:12.180 --> 00:12:18.360
+simply use this trade within the user
+
+00:12:15.240 --> 00:12:20.700
+entity so we can do use as timestamps
+
+00:12:18.360 --> 00:12:23.459
+and then do the same thing in the
+
+00:12:20.700 --> 00:12:25.560
+category we can get rid of the created
+
+00:12:23.459 --> 00:12:28.140
+at and updated at columns from here
+
+00:12:25.560 --> 00:12:30.600
+because that is provided by this trade
+
+00:12:28.140 --> 00:12:33.420
+and for this to work we also need to add
+
+00:12:30.600 --> 00:12:35.820
+the has lifecycle callbacks attribute to
+
+00:12:33.420 --> 00:12:38.339
+the category entity so let's add that in
+
+00:12:35.820 --> 00:12:41.160
+let's open the browser refresh the page
+
+00:12:38.339 --> 00:12:43.440
+and resubmit the form and we redirected
+
+00:12:41.160 --> 00:12:46.139
+back to the categories page which means
+
+00:12:43.440 --> 00:12:48.300
+that the category creation logic has
+
+00:12:46.139 --> 00:12:50.279
+worked now within the categories page as
+
+00:12:48.300 --> 00:12:52.380
+you might have noticed we are still not
+
+00:12:50.279 --> 00:12:55.320
+seeing anything displayed on the screen
+
+00:12:52.380 --> 00:12:57.839
+there is no table listing the categories
+
+00:12:55.320 --> 00:12:59.940
+well that's kind of expected because we
+
+00:12:57.839 --> 00:13:02.760
+haven't passed any categories to The
+
+00:12:59.940 --> 00:13:04.980
+Twig template if we open the index
+
+00:13:02.760 --> 00:13:07.200
+template here we need to have the
+
+00:13:04.980 --> 00:13:09.180
+categories passed down to the twig
+
+00:13:07.200 --> 00:13:11.519
+template from the controller and we're
+
+00:13:09.180 --> 00:13:13.560
+not doing that in our index method
+
+00:13:11.519 --> 00:13:15.720
+within the controller we're not passing
+
+00:13:13.560 --> 00:13:17.760
+any parameters here so what we need to
+
+00:13:15.720 --> 00:13:20.459
+do is that we need to pass the
+
+00:13:17.760 --> 00:13:22.920
+categories here now we can use the same
+
+00:13:20.459 --> 00:13:25.380
+service class to fetch the list of
+
+00:13:22.920 --> 00:13:27.899
+categories and pass them down so we can
+
+00:13:25.380 --> 00:13:31.500
+do something like this category service
+
+00:13:27.899 --> 00:13:34.260
+get all or fetch all or name it the way
+
+00:13:31.500 --> 00:13:37.079
+you like let's create this method and
+
+00:13:34.260 --> 00:13:39.240
+this is going to return an array and
+
+00:13:37.079 --> 00:13:41.220
+later on we might add filters and
+
+00:13:39.240 --> 00:13:43.980
+whatnot but for now we'll just fetch
+
+00:13:41.220 --> 00:13:47.279
+everything using the default repository
+
+00:13:43.980 --> 00:13:51.000
+so we'll do this entity manager get
+
+00:13:47.279 --> 00:13:53.760
+repository of the category entity and
+
+00:13:51.000 --> 00:13:56.279
+we'll call find all method let's return
+
+00:13:53.760 --> 00:13:58.620
+this and we should be good to go let's
+
+00:13:56.279 --> 00:14:01.320
+go back to the browser now refresh the
+
+00:13:58.620 --> 00:14:04.079
+page and as you can see now we see the
+
+00:14:01.320 --> 00:14:06.300
+table listing our categories and that's
+
+00:14:04.079 --> 00:14:08.339
+the category that we've created let's
+
+00:14:06.300 --> 00:14:14.100
+create couple more categories here so
+
+00:14:08.339 --> 00:14:16.740
+we'll do cat 2 cat 3 Cat 4 and maybe cat
+
+00:14:14.100 --> 00:14:19.920
+5. now you might be asking how does this
+
+00:14:16.740 --> 00:14:22.200
+work exactly how is Twig template able
+
+00:14:19.920 --> 00:14:24.120
+to work with entity object because
+
+00:14:22.200 --> 00:14:27.480
+that's what we're passing right we're
+
+00:14:24.120 --> 00:14:29.519
+passing a collection or a list of entity
+
+00:14:27.480 --> 00:14:31.560
+objects and then within the twig
+
+00:14:29.519 --> 00:14:33.899
+template we are accessing the properties
+
+00:14:31.560 --> 00:14:36.180
+even though these properties are private
+
+00:14:33.899 --> 00:14:38.220
+on the entity itself so if we go to
+
+00:14:36.180 --> 00:14:40.560
+category here we see that these
+
+00:14:38.220 --> 00:14:43.079
+properties are private so how is Twig
+
+00:14:40.560 --> 00:14:45.600
+able to access private properties so
+
+00:14:43.079 --> 00:14:48.600
+twig is smart enough to figure out what
+
+00:14:45.600 --> 00:14:51.000
+your intent is so what it does is that
+
+00:14:48.600 --> 00:14:54.120
+first it tries to find if the name
+
+00:14:51.000 --> 00:14:57.060
+property exists for example in this case
+
+00:14:54.120 --> 00:14:59.220
+right it here and if it exists and is a
+
+00:14:57.060 --> 00:15:01.860
+public property then it will use that
+
+00:14:59.220 --> 00:15:04.680
+and if it doesn't exist then it will try
+
+00:15:01.860 --> 00:15:06.899
+to call the get name method and that is
+
+00:15:04.680 --> 00:15:09.480
+exactly what it's doing here if we go
+
+00:15:06.899 --> 00:15:12.420
+back to the category here and we Echo
+
+00:15:09.480 --> 00:15:14.760
+something out like echo1 and open the
+
+00:15:12.420 --> 00:15:17.279
+browser refresh the page we see that it
+
+00:15:14.760 --> 00:15:20.519
+gets printed right here so it is calling
+
+00:15:17.279 --> 00:15:23.100
+the get name method if the name property
+
+00:15:20.519 --> 00:15:25.260
+is not public also one more thing I want
+
+00:15:23.100 --> 00:15:28.199
+you to note is that within the index
+
+00:15:25.260 --> 00:15:30.600
+template we're calling this date filter
+
+00:15:28.199 --> 00:15:33.060
+on the created at an updated ad
+
+00:15:30.600 --> 00:15:35.339
+properties and these are actually date
+
+00:15:33.060 --> 00:15:38.040
+time objects and that's why we are able
+
+00:15:35.339 --> 00:15:40.620
+to apply the date filter that twit
+
+00:15:38.040 --> 00:15:43.500
+provides and format the date the way we
+
+00:15:40.620 --> 00:15:45.839
+want great so now let's implement the
+
+00:15:43.500 --> 00:15:48.000
+delete functionality we can use the
+
+00:15:45.839 --> 00:15:50.639
+category service class here as well and
+
+00:15:48.000 --> 00:15:54.240
+call some sort of delete method so we
+
+00:15:50.639 --> 00:15:57.420
+can do this category service delete and
+
+00:15:54.240 --> 00:16:00.120
+pass the category ID that we can extract
+
+00:15:57.420 --> 00:16:02.519
+from the arguments now the way we can
+
+00:16:00.120 --> 00:16:05.399
+extract the category ID is that we can
+
+00:16:02.519 --> 00:16:07.800
+add a third parameter here called args
+
+00:16:05.399 --> 00:16:09.899
+which contains the route parameters that
+
+00:16:07.800 --> 00:16:11.699
+are being passed and included within the
+
+00:16:09.899 --> 00:16:15.480
+route because remember the route for
+
+00:16:11.699 --> 00:16:17.760
+delete is slash categories slash the ID
+
+00:16:15.480 --> 00:16:20.040
+of the category it's not within the get
+
+00:16:17.760 --> 00:16:21.959
+or the post body so we need to extract
+
+00:16:20.040 --> 00:16:24.240
+this from the route parameters and we
+
+00:16:21.959 --> 00:16:27.120
+can do that by adding this third
+
+00:16:24.240 --> 00:16:29.760
+parameter right here so if we wire dump
+
+00:16:27.120 --> 00:16:32.459
+arguments here let me comment this out
+
+00:16:29.760 --> 00:16:36.839
+and let's go here let's click on delete
+
+00:16:32.459 --> 00:16:40.860
+and we're getting 404 not found let me
+
+00:16:36.839 --> 00:16:42.959
+see so we open the web.php or maybe we
+
+00:16:40.860 --> 00:16:46.079
+need to add slash here so just to
+
+00:16:42.959 --> 00:16:48.779
+explain how the delete uh request method
+
+00:16:46.079 --> 00:16:51.300
+works is that browsers support get and
+
+00:16:48.779 --> 00:16:53.759
+post request methods so if we open the
+
+00:16:51.300 --> 00:16:56.759
+index twig here the method is still post
+
+00:16:53.759 --> 00:16:58.199
+we are now not able to do delete here so
+
+00:16:56.759 --> 00:17:00.779
+instead what we're doing is that we're
+
+00:16:58.199 --> 00:17:04.079
+adding a hidden input field with the
+
+00:17:00.779 --> 00:17:06.900
+name method and pass the value delete in
+
+00:17:04.079 --> 00:17:08.819
+here and then I made one more adjustment
+
+00:17:06.900 --> 00:17:11.400
+behind the scenes which I forgot to
+
+00:17:08.819 --> 00:17:13.799
+mention uh in the beginning within the
+
+00:17:11.400 --> 00:17:15.839
+middleware configuration I added this
+
+00:17:13.799 --> 00:17:18.000
+method overwrite middleware here which
+
+00:17:15.839 --> 00:17:20.040
+allows the methods to be overridden so
+
+00:17:18.000 --> 00:17:21.959
+if we inspect it we see that first it
+
+00:17:20.040 --> 00:17:23.880
+looks for the method header so if you're
+
+00:17:21.959 --> 00:17:26.640
+passing this header then it will
+
+00:17:23.880 --> 00:17:28.919
+override it using that header as you can
+
+00:17:26.640 --> 00:17:31.320
+see it changes the method of the request
+
+00:17:28.919 --> 00:17:34.200
+and then if it's a post request then it
+
+00:17:31.320 --> 00:17:36.660
+checks if we have the method contained
+
+00:17:34.200 --> 00:17:39.419
+within the body of the request and if we
+
+00:17:36.660 --> 00:17:42.780
+do then it again changes the request
+
+00:17:39.419 --> 00:17:45.780
+method so that's how it's able to map to
+
+00:17:42.780 --> 00:17:48.240
+this endpoint right here so let's go
+
+00:17:45.780 --> 00:17:50.520
+back in here let's refresh the page
+
+00:17:48.240 --> 00:17:52.500
+we're submitting the form and as you can
+
+00:17:50.520 --> 00:17:54.120
+see now the route works and it's
+
+00:17:52.500 --> 00:17:56.700
+printing the arguments and the argument
+
+00:17:54.120 --> 00:17:59.220
+comments contains ID because that's the
+
+00:17:56.700 --> 00:18:02.400
+ID of the category so let's go back here
+
+00:17:59.220 --> 00:18:05.400
+let's uncomment this code and we'll pass
+
+00:18:02.400 --> 00:18:07.860
+in the category ID this way now let's
+
+00:18:05.400 --> 00:18:11.400
+create the delete method here so first
+
+00:18:07.860 --> 00:18:14.220
+we need to find the entity using the ID
+
+00:18:11.400 --> 00:18:17.400
+right so we'll do this entity manager
+
+00:18:14.220 --> 00:18:19.919
+find and we'll pass the category as the
+
+00:18:17.400 --> 00:18:22.380
+first argument and then the ID as the
+
+00:18:19.919 --> 00:18:25.020
+second we'll set this to a category
+
+00:18:22.380 --> 00:18:28.020
+variable and then we'll use the entity
+
+00:18:25.020 --> 00:18:29.340
+manager to delete the entity now there
+
+00:18:28.020 --> 00:18:31.919
+are different ways you can do this
+
+00:18:29.340 --> 00:18:35.100
+instead of accepting the ID you can
+
+00:18:31.919 --> 00:18:37.740
+accept the category entity directly and
+
+00:18:35.100 --> 00:18:40.860
+then code remove on that we also don't
+
+00:18:37.740 --> 00:18:43.020
+have any sort of validation here when it
+
+00:18:40.860 --> 00:18:44.880
+comes to authorization and we'll get to
+
+00:18:43.020 --> 00:18:46.320
+that in time so don't worry about that
+
+00:18:44.880 --> 00:18:48.960
+because right now we're able to delete
+
+00:18:46.320 --> 00:18:52.140
+any category and we are able to access
+
+00:18:48.960 --> 00:18:54.720
+any categories on the categories page
+
+00:18:52.140 --> 00:18:56.880
+and we'll get to the authorization later
+
+00:18:54.720 --> 00:18:58.980
+on so don't worry about that for now now
+
+00:18:56.880 --> 00:19:01.559
+let's go back here let's refresh the
+
+00:18:58.980 --> 00:19:05.160
+page and we're getting a type error that
+
+00:19:01.559 --> 00:19:07.980
+the past ID must be typed int string was
+
+00:19:05.160 --> 00:19:10.559
+given and yes that's expected because
+
+00:19:07.980 --> 00:19:13.559
+we're using strict types and this is by
+
+00:19:10.559 --> 00:19:16.260
+default string so we can cast this to
+
+00:19:13.559 --> 00:19:19.080
+integer let's refresh the page and we
+
+00:19:16.260 --> 00:19:21.840
+redirected back to the categories page
+
+00:19:19.080 --> 00:19:24.120
+but it doesn't seem to have diluted the
+
+00:19:21.840 --> 00:19:26.760
+category and that's because I forgot to
+
+00:19:24.120 --> 00:19:29.340
+flush the entity manager so we'll do
+
+00:19:26.760 --> 00:19:32.220
+into the manager flush and this should
+
+00:19:29.340 --> 00:19:34.679
+be good enough now let's try to delete
+
+00:19:32.220 --> 00:19:36.840
+and as you can see it's removed let's
+
+00:19:34.679 --> 00:19:39.600
+delete another one and that works as
+
+00:19:36.840 --> 00:19:41.940
+expected one thing I want to mention is
+
+00:19:39.600 --> 00:19:44.280
+that this flash method calls right here
+
+00:19:41.940 --> 00:19:46.440
+is actually an anti-pattern and I'll
+
+00:19:44.280 --> 00:19:48.780
+tell you why right now we are calling
+
+00:19:46.440 --> 00:19:51.660
+the create and delete method one time
+
+00:19:48.780 --> 00:19:53.820
+per HTTP request so we have a HTTP
+
+00:19:51.660 --> 00:19:55.860
+request right here and we're calling the
+
+00:19:53.820 --> 00:19:58.080
+create create method one time and the
+
+00:19:55.860 --> 00:19:59.760
+delete method one time here and that is
+
+00:19:58.080 --> 00:20:03.000
+fine and Within These methods having
+
+00:19:59.760 --> 00:20:05.760
+flash is okay in that case when we have
+
+00:20:03.000 --> 00:20:08.280
+just one method call to the create per
+
+00:20:05.760 --> 00:20:10.620
+HTTP request now what if we had some
+
+00:20:08.280 --> 00:20:13.140
+sort of importer that Imports a lot of
+
+00:20:10.620 --> 00:20:15.600
+categories where we had to call the
+
+00:20:13.140 --> 00:20:17.940
+create method in a loop now in that case
+
+00:20:15.600 --> 00:20:20.940
+we would be calling flash on every
+
+00:20:17.940 --> 00:20:22.799
+persist on every time we create a
+
+00:20:20.940 --> 00:20:25.200
+category and that is not efficient
+
+00:20:22.799 --> 00:20:27.780
+that's why we should only really need to
+
+00:20:25.200 --> 00:20:30.780
+call the flash method one or two times
+
+00:20:27.780 --> 00:20:33.539
+per HTTP request maybe even zero times
+
+00:20:30.780 --> 00:20:36.000
+if we are not dealing with entities but
+
+00:20:33.539 --> 00:20:38.400
+in our case right now if we were to call
+
+00:20:36.000 --> 00:20:41.100
+this method multiple times we would be
+
+00:20:38.400 --> 00:20:44.100
+flushing every time we call that method
+
+00:20:41.100 --> 00:20:46.559
+and same goes for delete now as of right
+
+00:20:44.100 --> 00:20:48.900
+now this is not a problem but this can
+
+00:20:46.559 --> 00:20:51.360
+become a problem as we add more
+
+00:20:48.900 --> 00:20:53.340
+endpoints so we need a solution and a
+
+00:20:51.360 --> 00:20:55.380
+better way to do this now there are
+
+00:20:53.340 --> 00:20:57.900
+multiple ways we we can do this one is
+
+00:20:55.380 --> 00:20:59.640
+we can accept another argument here that
+
+00:20:57.900 --> 00:21:02.340
+is like a Boolean type where we can
+
+00:20:59.640 --> 00:21:05.220
+check if that's true only then flush it
+
+00:21:02.340 --> 00:21:07.559
+otherwise just persisted another way is
+
+00:21:05.220 --> 00:21:09.840
+we can simply remove this from here and
+
+00:21:07.559 --> 00:21:12.600
+call The Flash method from somewhere
+
+00:21:09.840 --> 00:21:15.120
+else after we persist everything another
+
+00:21:12.600 --> 00:21:18.299
+way is that we can have another method
+
+00:21:15.120 --> 00:21:20.940
+something like make method which is not
+
+00:21:18.299 --> 00:21:22.559
+responsible for persisting or flushing
+
+00:21:20.940 --> 00:21:25.440
+to The Entity manager it's only
+
+00:21:22.559 --> 00:21:28.140
+responsibility is to create a new
+
+00:21:25.440 --> 00:21:30.539
+category entity so we can rename this to
+
+00:21:28.140 --> 00:21:33.240
+make and remove the persistent flash
+
+00:21:30.539 --> 00:21:35.820
+method calls and then maybe create a new
+
+00:21:33.240 --> 00:21:37.919
+method here called create which accepts
+
+00:21:35.820 --> 00:21:40.440
+the same arguments and we can call the
+
+00:21:37.919 --> 00:21:42.059
+persistent flush there basically what
+
+00:21:40.440 --> 00:21:45.120
+I'm trying to say is that there are
+
+00:21:42.059 --> 00:21:47.520
+multiple ways we can do this for now
+
+00:21:45.120 --> 00:21:49.559
+though since we don't have this problem
+
+00:21:47.520 --> 00:21:52.260
+yet I'm not going to do this so I'm
+
+00:21:49.559 --> 00:21:54.539
+going to revert this back to what it was
+
+00:21:52.260 --> 00:21:56.940
+where we have the create and we we call
+
+00:21:54.539 --> 00:21:59.640
+persistent flush because we are calling
+
+00:21:56.940 --> 00:22:01.440
+this one time period request now when
+
+00:21:59.640 --> 00:22:04.440
+we're gonna move on to the transaction
+
+00:22:01.440 --> 00:22:07.140
+crowd operations then we are going to
+
+00:22:04.440 --> 00:22:09.840
+think about how we can refactor this and
+
+00:22:07.140 --> 00:22:12.419
+make it more efficient and better great
+
+00:22:09.840 --> 00:22:14.820
+so now we need to implement the edit
+
+00:22:12.419 --> 00:22:17.400
+functionality there are multiple ways we
+
+00:22:14.820 --> 00:22:20.039
+can do this we can render a model for
+
+00:22:17.400 --> 00:22:22.200
+each edit button in here and then when
+
+00:22:20.039 --> 00:22:24.539
+it's clicked we can open the edit model
+
+00:22:22.200 --> 00:22:26.700
+with the form and whenever the form is
+
+00:22:24.539 --> 00:22:28.980
+submitted it will then update the
+
+00:22:26.700 --> 00:22:31.980
+category but I don't want to render a
+
+00:22:28.980 --> 00:22:33.900
+model HTML for every single category in
+
+00:22:31.980 --> 00:22:36.900
+here I think that's going to be too much
+
+00:22:33.900 --> 00:22:39.480
+especially as the table grows and we add
+
+00:22:36.900 --> 00:22:41.280
+more categories I also think that it's
+
+00:22:39.480 --> 00:22:43.679
+time that we learn how to make
+
+00:22:41.280 --> 00:22:46.559
+asynchronous JavaScript calls to our
+
+00:22:43.679 --> 00:22:48.600
+endpoints or in short Ajax calls we'll
+
+00:22:46.559 --> 00:22:50.640
+do that in the next lesson where we'll
+
+00:22:48.600 --> 00:22:53.820
+see how we can adjust our application
+
+00:22:50.640 --> 00:22:57.000
+score to support Ajax calls and generate
+
+00:22:53.820 --> 00:22:59.460
+proper Json responses and implement this
+
+00:22:57.000 --> 00:23:01.500
+edit functionality so stay tuned for
+
+00:22:59.460 --> 00:23:03.539
+that because that will be the foundation
+
+00:23:01.500 --> 00:23:06.059
+to pretty much most of the crowd
+
+00:23:03.539 --> 00:23:07.860
+operations that we'll Implement in this
+
+00:23:06.059 --> 00:23:10.080
+project so this is it for this video
+
+00:23:07.860 --> 00:23:11.640
+thank you for watching pump the likes
+
+00:23:10.080 --> 00:23:15.620
+and subscribe if you haven't already
+
+00:23:11.640 --> 00:23:15.620
+done so I'll see you in the next one
