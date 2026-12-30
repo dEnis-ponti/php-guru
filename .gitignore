@@ -6,3 +6,4 @@ backups/
 .DS_Store
 Thumbs.db
 api-keys.local.json
+scraper/youtube-audio/
